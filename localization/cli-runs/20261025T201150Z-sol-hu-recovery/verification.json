@@ -1,0 +1,6 @@
+{
+  "command": "python3 tools/check_locale_recovery.py",
+  "status": "pass",
+  "boundary": "Synthetic scope/ownership/model guards only, zero CLI model requests",
+  "pastTestFailures": "Fixture repairs: process-inventory call needed its own mock; locale fixture needed pins dictionaries. No translation/model side effects."
+}

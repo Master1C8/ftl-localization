@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "originalRun": "localization/cli-runs/20261025T153601Z-sol-six-resume",
+  "parallelLimit": 6,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "high",
+  "ownerAuthorizedResume": false,
+  "ownerInstruction": "Existing owner request to continue all locales in six Sol-only streams includes recovery of the verified transient Hungarian capacity failure. A later owner stop cancels this waiting recovery.",
+  "modelVerification": {
+    "coordinatorActualSession": "gpt-6.1-sol/high verified in current turn_context",
+    "ownerCliConfig": "model=gpt-6.1-sol; model_reasoning_effort=high",
+    "workerSelection": "Explicit -m gpt-6.1-sol with high reasoning; guard rejects every Astra and unverified alias before Popen"
+  },
+  "localeOrder": [
+    "vi",
+    "uk",
+    "ar",
+    "cs",
+    "th",
+    "nl",
+    "es-419",
+    "ko",
+    "tr",
+    "zh-TW",
+    "id",
+    "hu",
+    "fa",
+    "ro",
+    "hi",
+    "fil",
+    "el",
+    "bg",
+    "sr",
+    "sw",
+    "he"
+  ],
+  "codexExecutable": "/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex",
+  "resumeBrief": "localization/cli-runs/20261025T153601Z-sol-six-resume/resume-brief.txt",
+  "pins": {
+    "tools/continue_locale_queue.py": "2ccf7477f51aa288e12c2f94f03e13af5725105fc8dbed805d55e653d197fbc4",
+    "tools/check_locale_continuation.py": "e9586b7531c35071e9d776310061ad80229543c48f3d16dc48ad8b1a45bd1fd3",
+    "tools/prepare_locale_run.py": "9b196799c924ea2ff164de363b6be8b156a92423e39b4dd6bd11d6f298371543",
+    "tools/run_locale_queue.py": "0108990ac0f16c8ed3758faaf1e015beb57a24f5e4fe12b6c79b86ff79833bba",
+    "tools/localization_model_policy.py": "282d443a6f91e8fcf9144b299f65464bf2b5c6b873648b67beade7cde27a4120",
+    "tools/check_localization_model_policy.py": "68754f5f09d6dbd463baa395e9e49fe19025d94989b906cd8d27a649e668c52a",
+    "localization/multilingual.json": "7ec7754dacaac00a39c9df8a63fbda74ddb63e6e17a3cfd10b5e5b93b3d7cf34",
+    "localization/cli-runs/20261025T153601Z-sol-six-resume/resume-brief.txt": "99d20211b1fa1432b8764b03ad9119c9c393be54df7d105d750bd209ef0a3fe1",
+    "localization/cli-runs/20261025T153601Z-sol-six-resume/resume-inputs.json": "c60e6f36885f11adbb5d8e8a77b85ffa9f4405921eca3b019ff8b77c9bc432b4",
+    "localization-assets/special-scenes-supplement-001.json": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+    "/Users/antonkrutov/.codex/AGENTS.md": "a7d85b39f4de2a3aca379eeab84025c38375736a530c9bea1ee53a4f16105c47",
+    "tools/recover_locale_queue.py": "b5728efc23e7546022fc94548b2c7828f48ee60923de2958c82d70c04870083d",
+    "tools/check_locale_recovery.py": "fe77fd1e8d7c594b1f30a648ee6c0ede9d6adfe790b77a324a9928f3fd48b66c"
+  },
+  "sessionPolicy": "Fresh explicit CLI prompts; no inherited history, resume/fork, worktree or nested delegation. Retain verified file checkpoints.",
+  "gitCoordinator": "Parent only; workers and supervisor never mutate Git.",
+  "accounting": "Actual per-session completed-turn telemetry. Coordinator preparation mixes model-policy implementation and orchestration; no invented token counts.",
+  "onlyLocales": [
+    "hu"
+  ],
+  "recoveryReason": {
+    "job": "author-hu-001",
+    "session": "01a173ea-5897-74a0-9a03-00df172cc9fd",
+    "knownOutcome": "CLI exit 1; turn.failed: Selected model is at capacity; 429. Humanitis decision was saved.",
+    "changedEvidence": "Many same-model Sol author/review jobs have since completed successfully. Reconcile current saved Hungarian files and continue; no model fallback or duplicate live locale."
+  },
+  "executionVersion": "tools/recover_locale_queue.py; frozen future derivation so the live parent helper is not edited",
+  "handoffBoundary": "Only hu; wait for parent state to be terminal, every parent worker to exit and the original observer to exit. Existing live six-slot queue is untouched."
+}

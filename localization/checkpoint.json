@@ -624,6 +624,17 @@
     "sourceSceneSupplement": {
       "path": "localization-assets/special-scenes-supplement-001.json",
       "sha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b"
+    },
+    "deferredCapacityRecovery": {
+      "run": "localization/cli-runs/20261025T201150Z-sol-hu-recovery",
+      "locales": [
+        "hu"
+      ],
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "state": "prepared-waiting-parent",
+      "preserveMainQueue": true,
+      "ownerStopCancels": true
     }
   }
 }
