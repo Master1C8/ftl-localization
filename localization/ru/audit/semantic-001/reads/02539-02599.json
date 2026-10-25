@@ -1,0 +1,41 @@
+{
+  "start": 2539,
+  "end": 2599,
+  "units": 60,
+  "reviewRowsSha256": "5596a26ab905c9d003561174af6c64c9a0f4ebf0e716fb346d0a020ad420c38d",
+  "reviewer": "Assigned primary assistant; full author semantic pass",
+  "notes": "Read Rock circles/wreck/hostage outcomes, source-evidenced male Slug traders, variable Slug purchase, automated emergency fuel and multi-step negotiation. Five proposals. Trade quantities and the one-time free allowance remain intact.",
+  "findings": [
+    {
+      "alias": "event_FUEL_OFF_ROCK_WRECK_LIST_4_c1_text",
+      "reason": "Хрупкое состояние is an unnatural collocation for the explicitly unstable Rock. Also express the variable rescued crewmember's gratitude without avoidable masculine participle agreement, retaining the fuel punchline.",
+      "replacement": "Несмотря на своё неустойчивое состояние, рок держит слово и возвращает члена экипажа. Член экипажа благодарит вас за спасение, но, увы, благодарность не питает сверхсветовой привод.",
+      "id": "data/text_events.xml#/FTL[1]/text[1502]/text()"
+    },
+    {
+      "alias": "event_FUEL_ON_SLUG_CHUCKLE_LIST_1_c1_text",
+      "reason": "Before you can react means reaction is not in time; прежде чем вы реагируете instead presumes a later actual reaction. Restore the timing.",
+      "replacement": "Всё выглядит надёжно, но вдруг часть припасов исчезает! Он, должно быть, как-то подбросил переносной телепорт в ваш трюм. Вы не успеваете отреагировать — его корабля уже и след простыл.",
+      "id": "data/text_events.xml#/FTL[1]/text[1516]/text()"
+    },
+    {
+      "alias": "event_FUEL_ON_SLUG_CHUCKLE_c3_choice",
+      "reason": "The purchasing Slug is variable player crew, distinct from the source-evidenced male trader. Remove avoidable ему.",
+      "replacement": "(Член экипажа — слизень) Поручить члену экипажа покупку.",
+      "id": "data/text_events.xml#/FTL[1]/text[1521]/text()"
+    },
+    {
+      "alias": "event_FUEL_ON_SLUG_CHUCKLE_c3_text",
+      "reason": "The exchange only appears to go smoothly; retain the observation marker alongside the possible telepathic struggle.",
+      "replacement": "Завидев вашего члена экипажа, слизень перестаёт хихикать. Обмен, похоже, проходит гладко, хотя вы гадаете, какие мысленные битвы идут телепатически между двумя слизнями.",
+      "id": "data/text_events.xml#/FTL[1]/text[1522]/text()"
+    },
+    {
+      "alias": "event_FUEL_ON_SLUG_OVERPRICED_c1_text",
+      "reason": "The trader looks shocked rather than confirmed internal shock. Source him locally establishes male reference; preserve that and the price joke.",
+      "replacement": "Торговец выглядит потрясённым. Возникает ощущение, что по таким ценам ему платят впервые.",
+      "id": "data/text_events.xml#/FTL[1]/text[1525]/text()"
+    }
+  ],
+  "status": "findings-recorded"
+}

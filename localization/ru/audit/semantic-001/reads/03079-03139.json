@@ -1,0 +1,59 @@
+{
+  "start": 3079,
+  "end": 3139,
+  "units": 60,
+  "reviewRowsSha256": "ab38d357efcf613d59c6c6c8d76c7fd289d6a1fd7483ae090838a649c44e8999",
+  "reviewer": "Assigned primary assistant; full author semantic pass",
+  "notes": "Read auto-radar/hacker/outpost, dormant data, every cache/radar outcome, second-Flagship and transport prisoner/weapon/map variants. Eight proposals. Some schematic-vs-system source phrasing remains a classified source convention; unchanged comparison literals/physical ship agreement are not personal gender.",
+  "findings": [
+    {
+      "alias": "event_AUTO_DEFENSE_RADAR_text",
+      "reason": "Both station and automated guard are explicitly Rebel in source. Retain the guard's faction with a shared possessive rather than leaving it implicit.",
+      "replacement": "Возле передовой радарной станции повстанцев бездействует их автоматический корабль.",
+      "id": "data/text_events.xml#/FTL[1]/text[2032]/text()"
+    },
+    {
+      "alias": "event_BROKEN_REBEL_DRONE_c1_choice",
+      "reason": "Download data stores refers to their contents; скачать хранилища can instead suggest downloading storage containers/hardware. Make the logical data content explicit.",
+      "replacement": "Попытаться скачать содержимое хранилищ данных корабля.",
+      "id": "data/text_events.xml#/FTL[1]/text[2046]/text()"
+    },
+    {
+      "alias": "event_DEFENSE_ITEM_LIST_2_text",
+      "reason": "Drone Systems denotes installed drone-control systems. Use the approved term and preserve designed purpose rather than asserting the station actually outfitted ships.",
+      "replacement": "Станция, видимо, предназначалась для оснащения кораблей повстанцев системами управления дронами. Вы находите пригодную схему.",
+      "id": "data/text_events.xml#/FTL[1]/text[2051]/text()"
+    },
+    {
+      "alias": "event_DEFENSE_RADAR_LIST_2_text",
+      "reason": "Firewalls are computer network defenses, not physical protective screens. Use the precise Russian computing term while retaining the bypass failure and unprotected map discovery.",
+      "replacement": "Обойти межсетевые экраны слишком трудно. Уже собираясь отключиться, вы находите незащищённые сведения о соседних маяках. Карта обновлена.",
+      "id": "data/text_events.xml#/FTL[1]/text[2055]/text()"
+    },
+    {
+      "alias": "event_FLAGSHIP_CONSTRUCTION_c1_text",
+      "reason": "The shipyard/first-Flagship link is inferred must be, not confirmed. Retain the inference and accidental discovery in the full reveal.",
+      "replacement": "Вспыхивают сигналы тревоги: сканеры опознают строящийся гигантский корабль. Это второй флагман повстанцев! Должно быть, это секретные верфи, где построили первый флагман, — и вы случайно на них наткнулись! Даже недостроенное судно включает системы… Приготовьтесь, бой будет адский.",
+      "id": "data/text_events.xml#/FTL[1]/text[2063]/text()"
+    },
+    {
+      "alias": "event_FLAGSHIP_CONSTRUCTION_text",
+      "reason": "Вырабатывать планеты и луны is an unnatural mining collocation. State resource extraction on those worlds directly, preserving scale, ruthlessness and the construction goal.",
+      "replacement": "У маяка вы оказываетесь на огромной верфи повстанцев. Весь сектор заполнен строительными лесами и дронами! Кажется, вся система работает на постройку корабля невероятного размера, а на соседних планетах и лунах безжалостно добывают ресурсы для него…",
+      "id": "data/text_events.xml#/FTL[1]/text[2066]/text()"
+    },
+    {
+      "alias": "event_NEBULA_REBEL_BOARDING_text",
+      "reason": "Retain apparent nearby stations and the lack of time to scan before the teleport alarm, rather than an assumed completed scan.",
+      "replacement": "Рядом, похоже, несколько маленьких станций. Прежде чем вы успеваете их просканировать, срабатывает тревога: на одной использован телепорт повстанцев. Вас взяли на абордаж!",
+      "id": "data/text_events.xml#/FTL[1]/text[2067]/text()"
+    },
+    {
+      "alias": "event_REBEL_TRANSPORT_DESTROYED_1_text",
+      "reason": "New military-grade weaponry does not mean latest/most advanced новейшее. Keep the source's new equipment description without adding a technology superlative.",
+      "replacement": "Обыск корабля выявляет груз нового военного оружия! Оно чудом не пострадало в бою и легко устанавливается на ваш корабль.",
+      "id": "data/text_events.xml#/FTL[1]/text[2074]/text()"
+    }
+  ],
+  "status": "findings-recorded"
+}

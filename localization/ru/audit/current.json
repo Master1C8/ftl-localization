@@ -330,7 +330,7 @@
     "extractorSha256": "5bff63f19a4090c188c478d10153c62988a7a5e42151aef03d6265fec613f2e8"
   },
   "inputBindingStatus": "Pinned draft review inputs; editorial acceptance has not been granted.",
-  "fullSemanticAudit": "in-progress: 2419/5496 units actually read; 132 proposals collected, not yet adjudicated/applied",
+  "fullSemanticAudit": "in-progress: 3379/5496 units actually read; 232 proposals collected, not yet adjudicated/applied",
   "independentDiffAudit": "not-run: no independent reviewer authorized/assigned",
   "readReceipts": {
     "localization/ru/audit/semantic-001/reads/00000-00094.json": "692f94a94b200473d0ef925244c59f1ef7535ddebe358e095e6f989ff8895c57",
@@ -364,10 +364,29 @@
     "localization/ru/audit/semantic-001/reads/02179-02239.json": "b3fb911404056fa72001630a8ba2dfcad50f646fe60ec9f07bd1d686a4a8e4d7",
     "localization/ru/audit/semantic-001/reads/02239-02299.json": "630434d6b17f1826712081347967cee0cb31309a8a532e4b7268cb32dc765abb",
     "localization/ru/audit/semantic-001/reads/02299-02359.json": "864359ccf699eac83b3aeff7947185d0a3168ca11d940ca25fca25f677c9eb62",
-    "localization/ru/audit/semantic-001/reads/02359-02419.json": "1c67363d290c69df6ab1c7deb6d248b375309d93be90fa58172982febbeedb28"
+    "localization/ru/audit/semantic-001/reads/02359-02419.json": "1c67363d290c69df6ab1c7deb6d248b375309d93be90fa58172982febbeedb28",
+    "localization/ru/audit/semantic-001/reads/02419-02479.json": "85f0772f1616ae8efb96c290d911ccdc95dd274f9adca52ddf369a1f46c01963",
+    "localization/ru/audit/semantic-001/reads/02479-02539.json": "47b79804a90753873e1dfb1ac17a9296bd01a843a4cc06b893211824a26c870b",
+    "localization/ru/audit/semantic-001/reads/02539-02599.json": "606129b078501ed2c66674931f1f9ef034d60d3d7f2da835e8ab1c4215bacbe3",
+    "localization/ru/audit/semantic-001/reads/02599-02659.json": "f0b739400edae54c4c58b598c23d9df62caf1a62708c704a4d94149a72371dd7",
+    "localization/ru/audit/semantic-001/reads/02659-02719.json": "8dab9ab3857c58ca00116ef23ab564f16cf45b39e58305b277b49d97d7c52832",
+    "localization/ru/audit/semantic-001/reads/02719-02779.json": "7f612d6d65866db699cfedbac16e874b12c462cc5efe55c88546d6ab5e73cbc4",
+    "localization/ru/audit/semantic-001/reads/02779-02839.json": "4089a2d7b6be4f8609b5b129433e260b185fd80c5051e85b743b90aadd6236a6",
+    "localization/ru/audit/semantic-001/reads/02839-02899.json": "b3eb6f4bea9d9dd545bf0bddf6766c63842917b200b67f46847a0997aaad30e3",
+    "localization/ru/audit/semantic-001/reads/02899-02959.json": "a09ace861bb57d61d6f418a9c7f2b20e0406a871575c7c7780ce6283e4a5de33",
+    "localization/ru/audit/semantic-001/reads/02959-03019.json": "1aa468fbfe6ac03a8180e508cdfd33d44cf276fc37ce40b0b4697f4659283636",
+    "localization/ru/audit/semantic-001/reads/03019-03079.json": "6f498c67e8f73ce34a84af7519e0b1f3ec6a27863f7290a7b2b40ebd550bffe9",
+    "localization/ru/audit/semantic-001/reads/03079-03139.json": "54f67ca772bc9efd5aafabee5f727f464ebda4f74fb8bbee74294786edb7bd8a",
+    "localization/ru/audit/semantic-001/reads/03139-03199.json": "25bedbfab902504005562379d52be96fb969f882d0ddbd76178c664479271315",
+    "localization/ru/audit/semantic-001/reads/03199-03259.json": "371e4b10d4d869cb45684345f7952f8b0e3b1f4d447c6380a6f16e09b8cbfdc9",
+    "localization/ru/audit/semantic-001/reads/03259-03319.json": "70bac420637e2692d1de52c15817496354ed6c68fc9cffeb6f42aafaabcfa5a6",
+    "localization/ru/audit/semantic-001/reads/03319-03379.json": "0aa525f1565e0300b37ba38a0bd566c5d414200186e4693e43775b8c304c5803"
   },
-  "coverage": 2419,
-  "proposedFindings": 132,
+  "coverage": 3379,
+  "proposedFindings": 232,
   "runtime": "not-run: owner accepted text-only scope",
-  "nextAction": "Continue one complete source-target semantic pass at canonical index 2419; then adjudicate whole correction batch and construct reproducible closure."
+  "nextAction": "Continue the one complete source-target semantic pass at canonical index 3379. Adjudicate proposals as a whole, rejecting preference-only or already valid equivalents; do not apply before full coverage. Reconcile variable player crew versus fixed scene NPC evidence; then construct exact dependency closure and independent review packet.",
+  "supplementaryFindings": {
+    "localization/ru/audit/semantic-001/supplementary-findings/02814-station-faction.json": "99a774f41837b612edc8ad13d9c96b55c24879cea85158cdb02ac6b495b2efb1"
+  }
 }

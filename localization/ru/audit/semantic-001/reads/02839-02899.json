@@ -1,0 +1,53 @@
+{
+  "start": 2839,
+  "end": 2899,
+  "units": 60,
+  "reviewRowsSha256": "26e8c813d43267bb41c0e9565eaaf5081ec3de073e34a0d9f1b1db2a65dc350f",
+  "reviewer": "Assigned primary assistant; full author semantic pass",
+  "notes": "Read nebula chase/hide variants, Rock aid, tourist/trader/mind-control branches and first storm salvage. Seven proposals. Weapons trader male references are locally evidenced; storm term corrections are bounded to the actual Ion/Plasma hazard rather than all figurative storms.",
+  "findings": [
+    {
+      "alias": "event_NEBULA_REBEL_UNDETECTED_LIST_3_text",
+      "reason": "You expect is the player's assessment; наверняка presents stronger unqualified certainty. Retain the assessment after the escape.",
+      "replacement": "Корабль замечает вас и пускается в погоню. Несколько быстрых манёвров позволяют затеряться в облаках. Впрочем, вы полагаете, что они сообщили флоту ваше местоположение.",
+      "id": "data/text_events.xml#/FTL[1]/text[1808]/text()"
+    },
+    {
+      "alias": "event_STORM_AUTO_ESCAPE_1_text",
+      "reason": "This is the Ion/Plasma Storm hazard, whose approved noun is буря rather than шторм. Keep the generic shorthand consistent in its outcome.",
+      "replacement": "Вам удаётся затеряться в буре и сбить корабль со следа.",
+      "id": "data/text_events.xml#/FTL[1]/text[1837]/text()"
+    },
+    {
+      "alias": "event_STORM_AUTO_c3_text",
+      "reason": "Same repeated hazard outcome uses the approved буря term.",
+      "replacement": "Вам удаётся затеряться в буре и сбить корабль со следа.",
+      "id": "data/text_events.xml#/FTL[1]/text[1842]/text()"
+    },
+    {
+      "alias": "event_STORM_AUTO_c4_text",
+      "reason": "Use буря for the same Ion/Plasma Storm environment in the cloaking outcome.",
+      "replacement": "Продвинутая маскировка позволяет легко скрыться от преследователя в буре.",
+      "id": "data/text_events.xml#/FTL[1]/text[1844]/text()"
+    },
+    {
+      "alias": "event_STORM_AUTO_text",
+      "reason": "Plasma storm is the source synonym of the approved Ионная буря; retain the source plasma modifier with буря.",
+      "replacement": "Вы прыгаете в участок туманности, охваченный плазменной бурей. Дежурящий у маяка автоматический разведчик повстанцев идёт в атаку.",
+      "id": "data/text_events.xml#/FTL[1]/text[1845]/text()"
+    },
+    {
+      "alias": "event_STORM_ITEMS_LIST_2_text",
+      "reason": "Relatively untouched and seemingly so does not mean almost entirely intact. The passenger has no fixed gender; retain unconscious rescue and grateful offer without personal он.",
+      "replacement": "На кладбище кораблей находится судно, на вид сравнительно целое. На борту вы находите пассажира без сознания и забираете на свой корабль. Придя в себя, пассажир в благодарность предлагает войти в экипаж.",
+      "id": "data/text_events.xml#/FTL[1]/text[1848]/text()"
+    },
+    {
+      "alias": "event_STORM_ITEMS_LIST_3_c0_clone",
+      "reason": "Variable player crew has no fixed male agreement. Match the identical proximity-cloning explanation using an impersonal construction.",
+      "replacement": "К счастью, до корабля было достаточно близко, чтобы клон-отсек смог вернуть члена экипажа к жизни.",
+      "id": "data/text_events.xml#/FTL[1]/text[1849]/text()"
+    }
+  ],
+  "status": "findings-recorded"
+}

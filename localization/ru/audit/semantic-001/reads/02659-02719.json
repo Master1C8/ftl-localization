@@ -1,0 +1,47 @@
+{
+  "start": 2659,
+  "end": 2719,
+  "units": 60,
+  "reviewRowsSha256": "7b460206f9078f9417adaeb544c8e433ba369f006a640b7478a78f4d704c7c5c",
+  "reviewer": "Assigned primary assistant; full author semantic pass",
+  "notes": "Read fuel-hostile/trade introductions, captured commando branches, pod outcomes, stealth avoidance and first gamble outcomes. Six proposals. Commando is explicitly male; interrogation player crew is a separate actor. YT-1300 remains exact, and distinct blue/red combat outcomes remain separate.",
+  "findings": [
+    {
+      "alias": "text_FUEL_ON_MANTIS_ATTACK_2",
+      "reason": "Узнаёте конструкцию can mean learning engineering details. Source is recognizing the Mantis ship design and losing relief; make that recognition clear.",
+      "replacement": "Вскоре рядом появляется корабль, несомненно на ваш сигнал. Но облегчение исчезает, как только вы узнаёте в нём корабль богомолов. Готовьтесь к бою.",
+      "id": "data/text_events.xml#/FTL[1]/text[1611]/text()"
+    },
+    {
+      "alias": "text_FUEL_TRADER_TEXT_LIST_2",
+      "reason": "Can't help much was rendered многим не помогу, which reads as cannot help many people. Preserve limited available help, not recipient count.",
+      "replacement": "Через сектор проходят корабли. Вы передаёте просьбу каждому, и наконец один отвечает: «Сейчас мало чем могу помочь, но, может, обменяемся».",
+      "id": "data/text_events.xml#/FTL[1]/text[1623]/text()"
+    },
+    {
+      "alias": "event_MANTIS_CAPTURE_COMMANDO_KILL_2_text",
+      "reason": "The actual caller is the already-selected kill branch. Решить участь wrongly implies the decision has not been made; source says prepare to deal with the prisoner after salvaging.",
+      "replacement": "Вы разбираете корабль энги на лом, а затем готовитесь покончить с богомолом. Но спецназовец тут же понимает ваши намерения и нападает!",
+      "id": "data/text_events.xml#/FTL[1]/text[1628]/text()"
+    },
+    {
+      "alias": "event_MANTIS_CAPTURE_COMMANDO_TALK_2_text",
+      "reason": "The locked-door conversation is between the player crewmember and the commando, not the player. Make the reporting actor explicit and preserve the commander's willingness/judgment relationship.",
+      "replacement": "После короткого разговора наедине со спецназовцем ваш член экипажа сообщает, что тот хочет войти в экипаж. Такая лёгкость смены стороны удивляет, но вы доверяете суждению своего члена экипажа.",
+      "id": "data/text_events.xml#/FTL[1]/text[1632]/text()"
+    },
+    {
+      "alias": "event_MANTIS_CAPTURE_COMMANDO_c4_text",
+      "reason": "The boarding party's weapon-theft story is apparent in source, not unqualified fact. Retain that inference alongside the fixed male commando's story and drone casualty account.",
+      "replacement": "Устройство контроля разума позволяет быстро и без сопротивления узнать его историю. Похоже, абордажники пытались похитить орудие, которое перевозил корабль энги. Но дроны уничтожили весь их отряд.",
+      "id": "data/text_events.xml#/FTL[1]/text[1638]/text()"
+    },
+    {
+      "alias": "event_MANTIS_CREW_LIST_2_text",
+      "reason": "This separate pod outcome gives no male cue for its Mantis. Remove avoidable его while preserving the deity/messenger interpretation and demand to join.",
+      "replacement": "Богомол внутри считает вас посланником бога милосердия и требует места в вашем экипаже.",
+      "id": "data/text_events.xml#/FTL[1]/text[1645]/text()"
+    }
+  ],
+  "status": "findings-recorded"
+}

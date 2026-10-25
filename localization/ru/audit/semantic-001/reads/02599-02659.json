@@ -1,0 +1,35 @@
+{
+  "start": 2599,
+  "end": 2659,
+  "units": 60,
+  "reviewRowsSha256": "62db513be67ca0f81a5afd5d46de46d32f2678c5f8a0cf80296dd87688a6dd98",
+  "reviewer": "Assigned primary assistant; full author semantic pass",
+  "notes": "Read all refugee fuel generosity/trade/pirate outcomes, paired fleet-delay/distress lists and every empty waiting variant through the first Mantis attack. Four proposals; deliberate source duplicate/variant distinctions and resource quantities remain intact.",
+  "findings": [
+    {
+      "alias": "event_NO_FUEL_REFUGEE_DAMAGED_c2_text",
+      "reason": "The Engi analyzes scan data, not the scanning procedure. Preserve the projected repair-cost calculation and negotiation outcome.",
+      "replacement": "Ваш энги анализирует данные сканирования сильно повреждённого корпуса и рассчитывает возможную стоимость ремонта. Беженцы ворчат и спорят, но в конце концов признают: ремонт важнее лишнего топлива. Они улучшают предложение.",
+      "id": "data/text_events.xml#/FTL[1]/text[1558]/text()"
+    },
+    {
+      "alias": "event_NO_FUEL_REFUGEE_DAMAGED_text",
+      "reason": "Little fuel to spare is a small surplus, not necessarily little total fuel. Preserve that resource distinction and the apparently damaged hull.",
+      "replacement": "Корабль беженцев, спасающийся от наступления повстанцев, входит в систему на ваш сигнал бедствия. Лишнего топлива немного, но корпус выглядит повреждённым. Они остро нуждаются в ломе и готовы менять на него топливо.",
+      "id": "data/text_events.xml#/FTL[1]/text[1562]/text()"
+    },
+    {
+      "alias": "event_NO_FUEL_REFUGEE_FRIENDLY_text",
+      "reason": "Surprise is apparent in source rather than directly known. Keep the admission and fuel offer while qualifying that observation.",
+      "replacement": "Корабль беженцев, спасающийся от наступления повстанцев, входит в систему. Они, похоже, удивлены, застав вас без хода, и признаются: следовали издалека в надежде попасть с вашей помощью в пространство Федерации. Лишнего топлива немного, но, узнав вашу принадлежность к Федерации, они предлагают разделить оставшееся.",
+      "id": "data/text_events.xml#/FTL[1]/text[1563]/text()"
+    },
+    {
+      "alias": "text_FUEL_NOTHING_LIST_3",
+      "reason": "Домахаться рукой is not natural for being close enough to wave; it suggests reaching by repeated waving. Preserve the near-visible greeting image without a contact/reach claim.",
+      "replacement": "Рядом внезапно появляется грузовик. Он так близко, что, кажется, можно помахать рукой. Но ваши вызовы игнорируют, и корабль быстро уходит в прыжок.",
+      "id": "data/text_events.xml#/FTL[1]/text[1603]/text()"
+    }
+  ],
+  "status": "findings-recorded"
+}

@@ -1,0 +1,41 @@
+{
+  "start": 2419,
+  "end": 2479,
+  "units": 60,
+  "reviewRowsSha256": "1d73776a91d2eb12a09f643637bd4423cb972d3b7fc54c608ba2a3a5e45f8322",
+  "reviewer": "Assigned primary assistant; full author semantic pass",
+  "notes": "Read real/fake technology routes, Engi victory data, all virus negotiation/quarantine/reborn outcomes, rescue requests and first gift/combat/empty variants. Five proposals. Computer program grammatical agreement is distinguished from the recruited Virus personal identity; X-ME56, 97.56 and Protocol 52.34 remain exact meanings/identifiers.",
+  "findings": [
+    {
+      "alias": "event_ENGI_VIRUS_REBORN_text",
+      "reason": "The recruited Virus has unknown gender under the approved character rule. Remove the avoidable personal он/научился in the knowledge conclusion while retaining the computer virus's host changes, wish to travel and apparent learning.",
+      "replacement": "К вашему удивлению, энги из экипажа восстанавливается. Похоже, вирус заново собрал, приспособил и перепрограммировал носителя-энги и хочет путешествовать с вами… За время на вашем корабле, кажется, накопилось немало новых знаний.",
+      "id": "data/text_events.xml#/FTL[1]/text[1383]/text()"
+    },
+    {
+      "alias": "event_ENGI_VIRUS_c1_c1_text",
+      "reason": "This virus trap uses the ship's installed Weapon Control system. Use the approved term and complete the interrupted deletion clause explicitly.",
+      "replacement": "Очистка ядра двигателей и щитов не помогает. Наконец вы загоняете вирус в систему управления оружием, чтобы удалить его, но прежде чем вы успеваете это сделать, энги теряют терпение и нападают!",
+      "id": "data/text_events.xml#/FTL[1]/text[1385]/text()"
+    },
+    {
+      "alias": "event_ENGI_VIRUS_c1_c7_choice",
+      "reason": "The negotiator is variable player crew. Remove avoidable masculine ему.",
+      "replacement": "(Член экипажа — энги) Поручить члену экипажа переговоры с кораблём энги.",
+      "id": "data/text_events.xml#/FTL[1]/text[1398]/text()"
+    },
+    {
+      "alias": "event_ENGI_VIRUS_c1_c7_text",
+      "reason": "The player Engi has no fixed gender. A shared-subject participial construction preserves attempted contact, immediate nanite dissolution, murder and enemy detection without он.",
+      "replacement": "Пытаясь связаться с судном и начать переговоры, энги из вашего экипажа вдруг распадается на наниты. Вирус снова убил! Обнаружив активность на вашем корабле, судно энги открывает огонь!",
+      "id": "data/text_events.xml#/FTL[1]/text[1399]/text()"
+    },
+    {
+      "alias": "text_ENGI_GIFT_4",
+      "reason": "Go peacefully in the wrecked-battle context means submit without resistance. Уйти с миром suggests an unrelated peaceful departure; retain the resisting-versus-demonstration uncertainty.",
+      "replacement": "Здесь недавно был бой. То ли богомолы демонстрировали силу, то ли местные энги не захотели сдаваться без боя. Вы перебираете обломки.",
+      "id": "data/text_events.xml#/FTL[1]/text[1423]/text()"
+    }
+  ],
+  "status": "findings-recorded"
+}

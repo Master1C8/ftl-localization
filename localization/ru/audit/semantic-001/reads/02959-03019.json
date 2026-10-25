@@ -1,0 +1,41 @@
+{
+  "start": 2959,
+  "end": 3019,
+  "units": 60,
+  "reviewRowsSha256": "b7e892ac30fd3f0301677d891ec8b27107160af9890faddb41cef02ec6be55ff",
+  "reviewer": "Assigned primary assistant; full author semantic pass",
+  "notes": "Read all floating-cargo/pirate ambush, slave rescue/coercion, briber, toll, hacking and slaver escape choices. Five proposals. Source contradiction retained rather than silently fixed: PIRATE_BRIBER_WIN_1_c1_choice says destroy, while its aftermath strips the ship and leaves crew awaiting help. This is a classified source wording issue, not protected-control mutation.",
+  "findings": [
+    {
+      "alias": "event_FRIENDLY_SLAVER_TELEPORTER_1_text",
+      "reason": "The freed captive has no fixed gender. Preserve apparent combat suitability, the one recipient and the player's weapon throw without avoidable personal ему/predicate male form.",
+      "replacement": "Вы переносите небольшую группу в их трюмы. Она быстро освобождает рабов и возвращается на ваш корабль. Похоже, кто-то из пленников может сражаться. Готовясь к схватке, вы бросаете этому бойцу оружие.",
+      "id": "data/text_events.xml#/FTL[1]/text[1925]/text()"
+    },
+    {
+      "alias": "event_PIRATE_BRIBER_WIN_5_text",
+      "reason": "The engineer should be proficient enough is an expectation, not guaranteed success. Preserve the modest offer and skill basis.",
+      "replacement": "«Хвала небесам, что вы появились! На награду почти ничего нет, но навыков нашего инженера должно хватить, чтобы немного подлатать ваш корабль после этого тяжёлого боя».",
+      "id": "data/text_events.xml#/FTL[1]/text[1943]/text()"
+    },
+    {
+      "alias": "event_PIRATE_BRIBER_c1_text",
+      "reason": "Son is a patronizing figurative address, not actual kinship, and the Captain has no fixed gender. Молодец retains condescending approval without making the player male; adjudicate against the approved neutral-address strategy.",
+      "replacement": "«Правильный выбор. Молодец! Мы оба остались в выигрыше».",
+      "id": "data/text_events.xml#/FTL[1]/text[1945]/text()"
+    },
+    {
+      "alias": "event_PIRATE_SLAVER_RUN_2_text",
+      "reason": "The apparent closing pursuit became a definite closing pursuit. Preserve the observation qualifier while retaining sufficient time to charge and escape range.",
+      "replacement": "Вы направляете всю доступную мощность в двигатели и бежите. Удалось застать их врасплох, но они, похоже, нагоняют. К счастью, вы остаётесь вне дальности огня достаточно долго для зарядки сверхсветового привода.",
+      "id": "data/text_events.xml#/FTL[1]/text[1961]/text()"
+    },
+    {
+      "alias": "event_PIRATE_SLAVER_c1_text",
+      "reason": "The selected player crew is variable. The actual choice draws straws, so a neutral temporal phrase preserves the selection without masculine выбранный agreement.",
+      "replacement": "После жеребьёвки член экипажа уходит без жалоб, понимая, что выбора не было.",
+      "id": "data/text_events.xml#/FTL[1]/text[1965]/text()"
+    }
+  ],
+  "status": "findings-recorded"
+}
