@@ -8,6 +8,7 @@ import os
 from pathlib import Path
 import subprocess
 import time
+from localization_model_policy import require_localization_model
 
 ROOT = Path(__file__).resolve().parents[1]
 sha = lambda data: hashlib.sha256(data).hexdigest()
@@ -70,6 +71,7 @@ def main():
                 job['sessionId'], job['usage'] = telemetry(run / 'events' / (job['id'] + '.jsonl'))
         print(json.dumps(state, ensure_ascii=False, indent=2))
         return
+    require_localization_model(manifest.get('model'), manifest.get('reasoningEffort'))
     assert not state_path.exists(), 'Existing queue outcome must be reconciled before launch; never duplicate it'
     config = json.loads((ROOT / 'localization/multilingual.json').read_bytes())
     check_pins(config, manifest)
@@ -110,6 +112,7 @@ def main():
             save(state_path, state)
         pending = [job for job in state['jobs'] if job['state'] == 'queued'] if state['state'] == 'running' else []
         for job in pending[:max(0, manifest['parallelLimit'] - len(live))]:
+            require_localization_model(manifest.get('model'), manifest.get('reasoningEffort'))
             try:
                 check_pins(config, manifest)
                 selected = config['locales'][job['locale']]

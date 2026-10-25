@@ -15,6 +15,7 @@ import time
 
 from prepare_locale_run import COMMON, AUTHOR, REVIEW
 from run_locale_queue import telemetry
+from localization_model_policy import require_localization_model
 
 ROOT = Path(__file__).resolve().parents[1]
 sha = lambda value: hashlib.sha256(value).hexdigest()
@@ -37,7 +38,7 @@ def save(path, value):
     os.replace(pending, path)
 
 
-def original_ready(original):
+def original_ready(original, allow_owner_stopped=False):
     state = read_json(original / 'state.json')
     if not state:
         return False, 'Original queue state unavailable; reconcile instead of guessing'
@@ -46,8 +47,18 @@ def original_ready(original):
     command = subprocess.run(['ps', '-p', str(state['supervisorPid']), '-o', 'command='], capture_output=True, text=True).stdout
     if 'run_locale_queue.py' in command and str(original) in command:
         return False, 'Original observer has not exited yet'
-    if state['state'] not in {'needs-attention', 'text-review-finished-integration-pending'}:
+    allowed = {'needs-attention', 'text-review-finished-integration-pending'}
+    if allow_owner_stopped:
+        allowed.add('stopped-by-owner')
+    if state['state'] not in allowed:
         return False, 'Original queue has a shared-input or unknown blocker'
+    # Reconcile worker identity even if a stop receipt already marked the queue terminal.
+    for job in state['jobs']:
+        if not job.get('pid'):
+            continue
+        command = subprocess.run(['ps', '-p', str(job['pid']), '-o', 'command='], capture_output=True, text=True).stdout
+        if 'codex' in command and str(original / 'last-messages' / (job['id'] + '.txt')) in command:
+            return False, 'Original worker is still live; reconcile its actual exit before takeover'
     return True, 'Original supervisor observed every child exit and is no longer live'
 
 
@@ -85,8 +96,13 @@ def progress(locale):
             if any(word in path.name.lower() for word in ['manifest', 'checkpoint', 'status', 'resume-point']):
                 continue
             evidence[str(path.relative_to(folder))] = sha(path.read_bytes())
+    decisions = {}
+    for name in ['special-scene-decisions.json', 'special-scene-supplement-001.json']:
+        path = folder / name
+        if path.exists():
+            decisions[name] = sha(path.read_bytes())
     return {'authoredPairs': len(targets), 'authoredContentSha256': sha(json.dumps(normalized, ensure_ascii=False, sort_keys=True).encode()),
-            'reportedSemanticReadUnits': reviewed, 'storedEvidence': evidence,
+            'reportedSemanticReadUnits': reviewed, 'storedEvidence': evidence, 'specialSceneEvidence': decisions,
             'boundary': 'Scheduling evidence only; counts and file hashes do not establish semantic reads or acceptance'}
 
 
@@ -99,7 +115,10 @@ def author_complete(locale):
         return False
     for key in ['semanticEvidence', 'diffPacket', 'changedIds', 'closureIds', 'generatedManifest']:
         name = result.get(key)
-        if not isinstance(name, str) or not (ROOT / name).exists():
+        if not isinstance(name, str):
+            return False
+        candidates = [(ROOT / name).resolve(), (folder / name).resolve()]
+        if not any(path.exists() and (path == folder.resolve() or folder.resolve() in path.parents) for path in candidates):
             return False
     return True
 
@@ -157,10 +176,14 @@ def main():
     run = args.run.resolve()
     manifest = read_json(run / 'manifest.json')
     original = ROOT / manifest['originalRun']
-    ready, reason = original_ready(original)
+    authorization = manifest.get('ownerAuthorizedResume') is True
+    if authorization:
+        assert manifest.get('ownerInstruction'), 'Missing exact resume authority'
+    ready, reason = original_ready(original, authorization)
     if args.probe:
         print(json.dumps({'ready': ready, 'reason': reason, 'boundary': 'Read-only prerequisite probe; no jobs launched'}))
         return
+    require_localization_model(manifest.get('model'), manifest.get('reasoningEffort'))
     state_path = run / 'state.json'
     assert not state_path.exists(), 'Existing continuation run must be reconciled; do not duplicate'
     config = read_json(ROOT / 'localization/multilingual.json')
@@ -175,7 +198,7 @@ def main():
     save(state_path, state)
     while not ready:
         time.sleep(20)
-        ready, reason = original_ready(original)
+        ready, reason = original_ready(original, authorization)
         if reason != state['waitReason']:
             state['waitReason'] = reason
             save(state_path, state)
@@ -183,7 +206,9 @@ def main():
     original_state = read_json(original / 'state.json')
     state['state'] = 'running'
     pending, live = [], {}
-    for locale in config['locales']:
+    order = manifest.get('localeOrder', list(config['locales']))
+    assert len(order) == len(set(order)) and set(order) == set(config['locales']), 'Queue order must cover the canonical locale set exactly'
+    for locale in order:
         previous = [j for j in original_state['jobs'] if j['locale'] == locale]
         if any(j['role'] == 'review' and j['state'] == 'finished' for j in previous):
             continue
@@ -214,10 +239,10 @@ def main():
                 job['state'] = 'review-finished-integration-pending'
             elif code == 0 and job['role'] in {'author', 'repair'} and author_complete(job['locale']):
                 job['state'] = 'author-finished'
-                pending.append((job['locale'], 'review'))
+                pending.insert(0, (job['locale'], 'review'))
             elif code == 0 and after != job['beforeProgress']:
                 if job['role'] == 'review' and result.get('status') == 'corrections-required':
-                    pending.append((job['locale'], 'repair'))
+                    pending.insert(0, (job['locale'], 'repair'))
                 else:
                     pending.append((job['locale'], job['role']))
                 job['state'] = 'partial-progress-saved'
@@ -227,6 +252,7 @@ def main():
             del live[identity]
             save(state_path, state)
         while pending and len(live) < 6:
+            require_localization_model(manifest.get('model'), manifest.get('reasoningEffort'))
             pins_check(manifest, config)
             locale, role = pending.pop(0)
             assert not any(item[2]['locale'] == locale for item in live.values())
@@ -234,6 +260,9 @@ def main():
             identity = f'{role}-{locale}-{attempts[locale]:03d}'
             prompt_path = run / 'prompts' / (identity + '.txt')
             prompt_path.write_text(brief(locale, role, attempts[locale]))
+            if manifest.get('resumeBrief'):
+                with prompt_path.open('a') as stream:
+                    stream.write('\n' + (ROOT / manifest['resumeBrief']).read_text())
             before = progress(locale)
             job = {'id': identity, 'locale': locale, 'role': role, 'beforeProgress': before,
                    'state': 'launching', 'startedAt': now(), 'promptSha256': sha(prompt_path.read_bytes())}

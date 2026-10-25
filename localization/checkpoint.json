@@ -603,16 +603,27 @@
     "feasibilityMatrix": "localization/feasibility-multilingual.json",
     "commitCoordinator": "Parent coordinator only; workers never mutate Git",
     "scope": "All remaining 21 approved glossary locales; text only; no runtime, textures, video, installation, publication or deployment.",
-    "run": "localization/cli-runs/20261025T114347Z-six-workers",
-    "state": "stopped-by-owner",
+    "run": "localization/cli-runs/20261025T153601Z-sol-six-resume",
+    "state": "resuming-on-sol",
     "launchReceipt": "localization/cli-runs/20261025T114347Z-six-workers/launch-receipt.json",
     "liveState": "localization/cli-runs/20261025T114347Z-six-workers/state.json",
     "observedLiveWorkers": 0,
     "observedAt": "2026-10-25T11:46:23.517689+00:00",
-    "continuationRun": "localization/cli-runs/20261025T150735Z-checkpoint-continuations",
-    "continuationPolicy": "Cancelled by explicit owner stop; no resumption without a new owner instruction.",
+    "continuationRun": "localization/cli-runs/20261025T153601Z-sol-six-resume",
+    "continuationPolicy": "Fresh Sol-only CLI jobs; six slots; verified checkpoints retained; repeated attempts require material saved progress.",
     "stoppedAt": "2026-10-25T15:12:47.817464+00:00",
     "stopReceipt": "localization/cli-runs/stop-request-20261025.json",
-    "stoppedWorkerUsage": "localization/cli-runs/stopped-worker-usage-20261025.json"
+    "stoppedWorkerUsage": "localization/cli-runs/stopped-worker-usage-20261025.json",
+    "previousStoppedRuns": [
+      "localization/cli-runs/20261025T114347Z-six-workers",
+      "localization/cli-runs/20261025T150735Z-checkpoint-continuations"
+    ],
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "high",
+    "ownerResumeInstruction": "2026-10-25: continue localizations in six streams; the global NEVER-Astra prohibition remains binding.",
+    "sourceSceneSupplement": {
+      "path": "localization-assets/special-scenes-supplement-001.json",
+      "sha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b"
+    }
   }
 }

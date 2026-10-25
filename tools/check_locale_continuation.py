@@ -29,6 +29,11 @@ def main():
         with patch.object(queue.subprocess, 'run', return_value=SimpleNamespace(stdout='')):
             ready, reason = queue.original_ready(original)
             assert ready and 'every child exit' in reason
+        state['state'] = 'stopped-by-owner'
+        (original / 'state.json').write_text(json.dumps(state))
+        with patch.object(queue.subprocess, 'run', return_value=SimpleNamespace(stdout='')):
+            assert not queue.original_ready(original)[0], 'Old stop is not automatic resume authority'
+            assert queue.original_ready(original, allow_owner_stopped=True)[0], 'Explicit new owner resume must permit a quiescent stopped run'
         with patch.object(queue, 'ROOT', root):
             folder = root / 'localization/test'
             (folder / 'batches').mkdir(parents=True)
@@ -41,6 +46,9 @@ def main():
             assert queue.progress('test') == before, 'Status-only writes must not justify retry'
             pairs.write_text(json.dumps([['test-alias', 'Changed target fixture']]))
             assert queue.progress('test') != before
+            before_supplement = queue.progress('test')
+            (folder / 'special-scene-supplement-001.json').write_text(json.dumps({'cases':[{'id':'test-case','reviewed':True,'targetRows':[{'id':'test-id','target':'Target fixture'}]}]}))
+            assert queue.progress('test') != before_supplement, 'Actual supplemental decision evidence must survive continuation scheduling'
             assert not queue.author_complete('test'), 'Missing author result must not pass'
             (folder / 'author-result.json').write_text(json.dumps({'status': 'author-complete', 'authoredUnits': 5496, 'fullSemanticReviewedUnits': 5496}))
             assert not queue.author_complete('test'), 'Counters without required artifacts must not pass'

@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Prepare explicit, no-history author/reviewer briefs for the owner-approved CLI run."""
 import datetime
+import argparse
 import hashlib
 import json
 from pathlib import Path
 import shutil
+from localization_model_policy import require_localization_model
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -27,8 +29,10 @@ Use English for operational documentation, findings and final reports. Translati
 content uses the exact target language/region. Write every phrase directly yourself
 from English; scripts may extract, align, serialize and validate, never invent wording.
 No translation APIs, external model services, bulk substitution or copying another
-locale. The assigned model and reasoning are pinned by the launcher to the existing
-owner CLI configuration: gpt-6-astra, high.
+locale. The assigned model and reasoning are explicitly pinned in the current run
+manifest and launch arguments. The resumed assignment uses gpt-6.1-sol, high.
+NEVER use Astra for any localization task, including coordinator/reviewer work,
+fallbacks, retries or probes. Historical Astra manifests are not launch authority.
 
 Before work read applicable instructions and skill:
 - /Users/antonkrutov/.codex/instructions/sitefor-mods.md (in full)
@@ -211,6 +215,11 @@ resume point. Do not delegate or mutate Git/shared files. The parent owns integr
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--model', required=True)
+    parser.add_argument('--reasoning', required=True)
+    args = parser.parse_args()
+    require_localization_model(args.model, args.reasoning)
     config = json.loads((ROOT / 'localization/multilingual.json').read_bytes())
     stamp = datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ')
     run = ROOT / 'localization/cli-runs' / (stamp + '-six-workers')
@@ -220,10 +229,10 @@ def main():
         for role, body in [('author', AUTHOR), ('review', REVIEW)]:
             (run / 'prompts' / (role + '-' + locale + '.txt')).write_text((COMMON + body).format(locale=locale))
     pins = {name: hashlib.sha256((ROOT / name).read_bytes()).hexdigest() for name in [
-        'tools/run_locale_queue.py', 'tools/prepare_locale_run.py', 'localization/multilingual.json']}
+        'tools/run_locale_queue.py', 'tools/prepare_locale_run.py', 'tools/localization_model_policy.py', 'localization/multilingual.json']}
     pins.update({str(path.relative_to(ROOT)): hashlib.sha256(path.read_bytes()).hexdigest() for path in (run / 'prompts').glob('*.txt')})
     manifest = {'schemaVersion':1, 'createdAt':stamp, 'parallelLimit':6, 'locales':list(config['locales']),
-                'model':'gpt-6-astra', 'reasoningEffort':'high', 'modelSelection':'Pinned existing owner CLI configuration, not a historical run override',
+                'model':args.model, 'reasoningEffort':args.reasoning, 'modelSelection':'Explicit verified owner-approved non-Astra selection; no inherited defaults',
                 'codexExecutable':shutil.which('codex'), 'sessionPolicy':'Fresh exec from explicit stdin prompt; no resume, fork, inherited history, worktree or nested delegation',
                 'pins':pins, 'gitCoordinator':'Parent only; supervisor and workers never mutate Git',
                 'launch':'python3 tools/run_locale_queue.py ' + str(run.relative_to(ROOT)),
