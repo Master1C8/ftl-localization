@@ -602,6 +602,12 @@
     "configuration": "localization/multilingual.json",
     "feasibilityMatrix": "localization/feasibility-multilingual.json",
     "commitCoordinator": "Parent coordinator only; workers never mutate Git",
-    "scope": "All remaining 21 approved glossary locales; text only; no runtime, textures, video, installation, publication or deployment."
+    "scope": "All remaining 21 approved glossary locales; text only; no runtime, textures, video, installation, publication or deployment.",
+    "run": "localization/cli-runs/20261025T114347Z-six-workers",
+    "state": "running",
+    "launchReceipt": "localization/cli-runs/20261025T114347Z-six-workers/launch-receipt.json",
+    "liveState": "localization/cli-runs/20261025T114347Z-six-workers/state.json",
+    "observedLiveWorkers": 6,
+    "observedAt": "2026-10-25T11:46:23.517689+00:00"
   }
 }

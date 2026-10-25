@@ -1,0 +1,67 @@
+{
+  "observedAt": "2026-10-25T11:46:23.517689+00:00",
+  "supervisorPid": 90123,
+  "verifiedLiveWorkers": 6,
+  "queuedAuthorLocales": 15,
+  "model": "gpt-6-astra",
+  "reasoningEffort": "high",
+  "workers": [
+    {
+      "job": "author-es-419-001",
+      "locale": "es-419",
+      "pid": 90127,
+      "sessionId": "01a172e0-c332-7d13-b2e4-d52e00fa7562",
+      "observedCommandEvents": 26,
+      "state": "running",
+      "startedAt": "2026-10-25T11:44:54.516770+00:00"
+    },
+    {
+      "job": "author-ko-001",
+      "locale": "ko",
+      "pid": 90128,
+      "sessionId": "01a172e0-c329-7340-9739-01c651cf1f62",
+      "observedCommandEvents": 18,
+      "state": "running",
+      "startedAt": "2026-10-25T11:44:54.591235+00:00"
+    },
+    {
+      "job": "author-tr-001",
+      "locale": "tr",
+      "pid": 90129,
+      "sessionId": "01a172e0-c328-7162-b213-80cb05ef83de",
+      "observedCommandEvents": 26,
+      "state": "running",
+      "startedAt": "2026-10-25T11:44:54.667752+00:00"
+    },
+    {
+      "job": "author-zh-TW-001",
+      "locale": "zh-TW",
+      "pid": 90130,
+      "sessionId": "01a172e0-c332-7142-973e-b05c081fd9d8",
+      "observedCommandEvents": 26,
+      "state": "running",
+      "startedAt": "2026-10-25T11:44:54.743813+00:00"
+    },
+    {
+      "job": "author-th-001",
+      "locale": "th",
+      "pid": 90131,
+      "sessionId": "01a172e0-c331-7820-8c81-b3e19f68d212",
+      "observedCommandEvents": 22,
+      "state": "running",
+      "startedAt": "2026-10-25T11:44:54.819305+00:00"
+    },
+    {
+      "job": "author-vi-001",
+      "locale": "vi",
+      "pid": 90133,
+      "sessionId": "01a172e0-c39e-7a23-bc3b-85915851ee7e",
+      "observedCommandEvents": 22,
+      "state": "running",
+      "startedAt": "2026-10-25T11:44:54.911314+00:00"
+    }
+  ],
+  "boundary": "Actual fresh CLI sessions with completed/started tool commands, not mere queued receipts. Text translation, editorial acceptance and final integration are still in progress.",
+  "measuredWorkerTokenUsage": "Pending completed-turn telemetry; unavailable active usage is unknown, not zero.",
+  "coordinatorUsage": "Unknown isolated orchestration usage; implementation and preparation are mixed. Reporting tail/platform overhead unmeasured."
+}
