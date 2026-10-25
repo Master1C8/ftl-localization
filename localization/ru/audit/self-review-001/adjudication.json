@@ -1,0 +1,9 @@
+[
+  {
+    "alias": "ACH_UNITED_FEDERATION_desc",
+    "decision": "reject",
+    "reason": "The proposed removal of the alien qualifier relies on an unverified native achievement counting rule. The English itself says six unique aliens; the current wording preserves that category and quantity. Static achievement XML contains no counting predicate. Neither a roster that includes Humans nor a possible ambiguity establishes an objective translation defect. Retain the source-faithful existing wording; do not silently substitute an assumed mechanic.",
+    "nativeCountingPredicate": "Not established; no runtime claim made",
+    "translationChanged": false
+  }
+]

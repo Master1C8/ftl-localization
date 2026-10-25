@@ -7,8 +7,11 @@ the general glossary remains unchanged.
 
 Coverage: 5,496 of 5,496 source units. The author completed the full semantic read,
 adjudicated the complete findings and applied 318 confirmed corrections. The exact
-dependency packet is ready for independent review; that acceptance criterion remains
-pending. Runtime/rendering remains unverified under the owner's text-only decision.
+dependency packet contains 4,648 units, all reread by the same author at the owner's
+request. This second pass found no new confirmed defects. One interpretation proposal
+was rejected as unsupported by the available source evidence. Independent review was
+not performed: the owner chose self-review instead. Runtime/rendering remains
+unverified under the owner's text-only decision.
 
 Archive contents:
 
@@ -19,6 +22,7 @@ Archive contents:
 - `resources/manifest.json`: exact resource input/output hashes and static scope.
 - `glossary/`: pinned approved source/target snapshots and compact reference.
 - `review/`: immutable dependency packet, author coverage/decisions and review brief.
+- `review/self-review-001/`: 70 read receipts, the adjudication and final self-review result.
 - `PACKAGE-MANIFEST.json`: every other archive member's SHA-256 and byte size.
 
 These are text-stage integration inputs. Native locale selection and game consumption
@@ -36,3 +40,8 @@ Resource snapshot:
 
 Canonical project: `/Users/antonkrutov/Desktop/FTL`, branch `main`.
 No site/mod publication or production deployment is part of this delivery.
+
+Current archive: `dist/ftl-1.6.13-ru-text-self-reviewed-001.zip`.
+Reproduce it with `python3 tools/package_ru_text.py --self-review` after
+`python3 tools/self_review_ru.py finish` and `python3 tools/localize_text.py verify-export`.
+The previous `ftl-1.6.13-ru-text-review.zip` is preserved as a historical handoff.

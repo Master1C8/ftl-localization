@@ -1,0 +1,10 @@
+{
+  "ownerInstruction": "Owner replied: perform the review yourself.",
+  "reviewer": "Same primary translation author; not independent",
+  "scope": "All 4648 IDs of the prepared correction closure plus its mandatory regression catalog and actual context.",
+  "reviewRowsSha256": "c13d3f2b7bf805e788ca4d922b8ae38091796dfb842259fc76f6ed86a04bc8e7",
+  "packetManifestSha256": "ac612b4c7ea26880e828dd3c04e9c974af1b42ccf888925b6f2feae4acd111b4",
+  "independentReview": "Not performed; owner requested self-review instead. Do not ask again or relabel this review.",
+  "runtime": "Not run under existing text-only decision",
+  "usage": "Per-phase request telemetry unavailable; do not estimate from text."
+}

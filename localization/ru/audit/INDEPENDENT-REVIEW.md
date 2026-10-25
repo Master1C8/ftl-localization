@@ -11,9 +11,12 @@ baseline. One accepted proposal received a recorded context delta after explicit
 Human boarder bindings were inspected. No glossary, source, extraction, reinsertion
 or native runtime binding was changed.
 
-The independent review criterion is pending. No independent reviewer has been
-authorized or assigned. An author reread, static validator and generated coverage
-list are not independent review.
+The independent review criterion remains unfulfilled. The owner replied to the
+agent-review proposal: perform the review yourself. The same author then reread all
+4,648 closure units; 70 receipts and one rejected interpretation proposal are in
+`self-review-001/`. There are no new confirmed corrections. This is author review,
+not independent review. Do not request the same authorization again or dispatch an
+agent. The following assignment is retained for a separately requested future review.
 
 ## Assignment after explicit authorization
 

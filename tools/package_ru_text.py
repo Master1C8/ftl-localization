@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Package the verified text-only review handoff reproducibly, without installation."""
+import argparse
 import json
 import os
 from pathlib import Path
@@ -13,6 +14,11 @@ ROOT = text.ROOT
 OUT = ROOT / 'dist/ftl-1.6.13-ru-text-review.zip'
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--self-review', action='store_true',
+                        help='Create the versioned owner-requested self-review handoff; preserve the previous ZIP')
+    args = parser.parse_args()
+    output = ROOT / 'dist/ftl-1.6.13-ru-text-self-reviewed-001.zip' if args.self_review else OUT
     rows, aliases, translations, batches = text.load()
     text.verify_scene_bindings(translations)
     binding = text.export_binding(rows, translations, batches)
@@ -43,6 +49,17 @@ def main():
         members['review/correction-001/' + name] = (ROOT / 'localization/ru/audit/correction-001' / name).read_bytes()
     members['review/source-findings.json'] = (ROOT / 'localization/source-findings.json').read_bytes()
     members['review/special-scene-decisions.json'] = (text.OUT / 'special-scene-decisions.json').read_bytes()
+    if args.self_review:
+        run = text.OUT / 'audit/self-review-001'
+        result = json.loads((run / 'result.json').read_text())
+        assert result['reviewedUnits'] == result['closureUnits'] == 4648
+        assert result['acceptedCorrections'] == 0 and result['resourceSnapshot'] == export['snapshot']
+        assert result['toolSha256'] == context.sha((ROOT / 'tools/self_review_ru.py').read_bytes())
+        for name, digest in result['evidence'].items():
+            assert context.sha((ROOT / name).read_bytes()) == digest
+        for path in sorted(run.rglob('*')):
+            if path.is_file():
+                members['review/self-review-001/' + str(path.relative_to(run))] = path.read_bytes()
     for name, pin in audit['components'].items():
         assert context.sha(members['review/diff-001/' + name]) == pin['sha256']
     manifest = {'schemaVersion': 1, 'game': 'FTL 1.6.13 / Steam 4710954', 'locale': 'ru',
@@ -54,9 +71,12 @@ def main():
                 'members': {name: {'sha256': context.sha(data), 'bytes': len(data)}
                             for name, data in sorted(members.items())},
                 'selfHashRule': 'Every member except PACKAGE-MANIFEST.json is hashed here; the whole ZIP is hashed externally.'}
+    if args.self_review:
+        manifest['editorial'] = 'Full 5496-unit author audit and 318 corrections; owner-requested 4648-unit author reread clean. Independent review not performed.'
+        manifest['selfReviewResultSha256'] = context.sha((run / 'result.json').read_bytes())
     members['PACKAGE-MANIFEST.json'] = context.encode(manifest)
-    OUT.parent.mkdir(exist_ok=True)
-    descriptor, temporary = tempfile.mkstemp(prefix='.ru-text-package-', suffix='.zip', dir=OUT.parent)
+    output.parent.mkdir(exist_ok=True)
+    descriptor, temporary = tempfile.mkstemp(prefix='.ru-text-package-', suffix='.zip', dir=output.parent)
     os.close(descriptor)
     temporary = Path(temporary)
     try:
@@ -75,16 +95,16 @@ def main():
             actual = list(map(json.loads, archive.read('resources/corpus.jsonl').decode().splitlines()))
             assert [(r['id'], r['translation']) for r in actual] == [(r['id'], translations[r['id']]) for r in rows]
         digest = context.sha(temporary.read_bytes())
-        if OUT.exists():
-            assert context.sha(OUT.read_bytes()) == digest, 'Existing delivery differs; preserve it and reconcile'
+        if output.exists():
+            assert context.sha(output.read_bytes()) == digest, 'Existing delivery differs; preserve it and reconcile'
         else:
-            os.replace(temporary, OUT)
-        receipt = {'path': str(OUT.relative_to(ROOT)), 'sha256': digest, 'bytes': OUT.stat().st_size,
+            os.replace(temporary, output)
+        receipt = {'path': str(output.relative_to(ROOT)), 'sha256': digest, 'bytes': output.stat().st_size,
                    'members': len(members), 'units': len(rows), 'resourceSnapshot': export['snapshot'],
                    'packageManifestSha256': context.sha(members['PACKAGE-MANIFEST.json']),
                    'checks': 'Every ZIP member read back, CRC checked, complete canonical corpus compared; deterministic timestamps/order/modes',
                    'editorial': manifest['editorial'], 'runtime': manifest['runtime']}
-        path = text.OUT / 'package.json'
+        path = text.OUT / ('package-self-review-001.json' if args.self_review else 'package.json')
         content = context.encode(receipt)
         if path.exists():
             assert path.read_bytes() == content, 'Existing package receipt differs'

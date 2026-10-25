@@ -329,9 +329,9 @@
     "builderSha256": "4f87828626fc3021a785d2c83d8c6a4676e618726707a6a46718e6b49ba3c600",
     "extractorSha256": "5bff63f19a4090c188c478d10153c62988a7a5e42151aef03d6265fec613f2e8"
   },
-  "inputBindingStatus": "Pinned corrected review inputs; independent editorial acceptance pending.",
-  "fullSemanticAudit": "Author-complete: all 5496 units read; 318 adjudicated corrections applied and rebound; independent diff review pending.",
-  "independentDiffAudit": "pending: no independent reviewer authorized or assigned",
+  "inputBindingStatus": "Unchanged corrected inputs; owner-requested author closure review complete.",
+  "fullSemanticAudit": "Author-complete: all 5496 units read and 318 corrections applied; all 4648 dependency-closure units reread on unchanged inputs, no new confirmed defects.",
+  "independentDiffAudit": "not-performed: owner requested author self-review instead; independent criterion remains unfulfilled",
   "readReceipts": {
     "localization/ru/audit/semantic-001/reads/00000-00094.json": "692f94a94b200473d0ef925244c59f1ef7535ddebe358e095e6f989ff8895c57",
     "localization/ru/audit/semantic-001/reads/00094-00200.json": "19579b926c93b8af3d7496974db81407864212f687e7f8705441b47531c6e3d3",
@@ -410,7 +410,7 @@
   "coverage": 5496,
   "proposedFindings": 342,
   "runtime": "not-run: owner accepted text-only scope",
-  "nextAction": "Obtain explicit authorization for independent review of the prepared diff-001 packet, or hand it to an independent human reviewer. Text-only ZIP and static checks are ready; do not launch the game or publish.",
+  "nextAction": "Requested author review and versioned text handoff complete. No further action without a new owner request; no independent review, game launch, installation or publication performed.",
   "supplementaryFindings": {
     "localization/ru/audit/semantic-001/supplementary-findings/02814-station-faction.json": "99a774f41837b612edc8ad13d9c96b55c24879cea85158cdb02ac6b495b2efb1",
     "localization/ru/audit/semantic-001/supplementary-findings/variable-crew-and-moon-context.json": "3a680faa218401d00a5faa7b1fe76f485c059d33765f781918d9a3f45dd75de7"
@@ -453,9 +453,37 @@
       "mandatory-regressions": 2892,
       "closure": 4648
     },
-    "status": "Ready for first independent review of complete closure; no prior independent acceptance."
+    "status": "Complete owner-requested author reread of all 4648 units; no independent acceptance claimed."
   },
   "package": {
+    "path": "dist/ftl-1.6.13-ru-text-self-reviewed-001.zip",
+    "sha256": "ba5aa7f5930f62e0e8b0c0613159348453e81e7a1ec4391c52eab9a61155fadc",
+    "bytes": 2671798,
+    "members": 210,
+    "units": 5496,
+    "resourceSnapshot": "e99db922249219b8d83d40de9ace8ff65c276773c8baf042cfdb24e29190f960",
+    "packageManifestSha256": "219cb272ca6dc2612a14aa56fa530168a0a93f4d339c50bfe517f7ebeb695325",
+    "checks": "Every ZIP member read back, CRC checked, complete canonical corpus compared; deterministic timestamps/order/modes",
+    "editorial": "Full 5496-unit author audit and 318 corrections; owner-requested 4648-unit author reread clean. Independent review not performed.",
+    "runtime": "Unverified under owner text-only decision; no game launch or installation"
+  },
+  "finalStaticEvidence": {
+    "path": "localization/ru/audit/final-static-001.json",
+    "sha256": "2a8618cdf1529aab3e78d0226b2c3e527a442baed0fae272fda0b822a8b621b0"
+  },
+  "selectorBoundsEvidence": {
+    "path": "localization/ru/audit/context-bound-check-001.json",
+    "sha256": "1f9492266edda05a72a91edda0cb29d7d49b5b1808b978fb4c790821088600c7"
+  },
+  "selfReview": {
+    "path": "localization/ru/audit/self-review-001/result.json",
+    "sha256": "766a8abb09848262ad8aa1e9dac71b6d756197150b50b82b7155909ba8a5784d",
+    "reviewed": 4648,
+    "proposals": 1,
+    "rejected": 1,
+    "applied": 0
+  },
+  "previousPackage": {
     "path": "dist/ftl-1.6.13-ru-text-review.zip",
     "sha256": "791a5a36fbecf166a09e05bccad9729ea41e6afde18ee1404bfed191373fa86f",
     "bytes": 2610179,
@@ -467,12 +495,8 @@
     "editorial": "Full author read and corrections complete; independent review pending",
     "runtime": "Unverified under owner text-only decision; no game launch or installation"
   },
-  "finalStaticEvidence": {
-    "path": "localization/ru/audit/final-static-001.json",
-    "sha256": "2a8618cdf1529aab3e78d0226b2c3e527a442baed0fae272fda0b822a8b621b0"
-  },
-  "selectorBoundsEvidence": {
-    "path": "localization/ru/audit/context-bound-check-001.json",
-    "sha256": "1f9492266edda05a72a91edda0cb29d7d49b5b1808b978fb4c790821088600c7"
+  "selfReviewStaticEvidence": {
+    "path": "localization/ru/audit/self-review-static-001.json",
+    "sha256": "89d047434dc831632d83fc67f81687e265eea8cd36614016dbf7d72028c25da3"
   }
 }

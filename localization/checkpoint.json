@@ -58,7 +58,7 @@
         "runtime": "not-run",
         "screenshot-upload": "not-run",
         "screenshot-review": "not-run",
-        "delivery": "needs-review"
+        "delivery": "passed-text-only"
       },
       "feasibility": {
         "status": "unverified-owner-risk-accepted",
@@ -74,7 +74,7 @@
         "sha256": "1fa21e087fc169d45c312e6015701eab726fe00b321afc7733ef268c71b4a7f1",
         "cases": 13
       },
-      "independentDiffAudit": "pending: no independent reviewer authorized or assigned",
+      "independentDiffAudit": "not-performed: owner requested author self-review instead; independent criterion remains unfulfilled",
       "fonts": "native Cyrillic font path is a clue, not runtime proof",
       "textures": "not-applicable: excluded by owner",
       "build": "passed: reproducible static text exports; native integration unverified",
@@ -84,17 +84,33 @@
       "screenshotReview": "not-run: no upload requested",
       "release": "not-run: publication not requested",
       "blocker": null,
-      "nextAction": "Obtain explicit authorization for independent review of the prepared diff-001 packet, or hand it to an independent human reviewer. Text-only ZIP and static checks are ready; do not launch the game or publish.",
+      "nextAction": "Requested author review and versioned text handoff complete. No further action without a new owner request; no independent review, game launch, installation or publication performed.",
       "editorial": {
         "audit": "localization/ru/audit/current.json",
         "read": 5496,
         "total": 5496,
         "proposals": 342,
-        "status": "Author full read and 318 confirmed corrections complete; independent diff audit pending.",
+        "status": "Author-complete: all 5496 units read and 318 corrections applied; all 4648 dependency-closure units reread on unchanged inputs, no new confirmed defects.",
         "appliedCorrections": 318,
-        "closure": 4648
+        "closure": 4648,
+        "selfReview": 4648,
+        "selfReviewResult": "No new confirmed defects; author only"
       },
       "package": {
+        "path": "dist/ftl-1.6.13-ru-text-self-reviewed-001.zip",
+        "sha256": "ba5aa7f5930f62e0e8b0c0613159348453e81e7a1ec4391c52eab9a61155fadc",
+        "bytes": 2671798,
+        "members": 210,
+        "units": 5496,
+        "resourceSnapshot": "e99db922249219b8d83d40de9ace8ff65c276773c8baf042cfdb24e29190f960",
+        "packageManifestSha256": "219cb272ca6dc2612a14aa56fa530168a0a93f4d339c50bfe517f7ebeb695325",
+        "checks": "Every ZIP member read back, CRC checked, complete canonical corpus compared; deterministic timestamps/order/modes",
+        "editorial": "Full 5496-unit author audit and 318 corrections; owner-requested 4648-unit author reread clean. Independent review not performed.",
+        "runtime": "Unverified under owner text-only decision; no game launch or installation"
+      },
+      "fullSemanticAudit": "Author-complete: all 5496 units read and 318 corrections applied; all 4648 dependency-closure units reread on unchanged inputs, no new confirmed defects.",
+      "deliveryAcceptance": "Requested author review complete; independent editorial criterion and runtime remain unverified. Text-stage delivery only.",
+      "previousPackage": {
         "path": "dist/ftl-1.6.13-ru-text-review.zip",
         "sha256": "791a5a36fbecf166a09e05bccad9729ea41e6afde18ee1404bfed191373fa86f",
         "bytes": 2610179,
@@ -105,6 +121,10 @@
         "checks": "Every ZIP member read back, CRC checked, complete canonical corpus compared; deterministic timestamps/order/modes",
         "editorial": "Full author read and corrections complete; independent review pending",
         "runtime": "Unverified under owner text-only decision; no game launch or installation"
+      },
+      "selfReviewStaticEvidence": {
+        "path": "localization/ru/audit/self-review-static-001.json",
+        "sha256": "89d047434dc831632d83fc67f81687e265eea8cd36614016dbf7d72028c25da3"
       }
     }
   },

@@ -321,8 +321,8 @@
       "entries": 49
     }
   ],
-  "fullSemanticAudit": "Author-complete: all 5496 units read; 318 adjudicated corrections applied and rebound; independent diff review pending.",
-  "independentDiffAudit": "pending: no independent reviewer authorized or assigned",
+  "fullSemanticAudit": "Author-complete: all 5496 units read and 318 corrections applied; all 4648 dependency-closure units reread on unchanged inputs, no new confirmed defects.",
+  "independentDiffAudit": "not-performed: owner requested author self-review instead; independent criterion remains unfulfilled",
   "runtime": "not-run: owner accepted text-only scope",
   "exportInputFingerprint": "e99db922249219b8d83d40de9ace8ff65c276773c8baf042cfdb24e29190f960"
 }

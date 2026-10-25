@@ -1,0 +1,32 @@
+{
+  "resourceSnapshot": "e99db922249219b8d83d40de9ace8ff65c276773c8baf042cfdb24e29190f960",
+  "selfReviewResultSha256": "766a8abb09848262ad8aa1e9dac71b6d756197150b50b82b7155909ba8a5784d",
+  "checks": {
+    "sourceVerification": "207 files; 131593 preserve-exactly fields; 0 unresolved display references; positive and negative controls passed",
+    "resourceBuild": "Fresh 19-output build identical to pinned existing snapshot",
+    "actualXmlTargetReadback": {
+      "files": 16,
+      "units": 5493
+    },
+    "namedOverlayReadback": 5176,
+    "platformReadback": 3,
+    "archiveResourceMembersIdenticalToPrevious": 20,
+    "newArchiveCrcAndEveryMemberReadback": "passed in package helper",
+    "newArchiveReproducibility": "Two independent archive constructions byte-identical"
+  },
+  "package": {
+    "path": "dist/ftl-1.6.13-ru-text-self-reviewed-001.zip",
+    "sha256": "ba5aa7f5930f62e0e8b0c0613159348453e81e7a1ec4391c52eab9a61155fadc",
+    "bytes": 2671798,
+    "members": 210,
+    "units": 5496,
+    "resourceSnapshot": "e99db922249219b8d83d40de9ace8ff65c276773c8baf042cfdb24e29190f960",
+    "packageManifestSha256": "219cb272ca6dc2612a14aa56fa530168a0a93f4d339c50bfe517f7ebeb695325",
+    "checks": "Every ZIP member read back, CRC checked, complete canonical corpus compared; deterministic timestamps/order/modes",
+    "editorial": "Full 5496-unit author audit and 318 corrections; owner-requested 4648-unit author reread clean. Independent review not performed.",
+    "runtime": "Unverified under owner text-only decision; no game launch or installation"
+  },
+  "independentReview": "Not performed; owner requested self-review",
+  "runtime": "Not run; owner text-only scope",
+  "usage": "Exact phase telemetry unavailable"
+}
