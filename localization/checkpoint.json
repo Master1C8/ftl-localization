@@ -626,17 +626,18 @@
       "sha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b"
     },
     "deferredCapacityRecovery": {
-      "run": "localization/cli-runs/20261025T201150Z-sol-hu-recovery",
+      "run": "localization/cli-runs/20261025T231941Z-sol-deferred-recovery",
       "locales": [
-        "hu"
+        "hu",
+        "id"
       ],
       "model": "gpt-6.1-sol",
       "reasoning": "high",
-      "state": "waiting-original-queue",
+      "state": "prepared-waiting-parent",
+      "previousRun": "localization/cli-runs/20261025T201150Z-sol-hu-recovery",
+      "sourceAdjudication": "localization/source-findings-mine-wire-001.json",
       "preserveMainQueue": true,
-      "ownerStopCancels": true,
-      "observerPid": 16454,
-      "launchReceipt": "localization/cli-runs/20261025T201150Z-sol-hu-recovery/launch-receipt.json"
+      "ownerStopCancels": true
     }
   }
 }
