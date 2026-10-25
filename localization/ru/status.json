@@ -2,7 +2,7 @@
   "locale": "ru",
   "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
   "glossaryManifestSha256": "1fbca64966191ab29f8205f3bed99613cac973ee0beac8e7b8897fcfb768f859",
-  "translatedAndAuthorEdited": 3683,
+  "translatedAndAuthorEdited": 4568,
   "total": 5496,
   "batches": [
     {
@@ -194,6 +194,71 @@
       "path": "localization/ru/batches/038-events-engi-distress-and-technology.json",
       "sha256": "a588911db57741204bf8cc54b9969b9afd695270bf643dd4e009e36258958f75",
       "entries": 71
+    },
+    {
+      "path": "localization/ru/batches/039-events-engi-virus-and-stealth.json",
+      "sha256": "c50ec651ee2eb305be0f6962a59a028200114b2acbf5c3a65627898edd254c7e",
+      "entries": 74
+    },
+    {
+      "path": "localization/ru/batches/040-events-fuel-rescue-and-rocks.json",
+      "sha256": "29f4bf25cbc6dccd9dc71bbf585fbcd69f19cee9be77303996fb4f89bb74fecc",
+      "entries": 71
+    },
+    {
+      "path": "localization/ru/batches/041-events-fuel-trade-and-waiting.json",
+      "sha256": "b5e2771bfcb3dd4efb76a0982bb10bdcd9c90c54c84ea386bd29c7df872fc03b",
+      "entries": 78
+    },
+    {
+      "path": "localization/ru/batches/042-events-waiting-and-mantis.json",
+      "sha256": "1b656a8cddf4177e759c7928009d98e9b4d83f489629807a69b9b6f0b0b128d7",
+      "entries": 67
+    },
+    {
+      "path": "localization/ru/batches/043-events-mantis-gamble-and-thief.json",
+      "sha256": "2788f7bcf2f0c23e53b2e79a6adc45648f25d5dfbaf97c9e87498d7688ed9932",
+      "entries": 45
+    },
+    {
+      "path": "localization/ru/batches/044-events-mantis-encounters.json",
+      "sha256": "99e3cdf66ded5b4f1160b49bf0d2ce07731360f957653b0908da24fb90bfad05",
+      "entries": 49
+    },
+    {
+      "path": "localization/ru/batches/045-events-nebula-scouts.json",
+      "sha256": "4ea3c9ac1114f85d3a28002204fa28dd5b634317fc44786111e1aa260eb0f766",
+      "entries": 51
+    },
+    {
+      "path": "localization/ru/batches/046-events-nebula-and-storms.json",
+      "sha256": "2316ab7288f9ecd9fdadfc17714c5b827bfc59c90ba1ee32a420093b96308e1b",
+      "entries": 103
+    },
+    {
+      "path": "localization/ru/batches/047-events-pirates-and-slavers.json",
+      "sha256": "c40afc7e8222077a8dc35c29c93eb94da099f19fcdedf25ef5abe5052fb17625",
+      "entries": 47
+    },
+    {
+      "path": "localization/ru/batches/048-events-automated-ships-and-caches.json",
+      "sha256": "e15cb6c47ff8712289cf43b5706a5618ad475ee916c0b59a3a1bea4f81ee6ec6",
+      "entries": 74
+    },
+    {
+      "path": "localization/ru/batches/049-events-rebel-fleet-and-rocks.json",
+      "sha256": "4cf95c7108562de9ada107bcbfc7e0bf484d6ae3991fe9e313807d81d0cf4dda",
+      "entries": 76
+    },
+    {
+      "path": "localization/ru/batches/050-events-rock-religion-marriage-and-mine.json",
+      "sha256": "7248f66f8d79e8185e75decd29afed2d5fdf45632550c0480b981416e6dc41a5",
+      "entries": 98
+    },
+    {
+      "path": "localization/ru/batches/051-events-rock-encounters.json",
+      "sha256": "415f93f59258b5f5ccc464c116e12aad1a115fb83af31db7a46de3e41c4c4a20",
+      "entries": 52
     }
   ],
   "fullSemanticAudit": "not-run",

@@ -16,5 +16,22 @@
     "ordinaryTranslation": "not-started; 61 authored units belong to bounded special-scene preparation",
     "owningContract": "/Users/antonkrutov/.codex/skills/vn-game-localize/references/CHARACTERS.md",
     "ownerDecision": "Owner explicitly approved the local Tuco rule for this Russian text-only assignment, without changing the canonical glossary, on 2026-10-25."
+  },
+  {
+    "id": "ftl-speaking-mantis-kaaazthwak",
+    "status": "resolved-owner-local-rule",
+    "sourceKey": "text_MANTIS_FIGHT_20",
+    "sourceFile": "data/text_events.xml",
+    "sourceText": "A youthful-looking Mantis captain hails. \"You, prey, must know. Your death, Kaaazthwak's final kill before maturity. Kaaazthwak pay respects.\" Seems respects in Mantis culture are paid with lasers.",
+    "finding": "Named one-scene speaking captain Kaaazthwak is absent from the accepted glossary. Source uses third-person self-reference and gives no gender.",
+    "proposedLocalCharacterRule": {
+      "term": "Kaaazthwak",
+      "ruTerm": "Кааазтвак",
+      "meaning": "Youthful Mantis captain seeking a final kill before maturity. Preserve third-person self-reference; gender unestablished; neutral agreement.",
+      "scope": "Owner-approved local supplement for this Russian text-only assignment. No canonical glossary mutation or publication."
+    },
+    "canonicalFilesModified": false,
+    "owningContract": "/Users/antonkrutov/.codex/skills/vn-game-localize/references/CHARACTERS.md",
+    "ownerDecision": "Owner explicitly approved local Кааазтвак without changing the canonical glossary on 2026-10-25."
   }
 ]

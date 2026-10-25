@@ -29,7 +29,7 @@
     "ru": {
       "runtimeLocale": "ru",
       "phase": "translate-edit",
-      "translatedAndEdited": 3683,
+      "translatedAndEdited": 4568,
       "total": 5496,
       "glossary": {
         "source": "en",
@@ -44,7 +44,7 @@
         "characterPolicy": "Canonical glossary and recorded owner strategy: preserve explicit source facts, use neutral wording otherwise; do not invent gender, identity or agency.",
         "canonicalNotes": "/Users/antonkrutov/Desktop/SiteForMods/data/games/ftl-faster-than-light/glossary-sources.md",
         "canonicalNotesSha256": "3b60a54f346df279d87f060e13eafb3feab910d164a048a2de4418c686964bfa",
-        "newSourceFinding": "Named one-scene speaker Tuco absent; see localization/source-findings.json. Existing 279 reviewed entries and their hashes remain valid."
+        "newSourceFinding": "Tuco and Kaaazthwak absent from canonical glossary; local Russian rules explicitly approved by owner in localization/source-findings.json. Accepted 279-entry snapshots remain unchanged."
       },
       "stages": {
         "scope": "passed",
