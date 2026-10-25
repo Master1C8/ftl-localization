@@ -23,13 +23,13 @@
     "platformInventorySha256": "076f1a1f933a915078313ccdaa75e11b2252660b4d025c3ce28b0caf9a5e7918",
     "units": 5496,
     "protectedFieldManifestSha256": "aaa7a5aa9eeac98f5bcea89e68d5eb821444e8a10be536c76f75ba22ce6568ba",
-    "specialScenesSha256": "05db5a5306ff5d3d0bc5a173142a9dc0c0470eb6da701d5f110419558723de52"
+    "specialScenesSha256": "c02a71f3835f0443a0453249ecaadd62e10d5cd12085a74a4e86401de7874ce8"
   },
   "locales": {
     "ru": {
       "runtimeLocale": "ru",
       "phase": "translate-edit",
-      "translatedAndEdited": 2125,
+      "translatedAndEdited": 2981,
       "total": 5496,
       "glossary": {
         "source": "en",
@@ -71,7 +71,7 @@
       "specialSceneLocaleDecisions": {
         "status": "passed-text-only",
         "file": "localization/ru/special-scene-decisions.json",
-        "sha256": "ff4b80df5b07cff4037007d93da53dc21d73cf1466a0c32e6d833f6f3de2a926",
+        "sha256": "ef9737f7807fe61bf132c983de512207d8ac3a47ee9698a39ab552e47f55de4a",
         "cases": 7
       },
       "independentDiffAudit": "pending; reviewer not authorized or assigned",

@@ -2,22 +2,22 @@
   "locale": "ru",
   "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
   "glossaryManifestSha256": "1fbca64966191ab29f8205f3bed99613cac973ee0beac8e7b8897fcfb768f859",
-  "translatedAndAuthorEdited": 2125,
+  "translatedAndAuthorEdited": 2981,
   "total": 5496,
   "batches": [
     {
       "path": "localization/ru/batches/001-special-puzzles.json",
-      "sha256": "d0cafef65a4eff4375e57c041e2f283f8e3dc7882338db5b84293261ae4511e4",
+      "sha256": "bca489f3f7aaf7668ecfe29bcf5ad329a05a34f7163263ba33bea0d2fc8020a7",
       "entries": 61
     },
     {
       "path": "localization/ru/batches/002-special-dynamic.json",
-      "sha256": "a1c38452e3492c732f09e2c54eb4816ac561d2d704f1585430bdca9b2a4a464c",
+      "sha256": "a54aa87e2c0509d609a84f9803640f41f5e7f9030dd12ee4e9d477be6a84aa40",
       "entries": 53
     },
     {
       "path": "localization/ru/batches/003-special-slug-voice.json",
-      "sha256": "d9bcad1efe78a7da897207f7b11a65705461708a36f7aebab4312f7b6c603a8a",
+      "sha256": "5184d1f121d3f05a572be9b8f8037f6e8609d6a5a0afa217edc4cccbfe8d44e9",
       "entries": 98
     },
     {
@@ -94,6 +94,51 @@
       "path": "localization/ru/batches/018-equipment-systems-beams-bombs-a.json",
       "sha256": "ac5f42b577fda35e653973221407acca1a1ea79273814d1986fc09879e6c1697",
       "entries": 130
+    },
+    {
+      "path": "localization/ru/batches/019-equipment-bombs-ion-lasers-missiles-flak.json",
+      "sha256": "6aa6dab1101684d7e6df84562a2c3e76e75a1bdd3828599a7f26b79825fed844",
+      "entries": 155
+    },
+    {
+      "path": "localization/ru/batches/020-inline-data-and-diagnostics.json",
+      "sha256": "03aa417f5b83206884e31630daa1de1275a8312262bfd2eb9e8a9b12ae4aa1fa",
+      "entries": 98
+    },
+    {
+      "path": "localization/ru/batches/021-events-asb-and-rebel-store.json",
+      "sha256": "cb5fc9a8b38697dc13f531c6e67530328d49dd23fcc10d93af30b3bfa45fa0fe",
+      "entries": 39
+    },
+    {
+      "path": "localization/ru/batches/022-events-lanius-a.json",
+      "sha256": "390295723ee8073850a01b100c933d6ab8c5afa4ec932684724ec8cff884cea7",
+      "entries": 110
+    },
+    {
+      "path": "localization/ru/batches/023-events-lanius-b.json",
+      "sha256": "02e289db6595c31ea90324f433b283568fbccb36aab2d81a760b25962128a759",
+      "entries": 165
+    },
+    {
+      "path": "localization/ru/batches/024-events-lanius-shared-rescue.json",
+      "sha256": "18b9821a64446b8fe2201ee95a04eef045163f7fa86d192272bba8eb0fdb446b",
+      "entries": 10
+    },
+    {
+      "path": "localization/ru/batches/025-events-rescues-and-asteroids.json",
+      "sha256": "f87c795fb6f469c7be2f60c66d6d453af66d4b5b926078dd74203e02b264bfd5",
+      "entries": 134
+    },
+    {
+      "path": "localization/ru/batches/026-events-stations-and-distress.json",
+      "sha256": "a5cceb1e76988bc6ce44273d77008ed84f19c9bab8ae6aeeb222a12035be1082",
+      "entries": 80
+    },
+    {
+      "path": "localization/ru/batches/027-events-pony-escort-and-ghosts.json",
+      "sha256": "8ea76a7b8a2a5424d437e3d4799b32c54467a2dc1db315115ee78a67a71d86fc",
+      "entries": 65
     }
   ],
   "fullSemanticAudit": "not-run",

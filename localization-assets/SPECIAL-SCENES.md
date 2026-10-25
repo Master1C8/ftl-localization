@@ -4,7 +4,7 @@ Source discovery is static. Locale adaptation and game runtime remain pending. T
 
 - `ftl-password-abadoth` — Remembered password and near-spelling distractors: 21 source fields.
 - `ftl-slug-moons` — Moon-count quiz, four clue variants: 14 source fields.
-- `ftl-lanius-miscommunication` — Faulty translator and the living Translator reveal: 26 source fields.
+- `ftl-lanius-miscommunication` — Faulty translator and the living Translator reveal: 144 source fields.
 - `ftl-dynamic-crew` — Dynamic crew names and case-sensitive pronoun macros: 54 source fields.
 - `ftl-ui-format` — Parameterized UI labels and literal newline escapes: 262 source fields.
 - `ftl-slug-hiss` — Slug sibilants and a legacy hiss-only text list: 108 source fields.

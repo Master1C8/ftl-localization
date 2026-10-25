@@ -20,10 +20,31 @@ OUT = ROOT / 'localization/ru'
 SOURCE = ROOT / 'localization-assets/english.jsonl'
 
 
+def require_hash(path, expected):
+    actual = sha(path.read_bytes())
+    assert actual == expected, 'Pinned input changed: ' + str(path.relative_to(ROOT))
+
+
+def verify_inputs():
+    state = json.loads((ROOT / 'localization/checkpoint.json').read_text())
+    source, locale = state['source'], state['locales']['ru']
+    require_hash(SOURCE, source['inventorySha256'])
+    require_hash(ROOT / 'localization-assets/platform-macos.jsonl', source['platformInventorySha256'])
+    require_hash(ROOT / 'localization-assets/special-scenes.json', source['specialScenesSha256'])
+    glossary = ROOT / 'localization/glossary'
+    require_hash(glossary / 'en.json', locale['glossary']['sourceSnapshotSha256'])
+    require_hash(glossary / 'ru.json', locale['glossary']['ruSnapshotSha256'])
+    decisions = locale['specialSceneLocaleDecisions']
+    require_hash(ROOT / decisions['file'], decisions['sha256'])
+    return state
+
+
 def load():
+    state = verify_inputs()
     rows = [json.loads(line) for line in SOURCE.read_text().splitlines()]
     platform = [json.loads(line) for line in (ROOT / 'localization-assets/platform-macos.jsonl').read_text().splitlines()]
     rows += [r for r in platform if r['locale'] == 'en']
+    assert len(rows) == state['source']['units']
     aliases, by_id = {}, {}
     for number, row in enumerate(rows, 1):
         row['alias'] = row.get('attributes', {}).get('name') if row.get('file', '').startswith('data/text_') else row.get('key', 'u' + str(number).zfill(5))
@@ -48,7 +69,22 @@ def load():
     return rows, aliases, translated, batches
 
 
+def verify_scene_bindings(translations):
+    decisions = json.loads((OUT / 'special-scene-decisions.json').read_text())
+    registry_path = ROOT / 'localization-assets/special-scenes.json'
+    require_hash(registry_path, decisions['registrySha256'])
+    registry = json.loads(registry_path.read_text())
+    cases = {c['id']: c for c in decisions['cases']}
+    assert set(cases) == {c['id'] for c in registry['cases']}
+    for case in registry['cases']:
+        targets = {r['id']: r['target'] for r in cases[case['id']]['targetRows']}
+        assert set(targets) == {r['id'] for r in case['occurrences']}, 'Special-scene coverage changed: ' + case['id']
+        for source_id, target in targets.items():
+            assert translations.get(source_id) == target, 'Special-scene target changed; review delta: ' + source_id
+
+
 def build(rows, translations):
+    verify_scene_bindings(translations)
     generated = OUT / 'generated'
     generated.mkdir(parents=True, exist_ok=True)
     by_file = collections.defaultdict(list)
@@ -104,6 +140,8 @@ def main():
         return
     if args.action == 'build':
         build(rows, translated)
+    else:
+        verify_scene_bindings(translated)
     status = {'locale': 'ru', 'sourceInventorySha256': sha(SOURCE.read_bytes()),
               'glossaryManifestSha256': sha((ROOT / 'localization/glossary/manifest.json').read_bytes()),
               'translatedAndAuthorEdited': len(translated), 'total': len(rows), 'batches': batches,

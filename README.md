@@ -4,7 +4,9 @@ Independent Russian text localization is in progress under `localization/PROCESS
 
 Read-only extraction for the installed macOS **FTL 1.6.13**, Steam build `4710954`, including Advanced Edition. Canonical project: `/Users/antonkrutov/Desktop/FTL`.
 
-The owner selected standard localization. This task extracts and documents assets; it does not translate, install, launch the game or establish renderer readiness.
+The extraction baseline documents assets without modifying the installed game. The current Russian assignment translates the extracted text; it does not install or launch the game or establish renderer readiness.
+
+Authoring batches live in `localization/ru/batches/`; `localization/ru/status.json` records exact progress and batch hashes. Run `python3 tools/localize_text.py validate` to verify input pins, source identity, formatting tokens and prepared special-scene wording. Run `python3 tools/localize_text.py build` to produce draft XML and the parallel corpus under `localization/ru/generated/`. Incomplete drafts are not a finished localization, and author preparation is not an independent semantic audit.
 
 ## Deliverables
 

@@ -18,3 +18,7 @@ One canonical English inventory and one universal editorial protocol apply to ev
 | delivery | Verified full text inventory, honest audit status, committed and pushed canonical main |
 
 Keep authored text independent from official translations. English assets and approved glossary determine every phrase. Preserve exact source IDs, branch conditions, number meanings, resources and case-sensitive macros. The same source inventory includes inline/test strings and display names; no locale-specific exclusions are allowed. Explicitly justify unchanged proper names and diagnostic text. A static text export does not establish native-game rendering or release readiness.
+
+Anonymous first-person dialogue must not add gender through Russian past-tense verbs or short adjectives. For example, source “I thought” can be “Мне казалось”; explicitly evidenced “he” still retains masculine agreement. Check the actual participant and scene rather than applying a corpus-wide gender substitution. Preserve source person, participant number and agency while neutralizing.
+
+`tools/localize_text.py` verifies pinned English/platform inventories, glossary snapshots and special-scene decisions before loading authored batches. Builds also reject changed special-scene wording until its actual source-target delta is reviewed and rebound. Late findings expand the registry recipe and the complete affected dependency group; prior decision snapshots remain in `localization/ru/history/`. These author edits do not count as an independent audit.

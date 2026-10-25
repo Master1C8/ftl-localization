@@ -1,0 +1,148 @@
+{
+  "scope": "Static authoring input and reviewed-scene binding boundaries; no runtime or semantic-audit claim",
+  "positive": "Actual pinned inputs, complete authored batch load, protected token checks and all 996 special-scene target bindings passed.",
+  "negativeControls": [
+    "Pinned input changed: dist/validation/pinned-input-control.txt",
+    "Special-scene target changed; review delta: data/text_events.xml#/FTL[1]/text[2511]/text()"
+  ],
+  "translatedUnits": 2981,
+  "totalUnits": 5496,
+  "toolSha256": "ae866188b56500f6e16908bb7a166ec16bfe95ebbd0c965c59d2eef5923c6e6c",
+  "batches": [
+    {
+      "path": "localization/ru/batches/001-special-puzzles.json",
+      "sha256": "bca489f3f7aaf7668ecfe29bcf5ad329a05a34f7163263ba33bea0d2fc8020a7",
+      "entries": 61
+    },
+    {
+      "path": "localization/ru/batches/002-special-dynamic.json",
+      "sha256": "a54aa87e2c0509d609a84f9803640f41f5e7f9030dd12ee4e9d477be6a84aa40",
+      "entries": 53
+    },
+    {
+      "path": "localization/ru/batches/003-special-slug-voice.json",
+      "sha256": "870c46f9dd27bffa79d5f43b10b99468211f6952becff090dcd6db4454cf4f09",
+      "entries": 98
+    },
+    {
+      "path": "localization/ru/batches/004-special-format-a.json",
+      "sha256": "44eb26c1313a8011235d20ccb8395f5d7a643a8d0b0402122f839fa52ecac315",
+      "entries": 95
+    },
+    {
+      "path": "localization/ru/batches/005-special-format-b.json",
+      "sha256": "c47b8f9ae8c54e937f0cc95d727aa8f9c0ce422744717cb7b518ab6f9be0b003",
+      "entries": 95
+    },
+    {
+      "path": "localization/ru/batches/006-special-format-c.json",
+      "sha256": "a81227b4e137f599671d240465467aa8baeec41fd7d2457a1a6b7dceedd10b0b",
+      "entries": 72
+    },
+    {
+      "path": "localization/ru/batches/007-special-crew-names.json",
+      "sha256": "e505b1d23a7b44bda476b8cd3ef6fe895f642001332980ea2c06b061fc4368d8",
+      "entries": 179
+    },
+    {
+      "path": "localization/ru/batches/008-special-achievements.json",
+      "sha256": "953f7859cce72cb4c886911aa966f09b650fffd888ae91f01636d4ed23bad7fa",
+      "entries": 104
+    },
+    {
+      "path": "localization/ru/batches/009-special-ship-names.json",
+      "sha256": "1d7ee424786b101f57734d377185b584f38738d67967e5ec72f4d441d9849631",
+      "entries": 122
+    },
+    {
+      "path": "localization/ru/batches/010-sectors-tooltips-tutorial-platform.json",
+      "sha256": "fea34f981c395bd1ace10393d54c5fd66840e91809ae2d8fd1d9d4602de3b45c",
+      "entries": 107
+    },
+    {
+      "path": "localization/ru/batches/011-interface-a.json",
+      "sha256": "252d3d6fad4323adb3f2132c69fce32e1ab819fd3d631c9502d72e75bd4e5188",
+      "entries": 150
+    },
+    {
+      "path": "localization/ru/batches/012-interface-b.json",
+      "sha256": "c8448406b31ee2e08c378fbfb1a0b1dd82be9bc6bc0addf29820ef3b77d7e793",
+      "entries": 160
+    },
+    {
+      "path": "localization/ru/batches/013-interface-c.json",
+      "sha256": "0d50080f6a14721b6a53b563ecabbd95fd4c35bccbc400fd1bbc0b6eea0a83c8",
+      "entries": 170
+    },
+    {
+      "path": "localization/ru/batches/014-interface-d.json",
+      "sha256": "58becda4d298142ff7553c7aa3a75c8e4ee18887119f90030fcd179de8f3152f",
+      "entries": 140
+    },
+    {
+      "path": "localization/ru/batches/015-interface-e-credits.json",
+      "sha256": "4830c0a85a757ca575a1954db243be218592edf00c55238a4f47b7278d7f6325",
+      "entries": 159
+    },
+    {
+      "path": "localization/ru/batches/016-equipment-augments-species.json",
+      "sha256": "843a72e1e01d4b13a1951e70d00422909b889eb2c8583b1376ed22a1fefa0312",
+      "entries": 110
+    },
+    {
+      "path": "localization/ru/batches/017-equipment-drones-ship-classes-a.json",
+      "sha256": "0ca9533cfd55ced4c1b5bbf1f2b06902c5e1e46bf178075f63564442b9c0ac60",
+      "entries": 120
+    },
+    {
+      "path": "localization/ru/batches/018-equipment-systems-beams-bombs-a.json",
+      "sha256": "ac5f42b577fda35e653973221407acca1a1ea79273814d1986fc09879e6c1697",
+      "entries": 130
+    },
+    {
+      "path": "localization/ru/batches/019-equipment-bombs-ion-lasers-missiles-flak.json",
+      "sha256": "6aa6dab1101684d7e6df84562a2c3e76e75a1bdd3828599a7f26b79825fed844",
+      "entries": 155
+    },
+    {
+      "path": "localization/ru/batches/020-inline-data-and-diagnostics.json",
+      "sha256": "03aa417f5b83206884e31630daa1de1275a8312262bfd2eb9e8a9b12ae4aa1fa",
+      "entries": 98
+    },
+    {
+      "path": "localization/ru/batches/021-events-asb-and-rebel-store.json",
+      "sha256": "cb5fc9a8b38697dc13f531c6e67530328d49dd23fcc10d93af30b3bfa45fa0fe",
+      "entries": 39
+    },
+    {
+      "path": "localization/ru/batches/022-events-lanius-a.json",
+      "sha256": "390295723ee8073850a01b100c933d6ab8c5afa4ec932684724ec8cff884cea7",
+      "entries": 110
+    },
+    {
+      "path": "localization/ru/batches/023-events-lanius-b.json",
+      "sha256": "02e289db6595c31ea90324f433b283568fbccb36aab2d81a760b25962128a759",
+      "entries": 165
+    },
+    {
+      "path": "localization/ru/batches/024-events-lanius-shared-rescue.json",
+      "sha256": "18b9821a64446b8fe2201ee95a04eef045163f7fa86d192272bba8eb0fdb446b",
+      "entries": 10
+    },
+    {
+      "path": "localization/ru/batches/025-events-rescues-and-asteroids.json",
+      "sha256": "f87c795fb6f469c7be2f60c66d6d453af66d4b5b926078dd74203e02b264bfd5",
+      "entries": 134
+    },
+    {
+      "path": "localization/ru/batches/026-events-stations-and-distress.json",
+      "sha256": "a5cceb1e76988bc6ce44273d77008ed84f19c9bab8ae6aeeb222a12035be1082",
+      "entries": 80
+    },
+    {
+      "path": "localization/ru/batches/027-events-pony-escort-and-ghosts.json",
+      "sha256": "8ea76a7b8a2a5424d437e3d4799b32c54467a2dc1db315115ee78a67a71d86fc",
+      "entries": 65
+    }
+  ]
+}

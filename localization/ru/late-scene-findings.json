@@ -1,0 +1,14 @@
+[
+  {
+    "id": "lanius-translator-additional-groups",
+    "status": "prepared-and-author-reviewed-text-only",
+    "sourceInventoryChanged": false,
+    "finding": "Narrative reading found more deliberately imperfect translator output beyond the initial scared-civilian and living-translator groups.",
+    "affectedCase": "ftl-lanius-miscommunication",
+    "repairSelector": "Include LANIUS_BEACON_EATER, LANIUS_DISTRESS_FIGHT, LANIUS_GROUP_AUTO, LANIUS_RESEARCHER_CONTACT, LANIUS_ROCK_DISTRESS, LANIUS_SOLO_SALVAGE and named LANIUS_FIGHT_TEXT / LANIUS_SURRENDER_TEXT / LANIUS_TRADER_TEXT dependency groups. Candidate discovery matches translat(?:e|ed|es|ing|ion|or), not only translation/translate.",
+    "route": "Prepare complete affected Russian source groups, retain deliberately broken meaning and existing branch controls, then expand the shared registry and attach reviewed target delta. No new runtime adapter is claimed.",
+    "unaffectedEvidence": "Previously authored puzzle, UI, names and equipment units keep their unchanged source/target evidence. Full-corpus semantic acceptance has not been claimed.",
+    "expandedCaseUnits": 144,
+    "reviewDelta": "localization/ru/history/2026-10-25-lanius-expansion/reviewed-delta.json"
+  }
+]
