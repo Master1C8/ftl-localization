@@ -1,0 +1,1118 @@
+{
+  "ftl-001": {
+    "term": "Kapitein",
+    "meaning": "Spelersrol die in de tweede persoon met je wordt aangesproken; de vertelling kent de speler geen vaste naam of identiteit toe."
+  },
+  "ftl-002": {
+    "term": "KazaaakplethKilik",
+    "meaning": "Mannelijk; hij/hem. Mantis-dief en kapitein; na rekrutering heet dit bemanningslid Kazaaak."
+  },
+  "ftl-003": {
+    "term": "Ruwen",
+    "meaning": "Kristalwezen dat uit de beschadigde stasecapsule wordt gewekt. Gender en voornaamwoorden staan niet vast; gebruik neutrale formuleringen."
+  },
+  "ftl-004": {
+    "term": "Ariadne",
+    "meaning": "Vrouwelijk; zij/haar. Rotsmens-passagier die zich verzet tegen een huwelijk met de Grootbasilisk."
+  },
+  "ftl-005": {
+    "term": "Slocknog",
+    "meaning": "Mannelijk; hij/hem. Rekruteerbare Slug; rekt s-klanken in de dialoog."
+  },
+  "ftl-006": {
+    "term": "Robert Smith",
+    "meaning": "Mannelijk; hij/hem. Een Mantis die gelooft dat hij een mens is; behoud deze onjuiste zelfidentificatie."
+  },
+  "ftl-007": {
+    "term": "Virus",
+    "meaning": "Computervirus dat een Engi-bemanningslid opnieuw kan vormen; ook de naam van dit rekruteerbare bemanningslid. Gender en voornaamwoorden staan niet vast; gebruik neutrale formuleringen."
+  },
+  "ftl-008": {
+    "term": "Gezant",
+    "meaning": "Rekruteerbare Zoltan-vredesvertegenwoordiger. Gender en voornaamwoorden staan niet vast; gebruik neutrale formuleringen."
+  },
+  "ftl-009": {
+    "term": "Vertaler",
+    "meaning": "Rekruteerbare Lanius die voor een vertaalapparaat wordt aangezien. Gender en voornaamwoorden staan niet vast; gebruik neutrale formuleringen."
+  },
+  "ftl-010": {
+    "term": "Admiraal Tully",
+    "meaning": "Admiraal van de Federatie tijdens de laatste briefing. Gender en voornaamwoorden staan niet vast; gebruik neutrale formuleringen."
+  },
+  "ftl-011": {
+    "term": "Generaal Turzil",
+    "meaning": "Generaal van de Engi-brigade tijdens de laatste briefing. Gender en voornaamwoorden staan niet vast; gebruik neutrale formuleringen."
+  },
+  "ftl-012": {
+    "term": "Grootbasilisk",
+    "meaning": "Mannelijk; zijn. Rotsmens-heerser en Ariadnes beoogde echtgenoot; te onderscheiden van het schip De Basilisk."
+  },
+  "ftl-013": {
+    "term": "Hoofdassistent",
+    "meaning": "Woordvoerder van de Grootbasilisk. De bronspelling is Aid; gender en voornaamwoorden staan niet vast; gebruik neutrale formuleringen."
+  },
+  "ftl-014": {
+    "term": "Charlie",
+    "meaning": "Mannelijk; hij/hem in de vertakkingen met de gestrande overlevende. Rekruteringsnaam die bij verschillende mogelijke uitkomsten voor de overlevende wordt gebruikt."
+  },
+  "ftl-015": {
+    "term": "Dr. Jones",
+    "meaning": "Geredde overlevende van een station; gender en voornaamwoorden staan niet vast; gebruik neutrale formuleringen."
+  },
+  "ftl-016": {
+    "term": "Mens",
+    "meaning": "Bemanningssoort; leert vaardigheden iets sneller."
+  },
+  "ftl-017": {
+    "term": "Engi",
+    "meaning": "Uitstekende reparateurs; de bron laat in het midden of ze organisch of mechanisch van aard zijn."
+  },
+  "ftl-018": {
+    "term": "Mantis",
+    "meaning": "Krijgerssoort die sterk is in lijf-aan-lijfgevechten, snel beweegt en langzaam repareert."
+  },
+  "ftl-019": {
+    "term": "Rotsmens",
+    "meaning": "Enkelvoud van Rotsmensen; ook Rots genoemd. Langzaam bewegende bemanningssoort die immuun is voor vuur."
+  },
+  "ftl-020": {
+    "term": "Slug",
+    "meaning": "Telepathische bemanningssoort die levensvormen waarneemt en immuun is voor gedachtencontrole."
+  },
+  "ftl-021": {
+    "term": "Zoltan",
+    "meaning": "Bemanningssoort die uit energie bestaat en stroom levert aan het systeem waarin het bemanningslid zich bevindt."
+  },
+  "ftl-022": {
+    "term": "Kristalwezen",
+    "meaning": "Oeroude verwanten van de Rotsmensen, ook Kristallijnen genoemd; beschikken over Afsluiting."
+  },
+  "ftl-023": {
+    "term": "Lanius",
+    "meaning": "Anaerobe soort die metaalschroot verzamelt; onttrekt zuurstof aan de kamer en overleeft zonder zuurstof."
+  },
+  "ftl-024": {
+    "term": "Federatie",
+    "meaning": "Politieke en militaire organisatie aan de kant van de speler; ook de Galactische Federatie genoemd."
+  },
+  "ftl-025": {
+    "term": "Rebellen",
+    "meaning": "Opstandige factie die de speler achtervolgt en tegen de Federatie vecht."
+  },
+  "ftl-026": {
+    "term": "Rebellenvloot",
+    "meaning": "Achtervolgende strijdmacht die op de bakenkaart oprukt."
+  },
+  "ftl-027": {
+    "term": "Engi-brigade",
+    "meaning": "Strijdmacht die bij de laatste briefing door generaal Turzil wordt vertegenwoordigd."
+  },
+  "ftl-028": {
+    "term": "Rebellenvlaggenschip",
+    "meaning": "Laatste vijandelijke oorlogsschip; de missie heeft als doel het te vernietigen."
+  },
+  "ftl-029": {
+    "term": "FTL-aandrijving",
+    "meaning": "Aandrijving voor reizen sneller dan het licht, gebruikt voor sprongen tussen bakens."
+  },
+  "ftl-030": {
+    "term": "FTL-brandstof",
+    "meaning": "Verbruiksartikel voor de FTL-aandrijving; één eenheid per sprong."
+  },
+  "ftl-031": {
+    "term": "Schroot",
+    "meaning": "Geborgen materiaal dat als voornaamste betaalmiddel voor aankopen en verbeteringen dient."
+  },
+  "ftl-032": {
+    "term": "Raket",
+    "meaning": "Gedeelde munitievoorraad die door raketwapens en de meeste bommen wordt verbruikt."
+  },
+  "ftl-033": {
+    "term": "Droneonderdeel",
+    "meaning": "Grondstof die wordt verbruikt om een droneontwerp in te zetten of een hack te starten."
+  },
+  "ftl-034": {
+    "term": "Reactor",
+    "meaning": "Bron van stroom die aan systemen kan worden toegewezen; subsystemen vereisen geen toewijzing van reactorstroom."
+  },
+  "ftl-035": {
+    "term": "Noodbatterij",
+    "meaning": "Subsysteem dat 30 seconden lang tijdelijk extra stroom levert."
+  },
+  "ftl-036": {
+    "term": "Verhulling",
+    "meaning": "Systeem dat tijdens gebruik de ontwijkingskans verhoogt en voorkomt dat vijandelijke wapens een doelvergrendeling verkrijgen."
+  },
+  "ftl-037": {
+    "term": "Kloonruimte",
+    "meaning": "Kloont overleden bemanningsleden met verlies van vaardigheid; biedt passieve genezing bij sprongen. Vervangt de ziekenboeg."
+  },
+  "ftl-038": {
+    "term": "Deurensysteem",
+    "meaning": "Bestuurt deuren; verbeteringen maken er pantserdeuren van die indringers en de verspreiding van vuur hinderen."
+  },
+  "ftl-039": {
+    "term": "Dronebesturing",
+    "meaning": "Systeem dat ingezette drones van stroom voorziet."
+  },
+  "ftl-040": {
+    "term": "Motoren",
+    "meaning": "Systeem dat het opladen van de FTL-aandrijving mogelijk maakt en bijdraagt aan de ontwijkingskans."
+  },
+  "ftl-041": {
+    "term": "Hacken",
+    "meaning": "Verstoring van één doelsysteem met een drone; vergrendelt ook de deuren van die kamer."
+  },
+  "ftl-042": {
+    "term": "Ziekenboeg",
+    "meaning": "Kamersysteem dat bevriende bemanningsleden in de kamer geneest; kan niet tegelijk met de kloonruimte aanwezig zijn."
+  },
+  "ftl-043": {
+    "term": "Gedachtencontrole",
+    "meaning": "Systeem dat een daarvoor vatbaar vijandelijk bemanningslid tijdelijk in een bondgenoot verandert; Slugs zijn immuun."
+  },
+  "ftl-044": {
+    "term": "Zuurstof",
+    "meaning": "Levensondersteunend systeem dat de ademlucht van het schip aanvult."
+  },
+  "ftl-045": {
+    "term": "Besturing",
+    "meaning": "Subsysteem dat sprongen en ontwijken mogelijk maakt; de verbeterde automatische piloot biedt enige ontwijkingskans zonder bemanning."
+  },
+  "ftl-046": {
+    "term": "Sensoren",
+    "meaning": "Subsysteem dat scheepsinterieurs en informatie over de vijand zichtbaar maakt."
+  },
+  "ftl-047": {
+    "term": "Schilden",
+    "meaning": "Systeem dat gewone schildlagen levert, die elk een schot kunnen tegenhouden."
+  },
+  "ftl-048": {
+    "term": "Bemanningsteleporter",
+    "meaning": "Systeem dat bemanningsleden overbrengt om een ander schip te enteren."
+  },
+  "ftl-049": {
+    "term": "Wapenbesturing",
+    "meaning": "Systeem dat gemonteerde wapens van stroom voorziet."
+  },
+  "ftl-050": {
+    "term": "Artilleriestraal",
+    "meaning": "Automatisch afgevuurde, schilddoorborende straal; te onderscheiden van straalwapens die handmatig worden gericht."
+  },
+  "ftl-051": {
+    "term": "Schervenartillerie",
+    "meaning": "Automatisch vurende artillerie die zeven schervenprojectielen lanceert."
+  },
+  "ftl-052": {
+    "term": "Afsluiting",
+    "meaning": "Vaardigheid van Kristalwezens die een kamer afsluit zodat niemand naar binnen of buiten kan."
+  },
+  "ftl-053": {
+    "term": "Ionschade",
+    "meaning": "Schade die systeemstroom tijdelijk uitschakelt; te onderscheiden van vernietiging van de romp of systemen."
+  },
+  "ftl-054": {
+    "term": "Ontwijkingskans",
+    "meaning": "Kans om daarvoor in aanmerking komende inkomende aanvallen te ontwijken; wordt beïnvloed door besturing, motoren en verhulling."
+  },
+  "ftl-055": {
+    "term": "Schilddoorboring",
+    "meaning": "Het vermogen van een aanval om door schildlagen heen te gaan."
+  },
+  "ftl-056": {
+    "term": "Romplek",
+    "meaning": "Opening in de romp waardoor lucht ontsnapt; te onderscheiden van de rompschade van een wapen."
+  },
+  "ftl-057": {
+    "term": "Verdoving",
+    "meaning": "Tijdelijke uitschakeling van bemanningsleden; te onderscheiden van gedachtencontrole."
+  },
+  "ftl-058": {
+    "term": "Hackpuls",
+    "meaning": "Actieve verstoringsperiode van een hackdrone."
+  },
+  "ftl-059": {
+    "term": "Superschilden",
+    "meaning": "Bijzondere buitenste schildlaag die effecten zoals teleportatie, hacken en gedachtencontrole blokkeert."
+  },
+  "ftl-060": {
+    "term": "Baken",
+    "meaning": "Sprongbestemming op de lokale sterrenkaart."
+  },
+  "ftl-061": {
+    "term": "Noodbaken",
+    "meaning": "Signaal dat een locatie markeert waar iemand mogelijk hulp nodig heeft; ook een signaal dat de speler kan activeren."
+  },
+  "ftl-062": {
+    "term": "Sector",
+    "meaning": "Gebied met een lokaal netwerk van bakens."
+  },
+  "ftl-063": {
+    "term": "Nevel",
+    "meaning": "Wolkengebied dat sensoren verstoort en de achtervolgende vloot kan vertragen; in sommige sectoren is dit schuilvoordeel kleiner."
+  },
+  "ftl-064": {
+    "term": "Ionenstorm",
+    "meaning": "Storm in een nevel, ook plasmastorm genoemd, die de capaciteit van de hoofdreactor halveert."
+  },
+  "ftl-065": {
+    "term": "Pulsar",
+    "meaning": "Stellair gevaar dat gevaarlijke elektromagnetische pulsen veroorzaakt."
+  },
+  "ftl-066": {
+    "term": "Asteroïdenveld",
+    "meaning": "Ruimtegebied met gevaarlijke inkomende asteroïden."
+  },
+  "ftl-067": {
+    "term": "Advanced Edition",
+    "meaning": "Uitgebreide spelinhoud; te onderscheiden van gewone verbeteringsniveaus van uitrusting."
+  },
+  "ftl-068": {
+    "term": "Uitbreidingen",
+    "meaning": "Geïnstalleerde passieve scheepsverbeteringen; te onderscheiden van kamersystemen en meegevoerde wapens."
+  },
+  "ftl-069": {
+    "term": "Bemanningsvaardigheden",
+    "meaning": "Door ervaring opgebouwde bekwaamheid in bemanningstaken."
+  },
+  "ftl-070": {
+    "term": "Terug naar de posten",
+    "meaning": "Opdracht die bemanningsleden naar eerder opgeslagen posities laat terugkeren."
+  },
+  "ftl-071": {
+    "term": "Energiepiek",
+    "meaning": "Waarschuwing voor een naderende krachtige uitbarsting, waaronder speciale aanvallen van het vlaggenschip."
+  },
+  "ftl-072": {
+    "term": "Numa V",
+    "meaning": "Rotsmens-wereld die verband houdt met de Grootbasilisk en de gebeurtenis rond Ariadnes huwelijk."
+  },
+  "ftl-073": {
+    "term": "Vrachos IV",
+    "meaning": "Wereld die in de soortbeschrijving van de Rotsmensen wordt genoemd."
+  },
+  "ftl-074": {
+    "term": "Langeafstandsscanners",
+    "meaning": "Uitbreiding die extra informatie over nabije bakens toont."
+  },
+  "ftl-075": {
+    "term": "Automatische herlader",
+    "meaning": "Uitbreiding die de herlaadtijd van wapens verkort."
+  },
+  "ftl-076": {
+    "term": "Reserve-DNA-bank",
+    "meaning": "Uitbreiding die opgeslagen bemanningsleden bewaart wanneer de kloonruimte geen stroom heeft of defect is."
+  },
+  "ftl-077": {
+    "term": "Batterijlader",
+    "meaning": "Uitbreiding die de blokkeertijd van de noodbatterij halveert."
+  },
+  "ftl-078": {
+    "term": "Sluipwapens",
+    "meaning": "Uitbreiding die voorkomt dat wapenvuur de verhulling verstoort."
+  },
+  "ftl-079": {
+    "term": "Mantis-feromonen",
+    "meaning": "Uitbreiding die de bewegingssnelheid van bemanningsleden verhoogt."
+  },
+  "ftl-080": {
+    "term": "Kristalwraak",
+    "meaning": "Uitbreiding die een kristalscherf kan lanceren wanneer het schip schade oploopt."
+  },
+  "ftl-081": {
+    "term": "Verdedigingsverstoorder",
+    "meaning": "Uitbreiding die voorkomt dat vijandelijke verdedigingsdrones doelen kunnen vastleggen."
+  },
+  "ftl-082": {
+    "term": "Dronebergingsarm",
+    "meaning": "Uitbreiding die herbruikbare droneonderdelen na een FTL-sprong terugwint."
+  },
+  "ftl-083": {
+    "term": "Dronereactorversterker",
+    "meaning": "Uitbreiding die de bewegingssnelheid van drones aan boord verhoogt."
+  },
+  "ftl-084": {
+    "term": "Zoltan-schild",
+    "meaning": "Uitbreiding die een buitenste schild levert dat door FTL-sprongen wordt opgeladen."
+  },
+  "ftl-085": {
+    "term": "Explosievenreplicator",
+    "meaning": "Uitbreiding die wapens die raketmunitie gebruiken een kans geeft om geen munitie te verbruiken."
+  },
+  "ftl-086": {
+    "term": "Brandbestrijding",
+    "meaning": "Uitbreiding die branden aan boord automatisch blust."
+  },
+  "ftl-087": {
+    "term": "Afleidingsboeien",
+    "meaning": "Uitbreiding die de achtervolging door de Rebellen aan het begin van een sector vertraagt."
+  },
+  "ftl-088": {
+    "term": "FTL-laadversterker",
+    "meaning": "Uitbreiding die het opladen van de FTL-aandrijving versnelt."
+  },
+  "ftl-089": {
+    "term": "FTL-stoorzender",
+    "meaning": "Uitbreiding die het opladen van de vijandelijke FTL-aandrijving vertraagt."
+  },
+  "ftl-090": {
+    "term": "Geav. FTL-navigatie",
+    "meaning": "Uitbreiding die rechtstreekse sprongen naar eerder bezochte bakens mogelijk maakt."
+  },
+  "ftl-091": {
+    "term": "Hackverdoving",
+    "meaning": "Uitbreiding die bemanningsleden in een kamer tijdens een hackpuls verdooft."
+  },
+  "ftl-092": {
+    "term": "Omgekeerd ionenveld",
+    "meaning": "Uitbreiding die een kans geeft om inkomende ionschade teniet te doen."
+  },
+  "ftl-093": {
+    "term": "Levensvormscanner",
+    "meaning": "Uitbreiding die levensvormen zichtbaar maakt, ook zonder werkende sensoren."
+  },
+  "ftl-094": {
+    "term": "Engi-medibotverspreiding",
+    "meaning": "Uitbreiding die de genezing van de ziekenboeg met een lagere snelheid ook buiten de kamer laat werken."
+  },
+  "ftl-095": {
+    "term": "Noodademapparaten",
+    "meaning": "Uitbreiding die bemanningsschade door zuurstofgebrek halveert."
+  },
+  "ftl-096": {
+    "term": "Reparatiearm",
+    "meaning": "Uitbreiding die een deel van het verzamelde schroot inruilt voor rompreparaties."
+  },
+  "ftl-097": {
+    "term": "Rotspantser",
+    "meaning": "Uitbreiding die rompschade soms tenietdoet; geraakte systemen kunnen nog steeds schade oplopen."
+  },
+  "ftl-098": {
+    "term": "Schrootbergingsarm",
+    "meaning": "Uitbreiding die de schrootopbrengst verhoogt."
+  },
+  "ftl-099": {
+    "term": "Schildlaadversterker",
+    "meaning": "Uitbreiding die het opladen van gewone schilden versnelt."
+  },
+  "ftl-100": {
+    "term": "Slug-reparatiegel",
+    "meaning": "Uitbreiding die romplekken automatisch repareert."
+  },
+  "ftl-101": {
+    "term": "Beschadigde stasecapsule",
+    "meaning": "Buitenaards staseartefact met een Kristalwezen erin; een missievoorwerp in plaats van een werkende passieve verbetering."
+  },
+  "ftl-102": {
+    "term": "Titanium systeembehuizing",
+    "meaning": "Uitbreiding die systeemschade soms tenietdoet; de romp kan nog steeds schade oplopen."
+  },
+  "ftl-103": {
+    "term": "Herstellende teleportatie",
+    "meaning": "Uitbreiding die bemanningsleden tijdens teleportatie volledig geneest."
+  },
+  "ftl-104": {
+    "term": "Wapenvoorontsteker",
+    "meaning": "Uitbreiding die wapens onmiddellijk na een FTL-sprong gereedmaakt."
+  },
+  "ftl-105": {
+    "term": "Zoltan-schildomzeiling",
+    "meaning": "Uitbreiding die bemannings- en bomteleportatie en gedachtencontrole door superschilden heen mogelijk maakt."
+  },
+  "ftl-106": {
+    "term": "Gevechtsdronebestrijder",
+    "meaning": "Drone die aanvallende gevechtsdrones verdooft."
+  },
+  "ftl-107": {
+    "term": "Antipersoneelsdrone",
+    "meaning": "Drone aan boord die indringers bestrijdt."
+  },
+  "ftl-108": {
+    "term": "Enterdrone",
+    "meaning": "Drone die een vijandelijk schip binnendringt door een gat in de romp te slaan."
+  },
+  "ftl-109": {
+    "term": "Ionenenterdrone",
+    "meaning": "Enterdrone die vijandelijke systemen ioniseert."
+  },
+  "ftl-110": {
+    "term": "Gevechtsdrone Mark I",
+    "meaning": "Externe drone die herhaaldelijk op een vijandelijk schip schiet."
+  },
+  "ftl-111": {
+    "term": "Gevechtsdrone Mark II",
+    "meaning": "Sneller bewegende en sneller vurende tegenhanger van Gevechtsdrone Mark I."
+  },
+  "ftl-112": {
+    "term": "Antischeepsstraaldrone I",
+    "meaning": "Externe drone die herhaaldelijk met een kleine straal aanvalt."
+  },
+  "ftl-113": {
+    "term": "Antischeepsstraaldrone II",
+    "meaning": "Externe drone die met een grotere straal aanvalt dan Antischeepsstraaldrone I."
+  },
+  "ftl-114": {
+    "term": "Antischeepsbranddrone",
+    "meaning": "Externe straaldrone die branden sticht."
+  },
+  "ftl-115": {
+    "term": "Verdedigingsdrone Mark I",
+    "meaning": "Verdedigingsdrone die raketten, asteroïden en scherven onderschept."
+  },
+  "ftl-116": {
+    "term": "Verdedigingsdrone Mark II",
+    "meaning": "Snellere verdedigingsdrone die ook lasers onderschept."
+  },
+  "ftl-117": {
+    "term": "Schildoverlader",
+    "meaning": "Drone die met tussenpozen een buitenste schildlaag opbouwt; een aangepaste versie heeft minder stroom nodig."
+  },
+  "ftl-118": {
+    "term": "Systeemreparatiedrone",
+    "meaning": "Drone aan boord die beschadigde systemen repareert."
+  },
+  "ftl-119": {
+    "term": "Rompreparatie",
+    "meaning": "Drone die rompschade repareert en daarbij een droneonderdeel verbruikt."
+  },
+  "ftl-120": {
+    "term": "Ministraal",
+    "meaning": "Kleine straal die één schadepunt per geraakte kamer toebrengt."
+  },
+  "ftl-121": {
+    "term": "Hellebaardstraal",
+    "meaning": "Straal die twee schadepunten per geraakte kamer toebrengt."
+  },
+  "ftl-122": {
+    "term": "Glevestraal",
+    "meaning": "Krachtige straal die drie schadepunten per geraakte kamer toebrengt."
+  },
+  "ftl-123": {
+    "term": "Antibiostraal",
+    "meaning": "Straal die bemanningsleden schade toebrengt zonder fysieke schade aan het schip toe te brengen."
+  },
+  "ftl-124": {
+    "term": "Brandstraal",
+    "meaning": "Straal die branden sticht zonder directe fysieke schade toe te brengen."
+  },
+  "ftl-125": {
+    "term": "Rompstraal",
+    "meaning": "Straal die extra rompschade toebrengt in kamers zonder systeem."
+  },
+  "ftl-126": {
+    "term": "Piekstraal",
+    "meaning": "Straal met een lang traject die één schadepunt per geraakte kamer toebrengt."
+  },
+  "ftl-127": {
+    "term": "Kleine bom",
+    "meaning": "Teleporterende bom die systemen en bemanning beschadigt, maar niet de romp; kan op het schip van de speler worden gericht."
+  },
+  "ftl-128": {
+    "term": "Romplekbom Mark I",
+    "meaning": "Teleporterende bom die systeemschade en een romplek veroorzaakt."
+  },
+  "ftl-129": {
+    "term": "Romplekbom Mark II",
+    "meaning": "Langzamere romplekbom die meer systeem- en bemanningsschade toebrengt dan Mark I."
+  },
+  "ftl-130": {
+    "term": "Brandbom",
+    "meaning": "Teleporterende brandstichtende bom."
+  },
+  "ftl-131": {
+    "term": "Genezingspuls",
+    "meaning": "Teleporterende eenheid die bevriende bemanningsleden in de doelkamer geneest."
+  },
+  "ftl-132": {
+    "term": "Reparatiepuls",
+    "meaning": "Teleporterende nanoboteenheid die systeemschade in een kamer repareert."
+  },
+  "ftl-133": {
+    "term": "Ionenbom",
+    "meaning": "Teleporterende bom die ionschade aan systemen toebrengt."
+  },
+  "ftl-134": {
+    "term": "Kristalafsluitbom",
+    "meaning": "Teleporterende bom die een kamer afsluit zonder schade toe te brengen."
+  },
+  "ftl-135": {
+    "term": "Verdovingsbom",
+    "meaning": "Teleporterende bom die een systeem ioniseert en alle bemanningsleden in die kamer verdooft."
+  },
+  "ftl-136": {
+    "term": "Kristalsalvo Mark I",
+    "meaning": "Wapen dat twee kristallen afvuurt die één schildlaag doorboren."
+  },
+  "ftl-137": {
+    "term": "Kristalsalvo Mark II",
+    "meaning": "Wapen dat drie kristallen afvuurt die één schildlaag doorboren."
+  },
+  "ftl-138": {
+    "term": "Zwaar kristal Mark I",
+    "meaning": "Eén zwaar kristalprojectiel dat één schildlaag doorboort."
+  },
+  "ftl-139": {
+    "term": "Zwaar kristal Mark II",
+    "meaning": "Krachtiger wapen met één kristalprojectiel dat één schildlaag doorboort en romplekken veroorzaakt."
+  },
+  "ftl-140": {
+    "term": "Ionenschot",
+    "meaning": "Ionenwapen met één schot dat systeemstroom uitschakelt."
+  },
+  "ftl-141": {
+    "term": "Zwaar ionenwapen",
+    "meaning": "Ionenwapen dat twee punten ionschade per schot toebrengt."
+  },
+  "ftl-142": {
+    "term": "Ionenschot Mark II",
+    "meaning": "Snel herladend ionenwapen met één schot."
+  },
+  "ftl-143": {
+    "term": "Ketenionenwapen",
+    "meaning": "Ionenwapen waarvan de schade toeneemt bij herhaald vuren."
+  },
+  "ftl-144": {
+    "term": "Ionenlader",
+    "meaning": "Ionenwapen dat meerdere schoten opslaat voordat ze worden afgevuurd."
+  },
+  "ftl-145": {
+    "term": "Ionenverdover",
+    "meaning": "Ionenwapen dat ook bemanningsleden in de geraakte kamer verdooft."
+  },
+  "ftl-146": {
+    "term": "Verdedigingslaser Mark I",
+    "meaning": "Wapen met één schot dat in het korte label Basislaser heet."
+  },
+  "ftl-147": {
+    "term": "Dubbelschotslaser",
+    "meaning": "Wapen met twee schoten dat in het korte label Dubbele lasers heet."
+  },
+  "ftl-148": {
+    "term": "Salvolaser Mark I",
+    "meaning": "Salvolaservariant met twee schoten."
+  },
+  "ftl-149": {
+    "term": "Salvolaser Mark II",
+    "meaning": "Salvolaservariant met drie schoten."
+  },
+  "ftl-150": {
+    "term": "Salvolaser Mark III",
+    "meaning": "Salvolaservariant met vijf schoten."
+  },
+  "ftl-151": {
+    "term": "Ketensalvolaser",
+    "meaning": "Laser met twee schoten waarvan de herlaadtijd bij herhaald vuren afneemt."
+  },
+  "ftl-152": {
+    "term": "Keten-Vulcan",
+    "meaning": "Laser met één schot die door herhaald vuren versnelt."
+  },
+  "ftl-153": {
+    "term": "Laserlader",
+    "meaning": "Laser die maximaal twee schoten opslaat; een aangepaste spelersversie heeft minder stroom nodig."
+  },
+  "ftl-154": {
+    "term": "Laserlader Mark II",
+    "meaning": "Laser die maximaal vier schoten opslaat."
+  },
+  "ftl-155": {
+    "term": "Zware laser Mark I",
+    "meaning": "Zware laser met één schot die twee schadepunten toebrengt."
+  },
+  "ftl-156": {
+    "term": "Zware doorboringslaser Mark I",
+    "meaning": "Aangepaste zware laser die één schildlaag doorboort."
+  },
+  "ftl-157": {
+    "term": "Zware laser Mark II",
+    "meaning": "Zware laser die twee schoten per salvo afvuurt."
+  },
+  "ftl-158": {
+    "term": "Rompbrekerlaser",
+    "meaning": "Laser die extra rompschade toebrengt in kamers zonder systeem."
+  },
+  "ftl-159": {
+    "term": "Rompbrekerlaser Mark II",
+    "meaning": "Tegenhanger van de Rompbrekerlaser met drie schoten."
+  },
+  "ftl-160": {
+    "term": "Leto-raketten",
+    "meaning": "Raketwerper met geringe schade."
+  },
+  "ftl-161": {
+    "term": "Artemis-raketten",
+    "meaning": "Standaardraketwerper van de Federatie; varianten voor de speler en de vijand dragen dezelfde naam."
+  },
+  "ftl-162": {
+    "term": "Hermes-raket",
+    "meaning": "Raketwerper die drie schadepunten per raket toebrengt."
+  },
+  "ftl-163": {
+    "term": "Lekraketten",
+    "meaning": "Raketwerper met hoge schade en een grote kans op romplekken."
+  },
+  "ftl-164": {
+    "term": "Pegasus-raket",
+    "meaning": "Werper die twee projectielen afvuurt en daarvoor één raket uit de munitievoorraad verbruikt."
+  },
+  "ftl-165": {
+    "term": "Rompraket",
+    "meaning": "Raketwerper die extra rompschade toebrengt in kamers zonder systeem."
+  },
+  "ftl-166": {
+    "term": "Zwermraketten",
+    "meaning": "Oplaadbare werper die maximaal drie projectielen afvuurt en daarvoor één raket uit de munitievoorraad verbruikt."
+  },
+  "ftl-167": {
+    "term": "Schervenkanon Mark I",
+    "meaning": "Schervenwapen dat drie schadelijke projectielen over een gebied verspreidt."
+  },
+  "ftl-168": {
+    "term": "Schervenkanon Mark II",
+    "meaning": "Schervenwapen dat zeven schadelijke projectielen over een gebied verspreidt."
+  },
+  "ftl-169": {
+    "term": "Geav. schervenkanon",
+    "meaning": "Aangepast schervenwapen met laag stroomverbruik dat drie schadelijke projectielen verspreidt."
+  },
+  "ftl-170": {
+    "term": "De Torenvalk",
+    "meaning": "Standaardnaam van indeling A van de Torenvalkkruiser."
+  },
+  "ftl-171": {
+    "term": "Roodstaart",
+    "meaning": "Standaardnaam van indeling B van de Torenvalkkruiser."
+  },
+  "ftl-172": {
+    "term": "De Zwaluw",
+    "meaning": "Standaardnaam van indeling C van de Torenvalkkruiser."
+  },
+  "ftl-173": {
+    "term": "De Torus",
+    "meaning": "Standaardnaam van indeling A van de Engi-kruiser."
+  },
+  "ftl-174": {
+    "term": "De Vortex",
+    "meaning": "Standaardnaam van indeling B van de Engi-kruiser."
+  },
+  "ftl-175": {
+    "term": "Tetragon",
+    "meaning": "Standaardnaam van indeling C van de Engi-kruiser."
+  },
+  "ftl-176": {
+    "term": "De Visarend",
+    "meaning": "Standaardnaam van indeling A van de Federatiekruiser."
+  },
+  "ftl-177": {
+    "term": "Nisos",
+    "meaning": "Standaardnaam van indeling B van de Federatiekruiser."
+  },
+  "ftl-178": {
+    "term": "De Fregatidae",
+    "meaning": "Standaardnaam van indeling C van de Federatiekruiser."
+  },
+  "ftl-179": {
+    "term": "De Arbiter",
+    "meaning": "Standaardnaam van indeling A van de Zoltan-kruiser."
+  },
+  "ftl-180": {
+    "term": "Noether",
+    "meaning": "Standaardnaam van indeling B van de Zoltan-kruiser."
+  },
+  "ftl-181": {
+    "term": "Cerenkov",
+    "meaning": "Standaardnaam van indeling C van de Zoltan-kruiser."
+  },
+  "ftl-182": {
+    "term": "Het Gilamonster",
+    "meaning": "Standaardnaam van indeling A van de Mantis-kruiser."
+  },
+  "ftl-183": {
+    "term": "De Basilisk",
+    "meaning": "Standaardnaam van indeling B van de Mantis-kruiser; te onderscheiden van de Grootbasilisk."
+  },
+  "ftl-184": {
+    "term": "De Theseus",
+    "meaning": "Standaardnaam van indeling C van de Mantis-kruiser."
+  },
+  "ftl-185": {
+    "term": "Oorlogsschip",
+    "meaning": "Standaardnaam van indeling A van de Slug-kruiser."
+  },
+  "ftl-186": {
+    "term": "De Stormloper",
+    "meaning": "Standaardnaam van indeling B van de Slug-kruiser."
+  },
+  "ftl-187": {
+    "term": "Ariolimax",
+    "meaning": "Standaardnaam van indeling C van de Slug-kruiser."
+  },
+  "ftl-188": {
+    "term": "Bolwerk",
+    "meaning": "Standaardnaam van indeling A van de Rotskruiser."
+  },
+  "ftl-189": {
+    "term": "Shivan",
+    "meaning": "Standaardnaam van indeling B van de Rotskruiser."
+  },
+  "ftl-190": {
+    "term": "Tektiet",
+    "meaning": "Standaardnaam van indeling C van de Rotskruiser."
+  },
+  "ftl-191": {
+    "term": "De Nesasio",
+    "meaning": "Standaardnaam van indeling A van de Sluipkruiser."
+  },
+  "ftl-192": {
+    "term": "DA-SR 12",
+    "meaning": "Standaardnaam van indeling B van de Sluipkruiser."
+  },
+  "ftl-193": {
+    "term": "Simo-H",
+    "meaning": "Standaardnaam van indeling C van de Sluipkruiser."
+  },
+  "ftl-194": {
+    "term": "Bravais",
+    "meaning": "Standaardnaam van indeling A van de Kristalkruiser."
+  },
+  "ftl-195": {
+    "term": "Carneool",
+    "meaning": "Standaardnaam van indeling B van de Kristalkruiser."
+  },
+  "ftl-196": {
+    "term": "Kruos",
+    "meaning": "Standaardnaam van indeling A van de Lanius-kruiser."
+  },
+  "ftl-197": {
+    "term": "De Klauwier",
+    "meaning": "Standaardnaam van indeling B van de Lanius-kruiser."
+  },
+  "ftl-198": {
+    "term": "Torenvalkkruiser",
+    "meaning": "Speelbare klasse van omgebouwde voormalige Federatieschepen; indelingen A, B en C."
+  },
+  "ftl-199": {
+    "term": "Engi-kruiser",
+    "meaning": "Speelbare Engi-scheepsklasse met indelingen A, B en C."
+  },
+  "ftl-200": {
+    "term": "Federatiekruiser",
+    "meaning": "Speelbare scheepsklasse met artillerie en indelingen A, B en C."
+  },
+  "ftl-201": {
+    "term": "Zoltan-kruiser",
+    "meaning": "Speelbare Zoltan-scheepsklasse met indelingen A, B en C."
+  },
+  "ftl-202": {
+    "term": "Mantis-kruiser",
+    "meaning": "Speelbare Mantis-scheepsklasse met indelingen A, B en C."
+  },
+  "ftl-203": {
+    "term": "Slug-kruiser",
+    "meaning": "Speelbare Slug-scheepsklasse met indelingen A, B en C."
+  },
+  "ftl-204": {
+    "term": "Rotskruiser",
+    "meaning": "Speelbare Rotsmens-scheepsklasse met indelingen A, B en C."
+  },
+  "ftl-205": {
+    "term": "Sluipkruiser",
+    "meaning": "Speelbare, door Engi gebouwde scheepsklasse met indelingen A, B en C."
+  },
+  "ftl-206": {
+    "term": "Kristalkruiser",
+    "meaning": "Speelbare Kristalwezen-scheepsklasse met indelingen A en B."
+  },
+  "ftl-207": {
+    "term": "Lanius-kruiser",
+    "meaning": "Speelbare Lanius-scheepsklasse met indelingen A en B."
+  },
+  "ftl-208": {
+    "term": "Federatieruimte",
+    "meaning": "Sectoraanduiding die verband houdt met de Federatie."
+  },
+  "ftl-209": {
+    "term": "Het laatste verzet",
+    "meaning": "Laatste sector met de Federatiebasis en de strijd tegen het vlaggenschip."
+  },
+  "ftl-210": {
+    "term": "Burgersector",
+    "meaning": "Sector waar burgers wonen."
+  },
+  "ftl-211": {
+    "term": "Door Engi beheerste sector",
+    "meaning": "Sector onder controle van de Engi."
+  },
+  "ftl-212": {
+    "term": "Engi-thuiswerelden",
+    "meaning": "Thuisgebied van de Engi."
+  },
+  "ftl-213": {
+    "term": "Door piraten beheerste sector",
+    "meaning": "Sector die door piraten wordt gedomineerd."
+  },
+  "ftl-214": {
+    "term": "Door Rebellen beheerste sector",
+    "meaning": "Sector onder controle van de Rebellen."
+  },
+  "ftl-215": {
+    "term": "Rebellenbolwerk",
+    "meaning": "Sector met een bolwerk van de Rebellen die verband houdt met de ontmoeting bij de bouw van het vlaggenschip."
+  },
+  "ftl-216": {
+    "term": "Door Mantis beheerste sector",
+    "meaning": "Sector onder controle van de Mantis."
+  },
+  "ftl-217": {
+    "term": "Mantis-thuiswerelden",
+    "meaning": "Thuisgebied van de Mantis."
+  },
+  "ftl-218": {
+    "term": "Onverkende nevel",
+    "meaning": "Onverkende nevelsector."
+  },
+  "ftl-219": {
+    "term": "Door Slugs beheerste nevel",
+    "meaning": "Nevelsector onder controle van Slugs."
+  },
+  "ftl-220": {
+    "term": "Slug-thuisnevel",
+    "meaning": "Thuisnevel van de Slugs."
+  },
+  "ftl-221": {
+    "term": "Door Zoltan beheerste sector",
+    "meaning": "Sector onder controle van de Zoltan."
+  },
+  "ftl-222": {
+    "term": "Zoltan-thuiswerelden",
+    "meaning": "Thuisgebied van de Zoltan."
+  },
+  "ftl-223": {
+    "term": "Door Rotsmensen beheerste sector",
+    "meaning": "Sector onder controle van de Rotsmensen."
+  },
+  "ftl-224": {
+    "term": "Rots-thuiswerelden",
+    "meaning": "Thuisgebied van de Rotsmensen."
+  },
+  "ftl-225": {
+    "term": "Verborgen kristalwerelden",
+    "meaning": "Verborgen thuissector van de Kristallijnen."
+  },
+  "ftl-226": {
+    "term": "Verlaten sector",
+    "meaning": "Verlaten gebied dat verband houdt met Lanius-schrootzoekers."
+  },
+  "ftl-227": {
+    "term": "Auto-aanvalsschip",
+    "meaning": "Geautomatiseerd aanvalsschip van de Rebellen; dit impliceert geen levende bemanning."
+  },
+  "ftl-228": {
+    "term": "Auto-verkenner",
+    "meaning": "Geautomatiseerd verkenningsschip van de Rebellen; dit impliceert geen levende bemanning."
+  },
+  "ftl-229": {
+    "term": "Auto-hacker",
+    "meaning": "Geautomatiseerd Rebellenschip dat voor hacken is uitgerust."
+  },
+  "ftl-230": {
+    "term": "Auto-onderzoeksschip",
+    "meaning": "Geautomatiseerd onderzoeksschip van de Rebellen."
+  },
+  "ftl-231": {
+    "term": "Rebellendronedrager",
+    "meaning": "Scheepsklasse van de Rebellen die drones vervoert."
+  },
+  "ftl-232": {
+    "term": "Rebellenjager",
+    "meaning": "Gevechtsscheepsklasse van de Rebellen."
+  },
+  "ftl-233": {
+    "term": "Elitejager",
+    "meaning": "Klasse van vijandelijke elitejagers."
+  },
+  "ftl-234": {
+    "term": "Rebellentransportschip",
+    "meaning": "Transportscheepsklasse van de Rebellen."
+  },
+  "ftl-235": {
+    "term": "Vlaggenschip in aanbouw",
+    "meaning": "Onvoltooid vlaggenschip dat vóór het laatste gevecht wordt aangetroffen."
+  },
+  "ftl-236": {
+    "term": "Kapitein Nights",
+    "meaning": "Mannelijk; hij/hem. Slug-piraat die het bevel voert over De Zwarte Raaf; rekt s-klanken."
+  },
+  "ftl-237": {
+    "term": "De Zwarte Raaf",
+    "meaning": "Slug-piratenschip van kapitein Nights."
+  },
+  "ftl-238": {
+    "term": "Slug-rijk",
+    "meaning": "Staat waaraan een Slug-afperser eist dat de speler trouw zweert."
+  },
+  "ftl-239": {
+    "term": "Toezichthouder van het Slug-rijk",
+    "meaning": "Mannelijk; hij/hem. Slug die is aangesteld om de beweerde trouw van de speler te controleren."
+  },
+  "ftl-240": {
+    "term": "Het Grote Oog",
+    "meaning": "Monoliet op een zwerfplaneet, verbonden met een oeroude buitenaardse stem."
+  },
+  "ftl-241": {
+    "term": "Zoltan-oudste",
+    "meaning": "Spreker die het Grote Oog introduceert. Gender en voornaamwoorden staan niet vast; behoud de bronfeiten en gebruik elders neutrale formuleringen."
+  },
+  "ftl-242": {
+    "term": "Federatiebasis",
+    "meaning": "Geallieerde basis die het laatste gevecht met het vlaggenschip moet overleven."
+  },
+  "ftl-243": {
+    "term": "Antischeepsbatterij",
+    "meaning": "Planetaire artillerie, afgekort ASB; de doelkeuze kan een van beide partijen bevoordelen of beide bedreigen."
+  },
+  "ftl-244": {
+    "term": "Federatie-Mantis-oorlog",
+    "meaning": "Oorlog uit het verleden die verband houdt met een Engi-uitrustingsvoorraad."
+  },
+  "ftl-245": {
+    "term": "Terraformeringsteam C12 van de Federatie",
+    "meaning": "Onderzoeksteam op een station dat hulp bij terraformering vraagt."
+  },
+  "ftl-246": {
+    "term": "Wet ter bescherming van natuurlijke mineralen",
+    "meaning": "Zoltan-wet die wordt aangehaald om het in beslag nemen van wapens nabij een mijnbouwgebied te rechtvaardigen."
+  },
+  "ftl-247": {
+    "term": "FHA-wet 22",
+    "meaning": "Wet die in een geautomatiseerde quarantainewaarschuwing wordt aangehaald; de afkorting wordt in dat bericht niet voluit geschreven."
+  },
+  "ftl-248": {
+    "term": "Quarantaineniveau 5",
+    "meaning": "Quarantaineclassificatie die in een geautomatiseerde planetaire waarschuwing wordt herhaald."
+  },
+  "ftl-249": {
+    "term": "Oom Joes reparatiewinkel",
+    "meaning": "Reparatiebedrijf waarvoor reclame wordt gemaakt; Oom is onderdeel van de naam en stelt de identiteit van de spreker niet vast."
+  },
+  "ftl-250": {
+    "term": "Casvagarische zeeslak",
+    "meaning": "Dier in een vergelijking over ergens overduidelijk niet tussen passen."
+  },
+  "ftl-251": {
+    "term": "Plutoniaanse garnalenstoofpot",
+    "meaning": "Gerecht in de vergelijking met de Casvagarische zeeslak."
+  },
+  "ftl-252": {
+    "term": "ABADOTH",
+    "meaning": "Correct wachtwoord dat een stervende overlevende zich herinnert en doorgeeft; te onderscheiden van beide afleiders."
+  },
+  "ftl-253": {
+    "term": "ABATODH",
+    "meaning": "Onjuist wachtwoordalternatief waarin letters van ABADOTH zijn verwisseld."
+  },
+  "ftl-254": {
+    "term": "ANODYNE",
+    "meaning": "Nog een onjuist wachtwoordalternatief; te onderscheiden van ABADOTH."
+  },
+  "ftl-255": {
+    "term": "Romp",
+    "meaning": "De buitenste structuur van het schip en de algehele structurele toestand ervan."
+  },
+  "ftl-256": {
+    "term": "Systeemschade",
+    "meaning": "Schade aan het systeem of subsysteem van een kamer; te onderscheiden van romp- en bemanningsschade."
+  },
+  "ftl-257": {
+    "term": "Bemanningsschade",
+    "meaning": "Schade aan de gezondheid van bemanningsleden; te onderscheiden van scheepsschade."
+  },
+  "ftl-258": {
+    "term": "Straal",
+    "meaning": "Wapentype dat een traject over kamers trekt; schade wordt doorgaans per geraakte kamer uitgedrukt."
+  },
+  "ftl-259": {
+    "term": "Teleporterende bom",
+    "meaning": "Wapentype dat een effect rechtstreeks in een kamer aflevert; gewone schilden houden het niet tegen."
+  },
+  "ftl-260": {
+    "term": "Laser",
+    "meaning": "Familie van projectielwapens; te onderscheiden van stralen met een ononderbroken traject."
+  },
+  "ftl-261": {
+    "term": "Scherven",
+    "meaning": "Verspreide projectielaanval die op een gebied wordt gericht in plaats van precies op één punt."
+  },
+  "ftl-262": {
+    "term": "Keten",
+    "meaning": "Wapengedrag dat door opeenvolgend vuren verbetert, in plaats van schoten op te slaan."
+  },
+  "ftl-263": {
+    "term": "Opladen",
+    "meaning": "Wapengedrag waarbij meerdere schoten worden opgeslagen voordat ze worden afgevuurd."
+  },
+  "ftl-264": {
+    "term": "Automatisch vuren",
+    "meaning": "Modus die gereedstaande wapens herhaaldelijk op hun geselecteerde doelen afvuurt."
+  },
+  "ftl-265": {
+    "term": "Pantserdeuren",
+    "meaning": "Verbeterde deuren die indringers en de verspreiding van vuur hinderen."
+  },
+  "ftl-266": {
+    "term": "Bemand",
+    "meaning": "Toestand van een systeem dat door bemanning wordt bediend; te onderscheiden van alleen stroomtoevoer."
+  },
+  "ftl-267": {
+    "term": "Van stroom voorzien",
+    "meaning": "Ontvangt systeemstroom; te onderscheiden van ingezet of bemand."
+  },
+  "ftl-268": {
+    "term": "Kamer zonder systeem",
+    "meaning": "Kamer zonder systeem én zonder subsysteem; van belang voor extra rompschade."
+  },
+  "ftl-269": {
+    "term": "Zonnevlammen",
+    "meaning": "Stellair gevaar dat branden en rompschade veroorzaakt."
+  },
+  "ftl-270": {
+    "term": "Langeafstandsbaken",
+    "meaning": "Uitgangsbaken van een sector dat reizen naar de volgende sector mogelijk maakt."
+  },
+  "ftl-271": {
+    "term": "Type A",
+    "meaning": "Eerste scheepsindeling; geen uitrustingsniveau."
+  },
+  "ftl-272": {
+    "term": "Type B",
+    "meaning": "Tweede scheepsindeling; geen uitrustingsniveau."
+  },
+  "ftl-273": {
+    "term": "Type C",
+    "meaning": "Derde indeling voor daarvoor geschikte scheepsklassen; Kristal- en Lanius-schepen hebben geen Type C."
+  },
+  "ftl-274": {
+    "term": "Anonieme gebeurtenissprekers",
+    "meaning": "Rollen binnen afzonderlijke scènes, niet één terugkerend persoon. Behoud expliciete voornaamwoorden, identiteit, wie welke handeling verricht en het aantal deelnemers; gebruik anders neutrale formuleringen."
+  },
+  "ftl-275": {
+    "term": "Bemanning",
+    "meaning": "Door de speler gekozen en gerekruteerd personeel. Namen en individuele genderaanduidingen variëren; leid die niet af uit soort of beroep."
+  },
+  "ftl-276": {
+    "term": "Zoltan-vredesgezant",
+    "meaning": "Schip of vertegenwoordiger van de vredesdelegatie, afhankelijk van de context; Gezant is ook de naam van een rekruteerbaar bemanningslid."
+  },
+  "ftl-277": {
+    "term": "Kristallijne wetenschapper",
+    "meaning": "Spreker in een onderzoeksfaciliteit die geïnteresseerd is in de fysiologie van andere soorten. Behoud de voornaamwoorden uit de betreffende passage; formuleer neutraal als die ontbreken."
+  },
+  "ftl-278": {
+    "term": "Gestrande overlevende",
+    "meaning": "Reddingsrol binnen een afzonderlijke scène; sommige vertakkingen gebruiken de rekruteringsnaam Charlie en expliciet hij/hem."
+  },
+  "ftl-279": {
+    "term": "Geautomatiseerde waarschuwing",
+    "meaning": "Onpersoonlijke opgenomen mededeling; verzin geen levende spreker of gender."
+  }
+}

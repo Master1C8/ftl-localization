@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "locale": "uk",
+  "entries": 279,
+  "status": "accepted",
+  "sourceFingerprint": "97a1dc0e374d8838b4e7461593a288864a56a1c3e9f8c690b697570ed18a8e46",
+  "translationFileSha256": "25b5a1e66a89e03f3388f0d78f83449ff82b14fb9a48ad261231f9995383ed96",
+  "reviewFileSha256": "91b0a928f613f41d8b2bc4b713d5663cf11061d5e4abe8de9c6886c9f3fcdc89",
+  "decisionsFileSha256": "5705f97895529004ae629d5f841149fac1f95851b09accb574fc5e4976b0a2fb",
+  "namePolicySha256": "4f04fdd0fd9c2f1b89a7c686700e401c7993d2f98f9c3f07f1b296fad8570e8e",
+  "authority": "Owner explicitly delegated final name choices across all 22 locales to this coordinator.",
+  "decision": "Accept the reviewed candidate renderings, with surname retention for Captain Nights. The es-419, hu and sr alternatives were applied by Sol 6.1 High CLI repair tasks and reread in both affected editorial layers.",
+  "selectedNames": {
+    "ftl-001": {
+      "source": "Captain",
+      "selected": "Капітан"
+    },
+    "ftl-002": {
+      "source": "KazaaakplethKilik",
+      "selected": "КазааакплетКілік"
+    },
+    "ftl-003": {
+      "source": "Ruwen",
+      "selected": "Рувен"
+    },
+    "ftl-004": {
+      "source": "Ariadne",
+      "selected": "Аріадна"
+    },
+    "ftl-005": {
+      "source": "Slocknog",
+      "selected": "Слокног"
+    },
+    "ftl-006": {
+      "source": "Robert Smith",
+      "selected": "Роберт Сміт"
+    },
+    "ftl-007": {
+      "source": "Virus",
+      "selected": "Вірус"
+    },
+    "ftl-008": {
+      "source": "Envoy",
+      "selected": "Посланець"
+    },
+    "ftl-009": {
+      "source": "Translator",
+      "selected": "Перекладач"
+    },
+    "ftl-010": {
+      "source": "Admiral Tully",
+      "selected": "Адмірал Таллі"
+    },
+    "ftl-011": {
+      "source": "General Turzil",
+      "selected": "Генерал Турзіл"
+    },
+    "ftl-012": {
+      "source": "Grand Basilisk",
+      "selected": "Великий Василіск"
+    },
+    "ftl-013": {
+      "source": "Chief Aid",
+      "selected": "Головний помічник"
+    },
+    "ftl-014": {
+      "source": "Charlie",
+      "selected": "Чарлі"
+    },
+    "ftl-015": {
+      "source": "Dr. Jones",
+      "selected": "Доктор Джонс"
+    },
+    "ftl-019": {
+      "source": "Rockman",
+      "selected": "Каменелюд"
+    },
+    "ftl-067": {
+      "source": "Advanced Edition",
+      "selected": "Advanced Edition"
+    },
+    "ftl-072": {
+      "source": "Numa V",
+      "selected": "Нума V"
+    },
+    "ftl-073": {
+      "source": "Vrachos IV",
+      "selected": "Врахос IV"
+    },
+    "ftl-121": {
+      "source": "Halberd Beam",
+      "selected": "Промінь «Алебарда»"
+    },
+    "ftl-122": {
+      "source": "Glaive Beam",
+      "selected": "Промінь «Глефа»"
+    },
+    "ftl-126": {
+      "source": "Pike Beam",
+      "selected": "Промінь «Піка»"
+    },
+    "ftl-152": {
+      "source": "Chain Vulcan",
+      "selected": "Наростальний «Вулкан»"
+    },
+    "ftl-160": {
+      "source": "Leto Missiles",
+      "selected": "Ракети «Лето»"
+    },
+    "ftl-161": {
+      "source": "Artemis Missiles",
+      "selected": "Ракети «Артеміда»"
+    },
+    "ftl-162": {
+      "source": "Hermes Missile",
+      "selected": "Ракета «Гермес»"
+    },
+    "ftl-164": {
+      "source": "Pegasus Missile",
+      "selected": "Ракета «Пегас»"
+    },
+    "ftl-166": {
+      "source": "Swarm Missiles",
+      "selected": "Ракети «Рій»"
+    },
+    "ftl-170": {
+      "source": "The Kestrel",
+      "selected": "Боривітер"
+    },
+    "ftl-171": {
+      "source": "Red-Tail",
+      "selected": "Рудохвіст"
+    },
+    "ftl-172": {
+      "source": "The Swallow",
+      "selected": "Ластівка"
+    },
+    "ftl-173": {
+      "source": "The Torus",
+      "selected": "Тор"
+    },
+    "ftl-174": {
+      "source": "The Vortex",
+      "selected": "Вихор"
+    },
+    "ftl-175": {
+      "source": "Tetragon",
+      "selected": "Чотирикутник"
+    },
+    "ftl-176": {
+      "source": "The Osprey",
+      "selected": "Скопа"
+    },
+    "ftl-177": {
+      "source": "Nisos",
+      "selected": "Нісос"
+    },
+    "ftl-178": {
+      "source": "The Fregatidae",
+      "selected": "Фрегатові"
+    },
+    "ftl-179": {
+      "source": "The Adjudicator",
+      "selected": "Суддя"
+    },
+    "ftl-180": {
+      "source": "Noether",
+      "selected": "Нетер"
+    },
+    "ftl-181": {
+      "source": "Cerenkov",
+      "selected": "Черенков"
+    },
+    "ftl-182": {
+      "source": "The Gila Monster",
+      "selected": "Отрутозуб"
+    },
+    "ftl-183": {
+      "source": "The Basilisk",
+      "selected": "Василіск"
+    },
+    "ftl-184": {
+      "source": "The Theseus",
+      "selected": "Тесей"
+    },
+    "ftl-185": {
+      "source": "Man of War",
+      "selected": "Мен-оф-Вор"
+    },
+    "ftl-186": {
+      "source": "The Stormwalker",
+      "selected": "Бурехід"
+    },
+    "ftl-187": {
+      "source": "Ariolimax",
+      "selected": "Аріолімакс"
+    },
+    "ftl-188": {
+      "source": "Bulwark",
+      "selected": "Бастіон"
+    },
+    "ftl-189": {
+      "source": "Shivan",
+      "selected": "Шиван"
+    },
+    "ftl-190": {
+      "source": "Tektite",
+      "selected": "Тектит"
+    },
+    "ftl-191": {
+      "source": "The Nesasio",
+      "selected": "Несасіо"
+    },
+    "ftl-192": {
+      "source": "DA-SR 12",
+      "selected": "DA-SR 12"
+    },
+    "ftl-193": {
+      "source": "Simo-H",
+      "selected": "Сімо-H"
+    },
+    "ftl-194": {
+      "source": "Bravais",
+      "selected": "Браве"
+    },
+    "ftl-195": {
+      "source": "Carnelian",
+      "selected": "Сердолік"
+    },
+    "ftl-196": {
+      "source": "Kruos",
+      "selected": "Круос"
+    },
+    "ftl-197": {
+      "source": "The Shrike",
+      "selected": "Сорокопуд"
+    },
+    "ftl-209": {
+      "source": "The Last Stand",
+      "selected": "Останній рубіж"
+    },
+    "ftl-236": {
+      "source": "Captain Nights",
+      "selected": "Капітан Найтс"
+    },
+    "ftl-237": {
+      "source": "The Black Raven",
+      "selected": "Чорний крук"
+    },
+    "ftl-239": {
+      "source": "Slug Empire Overseer",
+      "selected": "Наглядач Імперії слимаків"
+    },
+    "ftl-240": {
+      "source": "Great Eye",
+      "selected": "Велике Око"
+    },
+    "ftl-241": {
+      "source": "Zoltan elder",
+      "selected": "Старійшина золтанів"
+    },
+    "ftl-243": {
+      "source": "Anti-Ship Battery",
+      "selected": "Протикорабельна батарея"
+    },
+    "ftl-245": {
+      "source": "Federation Terraforming Team C12",
+      "selected": "Команда тераформування Федерації C12"
+    },
+    "ftl-247": {
+      "source": "FHA Act 22",
+      "selected": "Закон FHA 22"
+    },
+    "ftl-249": {
+      "source": "Uncle Joe's Fix-it Shop",
+      "selected": "Ремонтна майстерня дядька Джо"
+    },
+    "ftl-250": {
+      "source": "Casvagarian Sea Slug",
+      "selected": "Касвагарський морський слимак"
+    },
+    "ftl-251": {
+      "source": "Plutonian Shrimp Stew",
+      "selected": "Рагу з плутоніанських креветок"
+    },
+    "ftl-252": {
+      "source": "ABADOTH",
+      "selected": "ABADOTH"
+    },
+    "ftl-253": {
+      "source": "ABATODH",
+      "selected": "ABATODH"
+    },
+    "ftl-254": {
+      "source": "ANODYNE",
+      "selected": "ANODYNE"
+    },
+    "ftl-274": {
+      "source": "Anonymous event speakers",
+      "selected": "Анонімні мовці подій"
+    },
+    "ftl-276": {
+      "source": "Zoltan peace envoy",
+      "selected": "Мирний посланець золтанів"
+    },
+    "ftl-277": {
+      "source": "Crystalline scientist",
+      "selected": "Кристалічний науковець"
+    },
+    "ftl-278": {
+      "source": "Stranded survivor",
+      "selected": "Покинутий уцілілий"
+    },
+    "ftl-279": {
+      "source": "Automated warning",
+      "selected": "Автоматизоване попередження"
+    }
+  },
+  "editorialEvidence": "Two actual author self-review layers recorded by the locale task; no independent review is claimed.",
+  "wordingChangedByCoordinator": false,
+  "publication": "authorized by the owner after completion; not yet applied"
+}

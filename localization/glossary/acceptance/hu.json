@@ -1,0 +1,366 @@
+{
+  "schemaVersion": 1,
+  "locale": "hu",
+  "entries": 279,
+  "status": "accepted",
+  "sourceFingerprint": "97a1dc0e374d8838b4e7461593a288864a56a1c3e9f8c690b697570ed18a8e46",
+  "translationFileSha256": "83acdefc2d5d10b4ef6c05b0308f88258fcd6eeb9932a0d2b3d8bddaff06ba84",
+  "reviewFileSha256": "26818eb374e1f82c45c0387c4022d8fb089d000743396570f7a8e8dae017ce78",
+  "decisionsFileSha256": "1759d6f7da4bae5ac445ef09881408717e165c0d86b0f3ec29cc751580e5955d",
+  "namePolicySha256": "4f04fdd0fd9c2f1b89a7c686700e401c7993d2f98f9c3f07f1b296fad8570e8e",
+  "authority": "Owner explicitly delegated final name choices across all 22 locales to this coordinator.",
+  "decision": "Accept the reviewed candidate renderings, with surname retention for Captain Nights. The es-419, hu and sr alternatives were applied by Sol 6.1 High CLI repair tasks and reread in both affected editorial layers.",
+  "selectedNames": {
+    "ftl-002": {
+      "source": "KazaaakplethKilik",
+      "selected": "KazaaakplethKilik"
+    },
+    "ftl-003": {
+      "source": "Ruwen",
+      "selected": "Ruwen"
+    },
+    "ftl-004": {
+      "source": "Ariadne",
+      "selected": "Ariadne"
+    },
+    "ftl-005": {
+      "source": "Slocknog",
+      "selected": "Slocknog"
+    },
+    "ftl-006": {
+      "source": "Robert Smith",
+      "selected": "Robert Smith"
+    },
+    "ftl-007": {
+      "source": "Virus",
+      "selected": "Vírus"
+    },
+    "ftl-008": {
+      "source": "Envoy",
+      "selected": "Követ"
+    },
+    "ftl-009": {
+      "source": "Translator",
+      "selected": "Tolmács"
+    },
+    "ftl-010": {
+      "source": "Admiral Tully",
+      "selected": "Tully admirális"
+    },
+    "ftl-011": {
+      "source": "General Turzil",
+      "selected": "Turzil tábornok"
+    },
+    "ftl-012": {
+      "source": "Grand Basilisk",
+      "selected": "Nagy Baziliszkusz"
+    },
+    "ftl-013": {
+      "source": "Chief Aid",
+      "selected": "Fősegéd"
+    },
+    "ftl-014": {
+      "source": "Charlie",
+      "selected": "Charlie"
+    },
+    "ftl-015": {
+      "source": "Dr. Jones",
+      "selected": "Dr. Jones"
+    },
+    "ftl-018": {
+      "source": "Mantis",
+      "selected": "Imádkozósáska"
+    },
+    "ftl-019": {
+      "source": "Rockman",
+      "selected": "Kőlény"
+    },
+    "ftl-020": {
+      "source": "Slug",
+      "selected": "Csiga"
+    },
+    "ftl-021": {
+      "source": "Zoltan",
+      "selected": "Zoltán"
+    },
+    "ftl-022": {
+      "source": "Crystal",
+      "selected": "Kristálylény"
+    },
+    "ftl-027": {
+      "source": "Engi Brigade",
+      "selected": "Engi Dandár"
+    },
+    "ftl-067": {
+      "source": "Advanced Edition",
+      "selected": "Advanced Edition"
+    },
+    "ftl-072": {
+      "source": "Numa V",
+      "selected": "Numa V"
+    },
+    "ftl-073": {
+      "source": "Vrachos IV",
+      "selected": "Vrachos IV"
+    },
+    "ftl-121": {
+      "source": "Halberd Beam",
+      "selected": "Alabárdsugár"
+    },
+    "ftl-122": {
+      "source": "Glaive Beam",
+      "selected": "Glévesugár"
+    },
+    "ftl-126": {
+      "source": "Pike Beam",
+      "selected": "Pikasugár"
+    },
+    "ftl-152": {
+      "source": "Chain Vulcan",
+      "selected": "Lánc-Vulcan"
+    },
+    "ftl-160": {
+      "source": "Leto Missiles",
+      "selected": "Létó rakéták"
+    },
+    "ftl-161": {
+      "source": "Artemis Missiles",
+      "selected": "Artemisz rakéták"
+    },
+    "ftl-162": {
+      "source": "Hermes Missile",
+      "selected": "Hermész rakéta"
+    },
+    "ftl-164": {
+      "source": "Pegasus Missile",
+      "selected": "Pegazus rakéta"
+    },
+    "ftl-170": {
+      "source": "The Kestrel",
+      "selected": "Vércse"
+    },
+    "ftl-171": {
+      "source": "Red-Tail",
+      "selected": "Vörösfarkú"
+    },
+    "ftl-172": {
+      "source": "The Swallow",
+      "selected": "Fecske"
+    },
+    "ftl-173": {
+      "source": "The Torus",
+      "selected": "Tórusz"
+    },
+    "ftl-174": {
+      "source": "The Vortex",
+      "selected": "Örvény"
+    },
+    "ftl-175": {
+      "source": "Tetragon",
+      "selected": "Tetragon"
+    },
+    "ftl-176": {
+      "source": "The Osprey",
+      "selected": "Halászsas"
+    },
+    "ftl-177": {
+      "source": "Nisos",
+      "selected": "Nisos"
+    },
+    "ftl-178": {
+      "source": "The Fregatidae",
+      "selected": "Fregatidae"
+    },
+    "ftl-179": {
+      "source": "The Adjudicator",
+      "selected": "Ítélő"
+    },
+    "ftl-180": {
+      "source": "Noether",
+      "selected": "Noether"
+    },
+    "ftl-181": {
+      "source": "Cerenkov",
+      "selected": "Cerenkov"
+    },
+    "ftl-182": {
+      "source": "The Gila Monster",
+      "selected": "Gilaszörny"
+    },
+    "ftl-183": {
+      "source": "The Basilisk",
+      "selected": "Baziliszkusz"
+    },
+    "ftl-184": {
+      "source": "The Theseus",
+      "selected": "Thészeusz"
+    },
+    "ftl-185": {
+      "source": "Man of War",
+      "selected": "Hadihajó"
+    },
+    "ftl-186": {
+      "source": "The Stormwalker",
+      "selected": "Viharjáró"
+    },
+    "ftl-187": {
+      "source": "Ariolimax",
+      "selected": "Ariolimax"
+    },
+    "ftl-188": {
+      "source": "Bulwark",
+      "selected": "Bástya"
+    },
+    "ftl-189": {
+      "source": "Shivan",
+      "selected": "Shivan"
+    },
+    "ftl-190": {
+      "source": "Tektite",
+      "selected": "Tektit"
+    },
+    "ftl-191": {
+      "source": "The Nesasio",
+      "selected": "Nesasio"
+    },
+    "ftl-192": {
+      "source": "DA-SR 12",
+      "selected": "DA-SR 12"
+    },
+    "ftl-193": {
+      "source": "Simo-H",
+      "selected": "Simo-H"
+    },
+    "ftl-194": {
+      "source": "Bravais",
+      "selected": "Bravais"
+    },
+    "ftl-195": {
+      "source": "Carnelian",
+      "selected": "Karneol"
+    },
+    "ftl-196": {
+      "source": "Kruos",
+      "selected": "Kruos"
+    },
+    "ftl-197": {
+      "source": "The Shrike",
+      "selected": "Gébics"
+    },
+    "ftl-209": {
+      "source": "The Last Stand",
+      "selected": "Végső helytállás"
+    },
+    "ftl-231": {
+      "source": "Rebel Rigger",
+      "selected": "Lázadó drónhordozó"
+    },
+    "ftl-232": {
+      "source": "Rebel Fighter",
+      "selected": "Lázadó harci hajó"
+    },
+    "ftl-233": {
+      "source": "Elite Fighter",
+      "selected": "Elit harci hajó"
+    },
+    "ftl-234": {
+      "source": "Rebel Transport",
+      "selected": "Lázadó szállítóhajó"
+    },
+    "ftl-236": {
+      "source": "Captain Nights",
+      "selected": "Nights kapitány"
+    },
+    "ftl-237": {
+      "source": "The Black Raven",
+      "selected": "Fekete Holló"
+    },
+    "ftl-238": {
+      "source": "Slug Empire",
+      "selected": "Csigabirodalom"
+    },
+    "ftl-239": {
+      "source": "Slug Empire Overseer",
+      "selected": "A Csigabirodalom felügyelője"
+    },
+    "ftl-240": {
+      "source": "Great Eye",
+      "selected": "Nagy Szem"
+    },
+    "ftl-241": {
+      "source": "Zoltan elder",
+      "selected": "Zoltán vén"
+    },
+    "ftl-242": {
+      "source": "Federation Base",
+      "selected": "Föderációs bázis"
+    },
+    "ftl-243": {
+      "source": "Anti-Ship Battery",
+      "selected": "Hajóelhárító üteg"
+    },
+    "ftl-244": {
+      "source": "Federation-Mantis War",
+      "selected": "Föderáció–imádkozósáska háború"
+    },
+    "ftl-245": {
+      "source": "Federation Terraforming Team C12",
+      "selected": "C12 föderációs terraformáló csapat"
+    },
+    "ftl-246": {
+      "source": "Natural Mineral Protection Act",
+      "selected": "Természetes ásványok védelméről szóló törvény"
+    },
+    "ftl-247": {
+      "source": "FHA Act 22",
+      "selected": "22. FHA-törvény"
+    },
+    "ftl-248": {
+      "source": "Quarantine Level 5",
+      "selected": "5. karanténszint"
+    },
+    "ftl-249": {
+      "source": "Uncle Joe's Fix-it Shop",
+      "selected": "Joe bácsi javítóműhelye"
+    },
+    "ftl-250": {
+      "source": "Casvagarian Sea Slug",
+      "selected": "Casvagariai tengeri csiga"
+    },
+    "ftl-251": {
+      "source": "Plutonian Shrimp Stew",
+      "selected": "Plútói garnélarákragu"
+    },
+    "ftl-252": {
+      "source": "ABADOTH",
+      "selected": "ABADOTH"
+    },
+    "ftl-253": {
+      "source": "ABATODH",
+      "selected": "ABATODH"
+    },
+    "ftl-254": {
+      "source": "ANODYNE",
+      "selected": "ANODYNE"
+    },
+    "ftl-276": {
+      "source": "Zoltan peace envoy",
+      "selected": "Zoltán békekövet"
+    },
+    "ftl-277": {
+      "source": "Crystalline scientist",
+      "selected": "Kristálylény tudós"
+    },
+    "ftl-278": {
+      "source": "Stranded survivor",
+      "selected": "Ott rekedt túlélő"
+    },
+    "ftl-279": {
+      "source": "Automated warning",
+      "selected": "Automatizált figyelmeztetés"
+    }
+  },
+  "editorialEvidence": "Two actual author self-review layers recorded by the locale task; no independent review is claimed.",
+  "wordingChangedByCoordinator": false,
+  "publication": "authorized by the owner after completion; not yet applied"
+}

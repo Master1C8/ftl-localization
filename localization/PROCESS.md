@@ -1,6 +1,6 @@
 # Shared FTL text-localization process
 
-One canonical English inventory and one universal editorial protocol apply to every locale. The current assignment is Russian, `ru`, for FTL 1.6.13 / Steam build 4710954. The owner explicitly chose text-only work and accepted unverified rendering on October 25, 2026. Runtime launch, installation, textures, video and publication are outside this assignment.
+One canonical English inventory and one universal editorial protocol apply to every locale of FTL 1.6.13 / Steam build 4710954. The completed Russian assignment retains its own evidence. On October 25, 2026 the owner extended text localization to all 21 remaining approved glossary locales and explicitly requested six concurrent CLI tasks. The owner text-only decision and accepted unverified rendering remain the scope: runtime launch, installation, textures, video and publication are excluded.
 
 | Fixed stage | FTL binding and acceptance |
 | --- | --- |
@@ -26,3 +26,15 @@ Anonymous first-person dialogue must not add gender through Russian past-tense v
 Keep a source “person” or “life” distinct from the Human species. Regression: the closest crewmember attacked by a Mantis can belong to any species. Track movement direction through an airlock: ejecting a pod puts it outside the ship; entering the airlock is a different action.
 
 Exports are written and verified in a private staging directory, then retained as an immutable input-addressed snapshot. The `generated` symlink switches only after all output hashes validate. A failed write leaves the previous snapshot selected. The one-time migration preserves the previous draft directory. `status.json` and `checkpoint.json` update afterwards and are separate from the export commit boundary; they are not a filesystem-wide transaction. Consumers must verify the snapshot manifest and current input binding.
+
+## Additional locale configuration
+
+`localization/multilingual.json` supplies the exact 21 site locales, pinned glossary snapshots and shared dependencies. Every locale follows the fixed stages above. `python3 tools/localize_locale.py --locale CODE ACTION` is the declared static-data adapter for `show`, `validate`, `decisions-check`, `build` and `verify-export`. It reuses the original byte-span writer, parser, exact-preservation check and immutable snapshot selection without changing the accepted Russian tools. Native runtime locale identifiers are unverified and explicitly null; static overlay labels use the exact selected site locale and do not claim native support.
+
+Each worker writes only `localization/CODE/` and, when packaging, `dist/CODE/`. Batches retain the existing list-of-alias/target-pairs schema. The shared adapter writes `technical-status.json`; the author maintains `checkpoint.json` and immutable semantic/audit evidence. The coordinator alone owns shared configuration, the global checkpoint and every Git operation. Parallel locale tasks must not stage, commit or modify shared helpers. Freeze dependencies for the entire live run; a necessary shared repair requires reconciliation of every active reader before mutation.
+
+Before ordinary translation, all 13 source special-scene groups require actual reviewed target rows in `special-scene-decisions.json`, not just a registry or adaptation promise. Use the shared registry's complete occurrence sets. Decisions include `locale`, `registrySha256`, `glossarySha256`, `status: reviewed`, and `cases`; each case has `id`, `reviewed: true`, `targetRows` with stable `id`/`target`, `understandingAndEffect`, `identityAndAdapterContract`, `positiveAcceptance`, `negativeAcceptance`, and `runtimeStatus`. Overlapping groups reuse exactly the same authored target for the same ID. The validator checks coverage and bindings; only an actual model read establishes editorial review.
+
+The owner explicitly approved retaining `Tuco` and `Kaaazthwak` in Latin spelling in all remaining locales, with neutral agreement and no inferred gender. This local supplement does not change the canonical glossary. Preserve Kaaazthwak's third-person self-reference. Other names follow the accepted locale glossary.
+
+The shared feasibility matrix records every new locale as runtime/visual not-run under the owner's text-only risk decision. No locale inherits Cyrillic, Latin, CJK or RTL rendering evidence from another. Author completion and independent diff acceptance are separate; the owner request for parallel CLI tasks permits independently assigned review tasks, with no nested delegation. Static packages must retain pending rendering and release states honestly.

@@ -1,0 +1,1118 @@
+{
+  "ftl-001": {
+    "term": "Kapitán",
+    "meaning": "Hráčská role oslovovaná ve druhé osobě; ve vyprávění nemá pevně danou pojmenovanou identitu."
+  },
+  "ftl-002": {
+    "term": "KazaaakplethKilik",
+    "meaning": "Muž; zájmena on/jeho. Zloděj a kapitán z druhu kudlanek; po náboru se člen posádky jmenuje Kazaaak."
+  },
+  "ftl-003": {
+    "term": "Ruwen",
+    "meaning": "Oživený krystalín z poškozené stázové kapsle. Gender ani zájmena nejsou doloženy; volit neutrální formulace."
+  },
+  "ftl-004": {
+    "term": "Ariadne",
+    "meaning": "Žena; zájmena ona/její. Pasažérka z druhu skalňáků, která se brání sňatku s Velkým baziliškem."
+  },
+  "ftl-005": {
+    "term": "Slocknog",
+    "meaning": "Muž; zájmena on/jeho. Slimák, kterého lze naverbovat; v dialozích protahuje hlásku s."
+  },
+  "ftl-006": {
+    "term": "Robert Smith",
+    "meaning": "Muž; zájmena on/jeho. Příslušník druhu kudlanek, který věří, že je člověk; zachovat tuto mylnou představu o vlastní identitě."
+  },
+  "ftl-007": {
+    "term": "Virus",
+    "meaning": "Počítačový virus schopný znovu vytvořit člena posádky druhu engi; zároveň jméno této naverbované postavy. Gender ani zájmena nejsou doloženy; volit neutrální formulace."
+  },
+  "ftl-008": {
+    "term": "Vyslanec",
+    "meaning": "Zoltanská postava zastupující mírovou delegaci; lze ji naverbovat. Gender ani zájmena nejsou doloženy; volit neutrální formulace."
+  },
+  "ftl-009": {
+    "term": "Překladač",
+    "meaning": "Postava druhu lanius, kterou lze naverbovat a která je mylně považována za překladatelské zařízení. Gender ani zájmena nejsou doloženy; volit neutrální formulace."
+  },
+  "ftl-010": {
+    "term": "Admirál Tully",
+    "meaning": "Při závěrečné poradě vystupuje v hodnosti admirála Federace. Gender ani zájmena nejsou doloženy; volit neutrální formulace."
+  },
+  "ftl-011": {
+    "term": "Generál Turzil",
+    "meaning": "Při závěrečné poradě vystupuje v hodnosti generála Brigády engi. Gender ani zájmena nejsou doloženy; volit neutrální formulace."
+  },
+  "ftl-012": {
+    "term": "Velký bazilišek",
+    "meaning": "Muž; přivlastňovací zájmeno jeho. Vládce skalňáků a zamýšlený manžel Ariadne; odlišovat od lodi Bazilišek."
+  },
+  "ftl-013": {
+    "term": "Hlavní pobočník",
+    "meaning": "Postava hovořící jménem Velkého baziliška. Ve zdroji je psáno Aid; gender ani zájmena nejsou doloženy; volit neutrální formulace."
+  },
+  "ftl-014": {
+    "term": "Charlie",
+    "meaning": "Muž; zájmena on/jeho ve větvích s uvízlým přeživším. Náborové jméno používané v alternativních vyústěních příběhu přeživšího."
+  },
+  "ftl-015": {
+    "term": "Dr. Jones",
+    "meaning": "Zachráněná přeživší postava ze stanice; gender ani zájmena nejsou doloženy; volit neutrální formulace."
+  },
+  "ftl-016": {
+    "term": "Člověk",
+    "meaning": "Druh členů posádky; dovednosti se učí o něco rychleji."
+  },
+  "ftl-017": {
+    "term": "Engi",
+    "meaning": "Odborníci na opravy; zdroj ponechává nejisté, zda je jejich podstata organická, nebo mechanická."
+  },
+  "ftl-018": {
+    "term": "Kudlanka",
+    "meaning": "Válečnický druh vynikající v boji zblízka, s rychlým pohybem a pomalými opravami."
+  },
+  "ftl-019": {
+    "term": "Skalňák",
+    "meaning": "Jednotné číslo k množnému číslu „skalňáci“; v originále Rockman, množné číslo Rockmen, také Rock. Pomalu se pohybující druh členů posádky imunní vůči ohni."
+  },
+  "ftl-020": {
+    "term": "Slimák",
+    "meaning": "Telepatický druh členů posádky, který vnímá živé bytosti a je imunní vůči ovládání mysli."
+  },
+  "ftl-021": {
+    "term": "Zoltan",
+    "meaning": "Druh členů posádky tvořených energií; dodávají energii systému v místnosti, kde se nacházejí."
+  },
+  "ftl-022": {
+    "term": "Krystalín",
+    "meaning": "Dávní příbuzní skalňáků, nazývaní také krystalické bytosti; mají schopnost Uzamčení."
+  },
+  "ftl-023": {
+    "term": "Lanius",
+    "meaning": "Anaerobní druh sbírající kov; odčerpává kyslík z místnosti a přežívá bez něj."
+  },
+  "ftl-024": {
+    "term": "Federace",
+    "meaning": "Politická a vojenská organizace na straně hráče; nazývaná také Galaktická federace."
+  },
+  "ftl-025": {
+    "term": "Povstalci",
+    "meaning": "Povstalecká frakce pronásledující hráče a bojující proti Federaci."
+  },
+  "ftl-026": {
+    "term": "Povstalecká flotila",
+    "meaning": "Pronásledující síly postupující po mapě majáků."
+  },
+  "ftl-027": {
+    "term": "Brigáda engi",
+    "meaning": "Síly, které při závěrečné poradě zastupuje postava generála Turzila."
+  },
+  "ftl-028": {
+    "term": "Povstalecká vlajková loď",
+    "meaning": "Závěrečná nepřátelská válečná loď; jejím zničením je splněn cíl mise."
+  },
+  "ftl-029": {
+    "term": "Pohon FTL",
+    "meaning": "Nadsvětelný pohon používaný ke skokům mezi majáky."
+  },
+  "ftl-030": {
+    "term": "Palivo FTL",
+    "meaning": "Spotřební surovina pro pohon FTL; jedna jednotka na skok."
+  },
+  "ftl-031": {
+    "term": "Šrot",
+    "meaning": "Získaný materiál používaný jako hlavní platidlo při nákupech a vylepšování."
+  },
+  "ftl-032": {
+    "term": "Raketa",
+    "meaning": "Společná zásoba munice spotřebovávaná raketovými zbraněmi a většinou bomb."
+  },
+  "ftl-033": {
+    "term": "Součástka dronu",
+    "meaning": "Surovina spotřebovaná při nasazení dronu podle schématu nebo při zahájení hackování."
+  },
+  "ftl-034": {
+    "term": "Reaktor",
+    "meaning": "Zdroj energie přidělované systémům; subsystémy příděl energie z reaktoru nepotřebují."
+  },
+  "ftl-035": {
+    "term": "Záložní baterie",
+    "meaning": "Subsystém dočasně dodávající dodatečnou energii po dobu 30 sekund."
+  },
+  "ftl-036": {
+    "term": "Maskování",
+    "meaning": "Systém, který během činnosti zvyšuje šanci na úhyb a brání zaměření nepřátelskými zbraněmi."
+  },
+  "ftl-037": {
+    "term": "Klonovací komora",
+    "meaning": "Klonuje mrtvé členy posádky s postihem k dovednostem; při skocích poskytuje pasivní léčení. Nahrazuje ošetřovnu."
+  },
+  "ftl-038": {
+    "term": "Dveřní systém",
+    "meaning": "Ovládá dveře; vylepšení vytvářejí pancéřové dveře, které brání vetřelcům v postupu a zpomalují šíření ohně."
+  },
+  "ftl-039": {
+    "term": "Řízení dronů",
+    "meaning": "Systém napájející nasazené drony."
+  },
+  "ftl-040": {
+    "term": "Motory",
+    "meaning": "Systém umožňující nabíjení pohonu FTL a přispívající k šanci na úhyb."
+  },
+  "ftl-041": {
+    "term": "Hackování",
+    "meaning": "Narušení jednoho cílového systému pomocí dronu; také uzamyká dveře dané místnosti."
+  },
+  "ftl-042": {
+    "term": "Ošetřovna",
+    "meaning": "Systém místnosti, který léčí přátelské členy posádky uvnitř; nelze jej mít současně s klonovací komorou."
+  },
+  "ftl-043": {
+    "term": "Ovládání mysli",
+    "meaning": "Systém dočasně měnící nepřátelského člena posádky ve spojence, pokud na něj tato schopnost působí; slimáci jsou imunní."
+  },
+  "ftl-044": {
+    "term": "Kyslík",
+    "meaning": "Systém podpory života doplňující na lodi dýchatelný vzduch."
+  },
+  "ftl-045": {
+    "term": "Pilotáž",
+    "meaning": "Subsystém umožňující skoky a úhyby; vylepšený autopilot poskytuje určitou šanci na úhyb i bez obsluhy."
+  },
+  "ftl-046": {
+    "term": "Senzory",
+    "meaning": "Subsystém odhalující vnitřek lodí a informace o nepříteli."
+  },
+  "ftl-047": {
+    "term": "Štíty",
+    "meaning": "Systém vytvářející běžné štítové bariéry, z nichž každá dokáže zastavit jednu střelu."
+  },
+  "ftl-048": {
+    "term": "Teleportér posádky",
+    "meaning": "Systém přepravující posádku k výsadku na jiné plavidlo."
+  },
+  "ftl-049": {
+    "term": "Řízení zbraní",
+    "meaning": "Systém napájející osazené zbraně."
+  },
+  "ftl-050": {
+    "term": "Dělostřelecký paprsek",
+    "meaning": "Automaticky vystřelovaný paprsek pronikající štíty; odlišovat od ručně zaměřovaných paprskových zbraní."
+  },
+  "ftl-051": {
+    "term": "Šrapnelové dělostřelectvo",
+    "meaning": "Automaticky střílející dělostřelectvo vypouštějící sedm šrapnelových projektilů."
+  },
+  "ftl-052": {
+    "term": "Uzamčení",
+    "meaning": "Schopnost krystalínů uzavřít místnost tak, aby do ní ani z ní nebylo možné projít."
+  },
+  "ftl-053": {
+    "term": "Iontové poškození",
+    "meaning": "Poškození dočasně vyřazující napájení systému, odlišné od ničení trupu nebo systémů."
+  },
+  "ftl-054": {
+    "term": "Šance na úhyb",
+    "meaning": "Pravděpodobnost vyhnutí se příchozím útokům, u nichž je úhyb možný; ovlivňují ji pilotáž, motory a maskování."
+  },
+  "ftl-055": {
+    "term": "Průbojnost štítů",
+    "meaning": "Schopnost útoku projít štítovými bariérami."
+  },
+  "ftl-056": {
+    "term": "Průrva",
+    "meaning": "Otvor v trupu, kterým uniká vzduch; odlišovat od poškození trupu způsobeného zbraní."
+  },
+  "ftl-057": {
+    "term": "Omráčení",
+    "meaning": "Dočasné vyřazení členů posádky z činnosti; odlišovat od ovládání mysli."
+  },
+  "ftl-058": {
+    "term": "Hackovací pulz",
+    "meaning": "Interval aktivního narušování hackovacím dronem."
+  },
+  "ftl-059": {
+    "term": "Superštíty",
+    "meaning": "Zvláštní vnější vrstva štítu blokující účinky, jako je teleportace, hackování a ovládání mysli."
+  },
+  "ftl-060": {
+    "term": "Maják",
+    "meaning": "Cíl skoku na místní hvězdné mapě."
+  },
+  "ftl-061": {
+    "term": "Nouzový maják",
+    "meaning": "Signál označující místo, kde někdo může potřebovat pomoc; také signál, který může aktivovat hráč."
+  },
+  "ftl-062": {
+    "term": "Sektor",
+    "meaning": "Oblast obsahující místní síť majáků."
+  },
+  "ftl-063": {
+    "term": "Mlhovina",
+    "meaning": "Oblast mračen, která narušuje senzory a může zpomalit pronásledování flotilou; v některých sektorech je tato výhoda úkrytu menší."
+  },
+  "ftl-064": {
+    "term": "Iontová bouře",
+    "meaning": "Bouře v mlhovině, nazývaná také plazmová bouře, která snižuje kapacitu hlavního reaktoru na polovinu."
+  },
+  "ftl-065": {
+    "term": "Pulsar",
+    "meaning": "Hvězdné nebezpečí vytvářející nebezpečné elektromagnetické pulzy."
+  },
+  "ftl-066": {
+    "term": "Pole asteroidů",
+    "meaning": "Oblast vesmíru s nebezpečnými přilétajícími asteroidy."
+  },
+  "ftl-067": {
+    "term": "Advanced Edition",
+    "meaning": "Rozšířený herní obsah; odlišovat od běžných úrovní vylepšení vybavení."
+  },
+  "ftl-068": {
+    "term": "Rozšíření",
+    "meaning": "Instalovaná pasivní vylepšení lodi; odlišovat od systémů místností a nesených zbraní."
+  },
+  "ftl-069": {
+    "term": "Dovednosti posádky",
+    "meaning": "Zdatnost v úkolech posádky získávaná zkušenostmi."
+  },
+  "ftl-070": {
+    "term": "Zpět na stanoviště",
+    "meaning": "Příkaz vracející posádku na dříve uložené pozice."
+  },
+  "ftl-071": {
+    "term": "Energetický nápor",
+    "meaning": "Varování před blížícím se mohutným náporem, včetně zvláštních útoků vlajkové lodi."
+  },
+  "ftl-072": {
+    "term": "Numa V",
+    "meaning": "Svět skalňáků spojený s Velkým baziliškem a událostí kolem sňatku Ariadne."
+  },
+  "ftl-073": {
+    "term": "Vrachos IV",
+    "meaning": "Svět uvedený v popisu druhu skalňáků."
+  },
+  "ftl-074": {
+    "term": "Dálkové skenery",
+    "meaning": "Rozšíření odhalující další informace o blízkých majácích."
+  },
+  "ftl-075": {
+    "term": "Automatický přebíječ",
+    "meaning": "Rozšíření zkracující dobu mezi výstřely zbraní."
+  },
+  "ftl-076": {
+    "term": "Záložní banka DNA",
+    "meaning": "Rozšíření uchovávající uložené členy posádky, když klonovací komora není napájena nebo je rozbitá."
+  },
+  "ftl-077": {
+    "term": "Nabíječka baterie",
+    "meaning": "Rozšíření zkracující dobu blokace záložní baterie na polovinu."
+  },
+  "ftl-078": {
+    "term": "Nenápadné zbraně",
+    "meaning": "Rozšíření bránící tomu, aby střelba ze zbraní narušovala maskování."
+  },
+  "ftl-079": {
+    "term": "Feromony kudlanek",
+    "meaning": "Rozšíření zvyšující rychlost pohybu posádky."
+  },
+  "ftl-080": {
+    "term": "Krystalická pomsta",
+    "meaning": "Rozšíření, které může vypustit krystalový úlomek, když loď utrpí poškození."
+  },
+  "ftl-081": {
+    "term": "Rušička obrany",
+    "meaning": "Rozšíření bránící nepřátelským obranným dronům v zaměřování cílů."
+  },
+  "ftl-082": {
+    "term": "Rameno pro sběr dronů",
+    "meaning": "Rozšíření, které po skoku FTL získává zpět znovu použitelné součástky dronů."
+  },
+  "ftl-083": {
+    "term": "Posilovač reaktoru dronů",
+    "meaning": "Rozšíření zvyšující rychlost pohybu palubních dronů."
+  },
+  "ftl-084": {
+    "term": "Zoltanský štít",
+    "meaning": "Rozšíření poskytující vnější štít dobíjený skoky FTL."
+  },
+  "ftl-085": {
+    "term": "Replikátor výbušnin",
+    "meaning": "Rozšíření dávající zbraním využívajícím raketovou munici šanci, že munici nespotřebují."
+  },
+  "ftl-086": {
+    "term": "Hašení požárů",
+    "meaning": "Rozšíření automaticky hasící požáry na palubě lodi."
+  },
+  "ftl-087": {
+    "term": "Klamné bóje",
+    "meaning": "Rozšíření zdržující pronásledování povstalci na začátku sektoru."
+  },
+  "ftl-088": {
+    "term": "Urychlovač nabíjení FTL",
+    "meaning": "Rozšíření urychlující nabíjení pohonu FTL."
+  },
+  "ftl-089": {
+    "term": "Rušička FTL",
+    "meaning": "Rozšíření zpomalující nabíjení nepřátelského pohonu FTL."
+  },
+  "ftl-090": {
+    "term": "Pokr. navigace FTL",
+    "meaning": "Rozšíření umožňující skoky přímo k dříve navštíveným majákům."
+  },
+  "ftl-091": {
+    "term": "Hackovací omráčení",
+    "meaning": "Rozšíření omračující posádku v místnosti během hackovacího pulzu."
+  },
+  "ftl-092": {
+    "term": "Obrácené iontové pole",
+    "meaning": "Rozšíření poskytující šanci zabránit příchozímu iontovému poškození."
+  },
+  "ftl-093": {
+    "term": "Skener živých bytostí",
+    "meaning": "Rozšíření odhalující živé bytosti i bez funkčních senzorů."
+  },
+  "ftl-094": {
+    "term": "Rozptyl léčebných robotů engi",
+    "meaning": "Rozšíření poskytující léčení ošetřovny i mimo její místnost, avšak nižší rychlostí."
+  },
+  "ftl-095": {
+    "term": "Nouzové respirátory",
+    "meaning": "Rozšíření snižující poškození posádky z nedostatku kyslíku na polovinu."
+  },
+  "ftl-096": {
+    "term": "Opravárenské rameno",
+    "meaning": "Rozšíření směňující část sebraného šrotu za opravy trupu."
+  },
+  "ftl-097": {
+    "term": "Pancéřování skalňáků",
+    "meaning": "Rozšíření občas zabraňující poškození trupu; zasažené systémy mohou být přesto poškozeny."
+  },
+  "ftl-098": {
+    "term": "Rameno pro sběr šrotu",
+    "meaning": "Rozšíření zvyšující zisk šrotu."
+  },
+  "ftl-099": {
+    "term": "Urychlovač dobíjení štítů",
+    "meaning": "Rozšíření urychlující dobíjení běžných štítů."
+  },
+  "ftl-100": {
+    "term": "Opravný gel slimáků",
+    "meaning": "Rozšíření automaticky opravující průrvy v trupu."
+  },
+  "ftl-101": {
+    "term": "Poškozená stázová kapsle",
+    "meaning": "Mimozemský stázový artefakt obsahující krystalína; předmět úkolu, nikoli funkční pasivní vylepšení."
+  },
+  "ftl-102": {
+    "term": "Titanové kryty systémů",
+    "meaning": "Rozšíření občas zabraňující poškození systémů; trup může být přesto poškozen."
+  },
+  "ftl-103": {
+    "term": "Rekonstrukční teleportace",
+    "meaning": "Rozšíření zcela léčící členy posádky během teleportace."
+  },
+  "ftl-104": {
+    "term": "Přednabíječ zbraní",
+    "meaning": "Rozšíření připravující zbraně ke střelbě ihned po skoku FTL."
+  },
+  "ftl-105": {
+    "term": "Obcházení zoltanského štítu",
+    "meaning": "Rozšíření umožňující teleportaci posádky a bomb i ovládání mysli skrze superštíty."
+  },
+  "ftl-106": {
+    "term": "Dron proti bojovým dronům",
+    "meaning": "Dron omračující útočící bojové drony."
+  },
+  "ftl-107": {
+    "term": "Protipěchotní dron",
+    "meaning": "Palubní dron bojující s vetřelci."
+  },
+  "ftl-108": {
+    "term": "Výsadkový dron",
+    "meaning": "Dron prorážející trup nepřátelské lodi a pronikající na její palubu."
+  },
+  "ftl-109": {
+    "term": "Iontový výsadkový dron",
+    "meaning": "Výsadkový dron ionizující nepřátelské systémy."
+  },
+  "ftl-110": {
+    "term": "Bojový dron I",
+    "meaning": "Vnější dron opakovaně střílející na nepřátelskou loď."
+  },
+  "ftl-111": {
+    "term": "Bojový dron II",
+    "meaning": "Protějšek bojového dronu I, který se rychleji pohybuje a rychleji střílí."
+  },
+  "ftl-112": {
+    "term": "Protilodní paprskový dron I",
+    "meaning": "Vnější dron opakovaně útočící malým paprskem."
+  },
+  "ftl-113": {
+    "term": "Protilodní paprskový dron II",
+    "meaning": "Vnější dron útočící větším paprskem než protilodní paprskový dron I."
+  },
+  "ftl-114": {
+    "term": "Protilodní zápalný dron",
+    "meaning": "Vnější paprskový dron zakládající požáry."
+  },
+  "ftl-115": {
+    "term": "Obranný dron I",
+    "meaning": "Obranný dron zachycující rakety, asteroidy a šrapnelové úlomky."
+  },
+  "ftl-116": {
+    "term": "Obranný dron II",
+    "meaning": "Rychlejší obranný dron, který zachycuje také laserové střely."
+  },
+  "ftl-117": {
+    "term": "Posilovač štítu",
+    "meaning": "Dron pravidelně vytvářející vnější štítovou bariéru; upravená verze potřebuje méně energie."
+  },
+  "ftl-118": {
+    "term": "Dron pro opravy systémů",
+    "meaning": "Palubní dron opravující poškozené systémy."
+  },
+  "ftl-119": {
+    "term": "Oprava trupu",
+    "meaning": "Dron opravující poškození trupu za cenu součástky dronu."
+  },
+  "ftl-120": {
+    "term": "Minipaprsek",
+    "meaning": "Malý paprsek způsobující jeden bod poškození za každou zasaženou místnost."
+  },
+  "ftl-121": {
+    "term": "Paprsek Halapartna",
+    "meaning": "Paprsek způsobující dva body poškození za každou zasaženou místnost."
+  },
+  "ftl-122": {
+    "term": "Paprsek Gléva",
+    "meaning": "Silný paprsek způsobující tři body poškození za každou zasaženou místnost."
+  },
+  "ftl-123": {
+    "term": "Protiposádkový paprsek",
+    "meaning": "Paprsek poškozující posádku bez fyzického poškození lodi."
+  },
+  "ftl-124": {
+    "term": "Zápalný paprsek",
+    "meaning": "Paprsek zakládající požáry bez přímého fyzického poškození."
+  },
+  "ftl-125": {
+    "term": "Protitrupový paprsek",
+    "meaning": "Paprsek způsobující dodatečné poškození trupu v místnostech bez systémů."
+  },
+  "ftl-126": {
+    "term": "Paprsek Píka",
+    "meaning": "Paprsek s dlouhou dráhou způsobující jeden bod poškození za každou zasaženou místnost."
+  },
+  "ftl-127": {
+    "term": "Malá bomba",
+    "meaning": "Teleportační bomba poškozující systémy a posádku, ale ne trup; lze ji zaměřit na hráčovu loď."
+  },
+  "ftl-128": {
+    "term": "Průrazná bomba I",
+    "meaning": "Teleportační bomba způsobující poškození systému a průrvu v trupu."
+  },
+  "ftl-129": {
+    "term": "Průrazná bomba II",
+    "meaning": "Pomalejší průrazná bomba s větším poškozením systémů a posádky než verze I."
+  },
+  "ftl-130": {
+    "term": "Zápalná bomba",
+    "meaning": "Teleportační zápalná bomba."
+  },
+  "ftl-131": {
+    "term": "Léčebná dávka",
+    "meaning": "Teleportační jednotka léčící přátelskou posádku v cílové místnosti."
+  },
+  "ftl-132": {
+    "term": "Opravná dávka",
+    "meaning": "Teleportační jednotka s nanoboty opravující poškození systému v místnosti."
+  },
+  "ftl-133": {
+    "term": "Iontová bomba",
+    "meaning": "Teleportační bomba způsobující systémům iontové poškození."
+  },
+  "ftl-134": {
+    "term": "Krystalická uzamykací bomba",
+    "meaning": "Teleportační bomba uzavírající místnost bez způsobení poškození."
+  },
+  "ftl-135": {
+    "term": "Omračující bomba",
+    "meaning": "Teleportační bomba ionizující systém a omračující veškerou posádku v jeho místnosti."
+  },
+  "ftl-136": {
+    "term": "Krystalová dávka I",
+    "meaning": "Zbraň vystřelující dva krystaly, které proniknou jednou vrstvou štítu."
+  },
+  "ftl-137": {
+    "term": "Krystalová dávka II",
+    "meaning": "Zbraň vystřelující tři krystaly, které proniknou jednou vrstvou štítu."
+  },
+  "ftl-138": {
+    "term": "Těžký krystal I",
+    "meaning": "Jediný těžký krystalový projektil pronikající jednou vrstvou štítu."
+  },
+  "ftl-139": {
+    "term": "Těžký krystal II",
+    "meaning": "Silnější zbraň vystřelující jediný krystal, který pronikne jednou vrstvou štítu a způsobuje průrvy."
+  },
+  "ftl-140": {
+    "term": "Iontový výboj",
+    "meaning": "Iontová zbraň s jednou střelou na výstřel, která vyřazuje napájení systému."
+  },
+  "ftl-141": {
+    "term": "Těžký iontový výboj",
+    "meaning": "Iontová zbraň způsobující dva body iontového poškození na výstřel."
+  },
+  "ftl-142": {
+    "term": "Iontový výboj II",
+    "meaning": "Rychle se dobíjející iontová zbraň s jednou střelou na výstřel."
+  },
+  "ftl-143": {
+    "term": "Řetězový iontový výboj",
+    "meaning": "Iontová zbraň, jejíž poškození roste s opakovanou střelbou."
+  },
+  "ftl-144": {
+    "term": "Akumulační iontová zbraň",
+    "meaning": "Iontová zbraň ukládající více střel před vypálením."
+  },
+  "ftl-145": {
+    "term": "Iontový omračovač",
+    "meaning": "Iontová zbraň, která také omračuje posádku v zasažené místnosti."
+  },
+  "ftl-146": {
+    "term": "Obranný laser I",
+    "meaning": "Zbraň s jednou střelou na výstřel, jejíž zkrácený název je Základní laser."
+  },
+  "ftl-147": {
+    "term": "Dvoustřelový laser",
+    "meaning": "Zbraň se dvěma střelami na výstřel, jejíž zkrácený název je Dvojité lasery."
+  },
+  "ftl-148": {
+    "term": "Dávkový laser I",
+    "meaning": "Varianta dávkového laseru se dvěma střelami."
+  },
+  "ftl-149": {
+    "term": "Dávkový laser II",
+    "meaning": "Varianta dávkového laseru se třemi střelami."
+  },
+  "ftl-150": {
+    "term": "Dávkový laser III",
+    "meaning": "Varianta dávkového laseru s pěti střelami."
+  },
+  "ftl-151": {
+    "term": "Řetězový dávkový laser",
+    "meaning": "Laser se dvěma střelami, jehož doba mezi výstřely se při opakované střelbě zkracuje."
+  },
+  "ftl-152": {
+    "term": "Řetězový Vulcan",
+    "meaning": "Laser s jednou střelou na výstřel, který při opakované střelbě zrychluje."
+  },
+  "ftl-153": {
+    "term": "Akumulační laser",
+    "meaning": "Laser ukládající až dvě střely; upravená hráčská verze potřebuje méně energie."
+  },
+  "ftl-154": {
+    "term": "Akumulační laser II",
+    "meaning": "Laser ukládající až čtyři střely."
+  },
+  "ftl-155": {
+    "term": "Těžký laser I",
+    "meaning": "Těžký laser s jednou střelou na výstřel způsobující dva body poškození."
+  },
+  "ftl-156": {
+    "term": "Těžký průbojný laser I",
+    "meaning": "Upravený těžký laser pronikající jednou vrstvou štítu."
+  },
+  "ftl-157": {
+    "term": "Těžký laser II",
+    "meaning": "Těžký laser vystřelující dvě střely v salvě."
+  },
+  "ftl-158": {
+    "term": "Protitrupový laser",
+    "meaning": "Laser způsobující dodatečné poškození trupu v místnostech bez systémů."
+  },
+  "ftl-159": {
+    "term": "Protitrupový laser II",
+    "meaning": "Protějšek protitrupového laseru se třemi střelami."
+  },
+  "ftl-160": {
+    "term": "Rakety Leto",
+    "meaning": "Raketomet s nízkým poškozením."
+  },
+  "ftl-161": {
+    "term": "Rakety Artemis",
+    "meaning": "Standardní raketomet Federace; hráčská i nepřátelská varianta mají stejný název."
+  },
+  "ftl-162": {
+    "term": "Raketa Hermes",
+    "meaning": "Raketomet způsobující tři body poškození na raketu."
+  },
+  "ftl-163": {
+    "term": "Průrazné rakety",
+    "meaning": "Raketomet s vysokým poškozením a vysokou šancí způsobit průrvu."
+  },
+  "ftl-164": {
+    "term": "Raketa Pegasus",
+    "meaning": "Raketomet vystřelující dva projektily za jednu jednotku raketové munice."
+  },
+  "ftl-165": {
+    "term": "Protitrupová raketa",
+    "meaning": "Raketomet způsobující dodatečné poškození trupu v místnostech bez systémů."
+  },
+  "ftl-166": {
+    "term": "Rojové rakety",
+    "meaning": "Akumulační raketomet vystřelující až tři projektily za jednu jednotku raketové munice."
+  },
+  "ftl-167": {
+    "term": "Šrapnelové dělo I",
+    "meaning": "Šrapnelová zbraň rozptylující po ploše tři projektily, které způsobují poškození."
+  },
+  "ftl-168": {
+    "term": "Šrapnelové dělo II",
+    "meaning": "Šrapnelová zbraň rozptylující po ploše sedm projektilů, které způsobují poškození."
+  },
+  "ftl-169": {
+    "term": "Pokr. šrapnelové dělo",
+    "meaning": "Upravená šrapnelová zbraň s nízkým příkonem vystřelující tři rozptýlené projektily způsobující poškození."
+  },
+  "ftl-170": {
+    "term": "Poštolka",
+    "meaning": "Výchozí jméno křižníku třídy Poštolka v uspořádání A."
+  },
+  "ftl-171": {
+    "term": "Rudoocas",
+    "meaning": "Výchozí jméno křižníku třídy Poštolka v uspořádání B."
+  },
+  "ftl-172": {
+    "term": "Vlaštovka",
+    "meaning": "Výchozí jméno křižníku třídy Poštolka v uspořádání C."
+  },
+  "ftl-173": {
+    "term": "Torus",
+    "meaning": "Výchozí jméno křižníku engi v uspořádání A."
+  },
+  "ftl-174": {
+    "term": "Vír",
+    "meaning": "Výchozí jméno křižníku engi v uspořádání B."
+  },
+  "ftl-175": {
+    "term": "Tetragon",
+    "meaning": "Výchozí jméno křižníku engi v uspořádání C."
+  },
+  "ftl-176": {
+    "term": "Orlovec",
+    "meaning": "Výchozí jméno křižníku Federace v uspořádání A."
+  },
+  "ftl-177": {
+    "term": "Nisos",
+    "meaning": "Výchozí jméno křižníku Federace v uspořádání B."
+  },
+  "ftl-178": {
+    "term": "Fregatky",
+    "meaning": "Výchozí jméno křižníku Federace v uspořádání C."
+  },
+  "ftl-179": {
+    "term": "Soudce",
+    "meaning": "Výchozí jméno zoltanského křižníku v uspořádání A."
+  },
+  "ftl-180": {
+    "term": "Noether",
+    "meaning": "Výchozí jméno zoltanského křižníku v uspořádání B."
+  },
+  "ftl-181": {
+    "term": "Cerenkov",
+    "meaning": "Výchozí jméno zoltanského křižníku v uspořádání C."
+  },
+  "ftl-182": {
+    "term": "Korovec jedovatý",
+    "meaning": "Výchozí jméno křižníku kudlanek v uspořádání A."
+  },
+  "ftl-183": {
+    "term": "Bazilišek",
+    "meaning": "Výchozí jméno křižníku kudlanek v uspořádání B; odlišovat od Velkého baziliška."
+  },
+  "ftl-184": {
+    "term": "Théseus",
+    "meaning": "Výchozí jméno křižníku kudlanek v uspořádání C."
+  },
+  "ftl-185": {
+    "term": "Man of War",
+    "meaning": "Výchozí jméno křižníku slimáků v uspořádání A."
+  },
+  "ftl-186": {
+    "term": "Bouřný poutník",
+    "meaning": "Výchozí jméno křižníku slimáků v uspořádání B."
+  },
+  "ftl-187": {
+    "term": "Ariolimax",
+    "meaning": "Výchozí jméno křižníku slimáků v uspořádání C."
+  },
+  "ftl-188": {
+    "term": "Hradba",
+    "meaning": "Výchozí jméno křižníku skalňáků v uspořádání A."
+  },
+  "ftl-189": {
+    "term": "Shivan",
+    "meaning": "Výchozí jméno křižníku skalňáků v uspořádání B."
+  },
+  "ftl-190": {
+    "term": "Tektit",
+    "meaning": "Výchozí jméno křižníku skalňáků v uspořádání C."
+  },
+  "ftl-191": {
+    "term": "Nesasio",
+    "meaning": "Výchozí jméno maskovacího křižníku v uspořádání A."
+  },
+  "ftl-192": {
+    "term": "DA-SR 12",
+    "meaning": "Výchozí jméno maskovacího křižníku v uspořádání B."
+  },
+  "ftl-193": {
+    "term": "Simo-H",
+    "meaning": "Výchozí jméno maskovacího křižníku v uspořádání C."
+  },
+  "ftl-194": {
+    "term": "Bravais",
+    "meaning": "Výchozí jméno krystalínského křižníku v uspořádání A."
+  },
+  "ftl-195": {
+    "term": "Karneol",
+    "meaning": "Výchozí jméno krystalínského křižníku v uspořádání B."
+  },
+  "ftl-196": {
+    "term": "Kruos",
+    "meaning": "Výchozí jméno křižníku druhu lanius v uspořádání A."
+  },
+  "ftl-197": {
+    "term": "Ťuhýk",
+    "meaning": "Výchozí jméno křižníku druhu lanius v uspořádání B."
+  },
+  "ftl-198": {
+    "term": "Křižník třídy Poštolka",
+    "meaning": "Hratelná třída přestavěných bývalých lodí Federace; uspořádání A, B a C."
+  },
+  "ftl-199": {
+    "term": "Křižník engi",
+    "meaning": "Hratelná lodní třída engi s uspořádáními A, B a C."
+  },
+  "ftl-200": {
+    "term": "Křižník Federace",
+    "meaning": "Hratelná lodní třída vybavená dělostřelectvem s uspořádáními A, B a C."
+  },
+  "ftl-201": {
+    "term": "Zoltanský křižník",
+    "meaning": "Hratelná lodní třída zoltanů s uspořádáními A, B a C."
+  },
+  "ftl-202": {
+    "term": "Křižník kudlanek",
+    "meaning": "Hratelná lodní třída kudlanek s uspořádáními A, B a C."
+  },
+  "ftl-203": {
+    "term": "Křižník slimáků",
+    "meaning": "Hratelná lodní třída slimáků s uspořádáními A, B a C."
+  },
+  "ftl-204": {
+    "term": "Křižník skalňáků",
+    "meaning": "Hratelná lodní třída skalňáků s uspořádáními A, B a C."
+  },
+  "ftl-205": {
+    "term": "Maskovací křižník",
+    "meaning": "Hratelná lodní třída postavená engi s uspořádáními A, B a C."
+  },
+  "ftl-206": {
+    "term": "Krystalínský křižník",
+    "meaning": "Hratelná lodní třída krystalínů s uspořádáními A a B."
+  },
+  "ftl-207": {
+    "term": "Křižník druhu lanius",
+    "meaning": "Hratelná lodní třída druhu lanius s uspořádáními A a B."
+  },
+  "ftl-208": {
+    "term": "Prostor Federace",
+    "meaning": "Označení sektoru spojeného s Federací."
+  },
+  "ftl-209": {
+    "term": "Poslední odpor",
+    "meaning": "Závěrečný sektor se základnou Federace a bitvou s vlajkovou lodí."
+  },
+  "ftl-210": {
+    "term": "Civilní sektor",
+    "meaning": "Sektor obývaný civilisty."
+  },
+  "ftl-211": {
+    "term": "Sektor pod kontrolou engi",
+    "meaning": "Sektor ovládaný engi."
+  },
+  "ftl-212": {
+    "term": "Domovské světy engi",
+    "meaning": "Domovská oblast engi."
+  },
+  "ftl-213": {
+    "term": "Sektor pod kontrolou pirátů",
+    "meaning": "Sektor, v němž mají převahu piráti."
+  },
+  "ftl-214": {
+    "term": "Sektor pod kontrolou povstalců",
+    "meaning": "Sektor ovládaný povstalci."
+  },
+  "ftl-215": {
+    "term": "Povstalecká pevnost",
+    "meaning": "Sektor povstalecké pevnosti spojený se setkáním s rozestavěnou vlajkovou lodí."
+  },
+  "ftl-216": {
+    "term": "Sektor pod kontrolou kudlanek",
+    "meaning": "Sektor ovládaný kudlankami."
+  },
+  "ftl-217": {
+    "term": "Domovské světy kudlanek",
+    "meaning": "Domovská oblast kudlanek."
+  },
+  "ftl-218": {
+    "term": "Nezmapovaná mlhovina",
+    "meaning": "Nezmapovaný mlhovinový sektor."
+  },
+  "ftl-219": {
+    "term": "Mlhovina pod kontrolou slimáků",
+    "meaning": "Mlhovinový sektor ovládaný slimáky."
+  },
+  "ftl-220": {
+    "term": "Domovská mlhovina slimáků",
+    "meaning": "Domovská mlhovina slimáků."
+  },
+  "ftl-221": {
+    "term": "Sektor pod kontrolou zoltanů",
+    "meaning": "Sektor ovládaný zoltany."
+  },
+  "ftl-222": {
+    "term": "Domovské světy zoltanů",
+    "meaning": "Domovská oblast zoltanů."
+  },
+  "ftl-223": {
+    "term": "Sektor pod kontrolou skalňáků",
+    "meaning": "Sektor ovládaný skalňáky."
+  },
+  "ftl-224": {
+    "term": "Domovské světy skalňáků",
+    "meaning": "Domovská oblast skalňáků."
+  },
+  "ftl-225": {
+    "term": "Skryté krystalické světy",
+    "meaning": "Skrytý domovský sektor krystalických bytostí."
+  },
+  "ftl-226": {
+    "term": "Opuštěný sektor",
+    "meaning": "Opuštěná oblast spojená se sběrači druhu lanius."
+  },
+  "ftl-227": {
+    "term": "Automatická útočná loď",
+    "meaning": "Automatické útočné plavidlo povstalců; nevyplývá z toho přítomnost živé posádky."
+  },
+  "ftl-228": {
+    "term": "Automatická průzkumná loď",
+    "meaning": "Automatické průzkumné plavidlo povstalců; nevyplývá z toho přítomnost živé posádky."
+  },
+  "ftl-229": {
+    "term": "Automatická hackerská loď",
+    "meaning": "Automatické plavidlo povstalců vybavené pro hackování."
+  },
+  "ftl-230": {
+    "term": "Automatická mapovací loď",
+    "meaning": "Automatické mapovací plavidlo povstalců."
+  },
+  "ftl-231": {
+    "term": "Povstalecký nosič dronů",
+    "meaning": "Lodní třída povstaleckých nosičů dronů."
+  },
+  "ftl-232": {
+    "term": "Povstalecký stíhač",
+    "meaning": "Třída bojových lodí povstalců."
+  },
+  "ftl-233": {
+    "term": "Elitní stíhač",
+    "meaning": "Třída elitních nepřátelských stíhačů."
+  },
+  "ftl-234": {
+    "term": "Povstalecká transportní loď",
+    "meaning": "Třída transportních lodí povstalců."
+  },
+  "ftl-235": {
+    "term": "Rozestavěná vlajková loď",
+    "meaning": "Nedokončená vlajková loď, na kterou lze narazit před závěrečnou bitvou."
+  },
+  "ftl-236": {
+    "term": "Kapitán Nights",
+    "meaning": "Muž; zájmena on/jeho. Slimáčí pirát velící lodi Černý krkavec; protahuje hlásku s."
+  },
+  "ftl-237": {
+    "term": "Černý krkavec",
+    "meaning": "Slimáčí pirátská loď kapitána Nightse."
+  },
+  "ftl-238": {
+    "term": "Slimáčí říše",
+    "meaning": "Státní útvar, pro který slimáčí vyděrač vymáhá věrnost."
+  },
+  "ftl-239": {
+    "term": "Dohlížitel Slimáčí říše",
+    "meaning": "Muž; zájmena on/jeho. Slimák pověřený dohledem nad hráčovou proklamovanou věrností."
+  },
+  "ftl-240": {
+    "term": "Velké oko",
+    "meaning": "Monolit na bludné planetě spojený s dávným mimozemským hlasem."
+  },
+  "ftl-241": {
+    "term": "Zoltanský stařešina",
+    "meaning": "Postava představující Velké oko. Gender ani zájmena nejsou doloženy; zachovat fakta zdroje a v ostatních případech volit neutrální formulace."
+  },
+  "ftl-242": {
+    "term": "Základna Federace",
+    "meaning": "Spojenecká základna, která musí přežít závěrečnou bitvu s vlajkovou lodí."
+  },
+  "ftl-243": {
+    "term": "Protilodní baterie",
+    "meaning": "Planetární dělostřelectvo se zkratkou ASB; zaměřování může zvýhodnit kteroukoli stranu nebo ohrozit obě."
+  },
+  "ftl-244": {
+    "term": "Válka Federace s kudlankami",
+    "meaning": "Minulý konflikt spojený se skrýší vybavení engi."
+  },
+  "ftl-245": {
+    "term": "Terraformační tým Federace C12",
+    "meaning": "Výzkumný tým na stanici žádající o pomoc s terraformací."
+  },
+  "ftl-246": {
+    "term": "Zákon o ochraně přírodních nerostů",
+    "meaning": "Zoltanský zákon, jímž je odůvodňováno zabavení zbraní poblíž těžebního pole."
+  },
+  "ftl-247": {
+    "term": "Zákon FHA 22",
+    "meaning": "Zákon citovaný automatickým karanténním varováním; zkratka v této zprávě není rozepsána."
+  },
+  "ftl-248": {
+    "term": "Karanténa úrovně 5",
+    "meaning": "Karanténní klasifikace opakovaná automatickým planetárním varováním."
+  },
+  "ftl-249": {
+    "term": "Opravna strýčka Joea",
+    "meaning": "Opravárenský podnik z reklamy; slovo strýček je součástí názvu a neurčuje totožnost mluvčí postavy."
+  },
+  "ftl-250": {
+    "term": "Kasvagarský mořský slimák",
+    "meaning": "Živočich v přirovnání o tom, jak někdo nápadně nezapadá."
+  },
+  "ftl-251": {
+    "term": "Plutonské krevetové ragú",
+    "meaning": "Pokrm v přirovnání s kasvagarským mořským slimákem."
+  },
+  "ftl-252": {
+    "term": "ABADOTH",
+    "meaning": "Správné zapamatované heslo sdělené umírající přeživší postavou; odlišovat od obou klamných možností."
+  },
+  "ftl-253": {
+    "term": "ABATODH",
+    "meaning": "Nesprávná varianta hesla s přehozenými písmeny oproti ABADOTH."
+  },
+  "ftl-254": {
+    "term": "ANODYNE",
+    "meaning": "Další nesprávná varianta hesla; odlišovat od ABADOTH."
+  },
+  "ftl-255": {
+    "term": "Trup",
+    "meaning": "Vnější konstrukce lodi a její celková strukturální celistvost."
+  },
+  "ftl-256": {
+    "term": "Poškození systému",
+    "meaning": "Poškození systému nebo subsystému v místnosti, odlišné od poškození trupu a posádky."
+  },
+  "ftl-257": {
+    "term": "Poškození posádky",
+    "meaning": "Poškození zdraví členů posádky, odlišné od poškození lodi."
+  },
+  "ftl-258": {
+    "term": "Paprsek",
+    "meaning": "Typ zbraně s dráhou vedoucí přes místnosti; poškození se zpravidla udává za každou zasaženou místnost."
+  },
+  "ftl-259": {
+    "term": "Teleportační bomba",
+    "meaning": "Typ zbraně působící přímo v místnosti; běžné štíty ji nezastaví."
+  },
+  "ftl-260": {
+    "term": "Laser",
+    "meaning": "Skupina projektilových zbraní; odlišovat od paprsků s nepřerušenou dráhou."
+  },
+  "ftl-261": {
+    "term": "Šrapnely",
+    "meaning": "Rozptýlený projektilový útok mířený na plochu namísto přesného bodu."
+  },
+  "ftl-262": {
+    "term": "Řetězení",
+    "meaning": "Vlastnost zbraně, která se zlepšuje při opakované střelbě, namísto ukládání střel."
+  },
+  "ftl-263": {
+    "term": "Akumulace",
+    "meaning": "Vlastnost zbraně umožňující uložit více střel před vypálením."
+  },
+  "ftl-264": {
+    "term": "Automatická střelba",
+    "meaning": "Režim opakovaně střílející z připravených zbraní na jejich vybrané cíle."
+  },
+  "ftl-265": {
+    "term": "Pancéřové dveře",
+    "meaning": "Vylepšené dveře bránící vetřelcům v postupu a zpomalující šíření ohně."
+  },
+  "ftl-266": {
+    "term": "S obsluhou",
+    "meaning": "Stav systému obsluhovaného posádkou; odlišovat od pouhého napájení."
+  },
+  "ftl-267": {
+    "term": "Napájený",
+    "meaning": "Stav zařízení, které dostává napájení; odlišovat od nasazení nebo obsluhování posádkou."
+  },
+  "ftl-268": {
+    "term": "Místnost bez systému",
+    "meaning": "Místnost neobsahující systém ani subsystém; podstatná pro dodatečné poškození trupu."
+  },
+  "ftl-269": {
+    "term": "Sluneční erupce",
+    "meaning": "Hvězdné nebezpečí způsobující požáry a poškození trupu."
+  },
+  "ftl-270": {
+    "term": "Dálkový maják",
+    "meaning": "Výstupní maják sektoru umožňující cestu do dalšího sektoru."
+  },
+  "ftl-271": {
+    "term": "Typ A",
+    "meaning": "První uspořádání lodi; nejde o stupeň vybavení."
+  },
+  "ftl-272": {
+    "term": "Typ B",
+    "meaning": "Druhé uspořádání lodi; nejde o stupeň vybavení."
+  },
+  "ftl-273": {
+    "term": "Typ C",
+    "meaning": "Třetí uspořádání u lodních tříd, které je nabízejí; krystalínský křižník ani křižník druhu lanius typ C nemají."
+  },
+  "ftl-274": {
+    "term": "Anonymní mluvčí v událostech",
+    "meaning": "Role omezené na konkrétní scénu, nikoli jedna opakující se osoba. Zachovat výslovně uvedená zájmena, identitu, původce jednání a počet účastníků; jinak volit neutrální formulace."
+  },
+  "ftl-275": {
+    "term": "Posádka",
+    "meaning": "Personál vybraný a naverbovaný hráčem. Jména a individuální údaje o genderu se liší; neodvozovat je z druhu ani povolání."
+  },
+  "ftl-276": {
+    "term": "Zoltanský mírový vyslanec",
+    "meaning": "Podle kontextu loď mírové delegace nebo její zástupce; Vyslanec je také jméno naverbované postavy."
+  },
+  "ftl-277": {
+    "term": "Krystalínský vědec",
+    "meaning": "Mluvčí ve výzkumném zařízení se zájmem o fyziologii jiných druhů. Zachovat zájmena dané scény; pokud nejsou uvedena, volit neutrální formulace."
+  },
+  "ftl-278": {
+    "term": "Uvízlý přeživší",
+    "meaning": "Role zachraňované postavy omezená na konkrétní scénu; některé větve používají náborové jméno Charlie a výslovná zájmena on/jeho."
+  },
+  "ftl-279": {
+    "term": "Automatické varování",
+    "meaning": "Neosobní nahrané hlášení; nevymýšlet živého mluvčího ani gender."
+  }
+}

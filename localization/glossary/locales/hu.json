@@ -1,0 +1,1118 @@
+{
+  "ftl-001": {
+    "term": "Kapitány",
+    "meaning": "A játékos második személyben megszólított szerepe; az elbeszélés nem rendel hozzá állandó, névvel azonosított személyt."
+  },
+  "ftl-002": {
+    "term": "KazaaakplethKilik",
+    "meaning": "Férfi; a forrásban he/him névmásokkal. Imádkozósáska tolvaj és kapitány; a legénységbe felvéve a neve Kazaaak."
+  },
+  "ftl-003": {
+    "term": "Ruwen",
+    "meaning": "A sérült sztáziskapszulából újjáélesztett kristálylény. Neme és névmásai nem tisztázottak; semleges megfogalmazás használandó."
+  },
+  "ftl-004": {
+    "term": "Ariadne",
+    "meaning": "Nő; a forrásban she/her névmásokkal. Kőlény utas, aki ellenzi a Nagy Baziliszkusszal tervezett házasságát."
+  },
+  "ftl-005": {
+    "term": "Slocknog",
+    "meaning": "Férfi; a forrásban he/him névmásokkal. Felvehető csiga; beszédében elnyújtja az sz hangokat."
+  },
+  "ftl-006": {
+    "term": "Robert Smith",
+    "meaning": "Férfi; a forrásban he/him névmásokkal. Imádkozósáska, aki embernek hiszi magát; ezt a téves önazonosítást meg kell őrizni."
+  },
+  "ftl-007": {
+    "term": "Vírus",
+    "meaning": "Számítógépes vírus, amely képes egy engi legénységi tagot újraalkotni; egyben az így felvehető személy neve. Neme és névmásai nem tisztázottak; semleges megfogalmazás használandó."
+  },
+  "ftl-008": {
+    "term": "Követ",
+    "meaning": "Felvehető zoltán békeképviselő. Neme és névmásai nem tisztázottak; semleges megfogalmazás használandó."
+  },
+  "ftl-009": {
+    "term": "Tolmács",
+    "meaning": "Felvehető lanius, akit fordítóeszköznek néznek. Neme és névmásai nem tisztázottak; semleges megfogalmazás használandó."
+  },
+  "ftl-010": {
+    "term": "Tully admirális",
+    "meaning": "A Föderáció admirálisa a végső eligazításon. Neme és névmásai nem tisztázottak; semleges megfogalmazás használandó."
+  },
+  "ftl-011": {
+    "term": "Turzil tábornok",
+    "meaning": "Az Engi Dandár tábornoka a végső eligazításon. Neme és névmásai nem tisztázottak; semleges megfogalmazás használandó."
+  },
+  "ftl-012": {
+    "term": "Nagy Baziliszkusz",
+    "meaning": "Férfi; a forrásban his névmással. Kőlény uralkodó, Ariadne leendő férje; nem azonos a Baziliszkusz nevű hajóval."
+  },
+  "ftl-013": {
+    "term": "Fősegéd",
+    "meaning": "A Nagy Baziliszkusz szóvivője. A forrás írásmódja Aid; neme és névmásai nem tisztázottak; semleges megfogalmazás használandó."
+  },
+  "ftl-014": {
+    "term": "Charlie",
+    "meaning": "Férfi; az ott rekedt túlélőről szóló ágakban he/him névmásokkal. A legénységbe felvett túlélő neve különböző lehetséges kimenetelekben is Charlie."
+  },
+  "ftl-015": {
+    "term": "Dr. Jones",
+    "meaning": "Űrállomásról megmentett túlélő; neme és névmásai nem tisztázottak; semleges megfogalmazás használandó."
+  },
+  "ftl-016": {
+    "term": "Ember",
+    "meaning": "Legénységi faj; valamivel gyorsabban sajátítja el a készségeket."
+  },
+  "ftl-017": {
+    "term": "Engi",
+    "meaning": "Kiváló javítók; a forrás nem tisztázza, hogy szerves vagy gépi természetűek-e."
+  },
+  "ftl-018": {
+    "term": "Imádkozósáska",
+    "meaning": "Közelharcban erős harcos faj, amely gyorsan mozog, de lassan javít."
+  },
+  "ftl-019": {
+    "term": "Kőlény",
+    "meaning": "Az angol Rockmen egyes száma Rockman; Rock néven is szerepel. Tűzre immunis, lassan mozgó legénységi faj."
+  },
+  "ftl-020": {
+    "term": "Csiga",
+    "meaning": "Telepatikus legénységi faj, amely érzékeli az életformákat, és immunis az elmeirányításra."
+  },
+  "ftl-021": {
+    "term": "Zoltán",
+    "meaning": "Energiaalapú legénységi faj, amely energiát ad annak a rendszernek, amelyben tartózkodik."
+  },
+  "ftl-022": {
+    "term": "Kristálylény",
+    "meaning": "A kőlények ősi rokona; a forrásban Crystal és Crystalline Beings néven is szerepel. Rendelkezik a lezárás képességével."
+  },
+  "ftl-023": {
+    "term": "Lanius",
+    "meaning": "Anaerob, fémet gyűjtögető faj; kivonja a helyiség oxigénjét, és anélkül is életben marad."
+  },
+  "ftl-024": {
+    "term": "Föderáció",
+    "meaning": "A játékossal szövetséges politikai és katonai szervezet; Galaktikus Föderáció néven is szerepel."
+  },
+  "ftl-025": {
+    "term": "Lázadók",
+    "meaning": "A játékost üldöző, a Föderáció ellen harcoló felkelő frakció."
+  },
+  "ftl-026": {
+    "term": "Lázadó flotta",
+    "meaning": "A jeladótérképen előrenyomuló üldöző haderő."
+  },
+  "ftl-027": {
+    "term": "Engi Dandár",
+    "meaning": "A végső eligazításon Turzil tábornok által képviselt haderő."
+  },
+  "ftl-028": {
+    "term": "Lázadó zászlóshajó",
+    "meaning": "A végső ellenséges hadihajó; elpusztítása a küldetés célja."
+  },
+  "ftl-029": {
+    "term": "FTL-hajtómű",
+    "meaning": "A jeladók közötti ugrásokhoz használt, fénynél gyorsabb haladást lehetővé tevő hajtómű."
+  },
+  "ftl-030": {
+    "term": "FTL-üzemanyag",
+    "meaning": "Az FTL-hajtómű fogyó erőforrása; ugrásonként egy egység szükséges."
+  },
+  "ftl-031": {
+    "term": "Ócskavas",
+    "meaning": "Mentett anyag, a vásárlások és fejlesztések fő fizetőeszköze."
+  },
+  "ftl-032": {
+    "term": "Rakéta",
+    "meaning": "Közös lőszer-erőforrás, amelyet a rakétafegyverek és a legtöbb bomba fogyaszt."
+  },
+  "ftl-033": {
+    "term": "Drónalkatrész",
+    "meaning": "Drónterv bevetésekor vagy a rendszerfeltörés indításakor felhasznált erőforrás."
+  },
+  "ftl-034": {
+    "term": "Reaktor",
+    "meaning": "A rendszerek között elosztható energia forrása; az alrendszereknek nem kell reaktorenergiát kiosztani."
+  },
+  "ftl-035": {
+    "term": "Tartalék akkumulátor",
+    "meaning": "Harminc másodpercig ideiglenes többletenergiát szolgáltató alrendszer."
+  },
+  "ftl-036": {
+    "term": "Álcázás",
+    "meaning": "Aktív állapotában növeli a kitérés esélyét, és megakadályozza az ellenséges fegyverek célra állását."
+  },
+  "ftl-037": {
+    "term": "Klónozó",
+    "meaning": "A halott legénységi tagokat készségveszteséggel klónozza; ugrásokkor passzív gyógyulást biztosít. A gyengélkedő helyébe lép."
+  },
+  "ftl-038": {
+    "term": "Ajtórendszer",
+    "meaning": "Az ajtókat vezérli; fejlesztései behatolókat és a tűz terjedését akadályozó páncélajtókat hoznak létre."
+  },
+  "ftl-039": {
+    "term": "Drónvezérlés",
+    "meaning": "A bevetett drónokat energiával ellátó rendszer."
+  },
+  "ftl-040": {
+    "term": "Hajtóművek",
+    "meaning": "Lehetővé teszik az FTL-hajtómű feltöltését, és növelik a kitérés esélyét."
+  },
+  "ftl-041": {
+    "term": "Rendszerfeltörés",
+    "meaning": "Drónnal zavarja meg egy kiválasztott rendszer működését; a helyiség ajtóit is lezárja."
+  },
+  "ftl-042": {
+    "term": "Gyengélkedő",
+    "meaning": "A bent tartózkodó baráti legénységi tagokat gyógyító helyiségrendszer; a klónozóval kölcsönösen kizárják egymást."
+  },
+  "ftl-043": {
+    "term": "Elmeirányítás",
+    "meaning": "Egy alkalmas ellenséges legénységi tagot ideiglenesen szövetségessé tevő rendszer; a csigák immunisak rá."
+  },
+  "ftl-044": {
+    "term": "Oxigén",
+    "meaning": "A hajó belélegezhető levegőjét pótló létfenntartó rendszer."
+  },
+  "ftl-045": {
+    "term": "Kormányzás",
+    "meaning": "Az ugrásokat és a kitérést lehetővé tevő alrendszer; fejlesztett robotpilótája kezelő nélkül is biztosít némi kitérési esélyt."
+  },
+  "ftl-046": {
+    "term": "Érzékelők",
+    "meaning": "A hajók belsejét és az ellenségről szóló információkat feltáró alrendszer."
+  },
+  "ftl-047": {
+    "term": "Pajzsok",
+    "meaning": "Közönséges pajzsrétegeket biztosító rendszer; minden réteg egy lövést képes kivédeni."
+  },
+  "ftl-048": {
+    "term": "Legénységi teleportáló",
+    "meaning": "A legénységet egy másik hajó fedélzetére szállító rendszer."
+  },
+  "ftl-049": {
+    "term": "Fegyvervezérlés",
+    "meaning": "A felszerelt fegyvereket energiával ellátó rendszer."
+  },
+  "ftl-050": {
+    "term": "Tüzérségi sugár",
+    "meaning": "Automatikusan tüzelő, pajzsokon áthatoló sugár; különbözik a kézzel célzott sugárfegyverektől."
+  },
+  "ftl-051": {
+    "term": "Repesztüzérség",
+    "meaning": "Automatikusan tüzelő tüzérség, amely hét repeszlövedéket lő ki."
+  },
+  "ftl-052": {
+    "term": "Lezárás",
+    "meaning": "A kristálylények képessége, amely lezár egy helyiséget, megakadályozva a be- és kijutást."
+  },
+  "ftl-053": {
+    "term": "Ionsebzés",
+    "meaning": "A rendszerek energiaellátását ideiglenesen kiiktató sebzés; nem azonos a hajótest vagy a rendszerek fizikai rongálásával."
+  },
+  "ftl-054": {
+    "term": "Kitérés",
+    "meaning": "Az elkerülhető bejövő támadások előli kitérés esélye; a kormányzás, a hajtóművek és az álcázás befolyásolja."
+  },
+  "ftl-055": {
+    "term": "Pajzsátütés",
+    "meaning": "A támadás képessége a pajzsrétegeken való áthatolásra."
+  },
+  "ftl-056": {
+    "term": "Lék",
+    "meaning": "Nyílás a hajótesten, amelyen át elszökik a levegő; nem azonos a fegyver által okozott hajótestsebzéssel."
+  },
+  "ftl-057": {
+    "term": "Kábítás",
+    "meaning": "A legénység ideiglenes cselekvésképtelenné tétele; nem azonos az elmeirányítással."
+  },
+  "ftl-058": {
+    "term": "Feltörési impulzus",
+    "meaning": "A feltörődrón aktív zavarási időszaka."
+  },
+  "ftl-059": {
+    "term": "Szuperpajzsok",
+    "meaning": "Különleges külső pajzsréteg, amely többek között a teleportálást, a rendszerfeltörést és az elmeirányítást is blokkolja."
+  },
+  "ftl-060": {
+    "term": "Jeladó",
+    "meaning": "Ugrási célpont a helyi csillagtérképen."
+  },
+  "ftl-061": {
+    "term": "Vészjeladó",
+    "meaning": "Olyan helyet jelölő jelzés, ahol valakinek segítségre lehet szüksége; a játékos által bekapcsolható jelzés is."
+  },
+  "ftl-062": {
+    "term": "Szektor",
+    "meaning": "Jeladók helyi hálózatát tartalmazó térség."
+  },
+  "ftl-063": {
+    "term": "Köd",
+    "meaning": "Az érzékelőket zavaró felhőrégió, amely lassíthatja az üldöző flottát; egyes szektorok csökkentik a rejtőzés ezen előnyét."
+  },
+  "ftl-064": {
+    "term": "Ionvihar",
+    "meaning": "Ködbeli vihar, plazmavihar néven is szerepel; megfelezi a főreaktor kapacitását."
+  },
+  "ftl-065": {
+    "term": "Pulzár",
+    "meaning": "Veszélyes elektromágneses impulzusokat kibocsátó csillagászati veszélyforrás."
+  },
+  "ftl-066": {
+    "term": "Aszteroidamező",
+    "meaning": "Űrrégió veszélyes, beérkező aszteroidákkal."
+  },
+  "ftl-067": {
+    "term": "Advanced Edition",
+    "meaning": "Bővített játéktartalom; nem azonos a felszerelések szokásos fejlesztési szintjeivel."
+  },
+  "ftl-068": {
+    "term": "Hajókiegészítők",
+    "meaning": "Beépített, passzív hajófejlesztések; nem helyiségrendszerek vagy szállított fegyverek."
+  },
+  "ftl-069": {
+    "term": "Legénységi készségek",
+    "meaning": "A legénységi feladatokban tapasztalattal szerzett jártasság."
+  },
+  "ftl-070": {
+    "term": "Vissza az állomáshelyekre",
+    "meaning": "A legénységet a korábban mentett helyére visszaküldő parancs."
+  },
+  "ftl-071": {
+    "term": "Energialöket",
+    "meaning": "Erős, közelgő támadássorozatra figyelmeztető jelzés, többek között a zászlóshajó különleges támadásainál."
+  },
+  "ftl-072": {
+    "term": "Numa V",
+    "meaning": "A Nagy Baziliszkuszhoz és Ariadne házassági eseményéhez kapcsolódó kőlényvilág."
+  },
+  "ftl-073": {
+    "term": "Vrachos IV",
+    "meaning": "A kőlények fajleírásában megnevezett világ."
+  },
+  "ftl-074": {
+    "term": "Nagy hatótávú szkennerek",
+    "meaning": "A közeli jeladókról további információkat feltáró hajókiegészítő."
+  },
+  "ftl-075": {
+    "term": "Automatikus újratöltő",
+    "meaning": "A fegyverek újratöltési idejét csökkentő hajókiegészítő."
+  },
+  "ftl-076": {
+    "term": "Tartalék DNS-bank",
+    "meaning": "A tárolt legénységi tagokat a klónozó energiahiánya vagy meghibásodása esetén is megőrző hajókiegészítő."
+  },
+  "ftl-077": {
+    "term": "Akkumulátortöltő",
+    "meaning": "A tartalék akkumulátor zárolási idejét megfelező hajókiegészítő."
+  },
+  "ftl-078": {
+    "term": "Álcázott fegyverek",
+    "meaning": "Hajókiegészítő, amely megakadályozza, hogy a fegyverek tüzelése megzavarja az álcázást."
+  },
+  "ftl-079": {
+    "term": "Imádkozósáska-feromonok",
+    "meaning": "A legénység mozgási sebességét növelő hajókiegészítő."
+  },
+  "ftl-080": {
+    "term": "Kristálybosszú",
+    "meaning": "Hajókiegészítő, amely a hajó sérülésekor kristályszilánkot lőhet ki."
+  },
+  "ftl-081": {
+    "term": "Védődrón-zavaró",
+    "meaning": "Hajókiegészítő, amely megakadályozza az ellenséges védődrónok célbefogását."
+  },
+  "ftl-082": {
+    "term": "Drónvisszanyerő kar",
+    "meaning": "Az FTL-ugrás után újra felhasználható drónalkatrészeket visszanyerő hajókiegészítő."
+  },
+  "ftl-083": {
+    "term": "Drónreaktor-erősítő",
+    "meaning": "A fedélzeti drónok mozgási sebességét növelő hajókiegészítő."
+  },
+  "ftl-084": {
+    "term": "Zoltánpajzs",
+    "meaning": "Az FTL-ugrásokkor újratöltődő külső pajzsot biztosító hajókiegészítő."
+  },
+  "ftl-085": {
+    "term": "Robbanószer-sokszorosító",
+    "meaning": "Hajókiegészítő, amely esélyt ad arra, hogy a rakétalőszert használó fegyverek ne fogyasszanak lőszert."
+  },
+  "ftl-086": {
+    "term": "Tűzoltórendszer",
+    "meaning": "A fedélzeti tüzeket automatikusan eloltó hajókiegészítő."
+  },
+  "ftl-087": {
+    "term": "Elterelő bóják",
+    "meaning": "A lázadók üldözését a szektor kezdetén késleltető hajókiegészítő."
+  },
+  "ftl-088": {
+    "term": "FTL-töltésgyorsító",
+    "meaning": "Az FTL-hajtómű feltöltését gyorsító hajókiegészítő."
+  },
+  "ftl-089": {
+    "term": "FTL-zavaró",
+    "meaning": "Az ellenség FTL-hajtóművének feltöltését késleltető hajókiegészítő."
+  },
+  "ftl-090": {
+    "term": "Fejlett FTL-navigáció",
+    "meaning": "Hajókiegészítő, amely lehetővé teszi a közvetlen ugrást a korábban meglátogatott jeladókhoz."
+  },
+  "ftl-091": {
+    "term": "Feltörési kábítás",
+    "meaning": "Hajókiegészítő, amely a feltörési impulzus alatt elkábítja a helyiségben lévő legénységet."
+  },
+  "ftl-092": {
+    "term": "Fordított ionmező",
+    "meaning": "Hajókiegészítő, amely esélyt ad a bejövő ionsebzés kivédésére."
+  },
+  "ftl-093": {
+    "term": "Életforma-szkenner",
+    "meaning": "Működő érzékelők nélkül is feltárja az életformákat; hajókiegészítő."
+  },
+  "ftl-094": {
+    "term": "Engi gyógybot-szóró",
+    "meaning": "A gyengélkedő gyógyító hatását csökkentett ütemben a helyiségén kívülre is kiterjesztő hajókiegészítő."
+  },
+  "ftl-095": {
+    "term": "Vészlégzőkészülékek",
+    "meaning": "Az oxigénhiányból eredő legénységi sebzést megfelező hajókiegészítő."
+  },
+  "ftl-096": {
+    "term": "Javítókar",
+    "meaning": "Hajókiegészítő, amely a begyűjtött ócskavas egy részét hajótestjavításra fordítja."
+  },
+  "ftl-097": {
+    "term": "Kőpáncélzat",
+    "meaning": "Hajókiegészítő, amely időnként kivédi a hajótestsebzést; az eltalált rendszerek ettől még sérülhetnek."
+  },
+  "ftl-098": {
+    "term": "Ócskavas-visszanyerő kar",
+    "meaning": "A szerzett ócskavas mennyiségét növelő hajókiegészítő."
+  },
+  "ftl-099": {
+    "term": "Pajzstöltés-gyorsító",
+    "meaning": "A közönséges pajzsok újratöltését gyorsító hajókiegészítő."
+  },
+  "ftl-100": {
+    "term": "Csiga javítógél",
+    "meaning": "A hajótesten keletkezett lékeket automatikusan kijavító hajókiegészítő."
+  },
+  "ftl-101": {
+    "term": "Sérült sztáziskapszula",
+    "meaning": "Kristálylényt tartalmazó idegen sztázislelet; küldetéstárgy, nem működő passzív hajókiegészítő."
+  },
+  "ftl-102": {
+    "term": "Titán rendszerburkolat",
+    "meaning": "Hajókiegészítő, amely időnként kivédi a rendszersebzést; a hajótest ettől még sérülhet."
+  },
+  "ftl-103": {
+    "term": "Regeneráló teleportálás",
+    "meaning": "A legénységet teleportálás közben teljesen meggyógyító hajókiegészítő."
+  },
+  "ftl-104": {
+    "term": "Fegyver-előtöltő",
+    "meaning": "A fegyvereket FTL-ugrás után azonnal tüzelésre késszé tevő hajókiegészítő."
+  },
+  "ftl-105": {
+    "term": "Zoltánpajzs-megkerülő",
+    "meaning": "Hajókiegészítő, amely lehetővé teszi a legénység és a bombák teleportálását, valamint az elmeirányítást a szuperpajzsokon keresztül."
+  },
+  "ftl-106": {
+    "term": "Harci drón elleni drón",
+    "meaning": "A támadó harci drónokat elkábító drón."
+  },
+  "ftl-107": {
+    "term": "Legénységelhárító drón",
+    "meaning": "A behatolókkal harcoló fedélzeti drón."
+  },
+  "ftl-108": {
+    "term": "Beszállódrón",
+    "meaning": "Az ellenséges hajón léket ütő, majd a fedélzetére behatoló drón."
+  },
+  "ftl-109": {
+    "term": "Ionbehatoló drón",
+    "meaning": "Az ellenséges rendszereket ionizáló beszállódrón."
+  },
+  "ftl-110": {
+    "term": "Harci drón I",
+    "meaning": "Külső drón, amely ismételten az ellenséges hajóra lő."
+  },
+  "ftl-111": {
+    "term": "Harci drón II",
+    "meaning": "A harci drón I gyorsabban mozgó és gyorsabban tüzelő párja."
+  },
+  "ftl-112": {
+    "term": "Hajóelhárító sugárdrón I",
+    "meaning": "Külső drón, amely ismételten egy kis sugárral támad."
+  },
+  "ftl-113": {
+    "term": "Hajóelhárító sugárdrón II",
+    "meaning": "Külső drón, amely a hajóelhárító sugárdrón I-nél nagyobb sugárral támad."
+  },
+  "ftl-114": {
+    "term": "Hajóelhárító gyújtódrón",
+    "meaning": "Tüzeket gyújtó külső sugárdrón."
+  },
+  "ftl-115": {
+    "term": "Védődrón I",
+    "meaning": "Rakétákat, aszteroidákat és repeszdarabokat elfogó védődrón."
+  },
+  "ftl-116": {
+    "term": "Védődrón II",
+    "meaning": "Gyorsabb védődrón, amely lézerlövedékeket is elfog."
+  },
+  "ftl-117": {
+    "term": "Pajzstúltöltő",
+    "meaning": "Időszakosan külső pajzsréteget felépítő drón; módosított változata kevesebb energiát igényel."
+  },
+  "ftl-118": {
+    "term": "Rendszerjavító drón",
+    "meaning": "Sérült rendszereket javító fedélzeti drón."
+  },
+  "ftl-119": {
+    "term": "Hajótestjavító",
+    "meaning": "Drón, amely egy drónalkatrész felhasználásával javítja a hajótest sérüléseit."
+  },
+  "ftl-120": {
+    "term": "Minisugár",
+    "meaning": "Kis sugár, amely eltalált helyiségenként egy sebzést okoz."
+  },
+  "ftl-121": {
+    "term": "Alabárdsugár",
+    "meaning": "Eltalált helyiségenként két sebzést okozó sugár."
+  },
+  "ftl-122": {
+    "term": "Glévesugár",
+    "meaning": "Erős sugár, amely eltalált helyiségenként három sebzést okoz."
+  },
+  "ftl-123": {
+    "term": "Életforma-irtó sugár",
+    "meaning": "A legénységet sebző sugár, amely nem okoz fizikai sérülést a hajón."
+  },
+  "ftl-124": {
+    "term": "Gyújtósugár",
+    "meaning": "Tüzeket gyújtó sugár, amely nem okoz közvetlen fizikai sérülést."
+  },
+  "ftl-125": {
+    "term": "Hajótestromboló sugár",
+    "meaning": "Rendszer nélküli helyiségekben többlet-hajótestsebzést okozó sugár."
+  },
+  "ftl-126": {
+    "term": "Pikasugár",
+    "meaning": "Hosszú nyomvonalú sugár, amely eltalált helyiségenként egy sebzést okoz."
+  },
+  "ftl-127": {
+    "term": "Kis bomba",
+    "meaning": "Teleportáló bomba, amely a rendszereket és a legénységet sebzi, a hajótestet nem; a játékos saját hajója is megcélozható vele."
+  },
+  "ftl-128": {
+    "term": "Lékelő bomba I",
+    "meaning": "Rendszersebzést és léket okozó teleportáló bomba."
+  },
+  "ftl-129": {
+    "term": "Lékelő bomba II",
+    "meaning": "Lassabb lékelő bomba, amely az I-esnél nagyobb rendszer- és legénységi sebzést okoz."
+  },
+  "ftl-130": {
+    "term": "Gyújtóbomba",
+    "meaning": "Teleportáló gyújtóbomba."
+  },
+  "ftl-131": {
+    "term": "Gyógyító töltet",
+    "meaning": "Teleportáló egység, amely a célba vett helyiségben lévő baráti legénységi tagokat gyógyítja."
+  },
+  "ftl-132": {
+    "term": "Javítótöltet",
+    "meaning": "Teleportáló nanobotos egység, amely kijavítja egy helyiség rendszersebzését."
+  },
+  "ftl-133": {
+    "term": "Ionbomba",
+    "meaning": "A rendszereknek ionsebzést okozó teleportáló bomba."
+  },
+  "ftl-134": {
+    "term": "Kristálylezáró bomba",
+    "meaning": "Egy helyiséget sebzés nélkül lezáró teleportáló bomba."
+  },
+  "ftl-135": {
+    "term": "Kábítóbomba",
+    "meaning": "Teleportáló bomba, amely ionizál egy rendszert, és elkábítja a helyiségében lévő összes legénységi tagot."
+  },
+  "ftl-136": {
+    "term": "Kristálysorozat I",
+    "meaning": "Két kristályt kilövő fegyver; a lövedékek egy pajzsrétegen hatolnak át."
+  },
+  "ftl-137": {
+    "term": "Kristálysorozat II",
+    "meaning": "Három kristályt kilövő fegyver; a lövedékek egy pajzsrétegen hatolnak át."
+  },
+  "ftl-138": {
+    "term": "Nehézkristály I",
+    "meaning": "Egyetlen nehéz kristálylövedék, amely egy pajzsrétegen hatol át."
+  },
+  "ftl-139": {
+    "term": "Nehézkristály II",
+    "meaning": "Erősebb, egyetlen kristályt kilövő fegyver, amely egy pajzsrétegen hatol át, és lékeket okoz."
+  },
+  "ftl-140": {
+    "term": "Ionlövés",
+    "meaning": "Egylövetű ionfegyver, amely kiiktatja egy rendszer energiaellátását."
+  },
+  "ftl-141": {
+    "term": "Nehézion",
+    "meaning": "Lövésenként két ionsebzést okozó ionfegyver."
+  },
+  "ftl-142": {
+    "term": "Ionlövés II",
+    "meaning": "Gyorsan újratöltődő, egylövetű ionfegyver."
+  },
+  "ftl-143": {
+    "term": "Láncion",
+    "meaning": "Ionfegyver, amelynek sebzése egymást követő elsütésekkel növekszik."
+  },
+  "ftl-144": {
+    "term": "Töltetes ionfegyver",
+    "meaning": "Ionfegyver, amely több lövést tárol a kilövésük előtt."
+  },
+  "ftl-145": {
+    "term": "Ionkábító",
+    "meaning": "Ionfegyver, amely az eltalált helyiség legénységét is elkábítja."
+  },
+  "ftl-146": {
+    "term": "Védelmi lézer I",
+    "meaning": "Egylövetű fegyver; rövid felirata: Alaplézer."
+  },
+  "ftl-147": {
+    "term": "Kétlövetű lézer",
+    "meaning": "Két lövést leadó fegyver; rövid felirata: Ikerlézerek."
+  },
+  "ftl-148": {
+    "term": "Sorozatlézer I",
+    "meaning": "A sorozatlézer kétlövetű változata."
+  },
+  "ftl-149": {
+    "term": "Sorozatlézer II",
+    "meaning": "A sorozatlézer háromlövetű változata."
+  },
+  "ftl-150": {
+    "term": "Sorozatlézer III",
+    "meaning": "A sorozatlézer ötlövetű változata."
+  },
+  "ftl-151": {
+    "term": "Lánc-sorozatlézer",
+    "meaning": "Kétlövetű lézer, amelynek újratöltési ideje egymást követő elsütésekkel csökken."
+  },
+  "ftl-152": {
+    "term": "Lánc-Vulcan",
+    "meaning": "Egylövetű lézer, amely egymást követő elsütésekkel felgyorsul."
+  },
+  "ftl-153": {
+    "term": "Töltetes lézer",
+    "meaning": "Legfeljebb két lövést tároló lézer; a játékos módosított változata kevesebb energiát igényel."
+  },
+  "ftl-154": {
+    "term": "Töltetes lézer II",
+    "meaning": "Legfeljebb négy lövést tároló lézer."
+  },
+  "ftl-155": {
+    "term": "Nehézlézer I",
+    "meaning": "Nehéz, egylövetű lézer, amely két sebzést okoz."
+  },
+  "ftl-156": {
+    "term": "Nehéz pajzsátütő lézer I",
+    "meaning": "Módosított nehézlézer, amely egy pajzsrétegen hatol át."
+  },
+  "ftl-157": {
+    "term": "Nehézlézer II",
+    "meaning": "Nehézlézer, amely sortüzenként két lövést ad le."
+  },
+  "ftl-158": {
+    "term": "Hajótestromboló lézer",
+    "meaning": "Rendszer nélküli helyiségekben többlet-hajótestsebzést okozó lézer."
+  },
+  "ftl-159": {
+    "term": "Hajótestromboló lézer II",
+    "meaning": "A hajótestromboló lézer háromlövetű párja."
+  },
+  "ftl-160": {
+    "term": "Létó rakéták",
+    "meaning": "Kis sebzésű rakétavető."
+  },
+  "ftl-161": {
+    "term": "Artemisz rakéták",
+    "meaning": "Szabványos föderációs rakétavető; a játékos és az ellenség változata ugyanazt a nevet viseli."
+  },
+  "ftl-162": {
+    "term": "Hermész rakéta",
+    "meaning": "Rakétánként három sebzést okozó rakétavető."
+  },
+  "ftl-163": {
+    "term": "Lékelő rakéták",
+    "meaning": "Nagy sebzésű rakétavető, amely nagy eséllyel okoz léket."
+  },
+  "ftl-164": {
+    "term": "Pegazus rakéta",
+    "meaning": "Egy egységnyi rakétalőszerből két lövedéket kilövő rakétavető."
+  },
+  "ftl-165": {
+    "term": "Hajótestromboló rakéta",
+    "meaning": "Rendszer nélküli helyiségekben többlet-hajótestsebzést okozó rakétavető."
+  },
+  "ftl-166": {
+    "term": "Rajrakéták",
+    "meaning": "Tölthető rakétavető, amely egy egységnyi rakétalőszerből legfeljebb három lövedéket lő ki."
+  },
+  "ftl-167": {
+    "term": "Repeszágyú I",
+    "meaning": "Egy területre három sebző lövedéket szóró repeszfegyver."
+  },
+  "ftl-168": {
+    "term": "Repeszágyú II",
+    "meaning": "Egy területre hét sebző lövedéket szóró repeszfegyver."
+  },
+  "ftl-169": {
+    "term": "Fejlett repeszágyú",
+    "meaning": "Módosított, kis energiaigényű repeszfegyver, amely három sebző lövedéket szór szét."
+  },
+  "ftl-170": {
+    "term": "Vércse",
+    "meaning": "A Vércse cirkáló A elrendezésének alapértelmezett neve."
+  },
+  "ftl-171": {
+    "term": "Vörösfarkú",
+    "meaning": "A Vércse cirkáló B elrendezésének alapértelmezett neve."
+  },
+  "ftl-172": {
+    "term": "Fecske",
+    "meaning": "A Vércse cirkáló C elrendezésének alapértelmezett neve."
+  },
+  "ftl-173": {
+    "term": "Tórusz",
+    "meaning": "Az engi cirkáló A elrendezésének alapértelmezett neve."
+  },
+  "ftl-174": {
+    "term": "Örvény",
+    "meaning": "Az engi cirkáló B elrendezésének alapértelmezett neve."
+  },
+  "ftl-175": {
+    "term": "Tetragon",
+    "meaning": "Az engi cirkáló C elrendezésének alapértelmezett neve."
+  },
+  "ftl-176": {
+    "term": "Halászsas",
+    "meaning": "A föderációs cirkáló A elrendezésének alapértelmezett neve."
+  },
+  "ftl-177": {
+    "term": "Nisos",
+    "meaning": "A föderációs cirkáló B elrendezésének alapértelmezett neve."
+  },
+  "ftl-178": {
+    "term": "Fregatidae",
+    "meaning": "A föderációs cirkáló C elrendezésének alapértelmezett neve."
+  },
+  "ftl-179": {
+    "term": "Ítélő",
+    "meaning": "A zoltán cirkáló A elrendezésének alapértelmezett neve."
+  },
+  "ftl-180": {
+    "term": "Noether",
+    "meaning": "A zoltán cirkáló B elrendezésének alapértelmezett neve."
+  },
+  "ftl-181": {
+    "term": "Cerenkov",
+    "meaning": "A zoltán cirkáló C elrendezésének alapértelmezett neve."
+  },
+  "ftl-182": {
+    "term": "Gilaszörny",
+    "meaning": "Az imádkozósáska cirkáló A elrendezésének alapértelmezett neve."
+  },
+  "ftl-183": {
+    "term": "Baziliszkusz",
+    "meaning": "Az imádkozósáska cirkáló B elrendezésének alapértelmezett neve; nem azonos a Nagy Baziliszkusszal."
+  },
+  "ftl-184": {
+    "term": "Thészeusz",
+    "meaning": "Az imádkozósáska cirkáló C elrendezésének alapértelmezett neve."
+  },
+  "ftl-185": {
+    "term": "Hadihajó",
+    "meaning": "A csiga cirkáló A elrendezésének alapértelmezett neve."
+  },
+  "ftl-186": {
+    "term": "Viharjáró",
+    "meaning": "A csiga cirkáló B elrendezésének alapértelmezett neve."
+  },
+  "ftl-187": {
+    "term": "Ariolimax",
+    "meaning": "A csiga cirkáló C elrendezésének alapértelmezett neve."
+  },
+  "ftl-188": {
+    "term": "Bástya",
+    "meaning": "A kőlény cirkáló A elrendezésének alapértelmezett neve."
+  },
+  "ftl-189": {
+    "term": "Shivan",
+    "meaning": "A kőlény cirkáló B elrendezésének alapértelmezett neve."
+  },
+  "ftl-190": {
+    "term": "Tektit",
+    "meaning": "A kőlény cirkáló C elrendezésének alapértelmezett neve."
+  },
+  "ftl-191": {
+    "term": "Nesasio",
+    "meaning": "A lopakodó cirkáló A elrendezésének alapértelmezett neve."
+  },
+  "ftl-192": {
+    "term": "DA-SR 12",
+    "meaning": "A lopakodó cirkáló B elrendezésének alapértelmezett neve."
+  },
+  "ftl-193": {
+    "term": "Simo-H",
+    "meaning": "A lopakodó cirkáló C elrendezésének alapértelmezett neve."
+  },
+  "ftl-194": {
+    "term": "Bravais",
+    "meaning": "A kristálylény cirkáló A elrendezésének alapértelmezett neve."
+  },
+  "ftl-195": {
+    "term": "Karneol",
+    "meaning": "A kristálylény cirkáló B elrendezésének alapértelmezett neve."
+  },
+  "ftl-196": {
+    "term": "Kruos",
+    "meaning": "A lanius cirkáló A elrendezésének alapértelmezett neve."
+  },
+  "ftl-197": {
+    "term": "Gébics",
+    "meaning": "A lanius cirkáló B elrendezésének alapértelmezett neve."
+  },
+  "ftl-198": {
+    "term": "Vércse cirkáló",
+    "meaning": "Játszható, átalakított egykori föderációs hajóosztály; A, B és C elrendezéssel."
+  },
+  "ftl-199": {
+    "term": "Engi cirkáló",
+    "meaning": "Játszható engi hajóosztály, A, B és C elrendezéssel."
+  },
+  "ftl-200": {
+    "term": "Föderációs cirkáló",
+    "meaning": "Játszható, tüzérséggel felszerelt hajóosztály, A, B és C elrendezéssel."
+  },
+  "ftl-201": {
+    "term": "Zoltán cirkáló",
+    "meaning": "Játszható zoltán hajóosztály, A, B és C elrendezéssel."
+  },
+  "ftl-202": {
+    "term": "Imádkozósáska cirkáló",
+    "meaning": "Játszható imádkozósáska hajóosztály, A, B és C elrendezéssel."
+  },
+  "ftl-203": {
+    "term": "Csiga cirkáló",
+    "meaning": "Játszható csiga hajóosztály, A, B és C elrendezéssel."
+  },
+  "ftl-204": {
+    "term": "Kőlény cirkáló",
+    "meaning": "Játszható kőlény hajóosztály, A, B és C elrendezéssel."
+  },
+  "ftl-205": {
+    "term": "Lopakodó cirkáló",
+    "meaning": "Játszható, engik által épített hajóosztály, A, B és C elrendezéssel."
+  },
+  "ftl-206": {
+    "term": "Kristálylény cirkáló",
+    "meaning": "Játszható kristálylény hajóosztály, A és B elrendezéssel."
+  },
+  "ftl-207": {
+    "term": "Lanius cirkáló",
+    "meaning": "Játszható lanius hajóosztály, A és B elrendezéssel."
+  },
+  "ftl-208": {
+    "term": "Föderációs űr",
+    "meaning": "A Föderációhoz kapcsolódó szektorfelirat."
+  },
+  "ftl-209": {
+    "term": "Végső helytállás",
+    "meaning": "A végső szektor, benne a föderációs bázissal és a zászlóshajó elleni csatával."
+  },
+  "ftl-210": {
+    "term": "Civil szektor",
+    "meaning": "Civilek lakta szektor."
+  },
+  "ftl-211": {
+    "term": "Engi fennhatóságú szektor",
+    "meaning": "Az engik által irányított szektor."
+  },
+  "ftl-212": {
+    "term": "Engi anyavilágok",
+    "meaning": "Az engik szülőföldje."
+  },
+  "ftl-213": {
+    "term": "Kalóz fennhatóságú szektor",
+    "meaning": "Kalózok uralta szektor."
+  },
+  "ftl-214": {
+    "term": "Lázadó fennhatóságú szektor",
+    "meaning": "A lázadók által irányított szektor."
+  },
+  "ftl-215": {
+    "term": "Lázadó erődítmény",
+    "meaning": "A lázadók erődítményszektora, amelyhez az épülő zászlóshajóval való találkozás kapcsolódik."
+  },
+  "ftl-216": {
+    "term": "Imádkozósáska fennhatóságú szektor",
+    "meaning": "Az imádkozósáskák által irányított szektor."
+  },
+  "ftl-217": {
+    "term": "Imádkozósáska anyavilágok",
+    "meaning": "Az imádkozósáskák szülőföldje."
+  },
+  "ftl-218": {
+    "term": "Feltérképezetlen köd",
+    "meaning": "Feltérképezetlen ködszektor."
+  },
+  "ftl-219": {
+    "term": "Csiga fennhatóságú köd",
+    "meaning": "A csigák által irányított ködszektor."
+  },
+  "ftl-220": {
+    "term": "Csiga anyaköd",
+    "meaning": "A csigák otthoni köde."
+  },
+  "ftl-221": {
+    "term": "Zoltán fennhatóságú szektor",
+    "meaning": "A zoltánok által irányított szektor."
+  },
+  "ftl-222": {
+    "term": "Zoltán anyavilágok",
+    "meaning": "A zoltánok szülőföldje."
+  },
+  "ftl-223": {
+    "term": "Kőlény fennhatóságú szektor",
+    "meaning": "A kőlények által irányított szektor."
+  },
+  "ftl-224": {
+    "term": "Kőlény anyavilágok",
+    "meaning": "A kőlények szülőföldje."
+  },
+  "ftl-225": {
+    "term": "Rejtett kristályvilágok",
+    "meaning": "A kristálylények rejtett otthoni szektora."
+  },
+  "ftl-226": {
+    "term": "Elhagyott szektor",
+    "meaning": "A gyűjtögető laniusokhoz kapcsolódó elhagyott térség."
+  },
+  "ftl-227": {
+    "term": "Automata rohamhajó",
+    "meaning": "Automatizált lázadó rohamhajó; a megnevezés nem utal élő legénységre."
+  },
+  "ftl-228": {
+    "term": "Automata felderítő",
+    "meaning": "Automatizált lázadó felderítőhajó; a megnevezés nem utal élő legénységre."
+  },
+  "ftl-229": {
+    "term": "Automata rendszerfeltörő",
+    "meaning": "Rendszerfeltörésre felszerelt automatizált lázadó hajó."
+  },
+  "ftl-230": {
+    "term": "Automata felmérőhajó",
+    "meaning": "Automatizált lázadó felmérőhajó."
+  },
+  "ftl-231": {
+    "term": "Lázadó drónhordozó",
+    "meaning": "Lázadó drónhordozó hajóosztály."
+  },
+  "ftl-232": {
+    "term": "Lázadó harci hajó",
+    "meaning": "Lázadó harci hajóosztály."
+  },
+  "ftl-233": {
+    "term": "Elit harci hajó",
+    "meaning": "Elit ellenséges harci hajóosztály."
+  },
+  "ftl-234": {
+    "term": "Lázadó szállítóhajó",
+    "meaning": "Lázadó szállítóhajó-osztály."
+  },
+  "ftl-235": {
+    "term": "Épülő zászlóshajó",
+    "meaning": "A végső csata előtt felbukkanó, még befejezetlen zászlóshajó."
+  },
+  "ftl-236": {
+    "term": "Nights kapitány",
+    "meaning": "Férfi; a forrásban he/him névmásokkal. A Fekete Holló parancsnoka, csiga kalóz; elnyújtja az sz hangokat."
+  },
+  "ftl-237": {
+    "term": "Fekete Holló",
+    "meaning": "Nights kapitány csiga kalózhajója."
+  },
+  "ftl-238": {
+    "term": "Csigabirodalom",
+    "meaning": "Az az államalakulat, amely iránt egy csiga zsaroló hűséget követel."
+  },
+  "ftl-239": {
+    "term": "A Csigabirodalom felügyelője",
+    "meaning": "Férfi; a forrásban he/him névmásokkal. Csiga, akit a játékos állítólagos hűségének ellenőrzésére rendeltek ki."
+  },
+  "ftl-240": {
+    "term": "Nagy Szem",
+    "meaning": "Egy kóbor bolygón álló monolit, amelyhez egy ősi idegen hang kapcsolódik."
+  },
+  "ftl-241": {
+    "term": "Zoltán vén",
+    "meaning": "A Nagy Szemet bemutató beszélő. Neme és névmásai nem tisztázottak; a forrás tényeit meg kell őrizni, másutt semleges megfogalmazás használandó."
+  },
+  "ftl-242": {
+    "term": "Föderációs bázis",
+    "meaning": "Szövetséges bázis, amelynek túl kell élnie a zászlóshajó elleni végső csatát."
+  },
+  "ftl-243": {
+    "term": "Hajóelhárító üteg",
+    "meaning": "Bolygófelszíni tüzérség, rövidítése ASB; célzása bármelyik félnek kedvezhet, vagy mindkettőt fenyegetheti."
+  },
+  "ftl-244": {
+    "term": "Föderáció–imádkozósáska háború",
+    "meaning": "Múltbeli konfliktus, amelyhez egy engi felszerelésraktár kapcsolódik."
+  },
+  "ftl-245": {
+    "term": "C12 föderációs terraformáló csapat",
+    "meaning": "Terraformáláshoz segítséget kérő állomási kutatócsoport."
+  },
+  "ftl-246": {
+    "term": "Természetes ásványok védelméről szóló törvény",
+    "meaning": "Zoltán törvény, amelyre egy bányamező közelében fegyverek elkobzásának indokaként hivatkoznak."
+  },
+  "ftl-247": {
+    "term": "22. FHA-törvény",
+    "meaning": "Egy automatizált karanténfigyelmeztetésben idézett törvény; az üzenet nem oldja fel a rövidítést."
+  },
+  "ftl-248": {
+    "term": "5. karanténszint",
+    "meaning": "Automatizált bolygói figyelmeztetésben ismételt karanténbesorolás."
+  },
+  "ftl-249": {
+    "term": "Joe bácsi javítóműhelye",
+    "meaning": "Hirdetett javítóvállalkozás; a bácsi a név része, a beszélő kiléte ebből nem állapítható meg."
+  },
+  "ftl-250": {
+    "term": "Casvagariai tengeri csiga",
+    "meaning": "Állat egy hasonlatban, amely a feltűnő oda nem illésről szól."
+  },
+  "ftl-251": {
+    "term": "Plútói garnélarákragu",
+    "meaning": "Étel a casvagariai tengeri csigáról szóló hasonlatban."
+  },
+  "ftl-252": {
+    "term": "ABADOTH",
+    "meaning": "Egy haldokló túlélő által felidézett, helyes jelszó; mindkét megtévesztő változattól megkülönböztetendő."
+  },
+  "ftl-253": {
+    "term": "ABATODH",
+    "meaning": "Helytelen jelszóváltozat, amely az ABADOTH egyes betűit felcseréli."
+  },
+  "ftl-254": {
+    "term": "ANODYNE",
+    "meaning": "Másik helytelen jelszóváltozat; nem azonos az ABADOTH-tal."
+  },
+  "ftl-255": {
+    "term": "Hajótest",
+    "meaning": "A hajó külső szerkezete és általános szerkezeti állapota."
+  },
+  "ftl-256": {
+    "term": "Rendszersebzés",
+    "meaning": "Egy helyiség rendszerét vagy alrendszerét érő sebzés; nem azonos a hajótest- és legénységi sebzéssel."
+  },
+  "ftl-257": {
+    "term": "Legénységi sebzés",
+    "meaning": "A legénységi tagok életerejét érő sebzés; nem azonos a hajó sérülésével."
+  },
+  "ftl-258": {
+    "term": "Sugár",
+    "meaning": "Helyiségeken átívelő nyomvonalat húzó fegyvertípus; sebzését általában eltalált helyiségenként adják meg."
+  },
+  "ftl-259": {
+    "term": "Teleportáló bomba",
+    "meaning": "Hatását közvetlenül egy helyiségbe juttató fegyvertípus; a közönséges pajzsok nem blokkolják."
+  },
+  "ftl-260": {
+    "term": "Lézer",
+    "meaning": "Lövedékfegyver-család; nem azonos a folytonos nyomvonalú sugarakkal."
+  },
+  "ftl-261": {
+    "term": "Repesz",
+    "meaning": "Egyetlen pont helyett egy területre célzott, szétszóródó lövedéktámadás."
+  },
+  "ftl-262": {
+    "term": "Lánc",
+    "meaning": "Egymást követő elsütésekkel javuló fegyverműködés, nem lövések tárolása."
+  },
+  "ftl-263": {
+    "term": "Töltet",
+    "meaning": "Tüzelés előtt több lövést tároló fegyverműködés."
+  },
+  "ftl-264": {
+    "term": "Automatikus tüzelés",
+    "meaning": "A tüzelésre kész fegyvereket a kiválasztott célpontjukra ismételten elsütő üzemmód."
+  },
+  "ftl-265": {
+    "term": "Páncélajtók",
+    "meaning": "Fejlesztett ajtók, amelyek akadályozzák a behatolókat és a tűz terjedését."
+  },
+  "ftl-266": {
+    "term": "Kezelővel",
+    "meaning": "Legénység által kezelt rendszerállapot; nem azonos azzal, hogy a rendszer csupán energiát kap."
+  },
+  "ftl-267": {
+    "term": "Energiával ellátva",
+    "meaning": "Rendszerenergiát kap; nem azonos a bevetett vagy kezelővel működő állapottal."
+  },
+  "ftl-268": {
+    "term": "Rendszer nélküli helyiség",
+    "meaning": "Sem rendszert, sem alrendszert nem tartalmazó helyiség; a többlet-hajótestsebzésnél számít."
+  },
+  "ftl-269": {
+    "term": "Napkitörések",
+    "meaning": "Tüzeket és hajótestsebzést okozó csillagászati veszélyforrás."
+  },
+  "ftl-270": {
+    "term": "Nagy hatótávú jeladó",
+    "meaning": "Szektorkijárati jeladó, amely lehetővé teszi az utazást a következő szektorba."
+  },
+  "ftl-271": {
+    "term": "A típus",
+    "meaning": "Első hajóelrendezés; nem felszerelési fokozat."
+  },
+  "ftl-272": {
+    "term": "B típus",
+    "meaning": "Második hajóelrendezés; nem felszerelési fokozat."
+  },
+  "ftl-273": {
+    "term": "C típus",
+    "meaning": "Harmadik elrendezés az érintett hajóosztályoknál; a kristálylény és a lanius hajóknak nincs C típusuk."
+  },
+  "ftl-274": {
+    "term": "Névtelen eseménybeszélők",
+    "meaning": "Jelenethez kötött szerepek, nem egyetlen visszatérő személy. Az explicit névmásokat, az identitást, a cselekvő szerepét és a résztvevők számát meg kell őrizni; egyébként semleges megfogalmazás használandó."
+  },
+  "ftl-275": {
+    "term": "Legénység",
+    "meaning": "A játékos által kiválasztott és felvett személyzet. A nevek és az egyéni nemre utaló jelek változóak; faj vagy munkakör alapján nem következtethetünk rájuk."
+  },
+  "ftl-276": {
+    "term": "Zoltán békekövet",
+    "meaning": "Szövegkörnyezettől függően a békeküldöttség hajója vagy képviselője; a Követ egy felvehető személy neve is."
+  },
+  "ftl-277": {
+    "term": "Kristálylény tudós",
+    "meaning": "Más fajok élettana iránt érdeklődő kutatóintézeti beszélő. A helyben megadott névmásokat meg kell őrizni; ha nincsenek megadva, semleges megfogalmazás használandó."
+  },
+  "ftl-278": {
+    "term": "Ott rekedt túlélő",
+    "meaning": "Jelenethez kötött megmentési szerep; egyes ágakban a legénységbe felvéve Charlie a neve, és explicit he/him névmások szerepelnek."
+  },
+  "ftl-279": {
+    "term": "Automatizált figyelmeztetés",
+    "meaning": "Személytelen, rögzített közlemény; nem szabad élő beszélőt vagy nemet kitalálni."
+  }
+}

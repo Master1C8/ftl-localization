@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "locale": "el",
+  "entries": 279,
+  "status": "accepted",
+  "sourceFingerprint": "97a1dc0e374d8838b4e7461593a288864a56a1c3e9f8c690b697570ed18a8e46",
+  "translationFileSha256": "8e08bad585c56633382122e96cb34698c85b51701c5240f46b44e21a698863a0",
+  "reviewFileSha256": "a5e9197575444433bbc130a797f7f6578113173c3e762560acecac127f64d06b",
+  "decisionsFileSha256": "b5a8fbefeb9b06b9cbcfa93d9874553ab2675e13153dd39cc7e57addcac5aa9f",
+  "namePolicySha256": "4f04fdd0fd9c2f1b89a7c686700e401c7993d2f98f9c3f07f1b296fad8570e8e",
+  "authority": "Owner explicitly delegated final name choices across all 22 locales to this coordinator.",
+  "decision": "Accept the reviewed candidate renderings, with surname retention for Captain Nights. The es-419, hu and sr alternatives were applied by Sol 6.1 High CLI repair tasks and reread in both affected editorial layers.",
+  "selectedNames": {
+    "ftl-001": {
+      "source": "Captain",
+      "selected": "Κυβερνήτης"
+    },
+    "ftl-007": {
+      "source": "Virus",
+      "selected": "Ιός"
+    },
+    "ftl-008": {
+      "source": "Envoy",
+      "selected": "Απεσταλμένος"
+    },
+    "ftl-009": {
+      "source": "Translator",
+      "selected": "Μεταφραστής"
+    },
+    "ftl-010": {
+      "source": "Admiral Tully",
+      "selected": "Ναύαρχος Τάλι"
+    },
+    "ftl-011": {
+      "source": "General Turzil",
+      "selected": "Στρατηγός Τούρζιλ"
+    },
+    "ftl-012": {
+      "source": "Grand Basilisk",
+      "selected": "Μέγας Βασιλίσκος"
+    },
+    "ftl-013": {
+      "source": "Chief Aid",
+      "selected": "Επικεφαλής Βοηθός"
+    },
+    "ftl-015": {
+      "source": "Dr. Jones",
+      "selected": "Δρ Τζόουνς"
+    },
+    "ftl-073": {
+      "source": "Vrachos IV",
+      "selected": "Βράχος IV"
+    },
+    "ftl-170": {
+      "source": "The Kestrel",
+      "selected": "Κέστρελ"
+    },
+    "ftl-171": {
+      "source": "Red-Tail",
+      "selected": "Κοκκινοουρά"
+    },
+    "ftl-172": {
+      "source": "The Swallow",
+      "selected": "Χελιδόνι"
+    },
+    "ftl-173": {
+      "source": "The Torus",
+      "selected": "Τόρος"
+    },
+    "ftl-174": {
+      "source": "The Vortex",
+      "selected": "Δίνη"
+    },
+    "ftl-175": {
+      "source": "Tetragon",
+      "selected": "Τετράπλευρο"
+    },
+    "ftl-176": {
+      "source": "The Osprey",
+      "selected": "Ψαραετός"
+    },
+    "ftl-178": {
+      "source": "The Fregatidae",
+      "selected": "Φρεγατίδες"
+    },
+    "ftl-179": {
+      "source": "The Adjudicator",
+      "selected": "Κριτής"
+    },
+    "ftl-182": {
+      "source": "The Gila Monster",
+      "selected": "Τέρας Γκίλα"
+    },
+    "ftl-183": {
+      "source": "The Basilisk",
+      "selected": "Βασιλίσκος"
+    },
+    "ftl-184": {
+      "source": "The Theseus",
+      "selected": "Θησέας"
+    },
+    "ftl-185": {
+      "source": "Man of War",
+      "selected": "Πολεμικό"
+    },
+    "ftl-186": {
+      "source": "The Stormwalker",
+      "selected": "Διαβάτης της Καταιγίδας"
+    },
+    "ftl-188": {
+      "source": "Bulwark",
+      "selected": "Προπύργιο"
+    },
+    "ftl-190": {
+      "source": "Tektite",
+      "selected": "Τηκτίτης"
+    },
+    "ftl-195": {
+      "source": "Carnelian",
+      "selected": "Καρνεόλη"
+    },
+    "ftl-197": {
+      "source": "The Shrike",
+      "selected": "Αετομάχος"
+    },
+    "ftl-236": {
+      "source": "Captain Nights",
+      "selected": "Καπετάν Νάιτς"
+    },
+    "ftl-237": {
+      "source": "The Black Raven",
+      "selected": "Μαύρο Κοράκι"
+    },
+    "ftl-239": {
+      "source": "Slug Empire Overseer",
+      "selected": "Επόπτης της Αυτοκρατορίας των Σλαγκ"
+    },
+    "ftl-240": {
+      "source": "Great Eye",
+      "selected": "Μεγάλος Οφθαλμός"
+    },
+    "ftl-241": {
+      "source": "Zoltan elder",
+      "selected": "Πρεσβύτερο μέλος των Ζόλταν"
+    },
+    "ftl-249": {
+      "source": "Uncle Joe's Fix-it Shop",
+      "selected": "Επισκευές του Μπάρμπα Τζο"
+    },
+    "ftl-250": {
+      "source": "Casvagarian Sea Slug",
+      "selected": "Κασβαγκαριανός θαλάσσιος γυμνοσάλιαγκας"
+    },
+    "ftl-251": {
+      "source": "Plutonian Shrimp Stew",
+      "selected": "Πλουτωνιανό ραγού γαρίδας"
+    },
+    "ftl-277": {
+      "source": "Crystalline scientist",
+      "selected": "Επιστήμονας των Κρίσταλ"
+    },
+    "ftl-278": {
+      "source": "Stranded survivor",
+      "selected": "Εγκλωβισμένο άτομο που επέζησε"
+    }
+  },
+  "editorialEvidence": "Two actual author self-review layers recorded by the locale task; no independent review is claimed.",
+  "wordingChangedByCoordinator": false,
+  "publication": "authorized by the owner after completion; not yet applied"
+}

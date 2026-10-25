@@ -10,3 +10,13 @@ localization/ru/generated
 localization/ru/generated-runs/
 localization/ru/.generated-staging-*/
 localization/ru/.generated-link-next
+localization/*/generated
+localization/*/generated-runs/
+localization/*/.generated-staging-*/
+localization/*/.generated-link-next
+localization/cli-runs/*/events/
+localization/cli-runs/*/stderr/
+localization/cli-runs/*/last-messages/
+localization/cli-runs/*/state.json
+localization/cli-runs/*/supervisor.log
+localization/cli-runs/*/supervisor.pid

@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "game": "FTL 1.6.13 / Steam build 4710954",
+  "parallelLimit": 6,
+  "source": {
+    "archiveSha256": "2f2d7107ced7498af188016fc2944e29572d9065119482803e094fc80b306b1d",
+    "inventory": "localization-assets/english.jsonl",
+    "inventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+    "platformInventorySha256": "076f1a1f933a915078313ccdaa75e11b2252660b4d025c3ce28b0caf9a5e7918",
+    "units": 5496,
+    "protectedFieldManifestSha256": "aaa7a5aa9eeac98f5bcea89e68d5eb821444e8a10be536c76f75ba22ce6568ba",
+    "specialScenesSha256": "2163322f4577aaafea43bf75f7c482a21c887cc6f5194ae1de985133c1da8779"
+  },
+  "processBinding": "localization/PROCESS.md",
+  "scope": "All remaining 21 approved glossary locales; text only; no runtime, textures, video, installation, publication or deployment.",
+  "ownerNameDecision": "2026-10-25: retain Tuco and Kaaazthwak in Latin spelling for all remaining locales, neutral gender; no shared glossary change.",
+  "pins": {
+    "localization-assets/english.jsonl": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+    "localization-assets/platform-macos.jsonl": "076f1a1f933a915078313ccdaa75e11b2252660b4d025c3ce28b0caf9a5e7918",
+    "localization-assets/special-scenes.json": "2163322f4577aaafea43bf75f7c482a21c887cc6f5194ae1de985133c1da8779",
+    "localization-assets/manifest.json": "37a1a925db520782c6680fca0c73a4c92ac446610f5683c644ebadab21753cff",
+    "localization/glossary/en.json": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7",
+    "localization/PROCESS.md": "50423d5e1065b12f7b0729579f737b0347cff339cc13fbf8884824e13028f047",
+    "tools/localize_locale.py": "3f1c88c6062437ce5f11282cc81b2f13e97cb5d03c45df9858b3a3d10c99a47c",
+    "tools/localize_text.py": "4f87828626fc3021a785d2c83d8c6a4676e618726707a6a46718e6b49ba3c600",
+    "tools/extract_assets.py": "5bff63f19a4090c188c478d10153c62988a7a5e42151aef03d6265fec613f2e8",
+    "tools/review_context.py": "01308e188e792b1914e2a7302a1a78baa225f8469f6ba54e204c64301b22de30",
+    "localization-assets/fields.jsonl": "aaa7a5aa9eeac98f5bcea89e68d5eb821444e8a10be536c76f75ba22ce6568ba",
+    "localization-assets/source-topology.json": "dbc138ff287a228a8a96376b73d02527b4be19a5ccc8c2040821f5a6fcd6a4a1",
+    "localization-assets/regression-catalog.json": "26bfe7303c564de558399d5a7f0513ac170888c31052a0567f4f23a4126b220a",
+    "localization/feasibility-multilingual.json": "b0a69399cb30550bf268fb43c75011f826c677b018c05097afa3c82f9abc8516"
+  },
+  "locales": {
+    "es-419": {
+      "siteLocale": "es-419",
+      "exportLocale": "es-419",
+      "nativeRuntimeLocale": null,
+      "adapter": "tools/localize_locale.py (static text data; no native wiring)",
+      "glossaryEntries": 279,
+      "glossaryReview": "Two accepted author self-review layers; independent glossary review not claimed.",
+      "pins": {
+        "localization/glossary/locales/es-419.json": "69a48742a26d07f8eea5d65f2581fa1a6b73d79d93a17565cf16b89ac43c300e",
+        "localization/glossary/acceptance/es-419.json": "827b21b3cb681574b2112543a3f1ee9da9b099fb3d5e84970c68a58bf698631f"
+      },
+      "checkpoint": "localization/es-419/checkpoint.json",
+      "feasibility": "localization/feasibility-multilingual.json#es-419"
+    },
+    "ko": {
+      "siteLocale": "ko",
+      "exportLocale": "ko",
+      "nativeRuntimeLocale": null,
+      "adapter": "tools/localize_locale.py (static text data; no native wiring)",
+      "glossaryEntries": 279,
+      "glossaryReview": "Two accepted author self-review layers; independent glossary review not claimed.",
+      "pins": {
+        "localization/glossary/locales/ko.json": "1304f5b6d323fee4303b39da9171abdefafb1084e9c927505eabc8a8825c3b2c",
+        "localization/glossary/acceptance/ko.json": "0f3b44653b7a6e51b1c57970a400079ae132d08cf7625f00a9b4e04ad6e7bde1"
+      },
+      "checkpoint": "localization/ko/checkpoint.json",
+      "feasibility": "localization/feasibility-multilingual.json#ko"
+    },
+    "tr": {
+      "siteLocale": "tr",
+      "exportLocale": "tr",
+      "nativeRuntimeLocale": null,
+      "adapter": "tools/localize_locale.py (static text data; no native wiring)",
+      "glossaryEntries": 279,
+      "glossaryReview": "Two accepted author self-review layers; independent glossary review not claimed.",
+      "pins": {
+        "localization/glossary/locales/tr.json": "ddb414dca9a61f84a6bd5acb92804b9f676941a2b5c67b9164842ccaac8bc444",
+        "localization/glossary/acceptance/tr.json": "02847e81dce611368e7496a616aeb09ecbefaa348b6ced2e5d55a4c05418f726"
+      },
+      "checkpoint": "localization/tr/checkpoint.json",
+      "feasibility": "localization/feasibility-multilingual.json#tr"
+    },
+    "zh-TW": {
+      "siteLocale": "zh-TW",
+      "exportLocale": "zh-TW",
+      "nativeRuntimeLocale": null,
+      "adapter": "tools/localize_locale.py (static text data; no native wiring)",
+      "glossaryEntries": 279,
+      "glossaryReview": "Two accepted author self-review layers; independent glossary review not claimed.",
+      "pins": {
+        "localization/glossary/locales/zh-TW.json": "541df0680cb9078b1c017de700238732dca1a25f6c5a037ed97482d53f0a8150",
+        "localization/glossary/acceptance/zh-TW.json": "b277e993d59441d1df7e656011b4d59dbd010e88f3b30888b0d7b8a4d94b8f87"
+      },
+      "checkpoint": "localization/zh-TW/checkpoint.json",
+      "feasibility": "localization/feasibility-multilingual.json#zh-TW"
+    },
+    "th": {
+      "siteLocale": "th",
+      "exportLocale": "th",
+      "nativeRuntimeLocale": null,
+      "adapter": "tools/localize_locale.py (static text data; no native wiring)",
+      "glossaryEntries": 279,
+      "glossaryReview": "Two accepted author self-review layers; independent glossary review not claimed.",
+      "pins": {
+        "localization/glossary/locales/th.json": "0b57ffee9d7ca7901c0f2a110b318ed281d30f6a44d18329ff6409bddbdf6c4e",
+        "localization/glossary/acceptance/th.json": "ff5a37c4ef792fc46b22f85c831380120222213bf4daac1b5f3e46e572181090"
+      },
+      "checkpoint": "localization/th/checkpoint.json",
+      "feasibility": "localization/feasibility-multilingual.json#th"
+    },
+    "vi": {
+      "siteLocale": "vi",
+      "exportLocale": "vi",
+      "nativeRuntimeLocale": null,
+      "adapter": "tools/localize_locale.py (static text data; no native wiring)",
+      "glossaryEntries": 279,
+      "glossaryReview": "Two accepted author self-review layers; independent glossary review not claimed.",
+      "pins": {
+        "localization/glossary/locales/vi.json": "c07044a75c1192d0875d2b80ae0ee751e2c19b84d641841ce4a13ced02c7685a",
+        "localization/glossary/acceptance/vi.json": "0eaee28ea673cb833788e3fba6beee0ebfe9be8c730af43805e211196c25916a"
+      },
+      "checkpoint": "localization/vi/checkpoint.json",
+      "feasibility": "localization/feasibility-multilingual.json#vi"
+    },
+    "id": {
+      "siteLocale": "id",
+      "exportLocale": "id",
+      "nativeRuntimeLocale": null,
+      "adapter": "tools/localize_locale.py (static text data; no native wiring)",
+      "glossaryEntries": 279,
+      "glossaryReview": "Two accepted author self-review layers; independent glossary review not claimed.",
+      "pins": {
+        "localization/glossary/locales/id.json": "8b16372384671929a506db5dc621550e60e5816242dc022799a738001e2386d2",
+        "localization/glossary/acceptance/id.json": "426087d740dec61e2c91bef9aeedc644be7ce51ccffc47a0bb386a936e1b7f6d"
+      },
+      "checkpoint": "localization/id/checkpoint.json",
+      "feasibility": "localization/feasibility-multilingual.json#id"
+    },
+    "uk": {
+      "siteLocale": "uk",
+      "exportLocale": "uk",
+      "nativeRuntimeLocale": null,
+      "adapter": "tools/localize_locale.py (static text data; no native wiring)",
+      "glossaryEntries": 279,
+      "glossaryReview": "Two accepted author self-review layers; independent glossary review not claimed.",
+      "pins": {
+        "localization/glossary/locales/uk.json": "25b5a1e66a89e03f3388f0d78f83449ff82b14fb9a48ad261231f9995383ed96",
+        "localization/glossary/acceptance/uk.json": "c7e8fccc3fc50a871271174fb6f8edd90edc67a1fb4cd646375908329f1c48c8"
+      },
+      "checkpoint": "localization/uk/checkpoint.json",
+      "feasibility": "localization/feasibility-multilingual.json#uk"
+    },
+    "ar": {
+      "siteLocale": "ar",
+      "exportLocale": "ar",
+      "nativeRuntimeLocale": null,
+      "adapter": "tools/localize_locale.py (static text data; no native wiring)",
+      "glossaryEntries": 279,
+      "glossaryReview": "Two accepted author self-review layers; independent glossary review not claimed.",
+      "pins": {
+        "localization/glossary/locales/ar.json": "6bcd6cf0a4e3b5f00c529018cfb34fb09713c71b8b743e5ba141fe7b0f8fd5f1",
+        "localization/glossary/acceptance/ar.json": "8491449d3df5d5fc144e65b1f1fc9f91f3206341e912ebcb347ffaaaf214a98d"
+      },
+      "checkpoint": "localization/ar/checkpoint.json",
+      "feasibility": "localization/feasibility-multilingual.json#ar"
+    },
+    "cs": {
+      "siteLocale": "cs",
+      "exportLocale": "cs",
+      "nativeRuntimeLocale": null,
+      "adapter": "tools/localize_locale.py (static text data; no native wiring)",
+      "glossaryEntries": 279,
+      "glossaryReview": "Two accepted author self-review layers; independent glossary review not claimed.",
+      "pins": {
+        "localization/glossary/locales/cs.json": "713acbb77327d80b4ceace6f2b29b38fbe5ebc1a3064a735c37ba524545304d0",
+        "localization/glossary/acceptance/cs.json": "8e47826355ed9bac9d7054488dab8ce0e5658d961c561076d73aed3c8faf9671"
+      },
+      "checkpoint": "localization/cs/checkpoint.json",
+      "feasibility": "localization/feasibility-multilingual.json#cs"
+    },
+    "hu": {
+      "siteLocale": "hu",
+      "exportLocale": "hu",
+      "nativeRuntimeLocale": null,
+      "adapter": "tools/localize_locale.py (static text data; no native wiring)",
+      "glossaryEntries": 279,
+      "glossaryReview": "Two accepted author self-review layers; independent glossary review not claimed.",
+      "pins": {
+        "localization/glossary/locales/hu.json": "83acdefc2d5d10b4ef6c05b0308f88258fcd6eeb9932a0d2b3d8bddaff06ba84",
+        "localization/glossary/acceptance/hu.json": "7b4d504c848f2b471e525b4df845d70c10893db11c2dfc4970f36d61a220625a"
+      },
+      "checkpoint": "localization/hu/checkpoint.json",
+      "feasibility": "localization/feasibility-multilingual.json#hu"
+    },
+    "nl": {
+      "siteLocale": "nl",
+      "exportLocale": "nl",
+      "nativeRuntimeLocale": null,
+      "adapter": "tools/localize_locale.py (static text data; no native wiring)",
+      "glossaryEntries": 279,
+      "glossaryReview": "Two accepted author self-review layers; independent glossary review not claimed.",
+      "pins": {
+        "localization/glossary/locales/nl.json": "8572f895e3cad1c4992cdfa0ffca4dfc29b2db3c51214263d61cdb682057b1c7",
+        "localization/glossary/acceptance/nl.json": "ea8de45347cbaaed0f9e67a47523b943f5d28cac5eefc21595079f72ccd6c82a"
+      },
+      "checkpoint": "localization/nl/checkpoint.json",
+      "feasibility": "localization/feasibility-multilingual.json#nl"
+    },
+    "fa": {
+      "siteLocale": "fa",
+      "exportLocale": "fa",
+      "nativeRuntimeLocale": null,
+      "adapter": "tools/localize_locale.py (static text data; no native wiring)",
+      "glossaryEntries": 279,
+      "glossaryReview": "Two accepted author self-review layers; independent glossary review not claimed.",
+      "pins": {
+        "localization/glossary/locales/fa.json": "1bb8f19edc90b45c0e1cb4e796f944bdd24f8e939f82c03d89160ed87a035869",
+        "localization/glossary/acceptance/fa.json": "da47c2e4de5b61dd01f9b89e527a2b29d61a86c999a0f0764d6e8ef3b451fe00"
+      },
+      "checkpoint": "localization/fa/checkpoint.json",
+      "feasibility": "localization/feasibility-multilingual.json#fa"
+    },
+    "ro": {
+      "siteLocale": "ro",
+      "exportLocale": "ro",
+      "nativeRuntimeLocale": null,
+      "adapter": "tools/localize_locale.py (static text data; no native wiring)",
+      "glossaryEntries": 279,
+      "glossaryReview": "Two accepted author self-review layers; independent glossary review not claimed.",
+      "pins": {
+        "localization/glossary/locales/ro.json": "2132b44f4bf86325104bcfbd5cac00cbd3e2fbfabb1e1a83bcfdf15c474a3910",
+        "localization/glossary/acceptance/ro.json": "334fadf9d7e7fb59ea2163ae4ac19b43d6db04df74c6755ca5eea8e9fb427b44"
+      },
+      "checkpoint": "localization/ro/checkpoint.json",
+      "feasibility": "localization/feasibility-multilingual.json#ro"
+    },
+    "hi": {
+      "siteLocale": "hi",
+      "exportLocale": "hi",
+      "nativeRuntimeLocale": null,
+      "adapter": "tools/localize_locale.py (static text data; no native wiring)",
+      "glossaryEntries": 279,
+      "glossaryReview": "Two accepted author self-review layers; independent glossary review not claimed.",
+      "pins": {
+        "localization/glossary/locales/hi.json": "755d5ef86421cf373f0395c7597c82fa631e5218261a5f9f3a3b66a665a45833",
+        "localization/glossary/acceptance/hi.json": "0468818c147b47e562485ef162bd138147226a0e29fc8fa71bc65d491f30e6d5"
+      },
+      "checkpoint": "localization/hi/checkpoint.json",
+      "feasibility": "localization/feasibility-multilingual.json#hi"
+    },
+    "fil": {
+      "siteLocale": "fil",
+      "exportLocale": "fil",
+      "nativeRuntimeLocale": null,
+      "adapter": "tools/localize_locale.py (static text data; no native wiring)",
+      "glossaryEntries": 279,
+      "glossaryReview": "Two accepted author self-review layers; independent glossary review not claimed.",
+      "pins": {
+        "localization/glossary/locales/fil.json": "8a6c677a07c479979e61e483a0f2072fbb51232a795b5130c3fbf096c6b5cb44",
+        "localization/glossary/acceptance/fil.json": "a3fa96af6b63ce6d3c4769a73caad26d8e455019d6b97b6b33e1d6665fb104cd"
+      },
+      "checkpoint": "localization/fil/checkpoint.json",
+      "feasibility": "localization/feasibility-multilingual.json#fil"
+    },
+    "el": {
+      "siteLocale": "el",
+      "exportLocale": "el",
+      "nativeRuntimeLocale": null,
+      "adapter": "tools/localize_locale.py (static text data; no native wiring)",
+      "glossaryEntries": 279,
+      "glossaryReview": "Two accepted author self-review layers; independent glossary review not claimed.",
+      "pins": {
+        "localization/glossary/locales/el.json": "8e08bad585c56633382122e96cb34698c85b51701c5240f46b44e21a698863a0",
+        "localization/glossary/acceptance/el.json": "48e3dd6d9fe2ceabe1eb4b2756cdef80486f3f79a1189042c2aa931c2582decd"
+      },
+      "checkpoint": "localization/el/checkpoint.json",
+      "feasibility": "localization/feasibility-multilingual.json#el"
+    },
+    "bg": {
+      "siteLocale": "bg",
+      "exportLocale": "bg",
+      "nativeRuntimeLocale": null,
+      "adapter": "tools/localize_locale.py (static text data; no native wiring)",
+      "glossaryEntries": 279,
+      "glossaryReview": "Two accepted author self-review layers; independent glossary review not claimed.",
+      "pins": {
+        "localization/glossary/locales/bg.json": "bc18f1a445430db0abbaa799f595eceb141ed83c89c95540b4f532e9146897b7",
+        "localization/glossary/acceptance/bg.json": "7a10636f9e041811dc4a497220b66e184372f0eaef0467ef619a089a887cc459"
+      },
+      "checkpoint": "localization/bg/checkpoint.json",
+      "feasibility": "localization/feasibility-multilingual.json#bg"
+    },
+    "sr": {
+      "siteLocale": "sr",
+      "exportLocale": "sr",
+      "nativeRuntimeLocale": null,
+      "adapter": "tools/localize_locale.py (static text data; no native wiring)",
+      "glossaryEntries": 279,
+      "glossaryReview": "Two accepted author self-review layers; independent glossary review not claimed.",
+      "pins": {
+        "localization/glossary/locales/sr.json": "8c8d7c151c1a1606b9bdc859aabcd7a01d7866e0ec09d100d906ff1293a2cf59",
+        "localization/glossary/acceptance/sr.json": "fbf0c092531a0c13a3a80e23b02f7c3389d5da15a48477af82b87435c7a410a6"
+      },
+      "checkpoint": "localization/sr/checkpoint.json",
+      "feasibility": "localization/feasibility-multilingual.json#sr"
+    },
+    "sw": {
+      "siteLocale": "sw",
+      "exportLocale": "sw",
+      "nativeRuntimeLocale": null,
+      "adapter": "tools/localize_locale.py (static text data; no native wiring)",
+      "glossaryEntries": 279,
+      "glossaryReview": "Two accepted author self-review layers; independent glossary review not claimed.",
+      "pins": {
+        "localization/glossary/locales/sw.json": "b29bfefa0d1e924b35a6289bfc077f504e8329cf44a7650acc0769de1f5d1154",
+        "localization/glossary/acceptance/sw.json": "612b8c3debe42ef4b08498a9abfe61d23a43618acd2a35731816eb5ac6c7a5c2"
+      },
+      "checkpoint": "localization/sw/checkpoint.json",
+      "feasibility": "localization/feasibility-multilingual.json#sw"
+    },
+    "he": {
+      "siteLocale": "he",
+      "exportLocale": "he",
+      "nativeRuntimeLocale": null,
+      "adapter": "tools/localize_locale.py (static text data; no native wiring)",
+      "glossaryEntries": 279,
+      "glossaryReview": "Two accepted author self-review layers; independent glossary review not claimed.",
+      "pins": {
+        "localization/glossary/locales/he.json": "831a40719c23f161c6266ea46d037ecd3479272c9bd1e6f5141c6fb58b7eafd8",
+        "localization/glossary/acceptance/he.json": "0ee06f6cfb6a2c2e852df0b4fa12dae43326a36f5243efe962aec35a544d504e"
+      },
+      "checkpoint": "localization/he/checkpoint.json",
+      "feasibility": "localization/feasibility-multilingual.json#he"
+    }
+  },
+  "referencePins": {
+    "/Users/antonkrutov/.codex/instructions/sitefor-mods.md": "d79826050374557f6dd9b945090859aaba23f9a92f6dee3635bbbf500091a5ed",
+    "/Users/antonkrutov/.codex/instructions/game-localization-prompt.md": "ff9d350389685ea11ee91f404c014c702c0d46fbb2fa4ac0f5a6b3652c66dd48",
+    "/Users/antonkrutov/.codex/instructions/game-localization-audit-workflow.md": "d48c07764d092293837d679bf9ccdba082c5d7b665b7db43d0e23e080e3af4b6",
+    "/Users/antonkrutov/.codex/skills/vn-game-localize/references/CHECKPOINT.md": "de6fcd0119aceda9edeed0850eaa659b10aaf8e7cfc7e7c22ce7c627c9849b25"
+  }
+}

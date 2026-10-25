@@ -1,0 +1,51 @@
+{
+  "date": "2026-10-25T11:44:37.034534+00:00",
+  "sourcePreflight": {
+    "command": "python3 tools/extract_assets.py verify",
+    "exitCode": 0,
+    "files": 207,
+    "englishXmlUnits": 5493,
+    "macOSEnglishUnits": 3,
+    "protectedFields": 131593,
+    "referenceOnlyFields": 48194,
+    "unresolvedDisplayReferences": 0,
+    "byteExactOriginals": true,
+    "negativeControls": [
+      "protected key",
+      "protected token",
+      "sector lookup"
+    ]
+  },
+  "adapterVerification": {
+    "command": "python3 tools/check_locale_adapter.py",
+    "exitCode": 0,
+    "fixtureUnits": 5496,
+    "outputs": 19,
+    "boundary": "Source-valued structural fixture, not translation or runtime evidence",
+    "checks": [
+      "complete target readback",
+      "unknown explicit locale rejection",
+      "deterministic rebuild",
+      "injected failure between writes preserves selection",
+      "continued successful use after failure",
+      "tampered target rejection with restored positive control"
+    ]
+  },
+  "dependencies": {
+    "localization-assets/english.jsonl": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+    "localization-assets/platform-macos.jsonl": "076f1a1f933a915078313ccdaa75e11b2252660b4d025c3ce28b0caf9a5e7918",
+    "localization-assets/special-scenes.json": "2163322f4577aaafea43bf75f7c482a21c887cc6f5194ae1de985133c1da8779",
+    "localization-assets/manifest.json": "37a1a925db520782c6680fca0c73a4c92ac446610f5683c644ebadab21753cff",
+    "localization/glossary/en.json": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7",
+    "localization/PROCESS.md": "50423d5e1065b12f7b0729579f737b0347cff339cc13fbf8884824e13028f047",
+    "tools/localize_locale.py": "3f1c88c6062437ce5f11282cc81b2f13e97cb5d03c45df9858b3a3d10c99a47c",
+    "tools/localize_text.py": "4f87828626fc3021a785d2c83d8c6a4676e618726707a6a46718e6b49ba3c600",
+    "tools/extract_assets.py": "5bff63f19a4090c188c478d10153c62988a7a5e42151aef03d6265fec613f2e8",
+    "tools/review_context.py": "01308e188e792b1914e2a7302a1a78baa225f8469f6ba54e204c64301b22de30",
+    "localization-assets/fields.jsonl": "aaa7a5aa9eeac98f5bcea89e68d5eb821444e8a10be536c76f75ba22ce6568ba",
+    "localization-assets/source-topology.json": "dbc138ff287a228a8a96376b73d02527b4be19a5ccc8c2040821f5a6fcd6a4a1",
+    "localization-assets/regression-catalog.json": "26bfe7303c564de558399d5a7f0513ac170888c31052a0567f4f23a4126b220a",
+    "localization/feasibility-multilingual.json": "b0a69399cb30550bf268fb43c75011f826c677b018c05097afa3c82f9abc8516"
+  },
+  "coordinatorTelemetry": "Unavailable as isolated orchestration counters; this turn includes implementation and orchestration. No estimated token counts."
+}

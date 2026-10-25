@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 1,
+  "locale": "es-419",
+  "entries": 279,
+  "status": "accepted",
+  "sourceFingerprint": "97a1dc0e374d8838b4e7461593a288864a56a1c3e9f8c690b697570ed18a8e46",
+  "translationFileSha256": "69a48742a26d07f8eea5d65f2581fa1a6b73d79d93a17565cf16b89ac43c300e",
+  "reviewFileSha256": "e83394c327ec04082e1bc81b4e7d1c70d12f6f83a845048faa8bb1dacd008901",
+  "decisionsFileSha256": "d696601736960bfa6f8e34d6f7171a5ac2c12efe1d4a0ffc4803e2451321eda9",
+  "namePolicySha256": "4f04fdd0fd9c2f1b89a7c686700e401c7993d2f98f9c3f07f1b296fad8570e8e",
+  "authority": "Owner explicitly delegated final name choices across all 22 locales to this coordinator.",
+  "decision": "Accept the reviewed candidate renderings, with surname retention for Captain Nights. The es-419, hu and sr alternatives were applied by Sol 6.1 High CLI repair tasks and reread in both affected editorial layers.",
+  "selectedNames": {
+    "ftl-002": {
+      "source": "KazaaakplethKilik",
+      "selected": "KazaaakplethKilik"
+    },
+    "ftl-003": {
+      "source": "Ruwen",
+      "selected": "Ruwen"
+    },
+    "ftl-004": {
+      "source": "Ariadne",
+      "selected": "Ariadne"
+    },
+    "ftl-005": {
+      "source": "Slocknog",
+      "selected": "Slocknog"
+    },
+    "ftl-006": {
+      "source": "Robert Smith",
+      "selected": "Robert Smith"
+    },
+    "ftl-007": {
+      "source": "Virus",
+      "selected": "Virus"
+    },
+    "ftl-008": {
+      "source": "Envoy",
+      "selected": "Emisario"
+    },
+    "ftl-009": {
+      "source": "Translator",
+      "selected": "Traductor"
+    },
+    "ftl-010": {
+      "source": "Admiral Tully",
+      "selected": "Almirante Tully"
+    },
+    "ftl-011": {
+      "source": "General Turzil",
+      "selected": "General Turzil"
+    },
+    "ftl-012": {
+      "source": "Grand Basilisk",
+      "selected": "Basilisco Supremo"
+    },
+    "ftl-013": {
+      "source": "Chief Aid",
+      "selected": "Asistente principal"
+    },
+    "ftl-014": {
+      "source": "Charlie",
+      "selected": "Charlie"
+    },
+    "ftl-015": {
+      "source": "Dr. Jones",
+      "selected": "Dr. Jones"
+    },
+    "ftl-072": {
+      "source": "Numa V",
+      "selected": "Numa V"
+    },
+    "ftl-073": {
+      "source": "Vrachos IV",
+      "selected": "Vrachos IV"
+    },
+    "ftl-152": {
+      "source": "Chain Vulcan",
+      "selected": "Vulcan en cadena"
+    },
+    "ftl-160": {
+      "source": "Leto Missiles",
+      "selected": "Misiles Leto"
+    },
+    "ftl-162": {
+      "source": "Hermes Missile",
+      "selected": "Misil Hermes"
+    },
+    "ftl-170": {
+      "source": "The Kestrel",
+      "selected": "El Cernícalo"
+    },
+    "ftl-171": {
+      "source": "Red-Tail",
+      "selected": "Cola Roja"
+    },
+    "ftl-172": {
+      "source": "The Swallow",
+      "selected": "La Golondrina"
+    },
+    "ftl-173": {
+      "source": "The Torus",
+      "selected": "El Toroide"
+    },
+    "ftl-174": {
+      "source": "The Vortex",
+      "selected": "El Vórtice"
+    },
+    "ftl-175": {
+      "source": "Tetragon",
+      "selected": "Tetrágono"
+    },
+    "ftl-176": {
+      "source": "The Osprey",
+      "selected": "El Águila Pescadora"
+    },
+    "ftl-177": {
+      "source": "Nisos",
+      "selected": "Nisos"
+    },
+    "ftl-178": {
+      "source": "The Fregatidae",
+      "selected": "La Fregatidae"
+    },
+    "ftl-179": {
+      "source": "The Adjudicator",
+      "selected": "El Árbitro"
+    },
+    "ftl-180": {
+      "source": "Noether",
+      "selected": "Noether"
+    },
+    "ftl-181": {
+      "source": "Cerenkov",
+      "selected": "Cerenkov"
+    },
+    "ftl-182": {
+      "source": "The Gila Monster",
+      "selected": "El Monstruo de Gila"
+    },
+    "ftl-183": {
+      "source": "The Basilisk",
+      "selected": "El Basilisco"
+    },
+    "ftl-184": {
+      "source": "The Theseus",
+      "selected": "El Teseo"
+    },
+    "ftl-185": {
+      "source": "Man of War",
+      "selected": "Navío de Guerra"
+    },
+    "ftl-186": {
+      "source": "The Stormwalker",
+      "selected": "Caminante de Tormentas"
+    },
+    "ftl-187": {
+      "source": "Ariolimax",
+      "selected": "Ariolimax"
+    },
+    "ftl-188": {
+      "source": "Bulwark",
+      "selected": "Baluarte"
+    },
+    "ftl-189": {
+      "source": "Shivan",
+      "selected": "Shivan"
+    },
+    "ftl-190": {
+      "source": "Tektite",
+      "selected": "Tectita"
+    },
+    "ftl-191": {
+      "source": "The Nesasio",
+      "selected": "El Nesasio"
+    },
+    "ftl-192": {
+      "source": "DA-SR 12",
+      "selected": "DA-SR 12"
+    },
+    "ftl-193": {
+      "source": "Simo-H",
+      "selected": "Simo-H"
+    },
+    "ftl-194": {
+      "source": "Bravais",
+      "selected": "Bravais"
+    },
+    "ftl-195": {
+      "source": "Carnelian",
+      "selected": "Cornalina"
+    },
+    "ftl-196": {
+      "source": "Kruos",
+      "selected": "Kruos"
+    },
+    "ftl-197": {
+      "source": "The Shrike",
+      "selected": "El Alcaudón"
+    },
+    "ftl-198": {
+      "source": "Kestrel Cruiser",
+      "selected": "Crucero Cernícalo"
+    },
+    "ftl-208": {
+      "source": "Federation Space",
+      "selected": "Espacio de la Federación"
+    },
+    "ftl-209": {
+      "source": "The Last Stand",
+      "selected": "La última resistencia"
+    },
+    "ftl-210": {
+      "source": "Civilian Sector",
+      "selected": "Sector civil"
+    },
+    "ftl-211": {
+      "source": "Engi Controlled Sector",
+      "selected": "Sector controlado por los engi"
+    },
+    "ftl-212": {
+      "source": "Engi Homeworlds",
+      "selected": "Mundos natales engi"
+    },
+    "ftl-213": {
+      "source": "Pirate Controlled Sector",
+      "selected": "Sector controlado por piratas"
+    },
+    "ftl-214": {
+      "source": "Rebel Controlled Sector",
+      "selected": "Sector controlado por los rebeldes"
+    },
+    "ftl-215": {
+      "source": "Rebel Stronghold",
+      "selected": "Bastión rebelde"
+    },
+    "ftl-216": {
+      "source": "Mantis Controlled Sector",
+      "selected": "Sector controlado por los mantis"
+    },
+    "ftl-217": {
+      "source": "Mantis Homeworlds",
+      "selected": "Mundos natales mantis"
+    },
+    "ftl-218": {
+      "source": "Uncharted Nebula",
+      "selected": "Nebulosa inexplorada"
+    },
+    "ftl-219": {
+      "source": "Slug Controlled Nebula",
+      "selected": "Nebulosa controlada por las babosas"
+    },
+    "ftl-220": {
+      "source": "Slug Home Nebula",
+      "selected": "Nebulosa natal de las babosas"
+    },
+    "ftl-221": {
+      "source": "Zoltan Controlled Sector",
+      "selected": "Sector controlado por los zoltan"
+    },
+    "ftl-222": {
+      "source": "Zoltan Homeworlds",
+      "selected": "Mundos natales zoltan"
+    },
+    "ftl-223": {
+      "source": "Rock Controlled Sector",
+      "selected": "Sector controlado por la especie roca"
+    },
+    "ftl-224": {
+      "source": "Rock Homeworlds",
+      "selected": "Mundos natales de la especie roca"
+    },
+    "ftl-225": {
+      "source": "Hidden Crystal Worlds",
+      "selected": "Mundos cristalinos ocultos"
+    },
+    "ftl-226": {
+      "source": "Abandoned Sector",
+      "selected": "Sector abandonado"
+    },
+    "ftl-227": {
+      "source": "Auto-Assault",
+      "selected": "Asalto automático"
+    },
+    "ftl-228": {
+      "source": "Auto-Scout",
+      "selected": "Explorador automático"
+    },
+    "ftl-229": {
+      "source": "Auto-Hacker",
+      "selected": "Hackeador automático"
+    },
+    "ftl-230": {
+      "source": "Auto-Surveyor",
+      "selected": "Sondeador automático"
+    },
+    "ftl-231": {
+      "source": "Rebel Rigger",
+      "selected": "Portadrones rebelde"
+    },
+    "ftl-232": {
+      "source": "Rebel Fighter",
+      "selected": "Caza rebelde"
+    },
+    "ftl-233": {
+      "source": "Elite Fighter",
+      "selected": "Caza de élite"
+    },
+    "ftl-234": {
+      "source": "Rebel Transport",
+      "selected": "Transporte rebelde"
+    },
+    "ftl-235": {
+      "source": "Flagship Construction",
+      "selected": "Nave insignia en construcción"
+    },
+    "ftl-236": {
+      "source": "Captain Nights",
+      "selected": "Capitán Nights"
+    },
+    "ftl-237": {
+      "source": "The Black Raven",
+      "selected": "El Cuervo Negro"
+    },
+    "ftl-238": {
+      "source": "Slug Empire",
+      "selected": "Imperio Babosa"
+    },
+    "ftl-239": {
+      "source": "Slug Empire Overseer",
+      "selected": "Supervisor del Imperio Babosa"
+    },
+    "ftl-240": {
+      "source": "Great Eye",
+      "selected": "Gran Ojo"
+    },
+    "ftl-241": {
+      "source": "Zoltan elder",
+      "selected": "Zoltan de edad avanzada"
+    },
+    "ftl-242": {
+      "source": "Federation Base",
+      "selected": "Base de la Federación"
+    },
+    "ftl-244": {
+      "source": "Federation-Mantis War",
+      "selected": "Guerra entre la Federación y los mantis"
+    },
+    "ftl-245": {
+      "source": "Federation Terraforming Team C12",
+      "selected": "Equipo de Terraformación C12 de la Federación"
+    },
+    "ftl-246": {
+      "source": "Natural Mineral Protection Act",
+      "selected": "Ley de Protección de Minerales Naturales"
+    },
+    "ftl-247": {
+      "source": "FHA Act 22",
+      "selected": "Ley FHA 22"
+    },
+    "ftl-248": {
+      "source": "Quarantine Level 5",
+      "selected": "Nivel de cuarentena 5"
+    },
+    "ftl-249": {
+      "source": "Uncle Joe's Fix-it Shop",
+      "selected": "Taller de reparaciones del tío Joe"
+    },
+    "ftl-250": {
+      "source": "Casvagarian Sea Slug",
+      "selected": "Babosa marina casvagariana"
+    },
+    "ftl-251": {
+      "source": "Plutonian Shrimp Stew",
+      "selected": "Estofado plutoniano de camarones"
+    },
+    "ftl-276": {
+      "source": "Zoltan peace envoy",
+      "selected": "Emisario de paz zoltan"
+    }
+  },
+  "editorialEvidence": "Two actual author self-review layers recorded by the locale task; no independent review is claimed.",
+  "wordingChangedByCoordinator": false,
+  "publication": "authorized by the owner after completion; not yet applied"
+}

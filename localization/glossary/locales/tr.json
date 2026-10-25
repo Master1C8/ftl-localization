@@ -1,0 +1,1118 @@
+{
+  "ftl-001": {
+    "term": "Kaptan",
+    "meaning": "İkinci şahısla hitap edilen oyuncu rolü; anlatıda adı belirtilen sabit bir kimliği yoktur."
+  },
+  "ftl-002": {
+    "term": "KazaaakplethKilik",
+    "meaning": "Erkek; kaynakta he/him zamirleri kullanılır. Mantis hırsız ve kaptan; mürettebata katıldığında adı Kazaaak olur."
+  },
+  "ftl-003": {
+    "term": "Ruwen",
+    "meaning": "Hasarlı Staz Kapsülü'nden çıkarılıp hayata döndürülen Kristal. Cinsiyeti ve zamirleri belirlenmemiştir; tarafsız ifadeler kullanılır."
+  },
+  "ftl-004": {
+    "term": "Ariadne",
+    "meaning": "Kadın; kaynakta she/her zamirleri kullanılır. Büyük Basilisk ile evlendirilmeye karşı çıkan Kaya İnsanı yolcu."
+  },
+  "ftl-005": {
+    "term": "Slocknog",
+    "meaning": "Erkek; kaynakta he/him zamirleri kullanılır. Mürettebata alınabilen bir Sümüklüböcek; konuşurken s seslerini uzatır."
+  },
+  "ftl-006": {
+    "term": "Robert Smith",
+    "meaning": "Erkek; kaynakta he/him zamirleri kullanılır. İnsan olduğuna inanan bir Mantis; kendini yanlış tanımlaması korunmalıdır."
+  },
+  "ftl-007": {
+    "term": "Virüs",
+    "meaning": "Bir Engi mürettebat üyesini yeniden oluşturabilen bilgisayar virüsü; aynı zamanda bu üyenin adıdır. Cinsiyeti ve zamirleri belirlenmemiştir; tarafsız ifadeler kullanılır."
+  },
+  "ftl-008": {
+    "term": "Elçi",
+    "meaning": "Mürettebata alınabilen Zoltan barış temsilcisi. Cinsiyeti ve zamirleri belirlenmemiştir; tarafsız ifadeler kullanılır."
+  },
+  "ftl-009": {
+    "term": "Çevirmen",
+    "meaning": "Çeviri cihazı sanılan, mürettebata alınabilen Lanius. Cinsiyeti ve zamirleri belirlenmemiştir; tarafsız ifadeler kullanılır."
+  },
+  "ftl-010": {
+    "term": "Amiral Tully",
+    "meaning": "Son brifingdeki Federasyon amirali. Cinsiyeti ve zamirleri belirlenmemiştir; tarafsız ifadeler kullanılır."
+  },
+  "ftl-011": {
+    "term": "General Turzil",
+    "meaning": "Son brifingdeki Engi Tugayı generali. Cinsiyeti ve zamirleri belirlenmemiştir; tarafsız ifadeler kullanılır."
+  },
+  "ftl-012": {
+    "term": "Büyük Basilisk",
+    "meaning": "Erkek; kaynakta his iyelik zamiri kullanılır. Kaya İnsanlarının hükümdarı ve Ariadne'nin müstakbel kocası; Basilisk adlı gemiden ayrıdır."
+  },
+  "ftl-013": {
+    "term": "Baş Yardımcı",
+    "meaning": "Büyük Basilisk'in sözcüsü. Kaynaktaki yazımı Aid'dir; cinsiyeti ve zamirleri belirlenmemiştir; tarafsız ifadeler kullanılır."
+  },
+  "ftl-014": {
+    "term": "Charlie",
+    "meaning": "Mahsur kalmış kazazede dallarında erkek; kaynakta he/him zamirleri kullanılır. Alternatif kazazede sonuçlarında mürettebata katılan kişi için kullanılan ad."
+  },
+  "ftl-015": {
+    "term": "Dr. Jones",
+    "meaning": "İstasyondan kurtarılan kazazede; cinsiyeti ve zamirleri belirlenmemiştir; tarafsız ifadeler kullanılır."
+  },
+  "ftl-016": {
+    "term": "İnsan",
+    "meaning": "Mürettebat türü; becerileri biraz daha hızlı öğrenir."
+  },
+  "ftl-017": {
+    "term": "Engi",
+    "meaning": "Onarım uzmanları; kaynak, organik mi mekanik mi olduklarını kesinleştirmez."
+  },
+  "ftl-018": {
+    "term": "Mantis",
+    "meaning": "Yakın dövüşte güçlü, hızlı hareket eden ve yavaş onarım yapan savaşçı tür."
+  },
+  "ftl-019": {
+    "term": "Kaya İnsanı",
+    "meaning": "Kaya İnsanları adının tekili; Kaya olarak da anılır. Ateşten etkilenmeyen, yavaş hareket eden mürettebat türü."
+  },
+  "ftl-020": {
+    "term": "Sümüklüböcek",
+    "meaning": "Yaşam formlarını algılayan ve Zihin Kontrolü'ne bağışık olan telepatik mürettebat türü."
+  },
+  "ftl-021": {
+    "term": "Zoltan",
+    "meaning": "Bulunduğu sisteme güç sağlayan, enerjiden oluşan mürettebat türü."
+  },
+  "ftl-022": {
+    "term": "Kristal",
+    "meaning": "Kaya İnsanlarının kadim akrabaları; Kristal Varlıklar olarak da anılırlar. Mühürleme yeteneğine sahiptirler."
+  },
+  "ftl-023": {
+    "term": "Lanius",
+    "meaning": "Oksijensiz yaşayan ve metal toplayan tür; odanın oksijenini tüketir ve oksijensiz hayatta kalır."
+  },
+  "ftl-024": {
+    "term": "Federasyon",
+    "meaning": "Oyuncunun müttefiki olan siyasi ve askerî örgüt; Galaktik Federasyon olarak da anılır."
+  },
+  "ftl-025": {
+    "term": "Asiler",
+    "meaning": "Oyuncunun peşindeki, Federasyon'a karşı savaşan isyancı hizip."
+  },
+  "ftl-026": {
+    "term": "Asi filosu",
+    "meaning": "İşaret noktası haritasında ilerleyerek oyuncuyu takip eden kuvvet."
+  },
+  "ftl-027": {
+    "term": "Engi Tugayı",
+    "meaning": "Son brifingde General Turzil'in temsil ettiği kuvvet."
+  },
+  "ftl-028": {
+    "term": "Asi Amiral Gemisi",
+    "meaning": "Son düşman savaş gemisi; görevin amacı onu yok etmektir."
+  },
+  "ftl-029": {
+    "term": "FTL Motoru",
+    "meaning": "İşaret noktaları arasındaki atlamalarda kullanılan, ışıktan hızlı yolculuk sağlayan itki sistemi."
+  },
+  "ftl-030": {
+    "term": "FTL Yakıtı",
+    "meaning": "FTL Motoru'nun tükettiği kaynak; her atlamada bir birim harcanır."
+  },
+  "ftl-031": {
+    "term": "Hurda",
+    "meaning": "Alışveriş ve geliştirmelerde ana para birimi olarak kullanılan, enkazdan toplanan malzeme."
+  },
+  "ftl-032": {
+    "term": "Füze",
+    "meaning": "Füze silahlarının ve çoğu bombanın tükettiği ortak mühimmat kaynağı."
+  },
+  "ftl-033": {
+    "term": "Dron Parçası",
+    "meaning": "Bir dron şemasını kullanarak dron konuşlandırmak veya Sistem Korsanlığı başlatmak için harcanan kaynak."
+  },
+  "ftl-034": {
+    "term": "Reaktör",
+    "meaning": "Sistemlere dağıtılabilen gücün kaynağı; alt sistemlere reaktör gücü ayırmak gerekmez."
+  },
+  "ftl-035": {
+    "term": "Yedek Batarya",
+    "meaning": "30 saniyeliğine geçici ek güç sağlayan alt sistem."
+  },
+  "ftl-036": {
+    "term": "Gizlenme",
+    "meaning": "Etkinken kaçınmayı artıran ve düşman silahlarının hedefe kilitlenmesini engelleyen sistem."
+  },
+  "ftl-037": {
+    "term": "Klonlama Bölmesi",
+    "meaning": "Ölen mürettebatı beceri kaybıyla klonlar; atlamalarda pasif iyileştirme sağlar. Revirin yerini alır."
+  },
+  "ftl-038": {
+    "term": "Kapı Sistemi",
+    "meaning": "Kapıları kontrol eder; geliştirmeler, davetsiz misafirlerin ilerlemesini ve yangının yayılmasını zorlaştıran zırhlı kapılar oluşturur."
+  },
+  "ftl-039": {
+    "term": "Dron Kontrolü",
+    "meaning": "Konuşlandırılmış dronlara güç sağlayan sistem."
+  },
+  "ftl-040": {
+    "term": "Motorlar",
+    "meaning": "FTL şarjını mümkün kılan ve kaçınmaya katkı sağlayan sistem."
+  },
+  "ftl-041": {
+    "term": "Sistem Korsanlığı",
+    "meaning": "Bir hedef sistemin işleyişini dronla bozma; o odanın kapılarını da kilitler."
+  },
+  "ftl-042": {
+    "term": "Revir",
+    "meaning": "İçindeki dost mürettebatı iyileştiren oda sistemi; Klonlama Bölmesi ile aynı anda bulunamaz."
+  },
+  "ftl-043": {
+    "term": "Zihin Kontrolü",
+    "meaning": "Uygun bir düşman mürettebat üyesini geçici olarak müttefike dönüştüren sistem; Sümüklüböcekler buna bağışıktır."
+  },
+  "ftl-044": {
+    "term": "Oksijen",
+    "meaning": "Geminin solunabilir havasını yenileyen yaşam destek sistemi."
+  },
+  "ftl-045": {
+    "term": "Pilotaj",
+    "meaning": "Atlamayı ve kaçınmayı mümkün kılan alt sistem; geliştirilmiş otomatik pilot, başında mürettebat yokken de bir miktar kaçınma sağlar."
+  },
+  "ftl-046": {
+    "term": "Sensörler",
+    "meaning": "Gemi içlerini ve düşman hakkındaki bilgileri gösteren alt sistem."
+  },
+  "ftl-047": {
+    "term": "Kalkanlar",
+    "meaning": "Her biri bir atışı engelleyebilen normal kalkan katmanlarını sağlayan sistem."
+  },
+  "ftl-048": {
+    "term": "Mürettebat Işınlayıcısı",
+    "meaning": "Başka bir gemiye baskın yapmak üzere mürettebat taşıyan sistem."
+  },
+  "ftl-049": {
+    "term": "Silah Kontrolü",
+    "meaning": "Takılı silahlara güç sağlayan sistem."
+  },
+  "ftl-050": {
+    "term": "Topçu Işını",
+    "meaning": "Otomatik ateşlenen, kalkanları delen ışın; elle hedeflenen ışın silahlarından ayrıdır."
+  },
+  "ftl-051": {
+    "term": "Şarapnel Topçusu",
+    "meaning": "Yedi şarapnel mermisi fırlatan, otomatik ateşlenen topçu silahı."
+  },
+  "ftl-052": {
+    "term": "Mühürleme",
+    "meaning": "Bir odaya giriş çıkışı engelleyen Kristal mürettebat yeteneği."
+  },
+  "ftl-053": {
+    "term": "İyon Hasarı",
+    "meaning": "Sistem gücünü geçici olarak devre dışı bırakan hasar; gövdenin veya sistemin tahrip olmasından ayrıdır."
+  },
+  "ftl-054": {
+    "term": "Kaçınma",
+    "meaning": "Kaçınılabilen türdeki gelen saldırılardan sıyrılma olasılığı; Pilotaj, Motorlar ve Gizlenme'den etkilenir."
+  },
+  "ftl-055": {
+    "term": "Kalkan Delme",
+    "meaning": "Bir saldırının kalkan katmanlarından geçebilme özelliği."
+  },
+  "ftl-056": {
+    "term": "Gövde Deliği",
+    "meaning": "Havanın dışarı kaçmasına yol açan gövde açıklığı; silahın verdiği gövde hasarından ayrıdır."
+  },
+  "ftl-057": {
+    "term": "Sersemletme",
+    "meaning": "Mürettebatı geçici olarak etkisiz hâle getirme; Zihin Kontrolü'nden ayrıdır."
+  },
+  "ftl-058": {
+    "term": "Sistem Korsanlığı Darbesi",
+    "meaning": "Sistem korsanlığı dronunun aktif olarak işleyişi bozduğu zaman aralığı."
+  },
+  "ftl-059": {
+    "term": "Süper Kalkanlar",
+    "meaning": "Işınlanma, Sistem Korsanlığı ve Zihin Kontrolü gibi etkileri engelleyen özel dış kalkan katmanı."
+  },
+  "ftl-060": {
+    "term": "İşaret Noktası",
+    "meaning": "Yerel yıldız haritasındaki atlama hedefi."
+  },
+  "ftl-061": {
+    "term": "Yardım Sinyali",
+    "meaning": "Birinin yardıma ihtiyacı olabilecek bir konumu belirten sinyal; oyuncunun etkinleştirebildiği sinyali de ifade eder."
+  },
+  "ftl-062": {
+    "term": "Sektör",
+    "meaning": "Yerel bir işaret noktası ağı içeren bölge."
+  },
+  "ftl-063": {
+    "term": "Bulutsu",
+    "meaning": "Sensörleri bozan ve filonun takibini yavaşlatabilen bulutlu bölge; bazı sektörlerde saklanmanın sağladığı bu avantaj azalır."
+  },
+  "ftl-064": {
+    "term": "İyon Fırtınası",
+    "meaning": "Plazma fırtınası olarak da anılan, ana reaktör kapasitesini yarıya indiren bulutsu fırtınası."
+  },
+  "ftl-065": {
+    "term": "Pulsar",
+    "meaning": "Tehlikeli elektromanyetik darbeler üreten yıldız kaynaklı tehlike."
+  },
+  "ftl-066": {
+    "term": "Asteroit Alanı",
+    "meaning": "Tehlikeli asteroitlerin geldiği uzay bölgesi."
+  },
+  "ftl-067": {
+    "term": "Advanced Edition",
+    "meaning": "Genişletilmiş oyun içeriği; sıradan ekipman geliştirme seviyelerinden ayrıdır."
+  },
+  "ftl-068": {
+    "term": "Eklentiler",
+    "meaning": "Takılı, pasif gemi iyileştirmeleri; oda sistemlerinden ve taşınan silahlardan ayrıdır."
+  },
+  "ftl-069": {
+    "term": "Mürettebat Becerileri",
+    "meaning": "Mürettebat görevlerinde deneyime dayalı ustalık."
+  },
+  "ftl-070": {
+    "term": "Görev Yerlerinize Dönün",
+    "meaning": "Mürettebatı önceden kaydedilmiş konumlarına döndüren komut."
+  },
+  "ftl-071": {
+    "term": "Güç Patlaması",
+    "meaning": "Amiral Gemisi'nin özel saldırıları dâhil, yaklaşan güçlü bir saldırı dalgası uyarısı."
+  },
+  "ftl-072": {
+    "term": "Numa V",
+    "meaning": "Büyük Basilisk ve Ariadne'nin evlilik olayıyla bağlantılı Kaya İnsanı dünyası."
+  },
+  "ftl-073": {
+    "term": "Vrachos IV",
+    "meaning": "Kaya İnsanlarının tür tanımında adı geçen dünya."
+  },
+  "ftl-074": {
+    "term": "Uzun Menzilli Tarayıcılar",
+    "meaning": "Yakındaki işaret noktaları hakkında ek bilgi gösteren eklenti."
+  },
+  "ftl-075": {
+    "term": "Otomatik Yeniden Doldurucu",
+    "meaning": "Silahın yeniden ateşlemeye hazır olma süresini kısaltan eklenti."
+  },
+  "ftl-076": {
+    "term": "Yedek DNA Bankası",
+    "meaning": "Klonlama Bölmesi güç almazken veya bozukken kayıtlı mürettebatı koruyan eklenti."
+  },
+  "ftl-077": {
+    "term": "Batarya Şarj Cihazı",
+    "meaning": "Yedek Batarya'nın yeniden kullanılabilmesi için gereken bekleme süresini yarıya indiren eklenti."
+  },
+  "ftl-078": {
+    "term": "Gizli Silahlar",
+    "meaning": "Silah ateşinin Gizlenme'yi bozmasını engelleyen eklenti."
+  },
+  "ftl-079": {
+    "term": "Mantis Feromonları",
+    "meaning": "Mürettebatın hareket hızını artıran eklenti."
+  },
+  "ftl-080": {
+    "term": "Kristal İntikamı",
+    "meaning": "Gemi hasar aldığında bir kristal parçası fırlatabilen eklenti."
+  },
+  "ftl-081": {
+    "term": "Savunma Karıştırıcısı",
+    "meaning": "Düşman savunma dronlarının hedef edinmesini engelleyen eklenti."
+  },
+  "ftl-082": {
+    "term": "Dron Geri Toplama Kolu",
+    "meaning": "FTL atlamasından sonra yeniden kullanılabilir dron parçalarını geri kazandıran eklenti."
+  },
+  "ftl-083": {
+    "term": "Dron Reaktör Güçlendiricisi",
+    "meaning": "Gemi içindeki dronların hareket hızını artıran eklenti."
+  },
+  "ftl-084": {
+    "term": "Zoltan Kalkanı",
+    "meaning": "FTL atlamalarıyla yenilenen dış kalkan sağlayan eklenti."
+  },
+  "ftl-085": {
+    "term": "Patlayıcı Çoğaltıcısı",
+    "meaning": "Füze kullanan silahlara mühimmat tüketmeme şansı veren eklenti."
+  },
+  "ftl-086": {
+    "term": "Yangın Söndürme",
+    "meaning": "Gemi içindeki yangınları otomatik olarak söndüren eklenti."
+  },
+  "ftl-087": {
+    "term": "Oyalama Şamandıraları",
+    "meaning": "Sektörün başında Asilerin takibini geciktiren eklenti."
+  },
+  "ftl-088": {
+    "term": "FTL Şarj Güçlendiricisi",
+    "meaning": "FTL Motoru'nun şarjını hızlandıran eklenti."
+  },
+  "ftl-089": {
+    "term": "FTL Engelleyicisi",
+    "meaning": "Düşmanın FTL şarjını geciktiren eklenti."
+  },
+  "ftl-090": {
+    "term": "Gelişmiş FTL Navigasyonu",
+    "meaning": "Daha önce ziyaret edilmiş işaret noktalarına doğrudan atlamayı sağlayan eklenti."
+  },
+  "ftl-091": {
+    "term": "Sistem Korsanlığıyla Sersemletme",
+    "meaning": "Sistem Korsanlığı Darbesi sırasında odadaki mürettebatı sersemleten eklenti."
+  },
+  "ftl-092": {
+    "term": "Ters İyon Alanı",
+    "meaning": "Gelen iyon hasarını engelleme şansı veren eklenti."
+  },
+  "ftl-093": {
+    "term": "Yaşam Formu Tarayıcısı",
+    "meaning": "Sensörler çalışmasa bile yaşam formlarını gösteren eklenti."
+  },
+  "ftl-094": {
+    "term": "Engi Tıp Botu Dağıtımı",
+    "meaning": "Revirin iyileştirme etkisini, daha düşük bir hızla oda dışına yayan eklenti."
+  },
+  "ftl-095": {
+    "term": "Acil Solunum Cihazları",
+    "meaning": "Düşük oksijenden kaynaklanan mürettebat hasarını yarıya indiren eklenti."
+  },
+  "ftl-096": {
+    "term": "Onarım Kolu",
+    "meaning": "Toplanan hurdanın bir kısmını gövde onarımı için harcayan eklenti."
+  },
+  "ftl-097": {
+    "term": "Kaya Zırhı",
+    "meaning": "Gövde hasarını bazen engelleyen eklenti; isabet alan sistemler yine de hasar görebilir."
+  },
+  "ftl-098": {
+    "term": "Hurda Toplama Kolu",
+    "meaning": "Hurda kazanımını artıran eklenti."
+  },
+  "ftl-099": {
+    "term": "Kalkan Şarj Güçlendiricisi",
+    "meaning": "Normal kalkanların yenilenmesini hızlandıran eklenti."
+  },
+  "ftl-100": {
+    "term": "Sümüklüböcek Onarım Jeli",
+    "meaning": "Gövde deliklerini otomatik olarak onaran eklenti."
+  },
+  "ftl-101": {
+    "term": "Hasarlı Staz Kapsülü",
+    "meaning": "İçinde bir Kristal bulunan, uzaylılara ait staz nesnesi; işlevsel bir pasif eklenti değil, görev eşyasıdır."
+  },
+  "ftl-102": {
+    "term": "Titanyum Sistem Muhafazası",
+    "meaning": "Sistem hasarını bazen engelleyen eklenti; gövde yine de hasar görebilir."
+  },
+  "ftl-103": {
+    "term": "Yenileyici Işınlanma",
+    "meaning": "Işınlanma sırasında mürettebatı tamamen iyileştiren eklenti."
+  },
+  "ftl-104": {
+    "term": "Silah Ön Ateşleyicisi",
+    "meaning": "FTL atlamasından hemen sonra silahları hazır hâle getiren eklenti."
+  },
+  "ftl-105": {
+    "term": "Zoltan Kalkanını Aşma",
+    "meaning": "Süper Kalkanları aşarak mürettebat ve bomba ışınlamayı ve Zihin Kontrolü'nü mümkün kılan eklenti."
+  },
+  "ftl-106": {
+    "term": "Muharebe Dronsavarı",
+    "meaning": "Saldıran muharebe dronlarını sersemleten dron."
+  },
+  "ftl-107": {
+    "term": "Personelsavar Dron",
+    "meaning": "Davetsiz misafirlerle savaşan gemi içi dron."
+  },
+  "ftl-108": {
+    "term": "Baskın Dronu",
+    "meaning": "Düşman gemisinin gövdesini delip gemiye çıkan dron."
+  },
+  "ftl-109": {
+    "term": "İyon İstilacı Dronu",
+    "meaning": "Düşman sistemlerine iyon etkisi uygulayan baskın dronu."
+  },
+  "ftl-110": {
+    "term": "Muharebe Dronu Model I",
+    "meaning": "Düşman gemisine tekrar tekrar ateş eden haricî dron."
+  },
+  "ftl-111": {
+    "term": "Muharebe Dronu Model II",
+    "meaning": "Muharebe Dronu Model I'in daha hızlı hareket eden ve daha hızlı ateş eden karşılığı."
+  },
+  "ftl-112": {
+    "term": "Gemisavar Işın Dronu I",
+    "meaning": "Küçük bir ışınla tekrar tekrar saldıran haricî dron."
+  },
+  "ftl-113": {
+    "term": "Gemisavar Işın Dronu II",
+    "meaning": "Gemisavar Işın Dronu I'inkinden daha büyük bir ışınla saldıran haricî dron."
+  },
+  "ftl-114": {
+    "term": "Gemisavar Yangın Dronu",
+    "meaning": "Yangın çıkaran haricî ışın dronu."
+  },
+  "ftl-115": {
+    "term": "Savunma Dronu Model I",
+    "meaning": "Füzeleri, asteroitleri ve şarapnel parçalarını önleyen savunma dronu."
+  },
+  "ftl-116": {
+    "term": "Savunma Dronu Model II",
+    "meaning": "Lazerleri de önleyen, daha hızlı savunma dronu."
+  },
+  "ftl-117": {
+    "term": "Kalkan Aşırı Yükleyicisi",
+    "meaning": "Belirli aralıklarla bir dış kalkan katmanı oluşturan dron; değiştirilmiş bir sürümü daha az güç gerektirir."
+  },
+  "ftl-118": {
+    "term": "Sistem Onarım Dronu",
+    "meaning": "Hasarlı sistemleri onaran gemi içi dron."
+  },
+  "ftl-119": {
+    "term": "Gövde Onarımı",
+    "meaning": "Bir dron parçası harcayarak gövde hasarını onaran dron."
+  },
+  "ftl-120": {
+    "term": "Mini Işın",
+    "meaning": "Vurduğu oda başına bir hasar veren küçük ışın."
+  },
+  "ftl-121": {
+    "term": "Teber Işını",
+    "meaning": "Vurduğu oda başına iki hasar veren ışın."
+  },
+  "ftl-122": {
+    "term": "Kargı Işını",
+    "meaning": "Vurduğu oda başına üç hasar veren güçlü ışın."
+  },
+  "ftl-123": {
+    "term": "Canlısavar Işın",
+    "meaning": "Gemiye fiziksel hasar vermeden mürettebata hasar veren ışın."
+  },
+  "ftl-124": {
+    "term": "Yangın Işını",
+    "meaning": "Doğrudan fiziksel hasar vermeden yangın çıkaran ışın."
+  },
+  "ftl-125": {
+    "term": "Gövde Işını",
+    "meaning": "Sistemsiz odalarda ek gövde hasarı veren ışın."
+  },
+  "ftl-126": {
+    "term": "Mızrak Işını",
+    "meaning": "Uzun bir hat boyunca ilerleyen, vurduğu oda başına bir hasar veren ışın."
+  },
+  "ftl-127": {
+    "term": "Küçük Bomba",
+    "meaning": "Sistemlere ve mürettebata hasar verip gövdeye hasar vermeyen ışınlanan bomba; oyuncunun gemisini hedefleyebilir."
+  },
+  "ftl-128": {
+    "term": "Gövde Delici Bomba Model I",
+    "meaning": "Sistem hasarı veren ve gövdede delik açan ışınlanan bomba."
+  },
+  "ftl-129": {
+    "term": "Gövde Delici Bomba Model II",
+    "meaning": "Model I'den daha yavaş, daha fazla sistem ve mürettebat hasarı veren gövde delici bomba."
+  },
+  "ftl-130": {
+    "term": "Yangın Bombası",
+    "meaning": "Işınlanan yangın bombası."
+  },
+  "ftl-131": {
+    "term": "İyileştirme Atımı",
+    "meaning": "Hedef odadaki dost mürettebatı iyileştiren ışınlanan birim."
+  },
+  "ftl-132": {
+    "term": "Onarım Atımı",
+    "meaning": "Bir odadaki sistem hasarını onaran, ışınlanan nanobot birimi."
+  },
+  "ftl-133": {
+    "term": "İyon Bombası",
+    "meaning": "Sistemlere iyon hasarı veren ışınlanan bomba."
+  },
+  "ftl-134": {
+    "term": "Kristal Mühürleme Bombası",
+    "meaning": "Hasar vermeden bir odayı mühürleyen ışınlanan bomba."
+  },
+  "ftl-135": {
+    "term": "Sersemletme Bombası",
+    "meaning": "Bir sisteme iyon etkisi uygulayan ve o odadaki tüm mürettebatı sersemleten ışınlanan bomba."
+  },
+  "ftl-136": {
+    "term": "Kristal Salvosu Model I",
+    "meaning": "Bir kalkan katmanını delen iki kristal ateşleyen silah."
+  },
+  "ftl-137": {
+    "term": "Kristal Salvosu Model II",
+    "meaning": "Bir kalkan katmanını delen üç kristal ateşleyen silah."
+  },
+  "ftl-138": {
+    "term": "Ağır Kristal Model I",
+    "meaning": "Bir kalkan katmanını delen tek ağır kristal mermisi."
+  },
+  "ftl-139": {
+    "term": "Ağır Kristal Model II",
+    "meaning": "Bir kalkan katmanını delen ve gövdede delikler açan, daha güçlü tek kristalli silah."
+  },
+  "ftl-140": {
+    "term": "İyon Atımı",
+    "meaning": "Sistem gücünü devre dışı bırakan tek atışlı iyon silahı."
+  },
+  "ftl-141": {
+    "term": "Ağır İyon",
+    "meaning": "Atış başına iki iyon hasarı veren iyon silahı."
+  },
+  "ftl-142": {
+    "term": "İyon Atımı Model II",
+    "meaning": "Hızlı şarj olan, tek atışlı iyon silahı."
+  },
+  "ftl-143": {
+    "term": "Zincir İyon",
+    "meaning": "Tekrar tekrar ateşlendikçe hasarı artan iyon silahı."
+  },
+  "ftl-144": {
+    "term": "İyon Biriktirici",
+    "meaning": "Ateşlemeden önce birden çok atış biriktiren iyon silahı."
+  },
+  "ftl-145": {
+    "term": "İyon Sersemleticisi",
+    "meaning": "İsabet alan odadaki mürettebatı da sersemleten iyon silahı."
+  },
+  "ftl-146": {
+    "term": "Savunma Lazeri Model I",
+    "meaning": "Kısa etikette Temel Lazer olarak gösterilen tek atışlı silah."
+  },
+  "ftl-147": {
+    "term": "Çift Atışlı Lazer",
+    "meaning": "Kısa etikette Çift Lazer olarak gösterilen iki atışlı silah."
+  },
+  "ftl-148": {
+    "term": "Salvo Lazeri Model I",
+    "meaning": "Salvo Lazeri'nin iki atışlı çeşidi."
+  },
+  "ftl-149": {
+    "term": "Salvo Lazeri Model II",
+    "meaning": "Salvo Lazeri'nin üç atışlı çeşidi."
+  },
+  "ftl-150": {
+    "term": "Salvo Lazeri Model III",
+    "meaning": "Salvo Lazeri'nin beş atışlı çeşidi."
+  },
+  "ftl-151": {
+    "term": "Zincir Salvo Lazeri",
+    "meaning": "Tekrar tekrar ateşlendikçe yeniden ateşlemeye hazır olma süresi kısalan, iki atışlı lazer."
+  },
+  "ftl-152": {
+    "term": "Zincir Vulcan",
+    "meaning": "Tekrar tekrar ateşlendikçe hızlanan, tek atışlı lazer."
+  },
+  "ftl-153": {
+    "term": "Lazer Biriktirici",
+    "meaning": "En fazla iki atış biriktiren lazer; oyuncuya ait değiştirilmiş bir sürümü daha az güç gerektirir."
+  },
+  "ftl-154": {
+    "term": "Lazer Biriktirici Model II",
+    "meaning": "En fazla dört atış biriktiren lazer."
+  },
+  "ftl-155": {
+    "term": "Ağır Lazer Model I",
+    "meaning": "İki hasar veren, tek atışlı ağır lazer."
+  },
+  "ftl-156": {
+    "term": "Ağır Delici Lazer Model I",
+    "meaning": "Bir kalkan katmanını delen, değiştirilmiş ağır lazer."
+  },
+  "ftl-157": {
+    "term": "Ağır Lazer Model II",
+    "meaning": "Salvo başına iki atış yapan ağır lazer."
+  },
+  "ftl-158": {
+    "term": "Gövde Parçalayıcı Lazer",
+    "meaning": "Sistemsiz odalarda ek gövde hasarı veren lazer."
+  },
+  "ftl-159": {
+    "term": "Gövde Parçalayıcı Lazer Model II",
+    "meaning": "Gövde Parçalayıcı Lazer'in üç atışlı karşılığı."
+  },
+  "ftl-160": {
+    "term": "Leto Füzeleri",
+    "meaning": "Düşük hasarlı füze fırlatıcısı."
+  },
+  "ftl-161": {
+    "term": "Artemis Füzeleri",
+    "meaning": "Standart Federasyon füze fırlatıcısı; oyuncu ve düşman çeşitleri aynı adı taşır."
+  },
+  "ftl-162": {
+    "term": "Hermes Füzesi",
+    "meaning": "Füze başına üç hasar veren füze fırlatıcısı."
+  },
+  "ftl-163": {
+    "term": "Gövde Delici Füzeler",
+    "meaning": "Gövdede delik açma olasılığı yüksek olan, yüksek hasarlı füze fırlatıcısı."
+  },
+  "ftl-164": {
+    "term": "Pegasus Füzesi",
+    "meaning": "Bir füze kaynağı karşılığında iki mermi ateşleyen fırlatıcı."
+  },
+  "ftl-165": {
+    "term": "Gövde Füzesi",
+    "meaning": "Sistemsiz odalarda ek gövde hasarı veren füze fırlatıcısı."
+  },
+  "ftl-166": {
+    "term": "Sürü Füzeleri",
+    "meaning": "Biriktirerek ateşlenen, bir füze kaynağı karşılığında en fazla üç mermi atan fırlatıcı."
+  },
+  "ftl-167": {
+    "term": "Şarapnel Topu Model I",
+    "meaning": "Hasar veren üç mermiyi bir alana saçan şarapnel silahı."
+  },
+  "ftl-168": {
+    "term": "Şarapnel Topu Model II",
+    "meaning": "Hasar veren yedi mermiyi bir alana saçan şarapnel silahı."
+  },
+  "ftl-169": {
+    "term": "Gelişmiş Şarapnel Topu",
+    "meaning": "Hasar veren üç mermi saçan, değiştirilmiş ve düşük güç tüketimli şarapnel silahı."
+  },
+  "ftl-170": {
+    "term": "Kerkenez",
+    "meaning": "Kerkenez Kruvazörü'nün A düzeninin varsayılan adı."
+  },
+  "ftl-171": {
+    "term": "Kızılkuyruk",
+    "meaning": "Kerkenez Kruvazörü'nün B düzeninin varsayılan adı."
+  },
+  "ftl-172": {
+    "term": "Kırlangıç",
+    "meaning": "Kerkenez Kruvazörü'nün C düzeninin varsayılan adı."
+  },
+  "ftl-173": {
+    "term": "Torus",
+    "meaning": "Engi Kruvazörü'nün A düzeninin varsayılan adı."
+  },
+  "ftl-174": {
+    "term": "Girdap",
+    "meaning": "Engi Kruvazörü'nün B düzeninin varsayılan adı."
+  },
+  "ftl-175": {
+    "term": "Dörtgen",
+    "meaning": "Engi Kruvazörü'nün C düzeninin varsayılan adı."
+  },
+  "ftl-176": {
+    "term": "Balık Kartalı",
+    "meaning": "Federasyon Kruvazörü'nün A düzeninin varsayılan adı."
+  },
+  "ftl-177": {
+    "term": "Nisos",
+    "meaning": "Federasyon Kruvazörü'nün B düzeninin varsayılan adı."
+  },
+  "ftl-178": {
+    "term": "Fregatidae",
+    "meaning": "Federasyon Kruvazörü'nün C düzeninin varsayılan adı."
+  },
+  "ftl-179": {
+    "term": "Hakem",
+    "meaning": "Zoltan Kruvazörü'nün A düzeninin varsayılan adı."
+  },
+  "ftl-180": {
+    "term": "Noether",
+    "meaning": "Zoltan Kruvazörü'nün B düzeninin varsayılan adı."
+  },
+  "ftl-181": {
+    "term": "Cerenkov",
+    "meaning": "Zoltan Kruvazörü'nün C düzeninin varsayılan adı."
+  },
+  "ftl-182": {
+    "term": "Gila Canavarı",
+    "meaning": "Mantis Kruvazörü'nün A düzeninin varsayılan adı."
+  },
+  "ftl-183": {
+    "term": "Basilisk",
+    "meaning": "Mantis Kruvazörü'nün B düzeninin varsayılan adı; Büyük Basilisk'ten ayrıdır."
+  },
+  "ftl-184": {
+    "term": "Theseus",
+    "meaning": "Mantis Kruvazörü'nün C düzeninin varsayılan adı."
+  },
+  "ftl-185": {
+    "term": "Savaş Gemisi",
+    "meaning": "Sümüklüböcek Kruvazörü'nün A düzeninin varsayılan adı."
+  },
+  "ftl-186": {
+    "term": "Fırtına Gezgini",
+    "meaning": "Sümüklüböcek Kruvazörü'nün B düzeninin varsayılan adı."
+  },
+  "ftl-187": {
+    "term": "Ariolimax",
+    "meaning": "Sümüklüböcek Kruvazörü'nün C düzeninin varsayılan adı."
+  },
+  "ftl-188": {
+    "term": "Siper",
+    "meaning": "Kaya Kruvazörü'nün A düzeninin varsayılan adı."
+  },
+  "ftl-189": {
+    "term": "Shivan",
+    "meaning": "Kaya Kruvazörü'nün B düzeninin varsayılan adı."
+  },
+  "ftl-190": {
+    "term": "Tektit",
+    "meaning": "Kaya Kruvazörü'nün C düzeninin varsayılan adı."
+  },
+  "ftl-191": {
+    "term": "Nesasio",
+    "meaning": "Gizlilik Kruvazörü'nün A düzeninin varsayılan adı."
+  },
+  "ftl-192": {
+    "term": "DA-SR 12",
+    "meaning": "Gizlilik Kruvazörü'nün B düzeninin varsayılan adı."
+  },
+  "ftl-193": {
+    "term": "Simo-H",
+    "meaning": "Gizlilik Kruvazörü'nün C düzeninin varsayılan adı."
+  },
+  "ftl-194": {
+    "term": "Bravais",
+    "meaning": "Kristal Kruvazörü'nün A düzeninin varsayılan adı."
+  },
+  "ftl-195": {
+    "term": "Karnelyan",
+    "meaning": "Kristal Kruvazörü'nün B düzeninin varsayılan adı."
+  },
+  "ftl-196": {
+    "term": "Kruos",
+    "meaning": "Lanius Kruvazörü'nün A düzeninin varsayılan adı."
+  },
+  "ftl-197": {
+    "term": "Örümcekkuşu",
+    "meaning": "Lanius Kruvazörü'nün B düzeninin varsayılan adı."
+  },
+  "ftl-198": {
+    "term": "Kerkenez Kruvazörü",
+    "meaning": "Önceden Federasyon'a ait olan, yeniden donatılmış oynanabilir gemi sınıfı; A, B ve C düzenleri vardır."
+  },
+  "ftl-199": {
+    "term": "Engi Kruvazörü",
+    "meaning": "Oynanabilir Engi gemi sınıfı; A, B ve C düzenleri vardır."
+  },
+  "ftl-200": {
+    "term": "Federasyon Kruvazörü",
+    "meaning": "Topçu silahıyla donatılmış oynanabilir gemi sınıfı; A, B ve C düzenleri vardır."
+  },
+  "ftl-201": {
+    "term": "Zoltan Kruvazörü",
+    "meaning": "Oynanabilir Zoltan gemi sınıfı; A, B ve C düzenleri vardır."
+  },
+  "ftl-202": {
+    "term": "Mantis Kruvazörü",
+    "meaning": "Oynanabilir Mantis gemi sınıfı; A, B ve C düzenleri vardır."
+  },
+  "ftl-203": {
+    "term": "Sümüklüböcek Kruvazörü",
+    "meaning": "Oynanabilir Sümüklüböcek gemi sınıfı; A, B ve C düzenleri vardır."
+  },
+  "ftl-204": {
+    "term": "Kaya Kruvazörü",
+    "meaning": "Oynanabilir Kaya İnsanı gemi sınıfı; A, B ve C düzenleri vardır."
+  },
+  "ftl-205": {
+    "term": "Gizlilik Kruvazörü",
+    "meaning": "Engilerin inşa ettiği oynanabilir gemi sınıfı; A, B ve C düzenleri vardır."
+  },
+  "ftl-206": {
+    "term": "Kristal Kruvazörü",
+    "meaning": "Oynanabilir Kristal gemi sınıfı; A ve B düzenleri vardır."
+  },
+  "ftl-207": {
+    "term": "Lanius Kruvazörü",
+    "meaning": "Oynanabilir Lanius gemi sınıfı; A ve B düzenleri vardır."
+  },
+  "ftl-208": {
+    "term": "Federasyon Uzayı",
+    "meaning": "Federasyon ile bağlantılı sektör etiketi."
+  },
+  "ftl-209": {
+    "term": "Son Direniş",
+    "meaning": "Federasyon Üssü'nü ve Amiral Gemisi savaşını içeren son sektör."
+  },
+  "ftl-210": {
+    "term": "Sivil Sektör",
+    "meaning": "Sivillerin yaşadığı sektör."
+  },
+  "ftl-211": {
+    "term": "Engi Kontrolündeki Sektör",
+    "meaning": "Engilerin kontrol ettiği sektör."
+  },
+  "ftl-212": {
+    "term": "Engi Anayurtları",
+    "meaning": "Engilerin anayurt bölgesi."
+  },
+  "ftl-213": {
+    "term": "Korsan Kontrolündeki Sektör",
+    "meaning": "Korsanların hâkim olduğu sektör."
+  },
+  "ftl-214": {
+    "term": "Asi Kontrolündeki Sektör",
+    "meaning": "Asilerin kontrol ettiği sektör."
+  },
+  "ftl-215": {
+    "term": "Asi Kalesi",
+    "meaning": "Amiral Gemisi'nin yapım aşamasında olduğu karşılaşmayla bağlantılı Asi kalesi sektörü."
+  },
+  "ftl-216": {
+    "term": "Mantis Kontrolündeki Sektör",
+    "meaning": "Mantislerin kontrol ettiği sektör."
+  },
+  "ftl-217": {
+    "term": "Mantis Anayurtları",
+    "meaning": "Mantislerin anayurt bölgesi."
+  },
+  "ftl-218": {
+    "term": "Haritalanmamış Bulutsu",
+    "meaning": "Haritalanmamış bulutsu sektörü."
+  },
+  "ftl-219": {
+    "term": "Sümüklüböcek Kontrolündeki Bulutsu",
+    "meaning": "Sümüklüböceklerin kontrol ettiği bulutsu sektörü."
+  },
+  "ftl-220": {
+    "term": "Sümüklüböcek Ana Bulutsusu",
+    "meaning": "Sümüklüböceklerin anayurt bulutsusu."
+  },
+  "ftl-221": {
+    "term": "Zoltan Kontrolündeki Sektör",
+    "meaning": "Zoltanların kontrol ettiği sektör."
+  },
+  "ftl-222": {
+    "term": "Zoltan Anayurtları",
+    "meaning": "Zoltanların anayurt bölgesi."
+  },
+  "ftl-223": {
+    "term": "Kaya Kontrolündeki Sektör",
+    "meaning": "Kaya İnsanlarının kontrol ettiği sektör."
+  },
+  "ftl-224": {
+    "term": "Kaya Anayurtları",
+    "meaning": "Kaya İnsanlarının anayurt bölgesi."
+  },
+  "ftl-225": {
+    "term": "Gizli Kristal Dünyaları",
+    "meaning": "Kristal Varlıkların gizli anayurt sektörü."
+  },
+  "ftl-226": {
+    "term": "Terk Edilmiş Sektör",
+    "meaning": "Lanius hurdacılarıyla bağlantılı terk edilmiş bölge."
+  },
+  "ftl-227": {
+    "term": "Oto-Taarruz",
+    "meaning": "Otomatik Asi taarruz gemisi; canlı mürettebatı olduğu ima edilmez."
+  },
+  "ftl-228": {
+    "term": "Oto-Keşif",
+    "meaning": "Otomatik Asi keşif gemisi; canlı mürettebatı olduğu ima edilmez."
+  },
+  "ftl-229": {
+    "term": "Oto-Sistem Korsanı",
+    "meaning": "Sistem korsanlığı için donatılmış otomatik Asi gemisi."
+  },
+  "ftl-230": {
+    "term": "Oto-İnceleme",
+    "meaning": "Otomatik Asi inceleme gemisi."
+  },
+  "ftl-231": {
+    "term": "Asi Dron Taşıyıcısı",
+    "meaning": "Asilere ait dron taşıyıcı gemi sınıfı."
+  },
+  "ftl-232": {
+    "term": "Asi Savaşçısı",
+    "meaning": "Asilere ait muharebe gemisi sınıfı."
+  },
+  "ftl-233": {
+    "term": "Seçkin Savaşçı",
+    "meaning": "Seçkin düşman savaşçı gemisi sınıfı."
+  },
+  "ftl-234": {
+    "term": "Asi Nakliye Gemisi",
+    "meaning": "Asilere ait nakliye gemisi sınıfı."
+  },
+  "ftl-235": {
+    "term": "Yapım Aşamasındaki Amiral Gemisi",
+    "meaning": "Son savaştan önce karşılaşılan, tamamlanmamış Amiral Gemisi."
+  },
+  "ftl-236": {
+    "term": "Kaptan Nights",
+    "meaning": "Erkek; kaynakta he/him zamirleri kullanılır. Kara Kuzgun'a komuta eden Sümüklüböcek korsan; s seslerini uzatır."
+  },
+  "ftl-237": {
+    "term": "Kara Kuzgun",
+    "meaning": "Kaptan Nights'ın Sümüklüböcek korsan gemisi."
+  },
+  "ftl-238": {
+    "term": "Sümüklüböcek İmparatorluğu",
+    "meaning": "Bir Sümüklüböcek şantajcının bağlılık talep ettiği siyasi oluşum."
+  },
+  "ftl-239": {
+    "term": "Sümüklüböcek İmparatorluğu Gözetmeni",
+    "meaning": "Erkek; kaynakta he/him zamirleri kullanılır. Oyuncunun ileri sürdüğü bağlılığı denetlemekle görevlendirilen Sümüklüböcek."
+  },
+  "ftl-240": {
+    "term": "Büyük Göz",
+    "meaning": "Başıboş bir gezegendeki, kadim bir uzaylı sesiyle bağlantılı monolit."
+  },
+  "ftl-241": {
+    "term": "Yaşlı Zoltan",
+    "meaning": "Büyük Göz'ü tanıtan konuşmacı. Cinsiyeti ve zamirleri belirlenmemiştir; kaynak olguları korunur ve diğer yerlerde tarafsız ifadeler kullanılır."
+  },
+  "ftl-242": {
+    "term": "Federasyon Üssü",
+    "meaning": "Son Amiral Gemisi savaşında ayakta kalması gereken müttefik üs."
+  },
+  "ftl-243": {
+    "term": "Gemisavar Batarya",
+    "meaning": "ASB olarak kısaltılan gezegensel topçu silahı; hedefleme taraflardan birini kayırabilir veya ikisini de tehdit edebilir."
+  },
+  "ftl-244": {
+    "term": "Federasyon-Mantis Savaşı",
+    "meaning": "Bir Engi ekipman zulasıyla bağlantılı geçmiş savaş."
+  },
+  "ftl-245": {
+    "term": "Federasyon Gezegen Düzenleme Ekibi C12",
+    "meaning": "Gezegen düzenleme için yardım isteyen istasyon araştırma ekibi."
+  },
+  "ftl-246": {
+    "term": "Doğal Madenleri Koruma Yasası",
+    "meaning": "Bir maden sahasının yakınında silahlara el koymayı gerekçelendirmek için başvurulan Zoltan yasası."
+  },
+  "ftl-247": {
+    "term": "FHA Yasası 22",
+    "meaning": "Otomatik karantina uyarısında atıfta bulunulan yasa; bu mesajda kısaltmanın açılımı verilmez."
+  },
+  "ftl-248": {
+    "term": "Karantina Seviyesi 5",
+    "meaning": "Gezegenden gelen otomatik uyarının tekrarladığı karantina sınıflandırması."
+  },
+  "ftl-249": {
+    "term": "Joe Amca'nın Tamir Dükkânı",
+    "meaning": "Reklamı yapılan onarım işletmesi; Amca, adın bir parçasıdır ve konuşmacının kimliğini belirlemez."
+  },
+  "ftl-250": {
+    "term": "Casvagarian Deniz Sümüklüböceği",
+    "meaning": "Göze çarpacak kadar uyumsuz kalmayı anlatan bir benzetmedeki hayvan."
+  },
+  "ftl-251": {
+    "term": "Plüton Karides Yahnisi",
+    "meaning": "Casvagarian Deniz Sümüklüböceği benzetmesindeki yemek."
+  },
+  "ftl-252": {
+    "term": "ABADOTH",
+    "meaning": "Ölmekte olan bir kazazedenin verdiği, hatırladığı doğru parola; iki çeldiriciden de ayrı tutulmalıdır."
+  },
+  "ftl-253": {
+    "term": "ABATODH",
+    "meaning": "ABADOTH içindeki harflerin yerini değiştiren yanlış parola seçeneği."
+  },
+  "ftl-254": {
+    "term": "ANODYNE",
+    "meaning": "Bir diğer yanlış parola seçeneği; ABADOTH'tan ayrıdır."
+  },
+  "ftl-255": {
+    "term": "Gövde",
+    "meaning": "Geminin dış yapısı ve genel yapısal sağlamlığı."
+  },
+  "ftl-256": {
+    "term": "Sistem Hasarı",
+    "meaning": "Bir odanın sistemine veya alt sistemine verilen hasar; gövde ve mürettebat hasarından ayrıdır."
+  },
+  "ftl-257": {
+    "term": "Mürettebat Hasarı",
+    "meaning": "Mürettebat üyelerinin sağlığına verilen hasar; gemi hasarından ayrıdır."
+  },
+  "ftl-258": {
+    "term": "Işın",
+    "meaning": "Odalar boyunca bir hat çizen silah türü; hasar genellikle vurulan oda başına belirtilir."
+  },
+  "ftl-259": {
+    "term": "Işınlanan Bomba",
+    "meaning": "Etkisini doğrudan bir odaya ulaştıran silah türü; normal kalkanlar bunu engellemez."
+  },
+  "ftl-260": {
+    "term": "Lazer",
+    "meaning": "Mermi atan silah ailesi; kesintisiz bir hat izleyen ışınlardan ayrıdır."
+  },
+  "ftl-261": {
+    "term": "Şarapnel",
+    "meaning": "Tek bir noktaya hassas nişan almak yerine bir alana yöneltilen dağınık mermi saldırısı."
+  },
+  "ftl-262": {
+    "term": "Zincir",
+    "meaning": "Atış biriktirmek yerine art arda ateşlendikçe iyileşen silah davranışı."
+  },
+  "ftl-263": {
+    "term": "Biriktirme",
+    "meaning": "Ateşlemeden önce birden çok atış depolayan silah davranışı."
+  },
+  "ftl-264": {
+    "term": "Otomatik Ateş",
+    "meaning": "Hazır silahları seçili hedeflerine tekrar tekrar ateşleyen mod."
+  },
+  "ftl-265": {
+    "term": "Zırhlı Kapılar",
+    "meaning": "Davetsiz misafirlerin ilerlemesini ve yangının yayılmasını zorlaştıran geliştirilmiş kapılar."
+  },
+  "ftl-266": {
+    "term": "Mürettebat Başında",
+    "meaning": "Bir sistemin mürettebat tarafından kullanıldığı durum; yalnızca güç alıyor olmasından ayrıdır."
+  },
+  "ftl-267": {
+    "term": "Güç Alıyor",
+    "meaning": "Sistem gücü alan durum; konuşlandırılmış olmaktan veya başında mürettebat bulunmasından ayrıdır."
+  },
+  "ftl-268": {
+    "term": "Sistemsiz oda",
+    "meaning": "Ne sistem ne de alt sistem içeren oda; ek gövde hasarı açısından önemlidir."
+  },
+  "ftl-269": {
+    "term": "Yıldız Parlamaları",
+    "meaning": "Yangınlara ve gövde hasarına yol açan yıldız kaynaklı tehlike."
+  },
+  "ftl-270": {
+    "term": "Uzun Menzilli İşaret Noktası",
+    "meaning": "Sonraki sektöre yolculuk etmeyi sağlayan sektör çıkış noktası."
+  },
+  "ftl-271": {
+    "term": "A Tipi",
+    "meaning": "İlk gemi düzeni; ekipman kademesi değildir."
+  },
+  "ftl-272": {
+    "term": "B Tipi",
+    "meaning": "İkinci gemi düzeni; ekipman kademesi değildir."
+  },
+  "ftl-273": {
+    "term": "C Tipi",
+    "meaning": "Uygun gemi sınıflarının üçüncü düzeni; Kristal ve Lanius sınıflarının C Tipi yoktur."
+  },
+  "ftl-274": {
+    "term": "Adsız olay konuşmacıları",
+    "meaning": "Tekrar karşılaşılan tek bir kişi değil, sahneye özgü rollerdir. Açıkça belirtilen zamirler, kimlik, eylemi kimin gerçekleştirdiği ve katılımcı sayısı korunur; aksi hâlde tarafsız ifadeler kullanılır."
+  },
+  "ftl-275": {
+    "term": "Mürettebat",
+    "meaning": "Oyuncunun seçtiği ve yanına aldığı personel. Adlar ve kişilere ait cinsiyet ipuçları değişir; türden veya görevden çıkarım yapılmaz."
+  },
+  "ftl-276": {
+    "term": "Zoltan barış elçisi",
+    "meaning": "Bağlama göre barış heyetinin gemisi veya temsilcisi; Elçi, mürettebata alınabilen birinin adı olarak da kullanılır."
+  },
+  "ftl-277": {
+    "term": "Kristal bilimci",
+    "meaning": "Diğer türlerin fizyolojisiyle ilgilenen araştırma tesisi konuşmacısı. İlgili yerdeki zamirler korunur; zamir verilmemişse tarafsız ifadeler kullanılır."
+  },
+  "ftl-278": {
+    "term": "Mahsur kalmış kazazede",
+    "meaning": "Sahneye özgü kurtarılacak kişi rolü; bazı dallarda Charlie adıyla mürettebata katılır ve açıkça he/him zamirleri kullanılır."
+  },
+  "ftl-279": {
+    "term": "Otomatik uyarı",
+    "meaning": "Kişisel olmayan kayıtlı duyuru; canlı bir konuşmacı veya cinsiyet uydurulmaz."
+  }
+}

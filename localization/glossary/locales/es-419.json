@@ -1,0 +1,1118 @@
+{
+  "ftl-001": {
+    "term": "Capitán",
+    "meaning": "Papel del jugador, a quien se habla de tú; la narración no le asigna una identidad fija ni un nombre."
+  },
+  "ftl-002": {
+    "term": "KazaaakplethKilik",
+    "meaning": "De género masculino; pronombres masculinos. Ladrón y capitán mantis; al incorporarse a la tripulación, su nombre es Kazaaak."
+  },
+  "ftl-003": {
+    "term": "Ruwen",
+    "meaning": "Ser de la especie cristal procedente de la cápsula de estasis dañada, al que se reanima. Género y pronombres sin establecer; usar expresiones neutras."
+  },
+  "ftl-004": {
+    "term": "Ariadne",
+    "meaning": "De género femenino; pronombres femeninos. Pasajera de la especie roca que se resiste a casarse con el Basilisco Supremo."
+  },
+  "ftl-005": {
+    "term": "Slocknog",
+    "meaning": "De género masculino; pronombres masculinos. Babosa que puede incorporarse a la tripulación; alarga los sonidos de la s al hablar."
+  },
+  "ftl-006": {
+    "term": "Robert Smith",
+    "meaning": "De género masculino; pronombres masculinos. Un mantis que cree ser humano; conservar esa identificación errónea que hace de sí mismo."
+  },
+  "ftl-007": {
+    "term": "Virus",
+    "meaning": "Virus informático que puede reconstituir a un integrante engi de la tripulación; también es el nombre de quien se incorpora de ese modo. Género y pronombres sin establecer; usar expresiones neutras."
+  },
+  "ftl-008": {
+    "term": "Emisario",
+    "meaning": "Representante de paz zoltan que puede incorporarse a la tripulación. Género y pronombres sin establecer; usar expresiones neutras."
+  },
+  "ftl-009": {
+    "term": "Traductor",
+    "meaning": "Lanius que puede incorporarse a la tripulación y a quien se confunde con un dispositivo de traducción. Género y pronombres sin establecer; usar expresiones neutras."
+  },
+  "ftl-010": {
+    "term": "Almirante Tully",
+    "meaning": "Almirante de la Federación en la reunión informativa final. Género y pronombres sin establecer; usar expresiones neutras."
+  },
+  "ftl-011": {
+    "term": "General Turzil",
+    "meaning": "General de la Brigada Engi en la reunión informativa final. Género y pronombres sin establecer; usar expresiones neutras."
+  },
+  "ftl-012": {
+    "term": "Basilisco Supremo",
+    "meaning": "De género masculino; el original usa un posesivo masculino. Gobernante de la especie roca y esposo previsto para Ariadne; distinto de la nave El Basilisco."
+  },
+  "ftl-013": {
+    "term": "Asistente principal",
+    "meaning": "Portavoz del Basilisco Supremo. La grafía original es Aid; género y pronombres sin establecer; usar expresiones neutras."
+  },
+  "ftl-014": {
+    "term": "Charlie",
+    "meaning": "De género masculino; pronombres masculinos en las variantes del superviviente varado. Nombre usado al reclutarlo en distintos desenlaces alternativos del superviviente."
+  },
+  "ftl-015": {
+    "term": "Dr. Jones",
+    "meaning": "Superviviente de una estación a quien se rescata; género y pronombres sin establecer; usar expresiones neutras."
+  },
+  "ftl-016": {
+    "term": "Humano",
+    "meaning": "Especie de tripulantes; aprende habilidades un poco más rápido."
+  },
+  "ftl-017": {
+    "term": "Engi",
+    "meaning": "Especialistas en reparaciones; el original no aclara si su naturaleza es orgánica o mecánica."
+  },
+  "ftl-018": {
+    "term": "Mantis",
+    "meaning": "Especie guerrera con gran capacidad de combate cuerpo a cuerpo, movimiento rápido y reparaciones lentas."
+  },
+  "ftl-019": {
+    "term": "Roca",
+    "meaning": "Singular de Rockmen; también recibe el nombre Rock. Especie de tripulantes inmune al fuego y de movimiento lento."
+  },
+  "ftl-020": {
+    "term": "Babosa",
+    "meaning": "Especie telepática de tripulantes que detecta formas de vida y es inmune al control mental."
+  },
+  "ftl-021": {
+    "term": "Zoltan",
+    "meaning": "Especie de tripulantes basada en energía; suministra energía al sistema de la sala que ocupa."
+  },
+  "ftl-022": {
+    "term": "Cristal",
+    "meaning": "Especie antigua emparentada con la especie roca, cuyos miembros también se llaman seres cristalinos; posee la habilidad de confinamiento."
+  },
+  "ftl-023": {
+    "term": "Lanius",
+    "meaning": "Especie anaerobia que recolecta metal; agota el oxígeno de la sala y sobrevive sin él."
+  },
+  "ftl-024": {
+    "term": "Federación",
+    "meaning": "Organización política y militar aliada del jugador; también llamada Federación Galáctica."
+  },
+  "ftl-025": {
+    "term": "Rebeldes",
+    "meaning": "Facción insurgente que persigue al jugador y combate a la Federación."
+  },
+  "ftl-026": {
+    "term": "Flota rebelde",
+    "meaning": "Fuerza perseguidora que avanza por el mapa de balizas."
+  },
+  "ftl-027": {
+    "term": "Brigada Engi",
+    "meaning": "Fuerza representada por Turzil en calidad de general en la reunión informativa final."
+  },
+  "ftl-028": {
+    "term": "Nave insignia rebelde",
+    "meaning": "Nave de guerra enemiga final; destruirla es el objetivo de la misión."
+  },
+  "ftl-029": {
+    "term": "Motor FTL",
+    "meaning": "Propulsión más rápida que la luz que permite saltar entre balizas."
+  },
+  "ftl-030": {
+    "term": "Combustible FTL",
+    "meaning": "Consumible del motor FTL; se gasta una unidad por salto."
+  },
+  "ftl-031": {
+    "term": "Chatarra",
+    "meaning": "Material recuperado que se usa como moneda principal para compras y mejoras."
+  },
+  "ftl-032": {
+    "term": "Misil",
+    "meaning": "Recurso de munición compartido que consumen las armas de misiles y la mayoría de las bombas."
+  },
+  "ftl-033": {
+    "term": "Pieza de dron",
+    "meaning": "Recurso que se gasta al desplegar un diseño de dron o iniciar un hackeo."
+  },
+  "ftl-034": {
+    "term": "Reactor",
+    "meaning": "Fuente de energía que se puede asignar a los sistemas; los subsistemas no requieren energía del reactor."
+  },
+  "ftl-035": {
+    "term": "Batería de respaldo",
+    "meaning": "Subsistema que suministra energía adicional temporal durante 30 segundos."
+  },
+  "ftl-036": {
+    "term": "Camuflaje",
+    "meaning": "Sistema que aumenta la evasión e impide que las armas enemigas fijen un blanco mientras está activo."
+  },
+  "ftl-037": {
+    "term": "Sala de clonación",
+    "meaning": "Clona a los tripulantes muertos con una penalización en sus habilidades; proporciona curación pasiva al saltar. Reemplaza a la enfermería."
+  },
+  "ftl-038": {
+    "term": "Sistema de puertas",
+    "meaning": "Controla las puertas; sus mejoras crean puertas blindadas que dificultan el paso de intrusos y la propagación del fuego."
+  },
+  "ftl-039": {
+    "term": "Control de drones",
+    "meaning": "Sistema que suministra energía a los drones desplegados."
+  },
+  "ftl-040": {
+    "term": "Motores",
+    "meaning": "Sistema que permite la carga del motor FTL y contribuye a la evasión."
+  },
+  "ftl-041": {
+    "term": "Hackeo",
+    "meaning": "Interferencia mediante un dron en un sistema objetivo; también bloquea las puertas de esa sala."
+  },
+  "ftl-042": {
+    "term": "Enfermería",
+    "meaning": "Sistema de una sala que cura a los tripulantes aliados que están dentro; no puede coexistir con la sala de clonación."
+  },
+  "ftl-043": {
+    "term": "Control mental",
+    "meaning": "Sistema que convierte temporalmente en aliado a un tripulante enemigo susceptible a su efecto; las babosas son inmunes."
+  },
+  "ftl-044": {
+    "term": "Oxígeno",
+    "meaning": "Sistema de soporte vital que repone el aire respirable de la nave."
+  },
+  "ftl-045": {
+    "term": "Pilotaje",
+    "meaning": "Subsistema que permite los saltos y la evasión; el piloto automático mejorado proporciona cierta evasión sin nadie a los mandos."
+  },
+  "ftl-046": {
+    "term": "Sensores",
+    "meaning": "Subsistema que revela el interior de las naves e información del enemigo."
+  },
+  "ftl-047": {
+    "term": "Escudos",
+    "meaning": "Sistema que proporciona barreras de escudo normales, cada una capaz de bloquear un disparo."
+  },
+  "ftl-048": {
+    "term": "Teletransportador de tripulación",
+    "meaning": "Sistema que transporta tripulantes para abordar otra nave."
+  },
+  "ftl-049": {
+    "term": "Control de armas",
+    "meaning": "Sistema que suministra energía a las armas equipadas."
+  },
+  "ftl-050": {
+    "term": "Rayo de artillería",
+    "meaning": "Rayo de disparo automático que atraviesa escudos; distinto de las armas de rayos que se apuntan manualmente."
+  },
+  "ftl-051": {
+    "term": "Artillería de fragmentación",
+    "meaning": "Artillería de disparo automático que lanza siete proyectiles de fragmentación."
+  },
+  "ftl-052": {
+    "term": "Confinamiento",
+    "meaning": "Habilidad de los tripulantes de la especie cristal que sella una sala e impide entrar y salir."
+  },
+  "ftl-053": {
+    "term": "Daño iónico",
+    "meaning": "Daño que desactiva temporalmente la energía de los sistemas; distinto de la destrucción del casco o de los sistemas."
+  },
+  "ftl-054": {
+    "term": "Evasión",
+    "meaning": "Probabilidad de esquivar los ataques entrantes que pueden evadirse; depende del pilotaje, los motores y el camuflaje."
+  },
+  "ftl-055": {
+    "term": "Penetración de escudos",
+    "meaning": "Capacidad de un ataque para atravesar barreras de escudo."
+  },
+  "ftl-056": {
+    "term": "Brecha",
+    "meaning": "Abertura en el casco por la que escapa el aire; distinta del daño al casco que causa un arma."
+  },
+  "ftl-057": {
+    "term": "Aturdimiento",
+    "meaning": "Incapacitación temporal de tripulantes; distinta del control mental."
+  },
+  "ftl-058": {
+    "term": "Pulso de hackeo",
+    "meaning": "Intervalo activo de interferencia de un dron de hackeo."
+  },
+  "ftl-059": {
+    "term": "Superescudos",
+    "meaning": "Capa exterior especial de escudo que bloquea efectos como la teletransportación, el hackeo y el control mental."
+  },
+  "ftl-060": {
+    "term": "Baliza",
+    "meaning": "Destino de salto en el mapa estelar local."
+  },
+  "ftl-061": {
+    "term": "Baliza de auxilio",
+    "meaning": "Señal que marca un lugar donde alguien puede necesitar ayuda; también es una señal que el jugador puede activar."
+  },
+  "ftl-062": {
+    "term": "Sector",
+    "meaning": "Región que contiene una red local de balizas."
+  },
+  "ftl-063": {
+    "term": "Nebulosa",
+    "meaning": "Región nubosa que interfiere con los sensores y puede retrasar la persecución de la flota; algunos sectores reducen esa ventaja para ocultarse."
+  },
+  "ftl-064": {
+    "term": "Tormenta iónica",
+    "meaning": "Tormenta de nebulosa, también llamada tormenta de plasma, que reduce a la mitad la capacidad del reactor principal."
+  },
+  "ftl-065": {
+    "term": "Púlsar",
+    "meaning": "Peligro estelar que produce pulsos electromagnéticos peligrosos."
+  },
+  "ftl-066": {
+    "term": "Campo de asteroides",
+    "meaning": "Zona del espacio con asteroides entrantes peligrosos."
+  },
+  "ftl-067": {
+    "term": "Advanced Edition",
+    "meaning": "Contenido ampliado del juego; distinto de los niveles normales de mejora del equipo."
+  },
+  "ftl-068": {
+    "term": "Mejoras auxiliares",
+    "meaning": "Mejoras pasivas instaladas en la nave; distintas de los sistemas de las salas y de las armas transportadas."
+  },
+  "ftl-069": {
+    "term": "Habilidades de la tripulación",
+    "meaning": "Dominio de las tareas de la tripulación que se adquiere con la experiencia."
+  },
+  "ftl-070": {
+    "term": "Volver a los puestos",
+    "meaning": "Orden que devuelve a los tripulantes a sus posiciones guardadas previamente."
+  },
+  "ftl-071": {
+    "term": "Sobrecarga de energía",
+    "meaning": "Advertencia de una potente ráfaga inminente, incluidos los ataques especiales de la nave insignia."
+  },
+  "ftl-072": {
+    "term": "Numa V",
+    "meaning": "Mundo de la especie roca relacionado con el Basilisco Supremo y el evento de la boda de Ariadne."
+  },
+  "ftl-073": {
+    "term": "Vrachos IV",
+    "meaning": "Mundo mencionado en la descripción de la especie roca."
+  },
+  "ftl-074": {
+    "term": "Escáneres de largo alcance",
+    "meaning": "Mejora auxiliar que revela información adicional sobre las balizas cercanas."
+  },
+  "ftl-075": {
+    "term": "Recargador automático",
+    "meaning": "Mejora auxiliar que reduce el tiempo de recarga de las armas."
+  },
+  "ftl-076": {
+    "term": "Banco de ADN de respaldo",
+    "meaning": "Mejora auxiliar que conserva los tripulantes almacenados cuando la sala de clonación no tiene energía o está averiada."
+  },
+  "ftl-077": {
+    "term": "Cargador de batería",
+    "meaning": "Mejora auxiliar que reduce a la mitad el tiempo de bloqueo de la batería de respaldo."
+  },
+  "ftl-078": {
+    "term": "Armas sigilosas",
+    "meaning": "Mejora auxiliar que impide que el disparo de armas interrumpa el camuflaje."
+  },
+  "ftl-079": {
+    "term": "Feromonas mantis",
+    "meaning": "Mejora auxiliar que aumenta la velocidad de movimiento de la tripulación."
+  },
+  "ftl-080": {
+    "term": "Venganza de cristal",
+    "meaning": "Mejora auxiliar que puede lanzar un fragmento de cristal cuando la nave recibe daño."
+  },
+  "ftl-081": {
+    "term": "Interferidor de defensa",
+    "meaning": "Mejora auxiliar que impide que los drones de defensa enemigos adquieran blancos."
+  },
+  "ftl-082": {
+    "term": "Brazo recuperador de drones",
+    "meaning": "Mejora auxiliar que recupera piezas de dron reutilizables después de un salto FTL."
+  },
+  "ftl-083": {
+    "term": "Potenciador del reactor de drones",
+    "meaning": "Mejora auxiliar que aumenta la velocidad de movimiento de los drones del interior de la nave."
+  },
+  "ftl-084": {
+    "term": "Escudo zoltan",
+    "meaning": "Mejora auxiliar que proporciona un escudo exterior que se recarga con los saltos FTL."
+  },
+  "ftl-085": {
+    "term": "Replicador de explosivos",
+    "meaning": "Mejora auxiliar que da a las armas que usan misiles una probabilidad de no consumir munición."
+  },
+  "ftl-086": {
+    "term": "Sistema contra incendios",
+    "meaning": "Mejora auxiliar que apaga automáticamente los incendios a bordo."
+  },
+  "ftl-087": {
+    "term": "Boyas de distracción",
+    "meaning": "Mejora auxiliar que retrasa la persecución rebelde al inicio de un sector."
+  },
+  "ftl-088": {
+    "term": "Potenciador de recarga FTL",
+    "meaning": "Mejora auxiliar que acelera la carga del motor FTL."
+  },
+  "ftl-089": {
+    "term": "Interferidor FTL",
+    "meaning": "Mejora auxiliar que retrasa la carga FTL enemiga."
+  },
+  "ftl-090": {
+    "term": "Navegación FTL avanzada",
+    "meaning": "Mejora auxiliar que permite saltar directamente a balizas visitadas previamente."
+  },
+  "ftl-091": {
+    "term": "Hackeo aturdidor",
+    "meaning": "Mejora auxiliar que aturde a los tripulantes dentro de una sala durante un pulso de hackeo."
+  },
+  "ftl-092": {
+    "term": "Campo iónico inverso",
+    "meaning": "Mejora auxiliar que otorga una probabilidad de anular el daño iónico entrante."
+  },
+  "ftl-093": {
+    "term": "Escáner de formas de vida",
+    "meaning": "Mejora auxiliar que revela formas de vida incluso sin sensores operativos."
+  },
+  "ftl-094": {
+    "term": "Dispersión de robots médicos engi",
+    "meaning": "Mejora auxiliar que extiende la curación de la enfermería fuera de su sala, a un ritmo reducido."
+  },
+  "ftl-095": {
+    "term": "Respiradores de emergencia",
+    "meaning": "Mejora auxiliar que reduce a la mitad el daño que recibe la tripulación por falta de oxígeno."
+  },
+  "ftl-096": {
+    "term": "Brazo reparador",
+    "meaning": "Mejora auxiliar que cambia parte de la chatarra recolectada por reparaciones del casco."
+  },
+  "ftl-097": {
+    "term": "Blindaje roca",
+    "meaning": "Mejora auxiliar que a veces anula el daño al casco; los sistemas alcanzados aún pueden sufrir daño."
+  },
+  "ftl-098": {
+    "term": "Brazo recuperador de chatarra",
+    "meaning": "Mejora auxiliar que aumenta la cantidad de chatarra obtenida."
+  },
+  "ftl-099": {
+    "term": "Potenciador de carga de escudos",
+    "meaning": "Mejora auxiliar que acelera la recarga de los escudos normales."
+  },
+  "ftl-100": {
+    "term": "Gel reparador de babosa",
+    "meaning": "Mejora auxiliar que repara automáticamente las brechas del casco."
+  },
+  "ftl-101": {
+    "term": "Cápsula de estasis dañada",
+    "meaning": "Artefacto alienígena de estasis que contiene a un ser de la especie cristal; es un objeto de misión, no una mejora pasiva funcional."
+  },
+  "ftl-102": {
+    "term": "Carcasa de titanio para sistemas",
+    "meaning": "Mejora auxiliar que a veces anula el daño a los sistemas; el casco aún puede sufrir daño."
+  },
+  "ftl-103": {
+    "term": "Teletransportación reconstructiva",
+    "meaning": "Mejora auxiliar que cura por completo a los tripulantes durante la teletransportación."
+  },
+  "ftl-104": {
+    "term": "Preactivador de armas",
+    "meaning": "Mejora auxiliar que deja las armas listas inmediatamente después de un salto FTL."
+  },
+  "ftl-105": {
+    "term": "Traspaso del escudo zoltan",
+    "meaning": "Mejora auxiliar que permite teletransportar tripulantes y bombas y usar control mental a través de los superescudos."
+  },
+  "ftl-106": {
+    "term": "Dron anticombate",
+    "meaning": "Dron que aturde a los drones de combate atacantes."
+  },
+  "ftl-107": {
+    "term": "Dron antipersonal",
+    "meaning": "Dron del interior de la nave que combate a los intrusos."
+  },
+  "ftl-108": {
+    "term": "Dron de abordaje",
+    "meaning": "Dron que abre una brecha y aborda una nave enemiga."
+  },
+  "ftl-109": {
+    "term": "Dron intruso iónico",
+    "meaning": "Dron de abordaje que ioniza los sistemas enemigos."
+  },
+  "ftl-110": {
+    "term": "Dron de combate modelo I",
+    "meaning": "Dron externo que dispara repetidamente contra una nave enemiga."
+  },
+  "ftl-111": {
+    "term": "Dron de combate modelo II",
+    "meaning": "Versión del dron de combate modelo I que se mueve y dispara más rápido."
+  },
+  "ftl-112": {
+    "term": "Dron de rayos antinave I",
+    "meaning": "Dron externo que ataca repetidamente con un rayo pequeño."
+  },
+  "ftl-113": {
+    "term": "Dron de rayos antinave II",
+    "meaning": "Dron externo que ataca con un rayo más grande que el del dron de rayos antinave I."
+  },
+  "ftl-114": {
+    "term": "Dron incendiario antinave",
+    "meaning": "Dron de rayos externo que provoca incendios."
+  },
+  "ftl-115": {
+    "term": "Dron de defensa modelo I",
+    "meaning": "Dron defensivo que intercepta misiles, asteroides y fragmentos de los disparos de fragmentación."
+  },
+  "ftl-116": {
+    "term": "Dron de defensa modelo II",
+    "meaning": "Dron defensivo más rápido que también intercepta láseres."
+  },
+  "ftl-117": {
+    "term": "Sobrecargador de escudo",
+    "meaning": "Dron que genera periódicamente una barrera de escudo exterior; una versión modificada requiere menos energía."
+  },
+  "ftl-118": {
+    "term": "Dron reparador de sistemas",
+    "meaning": "Dron del interior de la nave que repara sistemas dañados."
+  },
+  "ftl-119": {
+    "term": "Reparación del casco",
+    "meaning": "Dron que repara daño al casco a cambio de una pieza de dron."
+  },
+  "ftl-120": {
+    "term": "Minirrayo",
+    "meaning": "Rayo pequeño que inflige un punto de daño por sala alcanzada."
+  },
+  "ftl-121": {
+    "term": "Rayo alabarda",
+    "meaning": "Rayo que inflige dos puntos de daño por sala alcanzada."
+  },
+  "ftl-122": {
+    "term": "Rayo guja",
+    "meaning": "Rayo potente que inflige tres puntos de daño por sala alcanzada."
+  },
+  "ftl-123": {
+    "term": "Rayo antibiológico",
+    "meaning": "Rayo que daña a la tripulación sin causar daño físico a la nave."
+  },
+  "ftl-124": {
+    "term": "Rayo incendiario",
+    "meaning": "Rayo que provoca incendios sin causar daño físico directo."
+  },
+  "ftl-125": {
+    "term": "Rayo de casco",
+    "meaning": "Rayo que inflige daño adicional al casco en salas sin sistemas."
+  },
+  "ftl-126": {
+    "term": "Rayo pica",
+    "meaning": "Rayo de trayectoria larga que inflige un punto de daño por sala alcanzada."
+  },
+  "ftl-127": {
+    "term": "Bomba pequeña",
+    "meaning": "Bomba teletransportada que daña los sistemas y la tripulación, pero no el casco; puede apuntarse a la nave del jugador."
+  },
+  "ftl-128": {
+    "term": "Bomba de brecha modelo I",
+    "meaning": "Bomba teletransportada que causa daño a los sistemas y una brecha en el casco."
+  },
+  "ftl-129": {
+    "term": "Bomba de brecha modelo II",
+    "meaning": "Bomba de brecha más lenta que causa más daño a los sistemas y a la tripulación que el modelo I."
+  },
+  "ftl-130": {
+    "term": "Bomba incendiaria",
+    "meaning": "Bomba incendiaria teletransportada."
+  },
+  "ftl-131": {
+    "term": "Ráfaga curativa",
+    "meaning": "Unidad teletransportada que cura a los tripulantes aliados de la sala objetivo."
+  },
+  "ftl-132": {
+    "term": "Ráfaga reparadora",
+    "meaning": "Unidad de nanobots teletransportada que repara el daño al sistema de una sala."
+  },
+  "ftl-133": {
+    "term": "Bomba iónica",
+    "meaning": "Bomba teletransportada que inflige daño iónico a los sistemas."
+  },
+  "ftl-134": {
+    "term": "Bomba de confinamiento cristalino",
+    "meaning": "Bomba teletransportada que sella una sala sin causar daño."
+  },
+  "ftl-135": {
+    "term": "Bomba aturdidora",
+    "meaning": "Bomba teletransportada que ioniza un sistema y aturde a todos los tripulantes de su sala."
+  },
+  "ftl-136": {
+    "term": "Ráfaga de cristal modelo I",
+    "meaning": "Arma que dispara dos cristales que atraviesan una capa de escudo."
+  },
+  "ftl-137": {
+    "term": "Ráfaga de cristal modelo II",
+    "meaning": "Arma que dispara tres cristales que atraviesan una capa de escudo."
+  },
+  "ftl-138": {
+    "term": "Cristal pesado modelo I",
+    "meaning": "Un solo proyectil de cristal pesado que atraviesa una capa de escudo."
+  },
+  "ftl-139": {
+    "term": "Cristal pesado modelo II",
+    "meaning": "Arma más potente de un solo cristal que atraviesa una capa de escudo y causa brechas."
+  },
+  "ftl-140": {
+    "term": "Disparo iónico",
+    "meaning": "Arma iónica de un solo disparo que desactiva la energía de los sistemas."
+  },
+  "ftl-141": {
+    "term": "Iónico pesado",
+    "meaning": "Arma iónica que inflige dos puntos de daño iónico por disparo."
+  },
+  "ftl-142": {
+    "term": "Disparo iónico modelo II",
+    "meaning": "Arma iónica de un solo disparo que se recarga rápidamente."
+  },
+  "ftl-143": {
+    "term": "Iónico en cadena",
+    "meaning": "Arma iónica cuyo daño aumenta con los disparos sucesivos."
+  },
+  "ftl-144": {
+    "term": "Iónico de carga",
+    "meaning": "Arma iónica que acumula varios disparos antes de lanzarlos."
+  },
+  "ftl-145": {
+    "term": "Iónico aturdidor",
+    "meaning": "Arma iónica que también aturde a la tripulación de la sala alcanzada."
+  },
+  "ftl-146": {
+    "term": "Láser de defensa modelo I",
+    "meaning": "Arma de un solo disparo cuya etiqueta corta dice Láser básico."
+  },
+  "ftl-147": {
+    "term": "Láser de disparo doble",
+    "meaning": "Arma de dos disparos cuya etiqueta corta dice Láseres dobles."
+  },
+  "ftl-148": {
+    "term": "Láser de ráfaga modelo I",
+    "meaning": "Variante de dos disparos del láser de ráfaga."
+  },
+  "ftl-149": {
+    "term": "Láser de ráfaga modelo II",
+    "meaning": "Variante de tres disparos del láser de ráfaga."
+  },
+  "ftl-150": {
+    "term": "Láser de ráfaga modelo III",
+    "meaning": "Variante de cinco disparos del láser de ráfaga."
+  },
+  "ftl-151": {
+    "term": "Láser de ráfaga en cadena",
+    "meaning": "Láser de dos disparos cuyo tiempo de recarga disminuye con el fuego repetido."
+  },
+  "ftl-152": {
+    "term": "Vulcan en cadena",
+    "meaning": "Láser de un solo disparo que se acelera con los disparos sucesivos."
+  },
+  "ftl-153": {
+    "term": "Láser de carga",
+    "meaning": "Láser que acumula hasta dos disparos; una versión modificada para el jugador requiere menos energía."
+  },
+  "ftl-154": {
+    "term": "Láser de carga modelo II",
+    "meaning": "Láser que acumula hasta cuatro disparos."
+  },
+  "ftl-155": {
+    "term": "Láser pesado modelo I",
+    "meaning": "Láser pesado de un solo disparo que inflige dos puntos de daño."
+  },
+  "ftl-156": {
+    "term": "Láser pesado penetrante modelo I",
+    "meaning": "Láser pesado modificado que atraviesa una capa de escudo."
+  },
+  "ftl-157": {
+    "term": "Láser pesado modelo II",
+    "meaning": "Láser pesado que lanza dos disparos por salva."
+  },
+  "ftl-158": {
+    "term": "Láser destrozacascos",
+    "meaning": "Láser que inflige daño adicional al casco en salas sin sistemas."
+  },
+  "ftl-159": {
+    "term": "Láser destrozacascos modelo II",
+    "meaning": "Versión de tres disparos del láser destrozacascos."
+  },
+  "ftl-160": {
+    "term": "Misiles Leto",
+    "meaning": "Lanzamisiles de poco daño."
+  },
+  "ftl-161": {
+    "term": "Misiles Artemisa",
+    "meaning": "Lanzamisiles estándar de la Federación; las variantes del jugador y del enemigo comparten este nombre."
+  },
+  "ftl-162": {
+    "term": "Misil Hermes",
+    "meaning": "Lanzamisiles que inflige tres puntos de daño por misil."
+  },
+  "ftl-163": {
+    "term": "Misiles de brecha",
+    "meaning": "Lanzamisiles de mucho daño con una probabilidad alta de abrir brechas."
+  },
+  "ftl-164": {
+    "term": "Misil Pegaso",
+    "meaning": "Lanzador que dispara dos proyectiles por cada unidad del recurso de misiles."
+  },
+  "ftl-165": {
+    "term": "Misil de casco",
+    "meaning": "Lanzamisiles que inflige daño adicional al casco en salas sin sistemas."
+  },
+  "ftl-166": {
+    "term": "Misiles enjambre",
+    "meaning": "Lanzador de carga que dispara hasta tres proyectiles por cada unidad del recurso de misiles."
+  },
+  "ftl-167": {
+    "term": "Cañón de fragmentación modelo I",
+    "meaning": "Arma de fragmentación que dispersa tres proyectiles dañinos sobre un área."
+  },
+  "ftl-168": {
+    "term": "Cañón de fragmentación modelo II",
+    "meaning": "Arma de fragmentación que dispersa siete proyectiles dañinos sobre un área."
+  },
+  "ftl-169": {
+    "term": "Cañón de fragmentación avanzado",
+    "meaning": "Arma de fragmentación modificada de bajo consumo de energía que dispersa tres proyectiles dañinos."
+  },
+  "ftl-170": {
+    "term": "El Cernícalo",
+    "meaning": "Nombre predeterminado de la distribución A del crucero Cernícalo."
+  },
+  "ftl-171": {
+    "term": "Cola Roja",
+    "meaning": "Nombre predeterminado de la distribución B del crucero Cernícalo."
+  },
+  "ftl-172": {
+    "term": "La Golondrina",
+    "meaning": "Nombre predeterminado de la distribución C del crucero Cernícalo."
+  },
+  "ftl-173": {
+    "term": "El Toroide",
+    "meaning": "Nombre predeterminado de la distribución A del crucero engi."
+  },
+  "ftl-174": {
+    "term": "El Vórtice",
+    "meaning": "Nombre predeterminado de la distribución B del crucero engi."
+  },
+  "ftl-175": {
+    "term": "Tetrágono",
+    "meaning": "Nombre predeterminado de la distribución C del crucero engi."
+  },
+  "ftl-176": {
+    "term": "El Águila Pescadora",
+    "meaning": "Nombre predeterminado de la distribución A del crucero de la Federación."
+  },
+  "ftl-177": {
+    "term": "Nisos",
+    "meaning": "Nombre predeterminado de la distribución B del crucero de la Federación."
+  },
+  "ftl-178": {
+    "term": "La Fregatidae",
+    "meaning": "Nombre predeterminado de la distribución C del crucero de la Federación."
+  },
+  "ftl-179": {
+    "term": "El Árbitro",
+    "meaning": "Nombre predeterminado de la distribución A del crucero zoltan."
+  },
+  "ftl-180": {
+    "term": "Noether",
+    "meaning": "Nombre predeterminado de la distribución B del crucero zoltan."
+  },
+  "ftl-181": {
+    "term": "Cerenkov",
+    "meaning": "Nombre predeterminado de la distribución C del crucero zoltan."
+  },
+  "ftl-182": {
+    "term": "El Monstruo de Gila",
+    "meaning": "Nombre predeterminado de la distribución A del crucero mantis."
+  },
+  "ftl-183": {
+    "term": "El Basilisco",
+    "meaning": "Nombre predeterminado de la distribución B del crucero mantis; distinto del Basilisco Supremo."
+  },
+  "ftl-184": {
+    "term": "El Teseo",
+    "meaning": "Nombre predeterminado de la distribución C del crucero mantis."
+  },
+  "ftl-185": {
+    "term": "Navío de Guerra",
+    "meaning": "Nombre predeterminado de la distribución A del crucero babosa."
+  },
+  "ftl-186": {
+    "term": "Caminante de Tormentas",
+    "meaning": "Nombre predeterminado de la distribución B del crucero babosa."
+  },
+  "ftl-187": {
+    "term": "Ariolimax",
+    "meaning": "Nombre predeterminado de la distribución C del crucero babosa."
+  },
+  "ftl-188": {
+    "term": "Baluarte",
+    "meaning": "Nombre predeterminado de la distribución A del crucero roca."
+  },
+  "ftl-189": {
+    "term": "Shivan",
+    "meaning": "Nombre predeterminado de la distribución B del crucero roca."
+  },
+  "ftl-190": {
+    "term": "Tectita",
+    "meaning": "Nombre predeterminado de la distribución C del crucero roca."
+  },
+  "ftl-191": {
+    "term": "El Nesasio",
+    "meaning": "Nombre predeterminado de la distribución A del crucero sigiloso."
+  },
+  "ftl-192": {
+    "term": "DA-SR 12",
+    "meaning": "Nombre predeterminado de la distribución B del crucero sigiloso."
+  },
+  "ftl-193": {
+    "term": "Simo-H",
+    "meaning": "Nombre predeterminado de la distribución C del crucero sigiloso."
+  },
+  "ftl-194": {
+    "term": "Bravais",
+    "meaning": "Nombre predeterminado de la distribución A del crucero cristal."
+  },
+  "ftl-195": {
+    "term": "Cornalina",
+    "meaning": "Nombre predeterminado de la distribución B del crucero cristal."
+  },
+  "ftl-196": {
+    "term": "Kruos",
+    "meaning": "Nombre predeterminado de la distribución A del crucero lanius."
+  },
+  "ftl-197": {
+    "term": "El Alcaudón",
+    "meaning": "Nombre predeterminado de la distribución B del crucero lanius."
+  },
+  "ftl-198": {
+    "term": "Crucero Cernícalo",
+    "meaning": "Clase de nave jugable que fue reacondicionada tras pertenecer a la Federación; distribuciones A, B y C."
+  },
+  "ftl-199": {
+    "term": "Crucero engi",
+    "meaning": "Clase de nave engi jugable, con distribuciones A, B y C."
+  },
+  "ftl-200": {
+    "term": "Crucero de la Federación",
+    "meaning": "Clase de nave jugable equipada con artillería, con distribuciones A, B y C."
+  },
+  "ftl-201": {
+    "term": "Crucero zoltan",
+    "meaning": "Clase de nave zoltan jugable, con distribuciones A, B y C."
+  },
+  "ftl-202": {
+    "term": "Crucero mantis",
+    "meaning": "Clase de nave mantis jugable, con distribuciones A, B y C."
+  },
+  "ftl-203": {
+    "term": "Crucero babosa",
+    "meaning": "Clase de nave babosa jugable, con distribuciones A, B y C."
+  },
+  "ftl-204": {
+    "term": "Crucero roca",
+    "meaning": "Clase de nave roca jugable, con distribuciones A, B y C."
+  },
+  "ftl-205": {
+    "term": "Crucero sigiloso",
+    "meaning": "Clase de nave jugable construida por los engi, con distribuciones A, B y C."
+  },
+  "ftl-206": {
+    "term": "Crucero cristal",
+    "meaning": "Clase de nave cristal jugable, con distribuciones A y B."
+  },
+  "ftl-207": {
+    "term": "Crucero lanius",
+    "meaning": "Clase de nave lanius jugable, con distribuciones A y B."
+  },
+  "ftl-208": {
+    "term": "Espacio de la Federación",
+    "meaning": "Etiqueta de sector asociado con la Federación."
+  },
+  "ftl-209": {
+    "term": "La última resistencia",
+    "meaning": "Sector final que contiene la base de la Federación y la batalla contra la nave insignia."
+  },
+  "ftl-210": {
+    "term": "Sector civil",
+    "meaning": "Sector habitado por civiles."
+  },
+  "ftl-211": {
+    "term": "Sector controlado por los engi",
+    "meaning": "Sector controlado por los engi."
+  },
+  "ftl-212": {
+    "term": "Mundos natales engi",
+    "meaning": "Región de origen de los engi."
+  },
+  "ftl-213": {
+    "term": "Sector controlado por piratas",
+    "meaning": "Sector dominado por piratas."
+  },
+  "ftl-214": {
+    "term": "Sector controlado por los rebeldes",
+    "meaning": "Sector controlado por los rebeldes."
+  },
+  "ftl-215": {
+    "term": "Bastión rebelde",
+    "meaning": "Sector que constituye un bastión rebelde, asociado con el encuentro con la nave insignia en construcción."
+  },
+  "ftl-216": {
+    "term": "Sector controlado por los mantis",
+    "meaning": "Sector controlado por los mantis."
+  },
+  "ftl-217": {
+    "term": "Mundos natales mantis",
+    "meaning": "Región de origen de los mantis."
+  },
+  "ftl-218": {
+    "term": "Nebulosa inexplorada",
+    "meaning": "Sector de nebulosa inexplorado."
+  },
+  "ftl-219": {
+    "term": "Nebulosa controlada por las babosas",
+    "meaning": "Sector de nebulosa controlado por las babosas."
+  },
+  "ftl-220": {
+    "term": "Nebulosa natal de las babosas",
+    "meaning": "Nebulosa de origen de las babosas."
+  },
+  "ftl-221": {
+    "term": "Sector controlado por los zoltan",
+    "meaning": "Sector controlado por los zoltan."
+  },
+  "ftl-222": {
+    "term": "Mundos natales zoltan",
+    "meaning": "Región de origen de los zoltan."
+  },
+  "ftl-223": {
+    "term": "Sector controlado por la especie roca",
+    "meaning": "Sector controlado por la especie roca."
+  },
+  "ftl-224": {
+    "term": "Mundos natales de la especie roca",
+    "meaning": "Región de origen de la especie roca."
+  },
+  "ftl-225": {
+    "term": "Mundos cristalinos ocultos",
+    "meaning": "Sector natal oculto de los seres cristalinos."
+  },
+  "ftl-226": {
+    "term": "Sector abandonado",
+    "meaning": "Región abandonada asociada con recolectores lanius."
+  },
+  "ftl-227": {
+    "term": "Asalto automático",
+    "meaning": "Nave de asalto rebelde automatizada; no implica la presencia de tripulación viva."
+  },
+  "ftl-228": {
+    "term": "Explorador automático",
+    "meaning": "Nave exploradora rebelde automatizada; no implica la presencia de tripulación viva."
+  },
+  "ftl-229": {
+    "term": "Hackeador automático",
+    "meaning": "Nave rebelde automatizada equipada para el hackeo."
+  },
+  "ftl-230": {
+    "term": "Sondeador automático",
+    "meaning": "Nave rebelde automatizada de sondeo."
+  },
+  "ftl-231": {
+    "term": "Portadrones rebelde",
+    "meaning": "Clase de nave rebelde que transporta drones."
+  },
+  "ftl-232": {
+    "term": "Caza rebelde",
+    "meaning": "Clase de nave de combate rebelde."
+  },
+  "ftl-233": {
+    "term": "Caza de élite",
+    "meaning": "Clase de caza enemigo de élite."
+  },
+  "ftl-234": {
+    "term": "Transporte rebelde",
+    "meaning": "Clase de nave de transporte rebelde."
+  },
+  "ftl-235": {
+    "term": "Nave insignia en construcción",
+    "meaning": "Nave insignia sin terminar que se encuentra antes de la batalla final."
+  },
+  "ftl-236": {
+    "term": "Capitán Nights",
+    "meaning": "De género masculino; pronombres masculinos. Pirata babosa al mando de El Cuervo Negro; alarga los sonidos de la s."
+  },
+  "ftl-237": {
+    "term": "El Cuervo Negro",
+    "meaning": "Nave pirata babosa del capitán Nights."
+  },
+  "ftl-238": {
+    "term": "Imperio Babosa",
+    "meaning": "Entidad política a la que una babosa extorsionadora exige lealtad."
+  },
+  "ftl-239": {
+    "term": "Supervisor del Imperio Babosa",
+    "meaning": "De género masculino; pronombres masculinos. Babosa encargada de vigilar la lealtad que el jugador afirma tener."
+  },
+  "ftl-240": {
+    "term": "Gran Ojo",
+    "meaning": "Monolito de un planeta errante, asociado con una antigua voz alienígena."
+  },
+  "ftl-241": {
+    "term": "Zoltan de edad avanzada",
+    "meaning": "Quien presenta el Gran Ojo. Género y pronombres sin establecer; conservar los hechos del original y usar expresiones neutras en los demás casos."
+  },
+  "ftl-242": {
+    "term": "Base de la Federación",
+    "meaning": "Base aliada que debe sobrevivir a la batalla final contra la nave insignia."
+  },
+  "ftl-243": {
+    "term": "Batería antinave",
+    "meaning": "Artillería planetaria, abreviada ASB; su selección de blancos puede favorecer a cualquiera de los bandos o amenazar a ambos."
+  },
+  "ftl-244": {
+    "term": "Guerra entre la Federación y los mantis",
+    "meaning": "Conflicto del pasado asociado con un alijo de equipo engi."
+  },
+  "ftl-245": {
+    "term": "Equipo de Terraformación C12 de la Federación",
+    "meaning": "Equipo de investigación de una estación que solicita ayuda con la terraformación."
+  },
+  "ftl-246": {
+    "term": "Ley de Protección de Minerales Naturales",
+    "meaning": "Ley zoltan que se invoca para justificar la confiscación de armas cerca de una zona minera."
+  },
+  "ftl-247": {
+    "term": "Ley FHA 22",
+    "meaning": "Ley citada por una advertencia automatizada de cuarentena; el mensaje no desarrolla la sigla."
+  },
+  "ftl-248": {
+    "term": "Nivel de cuarentena 5",
+    "meaning": "Clasificación de cuarentena repetida por una advertencia planetaria automatizada."
+  },
+  "ftl-249": {
+    "term": "Taller de reparaciones del tío Joe",
+    "meaning": "Negocio de reparaciones que se anuncia; tío es parte de su nombre y no establece la identidad de quien habla."
+  },
+  "ftl-250": {
+    "term": "Babosa marina casvagariana",
+    "meaning": "Animal de una comparación sobre estar notoriamente fuera de lugar."
+  },
+  "ftl-251": {
+    "term": "Estofado plutoniano de camarones",
+    "meaning": "Plato de la comparación de la babosa marina casvagariana."
+  },
+  "ftl-252": {
+    "term": "ABADOTH",
+    "meaning": "Contraseña correcta que recuerda y proporciona una persona superviviente moribunda; distinguirla de las dos opciones falsas."
+  },
+  "ftl-253": {
+    "term": "ABATODH",
+    "meaning": "Alternativa de contraseña incorrecta que intercambia letras de ABADOTH."
+  },
+  "ftl-254": {
+    "term": "ANODYNE",
+    "meaning": "Otra alternativa de contraseña incorrecta; distinta de ABADOTH."
+  },
+  "ftl-255": {
+    "term": "Casco",
+    "meaning": "Estructura exterior de la nave y su integridad estructural general."
+  },
+  "ftl-256": {
+    "term": "Daño a los sistemas",
+    "meaning": "Daño al sistema o subsistema de una sala; distinto del daño al casco y a la tripulación."
+  },
+  "ftl-257": {
+    "term": "Daño a la tripulación",
+    "meaning": "Daño a la salud de los tripulantes; distinto del daño a la nave."
+  },
+  "ftl-258": {
+    "term": "Rayo",
+    "meaning": "Tipo de arma que traza una trayectoria a través de las salas; el daño suele expresarse por sala alcanzada."
+  },
+  "ftl-259": {
+    "term": "Bomba teletransportada",
+    "meaning": "Tipo de arma que aplica un efecto directamente en una sala; los escudos normales no la bloquean."
+  },
+  "ftl-260": {
+    "term": "Láser",
+    "meaning": "Familia de armas de proyectiles; distinta de los rayos de trayectoria continua."
+  },
+  "ftl-261": {
+    "term": "Fragmentación",
+    "meaning": "Ataque de proyectiles dispersos que se dirige a un área en lugar de a un punto preciso."
+  },
+  "ftl-262": {
+    "term": "En cadena",
+    "meaning": "Comportamiento de arma que mejora con los disparos consecutivos, en lugar de acumular disparos."
+  },
+  "ftl-263": {
+    "term": "De carga",
+    "meaning": "Comportamiento de arma que acumula varios disparos antes de disparar."
+  },
+  "ftl-264": {
+    "term": "Disparo automático",
+    "meaning": "Modo que dispara repetidamente las armas listas contra los blancos seleccionados."
+  },
+  "ftl-265": {
+    "term": "Puertas blindadas",
+    "meaning": "Puertas mejoradas que dificultan el paso de intrusos y la propagación del fuego."
+  },
+  "ftl-266": {
+    "term": "Operado por tripulación",
+    "meaning": "Estado de un sistema atendido por un tripulante; distinto de recibir energía solamente."
+  },
+  "ftl-267": {
+    "term": "Con energía",
+    "meaning": "Que recibe energía para funcionar; distinto de estar desplegado o ser operado por tripulación."
+  },
+  "ftl-268": {
+    "term": "Sala sin sistemas",
+    "meaning": "Sala que no contiene ningún sistema ni subsistema; es relevante para el daño adicional al casco."
+  },
+  "ftl-269": {
+    "term": "Erupciones solares",
+    "meaning": "Peligro estelar que provoca incendios y daño al casco."
+  },
+  "ftl-270": {
+    "term": "Baliza de largo alcance",
+    "meaning": "Baliza de salida del sector que permite viajar al siguiente sector."
+  },
+  "ftl-271": {
+    "term": "Tipo A",
+    "meaning": "Primera distribución de una nave; no es un nivel de equipo."
+  },
+  "ftl-272": {
+    "term": "Tipo B",
+    "meaning": "Segunda distribución de una nave; no es un nivel de equipo."
+  },
+  "ftl-273": {
+    "term": "Tipo C",
+    "meaning": "Tercera distribución de las clases de nave que la admiten; las clases cristal y lanius no tienen tipo C."
+  },
+  "ftl-274": {
+    "term": "Voces anónimas de los eventos",
+    "meaning": "Papeles propios de cada escena, no una única persona recurrente. Conservar los pronombres explícitos, la identidad, quién realiza cada acción y el número de participantes; en los demás casos, usar expresiones neutras."
+  },
+  "ftl-275": {
+    "term": "Tripulación",
+    "meaning": "Personal seleccionado y reclutado por el jugador. Los nombres y las indicaciones de género individuales varían; no deducirlos de la especie ni del trabajo."
+  },
+  "ftl-276": {
+    "term": "Emisario de paz zoltan",
+    "meaning": "Nave o representante de una delegación de paz, según el contexto; Emisario también es el nombre de quien se incorpora a la tripulación."
+  },
+  "ftl-277": {
+    "term": "Especialista en ciencias de la especie cristal",
+    "meaning": "Quien habla en un centro de investigación y se interesa por la fisiología de otras especies. Conservar los pronombres de la escena; usar expresiones neutras si no se indican."
+  },
+  "ftl-278": {
+    "term": "Superviviente varado",
+    "meaning": "Papel de rescate propio de cada escena; algunas variantes usan el nombre de reclutamiento Charlie y pronombres masculinos explícitos."
+  },
+  "ftl-279": {
+    "term": "Advertencia automatizada",
+    "meaning": "Anuncio grabado e impersonal; no inventar una persona viva que hable ni asignarle un género."
+  }
+}

@@ -1,0 +1,1118 @@
+{
+  "ftl-001": {
+    "term": "Căpitan",
+    "meaning": "Rolul jucătorului, căruia i se vorbește la persoana a doua; narațiunea nu îi atribuie o identitate nominală fixă."
+  },
+  "ftl-002": {
+    "term": "KazaaakplethKilik",
+    "meaning": "Masculin; el. Hoț și căpitan din specia Mantis; după recrutare, numele din echipaj este Kazaaak."
+  },
+  "ftl-003": {
+    "term": "Ruwen",
+    "meaning": "Ființă cristalină readusă la viață din Capsula de stază avariată. Genul și pronumele nu sunt stabilite; se folosesc formulări neutre."
+  },
+  "ftl-004": {
+    "term": "Ariadne",
+    "meaning": "Feminin; ea. Pasageră din specia stâncarilor, care se împotrivește căsătoriei cu Marele Basilisc."
+  },
+  "ftl-005": {
+    "term": "Slocknog",
+    "meaning": "Masculin; el. Limax care poate fi recrutat; prelungește sunetele s în dialog."
+  },
+  "ftl-006": {
+    "term": "Robert Smith",
+    "meaning": "Masculin; el. Membru al speciei Mantis care se crede om; trebuie păstrată această autoidentificare greșită."
+  },
+  "ftl-007": {
+    "term": "Virus",
+    "meaning": "Virus informatic care poate reconstitui un membru al echipajului din specia Engi; și numele acestuia după recrutare. Genul și pronumele nu sunt stabilite; se folosesc formulări neutre."
+  },
+  "ftl-008": {
+    "term": "Emisar",
+    "meaning": "Reprezentant de pace din specia Zoltan, care poate fi recrutat. Genul și pronumele nu sunt stabilite; se folosesc formulări neutre."
+  },
+  "ftl-009": {
+    "term": "Traducător",
+    "meaning": "Membru al speciei Lanius care poate fi recrutat și este confundat cu un dispozitiv de traducere. Genul și pronumele nu sunt stabilite; se folosesc formulări neutre."
+  },
+  "ftl-010": {
+    "term": "Amiralul Tully",
+    "meaning": "Amiral al Federației la instructajul final. Genul și pronumele nu sunt stabilite; se folosesc formulări neutre."
+  },
+  "ftl-011": {
+    "term": "Generalul Turzil",
+    "meaning": "General al Brigăzii Engi la instructajul final. Genul și pronumele nu sunt stabilite; se folosesc formulări neutre."
+  },
+  "ftl-012": {
+    "term": "Marele Basilisc",
+    "meaning": "Masculin; lui. Conducător al stâncarilor și viitorul soț desemnat al Ariadnei; distinct de nava Basiliscul."
+  },
+  "ftl-013": {
+    "term": "Ajutorul principal",
+    "meaning": "Persoana care vorbește în numele Marelui Basilisc. Grafia sursei este Aid; genul și pronumele nu sunt stabilite; se folosesc formulări neutre."
+  },
+  "ftl-014": {
+    "term": "Charlie",
+    "meaning": "Masculin; el, în ramurile cu persoana supraviețuitoare rămasă izolată. Nume folosit la recrutare în variante alternative ale deznodământului salvării."
+  },
+  "ftl-015": {
+    "term": "Dr. Jones",
+    "meaning": "Persoană salvată de pe o stație; genul și pronumele nu sunt stabilite; se folosesc formulări neutre."
+  },
+  "ftl-016": {
+    "term": "Om",
+    "meaning": "Specie disponibilă pentru echipaj; învață abilități puțin mai repede."
+  },
+  "ftl-017": {
+    "term": "Engi",
+    "meaning": "Experți în reparații; sursa lasă incertă natura lor organică sau mecanică."
+  },
+  "ftl-018": {
+    "term": "Mantis",
+    "meaning": "Specie războinică, puternică în lupta corp la corp, care se deplasează repede și repară încet."
+  },
+  "ftl-019": {
+    "term": "Stâncar",
+    "meaning": "Forma de singular a denumirii stâncari; numiți și Rock în sursă. Specie disponibilă pentru echipaj, imună la foc și cu deplasare lentă."
+  },
+  "ftl-020": {
+    "term": "Limax",
+    "meaning": "Specie telepatică disponibilă pentru echipaj, care detectează formele de viață și este imună la Controlul mental."
+  },
+  "ftl-021": {
+    "term": "Zoltan",
+    "meaning": "Specie alcătuită din energie, disponibilă pentru echipaj; alimentează sistemul în a cărui încăpere se află."
+  },
+  "ftl-022": {
+    "term": "Cristalin",
+    "meaning": "Rude străvechi ale stâncarilor, numite și Ființe cristaline; au abilitatea Izolare."
+  },
+  "ftl-023": {
+    "term": "Lanius",
+    "meaning": "Specie anaerobă care recuperează metale; consumă oxigenul din încăpere și supraviețuiește fără el."
+  },
+  "ftl-024": {
+    "term": "Federația",
+    "meaning": "Organizația politică și militară aliată cu jucătorul; numită și Federația Galactică."
+  },
+  "ftl-025": {
+    "term": "Rebelii",
+    "meaning": "Facțiune insurgentă care urmărește jucătorul și luptă împotriva Federației."
+  },
+  "ftl-026": {
+    "term": "Flota rebelă",
+    "meaning": "Forța de urmărire care înaintează pe harta balizelor."
+  },
+  "ftl-027": {
+    "term": "Brigada Engi",
+    "meaning": "Forță reprezentată de Generalul Turzil la instructajul final."
+  },
+  "ftl-028": {
+    "term": "Nava-amiral rebelă",
+    "meaning": "Nava de război inamică din confruntarea finală; distrugerea ei este obiectivul misiunii."
+  },
+  "ftl-029": {
+    "term": "Propulsor FTL",
+    "meaning": "Propulsie superluminică folosită pentru salturi între balize."
+  },
+  "ftl-030": {
+    "term": "Combustibil FTL",
+    "meaning": "Consumabil pentru Propulsorul FTL; o unitate la fiecare salt."
+  },
+  "ftl-031": {
+    "term": "Fier vechi",
+    "meaning": "Materiale recuperate, folosite ca principală monedă pentru achiziții și îmbunătățiri."
+  },
+  "ftl-032": {
+    "term": "Rachetă",
+    "meaning": "Resursă comună de muniție consumată de armele cu rachete și de majoritatea bombelor."
+  },
+  "ftl-033": {
+    "term": "Componentă de dronă",
+    "meaning": "Resursă consumată pentru a pune în funcțiune o dronă pe baza unei scheme sau pentru a lansa Piratarea."
+  },
+  "ftl-034": {
+    "term": "Reactor",
+    "meaning": "Sursa energiei alocabile sistemelor; subsistemele nu necesită energie alocată din reactor."
+  },
+  "ftl-035": {
+    "term": "Baterie de rezervă",
+    "meaning": "Subsistem care furnizează temporar energie suplimentară timp de 30 de secunde."
+  },
+  "ftl-036": {
+    "term": "Camuflaj",
+    "meaning": "Sistem care crește șansa de eschivă și împiedică armele inamice să fixeze ținta cât timp este activ."
+  },
+  "ftl-037": {
+    "term": "Cameră de clonare",
+    "meaning": "Clonează membrii morți ai echipajului, cu o penalizare a abilităților; asigură vindecare pasivă la salt. Înlocuiește Infirmeria."
+  },
+  "ftl-038": {
+    "term": "Sistem de uși",
+    "meaning": "Controlează ușile; îmbunătățirile produc uși blindate care încetinesc intrușii și răspândirea focului."
+  },
+  "ftl-039": {
+    "term": "Controlul dronelor",
+    "meaning": "Sistem care alimentează dronele puse în funcțiune."
+  },
+  "ftl-040": {
+    "term": "Motoare",
+    "meaning": "Sistem care permite încărcarea propulsiei FTL și contribuie la șansa de eschivă."
+  },
+  "ftl-041": {
+    "term": "Piratare",
+    "meaning": "Perturbarea unui sistem-țintă cu ajutorul unei drone; blochează și ușile încăperii respective."
+  },
+  "ftl-042": {
+    "term": "Infirmerie",
+    "meaning": "Sistem de încăpere care vindecă membrii aliați ai echipajului aflați înăuntru; nu poate coexista cu Camera de clonare."
+  },
+  "ftl-043": {
+    "term": "Control mental",
+    "meaning": "Sistem care transformă temporar un membru eligibil al echipajului inamic în aliat; limacșii sunt imuni."
+  },
+  "ftl-044": {
+    "term": "Oxigen",
+    "meaning": "Sistem de susținere a vieții care reface aerul respirabil al navei."
+  },
+  "ftl-045": {
+    "term": "Pilotaj",
+    "meaning": "Subsistem care permite salturile și eschiva; pilotul automat îmbunătățit oferă o anumită șansă de eschivă fără personal la post."
+  },
+  "ftl-046": {
+    "term": "Senzori",
+    "meaning": "Subsistem care dezvăluie interiorul navelor și informații despre inamic."
+  },
+  "ftl-047": {
+    "term": "Scuturi",
+    "meaning": "Sistem care furnizează bariere de scut obișnuite, fiecare putând opri un proiectil."
+  },
+  "ftl-048": {
+    "term": "Teleportor de echipaj",
+    "meaning": "Sistem care transportă membrii echipajului la bordul altei nave pentru abordaj."
+  },
+  "ftl-049": {
+    "term": "Controlul armelor",
+    "meaning": "Sistem care alimentează armele echipate."
+  },
+  "ftl-050": {
+    "term": "Rază de artilerie",
+    "meaning": "Rază trasă automat, care străpunge scuturile; distinctă de armele cu rază orientate manual."
+  },
+  "ftl-051": {
+    "term": "Artilerie cu șrapnel",
+    "meaning": "Artilerie care trage automat șapte proiectile cu șrapnel."
+  },
+  "ftl-052": {
+    "term": "Izolare",
+    "meaning": "Abilitate a echipajului cristalin care sigilează o încăpere, împiedicând intrarea și ieșirea."
+  },
+  "ftl-053": {
+    "term": "Daune ionice",
+    "meaning": "Daune care dezactivează temporar alimentarea sistemelor, distincte de distrugerea cocii sau a sistemelor."
+  },
+  "ftl-054": {
+    "term": "Eschivă",
+    "meaning": "Șansa de a evita atacurile primite care pot fi evitate; este influențată de Pilotaj, Motoare și Camuflaj."
+  },
+  "ftl-055": {
+    "term": "Străpungerea scuturilor",
+    "meaning": "Capacitatea unui atac de a traversa barierele de scut."
+  },
+  "ftl-056": {
+    "term": "Breșă",
+    "meaning": "Deschizătură în cocă prin care se pierde aer; distinctă de daunele provocate cocii de o armă."
+  },
+  "ftl-057": {
+    "term": "Asomare",
+    "meaning": "Incapacitatea temporară a membrilor echipajului de a acționa; distinctă de Controlul mental."
+  },
+  "ftl-058": {
+    "term": "Impuls de piratare",
+    "meaning": "Intervalul de perturbare activă al unei drone de piratare."
+  },
+  "ftl-059": {
+    "term": "Superscuturi",
+    "meaning": "Strat exterior special de scut care blochează efecte precum teleportarea, Piratarea și Controlul mental."
+  },
+  "ftl-060": {
+    "term": "Baliză",
+    "meaning": "Destinație de salt pe harta stelară locală."
+  },
+  "ftl-061": {
+    "term": "Baliză de ajutor",
+    "meaning": "Semnal care indică un loc unde cineva ar putea avea nevoie de ajutor; și semnal pe care îl poate activa jucătorul."
+  },
+  "ftl-062": {
+    "term": "Sector",
+    "meaning": "Regiune care conține o rețea locală de balize."
+  },
+  "ftl-063": {
+    "term": "Nebuloasă",
+    "meaning": "Regiune de nori care perturbă senzorii și poate încetini urmărirea flotei; unele sectoare reduc acest avantaj al ascunderii."
+  },
+  "ftl-064": {
+    "term": "Furtună ionică",
+    "meaning": "Furtună dintr-o nebuloasă, numită și furtună de plasmă, care înjumătățește capacitatea reactorului principal."
+  },
+  "ftl-065": {
+    "term": "Pulsar",
+    "meaning": "Pericol stelar care produce impulsuri electromagnetice periculoase."
+  },
+  "ftl-066": {
+    "term": "Câmp de asteroizi",
+    "meaning": "Zonă spațială în care asteroizii care se apropie constituie un pericol."
+  },
+  "ftl-067": {
+    "term": "Advanced Edition",
+    "meaning": "Conținutul extins al jocului; distinct de nivelurile obișnuite de îmbunătățire a echipamentului."
+  },
+  "ftl-068": {
+    "term": "Augmentări",
+    "meaning": "Îmbunătățiri pasive instalate pe navă; distincte de sistemele de încăpere și de armele transportate."
+  },
+  "ftl-069": {
+    "term": "Abilitățile echipajului",
+    "meaning": "Competență în sarcinile echipajului, dobândită prin experiență."
+  },
+  "ftl-070": {
+    "term": "Reveniți la posturi",
+    "meaning": "Comandă care trimite echipajul înapoi la pozițiile salvate anterior."
+  },
+  "ftl-071": {
+    "term": "Descărcare de energie",
+    "meaning": "Avertisment despre o rafală puternică iminentă, inclusiv atacurile speciale ale Navei-amiral."
+  },
+  "ftl-072": {
+    "term": "Numa V",
+    "meaning": "Lume a stâncarilor asociată cu Marele Basilisc și evenimentul căsătoriei Ariadnei."
+  },
+  "ftl-073": {
+    "term": "Vrachos IV",
+    "meaning": "Lume menționată în descrierea speciei stâncarilor."
+  },
+  "ftl-074": {
+    "term": "Scanere cu rază lungă",
+    "meaning": "Augmentare care dezvăluie informații suplimentare despre balizele din apropiere."
+  },
+  "ftl-075": {
+    "term": "Reîncărcător automat",
+    "meaning": "Augmentare care reduce timpul de reîncărcare al armelor."
+  },
+  "ftl-076": {
+    "term": "Bancă ADN de rezervă",
+    "meaning": "Augmentare care păstrează membrii echipajului stocați când Camera de clonare nu este alimentată sau este defectă."
+  },
+  "ftl-077": {
+    "term": "Încărcător de baterie",
+    "meaning": "Augmentare care înjumătățește perioada de blocare a Bateriei de rezervă."
+  },
+  "ftl-078": {
+    "term": "Arme furtive",
+    "meaning": "Augmentare care împiedică focul armelor să perturbe Camuflajul."
+  },
+  "ftl-079": {
+    "term": "Feromoni Mantis",
+    "meaning": "Augmentare care mărește viteza de deplasare a echipajului."
+  },
+  "ftl-080": {
+    "term": "Răzbunare cristalină",
+    "meaning": "Augmentare care poate lansa un ciob de cristal când nava suferă daune."
+  },
+  "ftl-081": {
+    "term": "Bruiaj defensiv",
+    "meaning": "Augmentare care împiedică dronele defensive inamice să fixeze ținte."
+  },
+  "ftl-082": {
+    "term": "Braț de recuperare a dronelor",
+    "meaning": "Augmentare care recuperează componentele reutilizabile de dronă după un salt FTL."
+  },
+  "ftl-083": {
+    "term": "Amplificator de reactor pentru drone",
+    "meaning": "Augmentare care mărește viteza de deplasare a dronelor din interiorul navei."
+  },
+  "ftl-084": {
+    "term": "Scut Zoltan",
+    "meaning": "Augmentare care oferă un scut exterior reîncărcat prin salturi FTL."
+  },
+  "ftl-085": {
+    "term": "Replicator de explozibili",
+    "meaning": "Augmentare care oferă armelor ce folosesc rachete șansa de a nu consuma muniție."
+  },
+  "ftl-086": {
+    "term": "Stingere a incendiilor",
+    "meaning": "Augmentare care stinge automat incendiile de la bord."
+  },
+  "ftl-087": {
+    "term": "Balize de diversiune",
+    "meaning": "Augmentare care întârzie urmărirea rebelilor la începutul unui sector."
+  },
+  "ftl-088": {
+    "term": "Accelerator de încărcare FTL",
+    "meaning": "Augmentare care grăbește încărcarea Propulsorului FTL."
+  },
+  "ftl-089": {
+    "term": "Bruiaj FTL",
+    "meaning": "Augmentare care întârzie încărcarea propulsiei FTL inamice."
+  },
+  "ftl-090": {
+    "term": "Navigație FTL avansată",
+    "meaning": "Augmentare care permite salturi directe către balize vizitate anterior."
+  },
+  "ftl-091": {
+    "term": "Piratare cu asomare",
+    "meaning": "Augmentare care asomează echipajul dintr-o încăpere în timpul unui Impuls de piratare."
+  },
+  "ftl-092": {
+    "term": "Câmp ionic invers",
+    "meaning": "Augmentare care oferă șansa de a anula daunele ionice primite."
+  },
+  "ftl-093": {
+    "term": "Scaner de forme de viață",
+    "meaning": "Augmentare care dezvăluie formele de viață chiar și fără Senzori funcționali."
+  },
+  "ftl-094": {
+    "term": "Dispersie de roboți medicali Engi",
+    "meaning": "Augmentare care extinde vindecarea Infirmeriei în afara încăperii sale, într-un ritm redus."
+  },
+  "ftl-095": {
+    "term": "Aparate respiratorii de urgență",
+    "meaning": "Augmentare care înjumătățește daunele suferite de echipaj din cauza oxigenului insuficient."
+  },
+  "ftl-096": {
+    "term": "Braț de reparații",
+    "meaning": "Augmentare care schimbă o parte din fierul vechi colectat pe reparații ale cocii."
+  },
+  "ftl-097": {
+    "term": "Blindaj de stâncar",
+    "meaning": "Augmentare care uneori anulează daunele aduse cocii; sistemele lovite pot suferi în continuare daune."
+  },
+  "ftl-098": {
+    "term": "Braț de recuperare a fierului vechi",
+    "meaning": "Augmentare care mărește cantitatea de fier vechi obținută."
+  },
+  "ftl-099": {
+    "term": "Accelerator de încărcare a scuturilor",
+    "meaning": "Augmentare care grăbește reîncărcarea scuturilor obișnuite."
+  },
+  "ftl-100": {
+    "term": "Gel de reparații al limacșilor",
+    "meaning": "Augmentare care repară automat breșele din cocă."
+  },
+  "ftl-101": {
+    "term": "Capsulă de stază avariată",
+    "meaning": "Artefact extraterestru de stază care conține o ființă cristalină; obiect de misiune, nu o îmbunătățire pasivă funcțională."
+  },
+  "ftl-102": {
+    "term": "Carcasă de titan pentru sisteme",
+    "meaning": "Augmentare care uneori anulează daunele aduse sistemelor; coca poate suferi în continuare daune."
+  },
+  "ftl-103": {
+    "term": "Teleportare reconstructivă",
+    "meaning": "Augmentare care vindecă pe deplin membrii echipajului în timpul teleportării."
+  },
+  "ftl-104": {
+    "term": "Preactivator de arme",
+    "meaning": "Augmentare care pregătește armele pentru tragere imediat după un salt FTL."
+  },
+  "ftl-105": {
+    "term": "Traversarea scutului Zoltan",
+    "meaning": "Augmentare care permite teleportarea echipajului și a bombelor, precum și Controlul mental prin Superscuturi."
+  },
+  "ftl-106": {
+    "term": "Dronă anticombat",
+    "meaning": "Dronă care asomează dronele de luptă atacatoare."
+  },
+  "ftl-107": {
+    "term": "Dronă antipersonal",
+    "meaning": "Dronă de interior care luptă împotriva intrușilor."
+  },
+  "ftl-108": {
+    "term": "Dronă de abordaj",
+    "meaning": "Dronă care produce o breșă și pătrunde la bordul unei nave inamice."
+  },
+  "ftl-109": {
+    "term": "Dronă intruzivă ionică",
+    "meaning": "Dronă de abordaj care ionizează sistemele inamice."
+  },
+  "ftl-110": {
+    "term": "Dronă de luptă Mk I",
+    "meaning": "Dronă exterioară care trage repetat asupra unei nave inamice."
+  },
+  "ftl-111": {
+    "term": "Dronă de luptă Mk II",
+    "meaning": "Variantă a Dronei de luptă Mk I, care se deplasează și trage mai repede."
+  },
+  "ftl-112": {
+    "term": "Dronă antinavă cu rază I",
+    "meaning": "Dronă exterioară care atacă repetat cu o rază mică."
+  },
+  "ftl-113": {
+    "term": "Dronă antinavă cu rază II",
+    "meaning": "Dronă exterioară care atacă cu o rază mai mare decât cea a Dronei antinavă cu rază I."
+  },
+  "ftl-114": {
+    "term": "Dronă antinavă incendiară",
+    "meaning": "Dronă exterioară cu rază care provoacă incendii."
+  },
+  "ftl-115": {
+    "term": "Dronă defensivă Mk I",
+    "meaning": "Dronă defensivă care interceptează rachete, asteroizi și fragmente de șrapnel."
+  },
+  "ftl-116": {
+    "term": "Dronă defensivă Mk II",
+    "meaning": "Dronă defensivă mai rapidă, care interceptează și lasere."
+  },
+  "ftl-117": {
+    "term": "Supraîncărcător de scut",
+    "meaning": "Dronă care formează periodic o barieră exterioară de scut; o versiune modificată necesită mai puțină energie."
+  },
+  "ftl-118": {
+    "term": "Dronă de reparații ale sistemelor",
+    "meaning": "Dronă de interior care repară sistemele avariate."
+  },
+  "ftl-119": {
+    "term": "Repararea cocii",
+    "meaning": "Dronă care repară daunele cocii, consumând o componentă de dronă."
+  },
+  "ftl-120": {
+    "term": "Mini-rază",
+    "meaning": "Rază mică ce provoacă o unitate de daune pentru fiecare încăpere lovită."
+  },
+  "ftl-121": {
+    "term": "Rază Halebardă",
+    "meaning": "Rază care provoacă două unități de daune pentru fiecare încăpere lovită."
+  },
+  "ftl-122": {
+    "term": "Rază Glefă",
+    "meaning": "Rază puternică ce provoacă trei unități de daune pentru fiecare încăpere lovită."
+  },
+  "ftl-123": {
+    "term": "Rază antibiologică",
+    "meaning": "Rază care rănește echipajul fără a provoca daune fizice navei."
+  },
+  "ftl-124": {
+    "term": "Rază incendiară",
+    "meaning": "Rază care provoacă incendii fără daune fizice directe."
+  },
+  "ftl-125": {
+    "term": "Rază de distrugere a cocii",
+    "meaning": "Rază care provoacă daune suplimentare cocii în încăperile fără sisteme."
+  },
+  "ftl-126": {
+    "term": "Rază Suliță lungă",
+    "meaning": "Rază cu traseu lung, care provoacă o unitate de daune pentru fiecare încăpere lovită."
+  },
+  "ftl-127": {
+    "term": "Bombă mică",
+    "meaning": "Bombă teleportată care provoacă daune sistemelor și echipajului, dar nu cocii; poate ținti nava jucătorului."
+  },
+  "ftl-128": {
+    "term": "Bombă de breșă Mk I",
+    "meaning": "Bombă teleportată care provoacă daune sistemelor și o breșă în cocă."
+  },
+  "ftl-129": {
+    "term": "Bombă de breșă Mk II",
+    "meaning": "Bombă de breșă mai lentă, care provoacă mai multe daune sistemelor și echipajului decât Mk I."
+  },
+  "ftl-130": {
+    "term": "Bombă incendiară",
+    "meaning": "Bombă incendiară teleportată."
+  },
+  "ftl-131": {
+    "term": "Impuls de vindecare",
+    "meaning": "Unitate teleportată care vindecă membrii aliați ai echipajului din încăperea-țintă."
+  },
+  "ftl-132": {
+    "term": "Impuls de reparații",
+    "meaning": "Unitate de nanoroboți teleportată care repară daunele sistemului unei încăperi."
+  },
+  "ftl-133": {
+    "term": "Bombă ionică",
+    "meaning": "Bombă teleportată care provoacă daune ionice sistemelor."
+  },
+  "ftl-134": {
+    "term": "Bombă de izolare cristalină",
+    "meaning": "Bombă teleportată care sigilează o încăpere fără a provoca daune."
+  },
+  "ftl-135": {
+    "term": "Bombă de asomare",
+    "meaning": "Bombă teleportată care ionizează un sistem și asomează toți membrii echipajului din încăperea sa."
+  },
+  "ftl-136": {
+    "term": "Salvă cristalină Mk I",
+    "meaning": "Armă care trage două cristale ce străpung un strat de scut."
+  },
+  "ftl-137": {
+    "term": "Salvă cristalină Mk II",
+    "meaning": "Armă care trage trei cristale ce străpung un strat de scut."
+  },
+  "ftl-138": {
+    "term": "Cristal greu Mk I",
+    "meaning": "Un singur proiectil greu de cristal, care străpunge un strat de scut."
+  },
+  "ftl-139": {
+    "term": "Cristal greu Mk II",
+    "meaning": "Armă mai puternică, cu un singur cristal, care străpunge un strat de scut și provoacă breșe."
+  },
+  "ftl-140": {
+    "term": "Descărcare ionică",
+    "meaning": "Armă ionică ce trage un singur proiectil și dezactivează alimentarea sistemelor."
+  },
+  "ftl-141": {
+    "term": "Armă ionică grea",
+    "meaning": "Armă ionică ce provoacă două unități de daune ionice la fiecare foc."
+  },
+  "ftl-142": {
+    "term": "Descărcare ionică Mk II",
+    "meaning": "Armă ionică ce trage un singur proiectil și se reîncarcă rapid."
+  },
+  "ftl-143": {
+    "term": "Armă ionică în lanț",
+    "meaning": "Armă ionică ale cărei daune cresc prin trageri repetate."
+  },
+  "ftl-144": {
+    "term": "Armă ionică cu acumulare",
+    "meaning": "Armă ionică ce acumulează mai multe focuri înainte de tragere."
+  },
+  "ftl-145": {
+    "term": "Armă ionică de asomare",
+    "meaning": "Armă ionică ce asomează și echipajul din încăperea lovită."
+  },
+  "ftl-146": {
+    "term": "Laser defensiv Mk I",
+    "meaning": "Armă cu un singur foc, afișată ca Laser de bază în eticheta scurtă."
+  },
+  "ftl-147": {
+    "term": "Laser cu foc dublu",
+    "meaning": "Armă cu două focuri, afișată ca Lasere duble în eticheta scurtă."
+  },
+  "ftl-148": {
+    "term": "Laser cu rafală Mk I",
+    "meaning": "Variantă cu două focuri a Laserului cu rafală."
+  },
+  "ftl-149": {
+    "term": "Laser cu rafală Mk II",
+    "meaning": "Variantă cu trei focuri a Laserului cu rafală."
+  },
+  "ftl-150": {
+    "term": "Laser cu rafală Mk III",
+    "meaning": "Variantă cu cinci focuri a Laserului cu rafală."
+  },
+  "ftl-151": {
+    "term": "Laser cu rafală în lanț",
+    "meaning": "Laser cu două focuri, al cărui timp de reîncărcare scade prin trageri repetate."
+  },
+  "ftl-152": {
+    "term": "Vulcan în lanț",
+    "meaning": "Laser cu un singur foc, care trage tot mai repede prin trageri repetate."
+  },
+  "ftl-153": {
+    "term": "Laser cu acumulare",
+    "meaning": "Laser care acumulează până la două focuri; o versiune modificată pentru jucător necesită mai puțină energie."
+  },
+  "ftl-154": {
+    "term": "Laser cu acumulare Mk II",
+    "meaning": "Laser care acumulează până la patru focuri."
+  },
+  "ftl-155": {
+    "term": "Laser greu Mk I",
+    "meaning": "Laser greu cu un singur foc, care provoacă două unități de daune."
+  },
+  "ftl-156": {
+    "term": "Laser greu perforant Mk I",
+    "meaning": "Laser greu modificat, care străpunge un strat de scut."
+  },
+  "ftl-157": {
+    "term": "Laser greu Mk II",
+    "meaning": "Laser greu care trage două focuri la fiecare salvă."
+  },
+  "ftl-158": {
+    "term": "Laser spărgător de cocă",
+    "meaning": "Laser care provoacă daune suplimentare cocii în încăperile fără sisteme."
+  },
+  "ftl-159": {
+    "term": "Laser spărgător de cocă Mk II",
+    "meaning": "Variantă cu trei focuri a Laserului spărgător de cocă."
+  },
+  "ftl-160": {
+    "term": "Rachete Leto",
+    "meaning": "Lansator de rachete cu daune reduse."
+  },
+  "ftl-161": {
+    "term": "Rachete Artemis",
+    "meaning": "Lansator standard de rachete al Federației; variantele jucătorului și ale inamicului au același nume."
+  },
+  "ftl-162": {
+    "term": "Rachetă Hermes",
+    "meaning": "Lansator de rachete care provoacă trei unități de daune la fiecare rachetă."
+  },
+  "ftl-163": {
+    "term": "Rachete de breșă",
+    "meaning": "Lansator de rachete cu daune mari și șanse mari de a provoca breșe."
+  },
+  "ftl-164": {
+    "term": "Rachetă Pegas",
+    "meaning": "Lansator care trage două proiectile consumând o singură rachetă din resurse."
+  },
+  "ftl-165": {
+    "term": "Rachetă de distrugere a cocii",
+    "meaning": "Lansator de rachete care provoacă daune suplimentare cocii în încăperile fără sisteme."
+  },
+  "ftl-166": {
+    "term": "Rachete Roi",
+    "meaning": "Lansator cu acumulare care trage până la trei proiectile consumând o singură rachetă din resurse."
+  },
+  "ftl-167": {
+    "term": "Tun cu șrapnel Mk I",
+    "meaning": "Armă cu șrapnel care împrăștie trei proiectile ce provoacă daune pe o suprafață."
+  },
+  "ftl-168": {
+    "term": "Tun cu șrapnel Mk II",
+    "meaning": "Armă cu șrapnel care împrăștie șapte proiectile ce provoacă daune pe o suprafață."
+  },
+  "ftl-169": {
+    "term": "Tun cu șrapnel avansat",
+    "meaning": "Armă cu șrapnel modificată, cu consum redus de energie, care împrăștie trei proiectile ce provoacă daune."
+  },
+  "ftl-170": {
+    "term": "Vânturelul",
+    "meaning": "Numele implicit al configurației A a clasei Crucișător Vânturel."
+  },
+  "ftl-171": {
+    "term": "Coadă-Roșie",
+    "meaning": "Numele implicit al configurației B a clasei Crucișător Vânturel."
+  },
+  "ftl-172": {
+    "term": "Rândunica",
+    "meaning": "Numele implicit al configurației C a clasei Crucișător Vânturel."
+  },
+  "ftl-173": {
+    "term": "Torul",
+    "meaning": "Numele implicit al configurației A a clasei Crucișător Engi."
+  },
+  "ftl-174": {
+    "term": "Vârtejul",
+    "meaning": "Numele implicit al configurației B a clasei Crucișător Engi."
+  },
+  "ftl-175": {
+    "term": "Tetragon",
+    "meaning": "Numele implicit al configurației C a clasei Crucișător Engi."
+  },
+  "ftl-176": {
+    "term": "Vulturul pescar",
+    "meaning": "Numele implicit al configurației A a clasei Crucișător al Federației."
+  },
+  "ftl-177": {
+    "term": "Nisos",
+    "meaning": "Numele implicit al configurației B a clasei Crucișător al Federației."
+  },
+  "ftl-178": {
+    "term": "Fregatidae",
+    "meaning": "Numele implicit al configurației C a clasei Crucișător al Federației."
+  },
+  "ftl-179": {
+    "term": "Arbitrul",
+    "meaning": "Numele implicit al configurației A a clasei Crucișător Zoltan."
+  },
+  "ftl-180": {
+    "term": "Noether",
+    "meaning": "Numele implicit al configurației B a clasei Crucișător Zoltan."
+  },
+  "ftl-181": {
+    "term": "Cerenkov",
+    "meaning": "Numele implicit al configurației C a clasei Crucișător Zoltan."
+  },
+  "ftl-182": {
+    "term": "Monstrul de Gila",
+    "meaning": "Numele implicit al configurației A a clasei Crucișător Mantis."
+  },
+  "ftl-183": {
+    "term": "Basiliscul",
+    "meaning": "Numele implicit al configurației B a clasei Crucișător Mantis; distinct de Marele Basilisc."
+  },
+  "ftl-184": {
+    "term": "Tezeu",
+    "meaning": "Numele implicit al configurației C a clasei Crucișător Mantis."
+  },
+  "ftl-185": {
+    "term": "Man of War",
+    "meaning": "Numele implicit al configurației A a clasei Crucișător Limax."
+  },
+  "ftl-186": {
+    "term": "Călătorul prin furtună",
+    "meaning": "Numele implicit al configurației B a clasei Crucișător Limax."
+  },
+  "ftl-187": {
+    "term": "Ariolimax",
+    "meaning": "Numele implicit al configurației C a clasei Crucișător Limax."
+  },
+  "ftl-188": {
+    "term": "Bastionul",
+    "meaning": "Numele implicit al configurației A a clasei Crucișător Stâncar."
+  },
+  "ftl-189": {
+    "term": "Shivan",
+    "meaning": "Numele implicit al configurației B a clasei Crucișător Stâncar."
+  },
+  "ftl-190": {
+    "term": "Tectită",
+    "meaning": "Numele implicit al configurației C a clasei Crucișător Stâncar."
+  },
+  "ftl-191": {
+    "term": "Nesasio",
+    "meaning": "Numele implicit al configurației A a clasei Crucișător Furtiv."
+  },
+  "ftl-192": {
+    "term": "DA-SR 12",
+    "meaning": "Numele implicit al configurației B a clasei Crucișător Furtiv."
+  },
+  "ftl-193": {
+    "term": "Simo-H",
+    "meaning": "Numele implicit al configurației C a clasei Crucișător Furtiv."
+  },
+  "ftl-194": {
+    "term": "Bravais",
+    "meaning": "Numele implicit al configurației A a clasei Crucișător Cristalin."
+  },
+  "ftl-195": {
+    "term": "Carneol",
+    "meaning": "Numele implicit al configurației B a clasei Crucișător Cristalin."
+  },
+  "ftl-196": {
+    "term": "Kruos",
+    "meaning": "Numele implicit al configurației A a clasei Crucișător Lanius."
+  },
+  "ftl-197": {
+    "term": "Sfrânciocul",
+    "meaning": "Numele implicit al configurației B a clasei Crucișător Lanius."
+  },
+  "ftl-198": {
+    "term": "Crucișător Vânturel",
+    "meaning": "Clasă de foste nave ale Federației, reechipate și disponibile jucătorului; configurațiile A, B și C."
+  },
+  "ftl-199": {
+    "term": "Crucișător Engi",
+    "meaning": "Clasă de nave Engi disponibile jucătorului, cu configurațiile A, B și C."
+  },
+  "ftl-200": {
+    "term": "Crucișător al Federației",
+    "meaning": "Clasă de nave disponibile jucătorului, echipate cu artilerie, cu configurațiile A, B și C."
+  },
+  "ftl-201": {
+    "term": "Crucișător Zoltan",
+    "meaning": "Clasă de nave Zoltan disponibile jucătorului, cu configurațiile A, B și C."
+  },
+  "ftl-202": {
+    "term": "Crucișător Mantis",
+    "meaning": "Clasă de nave Mantis disponibile jucătorului, cu configurațiile A, B și C."
+  },
+  "ftl-203": {
+    "term": "Crucișător Limax",
+    "meaning": "Clasă de nave ale limacșilor disponibile jucătorului, cu configurațiile A, B și C."
+  },
+  "ftl-204": {
+    "term": "Crucișător Stâncar",
+    "meaning": "Clasă de nave ale stâncarilor disponibile jucătorului, cu configurațiile A, B și C."
+  },
+  "ftl-205": {
+    "term": "Crucișător Furtiv",
+    "meaning": "Clasă de nave construite de Engi, disponibile jucătorului, cu configurațiile A, B și C."
+  },
+  "ftl-206": {
+    "term": "Crucișător Cristalin",
+    "meaning": "Clasă de nave cristaline disponibile jucătorului, cu configurațiile A și B."
+  },
+  "ftl-207": {
+    "term": "Crucișător Lanius",
+    "meaning": "Clasă de nave Lanius disponibile jucătorului, cu configurațiile A și B."
+  },
+  "ftl-208": {
+    "term": "Spațiul Federației",
+    "meaning": "Etichetă de sector asociat Federației."
+  },
+  "ftl-209": {
+    "term": "Ultima rezistență",
+    "meaning": "Sectorul final, care conține Baza Federației și bătălia cu Nava-amiral."
+  },
+  "ftl-210": {
+    "term": "Sector civil",
+    "meaning": "Sector locuit de civili."
+  },
+  "ftl-211": {
+    "term": "Sector controlat de Engi",
+    "meaning": "Sector controlat de Engi."
+  },
+  "ftl-212": {
+    "term": "Lumile natale Engi",
+    "meaning": "Regiunea de origine a speciei Engi."
+  },
+  "ftl-213": {
+    "term": "Sector controlat de pirați",
+    "meaning": "Sector dominat de pirați."
+  },
+  "ftl-214": {
+    "term": "Sector controlat de rebeli",
+    "meaning": "Sector controlat de Rebeli."
+  },
+  "ftl-215": {
+    "term": "Bastionul rebelilor",
+    "meaning": "Sector-fortăreață al rebelilor asociat cu întâlnirea cu Nava-amiral aflată în construcție."
+  },
+  "ftl-216": {
+    "term": "Sector controlat de Mantis",
+    "meaning": "Sector controlat de specia Mantis."
+  },
+  "ftl-217": {
+    "term": "Lumile natale Mantis",
+    "meaning": "Regiunea de origine a speciei Mantis."
+  },
+  "ftl-218": {
+    "term": "Nebuloasă necartografiată",
+    "meaning": "Sector de nebuloasă necartografiată."
+  },
+  "ftl-219": {
+    "term": "Nebuloasă controlată de limacși",
+    "meaning": "Sector de nebuloasă controlat de limacși."
+  },
+  "ftl-220": {
+    "term": "Nebuloasa natală a limacșilor",
+    "meaning": "Nebuloasa de origine a limacșilor."
+  },
+  "ftl-221": {
+    "term": "Sector controlat de Zoltan",
+    "meaning": "Sector controlat de specia Zoltan."
+  },
+  "ftl-222": {
+    "term": "Lumile natale Zoltan",
+    "meaning": "Regiunea de origine a speciei Zoltan."
+  },
+  "ftl-223": {
+    "term": "Sector controlat de stâncari",
+    "meaning": "Sector controlat de stâncari."
+  },
+  "ftl-224": {
+    "term": "Lumile natale ale stâncarilor",
+    "meaning": "Regiunea de origine a stâncarilor."
+  },
+  "ftl-225": {
+    "term": "Lumile cristaline ascunse",
+    "meaning": "Sectorul natal ascuns al Ființelor cristaline."
+  },
+  "ftl-226": {
+    "term": "Sector abandonat",
+    "meaning": "Regiune abandonată asociată cu recuperatorii Lanius."
+  },
+  "ftl-227": {
+    "term": "Navă de asalt automată",
+    "meaning": "Navă de asalt automată a rebelilor; nu implică existența unui echipaj viu."
+  },
+  "ftl-228": {
+    "term": "Navă de recunoaștere automată",
+    "meaning": "Navă de recunoaștere automată a rebelilor; nu implică existența unui echipaj viu."
+  },
+  "ftl-229": {
+    "term": "Navă de piratare automată",
+    "meaning": "Navă automată a rebelilor echipată pentru piratare."
+  },
+  "ftl-230": {
+    "term": "Navă de cartografiere automată",
+    "meaning": "Navă automată de cartografiere a rebelilor."
+  },
+  "ftl-231": {
+    "term": "Navă rebelă purtătoare de drone",
+    "meaning": "Clasă de nave rebele care transportă drone."
+  },
+  "ftl-232": {
+    "term": "Navă de luptă rebelă",
+    "meaning": "Clasă de nave de luptă rebele."
+  },
+  "ftl-233": {
+    "term": "Navă de luptă de elită",
+    "meaning": "Clasă de nave de luptă inamice de elită."
+  },
+  "ftl-234": {
+    "term": "Transport rebel",
+    "meaning": "Clasă de nave de transport rebele."
+  },
+  "ftl-235": {
+    "term": "Navă-amiral în construcție",
+    "meaning": "Navă-amiral neterminată întâlnită înaintea bătăliei finale."
+  },
+  "ftl-236": {
+    "term": "Căpitanul Nights",
+    "meaning": "Masculin; el. Pirat din specia limacșilor care comandă nava Corbul negru; prelungește sunetele s."
+  },
+  "ftl-237": {
+    "term": "Corbul negru",
+    "meaning": "Nava de pirați a limacșilor comandată de Căpitanul Nights."
+  },
+  "ftl-238": {
+    "term": "Imperiul limacșilor",
+    "meaning": "Entitate politică față de care un șantajist din specia limacșilor cere supunere."
+  },
+  "ftl-239": {
+    "term": "Supraveghetorul Imperiului limacșilor",
+    "meaning": "Masculin; el. Limax însărcinat să verifice loialitatea declarată a jucătorului."
+  },
+  "ftl-240": {
+    "term": "Marele Ochi",
+    "meaning": "Monolit de pe o planetă rătăcitoare, asociat cu o voce extraterestră străveche."
+  },
+  "ftl-241": {
+    "term": "Bătrân Zoltan",
+    "meaning": "Persoana care prezintă Marele Ochi. Genul și pronumele nu sunt stabilite; se păstrează faptele sursei, iar în celelalte contexte se folosesc formulări neutre."
+  },
+  "ftl-242": {
+    "term": "Baza Federației",
+    "meaning": "Bază aliată care trebuie să supraviețuiască bătăliei finale cu Nava-amiral."
+  },
+  "ftl-243": {
+    "term": "Baterie antinavă",
+    "meaning": "Artilerie planetară, abreviată ASB; țintirea poate avantaja oricare dintre tabere sau le poate amenința pe amândouă."
+  },
+  "ftl-244": {
+    "term": "Războiul dintre Federație și Mantis",
+    "meaning": "Conflict din trecut asociat cu o ascunzătoare de echipamente Engi."
+  },
+  "ftl-245": {
+    "term": "Echipa de terraformare C12 a Federației",
+    "meaning": "Echipă de cercetare de pe o stație, care solicită ajutor pentru terraformare."
+  },
+  "ftl-246": {
+    "term": "Legea protecției mineralelor naturale",
+    "meaning": "Lege Zoltan invocată pentru a justifica confiscarea armelor în apropierea unei zone de extracție."
+  },
+  "ftl-247": {
+    "term": "Legea FHA 22",
+    "meaning": "Lege citată într-un avertisment automat de carantină; abrevierea nu este explicată în acel mesaj."
+  },
+  "ftl-248": {
+    "term": "Nivel de carantină 5",
+    "meaning": "Clasificare de carantină repetată într-un avertisment planetar automat."
+  },
+  "ftl-249": {
+    "term": "Atelierul de reparații al unchiului Joe",
+    "meaning": "Afacere de reparații promovată prin reclamă; unchiul face parte din nume și nu stabilește identitatea persoanei care vorbește."
+  },
+  "ftl-250": {
+    "term": "Limax de mare casvagarian",
+    "meaning": "Animal dintr-o comparație despre cineva sau ceva care este în mod evident nelalocul său."
+  },
+  "ftl-251": {
+    "term": "Tocană plutoniană de creveți",
+    "meaning": "Fel de mâncare din comparația cu Limaxul de mare casvagarian."
+  },
+  "ftl-252": {
+    "term": "ABADOTH",
+    "meaning": "Parola corectă, reținută și comunicată de o persoană supraviețuitoare aflată pe moarte; se distinge de ambele variante-capcană."
+  },
+  "ftl-253": {
+    "term": "ABATODH",
+    "meaning": "Variantă incorectă de parolă, care inversează ordinea unor litere din ABADOTH."
+  },
+  "ftl-254": {
+    "term": "ANODYNE",
+    "meaning": "Altă variantă incorectă de parolă; distinctă de ABADOTH."
+  },
+  "ftl-255": {
+    "term": "Cocă",
+    "meaning": "Structura exterioară a navei și integritatea sa structurală generală."
+  },
+  "ftl-256": {
+    "term": "Daune sistemelor",
+    "meaning": "Daune aduse sistemului sau subsistemului unei încăperi, distincte de daunele aduse cocii și echipajului."
+  },
+  "ftl-257": {
+    "term": "Daune echipajului",
+    "meaning": "Daune aduse sănătății membrilor echipajului, distincte de daunele aduse navei."
+  },
+  "ftl-258": {
+    "term": "Rază",
+    "meaning": "Tip de armă care trasează o traiectorie prin încăperi; daunele sunt exprimate de regulă pentru fiecare încăpere lovită."
+  },
+  "ftl-259": {
+    "term": "Bombă teleportată",
+    "meaning": "Tip de armă care aplică un efect direct într-o încăpere; scuturile obișnuite nu o blochează."
+  },
+  "ftl-260": {
+    "term": "Laser",
+    "meaning": "Familie de arme cu proiectile; distinctă de razele cu traseu continuu."
+  },
+  "ftl-261": {
+    "term": "Șrapnel",
+    "meaning": "Atac cu proiectile dispersate, îndreptat spre o suprafață, nu precis într-un punct."
+  },
+  "ftl-262": {
+    "term": "În lanț",
+    "meaning": "Comportament al unei arme care se îmbunătățește prin trageri consecutive, în loc să acumuleze focuri."
+  },
+  "ftl-263": {
+    "term": "Acumulare",
+    "meaning": "Comportament al unei arme care stochează mai multe focuri înainte de tragere."
+  },
+  "ftl-264": {
+    "term": "Tragere automată",
+    "meaning": "Mod în care armele pregătite trag repetat asupra țintelor selectate."
+  },
+  "ftl-265": {
+    "term": "Uși blindate",
+    "meaning": "Uși îmbunătățite care încetinesc intrușii și răspândirea focului."
+  },
+  "ftl-266": {
+    "term": "Deservit de echipaj",
+    "meaning": "Starea unui sistem operat de echipaj; distinctă de simpla alimentare cu energie."
+  },
+  "ftl-267": {
+    "term": "Alimentat",
+    "meaning": "Primește energie pentru funcționare; distinct de pus în funcțiune sau deservit de echipaj."
+  },
+  "ftl-268": {
+    "term": "Încăpere fără sisteme",
+    "meaning": "Încăpere care nu conține nici sistem, nici subsistem; relevantă pentru daunele suplimentare aduse cocii."
+  },
+  "ftl-269": {
+    "term": "Erupții solare",
+    "meaning": "Pericol stelar care provoacă incendii și daune cocii."
+  },
+  "ftl-270": {
+    "term": "Baliză de rază lungă",
+    "meaning": "Baliză de ieșire din sector, care permite deplasarea în sectorul următor."
+  },
+  "ftl-271": {
+    "term": "Tip A",
+    "meaning": "Prima configurație a navei; nu este un nivel de echipament."
+  },
+  "ftl-272": {
+    "term": "Tip B",
+    "meaning": "A doua configurație a navei; nu este un nivel de echipament."
+  },
+  "ftl-273": {
+    "term": "Tip C",
+    "meaning": "A treia configurație pentru clasele de nave eligibile; Cristalin și Lanius nu au Tip C."
+  },
+  "ftl-274": {
+    "term": "Voci anonime din evenimente",
+    "meaning": "Roluri limitate la scena respectivă, nu o singură persoană recurentă. Se păstrează pronumele explicite, identitatea, autorul acțiunii și numărul participanților; în rest se folosesc formulări neutre."
+  },
+  "ftl-275": {
+    "term": "Echipaj",
+    "meaning": "Personal selectat și recrutat de jucător. Numele și indiciile individuale de gen variază; nu trebuie deduse din specie sau ocupație."
+  },
+  "ftl-276": {
+    "term": "Emisar de pace Zoltan",
+    "meaning": "Nava delegației de pace sau reprezentantul acesteia, în funcție de context; Emisar este și numele unui membru recrutat."
+  },
+  "ftl-277": {
+    "term": "Om de știință cristalin",
+    "meaning": "Persoana care vorbește într-un centru de cercetare și se interesează de fiziologia altor specii. Se păstrează pronumele din scena respectivă; se folosesc formulări neutre când acestea lipsesc."
+  },
+  "ftl-278": {
+    "term": "Persoană rămasă izolată",
+    "meaning": "Persoană supraviețuitoare de salvat, prezentă doar în scena respectivă; unele ramuri folosesc numele de recrutare Charlie și pronumele explicit el."
+  },
+  "ftl-279": {
+    "term": "Avertisment automat",
+    "meaning": "Anunț înregistrat, impersonal; nu se inventează o persoană vie care să vorbească sau un gen al acesteia."
+  }
+}

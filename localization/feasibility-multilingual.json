@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "ownerDecision": "2026-10-25: text-only localization continued at owner request; unverified rendering risk accepted; do not launch the game.",
+  "locales": {
+    "es-419": {
+      "sourceGate": "pass: same verified English inventory",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "fonts": "not-run",
+      "textures": "excluded",
+      "nativeWiring": "unverified",
+      "scriptRisks": "Font coverage, shaping where applicable, wrapping and clipping",
+      "massTextWork": "authorized text-only scope"
+    },
+    "ko": {
+      "sourceGate": "pass: same verified English inventory",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "fonts": "not-run",
+      "textures": "excluded",
+      "nativeWiring": "unverified",
+      "scriptRisks": "Font coverage, shaping where applicable, wrapping and clipping",
+      "massTextWork": "authorized text-only scope"
+    },
+    "tr": {
+      "sourceGate": "pass: same verified English inventory",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "fonts": "not-run",
+      "textures": "excluded",
+      "nativeWiring": "unverified",
+      "scriptRisks": "Font coverage, shaping where applicable, wrapping and clipping",
+      "massTextWork": "authorized text-only scope"
+    },
+    "zh-TW": {
+      "sourceGate": "pass: same verified English inventory",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "fonts": "not-run",
+      "textures": "excluded",
+      "nativeWiring": "unverified",
+      "scriptRisks": "Font coverage, shaping where applicable, wrapping and clipping",
+      "massTextWork": "authorized text-only scope"
+    },
+    "th": {
+      "sourceGate": "pass: same verified English inventory",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "fonts": "not-run",
+      "textures": "excluded",
+      "nativeWiring": "unverified",
+      "scriptRisks": "Font coverage, shaping where applicable, wrapping and clipping",
+      "massTextWork": "authorized text-only scope"
+    },
+    "vi": {
+      "sourceGate": "pass: same verified English inventory",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "fonts": "not-run",
+      "textures": "excluded",
+      "nativeWiring": "unverified",
+      "scriptRisks": "Font coverage, shaping where applicable, wrapping and clipping",
+      "massTextWork": "authorized text-only scope"
+    },
+    "id": {
+      "sourceGate": "pass: same verified English inventory",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "fonts": "not-run",
+      "textures": "excluded",
+      "nativeWiring": "unverified",
+      "scriptRisks": "Font coverage, shaping where applicable, wrapping and clipping",
+      "massTextWork": "authorized text-only scope"
+    },
+    "uk": {
+      "sourceGate": "pass: same verified English inventory",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "fonts": "not-run",
+      "textures": "excluded",
+      "nativeWiring": "unverified",
+      "scriptRisks": "Font coverage, shaping where applicable, wrapping and clipping",
+      "massTextWork": "authorized text-only scope"
+    },
+    "ar": {
+      "sourceGate": "pass: same verified English inventory",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "fonts": "not-run",
+      "textures": "excluded",
+      "nativeWiring": "unverified",
+      "scriptRisks": "RTL/bidi/shaping/mixed digits and Latin names",
+      "massTextWork": "authorized text-only scope"
+    },
+    "cs": {
+      "sourceGate": "pass: same verified English inventory",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "fonts": "not-run",
+      "textures": "excluded",
+      "nativeWiring": "unverified",
+      "scriptRisks": "Font coverage, shaping where applicable, wrapping and clipping",
+      "massTextWork": "authorized text-only scope"
+    },
+    "hu": {
+      "sourceGate": "pass: same verified English inventory",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "fonts": "not-run",
+      "textures": "excluded",
+      "nativeWiring": "unverified",
+      "scriptRisks": "Font coverage, shaping where applicable, wrapping and clipping",
+      "massTextWork": "authorized text-only scope"
+    },
+    "nl": {
+      "sourceGate": "pass: same verified English inventory",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "fonts": "not-run",
+      "textures": "excluded",
+      "nativeWiring": "unverified",
+      "scriptRisks": "Font coverage, shaping where applicable, wrapping and clipping",
+      "massTextWork": "authorized text-only scope"
+    },
+    "fa": {
+      "sourceGate": "pass: same verified English inventory",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "fonts": "not-run",
+      "textures": "excluded",
+      "nativeWiring": "unverified",
+      "scriptRisks": "RTL/bidi/shaping/mixed digits and Latin names",
+      "massTextWork": "authorized text-only scope"
+    },
+    "ro": {
+      "sourceGate": "pass: same verified English inventory",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "fonts": "not-run",
+      "textures": "excluded",
+      "nativeWiring": "unverified",
+      "scriptRisks": "Font coverage, shaping where applicable, wrapping and clipping",
+      "massTextWork": "authorized text-only scope"
+    },
+    "hi": {
+      "sourceGate": "pass: same verified English inventory",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "fonts": "not-run",
+      "textures": "excluded",
+      "nativeWiring": "unverified",
+      "scriptRisks": "Font coverage, shaping where applicable, wrapping and clipping",
+      "massTextWork": "authorized text-only scope"
+    },
+    "fil": {
+      "sourceGate": "pass: same verified English inventory",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "fonts": "not-run",
+      "textures": "excluded",
+      "nativeWiring": "unverified",
+      "scriptRisks": "Font coverage, shaping where applicable, wrapping and clipping",
+      "massTextWork": "authorized text-only scope"
+    },
+    "el": {
+      "sourceGate": "pass: same verified English inventory",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "fonts": "not-run",
+      "textures": "excluded",
+      "nativeWiring": "unverified",
+      "scriptRisks": "Font coverage, shaping where applicable, wrapping and clipping",
+      "massTextWork": "authorized text-only scope"
+    },
+    "bg": {
+      "sourceGate": "pass: same verified English inventory",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "fonts": "not-run",
+      "textures": "excluded",
+      "nativeWiring": "unverified",
+      "scriptRisks": "Font coverage, shaping where applicable, wrapping and clipping",
+      "massTextWork": "authorized text-only scope"
+    },
+    "sr": {
+      "sourceGate": "pass: same verified English inventory",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "fonts": "not-run",
+      "textures": "excluded",
+      "nativeWiring": "unverified",
+      "scriptRisks": "Font coverage, shaping where applicable, wrapping and clipping",
+      "massTextWork": "authorized text-only scope"
+    },
+    "sw": {
+      "sourceGate": "pass: same verified English inventory",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "fonts": "not-run",
+      "textures": "excluded",
+      "nativeWiring": "unverified",
+      "scriptRisks": "Font coverage, shaping where applicable, wrapping and clipping",
+      "massTextWork": "authorized text-only scope"
+    },
+    "he": {
+      "sourceGate": "pass: same verified English inventory",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "fonts": "not-run",
+      "textures": "excluded",
+      "nativeWiring": "unverified",
+      "scriptRisks": "RTL/bidi/shaping/mixed digits and Latin names",
+      "massTextWork": "authorized text-only scope"
+    }
+  }
+}

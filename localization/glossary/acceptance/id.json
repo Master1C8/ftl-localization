@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "locale": "id",
+  "entries": 279,
+  "status": "accepted",
+  "sourceFingerprint": "97a1dc0e374d8838b4e7461593a288864a56a1c3e9f8c690b697570ed18a8e46",
+  "translationFileSha256": "8b16372384671929a506db5dc621550e60e5816242dc022799a738001e2386d2",
+  "reviewFileSha256": "d55ec6954b191dccb6b43d9e5699878e2dea3ff5dbefe695f4d2b5851f1c17f0",
+  "decisionsFileSha256": "425fe82d242e2f842ebe0a2ed10c05a5681b371b4564002ddc0246e22d48321c",
+  "namePolicySha256": "4f04fdd0fd9c2f1b89a7c686700e401c7993d2f98f9c3f07f1b296fad8570e8e",
+  "authority": "Owner explicitly delegated final name choices across all 22 locales to this coordinator.",
+  "decision": "Accept the reviewed candidate renderings, with surname retention for Captain Nights. The es-419, hu and sr alternatives were applied by Sol 6.1 High CLI repair tasks and reread in both affected editorial layers.",
+  "selectedNames": {
+    "ftl-001": {
+      "source": "Captain",
+      "selected": "Kapten"
+    },
+    "ftl-007": {
+      "source": "Virus",
+      "selected": "Virus"
+    },
+    "ftl-008": {
+      "source": "Envoy",
+      "selected": "Utusan"
+    },
+    "ftl-009": {
+      "source": "Translator",
+      "selected": "Penerjemah"
+    },
+    "ftl-010": {
+      "source": "Admiral Tully",
+      "selected": "Laksamana Tully"
+    },
+    "ftl-011": {
+      "source": "General Turzil",
+      "selected": "Jenderal Turzil"
+    },
+    "ftl-012": {
+      "source": "Grand Basilisk",
+      "selected": "Basilisk Agung"
+    },
+    "ftl-013": {
+      "source": "Chief Aid",
+      "selected": "Ajudan Kepala"
+    },
+    "ftl-170": {
+      "source": "The Kestrel",
+      "selected": "The Kestrel"
+    },
+    "ftl-171": {
+      "source": "Red-Tail",
+      "selected": "Red-Tail"
+    },
+    "ftl-172": {
+      "source": "The Swallow",
+      "selected": "The Swallow"
+    },
+    "ftl-173": {
+      "source": "The Torus",
+      "selected": "The Torus"
+    },
+    "ftl-174": {
+      "source": "The Vortex",
+      "selected": "The Vortex"
+    },
+    "ftl-175": {
+      "source": "Tetragon",
+      "selected": "Tetragon"
+    },
+    "ftl-176": {
+      "source": "The Osprey",
+      "selected": "The Osprey"
+    },
+    "ftl-178": {
+      "source": "The Fregatidae",
+      "selected": "The Fregatidae"
+    },
+    "ftl-179": {
+      "source": "The Adjudicator",
+      "selected": "The Adjudicator"
+    },
+    "ftl-182": {
+      "source": "The Gila Monster",
+      "selected": "The Gila Monster"
+    },
+    "ftl-183": {
+      "source": "The Basilisk",
+      "selected": "The Basilisk"
+    },
+    "ftl-184": {
+      "source": "The Theseus",
+      "selected": "The Theseus"
+    },
+    "ftl-185": {
+      "source": "Man of War",
+      "selected": "Man of War"
+    },
+    "ftl-186": {
+      "source": "The Stormwalker",
+      "selected": "The Stormwalker"
+    },
+    "ftl-188": {
+      "source": "Bulwark",
+      "selected": "Bulwark"
+    },
+    "ftl-190": {
+      "source": "Tektite",
+      "selected": "Tektite"
+    },
+    "ftl-195": {
+      "source": "Carnelian",
+      "selected": "Carnelian"
+    },
+    "ftl-197": {
+      "source": "The Shrike",
+      "selected": "The Shrike"
+    },
+    "ftl-209": {
+      "source": "The Last Stand",
+      "selected": "Pertahanan Terakhir"
+    },
+    "ftl-236": {
+      "source": "Captain Nights",
+      "selected": "Kapten Nights"
+    },
+    "ftl-237": {
+      "source": "The Black Raven",
+      "selected": "The Black Raven"
+    },
+    "ftl-238": {
+      "source": "Slug Empire",
+      "selected": "Kekaisaran Slug"
+    },
+    "ftl-239": {
+      "source": "Slug Empire Overseer",
+      "selected": "Pengawas Kekaisaran Slug"
+    },
+    "ftl-240": {
+      "source": "Great Eye",
+      "selected": "Mata Agung"
+    },
+    "ftl-241": {
+      "source": "Zoltan elder",
+      "selected": "Tetua Zoltan"
+    },
+    "ftl-245": {
+      "source": "Federation Terraforming Team C12",
+      "selected": "Tim Terraformasi Federasi C12"
+    },
+    "ftl-246": {
+      "source": "Natural Mineral Protection Act",
+      "selected": "Undang-Undang Perlindungan Mineral Alami"
+    },
+    "ftl-247": {
+      "source": "FHA Act 22",
+      "selected": "Undang-Undang FHA 22"
+    },
+    "ftl-248": {
+      "source": "Quarantine Level 5",
+      "selected": "Karantina Tingkat 5"
+    },
+    "ftl-249": {
+      "source": "Uncle Joe's Fix-it Shop",
+      "selected": "Bengkel Paman Joe"
+    },
+    "ftl-250": {
+      "source": "Casvagarian Sea Slug",
+      "selected": "Siput Laut Casvagarian"
+    },
+    "ftl-251": {
+      "source": "Plutonian Shrimp Stew",
+      "selected": "Rebusan Udang Plutonian"
+    },
+    "ftl-274": {
+      "source": "Anonymous event speakers",
+      "selected": "Pembicara Peristiwa Anonim"
+    },
+    "ftl-276": {
+      "source": "Zoltan peace envoy",
+      "selected": "Utusan Perdamaian Zoltan"
+    },
+    "ftl-277": {
+      "source": "Crystalline scientist",
+      "selected": "Ilmuwan Kristalin"
+    },
+    "ftl-278": {
+      "source": "Stranded survivor",
+      "selected": "Penyintas Terdampar"
+    },
+    "ftl-279": {
+      "source": "Automated warning",
+      "selected": "Peringatan Otomatis"
+    }
+  },
+  "editorialEvidence": "Two actual author self-review layers recorded by the locale task; no independent review is claimed.",
+  "wordingChangedByCoordinator": false,
+  "publication": "authorized by the owner after completion; not yet applied"
+}

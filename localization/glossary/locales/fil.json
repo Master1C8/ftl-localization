@@ -1,0 +1,1118 @@
+{
+  "ftl-001": {
+    "term": "Kapitan",
+    "meaning": "Papel ng manlalaro na kinakausap bilang ikaw; walang tiyak na pinangalanang pagkakakilanlan sa salaysay."
+  },
+  "ftl-002": {
+    "term": "KazaaakplethKilik",
+    "meaning": "Lalaki; he/him ang mga panghalip sa orihinal. Magnanakaw at kapitan na Mantis; Kazaaak ang pangalan niya kapag naging tripulante."
+  },
+  "ftl-003": {
+    "term": "Ruwen",
+    "meaning": "Crystal na muling binuhay mula sa Sirang Kapsula ng Stasis. Hindi naitatag ang kasarian o mga panghalip; gumamit ng neutral na pananalita."
+  },
+  "ftl-004": {
+    "term": "Ariadne",
+    "meaning": "Babae; she/her ang mga panghalip sa orihinal. Pasaherong Rock na tumututol sa pagpapakasal kay Dakilang Basilisk."
+  },
+  "ftl-005": {
+    "term": "Slocknog",
+    "meaning": "Lalaki; he/him ang mga panghalip sa orihinal. Slug na maaaring maging tripulante; pinahahaba ang tunog na s sa diyalogo."
+  },
+  "ftl-006": {
+    "term": "Robert Smith",
+    "meaning": "Lalaki; he/him ang mga panghalip sa orihinal. Isang Mantis na naniniwalang tao siya; panatilihin ang maling pagkilala niya sa sarili."
+  },
+  "ftl-007": {
+    "term": "Virus",
+    "meaning": "Virus sa kompyuter na kayang buuing muli ang isang tripulanteng Engi; pangalan din ng tripulanteng iyon. Hindi naitatag ang kasarian o mga panghalip; gumamit ng neutral na pananalita."
+  },
+  "ftl-008": {
+    "term": "Sugo",
+    "meaning": "Kinatawan ng kapayapaan na Zoltan na maaaring maging tripulante. Hindi naitatag ang kasarian o mga panghalip; gumamit ng neutral na pananalita."
+  },
+  "ftl-009": {
+    "term": "Tagasalin",
+    "meaning": "Lanius na napagkamalang kasangkapang pansalin at maaaring maging tripulante. Hindi naitatag ang kasarian o mga panghalip; gumamit ng neutral na pananalita."
+  },
+  "ftl-010": {
+    "term": "Admiral Tully",
+    "meaning": "Admiral ng Pederasyon sa huling pagpupulong para sa mga tagubilin. Hindi naitatag ang kasarian o mga panghalip; gumamit ng neutral na pananalita."
+  },
+  "ftl-011": {
+    "term": "Heneral Turzil",
+    "meaning": "Heneral ng Brigadang Engi sa huling pagpupulong para sa mga tagubilin. Hindi naitatag ang kasarian o mga panghalip; gumamit ng neutral na pananalita."
+  },
+  "ftl-012": {
+    "term": "Dakilang Basilisk",
+    "meaning": "Lalaki; his ang panghalip sa orihinal. Pinuno ng mga Rock at nakatakdang mapangasawa ni Ariadne; iba sa barkong The Basilisk."
+  },
+  "ftl-013": {
+    "term": "Punong Katuwang",
+    "meaning": "Tagapagsalita ni Dakilang Basilisk. Aid ang baybay sa orihinal; hindi naitatag ang kasarian o mga panghalip; gumamit ng neutral na pananalita."
+  },
+  "ftl-014": {
+    "term": "Charlie",
+    "meaning": "Lalaki; he/him sa mga sangay ng kuwentong may na-stranded na nakaligtas. Pangalan kapag naging tripulante sa magkakaibang posibleng kinalabasan para sa nakaligtas."
+  },
+  "ftl-015": {
+    "term": "Dr. Jones",
+    "meaning": "Nakaligtas sa istasyon na nailigtas; hindi naitatag ang kasarian o mga panghalip; gumamit ng neutral na pananalita."
+  },
+  "ftl-016": {
+    "term": "Tao",
+    "meaning": "Espesye ng tripulante; bahagyang mas mabilis matuto ng mga kasanayan."
+  },
+  "ftl-017": {
+    "term": "Engi",
+    "meaning": "Mahuhusay magkumpuni; hindi nililinaw ng orihinal kung organiko o mekanikal ang kanilang kalikasan."
+  },
+  "ftl-018": {
+    "term": "Mantis",
+    "meaning": "Espesyeng mandirigma na malakas sa malapitang labanan, mabilis kumilos at mabagal magkumpuni."
+  },
+  "ftl-019": {
+    "term": "Rockman",
+    "meaning": "Isahan ng Rockmen; tinatawag ding Rock. Espesye ng tripulante na hindi tinatablan ng apoy at mabagal kumilos."
+  },
+  "ftl-020": {
+    "term": "Slug",
+    "meaning": "Espesye ng tripulante na may telepatiya, nakadarama ng mga nilalang na may buhay at hindi tinatablan ng Pagkontrol sa Isip."
+  },
+  "ftl-021": {
+    "term": "Zoltan",
+    "meaning": "Espesye ng tripulante na binubuo ng enerhiya at nagbibigay ng kuryente sa sistemang kinaroroonan nito."
+  },
+  "ftl-022": {
+    "term": "Crystal",
+    "meaning": "Sinaunang mga kamag-anak ng Rockmen, na tinatawag ding mga Nilalang na Kristal; may kakayahang Pagsasara."
+  },
+  "ftl-023": {
+    "term": "Lanius",
+    "meaning": "Espesyeng nangunguha ng mga tira-tirang metal at hindi nangangailangan ng oksiheno; inuubos ang oksiheno sa silid at nabubuhay kahit wala nito."
+  },
+  "ftl-024": {
+    "term": "Pederasyon",
+    "meaning": "Organisasyong pampolitika at militar na kakampi ng manlalaro; tinatawag ding Galaktikong Pederasyon."
+  },
+  "ftl-025": {
+    "term": "Mga Rebelde",
+    "meaning": "Pangkat ng mga naghihimagsik na humahabol sa manlalaro at lumalaban sa Pederasyon."
+  },
+  "ftl-026": {
+    "term": "Armada ng mga Rebelde",
+    "meaning": "Puwersang humahabol at umuusad sa mapa ng mga beacon."
+  },
+  "ftl-027": {
+    "term": "Brigadang Engi",
+    "meaning": "Puwersang kinakatawan ni Heneral Turzil sa huling pagpupulong para sa mga tagubilin."
+  },
+  "ftl-028": {
+    "term": "Punong Barko ng mga Rebelde",
+    "meaning": "Huling barkong pandigma ng kalaban; ang pagwasak dito ang layunin ng misyon."
+  },
+  "ftl-029": {
+    "term": "Makina ng FTL",
+    "meaning": "Sistemang nagtutulak nang mas mabilis sa liwanag para sa pagtalon sa pagitan ng mga beacon."
+  },
+  "ftl-030": {
+    "term": "Gatong ng FTL",
+    "meaning": "Nauubos na gatong para sa Makina ng FTL; isang yunit bawat pagtalon."
+  },
+  "ftl-031": {
+    "term": "Iskrap",
+    "meaning": "Mga nakuhang materyales na nagsisilbing pangunahing salapi para sa pagbili at pagpapahusay."
+  },
+  "ftl-032": {
+    "term": "Misil",
+    "meaning": "Pinagsasaluhang bala na nauubos kapag ginamit ng mga sandatang misil at karamihan ng bomba."
+  },
+  "ftl-033": {
+    "term": "Piyesa ng Drone",
+    "meaning": "Yamang ginagastos para magpakilos ng drone mula sa plano nito o maglunsad ng Pag-hack."
+  },
+  "ftl-034": {
+    "term": "Reactor",
+    "meaning": "Pinagmumulan ng kuryenteng naipapamahagi sa mga sistema; hindi kailangan ng mga subsistema ng laang kuryente mula rito."
+  },
+  "ftl-035": {
+    "term": "Reserbang Baterya",
+    "meaning": "Subsistemang pansamantalang nagbibigay ng dagdag na kuryente sa loob ng 30 segundo."
+  },
+  "ftl-036": {
+    "term": "Pagkukubli",
+    "meaning": "Sistemang nagpapataas ng Pag-iwas at pumipigil sa pag-lock sa puntirya ng mga sandata ng kalaban habang aktibo."
+  },
+  "ftl-037": {
+    "term": "Silid ng Pag-clone",
+    "meaning": "Gumagawa ng clone ng namatay na tripulante na may bawas sa kasanayan; kusang nagpapagaling tuwing pagtalon. Pumapalit sa Pagamutan."
+  },
+  "ftl-038": {
+    "term": "Sistema ng mga Pinto",
+    "meaning": "Kumokontrol sa mga pinto; lumilikha ang mga pagpapahusay ng mga Pintong Panangga na nagpapabagal sa mga nanghihimasok at pagkalat ng apoy."
+  },
+  "ftl-039": {
+    "term": "Kontrol ng mga Drone",
+    "meaning": "Sistemang nagbibigay ng kuryente sa mga drone na pinakilos."
+  },
+  "ftl-040": {
+    "term": "Mga Makina",
+    "meaning": "Sistemang nagbibigay-daan sa pagkarga ng Makina ng FTL at nagdaragdag sa Pag-iwas."
+  },
+  "ftl-041": {
+    "term": "Pag-hack",
+    "meaning": "Panggugulo sa isang puntiryang sistema gamit ang drone; ikinakandado rin ang mga pinto ng silid na iyon."
+  },
+  "ftl-042": {
+    "term": "Pagamutan",
+    "meaning": "Sistema sa isang silid na nagpapagaling sa mga kakamping tripulante sa loob; hindi maaaring isabay sa Silid ng Pag-clone."
+  },
+  "ftl-043": {
+    "term": "Pagkontrol sa Isip",
+    "meaning": "Sistemang pansamantalang ginagawang kakampi ang isang tripulante ng kalaban na maaari nitong tablan; hindi nito tinatablan ang mga Slug."
+  },
+  "ftl-044": {
+    "term": "Oksiheno",
+    "meaning": "Sistemang pansuporta sa buhay na muling nagpupuno ng hanging mahihinga sa barko."
+  },
+  "ftl-045": {
+    "term": "Pagpipiloto",
+    "meaning": "Subsistemang nagbibigay-daan sa pagtalon at Pag-iwas; nagbibigay ng bahagyang Pag-iwas kahit walang tagapagpatakbo ang pinahusay na awtomatikong piloto."
+  },
+  "ftl-046": {
+    "term": "Mga Sensor",
+    "meaning": "Subsistemang nagpapakita ng loob ng mga barko at impormasyon tungkol sa kalaban."
+  },
+  "ftl-047": {
+    "term": "Mga Kalasag",
+    "meaning": "Sistemang nagbibigay ng mga karaniwang harang na kalasag, na bawat isa ay kayang sumangga ng isang putok."
+  },
+  "ftl-048": {
+    "term": "Teleporter ng mga Tripulante",
+    "meaning": "Sistemang naglilipat ng mga tripulante para makasakay sa ibang barko."
+  },
+  "ftl-049": {
+    "term": "Kontrol ng mga Sandata",
+    "meaning": "Sistemang nagbibigay ng kuryente sa mga nakakabit na sandata."
+  },
+  "ftl-050": {
+    "term": "Sinag ng Artilyeriya",
+    "meaning": "Sinag na awtomatikong pinapaputok at tumatagos sa mga kalasag; iba sa mga sandatang sinag na mano-manong itinututok."
+  },
+  "ftl-051": {
+    "term": "Artilyeriya ng Flak",
+    "meaning": "Artilyeriyang awtomatikong nagpapakawala ng pitong proyektil ng flak."
+  },
+  "ftl-052": {
+    "term": "Pagsasara",
+    "meaning": "Kakayahan ng tripulanteng Crystal na nagsasara ng isang silid upang walang makapasok o makalabas."
+  },
+  "ftl-053": {
+    "term": "Pinsalang Ion",
+    "meaning": "Pinsalang pansamantalang pumipigil sa paggamit ng kuryente ng sistema; iba sa pagwasak sa kaha o sistema."
+  },
+  "ftl-054": {
+    "term": "Pag-iwas",
+    "meaning": "Tsansang makaiwas sa mga papalapit na atakeng maaaring iwasan; naaapektuhan ng Pagpipiloto, Mga Makina at Pagkukubli."
+  },
+  "ftl-055": {
+    "term": "Pagtagos sa Kalasag",
+    "meaning": "Kakayahan ng isang atake na tumagos sa mga harang na kalasag."
+  },
+  "ftl-056": {
+    "term": "Butas sa Kaha",
+    "meaning": "Butas sa kaha na tinatagasan ng hangin; iba sa pinsala sa kaha na dulot ng sandata."
+  },
+  "ftl-057": {
+    "term": "Pagpaparalisa",
+    "meaning": "Pansamantalang pagpigil sa pagkilos ng tripulante; iba sa Pagkontrol sa Isip."
+  },
+  "ftl-058": {
+    "term": "Pulso ng Pag-hack",
+    "meaning": "Panahong aktibong nanggugulo ang isang drone ng Pag-hack."
+  },
+  "ftl-059": {
+    "term": "Mga Super Kalasag",
+    "meaning": "Espesyal na panlabas na sapin ng kalasag na humaharang sa mga epektong gaya ng teleportasyon, Pag-hack at Pagkontrol sa Isip."
+  },
+  "ftl-060": {
+    "term": "Beacon",
+    "meaning": "Destinasyon ng pagtalon sa lokal na mapa ng mga bituin."
+  },
+  "ftl-061": {
+    "term": "Beacon ng Saklolo",
+    "meaning": "Senyas na tumutukoy sa lugar kung saan may posibleng nangangailangan ng tulong; senyas din na maaaring paganahin ng manlalaro."
+  },
+  "ftl-062": {
+    "term": "Sektor",
+    "meaning": "Rehiyong naglalaman ng mga magkakaugnay na lokal na beacon."
+  },
+  "ftl-063": {
+    "term": "Nebula",
+    "meaning": "Maulap na rehiyon na gumagambala sa mga sensor at maaaring magpabagal sa paghabol ng armada; binabawasan ng ilang sektor ang bentaheng ito ng pagtatago."
+  },
+  "ftl-064": {
+    "term": "Bagyong Ion",
+    "meaning": "Bagyo sa nebula, na tinatawag ding bagyong plasma; binabawasan nang kalahati ang kapasidad ng pangunahing reactor."
+  },
+  "ftl-065": {
+    "term": "Pulsar",
+    "meaning": "Bituing lumilikha ng mapanganib na mga pulsong elektromagnetiko."
+  },
+  "ftl-066": {
+    "term": "Kumpol ng mga Asteroid",
+    "meaning": "Bahagi ng kalawakan na may mapanganib na mga papalapit na asteroid."
+  },
+  "ftl-067": {
+    "term": "Advanced Edition",
+    "meaning": "Pinalawak na nilalaman ng laro; iba sa mga karaniwang antas ng pagpapahusay ng kagamitan."
+  },
+  "ftl-068": {
+    "term": "Mga Pandagdag",
+    "meaning": "Mga nakakabit na pasibong pagpapahusay sa barko; iba sa mga sistema ng silid at mga dalang sandata."
+  },
+  "ftl-069": {
+    "term": "Mga Kasanayan ng Tripulante",
+    "meaning": "Kahusayan sa mga gawain ng tripulante na natututuhan sa karanasan."
+  },
+  "ftl-070": {
+    "term": "Bumalik sa mga Puwesto",
+    "meaning": "Utos na nagpapabalik sa mga tripulante sa mga puwestong naunang naitala."
+  },
+  "ftl-071": {
+    "term": "Biglang Bugso ng Enerhiya",
+    "meaning": "Babala ng paparating na malakas na bugso, kabilang ang mga espesyal na atake ng Punong Barko."
+  },
+  "ftl-072": {
+    "term": "Numa V",
+    "meaning": "Daigdig ng mga Rock na kaugnay ni Dakilang Basilisk at ng pangyayari tungkol sa kasal ni Ariadne."
+  },
+  "ftl-073": {
+    "term": "Vrachos IV",
+    "meaning": "Daigdig na binabanggit sa paglalarawan ng espesyeng Rockmen."
+  },
+  "ftl-074": {
+    "term": "Mga Scanner na Malayo ang Abot",
+    "meaning": "Pandagdag na nagpapakita ng dagdag na impormasyon tungkol sa mga kalapit na beacon."
+  },
+  "ftl-075": {
+    "term": "Awtomatikong Tagakarga",
+    "meaning": "Pandagdag na nagpapaikli sa paghihintay bago muling makaputok ang sandata."
+  },
+  "ftl-076": {
+    "term": "Reserbang Bangko ng DNA",
+    "meaning": "Pandagdag na nag-iingat sa nakaimbak na mga tripulante kapag walang kuryente o sira ang Silid ng Pag-clone."
+  },
+  "ftl-077": {
+    "term": "Pang-charge ng Baterya",
+    "meaning": "Pandagdag na nagpapabawas nang kalahati sa panahong hindi magamit muli ang Reserbang Baterya."
+  },
+  "ftl-078": {
+    "term": "Mga Sandatang Palihim",
+    "meaning": "Pandagdag na nagpapanatili sa Pagkukubli kahit nagpapaputok ng sandata."
+  },
+  "ftl-079": {
+    "term": "Mga Pheromone ng Mantis",
+    "meaning": "Pandagdag na nagpapabilis sa paggalaw ng mga tripulante."
+  },
+  "ftl-080": {
+    "term": "Ganti ng Crystal",
+    "meaning": "Pandagdag na maaaring magpakawala ng piraso ng kristal kapag napinsala ang barko."
+  },
+  "ftl-081": {
+    "term": "Panggulo sa Depensa",
+    "meaning": "Pandagdag na pumipigil sa mga drone ng depensa ng kalaban na makapuntirya."
+  },
+  "ftl-082": {
+    "term": "Brasong Pambawi ng Drone",
+    "meaning": "Pandagdag na bumabawi ng mga nagagamit pang piyesa ng drone pagkatapos ng pagtalon gamit ang FTL."
+  },
+  "ftl-083": {
+    "term": "Pampalakas ng Reactor ng Drone",
+    "meaning": "Pandagdag na nagpapabilis sa paggalaw ng mga drone sa loob ng barko."
+  },
+  "ftl-084": {
+    "term": "Kalasag ng Zoltan",
+    "meaning": "Pandagdag na nagbibigay ng panlabas na kalasag na muling napupuno sa mga pagtalon gamit ang FTL."
+  },
+  "ftl-085": {
+    "term": "Tagakopya ng Pampasabog",
+    "meaning": "Pandagdag na nagbibigay sa mga sandatang gumagamit ng misil ng tsansang hindi mabawasan ang bala."
+  },
+  "ftl-086": {
+    "term": "Pagsugpo sa Apoy",
+    "meaning": "Pandagdag na awtomatikong pumapatay ng mga sunog sa loob ng barko."
+  },
+  "ftl-087": {
+    "term": "Mga Boyang Panligaw",
+    "meaning": "Pandagdag na nagpapabagal sa paghabol ng mga Rebelde sa simula ng isang sektor."
+  },
+  "ftl-088": {
+    "term": "Pampabilis ng Pagkarga ng FTL",
+    "meaning": "Pandagdag na nagpapabilis sa pagkarga ng Makina ng FTL."
+  },
+  "ftl-089": {
+    "term": "Panggulo sa FTL",
+    "meaning": "Pandagdag na nagpapabagal sa pagkarga ng FTL ng kalaban."
+  },
+  "ftl-090": {
+    "term": "Mas Mahusay na Nabigasyon ng FTL",
+    "meaning": "Pandagdag na nagpapahintulot ng direktang pagtalon sa mga beacon na napuntahan na."
+  },
+  "ftl-091": {
+    "term": "Pagpaparalisa sa Pag-hack",
+    "meaning": "Pandagdag na nagpaparalisa sa mga tripulante sa loob ng isang silid habang may Pulso ng Pag-hack."
+  },
+  "ftl-092": {
+    "term": "Baligtad na Field ng Ion",
+    "meaning": "Pandagdag na nagbibigay ng tsansang mapawalang-bisa ang papalapit na pinsalang ion."
+  },
+  "ftl-093": {
+    "term": "Scanner ng mga Nilalang na May Buhay",
+    "meaning": "Pandagdag na nagpapakita ng mga nilalang na may buhay kahit walang gumaganang mga sensor."
+  },
+  "ftl-094": {
+    "term": "Pagpapakalat ng mga Med-bot ng Engi",
+    "meaning": "Pandagdag na nagpapalawak sa pagpapagaling ng Pagamutan hanggang sa labas ng silid nito, sa mas mabagal na bilis."
+  },
+  "ftl-095": {
+    "term": "Mga Respirator na Pang-emergency",
+    "meaning": "Pandagdag na nagpapabawas nang kalahati sa pinsala sa tripulante dulot ng kakulangan ng oksiheno."
+  },
+  "ftl-096": {
+    "term": "Brasong Pangkumpuni",
+    "meaning": "Pandagdag na nagpapalit ng ilan sa nakukuhang iskrap para sa pagkumpuni ng kaha."
+  },
+  "ftl-097": {
+    "term": "Baluti ng Rock",
+    "meaning": "Pandagdag na kung minsan ay nagpapawalang-bisa sa pinsala sa kaha; maaari pa ring mapinsala ang mga sistemang tinamaan."
+  },
+  "ftl-098": {
+    "term": "Brasong Pambawi ng Iskrap",
+    "meaning": "Pandagdag na nagpaparami sa nakukuhang iskrap."
+  },
+  "ftl-099": {
+    "term": "Pampabilis ng Pagkarga ng Kalasag",
+    "meaning": "Pandagdag na nagpapabilis sa muling pagkarga ng mga karaniwang kalasag."
+  },
+  "ftl-100": {
+    "term": "Gel na Pangkumpuni ng Slug",
+    "meaning": "Pandagdag na awtomatikong nagkukumpuni ng mga butas sa kaha."
+  },
+  "ftl-101": {
+    "term": "Sirang Kapsula ng Stasis",
+    "meaning": "Artipaktong alien ng stasis na may lamang Crystal; bagay para sa isang misyon, hindi gumaganang pasibong pagpapahusay."
+  },
+  "ftl-102": {
+    "term": "Balot na Titanium ng Sistema",
+    "meaning": "Pandagdag na kung minsan ay nagpapawalang-bisa sa pinsala sa sistema; maaari pa ring mapinsala ang kaha ng barko."
+  },
+  "ftl-103": {
+    "term": "Teleportasyong Nagpapanumbalik",
+    "meaning": "Pandagdag na lubos na nagpapagaling sa mga tripulante habang nagte-teleport."
+  },
+  "ftl-104": {
+    "term": "Paunang Pampagana ng Sandata",
+    "meaning": "Pandagdag na naghahanda agad sa mga sandata pagkatapos ng pagtalon gamit ang FTL."
+  },
+  "ftl-105": {
+    "term": "Paglampas sa Kalasag ng Zoltan",
+    "meaning": "Pandagdag na nagpapahintulot sa teleportasyon ng tripulante o bomba at sa Pagkontrol sa Isip na makalusot sa mga Super Kalasag."
+  },
+  "ftl-106": {
+    "term": "Drone Panlaban sa Drone ng Labanan",
+    "meaning": "Drone na nagpaparalisa sa umaatakeng mga drone ng labanan."
+  },
+  "ftl-107": {
+    "term": "Drone Panlaban sa Tauhan",
+    "meaning": "Drone sa loob ng barko na lumalaban sa mga nanghihimasok."
+  },
+  "ftl-108": {
+    "term": "Drone na Panlusob",
+    "meaning": "Drone na bumubutas at sumasakay sa barko ng kalaban."
+  },
+  "ftl-109": {
+    "term": "Drone na Manlulusob na Ion",
+    "meaning": "Drone na panlusob na nagdudulot ng pinsalang ion sa mga sistema ng kalaban."
+  },
+  "ftl-110": {
+    "term": "Drone ng Labanan Modelo I",
+    "meaning": "Drone sa labas ng barko na paulit-ulit na nagpapaputok sa barko ng kalaban."
+  },
+  "ftl-111": {
+    "term": "Drone ng Labanan Modelo II",
+    "meaning": "Katumbas ng Drone ng Labanan Modelo I na mas mabilis gumalaw at magpaputok."
+  },
+  "ftl-112": {
+    "term": "Drone na may Sinag Panlaban sa Barko I",
+    "meaning": "Drone sa labas ng barko na paulit-ulit na umaatake gamit ang maliit na sinag."
+  },
+  "ftl-113": {
+    "term": "Drone na may Sinag Panlaban sa Barko II",
+    "meaning": "Drone sa labas ng barko na umaatake gamit ang mas malaking sinag kaysa sa Drone na may Sinag Panlaban sa Barko I."
+  },
+  "ftl-114": {
+    "term": "Drone na Pansunog Panlaban sa Barko",
+    "meaning": "Drone sa labas ng barko na nagdudulot ng sunog gamit ang sinag."
+  },
+  "ftl-115": {
+    "term": "Drone ng Depensa Modelo I",
+    "meaning": "Drone na pandepensa na humaharang sa mga misil, asteroid at mga piraso ng flak."
+  },
+  "ftl-116": {
+    "term": "Drone ng Depensa Modelo II",
+    "meaning": "Mas mabilis na drone na pandepensa na humaharang din sa mga laser."
+  },
+  "ftl-117": {
+    "term": "Pampalakas ng Kalasag",
+    "meaning": "Drone na pana-panahong bumubuo ng panlabas na harang na kalasag; mas kaunting kuryente ang kailangan ng binagong bersiyon."
+  },
+  "ftl-118": {
+    "term": "Drone na Pangkumpuni ng Sistema",
+    "meaning": "Drone sa loob ng barko na nagkukumpuni ng mga nasirang sistema."
+  },
+  "ftl-119": {
+    "term": "Pagkumpuni ng Kaha",
+    "meaning": "Drone na nagkukumpuni ng pinsala sa kaha kapalit ng isang piyesa ng drone."
+  },
+  "ftl-120": {
+    "term": "Munting Sinag",
+    "meaning": "Maliit na sinag na nagdudulot ng isang puntos ng pinsala sa bawat silid na tinamaan."
+  },
+  "ftl-121": {
+    "term": "Sinag na Halberd",
+    "meaning": "Sinag na nagdudulot ng dalawang puntos ng pinsala sa bawat silid na tinamaan."
+  },
+  "ftl-122": {
+    "term": "Sinag na Glaive",
+    "meaning": "Malakas na sinag na nagdudulot ng tatlong puntos ng pinsala sa bawat silid na tinamaan."
+  },
+  "ftl-123": {
+    "term": "Sinag Panlaban sa Buhay",
+    "meaning": "Sinag na pumipinsala sa mga tripulante nang walang pisikal na pinsala sa barko."
+  },
+  "ftl-124": {
+    "term": "Sinag na Pansunog",
+    "meaning": "Sinag na nagdudulot ng sunog nang walang direktang pisikal na pinsala."
+  },
+  "ftl-125": {
+    "term": "Sinag sa Kaha",
+    "meaning": "Sinag na nagdudulot ng dagdag na pinsala sa kaha sa mga silid na walang sistema."
+  },
+  "ftl-126": {
+    "term": "Sinag na Sibat",
+    "meaning": "Sinag na mahaba ang landas at nagdudulot ng isang puntos ng pinsala sa bawat silid na tinamaan."
+  },
+  "ftl-127": {
+    "term": "Maliit na Bomba",
+    "meaning": "Bombang nagte-teleport na pumipinsala sa mga sistema at tripulante ngunit hindi sa kaha; maaaring ipuntirya sa barko ng manlalaro."
+  },
+  "ftl-128": {
+    "term": "Bombang Pambutas Modelo I",
+    "meaning": "Bombang nagte-teleport na nagdudulot ng pinsala sa sistema at butas sa kaha."
+  },
+  "ftl-129": {
+    "term": "Bombang Pambutas Modelo II",
+    "meaning": "Bombang pambutas na mas mabagal ngunit mas malaki ang pinsala sa sistema at tripulante kaysa sa Modelo I."
+  },
+  "ftl-130": {
+    "term": "Bombang Pansunog",
+    "meaning": "Bombang nagte-teleport na nagdudulot ng sunog."
+  },
+  "ftl-131": {
+    "term": "Bugsong Pampagaling",
+    "meaning": "Yunit na nagte-teleport at nagpapagaling sa mga kakamping tripulante sa puntiryang silid."
+  },
+  "ftl-132": {
+    "term": "Bugsong Pangkumpuni",
+    "meaning": "Yunit ng mga nanobot na nagte-teleport at nagkukumpuni ng pinsala sa sistema ng isang silid."
+  },
+  "ftl-133": {
+    "term": "Bombang Ion",
+    "meaning": "Bombang nagte-teleport at nagdudulot ng pinsalang ion sa mga sistema."
+  },
+  "ftl-134": {
+    "term": "Bombang Pagsasara ng Crystal",
+    "meaning": "Bombang nagte-teleport na nagsasara ng isang silid nang hindi nagdudulot ng pinsala."
+  },
+  "ftl-135": {
+    "term": "Bombang Pampaparalisa",
+    "meaning": "Bombang nagte-teleport na nagdudulot ng pinsalang ion sa isang sistema at nagpaparalisa sa lahat ng tripulante sa silid nito."
+  },
+  "ftl-136": {
+    "term": "Bugsong Kristal Modelo I",
+    "meaning": "Sandatang nagpapaputok ng dalawang kristal na tumatagos sa isang sapin ng kalasag."
+  },
+  "ftl-137": {
+    "term": "Bugsong Kristal Modelo II",
+    "meaning": "Sandatang nagpapaputok ng tatlong kristal na tumatagos sa isang sapin ng kalasag."
+  },
+  "ftl-138": {
+    "term": "Mabigat na Kristal Modelo I",
+    "meaning": "Iisang mabigat na proyektil na kristal na tumatagos sa isang sapin ng kalasag."
+  },
+  "ftl-139": {
+    "term": "Mabigat na Kristal Modelo II",
+    "meaning": "Mas malakas na sandatang iisang kristal ang pinapaputok, na tumatagos sa isang sapin ng kalasag at nagdudulot ng mga butas sa kaha."
+  },
+  "ftl-140": {
+    "term": "Putok na Ion",
+    "meaning": "Sandatang ion na nagpapaputok nang paisa-isa at pumipigil sa paggamit ng kuryente ng sistema."
+  },
+  "ftl-141": {
+    "term": "Mabigat na Ion",
+    "meaning": "Sandatang ion na nagdudulot ng dalawang puntos ng pinsalang ion bawat putok."
+  },
+  "ftl-142": {
+    "term": "Putok na Ion Modelo II",
+    "meaning": "Sandatang ion na nagpapaputok nang paisa-isa at mabilis muling magkarga."
+  },
+  "ftl-143": {
+    "term": "Sunod-sunod na Ion",
+    "meaning": "Sandatang ion na lumalaki ang pinsala sa paulit-ulit na pagpapaputok."
+  },
+  "ftl-144": {
+    "term": "Tagapag-ipon ng Putok na Ion",
+    "meaning": "Sandatang ion na nag-iipon ng maraming putok bago pakawalan."
+  },
+  "ftl-145": {
+    "term": "Ion na Pampaparalisa",
+    "meaning": "Sandatang ion na nagpaparalisa rin sa mga tripulante sa tinamaang silid."
+  },
+  "ftl-146": {
+    "term": "Laser ng Depensa Modelo I",
+    "meaning": "Sandatang nagpapaputok nang paisa-isa; Payak na Laser ang ipinapakitang maikling pangalan."
+  },
+  "ftl-147": {
+    "term": "Laser na Dobleng Putok",
+    "meaning": "Sandatang dalawang putok ang pinapaputok; Dobleng Laser ang ipinapakitang maikling pangalan."
+  },
+  "ftl-148": {
+    "term": "Laser na Bugso Modelo I",
+    "meaning": "Bersiyon ng Laser na Bugso na dalawang putok ang pinapaputok."
+  },
+  "ftl-149": {
+    "term": "Laser na Bugso Modelo II",
+    "meaning": "Bersiyon ng Laser na Bugso na tatlong putok ang pinapaputok."
+  },
+  "ftl-150": {
+    "term": "Laser na Bugso Modelo III",
+    "meaning": "Bersiyon ng Laser na Bugso na limang putok ang pinapaputok."
+  },
+  "ftl-151": {
+    "term": "Sunod-sunod na Laser na Bugso",
+    "meaning": "Laser na dalawang putok ang pinapaputok at umiikli ang paghihintay bago muling makaputok sa paulit-ulit na pagpapaputok."
+  },
+  "ftl-152": {
+    "term": "Sunod-sunod na Vulcan",
+    "meaning": "Laser na nagpapaputok nang paisa-isa at bumibilis sa paulit-ulit na pagpapaputok."
+  },
+  "ftl-153": {
+    "term": "Tagapag-ipon ng Putok na Laser",
+    "meaning": "Laser na nakapag-iipon ng hanggang dalawang putok; mas kaunting kuryente ang kailangan ng binagong bersiyon para sa manlalaro."
+  },
+  "ftl-154": {
+    "term": "Tagapag-ipon ng Putok na Laser Modelo II",
+    "meaning": "Laser na nakapag-iipon ng hanggang apat na putok."
+  },
+  "ftl-155": {
+    "term": "Mabigat na Laser Modelo I",
+    "meaning": "Mabigat na laser na nagpapaputok nang paisa-isa at nagdudulot ng dalawang puntos ng pinsala."
+  },
+  "ftl-156": {
+    "term": "Mabigat na Laser na Tumatagos Modelo I",
+    "meaning": "Binagong mabigat na laser na tumatagos sa isang sapin ng kalasag."
+  },
+  "ftl-157": {
+    "term": "Mabigat na Laser Modelo II",
+    "meaning": "Mabigat na laser na nagpapakawala ng dalawang putok bawat bugso."
+  },
+  "ftl-158": {
+    "term": "Laser na Pangwasak ng Kaha",
+    "meaning": "Laser na nagdudulot ng dagdag na pinsala sa kaha sa mga silid na walang sistema."
+  },
+  "ftl-159": {
+    "term": "Laser na Pangwasak ng Kaha Modelo II",
+    "meaning": "Katumbas ng Laser na Pangwasak ng Kaha na tatlong putok ang pinapaputok."
+  },
+  "ftl-160": {
+    "term": "Mga Misil na Leto",
+    "meaning": "Panglunsad ng misil na maliit ang pinsala."
+  },
+  "ftl-161": {
+    "term": "Mga Misil na Artemis",
+    "meaning": "Karaniwang panglunsad ng misil ng Pederasyon; iisa ang pangalan ng mga bersiyon para sa manlalaro at kalaban."
+  },
+  "ftl-162": {
+    "term": "Misil na Hermes",
+    "meaning": "Panglunsad ng misil na nagdudulot ng tatlong puntos ng pinsala bawat misil."
+  },
+  "ftl-163": {
+    "term": "Mga Misil na Pambutas",
+    "meaning": "Panglunsad ng misil na malaki ang pinsala at mataas ang tsansang makabutas sa kaha."
+  },
+  "ftl-164": {
+    "term": "Misil na Pegasus",
+    "meaning": "Panglunsad na nagpapakawala ng dalawang proyektil kapalit ng isang yunit ng misil."
+  },
+  "ftl-165": {
+    "term": "Misil sa Kaha",
+    "meaning": "Panglunsad ng misil na nagdudulot ng dagdag na pinsala sa kaha sa mga silid na walang sistema."
+  },
+  "ftl-166": {
+    "term": "Kuyog ng mga Misil",
+    "meaning": "Panglunsad na nag-iipon ng putok at nagpapakawala ng hanggang tatlong proyektil kapalit ng isang yunit ng misil."
+  },
+  "ftl-167": {
+    "term": "Kanyon ng Flak Modelo I",
+    "meaning": "Sandatang flak na nagsasabog ng tatlong nakapipinsalang proyektil sa isang lugar."
+  },
+  "ftl-168": {
+    "term": "Kanyon ng Flak Modelo II",
+    "meaning": "Sandatang flak na nagsasabog ng pitong nakapipinsalang proyektil sa isang lugar."
+  },
+  "ftl-169": {
+    "term": "Mas Mahusay na Kanyon ng Flak",
+    "meaning": "Binagong sandatang flak na kaunti ang kailangang kuryente at nagsasabog ng tatlong nakapipinsalang proyektil."
+  },
+  "ftl-170": {
+    "term": "The Kestrel",
+    "meaning": "Paunang pangalan ng Kruser na Kestrel, ayos A."
+  },
+  "ftl-171": {
+    "term": "Red-Tail",
+    "meaning": "Paunang pangalan ng Kruser na Kestrel, ayos B."
+  },
+  "ftl-172": {
+    "term": "The Swallow",
+    "meaning": "Paunang pangalan ng Kruser na Kestrel, ayos C."
+  },
+  "ftl-173": {
+    "term": "The Torus",
+    "meaning": "Paunang pangalan ng Kruser ng Engi, ayos A."
+  },
+  "ftl-174": {
+    "term": "The Vortex",
+    "meaning": "Paunang pangalan ng Kruser ng Engi, ayos B."
+  },
+  "ftl-175": {
+    "term": "Tetragon",
+    "meaning": "Paunang pangalan ng Kruser ng Engi, ayos C."
+  },
+  "ftl-176": {
+    "term": "The Osprey",
+    "meaning": "Paunang pangalan ng Kruser ng Pederasyon, ayos A."
+  },
+  "ftl-177": {
+    "term": "Nisos",
+    "meaning": "Paunang pangalan ng Kruser ng Pederasyon, ayos B."
+  },
+  "ftl-178": {
+    "term": "The Fregatidae",
+    "meaning": "Paunang pangalan ng Kruser ng Pederasyon, ayos C."
+  },
+  "ftl-179": {
+    "term": "The Adjudicator",
+    "meaning": "Paunang pangalan ng Kruser ng Zoltan, ayos A."
+  },
+  "ftl-180": {
+    "term": "Noether",
+    "meaning": "Paunang pangalan ng Kruser ng Zoltan, ayos B."
+  },
+  "ftl-181": {
+    "term": "Cerenkov",
+    "meaning": "Paunang pangalan ng Kruser ng Zoltan, ayos C."
+  },
+  "ftl-182": {
+    "term": "The Gila Monster",
+    "meaning": "Paunang pangalan ng Kruser ng Mantis, ayos A."
+  },
+  "ftl-183": {
+    "term": "The Basilisk",
+    "meaning": "Paunang pangalan ng Kruser ng Mantis, ayos B; iba kay Dakilang Basilisk."
+  },
+  "ftl-184": {
+    "term": "The Theseus",
+    "meaning": "Paunang pangalan ng Kruser ng Mantis, ayos C."
+  },
+  "ftl-185": {
+    "term": "Man of War",
+    "meaning": "Paunang pangalan ng Kruser ng Slug, ayos A."
+  },
+  "ftl-186": {
+    "term": "The Stormwalker",
+    "meaning": "Paunang pangalan ng Kruser ng Slug, ayos B."
+  },
+  "ftl-187": {
+    "term": "Ariolimax",
+    "meaning": "Paunang pangalan ng Kruser ng Slug, ayos C."
+  },
+  "ftl-188": {
+    "term": "Bulwark",
+    "meaning": "Paunang pangalan ng Kruser ng Rock, ayos A."
+  },
+  "ftl-189": {
+    "term": "Shivan",
+    "meaning": "Paunang pangalan ng Kruser ng Rock, ayos B."
+  },
+  "ftl-190": {
+    "term": "Tektite",
+    "meaning": "Paunang pangalan ng Kruser ng Rock, ayos C."
+  },
+  "ftl-191": {
+    "term": "The Nesasio",
+    "meaning": "Paunang pangalan ng Kruser na Palihim, ayos A."
+  },
+  "ftl-192": {
+    "term": "DA-SR 12",
+    "meaning": "Paunang pangalan ng Kruser na Palihim, ayos B."
+  },
+  "ftl-193": {
+    "term": "Simo-H",
+    "meaning": "Paunang pangalan ng Kruser na Palihim, ayos C."
+  },
+  "ftl-194": {
+    "term": "Bravais",
+    "meaning": "Paunang pangalan ng Kruser ng Crystal, ayos A."
+  },
+  "ftl-195": {
+    "term": "Carnelian",
+    "meaning": "Paunang pangalan ng Kruser ng Crystal, ayos B."
+  },
+  "ftl-196": {
+    "term": "Kruos",
+    "meaning": "Paunang pangalan ng Kruser ng Lanius, ayos A."
+  },
+  "ftl-197": {
+    "term": "The Shrike",
+    "meaning": "Paunang pangalan ng Kruser ng Lanius, ayos B."
+  },
+  "ftl-198": {
+    "term": "Kruser na Kestrel",
+    "meaning": "Klase ng dating barko ng Pederasyon na inayos muli at maaaring gamitin ng manlalaro; may mga ayos A, B at C."
+  },
+  "ftl-199": {
+    "term": "Kruser ng Engi",
+    "meaning": "Klase ng barko ng Engi na maaaring gamitin ng manlalaro; may mga ayos A, B at C."
+  },
+  "ftl-200": {
+    "term": "Kruser ng Pederasyon",
+    "meaning": "Klase ng barko ng Pederasyon na may artilyeriya at maaaring gamitin ng manlalaro; may mga ayos A, B at C."
+  },
+  "ftl-201": {
+    "term": "Kruser ng Zoltan",
+    "meaning": "Klase ng barko ng Zoltan na maaaring gamitin ng manlalaro; may mga ayos A, B at C."
+  },
+  "ftl-202": {
+    "term": "Kruser ng Mantis",
+    "meaning": "Klase ng barko ng Mantis na maaaring gamitin ng manlalaro; may mga ayos A, B at C."
+  },
+  "ftl-203": {
+    "term": "Kruser ng Slug",
+    "meaning": "Klase ng barko ng Slug na maaaring gamitin ng manlalaro; may mga ayos A, B at C."
+  },
+  "ftl-204": {
+    "term": "Kruser ng Rock",
+    "meaning": "Klase ng barko ng Rock na maaaring gamitin ng manlalaro; may mga ayos A, B at C."
+  },
+  "ftl-205": {
+    "term": "Kruser na Palihim",
+    "meaning": "Klase ng barkong gawa ng Engi na maaaring gamitin ng manlalaro; may mga ayos A, B at C."
+  },
+  "ftl-206": {
+    "term": "Kruser ng Crystal",
+    "meaning": "Klase ng barko ng Crystal na maaaring gamitin ng manlalaro; may mga ayos A at B."
+  },
+  "ftl-207": {
+    "term": "Kruser ng Lanius",
+    "meaning": "Klase ng barko ng Lanius na maaaring gamitin ng manlalaro; may mga ayos A at B."
+  },
+  "ftl-208": {
+    "term": "Kalawakan ng Pederasyon",
+    "meaning": "Tawag sa sektor na kaugnay ng Pederasyon."
+  },
+  "ftl-209": {
+    "term": "Ang Huling Paglaban",
+    "meaning": "Huling sektor na naglalaman ng Base ng Pederasyon at labanan kontra sa Punong Barko."
+  },
+  "ftl-210": {
+    "term": "Sektor ng mga Sibilyan",
+    "meaning": "Sektor na tinitirhan ng mga sibilyan."
+  },
+  "ftl-211": {
+    "term": "Sektor na Kontrolado ng Engi",
+    "meaning": "Sektor na kontrolado ng mga Engi."
+  },
+  "ftl-212": {
+    "term": "Mga Inang Daigdig ng Engi",
+    "meaning": "Pinagmulang rehiyon ng mga Engi."
+  },
+  "ftl-213": {
+    "term": "Sektor na Kontrolado ng mga Pirata",
+    "meaning": "Sektor na pinangingibabawan ng mga pirata."
+  },
+  "ftl-214": {
+    "term": "Sektor na Kontrolado ng mga Rebelde",
+    "meaning": "Sektor na kontrolado ng mga Rebelde."
+  },
+  "ftl-215": {
+    "term": "Kuta ng mga Rebelde",
+    "meaning": "Sektor na kuta ng mga Rebelde na kaugnay ng engkuwentro sa pagtatayo ng Punong Barko."
+  },
+  "ftl-216": {
+    "term": "Sektor na Kontrolado ng Mantis",
+    "meaning": "Sektor na kontrolado ng mga Mantis."
+  },
+  "ftl-217": {
+    "term": "Mga Inang Daigdig ng Mantis",
+    "meaning": "Pinagmulang rehiyon ng mga Mantis."
+  },
+  "ftl-218": {
+    "term": "Di-namapang Nebula",
+    "meaning": "Sektor ng nebula na hindi pa namamapa."
+  },
+  "ftl-219": {
+    "term": "Nebulang Kontrolado ng Slug",
+    "meaning": "Sektor ng nebula na kontrolado ng mga Slug."
+  },
+  "ftl-220": {
+    "term": "Inang Nebula ng Slug",
+    "meaning": "Nebulang pinagmulan ng mga Slug."
+  },
+  "ftl-221": {
+    "term": "Sektor na Kontrolado ng Zoltan",
+    "meaning": "Sektor na kontrolado ng mga Zoltan."
+  },
+  "ftl-222": {
+    "term": "Mga Inang Daigdig ng Zoltan",
+    "meaning": "Pinagmulang rehiyon ng mga Zoltan."
+  },
+  "ftl-223": {
+    "term": "Sektor na Kontrolado ng Rock",
+    "meaning": "Sektor na kontrolado ng mga Rockmen."
+  },
+  "ftl-224": {
+    "term": "Mga Inang Daigdig ng Rock",
+    "meaning": "Pinagmulang rehiyon ng mga Rock."
+  },
+  "ftl-225": {
+    "term": "Mga Nakatagong Daigdig ng Crystal",
+    "meaning": "Nakatagong sektor na pinagmulan ng mga Nilalang na Kristal."
+  },
+  "ftl-226": {
+    "term": "Inabandonang Sektor",
+    "meaning": "Inabandonang rehiyon na kaugnay ng mga Lanius na nangunguha ng mga tira-tirang materyales."
+  },
+  "ftl-227": {
+    "term": "Awtomatikong Panlusob",
+    "meaning": "Awtomatikong barkong panlusob ng mga Rebelde; hindi nagpapahiwatig na may mga buhay na tripulante."
+  },
+  "ftl-228": {
+    "term": "Awtomatikong Tagamanman",
+    "meaning": "Awtomatikong barkong tagamanman ng mga Rebelde; hindi nagpapahiwatig na may mga buhay na tripulante."
+  },
+  "ftl-229": {
+    "term": "Awtomatikong Hacker",
+    "meaning": "Awtomatikong barko ng mga Rebelde na may kagamitang pang-hack."
+  },
+  "ftl-230": {
+    "term": "Awtomatikong Tagasarbey",
+    "meaning": "Awtomatikong barkong pansarbey ng mga Rebelde."
+  },
+  "ftl-231": {
+    "term": "Tagapagdala ng Drone ng mga Rebelde",
+    "meaning": "Klase ng barko ng mga Rebelde na nagdadala ng mga drone."
+  },
+  "ftl-232": {
+    "term": "Mandirigma ng mga Rebelde",
+    "meaning": "Klase ng barkong panlaban ng mga Rebelde."
+  },
+  "ftl-233": {
+    "term": "Eliteng Mandirigma",
+    "meaning": "Klase ng eliteng barkong panlaban ng kalaban."
+  },
+  "ftl-234": {
+    "term": "Pangtransportasyon ng mga Rebelde",
+    "meaning": "Klase ng barkong pangtransportasyon ng mga Rebelde."
+  },
+  "ftl-235": {
+    "term": "Pagtatayo ng Punong Barko",
+    "meaning": "Hindi pa tapos na Punong Barko na nakakaengkuwentro bago ang huling labanan."
+  },
+  "ftl-236": {
+    "term": "Kapitan Nights",
+    "meaning": "Lalaki; he/him ang mga panghalip sa orihinal. Piratang Slug na namumuno sa The Black Raven; pinahahaba ang tunog na s."
+  },
+  "ftl-237": {
+    "term": "The Black Raven",
+    "meaning": "Barkong pirata ng mga Slug na pinamumunuan ni Kapitan Nights."
+  },
+  "ftl-238": {
+    "term": "Imperyo ng Slug",
+    "meaning": "Pamahalaang hinihingi ng isang nangingikil na Slug na pag-ukulan ng katapatan."
+  },
+  "ftl-239": {
+    "term": "Tagapangasiwa ng Imperyo ng Slug",
+    "meaning": "Lalaki; he/him ang mga panghalip sa orihinal. Slug na itinalagang magbantay sa katapatang ipinapahayag ng manlalaro."
+  },
+  "ftl-240": {
+    "term": "Dakilang Mata",
+    "meaning": "Monolito sa isang planetang hindi umiikot sa bituin, na kaugnay ng isang sinaunang tinig ng alien."
+  },
+  "ftl-241": {
+    "term": "Nakatatandang Zoltan",
+    "meaning": "Tagapagsalitang nagpapakilala sa Dakilang Mata. Hindi naitatag ang kasarian o mga panghalip; panatilihin ang mga katotohanan sa orihinal at gumamit ng neutral na pananalita sa iba pang pagtukoy."
+  },
+  "ftl-242": {
+    "term": "Base ng Pederasyon",
+    "meaning": "Base ng mga kakampi na kailangang hindi mawasak sa huling labanan kontra sa Punong Barko."
+  },
+  "ftl-243": {
+    "term": "Bateryang Panlaban sa Barko",
+    "meaning": "Artilyeriya sa planeta, na dinadaglat na ASB; maaaring pumanig ang pagtutok nito sa alinmang panig o magbanta sa pareho."
+  },
+  "ftl-244": {
+    "term": "Digmaang Pederasyon-Mantis",
+    "meaning": "Nakaraang digmaang kaugnay ng nakatagong imbakan ng kagamitan ng Engi."
+  },
+  "ftl-245": {
+    "term": "Pangkat C12 ng Pederasyon para sa Terraforming",
+    "meaning": "Pangkat ng mga mananaliksik sa istasyon na humihingi ng tulong sa paghubog ng planeta upang matirhan."
+  },
+  "ftl-246": {
+    "term": "Batas sa Pangangalaga ng mga Likas na Mineral",
+    "meaning": "Batas ng Zoltan na ginagamit na batayan sa pagkumpiska ng mga sandata malapit sa isang lugar ng pagmimina."
+  },
+  "ftl-247": {
+    "term": "Batas FHA 22",
+    "meaning": "Batas na binabanggit ng awtomatikong babala sa kuwarantina; hindi ibinibigay sa mensaheng iyon ang buong kahulugan ng daglat."
+  },
+  "ftl-248": {
+    "term": "Antas 5 ng Kuwarantina",
+    "meaning": "Klasipikasyon ng kuwarantina na inuulit ng awtomatikong babala ng planeta."
+  },
+  "ftl-249": {
+    "term": "Talyer ni Tiyo Joe",
+    "meaning": "Negosyo sa pagkukumpuni na ipinapatalastas; bahagi ng pangalan nito ang Tiyo at hindi nito itinatatag ang pagkakakilanlan ng nagsasalita."
+  },
+  "ftl-250": {
+    "term": "Slug-dagat na Casvagarian",
+    "meaning": "Hayop sa isang pagtutulad tungkol sa kapansin-pansing hindi pagkabagay."
+  },
+  "ftl-251": {
+    "term": "Estopadong Hipon ng Pluto",
+    "meaning": "Pagkain sa pagtutulad tungkol sa Slug-dagat na Casvagarian."
+  },
+  "ftl-252": {
+    "term": "ABADOTH",
+    "meaning": "Tamang naalalang password na ibinigay ng isang naghihingalong nakaligtas; ibukod ito sa dalawang maling pagpipilian."
+  },
+  "ftl-253": {
+    "term": "ABATODH",
+    "meaning": "Maling pagpipiliang password na pinagpalit ang mga titik sa ABADOTH."
+  },
+  "ftl-254": {
+    "term": "ANODYNE",
+    "meaning": "Isa pang maling pagpipiliang password; iba sa ABADOTH."
+  },
+  "ftl-255": {
+    "term": "Kaha",
+    "meaning": "Panlabas na estruktura ng barko at ang kabuuang katatagan nito."
+  },
+  "ftl-256": {
+    "term": "Pinsala sa Sistema",
+    "meaning": "Pinsala sa sistema o subsistema ng isang silid; iba sa pinsala sa kaha at mga tripulante."
+  },
+  "ftl-257": {
+    "term": "Pinsala sa Tripulante",
+    "meaning": "Pinsala sa kalusugan ng mga tripulante; iba sa pinsala sa barko."
+  },
+  "ftl-258": {
+    "term": "Sinag",
+    "meaning": "Uri ng sandatang gumuguhit ng landas sa mga silid; karaniwang isinasaad ang pinsala sa bawat silid na tinamaan."
+  },
+  "ftl-259": {
+    "term": "Bombang Nagte-teleport",
+    "meaning": "Uri ng sandatang direktang naghahatid ng epekto sa isang silid; hindi ito nahaharangan ng mga karaniwang kalasag."
+  },
+  "ftl-260": {
+    "term": "Laser",
+    "meaning": "Pamilya ng mga sandatang nagpapakawala ng proyektil; iba sa mga sinag na tuloy-tuloy ang landas."
+  },
+  "ftl-261": {
+    "term": "Flak",
+    "meaning": "Atakeng nagsasabog ng mga proyektil sa isang lugar sa halip na tumutok nang eksakto sa isang punto."
+  },
+  "ftl-262": {
+    "term": "Sunod-sunod",
+    "meaning": "Katangian ng sandata na humuhusay sa sunod-sunod na pagpapaputok sa halip na mag-imbak ng mga putok."
+  },
+  "ftl-263": {
+    "term": "Pag-iipon ng Putok",
+    "meaning": "Katangian ng sandata na nag-iimbak ng maraming putok bago magpaputok."
+  },
+  "ftl-264": {
+    "term": "Awtomatikong Pagpapaputok",
+    "meaning": "Paraan ng paulit-ulit na pagpapaputok ng mga handang sandata sa napiling mga puntirya."
+  },
+  "ftl-265": {
+    "term": "Mga Pintong Panangga",
+    "meaning": "Mga pinahusay na pinto na nagpapabagal sa mga nanghihimasok at pagkalat ng apoy."
+  },
+  "ftl-266": {
+    "term": "May Tagapagpatakbo",
+    "meaning": "Kalagayan ng sistemang pinatatakbo ng tripulante; iba sa basta may kuryente lamang."
+  },
+  "ftl-267": {
+    "term": "May Kuryente",
+    "meaning": "Tumatanggap ng kuryente para sa sistema; iba sa pinakilos o may tagapagpatakbo."
+  },
+  "ftl-268": {
+    "term": "Silid na Walang Sistema",
+    "meaning": "Silid na walang sistema ni subsistema; may kinalaman sa dagdag na pinsala sa kaha."
+  },
+  "ftl-269": {
+    "term": "Mga Pagsiklab ng Araw",
+    "meaning": "Panganib mula sa bituin na nagdudulot ng mga sunog at pinsala sa kaha."
+  },
+  "ftl-270": {
+    "term": "Beacon na Malayo ang Abot",
+    "meaning": "Beacon na labasan ng sektor at nagbibigay-daan sa pagpunta sa susunod na sektor."
+  },
+  "ftl-271": {
+    "term": "Uri A",
+    "meaning": "Unang ayos ng barko; hindi antas ng kagamitan."
+  },
+  "ftl-272": {
+    "term": "Uri B",
+    "meaning": "Ikalawang ayos ng barko; hindi antas ng kagamitan."
+  },
+  "ftl-273": {
+    "term": "Uri C",
+    "meaning": "Ikatlong ayos para sa mga angkop na klase ng barko; walang Uri C ang Crystal at Lanius."
+  },
+  "ftl-274": {
+    "term": "Mga Di-pinangalanang Nagsasalita sa Pangyayari",
+    "meaning": "Mga papel sa isang partikular na eksena, hindi iisang taong paulit-ulit na lumilitaw. Panatilihin ang mga tahasang panghalip, pagkakakilanlan, gumagawa ng kilos at bilang ng mga kalahok; sa mga bahaging hindi tinukoy, gumamit ng neutral na pananalita."
+  },
+  "ftl-275": {
+    "term": "Mga Tripulante",
+    "meaning": "Mga tauhang pinili ng manlalaro at mga narekrut. Nag-iiba ang mga pangalan at indibidwal na palatandaan ng kasarian; huwag ibatay ang mga ito sa espesye o trabaho."
+  },
+  "ftl-276": {
+    "term": "Sugo ng Kapayapaan ng Zoltan",
+    "meaning": "Barko o kinatawan ng delegasyon para sa kapayapaan ayon sa konteksto; Sugo rin ang pangalan ng isang maaaring maging tripulante."
+  },
+  "ftl-277": {
+    "term": "Siyentipikong Crystal",
+    "meaning": "Tagapagsalita sa pasilidad ng pananaliksik na interesado sa pisyolohiya ng ibang espesye. Panatilihin ang mga panghalip sa mismong eksena; gumamit ng neutral na pananalita kapag walang ibinigay."
+  },
+  "ftl-278": {
+    "term": "Na-stranded na Nakaligtas",
+    "meaning": "Papel ng inililigtas sa isang partikular na eksena; ginagamit ng ilang sangay ng kuwento ang pangalang Charlie kapag naging tripulante at ang tahasang mga panghalip na he/him."
+  },
+  "ftl-279": {
+    "term": "Awtomatikong Babala",
+    "meaning": "Nairekord na anunsiyong impersonal; huwag mag-imbento ng buhay na tagapagsalita o kasarian."
+  }
+}

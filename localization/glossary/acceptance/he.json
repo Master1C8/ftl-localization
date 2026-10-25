@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "locale": "he",
+  "entries": 279,
+  "status": "accepted",
+  "sourceFingerprint": "97a1dc0e374d8838b4e7461593a288864a56a1c3e9f8c690b697570ed18a8e46",
+  "translationFileSha256": "831a40719c23f161c6266ea46d037ecd3479272c9bd1e6f5141c6fb58b7eafd8",
+  "reviewFileSha256": "b5a6d6ce2fba1ec03c95f5f57e598cdae5d1c8a9bbb38a97c67497eb5c3d43a6",
+  "decisionsFileSha256": "7a22b6a03239377f6219437059ba58377f42c1e044f5ed8764773061082d883e",
+  "namePolicySha256": "4f04fdd0fd9c2f1b89a7c686700e401c7993d2f98f9c3f07f1b296fad8570e8e",
+  "authority": "Owner explicitly delegated final name choices across all 22 locales to this coordinator.",
+  "decision": "Accept the reviewed candidate renderings, with surname retention for Captain Nights. The es-419, hu and sr alternatives were applied by Sol 6.1 High CLI repair tasks and reread in both affected editorial layers.",
+  "selectedNames": {
+    "ftl-002": {
+      "source": "KazaaakplethKilik",
+      "selected": "קזאאאקפלת'קיליק"
+    },
+    "ftl-003": {
+      "source": "Ruwen",
+      "selected": "רואן"
+    },
+    "ftl-004": {
+      "source": "Ariadne",
+      "selected": "אריאדנה"
+    },
+    "ftl-005": {
+      "source": "Slocknog",
+      "selected": "סלוקנוג"
+    },
+    "ftl-006": {
+      "source": "Robert Smith",
+      "selected": "רוברט סמית"
+    },
+    "ftl-007": {
+      "source": "Virus",
+      "selected": "נגיף"
+    },
+    "ftl-008": {
+      "source": "Envoy",
+      "selected": "שליח"
+    },
+    "ftl-009": {
+      "source": "Translator",
+      "selected": "מתרגם"
+    },
+    "ftl-010": {
+      "source": "Admiral Tully",
+      "selected": "אדמירל טאלי"
+    },
+    "ftl-011": {
+      "source": "General Turzil",
+      "selected": "גנרל טורזיל"
+    },
+    "ftl-012": {
+      "source": "Grand Basilisk",
+      "selected": "הבסיליסק הגדול"
+    },
+    "ftl-013": {
+      "source": "Chief Aid",
+      "selected": "עוזר ראשי"
+    },
+    "ftl-014": {
+      "source": "Charlie",
+      "selected": "צ'ארלי"
+    },
+    "ftl-015": {
+      "source": "Dr. Jones",
+      "selected": "ד״ר ג'ונס"
+    },
+    "ftl-072": {
+      "source": "Numa V",
+      "selected": "נומה V"
+    },
+    "ftl-073": {
+      "source": "Vrachos IV",
+      "selected": "וראכוס IV"
+    },
+    "ftl-170": {
+      "source": "The Kestrel",
+      "selected": "הבז"
+    },
+    "ftl-171": {
+      "source": "Red-Tail",
+      "selected": "זנב אדום"
+    },
+    "ftl-172": {
+      "source": "The Swallow",
+      "selected": "הסנונית"
+    },
+    "ftl-173": {
+      "source": "The Torus",
+      "selected": "הטורוס"
+    },
+    "ftl-174": {
+      "source": "The Vortex",
+      "selected": "המערבולת"
+    },
+    "ftl-175": {
+      "source": "Tetragon",
+      "selected": "מרובע"
+    },
+    "ftl-176": {
+      "source": "The Osprey",
+      "selected": "השלך"
+    },
+    "ftl-177": {
+      "source": "Nisos",
+      "selected": "ניסוס"
+    },
+    "ftl-178": {
+      "source": "The Fregatidae",
+      "selected": "הפרגטיים"
+    },
+    "ftl-179": {
+      "source": "The Adjudicator",
+      "selected": "הפוסק"
+    },
+    "ftl-180": {
+      "source": "Noether",
+      "selected": "נתר"
+    },
+    "ftl-181": {
+      "source": "Cerenkov",
+      "selected": "צ'רנקוב"
+    },
+    "ftl-182": {
+      "source": "The Gila Monster",
+      "selected": "גילה מונסטר"
+    },
+    "ftl-183": {
+      "source": "The Basilisk",
+      "selected": "הבסיליסק"
+    },
+    "ftl-184": {
+      "source": "The Theseus",
+      "selected": "תסאוס"
+    },
+    "ftl-185": {
+      "source": "Man of War",
+      "selected": "מן אוף וור"
+    },
+    "ftl-186": {
+      "source": "The Stormwalker",
+      "selected": "פוסע הסערה"
+    },
+    "ftl-187": {
+      "source": "Ariolimax",
+      "selected": "אריולימקס"
+    },
+    "ftl-188": {
+      "source": "Bulwark",
+      "selected": "מעוז"
+    },
+    "ftl-189": {
+      "source": "Shivan",
+      "selected": "שיוון"
+    },
+    "ftl-190": {
+      "source": "Tektite",
+      "selected": "טקטיט"
+    },
+    "ftl-191": {
+      "source": "The Nesasio",
+      "selected": "נסאסיו"
+    },
+    "ftl-192": {
+      "source": "DA-SR 12",
+      "selected": "DA-SR 12"
+    },
+    "ftl-193": {
+      "source": "Simo-H",
+      "selected": "סימו-H"
+    },
+    "ftl-194": {
+      "source": "Bravais",
+      "selected": "בראבה"
+    },
+    "ftl-195": {
+      "source": "Carnelian",
+      "selected": "קרנליאן"
+    },
+    "ftl-196": {
+      "source": "Kruos",
+      "selected": "קרואוס"
+    },
+    "ftl-197": {
+      "source": "The Shrike",
+      "selected": "החנקן"
+    },
+    "ftl-198": {
+      "source": "Kestrel Cruiser",
+      "selected": "סיירת בז"
+    },
+    "ftl-236": {
+      "source": "Captain Nights",
+      "selected": "קפטן נייטס"
+    },
+    "ftl-237": {
+      "source": "The Black Raven",
+      "selected": "העורב השחור"
+    },
+    "ftl-239": {
+      "source": "Slug Empire Overseer",
+      "selected": "מפקח אימפריית הסלאגים"
+    },
+    "ftl-240": {
+      "source": "Great Eye",
+      "selected": "העין הגדולה"
+    },
+    "ftl-241": {
+      "source": "Zoltan elder",
+      "selected": "זקן זולטן"
+    },
+    "ftl-247": {
+      "source": "FHA Act 22",
+      "selected": "חוק FHA מס' 22"
+    },
+    "ftl-249": {
+      "source": "Uncle Joe's Fix-it Shop",
+      "selected": "התיקונייה של הדוד ג'ו"
+    },
+    "ftl-250": {
+      "source": "Casvagarian Sea Slug",
+      "selected": "חשופית ים קסווגרית"
+    },
+    "ftl-251": {
+      "source": "Plutonian Shrimp Stew",
+      "selected": "נזיד חסילונים פלוטוני"
+    },
+    "ftl-252": {
+      "source": "ABADOTH",
+      "selected": "ABADOTH"
+    },
+    "ftl-253": {
+      "source": "ABATODH",
+      "selected": "ABATODH"
+    },
+    "ftl-254": {
+      "source": "ANODYNE",
+      "selected": "ANODYNE"
+    },
+    "ftl-276": {
+      "source": "Zoltan peace envoy",
+      "selected": "שליח השלום של הזולטן"
+    }
+  },
+  "editorialEvidence": "Two actual author self-review layers recorded by the locale task; no independent review is claimed.",
+  "wordingChangedByCoordinator": false,
+  "publication": "authorized by the owner after completion; not yet applied"
+}

@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "locale": "hi",
+  "entries": 279,
+  "status": "accepted",
+  "sourceFingerprint": "97a1dc0e374d8838b4e7461593a288864a56a1c3e9f8c690b697570ed18a8e46",
+  "translationFileSha256": "755d5ef86421cf373f0395c7597c82fa631e5218261a5f9f3a3b66a665a45833",
+  "reviewFileSha256": "5432dab153dd5bb2fb7b093c53908a425463d6f1ba1a65db767763174010b281",
+  "decisionsFileSha256": "a156d9154531ebd24a64ce089e0d98227c96149b1abfb8fbaf9cf0435b3e7c0d",
+  "namePolicySha256": "4f04fdd0fd9c2f1b89a7c686700e401c7993d2f98f9c3f07f1b296fad8570e8e",
+  "authority": "Owner explicitly delegated final name choices across all 22 locales to this coordinator.",
+  "decision": "Accept the reviewed candidate renderings, with surname retention for Captain Nights. The es-419, hu and sr alternatives were applied by Sol 6.1 High CLI repair tasks and reread in both affected editorial layers.",
+  "selectedNames": {
+    "ftl-007": {
+      "source": "Virus",
+      "selected": "वायरस"
+    },
+    "ftl-008": {
+      "source": "Envoy",
+      "selected": "दूत"
+    },
+    "ftl-009": {
+      "source": "Translator",
+      "selected": "अनुवादक"
+    },
+    "ftl-012": {
+      "source": "Grand Basilisk",
+      "selected": "ग्रैंड बैसिलिस्क"
+    },
+    "ftl-013": {
+      "source": "Chief Aid",
+      "selected": "मुख्य सहायक"
+    },
+    "ftl-019": {
+      "source": "Rockman",
+      "selected": "रॉकमैन"
+    },
+    "ftl-170": {
+      "source": "The Kestrel",
+      "selected": "केस्ट्रल"
+    },
+    "ftl-171": {
+      "source": "Red-Tail",
+      "selected": "रेड-टेल"
+    },
+    "ftl-172": {
+      "source": "The Swallow",
+      "selected": "स्वॉलो"
+    },
+    "ftl-173": {
+      "source": "The Torus",
+      "selected": "टोरस"
+    },
+    "ftl-174": {
+      "source": "The Vortex",
+      "selected": "वॉर्टेक्स"
+    },
+    "ftl-175": {
+      "source": "Tetragon",
+      "selected": "टेट्रागॉन"
+    },
+    "ftl-176": {
+      "source": "The Osprey",
+      "selected": "ऑस्प्रे"
+    },
+    "ftl-178": {
+      "source": "The Fregatidae",
+      "selected": "फ़्रेगाटिडी"
+    },
+    "ftl-179": {
+      "source": "The Adjudicator",
+      "selected": "अजुडिकेटर"
+    },
+    "ftl-182": {
+      "source": "The Gila Monster",
+      "selected": "हीला मॉन्स्टर"
+    },
+    "ftl-183": {
+      "source": "The Basilisk",
+      "selected": "बैसिलिस्क"
+    },
+    "ftl-185": {
+      "source": "Man of War",
+      "selected": "मैन ऑफ़ वॉर"
+    },
+    "ftl-186": {
+      "source": "The Stormwalker",
+      "selected": "स्टॉर्मवॉकर"
+    },
+    "ftl-187": {
+      "source": "Ariolimax",
+      "selected": "एरियोलिमैक्स"
+    },
+    "ftl-188": {
+      "source": "Bulwark",
+      "selected": "बुलवर्क"
+    },
+    "ftl-190": {
+      "source": "Tektite",
+      "selected": "टेक्टाइट"
+    },
+    "ftl-192": {
+      "source": "DA-SR 12",
+      "selected": "DA-SR 12"
+    },
+    "ftl-193": {
+      "source": "Simo-H",
+      "selected": "सिमो-H"
+    },
+    "ftl-195": {
+      "source": "Carnelian",
+      "selected": "कार्नेलियन"
+    },
+    "ftl-197": {
+      "source": "The Shrike",
+      "selected": "श्राइक"
+    },
+    "ftl-236": {
+      "source": "Captain Nights",
+      "selected": "कप्तान नाइट्स"
+    },
+    "ftl-237": {
+      "source": "The Black Raven",
+      "selected": "ब्लैक रेवेन"
+    },
+    "ftl-239": {
+      "source": "Slug Empire Overseer",
+      "selected": "स्लग साम्राज्य निरीक्षक"
+    },
+    "ftl-240": {
+      "source": "Great Eye",
+      "selected": "महान नेत्र"
+    },
+    "ftl-249": {
+      "source": "Uncle Joe's Fix-it Shop",
+      "selected": "अंकल जो की मरम्मत दुकान"
+    },
+    "ftl-252": {
+      "source": "ABADOTH",
+      "selected": "ABADOTH"
+    },
+    "ftl-253": {
+      "source": "ABATODH",
+      "selected": "ABATODH"
+    },
+    "ftl-254": {
+      "source": "ANODYNE",
+      "selected": "ANODYNE"
+    }
+  },
+  "editorialEvidence": "Two actual author self-review layers recorded by the locale task; no independent review is claimed.",
+  "wordingChangedByCoordinator": false,
+  "publication": "authorized by the owner after completion; not yet applied"
+}

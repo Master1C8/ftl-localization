@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "locale": "bg",
+  "entries": 279,
+  "status": "accepted",
+  "sourceFingerprint": "97a1dc0e374d8838b4e7461593a288864a56a1c3e9f8c690b697570ed18a8e46",
+  "translationFileSha256": "bc18f1a445430db0abbaa799f595eceb141ed83c89c95540b4f532e9146897b7",
+  "reviewFileSha256": "e8a14598dfcb87d9812905dacf1be0c72387f796c29ed9611daddab271779dd4",
+  "decisionsFileSha256": "4a8d90194f3065e015b55a0ddcefa59261684566297594d52e68e7d836094106",
+  "namePolicySha256": "4f04fdd0fd9c2f1b89a7c686700e401c7993d2f98f9c3f07f1b296fad8570e8e",
+  "authority": "Owner explicitly delegated final name choices across all 22 locales to this coordinator.",
+  "decision": "Accept the reviewed candidate renderings, with surname retention for Captain Nights. The es-419, hu and sr alternatives were applied by Sol 6.1 High CLI repair tasks and reread in both affected editorial layers.",
+  "selectedNames": {
+    "ftl-001": {
+      "source": "Captain",
+      "selected": "Капитан"
+    },
+    "ftl-007": {
+      "source": "Virus",
+      "selected": "Вирус"
+    },
+    "ftl-008": {
+      "source": "Envoy",
+      "selected": "Пратеник"
+    },
+    "ftl-009": {
+      "source": "Translator",
+      "selected": "Преводач"
+    },
+    "ftl-010": {
+      "source": "Admiral Tully",
+      "selected": "Адмирал Тъли"
+    },
+    "ftl-011": {
+      "source": "General Turzil",
+      "selected": "Генерал Турзил"
+    },
+    "ftl-012": {
+      "source": "Grand Basilisk",
+      "selected": "Великият василиск"
+    },
+    "ftl-013": {
+      "source": "Chief Aid",
+      "selected": "Главен помощник"
+    },
+    "ftl-019": {
+      "source": "Rockman",
+      "selected": "Каменяк"
+    },
+    "ftl-067": {
+      "source": "Advanced Edition",
+      "selected": "Advanced Edition"
+    },
+    "ftl-121": {
+      "source": "Halberd Beam",
+      "selected": "Лъч „Алебарда“"
+    },
+    "ftl-122": {
+      "source": "Glaive Beam",
+      "selected": "Лъч „Глефа“"
+    },
+    "ftl-126": {
+      "source": "Pike Beam",
+      "selected": "Лъч „Пика“"
+    },
+    "ftl-152": {
+      "source": "Chain Vulcan",
+      "selected": "Нарастващ „Вулкан“"
+    },
+    "ftl-160": {
+      "source": "Leto Missiles",
+      "selected": "Ракети „Лето“"
+    },
+    "ftl-161": {
+      "source": "Artemis Missiles",
+      "selected": "Ракети „Артемида“"
+    },
+    "ftl-162": {
+      "source": "Hermes Missile",
+      "selected": "Ракета „Хермес“"
+    },
+    "ftl-164": {
+      "source": "Pegasus Missile",
+      "selected": "Ракета „Пегас“"
+    },
+    "ftl-166": {
+      "source": "Swarm Missiles",
+      "selected": "Ракети „Рояк“"
+    },
+    "ftl-170": {
+      "source": "The Kestrel",
+      "selected": "Керкенезът"
+    },
+    "ftl-171": {
+      "source": "Red-Tail",
+      "selected": "Червеноопашатият"
+    },
+    "ftl-172": {
+      "source": "The Swallow",
+      "selected": "Лястовицата"
+    },
+    "ftl-173": {
+      "source": "The Torus",
+      "selected": "Торът"
+    },
+    "ftl-174": {
+      "source": "The Vortex",
+      "selected": "Вихърът"
+    },
+    "ftl-175": {
+      "source": "Tetragon",
+      "selected": "Тетрагон"
+    },
+    "ftl-176": {
+      "source": "The Osprey",
+      "selected": "Орелът рибар"
+    },
+    "ftl-178": {
+      "source": "The Fregatidae",
+      "selected": "Фрегатови"
+    },
+    "ftl-179": {
+      "source": "The Adjudicator",
+      "selected": "Съдникът"
+    },
+    "ftl-182": {
+      "source": "The Gila Monster",
+      "selected": "Чудовището от Гила"
+    },
+    "ftl-183": {
+      "source": "The Basilisk",
+      "selected": "Василискът"
+    },
+    "ftl-185": {
+      "source": "Man of War",
+      "selected": "Боен кораб"
+    },
+    "ftl-186": {
+      "source": "The Stormwalker",
+      "selected": "Буребродецът"
+    },
+    "ftl-188": {
+      "source": "Bulwark",
+      "selected": "Бастион"
+    },
+    "ftl-190": {
+      "source": "Tektite",
+      "selected": "Тектит"
+    },
+    "ftl-192": {
+      "source": "DA-SR 12",
+      "selected": "DA-SR 12"
+    },
+    "ftl-193": {
+      "source": "Simo-H",
+      "selected": "Simo-H"
+    },
+    "ftl-195": {
+      "source": "Carnelian",
+      "selected": "Карнеол"
+    },
+    "ftl-197": {
+      "source": "The Shrike",
+      "selected": "Сврачката"
+    },
+    "ftl-198": {
+      "source": "Kestrel Cruiser",
+      "selected": "Крайцер „Керкенез“"
+    },
+    "ftl-209": {
+      "source": "The Last Stand",
+      "selected": "Последният отпор"
+    },
+    "ftl-236": {
+      "source": "Captain Nights",
+      "selected": "Капитан Найтс"
+    },
+    "ftl-237": {
+      "source": "The Black Raven",
+      "selected": "Черният гарван"
+    },
+    "ftl-239": {
+      "source": "Slug Empire Overseer",
+      "selected": "Надзорник на Империята на плужеците"
+    },
+    "ftl-240": {
+      "source": "Great Eye",
+      "selected": "Великото око"
+    },
+    "ftl-241": {
+      "source": "Zoltan elder",
+      "selected": "Золтански старейшина"
+    },
+    "ftl-243": {
+      "source": "Anti-Ship Battery",
+      "selected": "Противокорабна батарея"
+    },
+    "ftl-247": {
+      "source": "FHA Act 22",
+      "selected": "Закон FHA 22"
+    },
+    "ftl-249": {
+      "source": "Uncle Joe's Fix-it Shop",
+      "selected": "Ремонтна работилница „Чичо Джо“"
+    },
+    "ftl-250": {
+      "source": "Casvagarian Sea Slug",
+      "selected": "Касвагарски морски плужек"
+    },
+    "ftl-251": {
+      "source": "Plutonian Shrimp Stew",
+      "selected": "Яхния от плутонски скариди"
+    },
+    "ftl-252": {
+      "source": "ABADOTH",
+      "selected": "ABADOTH"
+    },
+    "ftl-253": {
+      "source": "ABATODH",
+      "selected": "ABATODH"
+    },
+    "ftl-254": {
+      "source": "ANODYNE",
+      "selected": "ANODYNE"
+    },
+    "ftl-277": {
+      "source": "Crystalline scientist",
+      "selected": "Кристален учен"
+    },
+    "ftl-278": {
+      "source": "Stranded survivor",
+      "selected": "Бедстващ оцелял"
+    }
+  },
+  "editorialEvidence": "Two actual author self-review layers recorded by the locale task; no independent review is claimed.",
+  "wordingChangedByCoordinator": false,
+  "publication": "authorized by the owner after completion; not yet applied"
+}

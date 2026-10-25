@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 1,
+  "locale": "ar",
+  "entries": 279,
+  "status": "accepted",
+  "sourceFingerprint": "97a1dc0e374d8838b4e7461593a288864a56a1c3e9f8c690b697570ed18a8e46",
+  "translationFileSha256": "6bcd6cf0a4e3b5f00c529018cfb34fb09713c71b8b743e5ba141fe7b0f8fd5f1",
+  "reviewFileSha256": "9f60c7956a88fea8cf11f966698633f7f9f510b4e62d36458d6a8d5a26ba263f",
+  "decisionsFileSha256": "48b2b59a55e7f6186e112f1ce59bb631162602685231692b15caf2e09fe5533d",
+  "namePolicySha256": "4f04fdd0fd9c2f1b89a7c686700e401c7993d2f98f9c3f07f1b296fad8570e8e",
+  "authority": "Owner explicitly delegated final name choices across all 22 locales to this coordinator.",
+  "decision": "Accept the reviewed candidate renderings, with surname retention for Captain Nights. The es-419, hu and sr alternatives were applied by Sol 6.1 High CLI repair tasks and reread in both affected editorial layers.",
+  "selectedNames": {
+    "ftl-001": {
+      "source": "Captain",
+      "selected": "القبطان"
+    },
+    "ftl-002": {
+      "source": "KazaaakplethKilik",
+      "selected": "كازااكبليثكيليك"
+    },
+    "ftl-003": {
+      "source": "Ruwen",
+      "selected": "روين"
+    },
+    "ftl-004": {
+      "source": "Ariadne",
+      "selected": "أريادني"
+    },
+    "ftl-005": {
+      "source": "Slocknog",
+      "selected": "سلوك نوغ"
+    },
+    "ftl-006": {
+      "source": "Robert Smith",
+      "selected": "روبرت سميث"
+    },
+    "ftl-007": {
+      "source": "Virus",
+      "selected": "فيروس"
+    },
+    "ftl-008": {
+      "source": "Envoy",
+      "selected": "المبعوث"
+    },
+    "ftl-009": {
+      "source": "Translator",
+      "selected": "المترجم"
+    },
+    "ftl-010": {
+      "source": "Admiral Tully",
+      "selected": "الأدميرال تولي"
+    },
+    "ftl-011": {
+      "source": "General Turzil",
+      "selected": "الجنرال تورزيل"
+    },
+    "ftl-012": {
+      "source": "Grand Basilisk",
+      "selected": "البازيليسك الأعظم"
+    },
+    "ftl-013": {
+      "source": "Chief Aid",
+      "selected": "كبير المساعدين"
+    },
+    "ftl-014": {
+      "source": "Charlie",
+      "selected": "تشارلي"
+    },
+    "ftl-015": {
+      "source": "Dr. Jones",
+      "selected": "الدكتور جونز"
+    },
+    "ftl-072": {
+      "source": "Numa V",
+      "selected": "نوما V"
+    },
+    "ftl-073": {
+      "source": "Vrachos IV",
+      "selected": "فراخوس IV"
+    },
+    "ftl-121": {
+      "source": "Halberd Beam",
+      "selected": "شعاع المطرد"
+    },
+    "ftl-122": {
+      "source": "Glaive Beam",
+      "selected": "شعاع الغلايف"
+    },
+    "ftl-126": {
+      "source": "Pike Beam",
+      "selected": "شعاع الحربة الطويلة"
+    },
+    "ftl-152": {
+      "source": "Chain Vulcan",
+      "selected": "فولكان المتتابع"
+    },
+    "ftl-160": {
+      "source": "Leto Missiles",
+      "selected": "صواريخ ليتو"
+    },
+    "ftl-161": {
+      "source": "Artemis Missiles",
+      "selected": "صواريخ أرتميس"
+    },
+    "ftl-162": {
+      "source": "Hermes Missile",
+      "selected": "صاروخ هيرميس"
+    },
+    "ftl-164": {
+      "source": "Pegasus Missile",
+      "selected": "صاروخ بيغاسوس"
+    },
+    "ftl-170": {
+      "source": "The Kestrel",
+      "selected": "العوسق"
+    },
+    "ftl-171": {
+      "source": "Red-Tail",
+      "selected": "أحمر الذيل"
+    },
+    "ftl-172": {
+      "source": "The Swallow",
+      "selected": "السنونو"
+    },
+    "ftl-173": {
+      "source": "The Torus",
+      "selected": "الحلقة"
+    },
+    "ftl-174": {
+      "source": "The Vortex",
+      "selected": "الدوامة"
+    },
+    "ftl-175": {
+      "source": "Tetragon",
+      "selected": "رباعي الأضلاع"
+    },
+    "ftl-176": {
+      "source": "The Osprey",
+      "selected": "العقاب النساري"
+    },
+    "ftl-177": {
+      "source": "Nisos",
+      "selected": "نيسوس"
+    },
+    "ftl-178": {
+      "source": "The Fregatidae",
+      "selected": "الفرقاطيات"
+    },
+    "ftl-179": {
+      "source": "The Adjudicator",
+      "selected": "الحَكَم"
+    },
+    "ftl-180": {
+      "source": "Noether",
+      "selected": "نويثر"
+    },
+    "ftl-181": {
+      "source": "Cerenkov",
+      "selected": "سيرينكوف"
+    },
+    "ftl-182": {
+      "source": "The Gila Monster",
+      "selected": "وحش جيلا"
+    },
+    "ftl-183": {
+      "source": "The Basilisk",
+      "selected": "البازيليسك"
+    },
+    "ftl-184": {
+      "source": "The Theseus",
+      "selected": "ثيسيوس"
+    },
+    "ftl-185": {
+      "source": "Man of War",
+      "selected": "سفينة الحرب"
+    },
+    "ftl-186": {
+      "source": "The Stormwalker",
+      "selected": "سائر العاصفة"
+    },
+    "ftl-187": {
+      "source": "Ariolimax",
+      "selected": "أريوليماكس"
+    },
+    "ftl-188": {
+      "source": "Bulwark",
+      "selected": "الحصن"
+    },
+    "ftl-189": {
+      "source": "Shivan",
+      "selected": "شيفان"
+    },
+    "ftl-190": {
+      "source": "Tektite",
+      "selected": "تيكتيت"
+    },
+    "ftl-191": {
+      "source": "The Nesasio",
+      "selected": "نيساسيو"
+    },
+    "ftl-192": {
+      "source": "DA-SR 12",
+      "selected": "DA-SR 12"
+    },
+    "ftl-193": {
+      "source": "Simo-H",
+      "selected": "سيمو-H"
+    },
+    "ftl-194": {
+      "source": "Bravais",
+      "selected": "برافيه"
+    },
+    "ftl-195": {
+      "source": "Carnelian",
+      "selected": "العقيق الأحمر"
+    },
+    "ftl-196": {
+      "source": "Kruos",
+      "selected": "كرووس"
+    },
+    "ftl-197": {
+      "source": "The Shrike",
+      "selected": "الصُّرَد"
+    },
+    "ftl-209": {
+      "source": "The Last Stand",
+      "selected": "الصمود الأخير"
+    },
+    "ftl-236": {
+      "source": "Captain Nights",
+      "selected": "القبطان نايتس"
+    },
+    "ftl-237": {
+      "source": "The Black Raven",
+      "selected": "الغراب الأسود"
+    },
+    "ftl-239": {
+      "source": "Slug Empire Overseer",
+      "selected": "مراقب إمبراطورية السلاغ"
+    },
+    "ftl-240": {
+      "source": "Great Eye",
+      "selected": "العين العظيمة"
+    },
+    "ftl-241": {
+      "source": "Zoltan elder",
+      "selected": "كبير الزولتان"
+    },
+    "ftl-243": {
+      "source": "Anti-Ship Battery",
+      "selected": "بطارية مضادة للسفن"
+    },
+    "ftl-245": {
+      "source": "Federation Terraforming Team C12",
+      "selected": "فريق الاتحاد لتهيئة الكواكب C12"
+    },
+    "ftl-247": {
+      "source": "FHA Act 22",
+      "selected": "قانون FHA رقم 22"
+    },
+    "ftl-249": {
+      "source": "Uncle Joe's Fix-it Shop",
+      "selected": "محل العم جو للإصلاحات"
+    },
+    "ftl-250": {
+      "source": "Casvagarian Sea Slug",
+      "selected": "بزاقة البحر الكاسفاغارية"
+    },
+    "ftl-251": {
+      "source": "Plutonian Shrimp Stew",
+      "selected": "يخنة الروبيان البلوتوني"
+    },
+    "ftl-252": {
+      "source": "ABADOTH",
+      "selected": "ABADOTH"
+    },
+    "ftl-253": {
+      "source": "ABATODH",
+      "selected": "ABATODH"
+    },
+    "ftl-254": {
+      "source": "ANODYNE",
+      "selected": "ANODYNE"
+    },
+    "ftl-276": {
+      "source": "Zoltan peace envoy",
+      "selected": "مبعوث سلام الزولتان"
+    },
+    "ftl-277": {
+      "source": "Crystalline scientist",
+      "selected": "العالِم البلوري"
+    },
+    "ftl-278": {
+      "source": "Stranded survivor",
+      "selected": "الناجي العالق"
+    }
+  },
+  "editorialEvidence": "Two actual author self-review layers recorded by the locale task; no independent review is claimed.",
+  "wordingChangedByCoordinator": false,
+  "publication": "authorized by the owner after completion; not yet applied"
+}

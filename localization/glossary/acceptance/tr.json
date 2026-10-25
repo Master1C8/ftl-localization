@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "locale": "tr",
+  "entries": 279,
+  "status": "accepted",
+  "sourceFingerprint": "97a1dc0e374d8838b4e7461593a288864a56a1c3e9f8c690b697570ed18a8e46",
+  "translationFileSha256": "ddb414dca9a61f84a6bd5acb92804b9f676941a2b5c67b9164842ccaac8bc444",
+  "reviewFileSha256": "ecd1ec66ff36202d95e09a44ee737a57da34657fd3f6ccec4b8543419b18b7fb",
+  "decisionsFileSha256": "4fdd488e04014a19bbe392f47e438dd85e0718cda71b32941d04cc18b337c010",
+  "namePolicySha256": "4f04fdd0fd9c2f1b89a7c686700e401c7993d2f98f9c3f07f1b296fad8570e8e",
+  "authority": "Owner explicitly delegated final name choices across all 22 locales to this coordinator.",
+  "decision": "Accept the reviewed candidate renderings, with surname retention for Captain Nights. The es-419, hu and sr alternatives were applied by Sol 6.1 High CLI repair tasks and reread in both affected editorial layers.",
+  "selectedNames": {
+    "ftl-001": {
+      "source": "Captain",
+      "selected": "Kaptan"
+    },
+    "ftl-002": {
+      "source": "KazaaakplethKilik",
+      "selected": "KazaaakplethKilik"
+    },
+    "ftl-003": {
+      "source": "Ruwen",
+      "selected": "Ruwen"
+    },
+    "ftl-004": {
+      "source": "Ariadne",
+      "selected": "Ariadne"
+    },
+    "ftl-005": {
+      "source": "Slocknog",
+      "selected": "Slocknog"
+    },
+    "ftl-006": {
+      "source": "Robert Smith",
+      "selected": "Robert Smith"
+    },
+    "ftl-007": {
+      "source": "Virus",
+      "selected": "Virüs"
+    },
+    "ftl-008": {
+      "source": "Envoy",
+      "selected": "Elçi"
+    },
+    "ftl-009": {
+      "source": "Translator",
+      "selected": "Çevirmen"
+    },
+    "ftl-010": {
+      "source": "Admiral Tully",
+      "selected": "Amiral Tully"
+    },
+    "ftl-011": {
+      "source": "General Turzil",
+      "selected": "General Turzil"
+    },
+    "ftl-012": {
+      "source": "Grand Basilisk",
+      "selected": "Büyük Basilisk"
+    },
+    "ftl-013": {
+      "source": "Chief Aid",
+      "selected": "Baş Yardımcı"
+    },
+    "ftl-014": {
+      "source": "Charlie",
+      "selected": "Charlie"
+    },
+    "ftl-015": {
+      "source": "Dr. Jones",
+      "selected": "Dr. Jones"
+    },
+    "ftl-067": {
+      "source": "Advanced Edition",
+      "selected": "Advanced Edition"
+    },
+    "ftl-072": {
+      "source": "Numa V",
+      "selected": "Numa V"
+    },
+    "ftl-073": {
+      "source": "Vrachos IV",
+      "selected": "Vrachos IV"
+    },
+    "ftl-152": {
+      "source": "Chain Vulcan",
+      "selected": "Zincir Vulcan"
+    },
+    "ftl-160": {
+      "source": "Leto Missiles",
+      "selected": "Leto Füzeleri"
+    },
+    "ftl-161": {
+      "source": "Artemis Missiles",
+      "selected": "Artemis Füzeleri"
+    },
+    "ftl-162": {
+      "source": "Hermes Missile",
+      "selected": "Hermes Füzesi"
+    },
+    "ftl-164": {
+      "source": "Pegasus Missile",
+      "selected": "Pegasus Füzesi"
+    },
+    "ftl-170": {
+      "source": "The Kestrel",
+      "selected": "Kerkenez"
+    },
+    "ftl-171": {
+      "source": "Red-Tail",
+      "selected": "Kızılkuyruk"
+    },
+    "ftl-172": {
+      "source": "The Swallow",
+      "selected": "Kırlangıç"
+    },
+    "ftl-173": {
+      "source": "The Torus",
+      "selected": "Torus"
+    },
+    "ftl-174": {
+      "source": "The Vortex",
+      "selected": "Girdap"
+    },
+    "ftl-175": {
+      "source": "Tetragon",
+      "selected": "Dörtgen"
+    },
+    "ftl-176": {
+      "source": "The Osprey",
+      "selected": "Balık Kartalı"
+    },
+    "ftl-177": {
+      "source": "Nisos",
+      "selected": "Nisos"
+    },
+    "ftl-178": {
+      "source": "The Fregatidae",
+      "selected": "Fregatidae"
+    },
+    "ftl-179": {
+      "source": "The Adjudicator",
+      "selected": "Hakem"
+    },
+    "ftl-180": {
+      "source": "Noether",
+      "selected": "Noether"
+    },
+    "ftl-181": {
+      "source": "Cerenkov",
+      "selected": "Cerenkov"
+    },
+    "ftl-182": {
+      "source": "The Gila Monster",
+      "selected": "Gila Canavarı"
+    },
+    "ftl-183": {
+      "source": "The Basilisk",
+      "selected": "Basilisk"
+    },
+    "ftl-184": {
+      "source": "The Theseus",
+      "selected": "Theseus"
+    },
+    "ftl-185": {
+      "source": "Man of War",
+      "selected": "Savaş Gemisi"
+    },
+    "ftl-186": {
+      "source": "The Stormwalker",
+      "selected": "Fırtına Gezgini"
+    },
+    "ftl-187": {
+      "source": "Ariolimax",
+      "selected": "Ariolimax"
+    },
+    "ftl-188": {
+      "source": "Bulwark",
+      "selected": "Siper"
+    },
+    "ftl-189": {
+      "source": "Shivan",
+      "selected": "Shivan"
+    },
+    "ftl-190": {
+      "source": "Tektite",
+      "selected": "Tektit"
+    },
+    "ftl-191": {
+      "source": "The Nesasio",
+      "selected": "Nesasio"
+    },
+    "ftl-192": {
+      "source": "DA-SR 12",
+      "selected": "DA-SR 12"
+    },
+    "ftl-193": {
+      "source": "Simo-H",
+      "selected": "Simo-H"
+    },
+    "ftl-194": {
+      "source": "Bravais",
+      "selected": "Bravais"
+    },
+    "ftl-195": {
+      "source": "Carnelian",
+      "selected": "Karnelyan"
+    },
+    "ftl-196": {
+      "source": "Kruos",
+      "selected": "Kruos"
+    },
+    "ftl-197": {
+      "source": "The Shrike",
+      "selected": "Örümcekkuşu"
+    },
+    "ftl-209": {
+      "source": "The Last Stand",
+      "selected": "Son Direniş"
+    },
+    "ftl-236": {
+      "source": "Captain Nights",
+      "selected": "Kaptan Nights"
+    },
+    "ftl-237": {
+      "source": "The Black Raven",
+      "selected": "Kara Kuzgun"
+    },
+    "ftl-239": {
+      "source": "Slug Empire Overseer",
+      "selected": "Sümüklüböcek İmparatorluğu Gözetmeni"
+    },
+    "ftl-240": {
+      "source": "Great Eye",
+      "selected": "Büyük Göz"
+    },
+    "ftl-241": {
+      "source": "Zoltan elder",
+      "selected": "Yaşlı Zoltan"
+    },
+    "ftl-249": {
+      "source": "Uncle Joe's Fix-it Shop",
+      "selected": "Joe Amca'nın Tamir Dükkânı"
+    },
+    "ftl-250": {
+      "source": "Casvagarian Sea Slug",
+      "selected": "Casvagarian Deniz Sümüklüböceği"
+    },
+    "ftl-251": {
+      "source": "Plutonian Shrimp Stew",
+      "selected": "Plüton Karides Yahnisi"
+    },
+    "ftl-252": {
+      "source": "ABADOTH",
+      "selected": "ABADOTH"
+    },
+    "ftl-253": {
+      "source": "ABATODH",
+      "selected": "ABATODH"
+    },
+    "ftl-254": {
+      "source": "ANODYNE",
+      "selected": "ANODYNE"
+    },
+    "ftl-274": {
+      "source": "Anonymous event speakers",
+      "selected": "Adsız olay konuşmacıları"
+    },
+    "ftl-275": {
+      "source": "Crew",
+      "selected": "Mürettebat"
+    },
+    "ftl-276": {
+      "source": "Zoltan peace envoy",
+      "selected": "Zoltan barış elçisi"
+    },
+    "ftl-277": {
+      "source": "Crystalline scientist",
+      "selected": "Kristal bilimci"
+    },
+    "ftl-278": {
+      "source": "Stranded survivor",
+      "selected": "Mahsur kalmış kazazede"
+    },
+    "ftl-279": {
+      "source": "Automated warning",
+      "selected": "Otomatik uyarı"
+    }
+  },
+  "editorialEvidence": "Two actual author self-review layers recorded by the locale task; no independent review is claimed.",
+  "wordingChangedByCoordinator": false,
+  "publication": "authorized by the owner after completion; not yet applied"
+}

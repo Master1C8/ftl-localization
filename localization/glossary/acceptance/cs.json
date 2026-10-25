@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "entries": 279,
+  "status": "accepted",
+  "sourceFingerprint": "97a1dc0e374d8838b4e7461593a288864a56a1c3e9f8c690b697570ed18a8e46",
+  "translationFileSha256": "713acbb77327d80b4ceace6f2b29b38fbe5ebc1a3064a735c37ba524545304d0",
+  "reviewFileSha256": "a03468797a6be76376a316a4693f11e8f90cf2f5efa701eda52ad9f78ba4b2e9",
+  "decisionsFileSha256": "c671b02977274881f8fee93ef50f66abc65b54efc2e162aa945eaebebb4b4497",
+  "namePolicySha256": "4f04fdd0fd9c2f1b89a7c686700e401c7993d2f98f9c3f07f1b296fad8570e8e",
+  "authority": "Owner explicitly delegated final name choices across all 22 locales to this coordinator.",
+  "decision": "Accept the reviewed candidate renderings, with surname retention for Captain Nights. The es-419, hu and sr alternatives were applied by Sol 6.1 High CLI repair tasks and reread in both affected editorial layers.",
+  "selectedNames": {
+    "ftl-001": {
+      "source": "Captain",
+      "selected": "Kapitán"
+    },
+    "ftl-007": {
+      "source": "Virus",
+      "selected": "Virus"
+    },
+    "ftl-008": {
+      "source": "Envoy",
+      "selected": "Vyslanec"
+    },
+    "ftl-009": {
+      "source": "Translator",
+      "selected": "Překladač"
+    },
+    "ftl-010": {
+      "source": "Admiral Tully",
+      "selected": "Admirál Tully"
+    },
+    "ftl-011": {
+      "source": "General Turzil",
+      "selected": "Generál Turzil"
+    },
+    "ftl-012": {
+      "source": "Grand Basilisk",
+      "selected": "Velký bazilišek"
+    },
+    "ftl-013": {
+      "source": "Chief Aid",
+      "selected": "Hlavní pobočník"
+    },
+    "ftl-121": {
+      "source": "Halberd Beam",
+      "selected": "Paprsek Halapartna"
+    },
+    "ftl-122": {
+      "source": "Glaive Beam",
+      "selected": "Paprsek Gléva"
+    },
+    "ftl-126": {
+      "source": "Pike Beam",
+      "selected": "Paprsek Píka"
+    },
+    "ftl-160": {
+      "source": "Leto Missiles",
+      "selected": "Rakety Leto"
+    },
+    "ftl-161": {
+      "source": "Artemis Missiles",
+      "selected": "Rakety Artemis"
+    },
+    "ftl-162": {
+      "source": "Hermes Missile",
+      "selected": "Raketa Hermes"
+    },
+    "ftl-164": {
+      "source": "Pegasus Missile",
+      "selected": "Raketa Pegasus"
+    },
+    "ftl-170": {
+      "source": "The Kestrel",
+      "selected": "Poštolka"
+    },
+    "ftl-171": {
+      "source": "Red-Tail",
+      "selected": "Rudoocas"
+    },
+    "ftl-172": {
+      "source": "The Swallow",
+      "selected": "Vlaštovka"
+    },
+    "ftl-173": {
+      "source": "The Torus",
+      "selected": "Torus"
+    },
+    "ftl-174": {
+      "source": "The Vortex",
+      "selected": "Vír"
+    },
+    "ftl-175": {
+      "source": "Tetragon",
+      "selected": "Tetragon"
+    },
+    "ftl-176": {
+      "source": "The Osprey",
+      "selected": "Orlovec"
+    },
+    "ftl-178": {
+      "source": "The Fregatidae",
+      "selected": "Fregatky"
+    },
+    "ftl-179": {
+      "source": "The Adjudicator",
+      "selected": "Soudce"
+    },
+    "ftl-182": {
+      "source": "The Gila Monster",
+      "selected": "Korovec jedovatý"
+    },
+    "ftl-183": {
+      "source": "The Basilisk",
+      "selected": "Bazilišek"
+    },
+    "ftl-185": {
+      "source": "Man of War",
+      "selected": "Man of War"
+    },
+    "ftl-186": {
+      "source": "The Stormwalker",
+      "selected": "Bouřný poutník"
+    },
+    "ftl-188": {
+      "source": "Bulwark",
+      "selected": "Hradba"
+    },
+    "ftl-190": {
+      "source": "Tektite",
+      "selected": "Tektit"
+    },
+    "ftl-195": {
+      "source": "Carnelian",
+      "selected": "Karneol"
+    },
+    "ftl-197": {
+      "source": "The Shrike",
+      "selected": "Ťuhýk"
+    },
+    "ftl-236": {
+      "source": "Captain Nights",
+      "selected": "Kapitán Nights"
+    },
+    "ftl-237": {
+      "source": "The Black Raven",
+      "selected": "Černý krkavec"
+    },
+    "ftl-239": {
+      "source": "Slug Empire Overseer",
+      "selected": "Dohlížitel Slimáčí říše"
+    },
+    "ftl-240": {
+      "source": "Great Eye",
+      "selected": "Velké oko"
+    },
+    "ftl-241": {
+      "source": "Zoltan elder",
+      "selected": "Zoltanský stařešina"
+    },
+    "ftl-249": {
+      "source": "Uncle Joe's Fix-it Shop",
+      "selected": "Opravna strýčka Joea"
+    },
+    "ftl-250": {
+      "source": "Casvagarian Sea Slug",
+      "selected": "Kasvagarský mořský slimák"
+    },
+    "ftl-251": {
+      "source": "Plutonian Shrimp Stew",
+      "selected": "Plutonské krevetové ragú"
+    },
+    "ftl-274": {
+      "source": "Anonymous event speakers",
+      "selected": "Anonymní mluvčí v událostech"
+    },
+    "ftl-276": {
+      "source": "Zoltan peace envoy",
+      "selected": "Zoltanský mírový vyslanec"
+    },
+    "ftl-277": {
+      "source": "Crystalline scientist",
+      "selected": "Krystalínský vědec"
+    },
+    "ftl-278": {
+      "source": "Stranded survivor",
+      "selected": "Uvízlý přeživší"
+    },
+    "ftl-279": {
+      "source": "Automated warning",
+      "selected": "Automatické varování"
+    }
+  },
+  "editorialEvidence": "Two actual author self-review layers recorded by the locale task; no independent review is claimed.",
+  "wordingChangedByCoordinator": false,
+  "publication": "authorized by the owner after completion; not yet applied"
+}

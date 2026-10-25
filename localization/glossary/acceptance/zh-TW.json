@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh-TW",
+  "entries": 279,
+  "status": "accepted",
+  "sourceFingerprint": "97a1dc0e374d8838b4e7461593a288864a56a1c3e9f8c690b697570ed18a8e46",
+  "translationFileSha256": "541df0680cb9078b1c017de700238732dca1a25f6c5a037ed97482d53f0a8150",
+  "reviewFileSha256": "cf2cc46383d64cdb78ad46a84060ae98a8f34b900fa7ea1559f49a7c40daa681",
+  "decisionsFileSha256": "59e84e2768cd9cab316b09ea424dc3208aee44ad77bd9eab92a01dc15638649e",
+  "namePolicySha256": "4f04fdd0fd9c2f1b89a7c686700e401c7993d2f98f9c3f07f1b296fad8570e8e",
+  "authority": "Owner explicitly delegated final name choices across all 22 locales to this coordinator.",
+  "decision": "Accept the reviewed candidate renderings, with surname retention for Captain Nights. The es-419, hu and sr alternatives were applied by Sol 6.1 High CLI repair tasks and reread in both affected editorial layers.",
+  "selectedNames": {
+    "ftl-001": {
+      "source": "Captain",
+      "selected": "艦長"
+    },
+    "ftl-002": {
+      "source": "KazaaakplethKilik",
+      "selected": "卡札克普勒斯基利克"
+    },
+    "ftl-003": {
+      "source": "Ruwen",
+      "selected": "魯文"
+    },
+    "ftl-004": {
+      "source": "Ariadne",
+      "selected": "阿莉雅德妮"
+    },
+    "ftl-005": {
+      "source": "Slocknog",
+      "selected": "斯洛克諾格"
+    },
+    "ftl-006": {
+      "source": "Robert Smith",
+      "selected": "羅伯特・史密斯"
+    },
+    "ftl-007": {
+      "source": "Virus",
+      "selected": "病毒"
+    },
+    "ftl-008": {
+      "source": "Envoy",
+      "selected": "使節"
+    },
+    "ftl-009": {
+      "source": "Translator",
+      "selected": "翻譯器"
+    },
+    "ftl-010": {
+      "source": "Admiral Tully",
+      "selected": "塔利上將"
+    },
+    "ftl-011": {
+      "source": "General Turzil",
+      "selected": "圖爾齊爾將軍"
+    },
+    "ftl-012": {
+      "source": "Grand Basilisk",
+      "selected": "大巴西利斯克"
+    },
+    "ftl-013": {
+      "source": "Chief Aid",
+      "selected": "首席助理"
+    },
+    "ftl-014": {
+      "source": "Charlie",
+      "selected": "查理"
+    },
+    "ftl-015": {
+      "source": "Dr. Jones",
+      "selected": "瓊斯博士"
+    },
+    "ftl-019": {
+      "source": "Rockman",
+      "selected": "岩石族"
+    },
+    "ftl-072": {
+      "source": "Numa V",
+      "selected": "努瑪 V"
+    },
+    "ftl-073": {
+      "source": "Vrachos IV",
+      "selected": "弗拉霍斯 IV"
+    },
+    "ftl-076": {
+      "source": "Backup DNA Bank",
+      "selected": "備用 DNA 庫"
+    },
+    "ftl-121": {
+      "source": "Halberd Beam",
+      "selected": "戰戟光束"
+    },
+    "ftl-122": {
+      "source": "Glaive Beam",
+      "selected": "長刀光束"
+    },
+    "ftl-126": {
+      "source": "Pike Beam",
+      "selected": "長槍光束"
+    },
+    "ftl-152": {
+      "source": "Chain Vulcan",
+      "selected": "連鎖火神炮"
+    },
+    "ftl-160": {
+      "source": "Leto Missiles",
+      "selected": "勒托飛彈"
+    },
+    "ftl-161": {
+      "source": "Artemis Missiles",
+      "selected": "阿提米絲飛彈"
+    },
+    "ftl-162": {
+      "source": "Hermes Missile",
+      "selected": "赫密斯飛彈"
+    },
+    "ftl-164": {
+      "source": "Pegasus Missile",
+      "selected": "飛馬飛彈"
+    },
+    "ftl-166": {
+      "source": "Swarm Missiles",
+      "selected": "蜂群飛彈"
+    },
+    "ftl-170": {
+      "source": "The Kestrel",
+      "selected": "紅隼號"
+    },
+    "ftl-171": {
+      "source": "Red-Tail",
+      "selected": "紅尾號"
+    },
+    "ftl-172": {
+      "source": "The Swallow",
+      "selected": "燕子號"
+    },
+    "ftl-173": {
+      "source": "The Torus",
+      "selected": "環面號"
+    },
+    "ftl-174": {
+      "source": "The Vortex",
+      "selected": "渦旋號"
+    },
+    "ftl-175": {
+      "source": "Tetragon",
+      "selected": "四邊形號"
+    },
+    "ftl-176": {
+      "source": "The Osprey",
+      "selected": "魚鷹號"
+    },
+    "ftl-177": {
+      "source": "Nisos",
+      "selected": "尼索斯號"
+    },
+    "ftl-178": {
+      "source": "The Fregatidae",
+      "selected": "軍艦鳥號"
+    },
+    "ftl-179": {
+      "source": "The Adjudicator",
+      "selected": "裁決者號"
+    },
+    "ftl-180": {
+      "source": "Noether",
+      "selected": "諾特號"
+    },
+    "ftl-181": {
+      "source": "Cerenkov",
+      "selected": "切倫科夫號"
+    },
+    "ftl-182": {
+      "source": "The Gila Monster",
+      "selected": "希拉毒蜥號"
+    },
+    "ftl-183": {
+      "source": "The Basilisk",
+      "selected": "巴西利斯克號"
+    },
+    "ftl-184": {
+      "source": "The Theseus",
+      "selected": "忒修斯號"
+    },
+    "ftl-185": {
+      "source": "Man of War",
+      "selected": "戰艦號"
+    },
+    "ftl-186": {
+      "source": "The Stormwalker",
+      "selected": "風暴行者號"
+    },
+    "ftl-187": {
+      "source": "Ariolimax",
+      "selected": "阿里奧利馬克斯號"
+    },
+    "ftl-188": {
+      "source": "Bulwark",
+      "selected": "堡壘號"
+    },
+    "ftl-189": {
+      "source": "Shivan",
+      "selected": "希凡號"
+    },
+    "ftl-190": {
+      "source": "Tektite",
+      "selected": "玻隕石號"
+    },
+    "ftl-191": {
+      "source": "The Nesasio",
+      "selected": "涅薩西奧號"
+    },
+    "ftl-192": {
+      "source": "DA-SR 12",
+      "selected": "DA-SR 12"
+    },
+    "ftl-193": {
+      "source": "Simo-H",
+      "selected": "Simo-H"
+    },
+    "ftl-194": {
+      "source": "Bravais",
+      "selected": "布拉維號"
+    },
+    "ftl-195": {
+      "source": "Carnelian",
+      "selected": "紅玉髓號"
+    },
+    "ftl-196": {
+      "source": "Kruos",
+      "selected": "克魯奧斯號"
+    },
+    "ftl-197": {
+      "source": "The Shrike",
+      "selected": "伯勞號"
+    },
+    "ftl-209": {
+      "source": "The Last Stand",
+      "selected": "最後一戰"
+    },
+    "ftl-236": {
+      "source": "Captain Nights",
+      "selected": "奈茲船長"
+    },
+    "ftl-237": {
+      "source": "The Black Raven",
+      "selected": "黑渡鴉號"
+    },
+    "ftl-239": {
+      "source": "Slug Empire Overseer",
+      "selected": "蛞蝓帝國監察官"
+    },
+    "ftl-240": {
+      "source": "Great Eye",
+      "selected": "巨眼"
+    },
+    "ftl-241": {
+      "source": "Zoltan elder",
+      "selected": "佐爾坦長者"
+    },
+    "ftl-243": {
+      "source": "Anti-Ship Battery",
+      "selected": "反艦炮台"
+    },
+    "ftl-245": {
+      "source": "Federation Terraforming Team C12",
+      "selected": "聯邦地球化小組 C12"
+    },
+    "ftl-246": {
+      "source": "Natural Mineral Protection Act",
+      "selected": "天然礦物保護法"
+    },
+    "ftl-247": {
+      "source": "FHA Act 22",
+      "selected": "FHA 第 22 號法"
+    },
+    "ftl-248": {
+      "source": "Quarantine Level 5",
+      "selected": "隔離等級 5"
+    },
+    "ftl-249": {
+      "source": "Uncle Joe's Fix-it Shop",
+      "selected": "喬叔叔修理店"
+    },
+    "ftl-250": {
+      "source": "Casvagarian Sea Slug",
+      "selected": "卡斯瓦加利亞海蛞蝓"
+    },
+    "ftl-251": {
+      "source": "Plutonian Shrimp Stew",
+      "selected": "冥王星蝦燉湯"
+    },
+    "ftl-252": {
+      "source": "ABADOTH",
+      "selected": "ABADOTH"
+    },
+    "ftl-253": {
+      "source": "ABATODH",
+      "selected": "ABATODH"
+    },
+    "ftl-254": {
+      "source": "ANODYNE",
+      "selected": "ANODYNE"
+    },
+    "ftl-274": {
+      "source": "Anonymous event speakers",
+      "selected": "匿名事件發言者"
+    },
+    "ftl-277": {
+      "source": "Crystalline scientist",
+      "selected": "水晶族科學家"
+    },
+    "ftl-278": {
+      "source": "Stranded survivor",
+      "selected": "受困倖存者"
+    },
+    "ftl-279": {
+      "source": "Automated warning",
+      "selected": "自動警告"
+    }
+  },
+  "editorialEvidence": "Two actual author self-review layers recorded by the locale task; no independent review is claimed.",
+  "wordingChangedByCoordinator": false,
+  "publication": "authorized by the owner after completion; not yet applied"
+}

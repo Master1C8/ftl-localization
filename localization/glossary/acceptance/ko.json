@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "locale": "ko",
+  "entries": 279,
+  "status": "accepted",
+  "sourceFingerprint": "97a1dc0e374d8838b4e7461593a288864a56a1c3e9f8c690b697570ed18a8e46",
+  "translationFileSha256": "1304f5b6d323fee4303b39da9171abdefafb1084e9c927505eabc8a8825c3b2c",
+  "reviewFileSha256": "89e08d845dde644283a787463dd032fc3eff938df8c7272ec02c81652780ad6d",
+  "decisionsFileSha256": "610c1bf4c996f6e2f73aa399bb5c8e32a5b8f81dae042252d09fd398abe3d33f",
+  "namePolicySha256": "4f04fdd0fd9c2f1b89a7c686700e401c7993d2f98f9c3f07f1b296fad8570e8e",
+  "authority": "Owner explicitly delegated final name choices across all 22 locales to this coordinator.",
+  "decision": "Accept the reviewed candidate renderings, with surname retention for Captain Nights. The es-419, hu and sr alternatives were applied by Sol 6.1 High CLI repair tasks and reread in both affected editorial layers.",
+  "selectedNames": {
+    "ftl-001": {
+      "source": "Captain",
+      "selected": "함장"
+    },
+    "ftl-007": {
+      "source": "Virus",
+      "selected": "바이러스"
+    },
+    "ftl-008": {
+      "source": "Envoy",
+      "selected": "특사"
+    },
+    "ftl-009": {
+      "source": "Translator",
+      "selected": "통역사"
+    },
+    "ftl-010": {
+      "source": "Admiral Tully",
+      "selected": "툴리 제독"
+    },
+    "ftl-011": {
+      "source": "General Turzil",
+      "selected": "투르질 장군"
+    },
+    "ftl-012": {
+      "source": "Grand Basilisk",
+      "selected": "대바실리스크"
+    },
+    "ftl-013": {
+      "source": "Chief Aid",
+      "selected": "수석 보좌관"
+    },
+    "ftl-015": {
+      "source": "Dr. Jones",
+      "selected": "존스 박사"
+    },
+    "ftl-170": {
+      "source": "The Kestrel",
+      "selected": "케스트럴"
+    },
+    "ftl-171": {
+      "source": "Red-Tail",
+      "selected": "레드테일"
+    },
+    "ftl-172": {
+      "source": "The Swallow",
+      "selected": "스왈로"
+    },
+    "ftl-173": {
+      "source": "The Torus",
+      "selected": "토러스"
+    },
+    "ftl-174": {
+      "source": "The Vortex",
+      "selected": "보텍스"
+    },
+    "ftl-175": {
+      "source": "Tetragon",
+      "selected": "테트라곤"
+    },
+    "ftl-176": {
+      "source": "The Osprey",
+      "selected": "오스프리"
+    },
+    "ftl-178": {
+      "source": "The Fregatidae",
+      "selected": "프레가티다이"
+    },
+    "ftl-179": {
+      "source": "The Adjudicator",
+      "selected": "애드주디케이터"
+    },
+    "ftl-182": {
+      "source": "The Gila Monster",
+      "selected": "힐라 몬스터"
+    },
+    "ftl-183": {
+      "source": "The Basilisk",
+      "selected": "바실리스크"
+    },
+    "ftl-185": {
+      "source": "Man of War",
+      "selected": "맨 오브 워"
+    },
+    "ftl-186": {
+      "source": "The Stormwalker",
+      "selected": "스톰워커"
+    },
+    "ftl-188": {
+      "source": "Bulwark",
+      "selected": "불워크"
+    },
+    "ftl-190": {
+      "source": "Tektite",
+      "selected": "텍타이트"
+    },
+    "ftl-195": {
+      "source": "Carnelian",
+      "selected": "카넬리언"
+    },
+    "ftl-197": {
+      "source": "The Shrike",
+      "selected": "슈라이크"
+    },
+    "ftl-198": {
+      "source": "Kestrel Cruiser",
+      "selected": "케스트럴 순양함"
+    },
+    "ftl-209": {
+      "source": "The Last Stand",
+      "selected": "최후의 항전"
+    },
+    "ftl-227": {
+      "source": "Auto-Assault",
+      "selected": "자동 강습함"
+    },
+    "ftl-228": {
+      "source": "Auto-Scout",
+      "selected": "자동 정찰함"
+    },
+    "ftl-229": {
+      "source": "Auto-Hacker",
+      "selected": "자동 해킹함"
+    },
+    "ftl-230": {
+      "source": "Auto-Surveyor",
+      "selected": "자동 조사함"
+    },
+    "ftl-231": {
+      "source": "Rebel Rigger",
+      "selected": "반군 드론 모함"
+    },
+    "ftl-232": {
+      "source": "Rebel Fighter",
+      "selected": "반군 전투함"
+    },
+    "ftl-233": {
+      "source": "Elite Fighter",
+      "selected": "정예 전투함"
+    },
+    "ftl-234": {
+      "source": "Rebel Transport",
+      "selected": "반군 수송함"
+    },
+    "ftl-235": {
+      "source": "Flagship Construction",
+      "selected": "건조 중인 기함"
+    },
+    "ftl-236": {
+      "source": "Captain Nights",
+      "selected": "나이츠 함장"
+    },
+    "ftl-237": {
+      "source": "The Black Raven",
+      "selected": "블랙 레이븐"
+    },
+    "ftl-239": {
+      "source": "Slug Empire Overseer",
+      "selected": "슬러그 제국 감독관"
+    },
+    "ftl-240": {
+      "source": "Great Eye",
+      "selected": "위대한 눈"
+    },
+    "ftl-241": {
+      "source": "Zoltan elder",
+      "selected": "졸탄 장로"
+    },
+    "ftl-249": {
+      "source": "Uncle Joe's Fix-it Shop",
+      "selected": "조 아저씨의 수리점"
+    },
+    "ftl-277": {
+      "source": "Crystalline scientist",
+      "selected": "크리스탈 과학자"
+    }
+  },
+  "editorialEvidence": "Two actual author self-review layers recorded by the locale task; no independent review is claimed.",
+  "wordingChangedByCoordinator": false,
+  "publication": "authorized by the owner after completion; not yet applied"
+}

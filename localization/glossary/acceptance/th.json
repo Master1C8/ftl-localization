@@ -1,0 +1,334 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "entries": 279,
+  "status": "accepted",
+  "sourceFingerprint": "97a1dc0e374d8838b4e7461593a288864a56a1c3e9f8c690b697570ed18a8e46",
+  "translationFileSha256": "0b57ffee9d7ca7901c0f2a110b318ed281d30f6a44d18329ff6409bddbdf6c4e",
+  "reviewFileSha256": "07b777ae51ae9fd317b52d03f157087d6b890daff8bb13d1bfabc68f00faae54",
+  "decisionsFileSha256": "286818f32443ae4300a5619281412c0debb14bbfa18faac4ff0d4013762501b5",
+  "namePolicySha256": "4f04fdd0fd9c2f1b89a7c686700e401c7993d2f98f9c3f07f1b296fad8570e8e",
+  "authority": "Owner explicitly delegated final name choices across all 22 locales to this coordinator.",
+  "decision": "Accept the reviewed candidate renderings, with surname retention for Captain Nights. The es-419, hu and sr alternatives were applied by Sol 6.1 High CLI repair tasks and reread in both affected editorial layers.",
+  "selectedNames": {
+    "ftl-002": {
+      "source": "KazaaakplethKilik",
+      "selected": "คาซ้าคเพลธคิลิก"
+    },
+    "ftl-003": {
+      "source": "Ruwen",
+      "selected": "รูเวน"
+    },
+    "ftl-004": {
+      "source": "Ariadne",
+      "selected": "อาริแอดนี"
+    },
+    "ftl-005": {
+      "source": "Slocknog",
+      "selected": "สล็อกน็อก"
+    },
+    "ftl-006": {
+      "source": "Robert Smith",
+      "selected": "โรเบิร์ต สมิธ"
+    },
+    "ftl-007": {
+      "source": "Virus",
+      "selected": "ไวรัส"
+    },
+    "ftl-008": {
+      "source": "Envoy",
+      "selected": "ทูต"
+    },
+    "ftl-009": {
+      "source": "Translator",
+      "selected": "ตัวแปลภาษา"
+    },
+    "ftl-010": {
+      "source": "Admiral Tully",
+      "selected": "พลเรือเอกทัลลี"
+    },
+    "ftl-011": {
+      "source": "General Turzil",
+      "selected": "นายพลเทอร์ซิล"
+    },
+    "ftl-012": {
+      "source": "Grand Basilisk",
+      "selected": "มหาบาซิลิสก์"
+    },
+    "ftl-013": {
+      "source": "Chief Aid",
+      "selected": "หัวหน้าผู้ช่วย"
+    },
+    "ftl-014": {
+      "source": "Charlie",
+      "selected": "ชาร์ลี"
+    },
+    "ftl-015": {
+      "source": "Dr. Jones",
+      "selected": "ดร. โจนส์"
+    },
+    "ftl-061": {
+      "source": "Distress Beacon",
+      "selected": "สัญญาณขอความช่วยเหลือ"
+    },
+    "ftl-067": {
+      "source": "Advanced Edition",
+      "selected": "Advanced Edition"
+    },
+    "ftl-072": {
+      "source": "Numa V",
+      "selected": "นูมา V"
+    },
+    "ftl-073": {
+      "source": "Vrachos IV",
+      "selected": "วราคอส IV"
+    },
+    "ftl-131": {
+      "source": "Healing Burst",
+      "selected": "กระสุนรักษา"
+    },
+    "ftl-132": {
+      "source": "Repair Burst",
+      "selected": "กระสุนซ่อมแซม"
+    },
+    "ftl-136": {
+      "source": "Crystal Burst Mark I",
+      "selected": "ปืนผลึกชุดรุ่น I"
+    },
+    "ftl-137": {
+      "source": "Crystal Burst Mark II",
+      "selected": "ปืนผลึกชุดรุ่น II"
+    },
+    "ftl-147": {
+      "source": "Dual Shot Laser",
+      "selected": "เลเซอร์คู่"
+    },
+    "ftl-148": {
+      "source": "Burst Laser Mark I",
+      "selected": "เลเซอร์ชุดรุ่น I"
+    },
+    "ftl-149": {
+      "source": "Burst Laser Mark II",
+      "selected": "เลเซอร์ชุดรุ่น II"
+    },
+    "ftl-150": {
+      "source": "Burst Laser Mark III",
+      "selected": "เลเซอร์ชุดรุ่น III"
+    },
+    "ftl-151": {
+      "source": "Chain Burst Laser",
+      "selected": "เลเซอร์ชุดต่อเนื่อง"
+    },
+    "ftl-160": {
+      "source": "Leto Missiles",
+      "selected": "ขีปนาวุธลีโต"
+    },
+    "ftl-161": {
+      "source": "Artemis Missiles",
+      "selected": "ขีปนาวุธอาร์ทิมิส"
+    },
+    "ftl-162": {
+      "source": "Hermes Missile",
+      "selected": "ขีปนาวุธเฮอร์มีส"
+    },
+    "ftl-164": {
+      "source": "Pegasus Missile",
+      "selected": "ขีปนาวุธเพกาซัส"
+    },
+    "ftl-170": {
+      "source": "The Kestrel",
+      "selected": "เหยี่ยวเคสเตรล"
+    },
+    "ftl-171": {
+      "source": "Red-Tail",
+      "selected": "หางแดง"
+    },
+    "ftl-172": {
+      "source": "The Swallow",
+      "selected": "นางแอ่น"
+    },
+    "ftl-173": {
+      "source": "The Torus",
+      "selected": "โทรัส"
+    },
+    "ftl-174": {
+      "source": "The Vortex",
+      "selected": "วังวน"
+    },
+    "ftl-175": {
+      "source": "Tetragon",
+      "selected": "สี่เหลี่ยม"
+    },
+    "ftl-176": {
+      "source": "The Osprey",
+      "selected": "เหยี่ยวออสเพรย์"
+    },
+    "ftl-177": {
+      "source": "Nisos",
+      "selected": "นีซอส"
+    },
+    "ftl-178": {
+      "source": "The Fregatidae",
+      "selected": "ฟรีกาทิดี"
+    },
+    "ftl-179": {
+      "source": "The Adjudicator",
+      "selected": "ผู้ชี้ขาด"
+    },
+    "ftl-180": {
+      "source": "Noether",
+      "selected": "นือเทอร์"
+    },
+    "ftl-181": {
+      "source": "Cerenkov",
+      "selected": "เชเรนคอฟ"
+    },
+    "ftl-182": {
+      "source": "The Gila Monster",
+      "selected": "กิลามอนสเตอร์"
+    },
+    "ftl-183": {
+      "source": "The Basilisk",
+      "selected": "บาซิลิสก์"
+    },
+    "ftl-184": {
+      "source": "The Theseus",
+      "selected": "ธีเซียส"
+    },
+    "ftl-185": {
+      "source": "Man of War",
+      "selected": "เรือรบ"
+    },
+    "ftl-186": {
+      "source": "The Stormwalker",
+      "selected": "ผู้ย่างพายุ"
+    },
+    "ftl-187": {
+      "source": "Ariolimax",
+      "selected": "อาริโอลิแมกซ์"
+    },
+    "ftl-188": {
+      "source": "Bulwark",
+      "selected": "ปราการ"
+    },
+    "ftl-189": {
+      "source": "Shivan",
+      "selected": "ชีวาน"
+    },
+    "ftl-190": {
+      "source": "Tektite",
+      "selected": "เทกไทต์"
+    },
+    "ftl-191": {
+      "source": "The Nesasio",
+      "selected": "เนซาซิโอ"
+    },
+    "ftl-192": {
+      "source": "DA-SR 12",
+      "selected": "DA-SR 12"
+    },
+    "ftl-193": {
+      "source": "Simo-H",
+      "selected": "ซีโม-เอช"
+    },
+    "ftl-194": {
+      "source": "Bravais",
+      "selected": "บราเวส์"
+    },
+    "ftl-195": {
+      "source": "Carnelian",
+      "selected": "คาร์เนเลียน"
+    },
+    "ftl-196": {
+      "source": "Kruos",
+      "selected": "ครูออส"
+    },
+    "ftl-197": {
+      "source": "The Shrike",
+      "selected": "นกอีเสือ"
+    },
+    "ftl-198": {
+      "source": "Kestrel Cruiser",
+      "selected": "ยานลาดตระเวนเคสเตรล"
+    },
+    "ftl-209": {
+      "source": "The Last Stand",
+      "selected": "ยืนหยัดครั้งสุดท้าย"
+    },
+    "ftl-236": {
+      "source": "Captain Nights",
+      "selected": "กัปตันไนตส์"
+    },
+    "ftl-237": {
+      "source": "The Black Raven",
+      "selected": "อีกาดำ"
+    },
+    "ftl-239": {
+      "source": "Slug Empire Overseer",
+      "selected": "ผู้ตรวจการจักรวรรดิสลัก"
+    },
+    "ftl-240": {
+      "source": "Great Eye",
+      "selected": "มหาจักษุ"
+    },
+    "ftl-241": {
+      "source": "Zoltan elder",
+      "selected": "ผู้อาวุโสโซลแทน"
+    },
+    "ftl-243": {
+      "source": "Anti-Ship Battery",
+      "selected": "ปืนใหญ่ต่อต้านยาน"
+    },
+    "ftl-244": {
+      "source": "Federation-Mantis War",
+      "selected": "สงครามสหพันธรัฐ–แมนทิส"
+    },
+    "ftl-245": {
+      "source": "Federation Terraforming Team C12",
+      "selected": "ทีมปรับสภาพดาวเคราะห์ C12 แห่งสหพันธรัฐ"
+    },
+    "ftl-246": {
+      "source": "Natural Mineral Protection Act",
+      "selected": "รัฐบัญญัติคุ้มครองแร่ธรรมชาติ"
+    },
+    "ftl-247": {
+      "source": "FHA Act 22",
+      "selected": "รัฐบัญญัติ FHA ฉบับที่ 22"
+    },
+    "ftl-248": {
+      "source": "Quarantine Level 5",
+      "selected": "การกักกันระดับ 5"
+    },
+    "ftl-249": {
+      "source": "Uncle Joe's Fix-it Shop",
+      "selected": "ร้านซ่อมลุงโจ"
+    },
+    "ftl-250": {
+      "source": "Casvagarian Sea Slug",
+      "selected": "ทากทะเลแคสวากาเรียน"
+    },
+    "ftl-251": {
+      "source": "Plutonian Shrimp Stew",
+      "selected": "สตูว์กุ้งพลูโต"
+    },
+    "ftl-252": {
+      "source": "ABADOTH",
+      "selected": "ABADOTH"
+    },
+    "ftl-253": {
+      "source": "ABATODH",
+      "selected": "ABATODH"
+    },
+    "ftl-254": {
+      "source": "ANODYNE",
+      "selected": "ANODYNE"
+    },
+    "ftl-276": {
+      "source": "Zoltan peace envoy",
+      "selected": "ทูตสันติภาพโซลแทน"
+    }
+  },
+  "editorialEvidence": "Two actual author self-review layers recorded by the locale task; no independent review is claimed.",
+  "wordingChangedByCoordinator": false,
+  "publication": "authorized by the owner after completion; not yet applied"
+}

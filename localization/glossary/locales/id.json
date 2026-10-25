@@ -1,0 +1,1118 @@
+{
+  "ftl-001": {
+    "term": "Kapten",
+    "meaning": "Peran pemain yang disapa dengan kata ganti orang kedua, Anda; narasi tidak menetapkan identitas bernama tertentu."
+  },
+  "ftl-002": {
+    "term": "KazaaakplethKilik",
+    "meaning": "Laki-laki; kata ganti sumber he/him. Pencuri dan kapten Mantis; nama awak setelah direkrut adalah Kazaaak."
+  },
+  "ftl-003": {
+    "term": "Ruwen",
+    "meaning": "Crystal yang dihidupkan kembali dari Kapsul Stasis Rusak. Gender/kata ganti belum diketahui; gunakan ungkapan netral."
+  },
+  "ftl-004": {
+    "term": "Ariadne",
+    "meaning": "Perempuan; kata ganti sumber she/her. Penumpang Rock yang menolak dinikahkan dengan Basilisk Agung."
+  },
+  "ftl-005": {
+    "term": "Slocknog",
+    "meaning": "Laki-laki; kata ganti sumber he/him. Slug yang dapat direkrut; memanjangkan bunyi s dalam dialog."
+  },
+  "ftl-006": {
+    "term": "Robert Smith",
+    "meaning": "Laki-laki; kata ganti sumber he/him. Mantis yang percaya bahwa dirinya manusia; pertahankan kekeliruan identitas dirinya ini."
+  },
+  "ftl-007": {
+    "term": "Virus",
+    "meaning": "Virus komputer yang dapat membentuk kembali seorang awak Engi; juga nama awak yang direkrut itu. Gender/kata ganti belum diketahui; gunakan ungkapan netral."
+  },
+  "ftl-008": {
+    "term": "Utusan",
+    "meaning": "Wakil perdamaian Zoltan yang dapat direkrut. Gender/kata ganti belum diketahui; gunakan ungkapan netral."
+  },
+  "ftl-009": {
+    "term": "Penerjemah",
+    "meaning": "Lanius yang dapat direkrut, yang disangka sebagai alat penerjemah. Gender/kata ganti belum diketahui; gunakan ungkapan netral."
+  },
+  "ftl-010": {
+    "term": "Laksamana Tully",
+    "meaning": "Laksamana Federasi pada pengarahan terakhir. Gender/kata ganti belum diketahui; gunakan ungkapan netral."
+  },
+  "ftl-011": {
+    "term": "Jenderal Turzil",
+    "meaning": "Jenderal Brigade Engi pada pengarahan terakhir. Gender/kata ganti belum diketahui; gunakan ungkapan netral."
+  },
+  "ftl-012": {
+    "term": "Basilisk Agung",
+    "meaning": "Laki-laki; kata ganti sumber his. Penguasa Rock dan calon suami Ariadne; berbeda dari kapal The Basilisk."
+  },
+  "ftl-013": {
+    "term": "Ajudan Kepala",
+    "meaning": "Juru bicara Basilisk Agung. Ejaan sumbernya Aid; gender/kata ganti belum diketahui; gunakan ungkapan netral."
+  },
+  "ftl-014": {
+    "term": "Charlie",
+    "meaning": "Laki-laki; kata ganti sumber he/him pada cabang cerita penyintas yang terdampar. Nama rekrutan yang digunakan dalam beberapa hasil alternatif kisah penyintas."
+  },
+  "ftl-015": {
+    "term": "Dr. Jones",
+    "meaning": "Penyintas stasiun yang diselamatkan; gender/kata ganti belum diketahui; gunakan ungkapan netral."
+  },
+  "ftl-016": {
+    "term": "Manusia",
+    "meaning": "Spesies awak; mempelajari keterampilan sedikit lebih cepat."
+  },
+  "ftl-017": {
+    "term": "Engi",
+    "meaning": "Ahli perbaikan; sumber tidak memastikan apakah mereka bersifat organik atau mekanis."
+  },
+  "ftl-018": {
+    "term": "Mantis",
+    "meaning": "Spesies petarung yang kuat dalam pertempuran jarak dekat, bergerak cepat, dan lambat memperbaiki."
+  },
+  "ftl-019": {
+    "term": "Rockman",
+    "meaning": "Bentuk tunggal Rockmen; juga disebut Rock. Spesies awak yang kebal api dan bergerak lambat."
+  },
+  "ftl-020": {
+    "term": "Slug",
+    "meaning": "Spesies awak telepatis yang mendeteksi makhluk hidup dan kebal terhadap Kendali Pikiran."
+  },
+  "ftl-021": {
+    "term": "Zoltan",
+    "meaning": "Spesies awak berbasis energi yang memasok daya ke sistem yang ditempatinya."
+  },
+  "ftl-022": {
+    "term": "Crystal",
+    "meaning": "Kerabat kuno Rockmen, juga disebut Makhluk Kristalin; memiliki kemampuan Penguncian."
+  },
+  "ftl-023": {
+    "term": "Lanius",
+    "meaning": "Spesies anaerob pemulung logam; menguras oksigen ruangan dan dapat hidup tanpanya."
+  },
+  "ftl-024": {
+    "term": "Federasi",
+    "meaning": "Organisasi politik/militer sekutu pemain; juga disebut Federasi Galaksi."
+  },
+  "ftl-025": {
+    "term": "Pemberontak",
+    "meaning": "Faksi pemberontak yang mengejar pemain dan melawan Federasi."
+  },
+  "ftl-026": {
+    "term": "Armada Pemberontak",
+    "meaning": "Pasukan pengejar yang bergerak maju melintasi peta suar."
+  },
+  "ftl-027": {
+    "term": "Brigade Engi",
+    "meaning": "Pasukan yang diwakili Jenderal Turzil pada pengarahan terakhir."
+  },
+  "ftl-028": {
+    "term": "Kapal Bendera Pemberontak",
+    "meaning": "Kapal perang musuh terakhir; menghancurkannya adalah tujuan misi."
+  },
+  "ftl-029": {
+    "term": "Penggerak FTL",
+    "meaning": "Penggerak lebih cepat daripada cahaya yang digunakan untuk lompatan antarsuar."
+  },
+  "ftl-030": {
+    "term": "Bahan Bakar FTL",
+    "meaning": "Bahan habis pakai untuk Penggerak FTL; satu unit per lompatan."
+  },
+  "ftl-031": {
+    "term": "Rongsokan",
+    "meaning": "Material hasil pemulungan yang menjadi mata uang utama untuk pembelian dan peningkatan."
+  },
+  "ftl-032": {
+    "term": "Rudal",
+    "meaning": "Sumber daya amunisi bersama yang dikonsumsi senjata rudal dan sebagian besar bom."
+  },
+  "ftl-033": {
+    "term": "Komponen Drone",
+    "meaning": "Sumber daya yang dihabiskan untuk mengerahkan drone dari skemanya atau meluncurkan Peretasan."
+  },
+  "ftl-034": {
+    "term": "Reaktor",
+    "meaning": "Sumber pasokan daya yang dapat dialokasikan ke sistem; subsistem tidak memerlukan alokasi daya reaktor."
+  },
+  "ftl-035": {
+    "term": "Baterai Cadangan",
+    "meaning": "Subsistem yang memasok daya tambahan sementara selama 30 detik."
+  },
+  "ftl-036": {
+    "term": "Penyamaran",
+    "meaning": "Sistem yang meningkatkan peluang mengelak dan mencegah penguncian sasaran oleh senjata musuh saat aktif."
+  },
+  "ftl-037": {
+    "term": "Ruang Kloning",
+    "meaning": "Mengkloning awak yang mati dengan penalti keterampilan; memberikan penyembuhan pasif saat melompat. Menggantikan Ruang Medis."
+  },
+  "ftl-038": {
+    "term": "Sistem Pintu",
+    "meaning": "Mengendalikan pintu; peningkatannya menghasilkan pintu tahan ledakan yang menghambat penyusup dan penyebaran api."
+  },
+  "ftl-039": {
+    "term": "Kendali Drone",
+    "meaning": "Sistem yang memasok daya ke drone yang dikerahkan."
+  },
+  "ftl-040": {
+    "term": "Mesin",
+    "meaning": "Sistem yang memungkinkan pengisian FTL dan turut meningkatkan peluang mengelak."
+  },
+  "ftl-041": {
+    "term": "Peretasan",
+    "meaning": "Gangguan berbasis drone terhadap satu sistem sasaran; juga mengunci pintu ruangan tersebut."
+  },
+  "ftl-042": {
+    "term": "Ruang Medis",
+    "meaning": "Sistem ruangan yang menyembuhkan awak kawan di dalamnya; tidak dapat dipasang bersamaan dengan Ruang Kloning."
+  },
+  "ftl-043": {
+    "term": "Kendali Pikiran",
+    "meaning": "Sistem yang mengubah sementara seorang awak musuh yang memenuhi syarat menjadi sekutu; Slug kebal."
+  },
+  "ftl-044": {
+    "term": "Oksigen",
+    "meaning": "Sistem penunjang kehidupan yang mengisi kembali udara layak hirup di kapal."
+  },
+  "ftl-045": {
+    "term": "Kemudi",
+    "meaning": "Subsistem yang memungkinkan lompatan dan pengelakan; autopilot yang ditingkatkan memberikan sebagian peluang mengelak tanpa awak yang mengoperasikannya."
+  },
+  "ftl-046": {
+    "term": "Sensor",
+    "meaning": "Subsistem yang memperlihatkan bagian dalam kapal dan informasi musuh."
+  },
+  "ftl-047": {
+    "term": "Perisai",
+    "meaning": "Sistem yang menghasilkan lapisan perisai biasa, masing-masing mampu menahan satu tembakan."
+  },
+  "ftl-048": {
+    "term": "Teleporter Awak",
+    "meaning": "Sistem yang memindahkan awak untuk menyerbu kapal lain."
+  },
+  "ftl-049": {
+    "term": "Kendali Senjata",
+    "meaning": "Sistem yang memasok daya ke senjata yang terpasang."
+  },
+  "ftl-050": {
+    "term": "Berkas Artileri",
+    "meaning": "Berkas penembus perisai yang ditembakkan otomatis; berbeda dari senjata berkas yang dibidik manual."
+  },
+  "ftl-051": {
+    "term": "Artileri Flak",
+    "meaning": "Artileri yang ditembakkan otomatis dan meluncurkan tujuh proyektil flak."
+  },
+  "ftl-052": {
+    "term": "Penguncian",
+    "meaning": "Kemampuan awak Crystal yang menutup ruangan sehingga tidak dapat dimasuki atau ditinggalkan."
+  },
+  "ftl-053": {
+    "term": "Kerusakan Ion",
+    "meaning": "Kerusakan yang menonaktifkan daya sistem untuk sementara, berbeda dari kerusakan lambung atau penghancuran sistem."
+  },
+  "ftl-054": {
+    "term": "Pengelakan",
+    "meaning": "Peluang menghindari serangan yang datang dan dapat dielakkan; dipengaruhi Kemudi, Mesin, dan Penyamaran."
+  },
+  "ftl-055": {
+    "term": "Penembusan Perisai",
+    "meaning": "Kemampuan serangan melewati lapisan perisai."
+  },
+  "ftl-056": {
+    "term": "Kebocoran Lambung",
+    "meaning": "Lubang pada lambung yang membuat udara keluar; berbeda dari kerusakan lambung akibat senjata."
+  },
+  "ftl-057": {
+    "term": "Pelumpuhan",
+    "meaning": "Ketidakmampuan awak bertindak untuk sementara; berbeda dari Kendali Pikiran."
+  },
+  "ftl-058": {
+    "term": "Pulsa Peretasan",
+    "meaning": "Interval gangguan aktif dari drone peretas."
+  },
+  "ftl-059": {
+    "term": "Perisai Super",
+    "meaning": "Lapisan perisai luar khusus yang menghalangi efek seperti teleportasi, Peretasan, dan Kendali Pikiran."
+  },
+  "ftl-060": {
+    "term": "Suar",
+    "meaning": "Tujuan lompatan pada peta bintang setempat."
+  },
+  "ftl-061": {
+    "term": "Suar Darurat",
+    "meaning": "Sinyal penanda lokasi tempat seseorang mungkin membutuhkan bantuan; juga sinyal yang dapat diaktifkan pemain."
+  },
+  "ftl-062": {
+    "term": "Sektor",
+    "meaning": "Wilayah yang berisi jaringan suar setempat."
+  },
+  "ftl-063": {
+    "term": "Nebula",
+    "meaning": "Wilayah awan yang mengganggu sensor dan dapat memperlambat pengejaran armada; beberapa sektor mengurangi keuntungan bersembunyi ini."
+  },
+  "ftl-064": {
+    "term": "Badai Ion",
+    "meaning": "Badai nebula, juga disebut badai plasma, yang mengurangi kapasitas reaktor utama menjadi separuh."
+  },
+  "ftl-065": {
+    "term": "Pulsar",
+    "meaning": "Bahaya dari bintang yang menghasilkan pulsa elektromagnetik berbahaya."
+  },
+  "ftl-066": {
+    "term": "Medan Asteroid",
+    "meaning": "Wilayah ruang angkasa dengan asteroid berbahaya yang berdatangan."
+  },
+  "ftl-067": {
+    "term": "Advanced Edition",
+    "meaning": "Konten perluasan gim; berbeda dari tingkat peningkatan perlengkapan biasa."
+  },
+  "ftl-068": {
+    "term": "Augmentasi",
+    "meaning": "Peningkatan pasif kapal yang terpasang; berbeda dari sistem ruangan dan senjata yang dibawa."
+  },
+  "ftl-069": {
+    "term": "Keterampilan Awak",
+    "meaning": "Kemahiran melakukan tugas awak yang diperoleh melalui pengalaman."
+  },
+  "ftl-070": {
+    "term": "Kembali ke Pos",
+    "meaning": "Perintah untuk mengembalikan awak ke posisi yang sebelumnya disimpan."
+  },
+  "ftl-071": {
+    "term": "Lonjakan Daya",
+    "meaning": "Peringatan akan datangnya rentetan serangan kuat, termasuk serangan khusus Kapal Bendera."
+  },
+  "ftl-072": {
+    "term": "Numa V",
+    "meaning": "Dunia Rock yang terkait dengan Basilisk Agung dan peristiwa pernikahan Ariadne."
+  },
+  "ftl-073": {
+    "term": "Vrachos IV",
+    "meaning": "Dunia yang disebut dalam deskripsi spesies Rockmen."
+  },
+  "ftl-074": {
+    "term": "Pemindai Jarak Jauh",
+    "meaning": "Augmentasi yang mengungkap informasi tambahan tentang suar terdekat."
+  },
+  "ftl-075": {
+    "term": "Pengisi Ulang Otomatis",
+    "meaning": "Augmentasi yang mengurangi waktu jeda tembak senjata."
+  },
+  "ftl-076": {
+    "term": "Bank DNA Cadangan",
+    "meaning": "Augmentasi yang mempertahankan awak tersimpan saat Ruang Kloning tidak mendapat daya atau rusak."
+  },
+  "ftl-077": {
+    "term": "Pengisi Baterai",
+    "meaning": "Augmentasi yang mengurangi waktu jeda penggunaan Baterai Cadangan menjadi separuh."
+  },
+  "ftl-078": {
+    "term": "Senjata Siluman",
+    "meaning": "Augmentasi yang mencegah tembakan senjata mengganggu Penyamaran."
+  },
+  "ftl-079": {
+    "term": "Feromon Mantis",
+    "meaning": "Augmentasi yang meningkatkan kecepatan gerak awak."
+  },
+  "ftl-080": {
+    "term": "Pembalasan Kristal",
+    "meaning": "Augmentasi yang dapat meluncurkan pecahan kristal saat kapal terkena kerusakan."
+  },
+  "ftl-081": {
+    "term": "Pengacau Pertahanan",
+    "meaning": "Augmentasi yang mencegah drone pertahanan musuh memperoleh sasaran."
+  },
+  "ftl-082": {
+    "term": "Lengan Pemulih Drone",
+    "meaning": "Augmentasi yang memulihkan komponen drone yang dapat digunakan kembali setelah lompatan FTL."
+  },
+  "ftl-083": {
+    "term": "Penguat Reaktor Drone",
+    "meaning": "Augmentasi yang meningkatkan kecepatan gerak drone di dalam kapal."
+  },
+  "ftl-084": {
+    "term": "Perisai Zoltan",
+    "meaning": "Augmentasi yang memberikan perisai luar yang terisi kembali melalui lompatan FTL."
+  },
+  "ftl-085": {
+    "term": "Replikator Bahan Peledak",
+    "meaning": "Augmentasi yang memberi senjata berbasis rudal peluang untuk tidak mengonsumsi amunisi."
+  },
+  "ftl-086": {
+    "term": "Pemadam Api",
+    "meaning": "Augmentasi yang otomatis memadamkan kebakaran di kapal."
+  },
+  "ftl-087": {
+    "term": "Pelampung Pengalih Perhatian",
+    "meaning": "Augmentasi yang menunda pengejaran Pemberontak pada awal sektor."
+  },
+  "ftl-088": {
+    "term": "Penguat Pengisian FTL",
+    "meaning": "Augmentasi yang mempercepat pengisian Penggerak FTL."
+  },
+  "ftl-089": {
+    "term": "Pengacau FTL",
+    "meaning": "Augmentasi yang menunda pengisian FTL musuh."
+  },
+  "ftl-090": {
+    "term": "Navigasi FTL Lanjutan",
+    "meaning": "Augmentasi yang memungkinkan lompatan langsung ke suar yang pernah dikunjungi."
+  },
+  "ftl-091": {
+    "term": "Pelumpuh Peretasan",
+    "meaning": "Augmentasi yang melumpuhkan awak di dalam ruangan selama Pulsa Peretasan."
+  },
+  "ftl-092": {
+    "term": "Medan Ion Balik",
+    "meaning": "Augmentasi yang memberi peluang meniadakan kerusakan ion yang datang."
+  },
+  "ftl-093": {
+    "term": "Pemindai Makhluk Hidup",
+    "meaning": "Augmentasi yang mengungkap makhluk hidup bahkan tanpa Sensor yang berfungsi."
+  },
+  "ftl-094": {
+    "term": "Penyebar Bot Medis Engi",
+    "meaning": "Augmentasi yang memperluas penyembuhan Ruang Medis ke luar ruangannya dengan laju lebih rendah."
+  },
+  "ftl-095": {
+    "term": "Respirator Darurat",
+    "meaning": "Augmentasi yang mengurangi kerusakan pada awak akibat kekurangan oksigen menjadi separuh."
+  },
+  "ftl-096": {
+    "term": "Lengan Perbaikan",
+    "meaning": "Augmentasi yang menukar sebagian rongsokan yang dikumpulkan dengan perbaikan lambung."
+  },
+  "ftl-097": {
+    "term": "Pelat Rock",
+    "meaning": "Augmentasi yang terkadang meniadakan kerusakan lambung; sistem yang terkena tetap dapat rusak."
+  },
+  "ftl-098": {
+    "term": "Lengan Pemulih Rongsokan",
+    "meaning": "Augmentasi yang meningkatkan perolehan rongsokan."
+  },
+  "ftl-099": {
+    "term": "Penguat Pengisian Perisai",
+    "meaning": "Augmentasi yang mempercepat pengisian ulang perisai biasa."
+  },
+  "ftl-100": {
+    "term": "Gel Perbaikan Slug",
+    "meaning": "Augmentasi yang otomatis memperbaiki kebocoran lambung."
+  },
+  "ftl-101": {
+    "term": "Kapsul Stasis Rusak",
+    "meaning": "Artefak stasis alien yang berisi seorang Crystal; item misi, bukan peningkatan pasif yang berfungsi."
+  },
+  "ftl-102": {
+    "term": "Selubung Sistem Titanium",
+    "meaning": "Augmentasi yang terkadang meniadakan kerusakan sistem; lambung tetap dapat rusak."
+  },
+  "ftl-103": {
+    "term": "Teleportasi Rekonstruktif",
+    "meaning": "Augmentasi yang menyembuhkan awak sepenuhnya saat teleportasi."
+  },
+  "ftl-104": {
+    "term": "Pemantik Awal Senjata",
+    "meaning": "Augmentasi yang membuat senjata langsung siap setelah lompatan FTL."
+  },
+  "ftl-105": {
+    "term": "Penembus Perisai Zoltan",
+    "meaning": "Augmentasi yang memungkinkan teleportasi awak/bom dan Kendali Pikiran menembus Perisai Super."
+  },
+  "ftl-106": {
+    "term": "Drone Antitempur",
+    "meaning": "Drone yang melumpuhkan drone tempur penyerang."
+  },
+  "ftl-107": {
+    "term": "Drone Antipersonel",
+    "meaning": "Drone di dalam kapal yang melawan penyusup."
+  },
+  "ftl-108": {
+    "term": "Drone Penyerbu",
+    "meaning": "Drone yang melubangi lambung dan menyerbu kapal musuh."
+  },
+  "ftl-109": {
+    "term": "Drone Penyusup Ion",
+    "meaning": "Drone penyerbu yang mengionisasi sistem musuh."
+  },
+  "ftl-110": {
+    "term": "Drone Tempur Mark I",
+    "meaning": "Drone di luar kapal yang berulang kali menembaki kapal musuh."
+  },
+  "ftl-111": {
+    "term": "Drone Tempur Mark II",
+    "meaning": "Versi Drone Tempur Mark I yang bergerak dan menembak lebih cepat."
+  },
+  "ftl-112": {
+    "term": "Drone Berkas Antikapal I",
+    "meaning": "Drone di luar kapal yang berulang kali menyerang dengan berkas kecil."
+  },
+  "ftl-113": {
+    "term": "Drone Berkas Antikapal II",
+    "meaning": "Drone di luar kapal yang menyerang dengan berkas lebih besar daripada Drone Berkas Antikapal I."
+  },
+  "ftl-114": {
+    "term": "Drone Api Antikapal",
+    "meaning": "Drone berkas di luar kapal yang menyulut kebakaran."
+  },
+  "ftl-115": {
+    "term": "Drone Pertahanan Mark I",
+    "meaning": "Drone pertahanan yang mencegat rudal, asteroid, dan serpihan flak."
+  },
+  "ftl-116": {
+    "term": "Drone Pertahanan Mark II",
+    "meaning": "Drone pertahanan yang lebih cepat dan juga mencegat laser."
+  },
+  "ftl-117": {
+    "term": "Pengisi Ekstra Perisai",
+    "meaning": "Drone yang secara berkala membentuk lapisan perisai luar; versi modifikasinya memerlukan lebih sedikit daya."
+  },
+  "ftl-118": {
+    "term": "Drone Perbaikan Sistem",
+    "meaning": "Drone di dalam kapal yang memperbaiki sistem rusak."
+  },
+  "ftl-119": {
+    "term": "Perbaikan Lambung",
+    "meaning": "Drone yang memperbaiki kerusakan lambung dengan menghabiskan satu komponen drone."
+  },
+  "ftl-120": {
+    "term": "Berkas Mini",
+    "meaning": "Berkas kecil yang menimbulkan satu poin kerusakan per ruangan yang terkena."
+  },
+  "ftl-121": {
+    "term": "Berkas Halberd",
+    "meaning": "Berkas yang menimbulkan dua poin kerusakan per ruangan yang terkena."
+  },
+  "ftl-122": {
+    "term": "Berkas Glaive",
+    "meaning": "Berkas kuat yang menimbulkan tiga poin kerusakan per ruangan yang terkena."
+  },
+  "ftl-123": {
+    "term": "Berkas Antibio",
+    "meaning": "Berkas yang melukai awak tanpa menimbulkan kerusakan fisik pada kapal."
+  },
+  "ftl-124": {
+    "term": "Berkas Api",
+    "meaning": "Berkas yang menyulut kebakaran tanpa kerusakan fisik langsung."
+  },
+  "ftl-125": {
+    "term": "Berkas Lambung",
+    "meaning": "Berkas yang menimbulkan kerusakan lambung tambahan pada ruangan tanpa sistem."
+  },
+  "ftl-126": {
+    "term": "Berkas Pike",
+    "meaning": "Berkas berlintasan panjang yang menimbulkan satu poin kerusakan per ruangan yang terkena."
+  },
+  "ftl-127": {
+    "term": "Bom Kecil",
+    "meaning": "Bom teleportasi yang merusak sistem dan melukai awak, tetapi tidak merusak lambung; dapat menyasar kapal pemain."
+  },
+  "ftl-128": {
+    "term": "Bom Pelubang Mark I",
+    "meaning": "Bom teleportasi yang menimbulkan kerusakan sistem dan kebocoran lambung."
+  },
+  "ftl-129": {
+    "term": "Bom Pelubang Mark II",
+    "meaning": "Bom pelubang yang lebih lambat; menimbulkan lebih banyak kerusakan pada sistem dan awak dibandingkan Mark I."
+  },
+  "ftl-130": {
+    "term": "Bom Api",
+    "meaning": "Bom pembakar yang berpindah melalui teleportasi."
+  },
+  "ftl-131": {
+    "term": "Semburan Penyembuh",
+    "meaning": "Unit teleportasi yang menyembuhkan awak kawan di ruangan sasaran."
+  },
+  "ftl-132": {
+    "term": "Semburan Perbaikan",
+    "meaning": "Unit nanobot teleportasi yang memperbaiki kerusakan sistem ruangan."
+  },
+  "ftl-133": {
+    "term": "Bom Ion",
+    "meaning": "Bom teleportasi yang menimbulkan kerusakan ion pada sistem."
+  },
+  "ftl-134": {
+    "term": "Bom Penguncian Kristal",
+    "meaning": "Bom teleportasi yang menutup ruangan tanpa menimbulkan kerusakan."
+  },
+  "ftl-135": {
+    "term": "Bom Pelumpuh",
+    "meaning": "Bom teleportasi yang mengionisasi sistem dan melumpuhkan semua awak di ruangannya."
+  },
+  "ftl-136": {
+    "term": "Rentetan Kristal Mark I",
+    "meaning": "Senjata yang menembakkan dua kristal yang menembus satu lapisan perisai."
+  },
+  "ftl-137": {
+    "term": "Rentetan Kristal Mark II",
+    "meaning": "Senjata yang menembakkan tiga kristal yang menembus satu lapisan perisai."
+  },
+  "ftl-138": {
+    "term": "Kristal Berat Mark I",
+    "meaning": "Satu proyektil kristal berat yang menembus satu lapisan perisai."
+  },
+  "ftl-139": {
+    "term": "Kristal Berat Mark II",
+    "meaning": "Senjata satu kristal yang lebih kuat, menembus satu lapisan perisai, dan menyebabkan kebocoran lambung."
+  },
+  "ftl-140": {
+    "term": "Tembakan Ion",
+    "meaning": "Senjata ion satu tembakan yang menonaktifkan daya sistem."
+  },
+  "ftl-141": {
+    "term": "Ion Berat",
+    "meaning": "Senjata ion yang menimbulkan dua poin kerusakan ion per tembakan."
+  },
+  "ftl-142": {
+    "term": "Tembakan Ion Mark II",
+    "meaning": "Senjata ion satu tembakan yang mengisi ulang dengan cepat."
+  },
+  "ftl-143": {
+    "term": "Ion Berantai",
+    "meaning": "Senjata ion yang menimbulkan makin banyak kerusakan dengan penembakan berulang."
+  },
+  "ftl-144": {
+    "term": "Pengumpul Tembakan Ion",
+    "meaning": "Senjata ion yang menyimpan beberapa tembakan sebelum dilepaskan."
+  },
+  "ftl-145": {
+    "term": "Pelumpuh Ion",
+    "meaning": "Senjata ion yang juga melumpuhkan awak di ruangan yang terkena."
+  },
+  "ftl-146": {
+    "term": "Laser Pertahanan Mark I",
+    "meaning": "Senjata satu tembakan yang ditampilkan sebagai Laser Dasar pada label singkat."
+  },
+  "ftl-147": {
+    "term": "Laser Tembakan Ganda",
+    "meaning": "Senjata dua tembakan yang ditampilkan sebagai Laser Ganda pada label singkat."
+  },
+  "ftl-148": {
+    "term": "Laser Rentetan Mark I",
+    "meaning": "Varian Laser Rentetan dengan dua tembakan."
+  },
+  "ftl-149": {
+    "term": "Laser Rentetan Mark II",
+    "meaning": "Varian Laser Rentetan dengan tiga tembakan."
+  },
+  "ftl-150": {
+    "term": "Laser Rentetan Mark III",
+    "meaning": "Varian Laser Rentetan dengan lima tembakan."
+  },
+  "ftl-151": {
+    "term": "Laser Rentetan Berantai",
+    "meaning": "Laser dua tembakan yang waktu jeda tembaknya berkurang dengan penembakan berulang."
+  },
+  "ftl-152": {
+    "term": "Vulcan Berantai",
+    "meaning": "Laser satu tembakan yang makin cepat dengan penembakan berulang."
+  },
+  "ftl-153": {
+    "term": "Pengumpul Tembakan Laser",
+    "meaning": "Laser yang menyimpan hingga dua tembakan; versi modifikasi untuk pemain memerlukan lebih sedikit daya."
+  },
+  "ftl-154": {
+    "term": "Pengumpul Tembakan Laser Mark II",
+    "meaning": "Laser yang menyimpan hingga empat tembakan."
+  },
+  "ftl-155": {
+    "term": "Laser Berat Mark I",
+    "meaning": "Laser berat satu tembakan yang menimbulkan dua poin kerusakan."
+  },
+  "ftl-156": {
+    "term": "Laser Berat Penembus Mark I",
+    "meaning": "Laser berat modifikasi yang menembus satu lapisan perisai."
+  },
+  "ftl-157": {
+    "term": "Laser Berat Mark II",
+    "meaning": "Laser berat yang melepaskan dua tembakan per rentetan."
+  },
+  "ftl-158": {
+    "term": "Laser Penghancur Lambung",
+    "meaning": "Laser yang menimbulkan kerusakan lambung tambahan pada ruangan tanpa sistem."
+  },
+  "ftl-159": {
+    "term": "Laser Penghancur Lambung Mark II",
+    "meaning": "Versi Laser Penghancur Lambung dengan tiga tembakan."
+  },
+  "ftl-160": {
+    "term": "Rudal Leto",
+    "meaning": "Peluncur rudal berdaya rusak rendah."
+  },
+  "ftl-161": {
+    "term": "Rudal Artemis",
+    "meaning": "Peluncur rudal standar Federasi; varian pemain dan musuh memakai nama yang sama."
+  },
+  "ftl-162": {
+    "term": "Rudal Hermes",
+    "meaning": "Peluncur rudal yang menimbulkan tiga poin kerusakan per rudal."
+  },
+  "ftl-163": {
+    "term": "Rudal Pelubang",
+    "meaning": "Peluncur rudal berdaya rusak tinggi dengan peluang besar menyebabkan kebocoran lambung."
+  },
+  "ftl-164": {
+    "term": "Rudal Pegasus",
+    "meaning": "Peluncur yang menembakkan dua proyektil dengan menghabiskan satu unit sumber daya rudal."
+  },
+  "ftl-165": {
+    "term": "Rudal Lambung",
+    "meaning": "Peluncur rudal yang menimbulkan kerusakan lambung tambahan pada ruangan tanpa sistem."
+  },
+  "ftl-166": {
+    "term": "Rudal Kawanan",
+    "meaning": "Peluncur yang mengumpulkan tembakan dan melepaskan hingga tiga proyektil dengan menghabiskan satu unit sumber daya rudal."
+  },
+  "ftl-167": {
+    "term": "Meriam Flak Mark I",
+    "meaning": "Senjata flak yang menyebarkan tiga proyektil perusak ke suatu area."
+  },
+  "ftl-168": {
+    "term": "Meriam Flak Mark II",
+    "meaning": "Senjata flak yang menyebarkan tujuh proyektil perusak ke suatu area."
+  },
+  "ftl-169": {
+    "term": "Meriam Flak Lanjutan",
+    "meaning": "Senjata flak modifikasi berdaya rendah yang menyebarkan tiga proyektil perusak."
+  },
+  "ftl-170": {
+    "term": "The Kestrel",
+    "meaning": "Nama bawaan tata letak A Kapal Penjelajah Kestrel."
+  },
+  "ftl-171": {
+    "term": "Red-Tail",
+    "meaning": "Nama bawaan tata letak B Kapal Penjelajah Kestrel."
+  },
+  "ftl-172": {
+    "term": "The Swallow",
+    "meaning": "Nama bawaan tata letak C Kapal Penjelajah Kestrel."
+  },
+  "ftl-173": {
+    "term": "The Torus",
+    "meaning": "Nama bawaan tata letak A Kapal Penjelajah Engi."
+  },
+  "ftl-174": {
+    "term": "The Vortex",
+    "meaning": "Nama bawaan tata letak B Kapal Penjelajah Engi."
+  },
+  "ftl-175": {
+    "term": "Tetragon",
+    "meaning": "Nama bawaan tata letak C Kapal Penjelajah Engi."
+  },
+  "ftl-176": {
+    "term": "The Osprey",
+    "meaning": "Nama bawaan tata letak A Kapal Penjelajah Federasi."
+  },
+  "ftl-177": {
+    "term": "Nisos",
+    "meaning": "Nama bawaan tata letak B Kapal Penjelajah Federasi."
+  },
+  "ftl-178": {
+    "term": "The Fregatidae",
+    "meaning": "Nama bawaan tata letak C Kapal Penjelajah Federasi."
+  },
+  "ftl-179": {
+    "term": "The Adjudicator",
+    "meaning": "Nama bawaan tata letak A Kapal Penjelajah Zoltan."
+  },
+  "ftl-180": {
+    "term": "Noether",
+    "meaning": "Nama bawaan tata letak B Kapal Penjelajah Zoltan."
+  },
+  "ftl-181": {
+    "term": "Cerenkov",
+    "meaning": "Nama bawaan tata letak C Kapal Penjelajah Zoltan."
+  },
+  "ftl-182": {
+    "term": "The Gila Monster",
+    "meaning": "Nama bawaan tata letak A Kapal Penjelajah Mantis."
+  },
+  "ftl-183": {
+    "term": "The Basilisk",
+    "meaning": "Nama bawaan tata letak B Kapal Penjelajah Mantis; berbeda dari Basilisk Agung."
+  },
+  "ftl-184": {
+    "term": "The Theseus",
+    "meaning": "Nama bawaan tata letak C Kapal Penjelajah Mantis."
+  },
+  "ftl-185": {
+    "term": "Man of War",
+    "meaning": "Nama bawaan tata letak A Kapal Penjelajah Slug."
+  },
+  "ftl-186": {
+    "term": "The Stormwalker",
+    "meaning": "Nama bawaan tata letak B Kapal Penjelajah Slug."
+  },
+  "ftl-187": {
+    "term": "Ariolimax",
+    "meaning": "Nama bawaan tata letak C Kapal Penjelajah Slug."
+  },
+  "ftl-188": {
+    "term": "Bulwark",
+    "meaning": "Nama bawaan tata letak A Kapal Penjelajah Rock."
+  },
+  "ftl-189": {
+    "term": "Shivan",
+    "meaning": "Nama bawaan tata letak B Kapal Penjelajah Rock."
+  },
+  "ftl-190": {
+    "term": "Tektite",
+    "meaning": "Nama bawaan tata letak C Kapal Penjelajah Rock."
+  },
+  "ftl-191": {
+    "term": "The Nesasio",
+    "meaning": "Nama bawaan tata letak A Kapal Penjelajah Siluman."
+  },
+  "ftl-192": {
+    "term": "DA-SR 12",
+    "meaning": "Nama bawaan tata letak B Kapal Penjelajah Siluman."
+  },
+  "ftl-193": {
+    "term": "Simo-H",
+    "meaning": "Nama bawaan tata letak C Kapal Penjelajah Siluman."
+  },
+  "ftl-194": {
+    "term": "Bravais",
+    "meaning": "Nama bawaan tata letak A Kapal Penjelajah Crystal."
+  },
+  "ftl-195": {
+    "term": "Carnelian",
+    "meaning": "Nama bawaan tata letak B Kapal Penjelajah Crystal."
+  },
+  "ftl-196": {
+    "term": "Kruos",
+    "meaning": "Nama bawaan tata letak A Kapal Penjelajah Lanius."
+  },
+  "ftl-197": {
+    "term": "The Shrike",
+    "meaning": "Nama bawaan tata letak B Kapal Penjelajah Lanius."
+  },
+  "ftl-198": {
+    "term": "Kapal Penjelajah Kestrel",
+    "meaning": "Kelas kapal bekas Federasi yang telah dimodifikasi dan dapat dimainkan; tata letak A, B, dan C."
+  },
+  "ftl-199": {
+    "term": "Kapal Penjelajah Engi",
+    "meaning": "Kelas kapal Engi yang dapat dimainkan, dengan tata letak A, B, dan C."
+  },
+  "ftl-200": {
+    "term": "Kapal Penjelajah Federasi",
+    "meaning": "Kelas kapal berartileri yang dapat dimainkan, dengan tata letak A, B, dan C."
+  },
+  "ftl-201": {
+    "term": "Kapal Penjelajah Zoltan",
+    "meaning": "Kelas kapal Zoltan yang dapat dimainkan, dengan tata letak A, B, dan C."
+  },
+  "ftl-202": {
+    "term": "Kapal Penjelajah Mantis",
+    "meaning": "Kelas kapal Mantis yang dapat dimainkan, dengan tata letak A, B, dan C."
+  },
+  "ftl-203": {
+    "term": "Kapal Penjelajah Slug",
+    "meaning": "Kelas kapal Slug yang dapat dimainkan, dengan tata letak A, B, dan C."
+  },
+  "ftl-204": {
+    "term": "Kapal Penjelajah Rock",
+    "meaning": "Kelas kapal Rock yang dapat dimainkan, dengan tata letak A, B, dan C."
+  },
+  "ftl-205": {
+    "term": "Kapal Penjelajah Siluman",
+    "meaning": "Kelas kapal buatan Engi yang dapat dimainkan, dengan tata letak A, B, dan C."
+  },
+  "ftl-206": {
+    "term": "Kapal Penjelajah Crystal",
+    "meaning": "Kelas kapal Crystal yang dapat dimainkan, dengan tata letak A dan B."
+  },
+  "ftl-207": {
+    "term": "Kapal Penjelajah Lanius",
+    "meaning": "Kelas kapal Lanius yang dapat dimainkan, dengan tata letak A dan B."
+  },
+  "ftl-208": {
+    "term": "Antariksa Federasi",
+    "meaning": "Label sektor yang terkait dengan Federasi."
+  },
+  "ftl-209": {
+    "term": "Pertahanan Terakhir",
+    "meaning": "Sektor terakhir yang berisi Pangkalan Federasi dan pertempuran melawan Kapal Bendera."
+  },
+  "ftl-210": {
+    "term": "Sektor Sipil",
+    "meaning": "Sektor yang dihuni warga sipil."
+  },
+  "ftl-211": {
+    "term": "Sektor Kekuasaan Engi",
+    "meaning": "Sektor yang dikuasai Engi."
+  },
+  "ftl-212": {
+    "term": "Dunia Asal Engi",
+    "meaning": "Wilayah asal Engi."
+  },
+  "ftl-213": {
+    "term": "Sektor Kekuasaan Perompak",
+    "meaning": "Sektor yang didominasi perompak."
+  },
+  "ftl-214": {
+    "term": "Sektor Kekuasaan Pemberontak",
+    "meaning": "Sektor yang dikuasai Pemberontak."
+  },
+  "ftl-215": {
+    "term": "Kubu Pemberontak",
+    "meaning": "Sektor kubu Pemberontak yang terkait dengan pertemuan dengan Kapal Bendera dalam pembangunan."
+  },
+  "ftl-216": {
+    "term": "Sektor Kekuasaan Mantis",
+    "meaning": "Sektor yang dikuasai Mantis."
+  },
+  "ftl-217": {
+    "term": "Dunia Asal Mantis",
+    "meaning": "Wilayah asal Mantis."
+  },
+  "ftl-218": {
+    "term": "Nebula Belum Terpetakan",
+    "meaning": "Sektor nebula yang belum dipetakan."
+  },
+  "ftl-219": {
+    "term": "Nebula Kekuasaan Slug",
+    "meaning": "Sektor nebula yang dikuasai Slug."
+  },
+  "ftl-220": {
+    "term": "Nebula Asal Slug",
+    "meaning": "Nebula asal Slug."
+  },
+  "ftl-221": {
+    "term": "Sektor Kekuasaan Zoltan",
+    "meaning": "Sektor yang dikuasai Zoltan."
+  },
+  "ftl-222": {
+    "term": "Dunia Asal Zoltan",
+    "meaning": "Wilayah asal Zoltan."
+  },
+  "ftl-223": {
+    "term": "Sektor Kekuasaan Rock",
+    "meaning": "Sektor yang dikuasai Rockmen."
+  },
+  "ftl-224": {
+    "term": "Dunia Asal Rock",
+    "meaning": "Wilayah asal Rock."
+  },
+  "ftl-225": {
+    "term": "Dunia Crystal Tersembunyi",
+    "meaning": "Sektor asal tersembunyi Makhluk Kristalin."
+  },
+  "ftl-226": {
+    "term": "Sektor Terbengkalai",
+    "meaning": "Wilayah terbengkalai yang terkait dengan pemulung Lanius."
+  },
+  "ftl-227": {
+    "term": "Penyerang Otomatis",
+    "meaning": "Kapal serbu otomatis Pemberontak; tidak menyiratkan adanya awak hidup."
+  },
+  "ftl-228": {
+    "term": "Pengintai Otomatis",
+    "meaning": "Kapal pengintai otomatis Pemberontak; tidak menyiratkan adanya awak hidup."
+  },
+  "ftl-229": {
+    "term": "Peretas Otomatis",
+    "meaning": "Kapal otomatis Pemberontak yang dilengkapi untuk peretasan."
+  },
+  "ftl-230": {
+    "term": "Penyurvei Otomatis",
+    "meaning": "Kapal survei otomatis Pemberontak."
+  },
+  "ftl-231": {
+    "term": "Pengangkut Drone Pemberontak",
+    "meaning": "Kelas kapal pembawa drone Pemberontak."
+  },
+  "ftl-232": {
+    "term": "Kapal Tempur Pemberontak",
+    "meaning": "Kelas kapal tempur Pemberontak."
+  },
+  "ftl-233": {
+    "term": "Kapal Tempur Elite",
+    "meaning": "Kelas kapal tempur musuh elite."
+  },
+  "ftl-234": {
+    "term": "Kapal Angkut Pemberontak",
+    "meaning": "Kelas kapal angkut Pemberontak."
+  },
+  "ftl-235": {
+    "term": "Kapal Bendera dalam Pembangunan",
+    "meaning": "Kapal Bendera yang belum selesai dibangun, yang dijumpai sebelum pertempuran terakhir."
+  },
+  "ftl-236": {
+    "term": "Kapten Nights",
+    "meaning": "Laki-laki; kata ganti sumber he/him. Perompak Slug yang memimpin The Black Raven; memanjangkan bunyi s."
+  },
+  "ftl-237": {
+    "term": "The Black Raven",
+    "meaning": "Kapal perompak Slug milik Kapten Nights."
+  },
+  "ftl-238": {
+    "term": "Kekaisaran Slug",
+    "meaning": "Seorang pemeras Slug menuntut kesetiaan kepada entitas politik ini."
+  },
+  "ftl-239": {
+    "term": "Pengawas Kekaisaran Slug",
+    "meaning": "Laki-laki; kata ganti sumber he/him. Slug yang ditugaskan untuk memantau klaim kesetiaan pemain."
+  },
+  "ftl-240": {
+    "term": "Mata Agung",
+    "meaning": "Monolit di planet pengembara, terkait dengan suara alien kuno."
+  },
+  "ftl-241": {
+    "term": "Tetua Zoltan",
+    "meaning": "Pembicara yang memperkenalkan Mata Agung. Gender/kata ganti belum diketahui; pertahankan fakta sumber dan gunakan ungkapan netral di bagian lain."
+  },
+  "ftl-242": {
+    "term": "Pangkalan Federasi",
+    "meaning": "Pangkalan sekutu yang harus bertahan dalam pertempuran terakhir melawan Kapal Bendera."
+  },
+  "ftl-243": {
+    "term": "Baterai Antikapal",
+    "meaning": "Artileri planet, disingkat ASB; pembidikan dapat menguntungkan salah satu pihak atau mengancam keduanya."
+  },
+  "ftl-244": {
+    "term": "Perang Federasi–Mantis",
+    "meaning": "Konflik masa lalu yang terkait dengan simpanan perlengkapan Engi."
+  },
+  "ftl-245": {
+    "term": "Tim Terraformasi Federasi C12",
+    "meaning": "Tim peneliti stasiun yang meminta bantuan terraformasi."
+  },
+  "ftl-246": {
+    "term": "Undang-Undang Perlindungan Mineral Alami",
+    "meaning": "Hukum Zoltan yang dijadikan dasar penyitaan senjata di dekat area pertambangan."
+  },
+  "ftl-247": {
+    "term": "Undang-Undang FHA 22",
+    "meaning": "Hukum yang dikutip peringatan karantina otomatis; singkatannya tidak dijabarkan dalam pesan tersebut."
+  },
+  "ftl-248": {
+    "term": "Karantina Tingkat 5",
+    "meaning": "Klasifikasi karantina yang diulang dalam peringatan planet otomatis."
+  },
+  "ftl-249": {
+    "term": "Bengkel Paman Joe",
+    "meaning": "Usaha perbaikan yang diiklankan; Paman adalah bagian dari namanya dan tidak menetapkan identitas pembicara."
+  },
+  "ftl-250": {
+    "term": "Siput Laut Casvagarian",
+    "meaning": "Hewan dalam perumpamaan tentang sesuatu yang tampak sangat tidak cocok dengan lingkungannya."
+  },
+  "ftl-251": {
+    "term": "Rebusan Udang Plutonian",
+    "meaning": "Hidangan dalam perumpamaan Siput Laut Casvagarian."
+  },
+  "ftl-252": {
+    "term": "ABADOTH",
+    "meaning": "Kata sandi benar yang diingat dan diberikan oleh penyintas yang sekarat; bedakan dari kedua pengecoh."
+  },
+  "ftl-253": {
+    "term": "ABATODH",
+    "meaning": "Pilihan kata sandi salah yang menukar posisi huruf dalam ABADOTH."
+  },
+  "ftl-254": {
+    "term": "ANODYNE",
+    "meaning": "Pilihan kata sandi salah lainnya; berbeda dari ABADOTH."
+  },
+  "ftl-255": {
+    "term": "Lambung",
+    "meaning": "Struktur luar kapal dan kondisi keseluruhan strukturnya."
+  },
+  "ftl-256": {
+    "term": "Kerusakan Sistem",
+    "meaning": "Kerusakan pada sistem atau subsistem ruangan, berbeda dari kerusakan lambung dan kerusakan awak."
+  },
+  "ftl-257": {
+    "term": "Kerusakan Awak",
+    "meaning": "Kerusakan pada kesehatan awak, berbeda dari kerusakan kapal."
+  },
+  "ftl-258": {
+    "term": "Berkas",
+    "meaning": "Jenis senjata yang membentuk lintasan melintasi ruangan; kerusakan umumnya dinyatakan per ruangan yang terkena."
+  },
+  "ftl-259": {
+    "term": "Bom Teleportasi",
+    "meaning": "Jenis senjata yang memberikan efek langsung ke ruangan; perisai biasa tidak menghalanginya."
+  },
+  "ftl-260": {
+    "term": "Laser",
+    "meaning": "Kelompok senjata proyektil; berbeda dari berkas dengan lintasan berkesinambungan."
+  },
+  "ftl-261": {
+    "term": "Flak",
+    "meaning": "Serangan proyektil tersebar yang dibidik ke suatu area, bukan tepat ke satu titik."
+  },
+  "ftl-262": {
+    "term": "Berantai",
+    "meaning": "Perilaku senjata yang membaik melalui penembakan berturut-turut, bukan menyimpan tembakan."
+  },
+  "ftl-263": {
+    "term": "Pengumpulan Tembakan",
+    "meaning": "Perilaku senjata yang menyimpan beberapa tembakan sebelum menembak."
+  },
+  "ftl-264": {
+    "term": "Tembak Otomatis",
+    "meaning": "Mode yang berulang kali menembakkan senjata siap pakai ke sasaran yang dipilih untuknya."
+  },
+  "ftl-265": {
+    "term": "Pintu Tahan Ledakan",
+    "meaning": "Pintu yang ditingkatkan untuk menghambat penyusup dan penyebaran api."
+  },
+  "ftl-266": {
+    "term": "Diawaki",
+    "meaning": "Keadaan sistem yang dioperasikan awak; berbeda dari sekadar mendapat daya."
+  },
+  "ftl-267": {
+    "term": "Mendapat Daya",
+    "meaning": "Menerima daya sistem; berbeda dari dikerahkan atau diawaki."
+  },
+  "ftl-268": {
+    "term": "Ruangan Tanpa Sistem",
+    "meaning": "Ruangan yang tidak berisi sistem maupun subsistem; berkaitan dengan kerusakan lambung tambahan."
+  },
+  "ftl-269": {
+    "term": "Semburan Matahari",
+    "meaning": "Bahaya dari bintang yang menyebabkan kebakaran dan kerusakan lambung."
+  },
+  "ftl-270": {
+    "term": "Suar Jarak Jauh",
+    "meaning": "Suar keluar sektor yang memungkinkan perjalanan ke sektor berikutnya."
+  },
+  "ftl-271": {
+    "term": "Tipe A",
+    "meaning": "Tata letak kapal pertama; bukan tingkat perlengkapan."
+  },
+  "ftl-272": {
+    "term": "Tipe B",
+    "meaning": "Tata letak kapal kedua; bukan tingkat perlengkapan."
+  },
+  "ftl-273": {
+    "term": "Tipe C",
+    "meaning": "Tata letak ketiga untuk kelas kapal yang mendukungnya; Crystal dan Lanius tidak memiliki Tipe C."
+  },
+  "ftl-274": {
+    "term": "Pembicara Peristiwa Anonim",
+    "meaning": "Peran yang hanya berlaku dalam adegan masing-masing, bukan satu orang yang berulang kali muncul. Pertahankan kata ganti eksplisit, identitas, pelaku tindakan, dan jumlah peserta; jika tidak dinyatakan, gunakan ungkapan netral."
+  },
+  "ftl-275": {
+    "term": "Awak",
+    "meaning": "Personel yang dipilih dan direkrut pemain. Nama dan petunjuk gender individu bervariasi; jangan menyimpulkannya dari spesies atau pekerjaan."
+  },
+  "ftl-276": {
+    "term": "Utusan Perdamaian Zoltan",
+    "meaning": "Kapal atau wakil delegasi perdamaian, sesuai konteks; Utusan juga nama seorang rekrutan."
+  },
+  "ftl-277": {
+    "term": "Ilmuwan Kristalin",
+    "meaning": "Pembicara di fasilitas riset yang tertarik pada fisiologi spesies lain. Pertahankan kata ganti dalam konteks setempat; gunakan ungkapan netral jika tidak ada kata ganti yang diberikan."
+  },
+  "ftl-278": {
+    "term": "Penyintas Terdampar",
+    "meaning": "Peran penyelamatan yang hanya berlaku dalam adegan masing-masing; beberapa cabang memakai nama rekrutan Charlie dan kata ganti eksplisit he/him."
+  },
+  "ftl-279": {
+    "term": "Peringatan Otomatis",
+    "meaning": "Pengumuman rekaman nonpersonal; jangan mengada-adakan pembicara hidup atau gender."
+  }
+}

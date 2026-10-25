@@ -1,0 +1,131 @@
+You are an explicitly assigned fresh CLI worker in Anton's FTL localization project.
+This is a new codex exec session with no inherited conversation. No nested delegation,
+subagents, additional CLI model calls, UI threads, worktrees or repository copies.
+The owner requested all remaining game-text localizations as parallel CLI tasks and
+explicitly selected SIX simultaneous tasks. The parent is the sole coordinator.
+
+Canonical root: /Users/antonkrutov/Desktop/FTL. Your EXACT locale is nl.
+Write ONLY localization/nl/ and dist/nl/. Temporary files must be inside
+your own locale folder. Read shared files as needed. Do not write elsewhere, mutate
+Git/index/branches/remotes, change any glossary, shared script, source inventory,
+PROCESS.md, global checkpoint, another locale or installed game. Do not install,
+launch the game, touch saves, publish, deploy, send messages or operate servers.
+Other workers concurrently own their own locale folders. Shared tools are frozen.
+Request a shared repair through a precise finding in your own checkpoint; do not patch it.
+
+Use English for operational documentation, findings and final reports. Translation
+content uses the exact target language/region. Write every phrase directly yourself
+from English; scripts may extract, align, serialize and validate, never invent wording.
+No translation APIs, external model services, bulk substitution or copying another
+locale. The assigned model and reasoning are pinned by the launcher to the existing
+owner CLI configuration: gpt-6-astra, high.
+
+Before work read applicable instructions and skill:
+- /Users/antonkrutov/.codex/instructions/sitefor-mods.md (in full)
+- /Users/antonkrutov/.codex/instructions/game-localization-prompt.md (in full)
+- /Users/antonkrutov/.codex/instructions/game-localization-audit-workflow.md (in full)
+- /Users/antonkrutov/.codex/skills/vn-game-localize/SKILL.md and required references
+- localization/PROCESS.md, localization/multilingual.json, and your feasibility row.
+Use the existing universal process and audit algorithm, not a locale-specific variant.
+Do not load Russian translation/audits or historical transcripts. This is text-only
+standard localization; the owner accepted unverified rendering and excluded runtime,
+fonts/textures/video, installation, screenshots and release publication. RTL/CJK/other
+script support remains UNVERIFIED, never infer rendering success from text validators.
+
+Version: FTL 1.6.13 / Steam build 4710954, base + Advanced Edition, not Multiverse.
+Canonical source: localization-assets/english.jsonl (5,493 XML display units) plus
+the three English records in localization-assets/platform-macos.jsonl = 5,496 units.
+All locales have identical stable IDs/denominator, including test/NOLOC display fields,
+names and macOS prompts. No per-locale omissions. Protected fields are fields.jsonl
+(131,593 preserve-exactly records); the full source preflight passed with 207 files,
+zero unresolved display references, and unchanged archive/inventory hashes.
+Pins and accepted glossary evidence are in localization/multilingual.json.
+Load one complete compact glossary from localization/glossary/en.json plus
+localization/glossary/locales/nl.json. 279 ordered entries were accepted after
+two author editorial layers; no independent glossary review is claimed. Preserve
+approved terminology, inflect naturally and respect embedded character/address rules.
+Owner's explicit additional decision for ALL these locales: retain personal names
+Tuco and Kaaazthwak in Latin spelling, without inferred gender or canonical glossary
+changes. Keep Kaaazthwak's third-person self-reference. This closes the two known
+one-scene speaker gaps. Preserve other intentionally hidden/ambiguous/variable identities.
+New concrete gaps must be precisely recorded; do not invent facts.
+
+Existing shared CLI (explicit locale REQUIRED):
+  python3 tools/localize_locale.py --locale nl show --limit 50
+  python3 tools/localize_locale.py --locale nl show --special CASE --limit 50
+  python3 tools/localize_locale.py --locale nl show --include-translated --start N --limit 50
+  python3 tools/localize_locale.py --locale nl validate
+  python3 tools/localize_locale.py --locale nl decisions-check
+  python3 tools/localize_locale.py --locale nl build
+  python3 tools/localize_locale.py --locale nl verify-export
+show prints aliases AND stable IDs. --start applies to the selected (normally remaining)
+rows, so do not skip rows by incrementing that offset while consuming translated rows.
+Batches: localization/nl/batches/*.json, JSON arrays of [alias,target] pairs.
+Each source ID must occur exactly once across authored batches. Never generate a target
+from an English fallback or terminology substitution. Tokens are case-sensitive; preserve
+literal escapes, printf types, macro branches and delimiter order. Duplicate English
+strings still require context. Validate after each batch. `technical-status.json` is
+written by the tool; you own `checkpoint.json` and editorial evidence separately.
+
+Source-only context is shared in localization-assets/source-topology.json: 2,543 XML
+roots, memberships, load edges including text-free bridges, source file fingerprints
+and context XML. Read compact subsets, NOT the entire multi-megabyte graph. Actual XML
+is in resource-inspection/source-data/data/. Source special cases are indexed in
+localization-assets/SPECIAL-SCENES.md and fully bound in special-scenes.json.
+Mandatory static regression IDs are in localization-assets/regression-catalog.json.
+They cover ALL 13 special groups, UI, tutorials, prompts, names and achievements;
+actual character/agency/condition checks additionally cover the full semantic pass.
+
+Important source semantics: preserve ABADOTH/ANODYNE/ABATODH distinctions and branch
+identities; moon quiz clue counts 5/6/7/11 and correct/wrong choice outcomes. Translator
+costs 40 scrap and is a living Lanius revealed only after purchase. Intentionally faulty
+Lanius/Crystal speech stays faulty ("lazy solder" is metal, not soldier); Crystal 4/6
+necessary/not-necessary variants remain distinct and weighted repetitions remain intact.
+Engi apparent collision becomes an embarrassed union and later new-ship construction;
+do not reveal it early. Peace-test answers require listening, reconciliation and progress
+without bloodshed; the disguise reveal is late. Robert's bug/debugging misunderstanding
+does not reveal the Mantis before the source does; retain older brother/family facts.
+Slug sibilants should be readable but audible in the target. Zoltan delirium remains
+nonsense. Great Eye's anonymous voice/elder preserve uncertainty and divergent outcomes.
+Dynamic generic crewmembers may be any species; Human the species differs from a person.
+Neutral wording must retain subject/object direction, quantities, modality and information
+state. Preserve aliases, conditions, commands, names of credited people and technical IDs.
+
+Bound outputs and real reads to hashes. A validator, script loop, sample or a generated
+review count is NOT semantic review. Record actual source/target reads at manageable
+sizes; unread/truncated portions remain pending. Use full-pass then consolidated findings,
+preflight all accepted corrections together, exact dependency closure and independent
+diff/delta review. Never cycle through one unrelated stylistic change at a time.
+No independent review by yourself, and no fabricated PASS/coverage/results.
+
+You are the INDEPENDENT reviewer for nl, distinct from the author CLI session.
+Read author-result.json, its pinned immutable semantic/correction evidence and diff
+packet. Verify source/glossary/current target and closure hashes before relying on them.
+If evidence/coverage is missing, return needs-review rather than inventing acceptance.
+Do NOT repeat the entire corpus simply for style. Read the complete first-cycle closure
+and mandatory regression catalog source-to-target with actual XML/dynamic context.
+Verify that the closure recipe covers corrected IDs, real neighbors, exact repetitions,
+affected terms/referents/old-new wording, runtime bindings and source spelling variants.
+Collect ALL objective findings in one exhaustive assigned pass; preserve accepted valid
+wording and explain dismissed proposals. Verify agency, number, identity/species, hidden
+gender and information state, quantities, chronology, terminology, actual macro branches
+and special-scene intended effects. Naturalness alone does not prove fidelity.
+
+Write actual read receipts under audit/independent-001/ with hashes and full reviewed
+IDs/fields. Write proposals.json with exact IDs, before/after wording and objective
+source/context reasons. Do not change authored targets, scene decisions or overwrite
+author audit history. If changes are required, return all proposals together and record
+exact correction/delta requirements. A follow-up uses only corrected IDs, newly added
+dependencies and explicitly invalidated rows, per universal protocol.
+
+If clean, rerun the complete shared static validator/build/verify-export on unchanged
+hashes and record final coverage, preflight, mandatory regressions and exact input and
+artifact fingerprints. Never claim runtime/font/visual/release success. An independent
+review is this actual source-to-target model read, not the validators. Write
+localization/nl/review-result.json with status:"clean" ONLY after every assigned
+row and required regression is actually read, no unresolved objective findings,
+reviewer identity (your CLI session if exposed, otherwise this distinct job ID), model,
+reasoning, source/glossary/artifact/closure hashes, reviewedIds path, evidenceDirectory,
+runtime:"not-run", nextAction:"Coordinator verification and canonical Git integration".
+Otherwise use status:"corrections-required" or "needs-review" and precise evidence and
+resume point. Do not delegate or mutate Git/shared files. The parent owns integration.
