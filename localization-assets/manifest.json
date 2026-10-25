@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "game": "FTL: Faster Than Light",
+  "version": "1.6.13",
+  "steamBuildId": "4710954",
+  "archiveSha256": "2f2d7107ced7498af188016fc2944e29572d9065119482803e094fc80b306b1d",
+  "archiveEntries": 3218,
+  "extractedFiles": 207,
+  "dataFiles": 189,
+  "fontFiles": 18,
+  "extractedBytes": 79410002,
+  "fieldCounts": {
+    "preserve-exactly": 131593,
+    "translate": 5493,
+    "reference-only": 48194
+  },
+  "englishTranslationUnits": 5493,
+  "englishTableUnits": 5176,
+  "englishUnitsByFile": {
+    "data/blueprints.xml": 56,
+    "data/dlcBlueprints.xml": 14,
+    "data/dlcEvents.xml": 11,
+    "data/events.xml": 11,
+    "data/events_pirate.xml": 1,
+    "data/events_ships.xml": 1,
+    "data/nameEvents.xml": 37,
+    "data/names.xml": 179,
+    "data/newEvents.xml": 7,
+    "data/text_achievements.xml": 104,
+    "data/text_blueprints.xml": 628,
+    "data/text_events.xml": 3298,
+    "data/text_misc.xml": 992,
+    "data/text_sectorname.xml": 38,
+    "data/text_tooltips.xml": 64,
+    "data/text_tutorial.xml": 52
+  },
+  "englishWordCount": 80331,
+  "unresolvedDisplayReferences": 0,
+  "sourcePath": "/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/FTL Faster Than Light/FTL.app/Contents/Resources/ftl.dat",
+  "originalRoot": "/Users/antonkrutov/Desktop/FTL/resource-inspection/source-data",
+  "excluded": {
+    "textures": 2837,
+    "audio": 174,
+    "videos": 0
+  },
+  "outputs": {
+    "fields.jsonl": {
+      "sha256": "aaa7a5aa9eeac98f5bcea89e68d5eb821444e8a10be536c76f75ba22ce6568ba",
+      "bytes": 103662902
+    },
+    "english.jsonl": {
+      "sha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+      "bytes": 3429777
+    },
+    "archive-inventory.json": {
+      "sha256": "5906b3044b1b7669a57dec25539ba5c1f62f4cdf0a6ab4934acbbffac36d3244",
+      "bytes": 973014
+    },
+    "official/de.jsonl": {
+      "sha256": "91dde8fe1b509b3460c5b38a328b318f0cbfc60f51c38fcf15e5bb72d19bf6e4",
+      "bytes": 3349650
+    },
+    "official/es.jsonl": {
+      "sha256": "c83dbd3f8764eada1acbc4a7dd82e3f24b51c1cb5e1df8c15c029a44afc2ad08",
+      "bytes": 3337465
+    },
+    "official/fr.jsonl": {
+      "sha256": "98cc3bf8653309fc8ac30a33c9791f18eb391de90b05627c04cf3eb383e9050b",
+      "bytes": 3488000
+    },
+    "official/it.jsonl": {
+      "sha256": "74fa383636ebfd0c5a7c33f8cb66dea641409cbf4d1d472a93833b128556934b",
+      "bytes": 3276503
+    },
+    "official/ja.jsonl": {
+      "sha256": "a3a168720907cf44c5daae05a1d0a915f5aaab6853d13bb6aa869c956509c74a",
+      "bytes": 3487899
+    },
+    "official/pl.jsonl": {
+      "sha256": "4775c2a71c658c5e71874f302ffc0a3f894fa27df2d320c06e346dbec90adadd",
+      "bytes": 3335457
+    },
+    "official/pt.jsonl": {
+      "sha256": "926f718de51b6302ef5d09946e4bc31464f5bb2260d45f5fa115d72abc183e68",
+      "bytes": 3251577
+    },
+    "official/ru.jsonl": {
+      "sha256": "190b7f20eff6563bc3c79230cfa3413f0b6be468e6309d2f1d4f2eff21dccd7c",
+      "bytes": 4075090
+    },
+    "official/zh-Hans.jsonl": {
+      "sha256": "070526679efa0743cf2267468042f362fa6ef1ea43fa4b38f1733e8e7c921ac2",
+      "bytes": 3318162
+    },
+    "official-localizations.json": {
+      "sha256": "61c39abba9b84d356019373246f369a62ce1870e1377b101e1e0f642bbe71b06",
+      "bytes": 2139
+    },
+    "text-references.json": {
+      "sha256": "affb7d832fb29221b789c36d29623c19c39aec88e6d70aec5005d7e2970a871d",
+      "bytes": 646307
+    }
+  }
+}

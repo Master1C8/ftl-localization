@@ -1,0 +1,15 @@
+{
+  "noOpFiles": 207,
+  "byteExact": true,
+  "escapedSubstitution": "passed",
+  "protectedKeyNegativeControl": "passed",
+  "protectedTokenNegativeControl": "passed",
+  "sectorLookupNegativeControl": "passed",
+  "boundary": "XML field extraction/replacement/read-back only; no archive repack or game runtime",
+  "archiveRepack": "not-run",
+  "runtime": "not-run",
+  "archiveSha256": "2f2d7107ced7498af188016fc2944e29572d9065119482803e094fc80b306b1d",
+  "englishTranslationUnits": 5493,
+  "manifestSha256": "37a1a925db520782c6680fca0c73a4c92ac446610f5683c644ebadab21753cff",
+  "extractorSha256": "5bff63f19a4090c188c478d10153c62988a7a5e42151aef03d6265fec613f2e8"
+}

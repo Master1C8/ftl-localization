@@ -1,0 +1,62 @@
+# FTL localization assets
+
+Read-only extraction for the installed macOS **FTL 1.6.13**, Steam build `4710954`, including Advanced Edition. Canonical project: `/Users/antonkrutov/Desktop/FTL`.
+
+The owner selected standard localization. This task extracts and documents assets; it does not translate, install, launch the game or establish renderer readiness.
+
+## Deliverables
+
+- `resource-inspection/source-data/data/`: all **189** original XML/layout/credits files, including **nine** official localization overlays. Original bytes and internal archive paths are preserved.
+- `resource-inspection/source-data/fonts/`: all **18** original font resources. The native `.font` containers may include glyph bitmaps; they remain intact. No standalone textures, atlases or video were extracted in this task.
+- `resource-inspection/source-data/platform/macos/`: original English and Japanese `SIL.strings` startup-message binary plists.
+- `localization-assets/english.jsonl`: **5,493** English archive translation units: **5,176** named table strings, **179** English crew-name/abbreviation fields and **138** inline display fields. Each unit retains a unique occurrence ID, exact source, XML locator, byte span, surrounding attributes and protected tokens. Equal strings are not deduplicated.
+- `localization-assets/platform-macos.jsonl`: **three** additional English startup strings plus their three official Japanese references. Total extracted English units: **5,496**.
+- `localization-assets/fields.jsonl`: complete field classification, including original raw values/spans. `preserve-exactly` covers control IDs, reference keys, enums, numerics, layout, paths, locale selectors and other non-display values; `reference-only` contains official translations.
+- `localization-assets/official/`: nine keyed official-text reference exports. The original `names.xml` and complete field manifest also retain every official crew-name pool.
+- `localization-assets/archive-inventory.json`: all **3,218** archive entries, source offsets, exact hashes, extraction decisions and exclusions.
+- `localization-assets/text-references.json`: exact display-reference inventory; **zero** unresolved references to English table keys.
+- `localization-assets/special-scenes.json` and `SPECIAL-SCENES.md`: seven bounded special-scene groups, exact source bindings, XML dependencies and acceptance scenarios.
+- `localization-assets/official-reference-analysis.json`: inspected Russian/Japanese/German examples and the Russian password-label defect.
+- `localization-assets/manifest.json`, `platform-manifest.json`, `resource-graph.json`, `validation.json`: provenance, counts, tool/runtime boundaries and verification results.
+- `dist/ftl-1.6.13-localization-assets.zip`: the complete extraction, records, recipe and tools, with package checksums in `dist/`.
+
+The earlier image research in `resource-inspection/` is historical and unchanged. It is excluded from the deliverable archive, along with all video, standalone textures and audio. The archive contains 2,837 PNG textures and 174 music/sound-effect resources; no video entries were present. Image links inside XML remain intact as metadata. Existing `english-text.json` is an older seven-table research index, not the complete working source.
+
+## Reproduce and validate
+
+Python 3 standard library only. Run from the canonical folder:
+
+```sh
+python3 tools/extract_assets.py extract
+python3 tools/build_special_scenes.py
+python3 tools/extract_assets.py verify
+python3 tools/package_assets.py
+```
+
+The default input is the installed `FTL.app/Contents/Resources/ftl.dat`. Use `--archive /absolute/path/ftl.dat` for another installation of the **same pinned archive**; the adjacent `en.lproj` and `ja.lproj` files are also required. The extraction refuses a different archive and refuses to overwrite differing existing original files. The manifest pins the archive SHA-256 and every selected output. Generated inventories are reproducible.
+
+For an edited, isolated resource tree containing the same complete selected file set:
+
+```sh
+python3 tools/extract_assets.py validate-candidate --candidate-root /absolute/path/to/resource-tree
+```
+
+The validator compares the complete ordered field identities and exact non-display values against the source archive, checks the unchanged XML structure/comments/whitespace outside allowed text spans, and preserves case-sensitive percent macros, backslash-number format arguments and literal newline escapes. It also protects sector `name/@short` lookup keys, while allowing crew `name/@short` display abbreviations in `data/names.xml`. XML schema/context determines classification; a shared tag name is not enough. Unreviewed mixed content is rejected. Two existing punctuation tails outside displayed text are retained as exact source anomalies.
+
+The checks cover all selected file bytes, all classified fields, a positive escaped-text substitution and negative controls for changed lookup IDs, sector lookup keys and format arguments. These are extraction and XML read-back checks. **No archive repack, engine loading, shaping/bidi, font suitability, wrapping or gameplay check was run.** A future editable resource tree is not a playable mod merely because this validator passes. The full inventory retains test/NOLOC/developer strings with their context; runtime reachability was not silently used to drop them.
+
+## Official localization and reinsertion findings
+
+The original English tables supply meaning. Official translations are supporting references only. Overlays use the same named keys and runtime `language` attributes. `pt-BR` corresponds to installed runtime token `pt`; `zh` corresponds to `zh-Hans`. New locale support must be established separately rather than guessing a new token or overwriting an official language. English fallback behavior has not been runtime-tested.
+
+The official Russian overlay gives the correct `ABADOTH` answer and incorrect `ABATODH` distractor the same displayed label. The underlying XML routes them to reward and combat respectively. Preserve both occurrences and their distinct English spellings, using the approved glossary. No official file or published glossary was changed.
+
+The moon-count quiz has four variants with five/six/seven/eleven moons; the matching answer index is respectively 1/2/3/4. Static checks verify all four success and twelve failure pairings. The Lanius translator scene requires deliberate miscommunication and a delayed person/device reveal. Dynamic crew pronoun macros remain exact engine inputs.
+
+The modern archive is SIL `PKG\n`, not the older FTL slot-offset `data.dat` format. Extraction parses the pinned big-endian header/index directly; no external executable or package was installed. Integration candidates are [Slipstream Mod Manager](https://github.com/Vhati/Slipstream-Mod-Manager) or SIL package replacement. The [ftlman source](https://github.com/afishhh/ftlman/blob/master/Cargo.toml) uses `silpkg` for modern SIL archives. Neither manager was run here, and no production integration method is claimed verified.
+
+The special-scene registry includes complete inspected XML groups, source hashes, adaptation routes and discovery limits. It is not a full literary audit of every line. Compiled consumers, runtime reachability, excluded visuals, and additional literary findings discovered during full editorial reading remain explicit gaps. Locale-specific special-scene wording must be settled before ordinary translation starts.
+
+## Source control and ownership
+
+Tools, documentation and compact provenance/review records are versioned. Original game assets, the large exact field manifest, editable text exports and final archives stay locally in this canonical project folder and are reproducible from the pinned owned installation. They are excluded from Git. No game installation or save was modified.

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "samples": {
+    "ru": {
+      "event_SECRET_WORD_ABADOTH_CONCLUSION_c2_choice": "(Энджи в экипаже) Сказать «АБАДОТ».",
+      "event_SECRET_WORD_ABADOTH_CONCLUSION_c3_choice": "Сказать «АНОДИН»",
+      "event_SECRET_WORD_ABADOTH_CONCLUSION_c4_choice": "Сказать «АБАДОТ».",
+      "event_SECRET_WORD_ABADOTH_CONCLUSION_c5_choice": "Сказать «АБАДОТ».",
+      "event_LANIUS_SCARED_CIVILIAN_LIST_2_text": "Вы спрашиваете, что они здесь делают, но автоматический переводчик не справляется с задачей. Он выдает чирикающий ответ: «Ликвидировать... Цветы... Предложение...» Вы пытаетесь прояснить ситуацию, но тщетно. И вы, и капитан корабля ланиусов завершаете сеанс связи в расстроенных чувствах.",
+      "name_Translator": "Переводчик",
+      "bullet": "-\\1"
+    },
+    "ja": {
+      "event_SECRET_WORD_ABADOTH_CONCLUSION_c2_choice": "（エンジのクルー）“アバドス”と伝える。",
+      "event_SECRET_WORD_ABADOTH_CONCLUSION_c3_choice": "“アノデネ”と伝える。",
+      "event_SECRET_WORD_ABADOTH_CONCLUSION_c4_choice": "“アバドス”と伝える。",
+      "event_SECRET_WORD_ABADOTH_CONCLUSION_c5_choice": "“アバトス”と伝える。",
+      "event_LANIUS_SCARED_CIVILIAN_LIST_2_text": "あなたは彼らの目的を尋ねたが、明らかに翻訳機の調子がおかしい。ノイズに混じって「抹消…花柄…提案…」という返事が聞こえてきた。精度を上げようと粘ったが、効果がない。あなたもラニアスの船長も、がっくりと肩を落として通信を切った。",
+      "name_Translator": "トランスレータ―",
+      "bullet": "-\\1"
+    },
+    "de": {
+      "event_SECRET_WORD_ABADOTH_CONCLUSION_c2_choice": "(Engi-Crewmitglied) ABADOTH sagen.",
+      "event_SECRET_WORD_ABADOTH_CONCLUSION_c3_choice": "ANODYNE sagen.",
+      "event_SECRET_WORD_ABADOTH_CONCLUSION_c4_choice": "ABADOTH sagen.",
+      "event_SECRET_WORD_ABADOTH_CONCLUSION_c5_choice": "ABATODH sagen.",
+      "event_LANIUS_SCARED_CIVILIAN_LIST_2_text": "Du fragst, was sie hier wollen, aber der Übersetzer hat offensichtlich Probleme, die Sprachbarriere zu überbrücken. Ihre Antwort lautet: \"Löschen ... Blumen ... Vorschlag ...\" Du versuchst, eine klarere Antwort zu bekommen, aber ohne Erfolg. Enttäuscht trennen der Lanius-Kapitän und du die Verbindung.",
+      "name_Translator": "Übersetzer",
+      "bullet": "-\\1"
+    }
+  },
+  "finding": {
+    "id": "official-ru-password-label-collision",
+    "locale": "ru",
+    "file": "data/text-ru.xml",
+    "sourceKeys": [
+      "event_SECRET_WORD_ABADOTH_CONCLUSION_c4_choice",
+      "event_SECRET_WORD_ABADOTH_CONCLUSION_c5_choice"
+    ],
+    "observation": "The Russian overlay displays the same answer label for English ABADOTH (reward) and ABATODH (fight). Keep both IDs and use English plus the accepted glossary; do not copy this defect.",
+    "runtime": "not-run",
+    "officialFileModified": false
+  },
+  "technicalConclusions": [
+    "Each official translation is a keyed language overlay, not a translated event-control graph.",
+    "names.xml holds separate runtime-language crew-name pools and display abbreviations.",
+    "pt is the installed runtime token for the site pt-BR language; zh-Hans is the installed token for site zh.",
+    "Only Japanese has a nonempty font_dotgothic credit; most overlays include an empty value and Chinese omits the key.",
+    "Runtime fallback order and native renderer behavior were not executed."
+  ]
+}

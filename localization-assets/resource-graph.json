@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "engine": "native FTL / SIL",
+  "archiveFormat": {
+    "magic": "PKG\\n",
+    "byteOrder": "big-endian",
+    "header": ">4sHHII",
+    "entry": ">IIIII",
+    "compressedEntries": 0
+  },
+  "appVersion": "1.6.13",
+  "executableSha256": "3bf3ea9dedc7a22b3ca3661cd7a6a2e4e218f5cadc96d23991517393f33b3003",
+  "executableLiteralEvidence": [
+    "font_dotgothic",
+    "fonts/",
+    "fonts/HL1.font",
+    "fonts/HL1.ttf",
+    "fonts/HL2.font",
+    "fonts/HL2.ttf",
+    "fonts/JustinFont10.font",
+    "fonts/JustinFont10.ttf",
+    "fonts/JustinFont11.ttf",
+    "fonts/JustinFont11Bold.font",
+    "fonts/JustinFont11Bold.ttf",
+    "fonts/JustinFont12Bold.font",
+    "fonts/JustinFont12Bold.ttf",
+    "fonts/JustinFont8.font",
+    "fonts/JustinFont8.ttf",
+    "fonts/c&c.font",
+    "fonts/c&c.ttf",
+    "fonts/c&cnew.font",
+    "fonts/c&cnew.ttf",
+    "fonts/ja/DotGothic-16-O.font",
+    "fonts/ja/DotGothic-24-O.font",
+    "fonts/ja/DotGothic-24.font",
+    "fonts/ja/DotGothic-32-O.font",
+    "fonts/ja/DotGothic-32.font",
+    "fonts/ja/misaki_gothic.font",
+    "fonts/ja/mplus10.font",
+    "fonts/ja/mplus12.font",
+    "fonts/num_font.font",
+    "fonts/num_font.ttf",
+    "fonts/zh-Hans/black.ttf",
+    "language=",
+    "language_name",
+    "zh-Hans"
+  ],
+  "pythonVersion": "3.9.6",
+  "parser": "Python stdlib Expat",
+  "xmlTextEncoding": "UTF-8; original CRLF/LF, comments and entities preserved as bytes",
+  "localeBindings": {
+    "pt-BR": "pt",
+    "zh": "zh-Hans"
+  },
+  "fonts": {
+    "totalFiles": 18,
+    "formatMagic": {
+      "native": "FONT",
+      "truetype": "00010000"
+    },
+    "limitation": "Native .font containers may embed glyph bitmaps. Preserved intact as font resources; no image/texture export or conversion was performed."
+  },
+  "runtime": "not-run",
+  "reinsertion": {
+    "route": "SIL PKG replacement or Slipstream .ftl ZIP patch; official runtime-language overlays share English keys; unsupported locales require a separately verified selector/font adapter",
+    "verifiedBoundary": "XML byte-exact no-op and escaped text substitution/read-back, with protected control and token rejection",
+    "archiveRepack": "not-run",
+    "gameInstallation": "not-modified"
+  },
+  "researchSources": [
+    {
+      "url": "https://github.com/afishhh/ftlman/blob/master/Cargo.toml",
+      "relevance": "Modern FTL manager uses silpkg for SIL archive reading/writing; older ftldat tools target legacy data.dat layout."
+    },
+    {
+      "url": "https://github.com/Vhati/Slipstream-Mod-Manager",
+      "relevance": "Established FTL mod integration tool; not installed or run during this task."
+    }
+  ],
+  "sourceScope": {
+    "archiveOriginalFiles": 207,
+    "platformOriginalFiles": 2,
+    "englishArchiveUnits": 5493,
+    "englishPlatformUnits": 3,
+    "totalEnglishUnits": 5496,
+    "texturesAndVideosExcluded": true
+  }
+}

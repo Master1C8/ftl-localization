@@ -1,0 +1,108 @@
+[
+  {
+    "runtimeLocale": "de",
+    "siteLocale": "de",
+    "file": "data/text-de.xml",
+    "entries": 5176,
+    "missingEnglishKeys": [],
+    "extraKeys": [],
+    "emptyKeys": [
+      "font_dotgothic"
+    ],
+    "crewNameFields": 179
+  },
+  {
+    "runtimeLocale": "es",
+    "siteLocale": "es",
+    "file": "data/text-es.xml",
+    "entries": 5176,
+    "missingEnglishKeys": [],
+    "extraKeys": [],
+    "emptyKeys": [
+      "font_dotgothic"
+    ],
+    "crewNameFields": 179
+  },
+  {
+    "runtimeLocale": "fr",
+    "siteLocale": "fr",
+    "file": "data/text-fr.xml",
+    "entries": 5176,
+    "missingEnglishKeys": [],
+    "extraKeys": [],
+    "emptyKeys": [
+      "font_dotgothic"
+    ],
+    "crewNameFields": 179
+  },
+  {
+    "runtimeLocale": "it",
+    "siteLocale": "it",
+    "file": "data/text-it.xml",
+    "entries": 5176,
+    "missingEnglishKeys": [],
+    "extraKeys": [],
+    "emptyKeys": [
+      "font_dotgothic"
+    ],
+    "crewNameFields": 179
+  },
+  {
+    "runtimeLocale": "ja",
+    "siteLocale": "ja",
+    "file": "data/text-ja.xml",
+    "entries": 5176,
+    "missingEnglishKeys": [],
+    "extraKeys": [],
+    "emptyKeys": [],
+    "crewNameFields": 179
+  },
+  {
+    "runtimeLocale": "pl",
+    "siteLocale": "pl",
+    "file": "data/text-pl.xml",
+    "entries": 5176,
+    "missingEnglishKeys": [],
+    "extraKeys": [],
+    "emptyKeys": [
+      "font_dotgothic"
+    ],
+    "crewNameFields": 179
+  },
+  {
+    "runtimeLocale": "pt",
+    "siteLocale": "pt-BR",
+    "file": "data/text-pt.xml",
+    "entries": 5176,
+    "missingEnglishKeys": [],
+    "extraKeys": [],
+    "emptyKeys": [
+      "font_dotgothic"
+    ],
+    "crewNameFields": 179
+  },
+  {
+    "runtimeLocale": "ru",
+    "siteLocale": "ru",
+    "file": "data/text-ru.xml",
+    "entries": 5176,
+    "missingEnglishKeys": [],
+    "extraKeys": [],
+    "emptyKeys": [
+      "font_dotgothic"
+    ],
+    "crewNameFields": 179
+  },
+  {
+    "runtimeLocale": "zh-Hans",
+    "siteLocale": "zh",
+    "file": "data/text-zh-Hans.xml",
+    "entries": 5175,
+    "missingEnglishKeys": [
+      "font_dotgothic"
+    ],
+    "extraKeys": [],
+    "emptyKeys": [],
+    "crewNameFields": 179
+  }
+]
