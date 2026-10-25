@@ -1,0 +1,36 @@
+{
+ "schemaVersion":1,
+ "locale":"ru",
+ "scope":"Only evidence invalidated by the consolidated wording corrections, plus the fixed mandatory regression catalog. Source/glossary/extraction/reinsertion/native bindings are unchanged.",
+ "contextRule":"Start at every actual XML root consuming a changed ID. Include direct neighboring loaded roots and callers; pass through text-free bridges until the first display-bearing root, then stop. Do not flood through common unchanged display strings such as Continue.",
+ "repetitionRule":"All exact source or before/after target repetitions of changed units, with typographic apostrophe/hyphen normalization. Concept families below cover justified non-identical spelling/inflection variants.",
+ "sourceConceptPatterns":[
+  "\\b(?:ion|plasma)[ -]+storms?\\b|\\bblast[ -]+doors\\b|\\blong[ -]+range[ -]+beacons?\\b",
+  "\\b(?:person|people|minerals?|friendlies|outlaws?|survivors?|prisoners?)\\b",
+  "\\bbefore\\b.{0,75}\\b(?:can|chance|time|able)\\b",
+  "\\b(?:probably|likely|seems?|appears?|looks? like|looks? healthy|must have|should)\\b",
+  "\\b(?:designer|engineer|weapons? systems?|drone systems?|anaesthetic|anesthetic)\\b"
+ ],
+ "targetConceptPatterns":[
+  "ионн[а-яё]*\\s+(?:шторм[а-яё]*|бур[а-яё]*)|плазменн[а-яё]*\\s+(?:шторм[а-яё]*|бур[а-яё]*)",
+  "бронедвер[а-яё]*|укрепл[её]нн[а-яё]*\\s+двер[а-яё]*|дальн[а-яё]*\\s+маяк[а-яё]*|маяк[а-яё]*\\s+дальнего\\s+перехода",
+  "с того света|с порога смерти|сынок|Кааазтвак|Туко"
+ ],
+ "aliasConceptPatterns":[
+  "^(?:event|ship)_(?:NEBULA_)?AUTO_DEFENSE_|^event_DEFENSE_ITEM",
+  "^event_STRANDED_CHARLIES_",
+  "^event_(?:BATTLEFIELD_SURVIVOR|REFUGEE_GHOST|STATION_SICK_LIST_3)"
+ ],
+ "variableCrewRule":"Use the complete actual consumer graph and reproducible crew_candidates selector in tools/review_context.py, including inline fields, species-qualified choices, loaded outcomes and containing-root antecedents. Fixed NPC pronouns are positive controls, not automatically gender errors.",
+ "runtimeAliases":["upgrade_success","upgrade_fail_max","upgrade_fail_missing","oxygen","doors","shields","pilot","engines","sensors","medbay","weapons","drones","teleporter","cloaking","artillery","battery","clonebay","mind","hacking","reactor","dead_crew","traitor_crew","screen_changed","screen_changed_seconds","screen_changed_1_second","combat_0","combat_skilled","combat_skill_tooltip","combat_skill_infobox"],
+ "runtimeRule":"Include all 179 default crew-name fields for the changed crew-name template and complete affected special-scene binding groups. UI template fixtures demonstrate source-field assembly only; native consumers and pixel layout remain unverified.",
+ "mandatoryPositiveControls":["tutorial_COMBAT_4","event_PIRATE_BRIBER_c1_text","text_MANTIS_FIGHT_20","text_REBEL_HELPER_NO_SUPPLIES_TEXT_4","event_CONFUSED_MANTIS_HOME_text"],
+ "positiveControlReasons":[
+  "Canonical ftl-161 approves the plural launcher title Ракеты «Артемида»; do not misclassify it as ammunition merely because the title is plural.",
+  "Pirate son is figurative condescending address to the variable Captain; explicit my son in the colony complaint is literal kinship and remains male.",
+  "Kaaazthwak retains the exact owner-approved name and third-person quotation; the general glossary is unchanged.",
+  "Robert, Nights, Slocknog and Kazaaak retain established identity and gender; req=species player crew is a distinct binding.",
+  "Generic grammatical role-noun agreement is not by itself biological-gender evidence. Avoid neutralizations that erase a person, count, relationship, agency or physical action."
+ ],
+ "coverageLimits":"No native game invocation, compiled C++ consumer trace, glyph/font/texture/visual/installation acceptance. Nontranslatable XML context and synthetic template fixtures are separate hashed components, never translation IDs."
+}

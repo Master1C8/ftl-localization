@@ -1,0 +1,638 @@
+[
+  [
+    "event_crew_full",
+    " [Внимание: экипаж уже укомплектован, придётся кого-то уволить.]"
+  ],
+  [
+    "unlock_ship_1",
+    "Секретная технология энги доставлена в ангар. Стелс-корабль открыт!"
+  ],
+  [
+    "unlock_ship_2",
+    "Крейсер богомолов открыт и добавлен в ангар!"
+  ],
+  [
+    "unlock_ship_4",
+    "Крейсер Федерации открыт и добавлен в ангар!"
+  ],
+  [
+    "unlock_ship_5",
+    "Крейсер слизней открыт и добавлен в ангар!"
+  ],
+  [
+    "unlock_ship_6",
+    "Роки доставляют в ангар крейсер. «Бастион» открыт!"
+  ],
+  [
+    "unlock_ship_7",
+    "Крейсер золтанов открыт и добавлен в ангар!"
+  ],
+  [
+    "unlock_ship_8",
+    "Корабль кристаллинов отправлен в ангар. «Браве» открыт!"
+  ],
+  [
+    "augment",
+    "Модификация:"
+  ],
+  [
+    "oxygen",
+    "кислородная система"
+  ],
+  [
+    "doors",
+    "двери"
+  ],
+  [
+    "shields",
+    "щиты"
+  ],
+  [
+    "pilot",
+    "пилотирование"
+  ],
+  [
+    "engines",
+    "двигатели"
+  ],
+  [
+    "sensors",
+    "сенсоры"
+  ],
+  [
+    "medbay",
+    "медотсек"
+  ],
+  [
+    "weapons",
+    "оружие"
+  ],
+  [
+    "drones",
+    "система дронов"
+  ],
+  [
+    "teleporter",
+    "телепорт"
+  ],
+  [
+    "cloaking",
+    "маскировка"
+  ],
+  [
+    "artillery",
+    "артиллерия"
+  ],
+  [
+    "battery",
+    "резервная батарея"
+  ],
+  [
+    "clonebay",
+    "клон-отсек"
+  ],
+  [
+    "mind",
+    "контроль разума"
+  ],
+  [
+    "hacking",
+    "система взлома"
+  ],
+  [
+    "reactor",
+    "реактор"
+  ],
+  [
+    "oxygen_installed",
+    "Кислородная система установлена"
+  ],
+  [
+    "doors_installed",
+    "Подсистема дверей установлена"
+  ],
+  [
+    "shields_installed",
+    "Система щитов установлена"
+  ],
+  [
+    "pilot_installed",
+    "Подсистема пилотирования установлена"
+  ],
+  [
+    "engines_installed",
+    "Двигатели установлены"
+  ],
+  [
+    "sensors_installed",
+    "Подсистема сенсоров установлена"
+  ],
+  [
+    "medbay_installed",
+    "Медотсек установлен"
+  ],
+  [
+    "weapons_installed",
+    "Система оружия установлена"
+  ],
+  [
+    "drones_installed",
+    "Система дронов установлена"
+  ],
+  [
+    "teleporter_installed",
+    "Телепорт установлен"
+  ],
+  [
+    "cloaking_installed",
+    "Система маскировки установлена"
+  ],
+  [
+    "artillery_installed",
+    "Артиллерия установлена"
+  ],
+  [
+    "battery_installed",
+    "Резервная батарея установлена"
+  ],
+  [
+    "clonebay_installed",
+    "Клон-отсек установлен"
+  ],
+  [
+    "mind_installed",
+    "Система контроля разума установлена"
+  ],
+  [
+    "hacking_installed",
+    "Система взлома установлена"
+  ],
+  [
+    "reactor_installed",
+    "Реактор установлен"
+  ],
+  [
+    "new_system_last",
+    "Внимание: новая система займёт последний слот. Другие системы добавить уже не получится."
+  ],
+  [
+    "new_system_penultimate",
+    "Внимание: после добавления новой системы останется 1 свободный слот систем."
+  ],
+  [
+    "new_system_clonebay",
+    "Внимание: клон-отсек заменит ваш медотсек."
+  ],
+  [
+    "new_system_medbay",
+    "Внимание: медотсек заменит ваш клон-отсек."
+  ],
+  [
+    "new_system_full",
+    "Внимание: больше систем не поместится."
+  ],
+  [
+    "new_system_owned",
+    "Внимание: предложенная система у вас уже есть."
+  ],
+  [
+    "intruder_alert",
+    "Захватчики на борту"
+  ],
+  [
+    "heal_1_alert",
+    "Восстановлена 1 единица прочности корпуса"
+  ],
+  [
+    "fleet_delayed_1",
+    "Флот задержан на 1 прыжок"
+  ],
+  [
+    "fleet_speed_1",
+    "Скорость преследования удвоена на 1 прыжок"
+  ],
+  [
+    "gameover_title_gameover",
+    "КОНЕЦ ИГРЫ"
+  ],
+  [
+    "gameover_title_victory",
+    "ПОБЕДА!"
+  ],
+  [
+    "gameover_button_stats",
+    "СТАТИСТИКА"
+  ],
+  [
+    "gameover_button_restart",
+    "НАЧАТЬ ЗАНОВО"
+  ],
+  [
+    "gameover_button_hangar",
+    "АНГАР"
+  ],
+  [
+    "gameover_button_mainmenu",
+    "ГЛАВНОЕ МЕНЮ"
+  ],
+  [
+    "gameover_button_quit",
+    "ВЫЙТИ"
+  ],
+  [
+    "gameover_win",
+    "Поздравляем! Вы уничтожили флагман повстанцев и обеспечили победу Федерации!"
+  ],
+  [
+    "gameover_win_demo",
+    "Поздравляем! Вы победили «Непобедимого пирата» и прошли демоверсию!"
+  ],
+  [
+    "gameover_crew",
+    "Все члены экипажа погибли. Ваш корабль будет дрейфовать вечно. Или пока мародёры его не уничтожат."
+  ],
+  [
+    "gameover_blowup",
+    "Последний взрыв решает вашу судьбу: корабль разрывает на части."
+  ],
+  [
+    "gameover_fedbase",
+    "Флагман повстанцев уничтожил базу Федерации. Всё потеряно. Они победили."
+  ],
+  [
+    "gameover_tutorial",
+    "Каким-то образом вы погибли на вводном учебном задании. Можете попробовать ещё раз, но для вашей миссии это недобрый знак."
+  ],
+  [
+    "crewlist_comma",
+    ", "
+  ],
+  [
+    "crewlist_and",
+    " и "
+  ],
+  [
+    "thank_ship",
+    "Благодаря доблестным усилиям корабля:"
+  ],
+  [
+    "thank_crew",
+    "И его успешного экипажа:"
+  ],
+  [
+    "credit_victory",
+    "Флагман повстанцев был уничтожен. Их флот погрузился в хаос, и Федерация одержала победу."
+  ],
+  [
+    "game_from",
+    "Игра от:"
+  ],
+  [
+    "subset_games",
+    "subset games"
+  ],
+  [
+    "created_by",
+    "Авторы игры:"
+  ],
+  [
+    "matthew_justin",
+    "Matthew Davis and Justin Ma"
+  ],
+  [
+    "addition_code",
+    "Дополнительное программирование:"
+  ],
+  [
+    "andrew_church",
+    "Andrew Church"
+  ],
+  [
+    "music_by",
+    "Музыка и звук:"
+  ],
+  [
+    "ben_prunty",
+    "Ben Prunty"
+  ],
+  [
+    "writing_by",
+    "Участие в написании текстов:"
+  ],
+  [
+    "tom_jubert",
+    "Tom Jubert"
+  ],
+  [
+    "guest_writer",
+    "Приглашённый автор текстов Advanced Edition:"
+  ],
+  [
+    "chris_a",
+    "Chris Avellone"
+  ],
+  [
+    "additional_art",
+    "Дополнительная графика и дизайн:"
+  ],
+  [
+    "bryan_ma",
+    "Bryan Ma"
+  ],
+  [
+    "editing",
+    "Дополнительная редактура и дизайн:"
+  ],
+  [
+    "alison_w",
+    "Alison Waller"
+  ],
+  [
+    "additional_testing",
+    "Дополнительное тестирование, советы и неоценимая поддержка:"
+  ],
+  [
+    "family_friends",
+    "Alison, Maria, Bryan, Matthieu, Collin, Anton, Ethan, Andy, Xia Tai Yi, наши родители и многие другие"
+  ],
+  [
+    "credits_loc_riotloc",
+    "Официальная локализация: Riotloc"
+  ],
+  [
+    "credits_loc_project",
+    "Координация проекта"
+  ],
+  [
+    "credits_loc_project_names",
+    "Vladimir Konoplitsky, Alexander Skakovsky"
+  ],
+  [
+    "credits_loc_fr",
+    "Французская версия"
+  ],
+  [
+    "credits_loc_fr_names",
+    "Eric Holweck, Bérangère Holweck, Guillaume Pelletier"
+  ],
+  [
+    "credits_loc_it",
+    "Итальянская версия"
+  ],
+  [
+    "credits_loc_it_names",
+    "Alain Dellepiane, Fabio Bortolotti, Lorenzo Bertolucci, Matteo Scarabelli"
+  ],
+  [
+    "credits_loc_de",
+    "Немецкая версия"
+  ],
+  [
+    "credits_loc_de_names",
+    "Ulrich Onken, Constanze Vogl, Roland Strube"
+  ],
+  [
+    "credits_loc_es",
+    "Испанская версия"
+  ],
+  [
+    "credits_loc_es_names",
+    "Alba Calvo, Ramón Méndez, Juan Ramón Acedo, Fernando Moreiras"
+  ],
+  [
+    "credits_loc_pl",
+    "Польская версия"
+  ],
+  [
+    "credits_loc_pl_names",
+    "Andrzej Wróblewski, Marcin Serkies, Maciej Kowalik"
+  ],
+  [
+    "credits_loc_pt_BR",
+    "Бразильская португальская версия"
+  ],
+  [
+    "credits_loc_pt_BR_names",
+    "Bruno Dias, Caio Uliana, Diego Perez, Thierry Banhete"
+  ],
+  [
+    "credits_loc_ru",
+    "Русская версия"
+  ],
+  [
+    "credits_loc_ru_names",
+    "Alexander Skakovsky, Vladimir Emyshev, Mikhail Shvyryaev, Dmitry Usov, Irina Nechaeva"
+  ],
+  [
+    "credits_loc_ja",
+    "Японская локализация:"
+  ],
+  [
+    "credits_loc_ja_84",
+    "8-4, Ltd."
+  ],
+  [
+    "credits_loc_ja_names",
+    "Kimitaka Ogawa, Hiroyuki Matsushita, Dermot Creegan, Graeme Howard, John Ricciardi"
+  ],
+  [
+    "kickstarter",
+    "Спасибо всем нашим невероятно щедрым спонсорам на Kickstarter. Особую благодарность выражаем:"
+  ],
+  [
+    "third_party",
+    "FTL использует следующие сторонние библиотеки"
+  ],
+  [
+    "folder",
+    "Подробности см. в прилагаемой папке лицензий или файле readme."
+  ],
+  [
+    "freetype",
+    "The FreeType Project (c) 1996-2002, 2006 by David Turner, Robert Wilhelm, and Werner Lemberg"
+  ],
+  [
+    "bass",
+    "BASS audio library (c) 1999-2012 Un4seen Developments Ltd"
+  ],
+  [
+    "rapidxml",
+    "RapidXML (c) 2006, 2007 Marcin Kalicinski"
+  ],
+  [
+    "font_halflife",
+    "Шрифты Half-Life 1 + 2 используются с разрешения freakyfonts.de"
+  ],
+  [
+    "font_dotgothic",
+    "Шрифт DotGothic используется по лицензии Fontworks Inc."
+  ],
+  [
+    "touch_skip",
+    "Удерживайте палец на экране, чтобы пропустить титры."
+  ],
+  [
+    "death_tooltip",
+    "Умирает"
+  ],
+  [
+    "open_options",
+    "Открыть меню настроек"
+  ],
+  [
+    "mind_controlled_tooltip",
+    "Под контролем разума"
+  ],
+  [
+    "rearrange",
+    "Зажмите и перетащите, чтобы поменять порядок"
+  ],
+  [
+    "pulse_button_broken",
+    "Нельзя воздействовать на уничтоженную систему"
+  ],
+  [
+    "powered_deployed",
+    "Развёрнут и запитан: активен и выполняет свою функцию."
+  ],
+  [
+    "unpowered_deployed",
+    "Развёрнут, но обесточен: неактивен. Можно снова подать питание без расхода детали дрона."
+  ],
+  [
+    "undeployed",
+    "Не развёрнут: первая подача питания израсходует одну деталь дрона."
+  ],
+  [
+    "rebuilding",
+    "Дрон восстанавливается после непредвиденного уничтожения."
+  ],
+  [
+    "weapon_autofire_off",
+    "Одно касание — подготовить выстрел. Два касания — подготовить оружие и включить непрерывный автоогонь."
+  ],
+  [
+    "weapon_autofire_on",
+    "Одно касание — подготовить оружие с автоогнём. Два касания — подготовить одиночный выстрел без автоогня."
+  ],
+  [
+    "confirm_yes",
+    "ДА"
+  ],
+  [
+    "confirm_no",
+    "НЕТ"
+  ],
+  [
+    "button_cancel",
+    "ОТМЕНА"
+  ],
+  [
+    "button_confirm",
+    "ПОДТВЕРДИТЬ"
+  ],
+  [
+    "tutorial_continue",
+    "ПРОДОЛЖИТЬ"
+  ],
+  [
+    "window_title",
+    "FTL: Faster Than Light"
+  ],
+  [
+    "error_resolution",
+    "Для FTL требуется разрешение не ниже 1280 × 720. Похоже, ваш компьютер его не поддерживает. Если вы считаете, что получили это сообщение по ошибке, напишите Subset Games: devteam@ftlgame.com."
+  ],
+  [
+    "error_native_fullscreen",
+    "Не удалось запустить FTL в полноэкранном режиме с родным разрешением. Монитор не поддерживает требуемое разрешение 1280 × 720. Игра автоматически переключилась на полноэкранный режим с растяжением."
+  ],
+  [
+    "error_framebuffer_stretch",
+    "Ваша система не поддерживает кадровые буферы. Полноэкранный режим с растяжением недоступен, а размер окна FTL изменить нельзя. Игра автоматически перешла в оконный режим."
+  ],
+  [
+    "error_framebuffer",
+    "Ваша система не поддерживает кадровые буферы. Полноэкранный режим с растяжением будет недоступен, а размер окна FTL изменить нельзя."
+  ],
+  [
+    "screen_changed_1_second",
+    "1 с"
+  ],
+  [
+    "keep_screen",
+    "Сохранить параметры экрана"
+  ],
+  [
+    "revert_screen",
+    "Вернуть параметры экрана и выйти"
+  ],
+  [
+    "mind_blocked_shield",
+    "Контроль разума не действует сквозь суперщиты."
+  ],
+  [
+    "mind_blocked_blackout",
+    "Нельзя контролировать разум в отсеке, где вы не обнаруживаете живых существ."
+  ],
+  [
+    "rename",
+    "Нажмите ENTER или ESCAPE, чтобы подтвердить имя."
+  ],
+  [
+    "stations_saved",
+    "Посты сохранены!"
+  ],
+  [
+    "no_stations",
+    "Посты не сохранены!"
+  ],
+  [
+    "return_stations",
+    "Вернуться на посты!"
+  ],
+  [
+    "nameless_one",
+    "Без имени"
+  ],
+  [
+    "game_center",
+    "Ожидание Game Center"
+  ],
+  [
+    "game_center_slow",
+    "Если Game Center не отвечает, его можно отключить на странице FTL в приложении «Настройки»."
+  ],
+  [
+    "game_center_disabled",
+    "Поддержка Game Center отключена."
+  ],
+  [
+    "default_dead_crew",
+    "Вашего товарища будет не хватать."
+  ],
+  [
+    "first_run_tip_pc",
+    "ПОДСКАЗКА: нажмите ESCAPE, чтобы открыть игровое меню. В нём можно начать заново или изменить настройки."
+  ],
+  [
+    "first_run_tip_ipad",
+    "ПОДСКАЗКА: коснитесь кнопки «НАСТРОЙКИ» справа вверху, чтобы открыть игровое меню. В нём можно начать заново или изменить настройки."
+  ],
+  [
+    "demo_locked",
+    "Недоступно в демоверсии FTL"
+  ],
+  [
+    "tutorial_extra_crew_1",
+    "Том"
+  ],
+  [
+    "tutorial_extra_crew_2",
+    "Мона"
+  ],
+  [
+    "loading",
+    "ЗАГРУЗКА"
+  ]
+]

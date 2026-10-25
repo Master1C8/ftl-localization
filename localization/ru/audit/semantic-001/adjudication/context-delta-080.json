@@ -1,0 +1,9 @@
+{
+ "supersedesProposal":80,
+ "id":"data/text_events.xml#/FTL[1]/text[868]/text()",
+ "alias":"event_STATION_SICK_LIST_2_text",
+ "decision":"revise",
+ "reason":"Actual STATION_SICK_LIST event[2] explicitly spawns class=human boarders, so the crowd label is supported and should remain unchanged. The newly rescued person has no explicit class and can still be rendered neutrally. This is new bounded consumer evidence, not a preference reversal.",
+ "replacement":"Пристыковавшись к станции, вы видите, как кто-то в панике колотит в дверь шлюза. Попав внутрь вашего корабля, он валится на пол со словами: «Мои… друзья… Они обезумели… Они идут!» Вы вручаете ему бластер, оборачиваетесь и видите, как к кораблю бежит толпа людей.",
+ "contextGroup":"data/events.xml#/FTL[1]/eventList[22]"
+}

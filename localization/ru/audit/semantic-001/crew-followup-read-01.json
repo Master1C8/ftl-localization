@@ -1,0 +1,1422 @@
+{
+  "reviewer": "Primary author; not independent",
+  "selectorRecipeSha256": "e1c6a826582dd027ff67569184a0e7f002d3175e37619eb30b3881655acfef14",
+  "graphSha256": "6b03733210506f37b91a9e83e4d4df9f6797aa189bc8bbd6fca5b43fd92c2565",
+  "reviewed": 46,
+  "records": [
+    {
+      "candidate": 0,
+      "id": "data/nameEvents.xml#/FTL[1]/event[6]/choice[3]/text[1]/text()",
+      "alias": "u00130",
+      "index": 129,
+      "disposition": "additional-author-correction",
+      "reason": "Actual source/consumer comparison: variable player crew needs a bounded neutral correction.",
+      "evidence": {
+        "row": {
+          "index": 129,
+          "id": "data/nameEvents.xml#/FTL[1]/event[6]/choice[3]/text[1]/text()",
+          "alias": "u00130",
+          "file": "data/nameEvents.xml",
+          "source": "(Engi) Your crewmember wants to go aboard to see if he can provide any help personally. He requests some scrap to help.",
+          "target": "(Энги) Ваш член экипажа хочет подняться к ним на борт и выяснить, чем он может помочь лично. Для работы он просит немного лома.",
+          "sourceContext": [
+            {
+              "tag": "event",
+              "attributes": {
+                "name": "ENGI_REFUGEES",
+                "unique": "true"
+              }
+            },
+            {
+              "tag": "choice",
+              "attributes": {
+                "req": "engi",
+                "lvl": "1"
+              }
+            }
+          ],
+          "consumers": [
+            "data/nameEvents.xml#/FTL[1]/event[6]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [
+          {
+            "group": "data/nameEvents.xml#/FTL[1]/event[6]",
+            "locator": "/FTL[1]/event[6]/choice[3]",
+            "attributes": {
+              "req": "engi",
+              "lvl": "1"
+            }
+          }
+        ],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 1,
+      "id": "data/nameEvents.xml#/FTL[1]/event[6]/choice[3]/event[1]/text[1]/text()",
+      "alias": "u00131",
+      "index": 130,
+      "disposition": "additional-author-correction",
+      "reason": "Actual source/consumer comparison: variable player crew needs a bounded neutral correction.",
+      "evidence": {
+        "row": {
+          "index": 130,
+          "id": "data/nameEvents.xml#/FTL[1]/event[6]/choice[3]/event[1]/text[1]/text()",
+          "alias": "u00131",
+          "file": "data/nameEvents.xml",
+          "source": "He returns bearing good news. He was able to improve their engines and convinced one of their crew to join your cause.",
+          "target": "Он возвращается с хорошими новостями: ему удалось улучшить их двигатели и убедить одного из членов экипажа присоединиться к вам.",
+          "sourceContext": [
+            {
+              "tag": "event",
+              "attributes": {
+                "name": "ENGI_REFUGEES",
+                "unique": "true"
+              }
+            },
+            {
+              "tag": "choice",
+              "attributes": {
+                "req": "engi",
+                "lvl": "1"
+              }
+            }
+          ],
+          "consumers": [
+            "data/nameEvents.xml#/FTL[1]/event[6]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [
+          {
+            "group": "data/nameEvents.xml#/FTL[1]/event[6]",
+            "locator": "/FTL[1]/event[6]/choice[3]",
+            "attributes": {
+              "req": "engi",
+              "lvl": "1"
+            }
+          }
+        ],
+        "genericCrewSource": false
+      }
+    },
+    {
+      "candidate": 2,
+      "id": "data/text_events.xml#/FTL[1]/text[363]/text()",
+      "alias": "event_ALISON_DEFECTOR_HELP_2_2_text",
+      "index": 1411,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 1411,
+          "id": "data/text_events.xml#/FTL[1]/text[363]/text()",
+          "alias": "event_ALISON_DEFECTOR_HELP_2_2_text",
+          "file": "data/text_events.xml",
+          "source": "Your new crew-member smiles, then reveals a small remote trigger in the palm of his hand. Explosions rocket around the ship as more intruders teleport aboard!",
+          "target": "Новобранец улыбается и показывает маленький пульт в ладони. По кораблю гремят взрывы, а на борт телепортируются новые захватчики!",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[55]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 3,
+      "id": "data/text_events.xml#/FTL[1]/text[367]/text()",
+      "alias": "event_ALISON_DEFECTOR_HELP_2_text",
+      "index": 1415,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 1415,
+          "id": "data/text_events.xml#/FTL[1]/text[367]/text()",
+          "alias": "event_ALISON_DEFECTOR_HELP_2_text",
+          "file": "data/text_events.xml",
+          "source": "Your new crew-member smiles, then reveals a small remote trigger in the palm of his hand. Explosions rocket around the ship as more intruders teleport aboard!",
+          "target": "Новобранец улыбается и показывает маленький пульт в ладони. По кораблю гремят взрывы, а на борт телепортируются новые захватчики!",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[54]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 4,
+      "id": "data/text_events.xml#/FTL[1]/text[378]/text()",
+      "alias": "event_ALISON_DEFECTOR_REJECT_3_text",
+      "index": 1426,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 1426,
+          "id": "data/text_events.xml#/FTL[1]/text[378]/text()",
+          "alias": "event_ALISON_DEFECTOR_REJECT_3_text",
+          "file": "data/text_events.xml",
+          "source": "He offers to lead you to a secret cache of scrap nearby if you let him join your crew.",
+          "target": "Он предлагает отвести вас к секретному тайнику с ломом неподалёку, если вы примете его в экипаж.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[53]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 5,
+      "id": "data/text_events.xml#/FTL[1]/text[549]/text()",
+      "alias": "event_DONOR_BLACK_RAVEN_SLUG_2_c1_text",
+      "index": 1597,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 1597,
+          "id": "data/text_events.xml#/FTL[1]/text[549]/text()",
+          "alias": "event_DONOR_BLACK_RAVEN_SLUG_2_c1_text",
+          "file": "data/text_events.xml",
+          "source": "His face contorted with pain, Nights concedes his defeat: \"If this is the caliber of subordinatesss you keep, there iss no way we can defeat you. Take thisss and let us leave in shame.\"",
+          "target": "Лицо Найтса искажается от боли. Он признаёт поражение: «Ес-с-сли у вас-с-с такие подчинённые, нам вас-с-с не одолеть. Возьмите это и позвольте нам удалиться с-с-с позором»",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[50]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [
+          {
+            "group": "data/events.xml#/FTL[1]/event[94]",
+            "locator": "/FTL[1]/event[94]/choice[1]/event[1]/choice[3]",
+            "attributes": {
+              "hidden": "true",
+              "req": "slug"
+            }
+          }
+        ],
+        "genericCrewSource": false
+      }
+    },
+    {
+      "candidate": 6,
+      "id": "data/text_events.xml#/FTL[1]/text[564]/text()",
+      "alias": "event_DONOR_PLAGUE_LIST_3_c1_c0_clone",
+      "index": 1612,
+      "disposition": "additional-author-correction",
+      "reason": "Actual source/consumer comparison: variable player crew needs a bounded neutral correction.",
+      "evidence": {
+        "row": {
+          "index": 1612,
+          "id": "data/text_events.xml#/FTL[1]/text[564]/text()",
+          "alias": "event_DONOR_PLAGUE_LIST_3_c1_c0_clone",
+          "file": "data/text_events.xml",
+          "source": "You stop your crew's clone from forming, knowing that the disease would follow into his next life.",
+          "target": "Вы останавливаете создание клона члена экипажа, понимая, что болезнь последует за ним и в новую жизнь.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[47]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 7,
+      "id": "data/text_events.xml#/FTL[1]/text[647]/text()",
+      "alias": "event_GHOST_STAND_3_c2_c0_clone",
+      "index": 1695,
+      "disposition": "additional-author-correction",
+      "reason": "Actual source/consumer comparison: variable player crew needs a bounded neutral correction.",
+      "evidence": {
+        "row": {
+          "index": 1695,
+          "id": "data/text_events.xml#/FTL[1]/text[647]/text()",
+          "alias": "event_GHOST_STAND_3_c2_c0_clone",
+          "file": "data/text_events.xml",
+          "source": "You get back to find your crew-member cloned, though annoyed with the command decisions that lead to his death.",
+          "target": "По возвращении вы находите клона члена экипажа, недовольного командными решениями, которые привели к его гибели.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[28]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 8,
+      "id": "data/text_events.xml#/FTL[1]/text[663]/text()",
+      "alias": "event_MADMAN_1_text",
+      "index": 1711,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 1711,
+          "id": "data/text_events.xml#/FTL[1]/text[663]/text()",
+          "alias": "event_MADMAN_1_text",
+          "file": "data/text_events.xml",
+          "source": "Once back in orbit, the man turns increasingly violent. Eventually he turns on your crew and manages to kill one before you can subdue him.",
+          "target": "После возвращения на орбиту мужчина становится всё агрессивнее. В конце концов он бросается на экипаж и убивает одного из ваших, прежде чем его удаётся усмирить.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[6]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 9,
+      "id": "data/text_events.xml#/FTL[1]/text[664]/text()",
+      "alias": "event_MADMAN_2_text",
+      "index": 1712,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 1712,
+          "id": "data/text_events.xml#/FTL[1]/text[664]/text()",
+          "alias": "event_MADMAN_2_text",
+          "file": "data/text_events.xml",
+          "source": "He seems to improve immensely upon getting back to the ship. It might take a while for him to truly be well again, but until then he seems happy to serve as a member of your crew.",
+          "target": "На корабле ему заметно лучше. Полное выздоровление, возможно, займёт время, но пока он охотно служит в вашем экипаже.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[6]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 10,
+      "id": "data/text_events.xml#/FTL[1]/text[671]/text()",
+      "alias": "event_MADMAN_SLUG_1_text",
+      "index": 1719,
+      "disposition": "additional-author-correction",
+      "reason": "Actual source/consumer comparison: variable player crew needs a bounded neutral correction.",
+      "evidence": {
+        "row": {
+          "index": 1719,
+          "id": "data/text_events.xml#/FTL[1]/text[671]/text()",
+          "alias": "event_MADMAN_SLUG_1_text",
+          "file": "data/text_events.xml",
+          "source": "You bring the ship closer. The Slug enters a trance-like state for 1 to 2 seconds, then quickly snaps out of it. He states, \"This person is clearly unstable. It is best we leave them alone.\"",
+          "target": "Вы подводите корабль ближе. Слизень на секунду-другую впадает в подобие транса, затем резко приходит в себя. Он говорит: «Этот человек явно нестабилен. Лучше оставить его в покое».",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[7]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [
+          {
+            "group": "data/events.xml#/FTL[1]/eventList[4]",
+            "locator": "/FTL[1]/eventList[4]/event[2]/choice[5]",
+            "attributes": {
+              "req": "slug",
+              "hidden": "true"
+            }
+          }
+        ],
+        "genericCrewSource": false
+      }
+    },
+    {
+      "candidate": 11,
+      "id": "data/text_events.xml#/FTL[1]/text[839]/text()",
+      "alias": "event_ROCK_CRYSTAL_BEACON_c3_c1_text",
+      "index": 1887,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 1887,
+          "id": "data/text_events.xml#/FTL[1]/text[839]/text()",
+          "alias": "event_ROCK_CRYSTAL_BEACON_c3_c1_text",
+          "file": "data/text_events.xml",
+          "source": "Before you can react, the space around you distorts and a wormhole forms. You begin to sound the alarm, but your companion calms you and indicates that you should fly directly into the wormhole. You reluctantly do as he says.",
+          "target": "Не успеваете вы отреагировать, как пространство искажается и возникает червоточина. Вы начинаете поднимать тревогу, но ваш спутник успокаивает вас и указывает лететь прямо в неё. Вы нехотя следуете указанию.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/event[91]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [
+          {
+            "group": "data/events.xml#/FTL[1]/event[91]",
+            "locator": "/FTL[1]/event[91]/choice[3]",
+            "attributes": {
+              "hidden": "true",
+              "req": "crystal"
+            }
+          }
+        ],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 12,
+      "id": "data/text_events.xml#/FTL[1]/text[841]/text()",
+      "alias": "event_ROCK_CRYSTAL_BEACON_c3_text",
+      "index": 1889,
+      "disposition": "already-adjudicated-proposal",
+      "reason": "Already covered by the consolidated correction set.",
+      "evidence": {
+        "row": {
+          "index": 1889,
+          "id": "data/text_events.xml#/FTL[1]/text[841]/text()",
+          "alias": "event_ROCK_CRYSTAL_BEACON_c3_text",
+          "file": "data/text_events.xml",
+          "source": "Your Crystalline companion says, \"It looks like we have found the abandoned link to the Crystal home worlds. I can reactivate it.\" He transmits some codes to the device and it immediately powers on.",
+          "target": "Ваш спутник-кристаллин говорит: «Похоже, мы нашли заброшенный переход к родным мирам кристаллинов. Я могу его запустить». Он передаёт устройству коды, и оно тут же оживает.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/event[91]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [
+          {
+            "group": "data/events.xml#/FTL[1]/event[91]",
+            "locator": "/FTL[1]/event[91]/choice[3]",
+            "attributes": {
+              "hidden": "true",
+              "req": "crystal"
+            }
+          }
+        ],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 13,
+      "id": "data/text_events.xml#/FTL[1]/text[874]/text()",
+      "alias": "event_STATION_SICK_LIST_3_c3_text",
+      "index": 1922,
+      "disposition": "additional-author-correction",
+      "reason": "Actual source/consumer comparison: variable player crew needs a bounded neutral correction.",
+      "evidence": {
+        "row": {
+          "index": 1922,
+          "id": "data/text_events.xml#/FTL[1]/text[874]/text()",
+          "alias": "event_STATION_SICK_LIST_3_c3_text",
+          "file": "data/text_events.xml",
+          "source": "You hold him down and the Medbay is able to stop whatever neurotoxin was on the ship from fully infecting your crew. Once he recovers, you prepare to fight off the scientists, who are beyond help.",
+          "target": "Вы удерживаете его, пока медотсек не даёт нейротоксину с того судна окончательно заразить вашу команду. Когда товарищ приходит в себя, вы готовитесь отбиваться от учёных, которым уже ничем не помочь.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[22]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 14,
+      "id": "data/text_events.xml#/FTL[1]/text[890]/text()",
+      "alias": "event_STRANDED_1_c1_choice",
+      "index": 1938,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 1938,
+          "id": "data/text_events.xml#/FTL[1]/text[890]/text()",
+          "alias": "event_STRANDED_1_c1_choice",
+          "file": "data/text_events.xml",
+          "source": "Invite him to join your crew.",
+          "target": "Пригласить его в экипаж.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[4]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 15,
+      "id": "data/text_events.xml#/FTL[1]/text[899]/text()",
+      "alias": "event_STRANDED_2_c5_choice",
+      "index": 1947,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 1947,
+          "id": "data/text_events.xml#/FTL[1]/text[899]/text()",
+          "alias": "event_STRANDED_2_c5_choice",
+          "file": "data/text_events.xml",
+          "source": "(Slug Crew) \"Sir, allow me to assess his mental state.\"",
+          "target": "(Член экипажа — слизень) «Командир, позвольте оценить его психическое состояние».",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[4]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [
+          {
+            "group": "data/events.xml#/FTL[1]/eventList[4]",
+            "locator": "/FTL[1]/eventList[4]/event[2]/choice[5]",
+            "attributes": {
+              "req": "slug",
+              "hidden": "true"
+            }
+          }
+        ],
+        "genericCrewSource": false
+      }
+    },
+    {
+      "candidate": 16,
+      "id": "data/text_events.xml#/FTL[1]/text[1413]/text()",
+      "alias": "event_SAVE_ENGI_STATION_4_text",
+      "index": 2461,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 2461,
+          "id": "data/text_events.xml#/FTL[1]/text[1413]/text()",
+          "alias": "event_SAVE_ENGI_STATION_4_text",
+          "file": "data/text_events.xml",
+          "source": "They thank you for the assistance and when you tell them of your mission, one of the Engi asks if he can assist your crew. You welcome him aboard.",
+          "target": "Энги благодарят за помощь. Когда вы рассказываете о задании, один из них просится помочь экипажу. Вы приветствуете его на борту.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_engi.xml#/FTL[1]/eventList[8]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 17,
+      "id": "data/text_events.xml#/FTL[1]/text[1502]/text()",
+      "alias": "event_FUEL_OFF_ROCK_WRECK_LIST_4_c1_text",
+      "index": 2550,
+      "disposition": "already-adjudicated-proposal",
+      "reason": "Already covered by the consolidated correction set.",
+      "evidence": {
+        "row": {
+          "index": 2550,
+          "id": "data/text_events.xml#/FTL[1]/text[1502]/text()",
+          "alias": "event_FUEL_OFF_ROCK_WRECK_LIST_4_c1_text",
+          "file": "data/text_events.xml",
+          "source": "Despite his fragile condition, the Rockman is good to his word and returns your crew-member, who is suitably grateful. Sadly, gratitude doesn't power the FTL drive.",
+          "target": "Несмотря на хрупкое состояние, рок держит слово и возвращает члена экипажа, весьма благодарного за спасение. Увы, благодарность не питает сверхсветовой привод.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_fuel.xml#/FTL[1]/eventList[12]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 18,
+      "id": "data/text_events.xml#/FTL[1]/text[1506]/text()",
+      "alias": "event_FUEL_OFF_ROCK_WRECK_LIST_4_text",
+      "index": 2554,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 2554,
+          "id": "data/text_events.xml#/FTL[1]/text[1506]/text()",
+          "alias": "event_FUEL_OFF_ROCK_WRECK_LIST_4_text",
+          "file": "data/text_events.xml",
+          "source": "The away team reports in, but then screams are heard and the comm goes dead! When it comes back online a Rockman can be heard - he's the lone survivor from the frigate's crew, and completely mad. He demands you pay a scrap ransom in return for your crew-member's life!",
+          "target": "Группа выходит на связь, но вдруг раздаются крики, и канал обрывается! Когда связь восстанавливается, говорит рок — единственный выживший с фрегата, совершенно безумный. Он требует выкуп ломом за жизнь члена вашего экипажа!",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_fuel.xml#/FTL[1]/eventList[12]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 19,
+      "id": "data/text_events.xml#/FTL[1]/text[1522]/text()",
+      "alias": "event_FUEL_ON_SLUG_CHUCKLE_c3_text",
+      "index": 2570,
+      "disposition": "already-adjudicated-proposal",
+      "reason": "Already covered by the consolidated correction set.",
+      "evidence": {
+        "row": {
+          "index": 2570,
+          "id": "data/text_events.xml#/FTL[1]/text[1522]/text()",
+          "alias": "event_FUEL_ON_SLUG_CHUCKLE_c3_text",
+          "file": "data/text_events.xml",
+          "source": "As soon as he sees your crewmember the Slug stops his incessant chuckling. The exchange appears to go smoothly although you wonder what mental battles are telepathically occurring between the two Slugs.",
+          "target": "Завидев вашего члена экипажа, слизень перестаёт хихикать. Обмен проходит гладко, хотя вы гадаете, какие мысленные битвы идут телепатически между двумя слизнями.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_fuel.xml#/FTL[1]/event[18]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [
+          {
+            "group": "data/events_fuel.xml#/FTL[1]/event[18]",
+            "locator": "/FTL[1]/event[18]/choice[3]",
+            "attributes": {
+              "hidden": "true",
+              "req": "slug"
+            }
+          }
+        ],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 20,
+      "id": "data/text_events.xml#/FTL[1]/text[1631]/text()",
+      "alias": "event_MANTIS_CAPTURE_COMMANDO_TALK_1_text",
+      "index": 2679,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 2679,
+          "id": "data/text_events.xml#/FTL[1]/text[1631]/text()",
+          "alias": "event_MANTIS_CAPTURE_COMMANDO_TALK_1_text",
+          "file": "data/text_events.xml",
+          "source": "It's not clear what occurs between the two Mantis behind the locked door, but when they emerge the commando is prepared to provide telemetry on the local sector. He then leaves on the Engi ship. Your map has been updated.",
+          "target": "Непонятно, что происходит между двумя богомолами за запертой дверью, но после их выхода спецназовец готов передать местную телеметрию. Затем он уходит на корабле энги. Карта обновлена.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_mantis.xml#/FTL[1]/eventList[7]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [
+          {
+            "group": "data/events_mantis.xml#/FTL[1]/event[4]",
+            "locator": "/FTL[1]/event[4]/choice[3]",
+            "attributes": {
+              "req": "mantis",
+              "hidden": "true"
+            }
+          }
+        ],
+        "genericCrewSource": false
+      }
+    },
+    {
+      "candidate": 21,
+      "id": "data/text_events.xml#/FTL[1]/text[1632]/text()",
+      "alias": "event_MANTIS_CAPTURE_COMMANDO_TALK_2_text",
+      "index": 2680,
+      "disposition": "already-adjudicated-proposal",
+      "reason": "Already covered by the consolidated correction set.",
+      "evidence": {
+        "row": {
+          "index": 2680,
+          "id": "data/text_events.xml#/FTL[1]/text[1632]/text()",
+          "alias": "event_MANTIS_CAPTURE_COMMANDO_TALK_2_text",
+          "file": "data/text_events.xml",
+          "source": "After a short time alone with the commando, you are told he wishes to join the crew. Although you are surprised at the commando's willingness to swap allegiances, you trust your crewmember's judgment about him.",
+          "target": "После недолгого разговора со спецназовцем наедине вам сообщают, что он хочет войти в экипаж. Такая лёгкость смены стороны удивляет, но вы доверяете суждению своего члена экипажа.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_mantis.xml#/FTL[1]/eventList[7]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [
+          {
+            "group": "data/events_mantis.xml#/FTL[1]/event[4]",
+            "locator": "/FTL[1]/event[4]/choice[3]",
+            "attributes": {
+              "req": "mantis",
+              "hidden": "true"
+            }
+          }
+        ],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 22,
+      "id": "data/text_events.xml#/FTL[1]/text[1635]/text()",
+      "alias": "event_MANTIS_CAPTURE_COMMANDO_c3_choice",
+      "index": 2683,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 2683,
+          "id": "data/text_events.xml#/FTL[1]/text[1635]/text()",
+          "alias": "event_MANTIS_CAPTURE_COMMANDO_c3_choice",
+          "file": "data/text_events.xml",
+          "source": "(Mantis crewmember) Interrogate him.",
+          "target": "(Член экипажа — богомол) Допросить его.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_mantis.xml#/FTL[1]/event[4]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [
+          {
+            "group": "data/events_mantis.xml#/FTL[1]/event[4]",
+            "locator": "/FTL[1]/event[4]/choice[3]",
+            "attributes": {
+              "req": "mantis",
+              "hidden": "true"
+            }
+          }
+        ],
+        "genericCrewSource": false
+      }
+    },
+    {
+      "candidate": 23,
+      "id": "data/text_events.xml#/FTL[1]/text[1646]/text()",
+      "alias": "event_MANTIS_CREW_LIST_3_text",
+      "index": 2694,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 2694,
+          "id": "data/text_events.xml#/FTL[1]/text[1646]/text()",
+          "alias": "event_MANTIS_CREW_LIST_3_text",
+          "file": "data/text_events.xml",
+          "source": "A man bursts out of the life-pod screaming and claws his way into a corner. A rare survivor of Mantis captivity. Once calm, the survivor offers to join your crew for a time.",
+          "target": "Из спасательной капсулы с криком вырывается мужчина и забивается в угол. Редкий выживший из плена богомолов. Успокоившись, он предлагает на время войти в экипаж.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_mantis.xml#/FTL[1]/eventList[12]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 24,
+      "id": "data/text_events.xml#/FTL[1]/text[1684]/text()",
+      "alias": "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c3_c1_text",
+      "index": 2732,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 2732,
+          "id": "data/text_events.xml#/FTL[1]/text[1684]/text()",
+          "alias": "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c3_c1_text",
+          "file": "data/text_events.xml",
+          "source": "KazaaakplethKilik joins your crew, offers the coordinates for a nearby stash of stolen military goods and transmits the coordinates for a custom cruiser he has been working on. You forward it to the Federation, sure they can make good use of it.",
+          "target": "КазааакплетКилик входит в экипаж, сообщает координаты ближайшего тайника с крадеными военными товарами и передаёт координаты особого крейсера, над которым работал. Вы пересылаете их Федерации, уверенные, что там найдут ему применение.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_mantis.xml#/FTL[1]/event[13]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 25,
+      "id": "data/text_events.xml#/FTL[1]/text[1698]/text()",
+      "alias": "event_MANTIS_NAMED_THIEF_c1_choice",
+      "index": 2746,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 2746,
+          "id": "data/text_events.xml#/FTL[1]/text[1698]/text()",
+          "alias": "event_MANTIS_NAMED_THIEF_c1_choice",
+          "file": "data/text_events.xml",
+          "source": "(Mantis crewmember) Attempt to hail him.",
+          "target": "(Член экипажа — богомол) Попытаться связаться с ним.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_mantis.xml#/FTL[1]/event[12]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [
+          {
+            "group": "data/events_mantis.xml#/FTL[1]/event[12]",
+            "locator": "/FTL[1]/event[12]/choice[1]",
+            "attributes": {
+              "hidden": "true",
+              "req": "mantis"
+            }
+          }
+        ],
+        "genericCrewSource": false
+      }
+    },
+    {
+      "candidate": 26,
+      "id": "data/text_events.xml#/FTL[1]/text[1699]/text()",
+      "alias": "event_MANTIS_NAMED_THIEF_c1_text",
+      "index": 2747,
+      "disposition": "already-adjudicated-proposal",
+      "reason": "Already covered by the consolidated correction set.",
+      "evidence": {
+        "row": {
+          "index": 2747,
+          "id": "data/text_events.xml#/FTL[1]/text[1699]/text()",
+          "alias": "event_MANTIS_NAMED_THIEF_c1_text",
+          "file": "data/text_events.xml",
+          "source": "Your Mantis crew-member steps forward. He and KazaaakplethKilik perform a weird kind of alien haka. You, meanwhile, charge the battle systems.",
+          "target": "Ваш богомол выходит вперёд. Вместе с КазааакплетКиликом он исполняет странное подобие инопланетной хаки. Тем временем вы заряжаете боевые системы.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_mantis.xml#/FTL[1]/event[12]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [
+          {
+            "group": "data/events_mantis.xml#/FTL[1]/event[12]",
+            "locator": "/FTL[1]/event[12]/choice[1]",
+            "attributes": {
+              "hidden": "true",
+              "req": "mantis"
+            }
+          }
+        ],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 27,
+      "id": "data/text_events.xml#/FTL[1]/text[1853]/text()",
+      "alias": "event_STORM_ITEMS_PILOTING_1_text",
+      "index": 2901,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 2901,
+          "id": "data/text_events.xml#/FTL[1]/text[1853]/text()",
+          "alias": "event_STORM_ITEMS_PILOTING_1_text",
+          "file": "data/text_events.xml",
+          "source": "Within the ship graveyard you find one ship that seems relatively untouched. On board you find an unconscious passenger and take him back to the ship. Once awake they offer to join your crew in thanks.",
+          "target": "На кладбище кораблей находится почти нетронутое судно. Пассажира без сознания на борту вы забираете к себе. Придя в себя, он предлагает войти в экипаж в благодарность.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_nebula.xml#/FTL[1]/eventList[13]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 28,
+      "id": "data/text_events.xml#/FTL[1]/text[2551]/text()",
+      "alias": "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c3_text",
+      "index": 3599,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 3599,
+          "id": "data/text_events.xml#/FTL[1]/text[2551]/text()",
+          "alias": "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c3_text",
+          "file": "data/text_events.xml",
+          "source": "It looks like the merchant was trying to stall you while someone teleported on board. You catch him before he could finish and he teleports away. You immediately prepare for battle.",
+          "target": "Похоже, торговец тянул время, пока кто-то телепортировался на борт. Вы застаёте злоумышленника до завершения дела, и он телепортируется прочь. Вы немедленно готовитесь к бою.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_slug.xml#/FTL[1]/event[10]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [
+          {
+            "group": "data/events_slug.xml#/FTL[1]/event[10]",
+            "locator": "/FTL[1]/event[10]/choice[2]/event[1]/choice[1]/event[1]/choice[3]",
+            "attributes": {
+              "hidden": "true",
+              "req": "slug"
+            }
+          }
+        ],
+        "genericCrewSource": false
+      }
+    },
+    {
+      "candidate": 29,
+      "id": "data/text_events.xml#/FTL[1]/text[2587]/text()",
+      "alias": "event_NEBULA_SLUG_MEDBAY_text",
+      "index": 3635,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 3635,
+          "id": "data/text_events.xml#/FTL[1]/text[2587]/text()",
+          "alias": "event_NEBULA_SLUG_MEDBAY_text",
+          "file": "data/text_events.xml",
+          "source": "A Slug ship hails you: \"We've detected some worrying radiation coming from your medical unit, perhaps you should take a look?\" As he signs off, your system shuts off and their crew teleports aboard from a nearby station. They don't look like engineers.",
+          "target": "Корабль слизней вызывает вас: «Из вашего медицинского блока идёт тревожное излучение. Может, проверите?» Когда связь обрывается, медотсек отключается, а с соседней станции на борт телепортируется их экипаж. На инженеров они не похожи.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_slug.xml#/FTL[1]/event[16]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 30,
+      "id": "data/text_events.xml#/FTL[1]/text[2610]/text()",
+      "alias": "event_SECRET_WORD_ABADOTH_CONCLUSION_c2_text",
+      "index": 3658,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 3658,
+          "id": "data/text_events.xml#/FTL[1]/text[2610]/text()",
+          "alias": "event_SECRET_WORD_ABADOTH_CONCLUSION_c2_text",
+          "file": "data/text_events.xml",
+          "source": "Your Engi crewman easily recalls the phrase the deadman used from its memory banks. There is a moment of silence, and the ship's captain solemnly thanks you for the information. He wishes you well on your journey, and he offers several upgrades to assist you in exchange for your service to the Zoltan race.",
+          "target": "Ваш энги без труда извлекает из памяти фразу, произнесённую умирающим. После недолгого молчания капитан корабля торжественно благодарит вас за сведения. Он желает вам удачи в пути и в знак признательности за услугу народу золтанов предлагает несколько улучшений для вашей миссии.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_slug.xml#/FTL[1]/event[38]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [
+          {
+            "group": "data/events_slug.xml#/FTL[1]/event[37]",
+            "locator": "/FTL[1]/event[37]/choice[1]",
+            "attributes": {
+              "req": "slug",
+              "hidden": "true"
+            }
+          },
+          {
+            "group": "data/events_slug.xml#/FTL[1]/event[38]",
+            "locator": "/FTL[1]/event[38]/choice[2]",
+            "attributes": {
+              "req": "engi",
+              "hidden": "true"
+            }
+          }
+        ],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 31,
+      "id": "data/text_events.xml#/FTL[1]/text[2613]/text()",
+      "alias": "event_SECRET_WORD_ABADOTH_CONCLUSION_c4_text",
+      "index": 3661,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 3661,
+          "id": "data/text_events.xml#/FTL[1]/text[2613]/text()",
+          "alias": "event_SECRET_WORD_ABADOTH_CONCLUSION_c4_text",
+          "file": "data/text_events.xml",
+          "source": "There is a moment of silence, and the ship's captain solemnly thanks you for the information. He wishes you well on your journey, and he offers several upgrades to assist you in exchange for your service to the Zoltan race.",
+          "target": "После недолгого молчания капитан корабля торжественно благодарит вас за сведения. Он желает вам удачи в пути и в знак признательности за услугу народу золтанов предлагает несколько улучшений для вашей миссии.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_slug.xml#/FTL[1]/event[38]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [
+          {
+            "group": "data/events_slug.xml#/FTL[1]/event[37]",
+            "locator": "/FTL[1]/event[37]/choice[1]",
+            "attributes": {
+              "req": "slug",
+              "hidden": "true"
+            }
+          }
+        ],
+        "genericCrewSource": false
+      }
+    },
+    {
+      "candidate": 32,
+      "id": "data/text_events.xml#/FTL[1]/text[2653]/text()",
+      "alias": "event_SLUG_DISTRESS_RESCUE_LIST_1_c1_text",
+      "index": 3701,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 3701,
+          "id": "data/text_events.xml#/FTL[1]/text[2653]/text()",
+          "alias": "event_SLUG_DISTRESS_RESCUE_LIST_1_c1_text",
+          "file": "data/text_events.xml",
+          "source": "When he sees the shuttle headed for his position the Slug thanks you with what looks like sincerity. He readily joins your crew.",
+          "target": "Завидев идущий к нему шаттл, слизень благодарит вас с видимой искренностью. Он охотно входит в экипаж.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_slug.xml#/FTL[1]/eventList[21]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 33,
+      "id": "data/text_events.xml#/FTL[1]/text[2658]/text()",
+      "alias": "event_SLUG_DISTRESS_RESCUE_c1_text",
+      "index": 3706,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 3706,
+          "id": "data/text_events.xml#/FTL[1]/text[2658]/text()",
+          "alias": "event_SLUG_DISTRESS_RESCUE_c1_text",
+          "file": "data/text_events.xml",
+          "source": "\"I sssee you are a wise captain. I will enjoy this adventure.\" Slocknog buries the scrap somewhere deep within his folds of skin and joins your crew.",
+          "target": "«Вижу, капитан, вам не занимать мудрос-с-сти. Приятное будет приключение». Слокног прячет лом где-то глубоко в складках кожи и присоединяется к экипажу.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_slug.xml#/FTL[1]/event[32]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 34,
+      "id": "data/text_events.xml#/FTL[1]/text[2684]/text()",
+      "alias": "event_SLUG_DRINK_ROCK_1_text",
+      "index": 3732,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 3732,
+          "id": "data/text_events.xml#/FTL[1]/text[2684]/text()",
+          "alias": "event_SLUG_DRINK_ROCK_1_text",
+          "file": "data/text_events.xml",
+          "source": "Even if there was something malicious in the drink, you doubt it would affect the Rock digestive system. The Slug casually celebrates your newfound trust by repairing part of your ship and offering to sell you his wares.",
+          "target": "Даже если в напитке есть вредная примесь, пищеварение рока вряд ли пострадает. Слизень буднично отмечает новое доверие ремонтом части корабля и предложением товаров.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_slug.xml#/FTL[1]/eventList[20]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [
+          {
+            "group": "data/events_slug.xml#/FTL[1]/event[29]",
+            "locator": "/FTL[1]/event[29]/choice[3]",
+            "attributes": {
+              "hidden": "true",
+              "req": "rock"
+            }
+          }
+        ],
+        "genericCrewSource": false
+      }
+    },
+    {
+      "candidate": 35,
+      "id": "data/text_events.xml#/FTL[1]/text[2685]/text()",
+      "alias": "event_SLUG_DRINK_ROCK_2_text",
+      "index": 3733,
+      "disposition": "already-adjudicated-proposal",
+      "reason": "Already covered by the consolidated correction set.",
+      "evidence": {
+        "row": {
+          "index": 3733,
+          "id": "data/text_events.xml#/FTL[1]/text[2685]/text()",
+          "alias": "event_SLUG_DRINK_ROCK_2_text",
+          "file": "data/text_events.xml",
+          "source": "Your crewmember is able to identify a heavy anaesthetic contained in the flask when he feels slightly drowsy (the Rock digestion system is very robust). His ruse discovered, the Slug immediately returns to his ship and opens fire.",
+          "target": "Член экипажа распознаёт во фляге сильное снотворное, почувствовав лёгкую сонливость: пищеварение роков очень выносливо. Уловка раскрыта, и слизень немедленно возвращается на свой корабль и открывает огонь.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_slug.xml#/FTL[1]/eventList[20]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [
+          {
+            "group": "data/events_slug.xml#/FTL[1]/event[29]",
+            "locator": "/FTL[1]/event[29]/choice[3]",
+            "attributes": {
+              "hidden": "true",
+              "req": "rock"
+            }
+          }
+        ],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 36,
+      "id": "data/text_events.xml#/FTL[1]/text[2709]/text()",
+      "alias": "event_SLUG_UNLOCK_2_c3_text",
+      "index": 3757,
+      "disposition": "already-adjudicated-proposal",
+      "reason": "Already covered by the consolidated correction set.",
+      "evidence": {
+        "row": {
+          "index": 3757,
+          "id": "data/text_events.xml#/FTL[1]/text[2709]/text()",
+          "alias": "event_SLUG_UNLOCK_2_c3_text",
+          "file": "data/text_events.xml",
+          "source": "You try to stay just far enough away that they won't detect your life signatures without actively searching for you. After a time, your Slug tells you the ship with a larger crew has jumped away. He guides the helm toward the platform...",
+          "target": "Вы держитесь достаточно далеко, чтобы без целенаправленных поисков вас не чувствовали. Спустя время слизень сообщает: корабль с большим экипажем ушёл в прыжок. Он направляет рулевого к платформе…",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_slug.xml#/FTL[1]/event[26]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [
+          {
+            "group": "data/events_slug.xml#/FTL[1]/event[26]",
+            "locator": "/FTL[1]/event[26]/choice[3]",
+            "attributes": {
+              "hidden": "true",
+              "req": "slug"
+            }
+          }
+        ],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 37,
+      "id": "data/text_events.xml#/FTL[1]/text[2819]/text()",
+      "alias": "event_ZOLTAN_ODD_MOON_c3_c1_text",
+      "index": 3867,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 3867,
+          "id": "data/text_events.xml#/FTL[1]/text[2819]/text()",
+          "alias": "event_ZOLTAN_ODD_MOON_c3_c1_text",
+          "file": "data/text_events.xml",
+          "source": "Your drone discovers a vast cave network and evidence of excavation. Buried deep below you find a Zoltan scientist, still hard at work. He tells you that all his colleagues are long dead. You decide not to ask questions and offer to let him join your crew.",
+          "target": "Дрон обнаруживает огромную сеть пещер и следы раскопок. Глубоко внизу вы находите учёного-золтана, всё ещё занятого работой. Все его коллеги, по его словам, давно мертвы. Вы не задаёте вопросов и предлагаете войти в экипаж.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_zoltan.xml#/FTL[1]/event[10]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 38,
+      "id": "data/text_events.xml#/FTL[1]/text[2922]/text()",
+      "alias": "event_CONFUSED_MANTIS_DEFAULT_2_text",
+      "index": 3970,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 3970,
+          "id": "data/text_events.xml#/FTL[1]/text[2922]/text()",
+          "alias": "event_CONFUSED_MANTIS_DEFAULT_2_text",
+          "file": "data/text_events.xml",
+          "source": "The cornered and frightened Mantis attacks as soon as you approach. One of your crew is eviscerated before the rest are able to stop him. The Engi apologize for your loss.",
+          "target": "Загнанный в угол и испуганный богомол нападает при сближении. Он потрошит одного из ваших, прежде чем остальные останавливают его. Энги приносят соболезнования.",
+          "sourceContext": [],
+          "consumers": [
+            "data/newEvents.xml#/FTL[1]/eventList[37]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 39,
+      "id": "data/text_events.xml#/FTL[1]/text[2924]/text()",
+      "alias": "event_CONFUSED_MANTIS_HOME_c1_choice",
+      "index": 3972,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 3972,
+          "id": "data/text_events.xml#/FTL[1]/text[2924]/text()",
+          "alias": "event_CONFUSED_MANTIS_HOME_c1_choice",
+          "file": "data/text_events.xml",
+          "source": "Offer him a position on your ship.",
+          "target": "Предложить ему место на корабле.",
+          "sourceContext": [],
+          "consumers": [
+            "data/newEvents.xml#/FTL[1]/event[37]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [
+          {
+            "group": "data/newEvents.xml#/FTL[1]/event[36]",
+            "locator": "/FTL[1]/event[36]/choice[1]/event[1]/choice[3]",
+            "attributes": {
+              "req": "human",
+              "hidden": "true"
+            }
+          }
+        ],
+        "genericCrewSource": false
+      }
+    },
+    {
+      "candidate": 40,
+      "id": "data/text_events.xml#/FTL[1]/text[2925]/text()",
+      "alias": "event_CONFUSED_MANTIS_HOME_c1_text",
+      "index": 3973,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 3973,
+          "id": "data/text_events.xml#/FTL[1]/text[2925]/text()",
+          "alias": "event_CONFUSED_MANTIS_HOME_c1_text",
+          "file": "data/text_events.xml",
+          "source": "He graciously accepts, having always wanted to serve in the Federation.",
+          "target": "Он с благодарностью соглашается: всегда мечтал служить в Федерации.",
+          "sourceContext": [],
+          "consumers": [
+            "data/newEvents.xml#/FTL[1]/event[37]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [
+          {
+            "group": "data/newEvents.xml#/FTL[1]/event[36]",
+            "locator": "/FTL[1]/event[36]/choice[1]/event[1]/choice[3]",
+            "attributes": {
+              "req": "human",
+              "hidden": "true"
+            }
+          }
+        ],
+        "genericCrewSource": false
+      }
+    },
+    {
+      "candidate": 41,
+      "id": "data/text_events.xml#/FTL[1]/text[2928]/text()",
+      "alias": "event_CONFUSED_MANTIS_HOME_text",
+      "index": 3976,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 3976,
+          "id": "data/text_events.xml#/FTL[1]/text[2928]/text()",
+          "alias": "event_CONFUSED_MANTIS_HOME_text",
+          "file": "data/text_events.xml",
+          "source": "The colony is a mining operation that specializes in FTL fuel. Robert's family, the head engineers, are excited to see him, and are very grateful for his return. Apparently he ran away to 'join the Federation' like his older brother, but was never accepted onto a ship.",
+          "target": "Колония добывает сверхсветовое топливо. Семья Роберта, главные инженеры, радуется встрече и очень благодарна за возвращение. Оказывается, он сбежал «вступать в Федерацию», как старший брат, но на корабль его так и не взяли.",
+          "sourceContext": [],
+          "consumers": [
+            "data/newEvents.xml#/FTL[1]/event[37]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [
+          {
+            "group": "data/newEvents.xml#/FTL[1]/event[36]",
+            "locator": "/FTL[1]/event[36]/choice[1]/event[1]/choice[3]",
+            "attributes": {
+              "req": "human",
+              "hidden": "true"
+            }
+          }
+        ],
+        "genericCrewSource": false
+      }
+    },
+    {
+      "candidate": 42,
+      "id": "data/text_events.xml#/FTL[1]/text[2931]/text()",
+      "alias": "event_CONFUSED_MANTIS_c1_c3_c1_choice",
+      "index": 3979,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 3979,
+          "id": "data/text_events.xml#/FTL[1]/text[2931]/text()",
+          "alias": "event_CONFUSED_MANTIS_c1_c3_c1_choice",
+          "file": "data/text_events.xml",
+          "source": "Return him home.",
+          "target": "Вернуть его домой.",
+          "sourceContext": [],
+          "consumers": [
+            "data/newEvents.xml#/FTL[1]/event[36]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [
+          {
+            "group": "data/newEvents.xml#/FTL[1]/event[36]",
+            "locator": "/FTL[1]/event[36]/choice[1]/event[1]/choice[3]",
+            "attributes": {
+              "req": "human",
+              "hidden": "true"
+            }
+          }
+        ],
+        "genericCrewSource": false
+      }
+    },
+    {
+      "candidate": 43,
+      "id": "data/text_events.xml#/FTL[1]/text[2933]/text()",
+      "alias": "event_CONFUSED_MANTIS_c1_c3_text",
+      "index": 3981,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 3981,
+          "id": "data/text_events.xml#/FTL[1]/text[2933]/text()",
+          "alias": "event_CONFUSED_MANTIS_c1_c3_text",
+          "file": "data/text_events.xml",
+          "source": "The Mantis is grateful to see 'another human', and introduces himself as Robert Smith. He explains he's from a nearby human colony and would appreciate being returned there.",
+          "target": "Богомол рад видеть «другого человека» и представляется Робертом Смитом. Он объясняет, что родом из соседней человеческой колонии, и просит вернуть его туда.",
+          "sourceContext": [],
+          "consumers": [
+            "data/newEvents.xml#/FTL[1]/event[36]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [
+          {
+            "group": "data/newEvents.xml#/FTL[1]/event[36]",
+            "locator": "/FTL[1]/event[36]/choice[1]/event[1]/choice[3]",
+            "attributes": {
+              "req": "human",
+              "hidden": "true"
+            }
+          }
+        ],
+        "genericCrewSource": false
+      }
+    },
+    {
+      "candidate": 44,
+      "id": "data/text_events.xml#/FTL[1]/text[2935]/text()",
+      "alias": "event_CONFUSED_MANTIS_c1_c4_text",
+      "index": 3983,
+      "disposition": "additional-author-correction",
+      "reason": "Actual source/consumer comparison: variable player crew needs a bounded neutral correction.",
+      "evidence": {
+        "row": {
+          "index": 3983,
+          "id": "data/text_events.xml#/FTL[1]/text[2935]/text()",
+          "alias": "event_CONFUSED_MANTIS_c1_c4_text",
+          "file": "data/text_events.xml",
+          "source": "The Mantis is terrified at the sight of your crewmember. He immediately attacks his Engi rescuers, and your crewmember is forced to kill him. The Engi are grateful for your help and offer a small reward.",
+          "target": "Увидев вашего члена экипажа, богомол впадает в ужас и сразу нападает на спасителей-энги. Ваш богомол вынужден его убить. Энги благодарят за помощь небольшой наградой.",
+          "sourceContext": [],
+          "consumers": [
+            "data/newEvents.xml#/FTL[1]/event[36]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [
+          {
+            "group": "data/newEvents.xml#/FTL[1]/event[36]",
+            "locator": "/FTL[1]/event[36]/choice[1]/event[1]/choice[4]",
+            "attributes": {
+              "req": "mantis",
+              "hidden": "true"
+            }
+          }
+        ],
+        "genericCrewSource": true
+      }
+    },
+    {
+      "candidate": 45,
+      "id": "data/text_events.xml#/FTL[1]/text[3089]/text()",
+      "alias": "event_REFUGEE_GHOST_LIST_4_c0_clone",
+      "index": 4137,
+      "disposition": "retained",
+      "reason": "Pronoun refers to an explicitly male fixed NPC/recipient, or current wording already avoids a personal gender assertion; generic role-noun agreement retained where appropriate.",
+      "evidence": {
+        "row": {
+          "index": 4137,
+          "id": "data/text_events.xml#/FTL[1]/text[3089]/text()",
+          "alias": "event_REFUGEE_GHOST_LIST_4_c0_clone",
+          "file": "data/text_events.xml",
+          "source": "Your abandoned crewmember is waiting on the ship when you return, trying not to dwell on the fate of his previous incarnation.",
+          "target": "По возвращении вас ждёт брошенный член экипажа, старающийся не думать о судьбе прежнего воплощения.",
+          "sourceContext": [],
+          "consumers": [
+            "data/newEvents.xml#/FTL[1]/eventList[18]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": true
+      }
+    }
+  ],
+  "bounds": "Direct species-qualified choices plus their explicit loaded roots; source-generic crew he/him/his. Broader containing-root closure reconciliation follows; no full-pass coverage increment."
+}

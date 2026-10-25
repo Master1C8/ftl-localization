@@ -1,0 +1,1734 @@
+{
+  "reviewer": "Primary author; not independent",
+  "recipeSha256": "01308e188e792b1914e2a7302a1a78baa225f8469f6ba54e204c64301b22de30",
+  "graphSha256": "dbc138ff287a228a8a96376b73d02527b4be19a5ccc8c2040821f5a6fcd6a4a1",
+  "reviewed": 69,
+  "records": [
+    {
+      "candidate": 0,
+      "id": "data/text_events.xml#/FTL[1]/text[361]/text()",
+      "index": 1409,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1409,
+          "id": "data/text_events.xml#/FTL[1]/text[361]/text()",
+          "alias": "event_ALISON_DEFECTOR_HELP_1_text",
+          "file": "data/text_events.xml",
+          "source": "The dishonorable Rebel has deceived you. He damages your engines and steals your flight data before teleporting away. The fleet will be able to track you with ease. If they can't kill you now, that is!",
+          "target": "Бесчестный повстанец обманул вас. Он повреждает двигатели и крадёт полётные данные, после чего телепортируется прочь. Теперь флот легко вас выследит. Если только не уничтожит прямо сейчас!",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[54]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 1,
+      "id": "data/text_events.xml#/FTL[1]/text[362]/text()",
+      "index": 1410,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1410,
+          "id": "data/text_events.xml#/FTL[1]/text[362]/text()",
+          "alias": "event_ALISON_DEFECTOR_HELP_2_1_text",
+          "file": "data/text_events.xml",
+          "source": "The dishonorable Rebel has deceived you. He damages your ship and steals ship information before teleporting away. The fleet will be able to track you with ease. If they can't kill you now, that is!",
+          "target": "Бесчестный повстанец обманул вас. Он повреждает корабль и крадёт данные о нём, после чего телепортируется прочь. Теперь флот легко вас выследит. Если только не уничтожит прямо сейчас!",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[55]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 2,
+      "id": "data/text_events.xml#/FTL[1]/text[366]/text()",
+      "index": 1414,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1414,
+          "id": "data/text_events.xml#/FTL[1]/text[366]/text()",
+          "alias": "event_ALISON_DEFECTOR_HELP_2_6_text",
+          "file": "data/text_events.xml",
+          "source": "The Rebel makes to take his assigned station, then suddenly turns and eviscerates the nearest crew-member. Red Alert!",
+          "target": "Повстанец направляется на назначенный пост, но вдруг разворачивается и вспарывает живот ближайшему члену экипажа. Боевая тревога!",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[55]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 3,
+      "id": "data/text_events.xml#/FTL[1]/text[370]/text()",
+      "index": 1418,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1418,
+          "id": "data/text_events.xml#/FTL[1]/text[370]/text()",
+          "alias": "event_ALISON_DEFECTOR_HELP_6_text",
+          "file": "data/text_events.xml",
+          "source": "The Rebel makes to take his assigned station, then suddenly turns and eviscerates the nearest crew-member. Red Alert!",
+          "target": "Повстанец направляется на назначенный пост, но вдруг разворачивается и вспарывает живот ближайшему члену экипажа. Боевая тревога!",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[54]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 4,
+      "id": "data/text_events.xml#/FTL[1]/text[375]/text()",
+      "index": 1423,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1423,
+          "id": "data/text_events.xml#/FTL[1]/text[375]/text()",
+          "alias": "event_ALISON_DEFECTOR_REJECT_3_c1_choice",
+          "file": "data/text_events.xml",
+          "source": "Reluctantly accept his proposal and fight the Rebel ship.",
+          "target": "Нехотя принять его предложение и сразиться с кораблём повстанцев.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[53]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 5,
+      "id": "data/text_events.xml#/FTL[1]/text[376]/text()",
+      "index": 1424,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1424,
+          "id": "data/text_events.xml#/FTL[1]/text[376]/text()",
+          "alias": "event_ALISON_DEFECTOR_REJECT_3_c2_choice",
+          "file": "data/text_events.xml",
+          "source": "Reject him outright and execute him on the spot.",
+          "target": "Категорически отказать и казнить его на месте.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[53]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 6,
+      "id": "data/text_events.xml#/FTL[1]/text[377]/text()",
+      "index": 1425,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1425,
+          "id": "data/text_events.xml#/FTL[1]/text[377]/text()",
+          "alias": "event_ALISON_DEFECTOR_REJECT_3_c3_choice",
+          "file": "data/text_events.xml",
+          "source": "Reject his offer again.",
+          "target": "Снова отклонить его предложение.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[53]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 7,
+      "id": "data/text_events.xml#/FTL[1]/text[379]/text()",
+      "index": 1427,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1427,
+          "id": "data/text_events.xml#/FTL[1]/text[379]/text()",
+          "alias": "event_ALISON_DEFECTOR_c1_c1_choice",
+          "file": "data/text_events.xml",
+          "source": "Accept his proposal, and prepare to fight the Rebel ship.",
+          "target": "Принять предложение и приготовиться к бою с кораблём повстанцев.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/event[98]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 8,
+      "id": "data/text_events.xml#/FTL[1]/text[380]/text()",
+      "index": 1428,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1428,
+          "id": "data/text_events.xml#/FTL[1]/text[380]/text()",
+          "alias": "event_ALISON_DEFECTOR_c1_c2_choice",
+          "file": "data/text_events.xml",
+          "source": "Reject his offer. You can never trust these Rebels.",
+          "target": "Отказать. Этим повстанцам нельзя доверять.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/event[98]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 9,
+      "id": "data/text_events.xml#/FTL[1]/text[381]/text()",
+      "index": 1429,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1429,
+          "id": "data/text_events.xml#/FTL[1]/text[381]/text()",
+          "alias": "event_ALISON_DEFECTOR_c1_text",
+          "file": "data/text_events.xml",
+          "source": "A flushed and panicky rebel soldier has teleported aboard. The rebel, who appears unarmed, repeatedly declares his peaceful intentions. It seems the rebel life has lost its charm.",
+          "target": "На борт телепортировался раскрасневшийся солдат повстанцев в панике. Он, по-видимому, безоружен и раз за разом твердит о мирных намерениях. Видимо, жизнь повстанца перестала его прельщать.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/event[98]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 10,
+      "id": "data/text_events.xml#/FTL[1]/text[466]/text()",
+      "index": 1514,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1514,
+          "id": "data/text_events.xml#/FTL[1]/text[466]/text()",
+          "alias": "event_DEAD_CREW_SLAVER_1_c2_text",
+          "file": "data/text_events.xml",
+          "source": "The Rockman remains silent and you worry there might be trouble. However when you ask him to perform a task he acts without complaint. Perhaps he won't be a problem.",
+          "target": "Рок молчит, и вы опасаетесь неприятностей. Однако на первую же просьбу выполнить работу он откликается без жалоб. Возможно, проблем с ним не будет.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[41]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 11,
+      "id": "data/text_events.xml#/FTL[1]/text[572]/text()",
+      "index": 1620,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1620,
+          "id": "data/text_events.xml#/FTL[1]/text[572]/text()",
+          "alias": "event_DONOR_PONY_PEACE_1_text",
+          "file": "data/text_events.xml",
+          "source": "None of your attempts to communicate seem to work: they just stare at you silently. As you prepare to leave, one of the creatures canters forward and forcefully nudges you away from the ship. He seems to want you to follow him. Eventually, they guide you to an old Engi ship's crash site. Inside you are able to find and reactivate an Engi!",
+          "target": "Ни одна попытка общения не даёт результата: они лишь молча смотрят на вас. Когда вы собираетесь уходить, одно существо подбегает и настойчиво оттесняет вас от корабля. Похоже, оно хочет, чтобы вы следовали за ним. В конце концов они приводят вас к месту давнего крушения корабля энги. Внутри удаётся найти и запустить энги!",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[48]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 12,
+      "id": "data/text_events.xml#/FTL[1]/text[598]/text()",
+      "index": 1646,
+      "disposition": "already-adjudicated-proposal",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1646,
+          "id": "data/text_events.xml#/FTL[1]/text[598]/text()",
+          "alias": "event_FAMILY_RETURN_1_text",
+          "file": "data/text_events.xml",
+          "source": "The family apparently owns one of the most valuable mining enterprises in the sector. For the safe return of his son, the patron of the family offers you a substantial reward.",
+          "target": "Оказывается, семье принадлежит одно из самых прибыльных горнодобывающих предприятий сектора. За благополучное возвращение сына глава семейства предлагает вам солидную награду.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[5]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 13,
+      "id": "data/text_events.xml#/FTL[1]/text[665]/text()",
+      "index": 1713,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1713,
+          "id": "data/text_events.xml#/FTL[1]/text[665]/text()",
+          "alias": "event_MADMAN_3_text",
+          "file": "data/text_events.xml",
+          "source": "Being back in space terrifies him. He goes mad and nearly blows a hole in the side of your ship with a makeshift explosive in an attempt to \"escape this metal prison.\" He dies in the explosion.",
+          "target": "Возвращение в космос повергает его в ужас. Он безумеет и самодельной взрывчаткой едва не пробивает борт, пытаясь «вырваться из этой металлической тюрьмы». Взрыв убивает его.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[6]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 14,
+      "id": "data/text_events.xml#/FTL[1]/text[666]/text()",
+      "index": 1714,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1714,
+          "id": "data/text_events.xml#/FTL[1]/text[666]/text()",
+          "alias": "event_MADMAN_4_c2_choice",
+          "file": "data/text_events.xml",
+          "source": "(Improved Medbay) Quickly bring him to the medbay.",
+          "target": "(Улучшенный медотсек) Скорее доставить его в медотсек.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[6]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 15,
+      "id": "data/text_events.xml#/FTL[1]/text[667]/text()",
+      "index": 1715,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1715,
+          "id": "data/text_events.xml#/FTL[1]/text[667]/text()",
+          "alias": "event_MADMAN_4_c2_text",
+          "file": "data/text_events.xml",
+          "source": "Your improved medbay was able to resuscitate him. After a short time he recovers greatly saying, \"I really thought I was a goner... I haven't eaten for days. Would you mind if I stayed on your ship?\"",
+          "target": "Улучшенный медотсек позволяет его реанимировать. Вскоре ему значительно лучше: «Я и правда думал, что мне конец… Несколько дней не ел. Вы не против, если я останусь на вашем корабле?»",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[6]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 16,
+      "id": "data/text_events.xml#/FTL[1]/text[668]/text()",
+      "index": 1716,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1716,
+          "id": "data/text_events.xml#/FTL[1]/text[668]/text()",
+          "alias": "event_MADMAN_4_c3_choice",
+          "file": "data/text_events.xml",
+          "source": "(Improved Clonebay) Quickly register him into the clonebay.",
+          "target": "(Улучшенный клон-отсек) Срочно зарегистрировать его для клонирования.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[6]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 17,
+      "id": "data/text_events.xml#/FTL[1]/text[669]/text()",
+      "index": 1717,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1717,
+          "id": "data/text_events.xml#/FTL[1]/text[669]/text()",
+          "alias": "event_MADMAN_4_c3_text",
+          "file": "data/text_events.xml",
+          "source": "Your quick reaction allowed your Clonebay to revive him after he passes. After he steps out of the machine he states, \"How am I alive? Wasn't I just dying on some shuttle? Technology sure has changed.\"",
+          "target": "Благодаря быстрой реакции клон-отсек возвращает его к жизни после смерти. Выйдя из аппарата, он спрашивает: «Как это я жив? Разве я только что не умирал в каком-то шаттле? Ну и изменились технологии».",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[6]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 18,
+      "id": "data/text_events.xml#/FTL[1]/text[670]/text()",
+      "index": 1718,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1718,
+          "id": "data/text_events.xml#/FTL[1]/text[670]/text()",
+          "alias": "event_MADMAN_4_text",
+          "file": "data/text_events.xml",
+          "source": "It seems he was in worse health than we first thought. He collapses on the trip up to the ship. It doesn't look like he's going to make it...",
+          "target": "Его здоровье оказалось хуже, чем казалось поначалу. По пути на корабль он теряет сознание. Похоже, ему не выжить…",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[6]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 19,
+      "id": "data/text_events.xml#/FTL[1]/text[868]/text()",
+      "index": 1916,
+      "disposition": "already-adjudicated-proposal",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1916,
+          "id": "data/text_events.xml#/FTL[1]/text[868]/text()",
+          "alias": "event_STATION_SICK_LIST_2_text",
+          "file": "data/text_events.xml",
+          "source": "You dock with the station and see a frantic person banging on the airlock door. Once inside your ship, he drops to the floor saying, \"My... friends... They've gone insane... They're coming!\" You hand him a blaster and turn to see a number of people charging toward the ship.",
+          "target": "Пристыковавшись к станции, вы видите человека, который в панике колотит в дверь шлюза. Попав внутрь вашего корабля, он валится на пол со словами: «Мои… друзья… Они обезумели… Они идут!» Вы вручаете ему бластер, оборачиваетесь и видите, как к кораблю бежит толпа людей.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[22]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 20,
+      "id": "data/text_events.xml#/FTL[1]/text[869]/text()",
+      "index": 1917,
+      "disposition": "additional-author-correction",
+      "reason": "Player crew antecedent is introduced in STATION_SICK_LIST event[3], not the separate male NPC of event[2].",
+      "evidence": {
+        "row": {
+          "index": 1917,
+          "id": "data/text_events.xml#/FTL[1]/text[869]/text()",
+          "alias": "event_STATION_SICK_LIST_3_c1_choice",
+          "file": "data/text_events.xml",
+          "source": "Drag him back to the ship and prepare for a fight.",
+          "target": "Утащить его на корабль и приготовиться к бою.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[22]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 21,
+      "id": "data/text_events.xml#/FTL[1]/text[873]/text()",
+      "index": 1921,
+      "disposition": "additional-author-correction",
+      "reason": "Player crew antecedent is introduced in STATION_SICK_LIST event[3], not the separate male NPC of event[2].",
+      "evidence": {
+        "row": {
+          "index": 1921,
+          "id": "data/text_events.xml#/FTL[1]/text[873]/text()",
+          "alias": "event_STATION_SICK_LIST_3_c3_choice",
+          "file": "data/text_events.xml",
+          "source": "(Medbay) Drag him back to the Medbay.",
+          "target": "(Медотсек) Утащить его в медотсек.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[22]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 22,
+      "id": "data/text_events.xml#/FTL[1]/text[891]/text()",
+      "index": 1939,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1939,
+          "id": "data/text_events.xml#/FTL[1]/text[891]/text()",
+          "alias": "event_STRANDED_1_c2_choice",
+          "file": "data/text_events.xml",
+          "source": "Take him home to his family on a nearby planet in this system.",
+          "target": "Отвезти его домой к семье на соседнюю планету этой системы.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[4]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 23,
+      "id": "data/text_events.xml#/FTL[1]/text[893]/text()",
+      "index": 1941,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1941,
+          "id": "data/text_events.xml#/FTL[1]/text[893]/text()",
+          "alias": "event_STRANDED_2_c1_choice",
+          "file": "data/text_events.xml",
+          "source": "Bring him back to your ship in hopes of finding some help for him.",
+          "target": "Взять его на корабль в надежде найти помощь.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[4]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 24,
+      "id": "data/text_events.xml#/FTL[1]/text[894]/text()",
+      "index": 1942,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1942,
+          "id": "data/text_events.xml#/FTL[1]/text[894]/text()",
+          "alias": "event_STRANDED_2_c2_choice",
+          "file": "data/text_events.xml",
+          "source": "Leave the madman to his ravings, he's not worth the risk.",
+          "target": "Оставить безумца с его бреднями: риск того не стоит.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[4]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 25,
+      "id": "data/text_events.xml#/FTL[1]/text[895]/text()",
+      "index": 1943,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1943,
+          "id": "data/text_events.xml#/FTL[1]/text[895]/text()",
+          "alias": "event_STRANDED_2_c3_choice",
+          "file": "data/text_events.xml",
+          "source": "(Improved Medbay) Bring him to your medbay.",
+          "target": "(Улучшенный медотсек) Доставить его в медотсек.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[4]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 26,
+      "id": "data/text_events.xml#/FTL[1]/text[896]/text()",
+      "index": 1944,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1944,
+          "id": "data/text_events.xml#/FTL[1]/text[896]/text()",
+          "alias": "event_STRANDED_2_c3_text",
+          "file": "data/text_events.xml",
+          "source": "Once inside your medbay, the system is able to restore his body and undo some of the damage to his brain. Once awake he states, \"I feel almost like my old self again... Thank you. Please let me serve on your ship.\"",
+          "target": "Медотсек восстанавливает его тело и частично устраняет повреждения мозга. Придя в себя, он говорит: «Я почти снова чувствую себя прежним… Спасибо. Позвольте служить на вашем корабле».",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[4]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 27,
+      "id": "data/text_events.xml#/FTL[1]/text[897]/text()",
+      "index": 1945,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1945,
+          "id": "data/text_events.xml#/FTL[1]/text[897]/text()",
+          "alias": "event_STRANDED_2_c4_choice",
+          "file": "data/text_events.xml",
+          "source": "(Advanced Medbay) Bring him to your medbay.",
+          "target": "(Продвинутый медотсек) Доставить его в медотсек.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[4]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 28,
+      "id": "data/text_events.xml#/FTL[1]/text[898]/text()",
+      "index": 1946,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1946,
+          "id": "data/text_events.xml#/FTL[1]/text[898]/text()",
+          "alias": "event_STRANDED_2_c4_text",
+          "file": "data/text_events.xml",
+          "source": "Once inside your advanced medbay, the system is able to identify and minimize the trauma associated with being alone for so long. Once awake he states, \"I don't know how to repay you, I feel 10 years younger... Let me serve on your ship.\"",
+          "target": "Продвинутый медотсек выявляет и смягчает психическую травму от долгого одиночества. Придя в себя, он говорит: «Не знаю, как отплатить. Чувствую себя лет на 10 моложе… Позвольте служить на вашем корабле».",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[4]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 29,
+      "id": "data/text_events.xml#/FTL[1]/text[900]/text()",
+      "index": 1948,
+      "disposition": "already-adjudicated-proposal",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1948,
+          "id": "data/text_events.xml#/FTL[1]/text[900]/text()",
+          "alias": "event_STRANDED_2_text",
+          "file": "data/text_events.xml",
+          "source": "You find a man living alone in a cave. From the appearance of his wrecked ship, it seems he's been here for many years. He looks healthy, but his mental state is questionable.",
+          "target": "В пещере в одиночестве живёт мужчина. Судя по останкам его корабля, он провёл здесь много лет. Физически он здоров, но психическое состояние вызывает сомнения.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[4]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 30,
+      "id": "data/text_events.xml#/FTL[1]/text[904]/text()",
+      "index": 1952,
+      "disposition": "already-adjudicated-proposal",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1952,
+          "id": "data/text_events.xml#/FTL[1]/text[904]/text()",
+          "alias": "event_STRANDED_CHARLIES_1_text",
+          "file": "data/text_events.xml",
+          "source": "He states that he was a weapons operator before being stranded. He happily offers his services for a time in exchange for \"getting off that rock\".",
+          "target": "Он рассказывает, что до крушения служил оператором оружия, и охотно предлагает свои услуги на некоторое время в обмен на «спасение с этого камня».",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[8]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 31,
+      "id": "data/text_events.xml#/FTL[1]/text[905]/text()",
+      "index": 1953,
+      "disposition": "already-adjudicated-proposal",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1953,
+          "id": "data/text_events.xml#/FTL[1]/text[905]/text()",
+          "alias": "event_STRANDED_CHARLIES_2_text",
+          "file": "data/text_events.xml",
+          "source": "He states that he was a shield operator before being stranded. He happily offers his services for a time in exchange for \"getting off that rock\".",
+          "target": "Он рассказывает, что до крушения служил оператором щитов, и охотно предлагает свои услуги на некоторое время в обмен на «спасение с этого камня».",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[8]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 32,
+      "id": "data/text_events.xml#/FTL[1]/text[906]/text()",
+      "index": 1954,
+      "disposition": "already-adjudicated-proposal",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1954,
+          "id": "data/text_events.xml#/FTL[1]/text[906]/text()",
+          "alias": "event_STRANDED_CHARLIES_3_text",
+          "file": "data/text_events.xml",
+          "source": "He states that he was a pilot before being stranded. He happily offers his services for a time in exchange for \"getting off that rock\".",
+          "target": "Он рассказывает, что до крушения служил пилотом, и охотно предлагает свои услуги на некоторое время в обмен на «спасение с этого камня».",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[8]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 33,
+      "id": "data/text_events.xml#/FTL[1]/text[907]/text()",
+      "index": 1955,
+      "disposition": "already-adjudicated-proposal",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1955,
+          "id": "data/text_events.xml#/FTL[1]/text[907]/text()",
+          "alias": "event_STRANDED_CHARLIES_4_text",
+          "file": "data/text_events.xml",
+          "source": "He states that he was an engineer before being stranded. He happily offers his services for a time in exchange for \"getting off that rock\".",
+          "target": "Он рассказывает, что до крушения служил инженером, и охотно предлагает свои услуги на некоторое время в обмен на «спасение с этого камня».",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[8]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 34,
+      "id": "data/text_events.xml#/FTL[1]/text[908]/text()",
+      "index": 1956,
+      "disposition": "already-adjudicated-proposal",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1956,
+          "id": "data/text_events.xml#/FTL[1]/text[908]/text()",
+          "alias": "event_STRANDED_CHARLIES_5_text",
+          "file": "data/text_events.xml",
+          "source": "He states that he was an infantryman before being stranded. He happily offers his services for a time in exchange for \"getting off that rock\".",
+          "target": "Он рассказывает, что до крушения служил пехотинцем, и охотно предлагает свои услуги на некоторое время в обмен на «спасение с этого камня».",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[8]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 35,
+      "id": "data/text_events.xml#/FTL[1]/text[909]/text()",
+      "index": 1957,
+      "disposition": "already-adjudicated-proposal",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 1957,
+          "id": "data/text_events.xml#/FTL[1]/text[909]/text()",
+          "alias": "event_STRANDED_CHARLIES_6_text",
+          "file": "data/text_events.xml",
+          "source": "He states that he was a shipwright before being stranded. He happily offers his services for a time in exchange for \"getting off that rock\".",
+          "target": "Он рассказывает, что до крушения занимался постройкой кораблей, и охотно предлагает свои услуги на некоторое время в обмен на «спасение с этого камня».",
+          "sourceContext": [],
+          "consumers": [
+            "data/events.xml#/FTL[1]/eventList[8]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 36,
+      "id": "data/text_events.xml#/FTL[1]/text[1144]/text()",
+      "index": 2192,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 2192,
+          "id": "data/text_events.xml#/FTL[1]/text[1144]/text()",
+          "alias": "event_CRYSTAL_CHATTY_c1_c1_choice",
+          "file": "data/text_events.xml",
+          "source": "Try to answer his questions.",
+          "target": "Попытаться ответить на его вопросы.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_crystal.xml#/FTL[1]/event[19]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 37,
+      "id": "data/text_events.xml#/FTL[1]/text[1172]/text()",
+      "index": 2220,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 2220,
+          "id": "data/text_events.xml#/FTL[1]/text[1172]/text()",
+          "alias": "event_CRYSTAL_HELP_DIG_c1_c2_text",
+          "file": "data/text_events.xml",
+          "source": "The Crystalline captain contacts you urgently: \"What is the meaning of this?! Had you no wish to aid us you might simply have declined, but THIS... is an insult!\" His turns his massive ship on yours and you prepare to fight for your life.",
+          "target": "Капитан кристаллинов срочно связывается с вами: «Что это значит?! Если не хотели помогать, могли просто отказаться. Но ЭТО… оскорбление!» Он разворачивает свой огромный корабль к вам, и вы готовитесь драться за жизнь.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_crystal.xml#/FTL[1]/event[21]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 38,
+      "id": "data/text_events.xml#/FTL[1]/text[1241]/text()",
+      "index": 2289,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 2289,
+          "id": "data/text_events.xml#/FTL[1]/text[1241]/text()",
+          "alias": "event_CRYSTAL_SCRAP_EXCITED_c2_choice",
+          "file": "data/text_events.xml",
+          "source": "Turn him down.",
+          "target": "Отказать ему.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_crystal.xml#/FTL[1]/event[6]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 39,
+      "id": "data/text_events.xml#/FTL[1]/text[1251]/text()",
+      "index": 2299,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 2299,
+          "id": "data/text_events.xml#/FTL[1]/text[1251]/text()",
+          "alias": "event_CRYSTAL_SHIP_SURRENDER_7_c1_text",
+          "file": "data/text_events.xml",
+          "source": "\"Great!\" As he brings his few belongings on board, you wonder how a being made of crystal can move with such lightness and enthusiasm.",
+          "target": "«Отлично!» Пока он переносит на борт свои нехитрые пожитки, вы гадаете, как существо из кристаллов может двигаться с такой лёгкостью и воодушевлением.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_crystal.xml#/FTL[1]/eventList[14]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 40,
+      "id": "data/text_events.xml#/FTL[1]/text[1516]/text()",
+      "index": 2564,
+      "disposition": "already-adjudicated-proposal",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 2564,
+          "id": "data/text_events.xml#/FTL[1]/text[1516]/text()",
+          "alias": "event_FUEL_ON_SLUG_CHUCKLE_LIST_1_c1_text",
+          "file": "data/text_events.xml",
+          "source": "Everything looks secure but suddenly a number of supplies disappear! He must have planted a portable teleporter into your cargo bay somehow. Before you can react his ship is long gone.",
+          "target": "Всё выглядит надёжно, но вдруг часть припасов исчезает! Он, должно быть, как-то подбросил переносной телепорт в ваш трюм. Прежде чем вы реагируете, его корабля уже и след простыл.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_fuel.xml#/FTL[1]/eventList[14]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 41,
+      "id": "data/text_events.xml#/FTL[1]/text[1517]/text()",
+      "index": 2565,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 2565,
+          "id": "data/text_events.xml#/FTL[1]/text[1517]/text()",
+          "alias": "event_FUEL_ON_SLUG_CHUCKLE_LIST_1_text",
+          "file": "data/text_events.xml",
+          "source": "You doubt he is trustworthy but have no choice but to make the deal. However you complete the exchange without event.",
+          "target": "Вы сомневаетесь в его честности, но вынуждены согласиться. Впрочем, обмен проходит без происшествий.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_fuel.xml#/FTL[1]/eventList[14]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 42,
+      "id": "data/text_events.xml#/FTL[1]/text[1520]/text()",
+      "index": 2568,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 2568,
+          "id": "data/text_events.xml#/FTL[1]/text[1520]/text()",
+          "alias": "event_FUEL_ON_SLUG_CHUCKLE_c2_text",
+          "file": "data/text_events.xml",
+          "source": "You know better than to do business with a Slugman who seems like he knows something you don't. He jumps off with another chuckle.",
+          "target": "Вы достаточно умны, чтобы не связываться со слизнем, который будто знает нечто вам неизвестное. Он снова хихикает и уходит в прыжок.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_fuel.xml#/FTL[1]/event[18]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 43,
+      "id": "data/text_events.xml#/FTL[1]/text[1523]/text()",
+      "index": 2571,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 2571,
+          "id": "data/text_events.xml#/FTL[1]/text[1523]/text()",
+          "alias": "event_FUEL_ON_SLUG_CHUCKLE_text",
+          "file": "data/text_events.xml",
+          "source": "A poorly armed Slug ship cruises by and offers assistance. Their captain seems to be chuckling to himself, perhaps at the prices he's charging.",
+          "target": "Мимо проходит слабо вооружённый корабль слизней и предлагает помощь. Капитан хихикает себе под нос — возможно, над назначенными ценами.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_fuel.xml#/FTL[1]/event[18]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 44,
+      "id": "data/text_events.xml#/FTL[1]/text[1644]/text()",
+      "index": 2692,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 2692,
+          "id": "data/text_events.xml#/FTL[1]/text[1644]/text()",
+          "alias": "event_MANTIS_CREW_LIST_1_text",
+          "file": "data/text_events.xml",
+          "source": "The Mantis inside is FURIOUS. He cuts the closest person in half with a single swipe. Kill it before anyone else is hurt.",
+          "target": "Богомол внутри в ЯРОСТИ. Одним взмахом он разрубает ближайшего члена экипажа пополам. Убейте его, пока не пострадал кто-нибудь ещё.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_mantis.xml#/FTL[1]/eventList[12]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 45,
+      "id": "data/text_events.xml#/FTL[1]/text[1679]/text()",
+      "index": 2727,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 2727,
+          "id": "data/text_events.xml#/FTL[1]/text[1679]/text()",
+          "alias": "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c1_choice",
+          "file": "data/text_events.xml",
+          "source": "Put him out of his misery.",
+          "target": "Прекратить его мучения.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_mantis.xml#/FTL[1]/event[13]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 46,
+      "id": "data/text_events.xml#/FTL[1]/text[1680]/text()",
+      "index": 2728,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 2728,
+          "id": "data/text_events.xml#/FTL[1]/text[1680]/text()",
+          "alias": "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c1_text",
+          "file": "data/text_events.xml",
+          "source": "Thus ends the life of the famed captain, KazaaakplethKilik... You wonder what secrets went with him to the grave as you thoroughly loot his ship.",
+          "target": "Так обрывается жизнь знаменитого капитана КазааакплетКилика… Тщательно грабя корабль, вы гадаете, какие тайны ушли с ним в могилу.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_mantis.xml#/FTL[1]/event[13]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 47,
+      "id": "data/text_events.xml#/FTL[1]/text[1681]/text()",
+      "index": 2729,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 2729,
+          "id": "data/text_events.xml#/FTL[1]/text[1681]/text()",
+          "alias": "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c2_choice",
+          "file": "data/text_events.xml",
+          "source": "Listen to what he has to say.",
+          "target": "Выслушать его.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_mantis.xml#/FTL[1]/event[13]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 48,
+      "id": "data/text_events.xml#/FTL[1]/text[1682]/text()",
+      "index": 2730,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 2730,
+          "id": "data/text_events.xml#/FTL[1]/text[1682]/text()",
+          "alias": "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c2_text",
+          "file": "data/text_events.xml",
+          "source": "In his dying moments he gives up the location of his secret stash. You strip the ship wondering what other secrets went with him to the grave.",
+          "target": "В последние мгновения жизни он выдаёт местонахождение тайника. Вы разбираете корабль, гадая, какие ещё тайны он унёс в могилу.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_mantis.xml#/FTL[1]/event[13]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 49,
+      "id": "data/text_events.xml#/FTL[1]/text[1685]/text()",
+      "index": 2733,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 2733,
+          "id": "data/text_events.xml#/FTL[1]/text[1685]/text()",
+          "alias": "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c3_choice",
+          "file": "data/text_events.xml",
+          "source": "(Adv. Medbay) Quickly teleport him back to the medbay.",
+          "target": "(Продвинутый медотсек) Срочно телепортировать его в медотсек.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_mantis.xml#/FTL[1]/event[13]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 50,
+      "id": "data/text_events.xml#/FTL[1]/text[1686]/text()",
+      "index": 2734,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 2734,
+          "id": "data/text_events.xml#/FTL[1]/text[1686]/text()",
+          "alias": "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c3_text",
+          "file": "data/text_events.xml",
+          "source": "Your haste has paid off and you are able to bring him back from the brink of death. When his senses return he says, \"I never thought I would see this day, but... I am willing to devote myself and my ships to your cause.\"",
+          "target": "Поспешность оправдалась: вы вытаскиваете его с того света. Придя в себя, он говорит: «Не думал дожить до этого дня, но… готов посвятить себя и свои корабли вашему делу».",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_mantis.xml#/FTL[1]/event[13]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 51,
+      "id": "data/text_events.xml#/FTL[1]/text[1687]/text()",
+      "index": 2735,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 2735,
+          "id": "data/text_events.xml#/FTL[1]/text[1687]/text()",
+          "alias": "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c4_choice",
+          "file": "data/text_events.xml",
+          "source": "(Adv. Clonebay) Quickly configure the Clonebay to save him.",
+          "target": "(Продвинутый клон-отсек) Срочно настроить клонирование для его спасения.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_mantis.xml#/FTL[1]/event[13]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 52,
+      "id": "data/text_events.xml#/FTL[1]/text[1688]/text()",
+      "index": 2736,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 2736,
+          "id": "data/text_events.xml#/FTL[1]/text[1688]/text()",
+          "alias": "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c4_text",
+          "file": "data/text_events.xml",
+          "source": "Your haste has paid off and you register him into the Clonebay's database. After he passes away he is quickly reconstructed on board your ship. When his senses return he says, \"I never thought I would see this day, but... I am willing to devote myself and my ships to your cause.\"",
+          "target": "Поспешность оправдалась: вы успеваете внести его в базу клон-отсека. После смерти его быстро воссоздают на вашем корабле. Придя в себя, он говорит: «Не думал дожить до этого дня, но… готов посвятить себя и свои корабли вашему делу».",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_mantis.xml#/FTL[1]/event[13]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 53,
+      "id": "data/text_events.xml#/FTL[1]/text[1691]/text()",
+      "index": 2739,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 2739,
+          "id": "data/text_events.xml#/FTL[1]/text[1691]/text()",
+          "alias": "event_MANTIS_NAMED_THIEF_DEFEAT_c3_c1_choice",
+          "file": "data/text_events.xml",
+          "source": "Let him die.",
+          "target": "Дать ему умереть.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_mantis.xml#/FTL[1]/event[13]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 54,
+      "id": "data/text_events.xml#/FTL[1]/text[1692]/text()",
+      "index": 2740,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 2740,
+          "id": "data/text_events.xml#/FTL[1]/text[1692]/text()",
+          "alias": "event_MANTIS_NAMED_THIEF_DEFEAT_c3_c2_choice",
+          "file": "data/text_events.xml",
+          "source": "Dock and try to speak with him.",
+          "target": "Пристыковаться и попытаться поговорить.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_mantis.xml#/FTL[1]/event[13]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 55,
+      "id": "data/text_events.xml#/FTL[1]/text[1693]/text()",
+      "index": 2741,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 2741,
+          "id": "data/text_events.xml#/FTL[1]/text[1693]/text()",
+          "alias": "event_MANTIS_NAMED_THIEF_DEFEAT_c3_c3_choice",
+          "file": "data/text_events.xml",
+          "source": "(Adv. Medbay) Dock and quickly take him back to the medbay.",
+          "target": "(Продвинутый медотсек) Пристыковаться и срочно доставить его в медотсек.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_mantis.xml#/FTL[1]/event[13]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 56,
+      "id": "data/text_events.xml#/FTL[1]/text[1739]/text()",
+      "index": 2787,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 2787,
+          "id": "data/text_events.xml#/FTL[1]/text[1739]/text()",
+          "alias": "text_MANTIS_FIGHT_CHOICE_5",
+          "file": "data/text_events.xml",
+          "source": "You overhear Mantis comm chatter: \"The one on the right is starting to rot. Take him down. Take off his fingers. Put him out of the airlock.\" They certainly don't seem to be friendly...",
+          "target": "Вы подслушиваете переговоры богомолов: «Тот, справа, уже гниёт. Снимите его. Отрежьте пальцы. Выбросьте через шлюз». Дружелюбными они явно не выглядят…",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_mantis.xml#/FTL[1]/textList[4]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 57,
+      "id": "data/text_events.xml#/FTL[1]/text[1932]/text()",
+      "index": 2980,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 2980,
+          "id": "data/text_events.xml#/FTL[1]/text[1932]/text()",
+          "alias": "event_FRIENDLY_SLAVER_text",
+          "file": "data/text_events.xml",
+          "source": "You recognize the ship as a well-known slave trader. He hails you and offers you \"laborers\" for cheap.",
+          "target": "Вы узнаёте корабль известного работорговца. Он вызывает вас и дёшево предлагает «рабочих».",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_pirate.xml#/FTL[1]/event[10]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 58,
+      "id": "data/text_events.xml#/FTL[1]/text[2372]/text()",
+      "index": 3420,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 3420,
+          "id": "data/text_events.xml#/FTL[1]/text[2372]/text()",
+          "alias": "ship_MANTIS_NAMED_THIEF_destroyed_text",
+          "file": "data/text_events.xml",
+          "source": "KazaaakplethKilik fights to the last, and you pick the scraps from the corpse of his ship. You sense, though, that his death has left a great mystery unresolved.",
+          "target": "КазааакплетКилик сражается до конца, и вы собираете лом с мёртвого остова его корабля. Но чувствуете: его смерть оставила великую тайну неразгаданной.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_ships.xml#/FTL[1]/ship[52]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 59,
+      "id": "data/text_events.xml#/FTL[1]/text[2619]/text()",
+      "index": 3667,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 3667,
+          "id": "data/text_events.xml#/FTL[1]/text[2619]/text()",
+          "alias": "event_SECRET_WORD_ABADOTH_text",
+          "file": "data/text_events.xml",
+          "source": "You have arrived at the coordinates given to you by the dead crewman you attempted to save. There doesn't seem to be anything here - no planets, no vessels, and no clue as to what he meant by sending you here.",
+          "target": "Вы прибываете по координатам, полученным от погибшего члена экипажа, которого пытались спасти. Здесь, похоже, ничего нет: ни планет, ни кораблей, ни намёка на то, зачем он отправил вас сюда.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_slug.xml#/FTL[1]/event[37]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 60,
+      "id": "data/text_events.xml#/FTL[1]/text[2652]/text()",
+      "index": 3700,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 3700,
+          "id": "data/text_events.xml#/FTL[1]/text[2652]/text()",
+          "alias": "event_SLUG_DISTRESS_RESCUE_LIST_1_c1_choice",
+          "file": "data/text_events.xml",
+          "source": "Rescue him.",
+          "target": "Спасти его.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_slug.xml#/FTL[1]/eventList[21]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 61,
+      "id": "data/text_events.xml#/FTL[1]/text[2654]/text()",
+      "index": 3702,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 3702,
+          "id": "data/text_events.xml#/FTL[1]/text[2654]/text()",
+          "alias": "event_SLUG_DISTRESS_RESCUE_LIST_1_c2_choice",
+          "file": "data/text_events.xml",
+          "source": "Leave him.",
+          "target": "Оставить его.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_slug.xml#/FTL[1]/eventList[21]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 62,
+      "id": "data/text_events.xml#/FTL[1]/text[2655]/text()",
+      "index": 3703,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 3703,
+          "id": "data/text_events.xml#/FTL[1]/text[2655]/text()",
+          "alias": "event_SLUG_DISTRESS_RESCUE_LIST_1_c2_text",
+          "file": "data/text_events.xml",
+          "source": "You close the frequency and continue jump prep. If this Slug is such a hero he'll find a way off that moon on his own.",
+          "target": "Вы закрываете частоту и продолжаете подготовку к прыжку. Если этот слизень такой герой, сам найдёт путь с луны.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_slug.xml#/FTL[1]/eventList[21]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 63,
+      "id": "data/text_events.xml#/FTL[1]/text[2755]/text()",
+      "index": 3803,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 3803,
+          "id": "data/text_events.xml#/FTL[1]/text[2755]/text()",
+          "alias": "event_NEBULA_ZOLTAN_EYE_LIST_2_text",
+          "file": "data/text_events.xml",
+          "source": "You approach the planet and wait, but nothing happens. The Zoltan hail: \"And in the coming times, when the monolith speaks not with a man he has no future and must be left wanting.\"",
+          "target": "Вы подходите к планете и ждёте, но ничего не происходит. Золтаны передают: «И в грядущие времена тот, с кем монолит не заговорит, не имеет будущего и да останется в нужде».",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_zoltan.xml#/FTL[1]/eventList[15]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 64,
+      "id": "data/text_events.xml#/FTL[1]/text[2881]/text()",
+      "index": 3929,
+      "disposition": "already-adjudicated-proposal",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 3929,
+          "id": "data/text_events.xml#/FTL[1]/text[2881]/text()",
+          "alias": "event_ZOLTAN_TRADE_HUB_c3_choice",
+          "file": "data/text_events.xml",
+          "source": "(Zoltan Crew) Present his official documentation and pay the entry fee.",
+          "target": "(Член экипажа — золтан) Предъявить его официальные документы и заплатить за вход.",
+          "sourceContext": [],
+          "consumers": [
+            "data/events_zoltan.xml#/FTL[1]/event[6]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 65,
+      "id": "data/text_events.xml#/FTL[1]/text[2920]/text()",
+      "index": 3968,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 3968,
+          "id": "data/text_events.xml#/FTL[1]/text[2920]/text()",
+          "alias": "event_CONFUSED_MANTIS_DEFAULT_1_text",
+          "file": "data/text_events.xml",
+          "source": "After an hour of convincing, the Mantis finally calms down and introduces himself as Robert Smith. He explains he's from a nearby human colony and would appreciate being returned there.",
+          "target": "После часа уговоров богомол наконец успокаивается и представляется Робертом Смитом. Он объясняет, что родом из соседней человеческой колонии, и просит вернуть его туда.",
+          "sourceContext": [],
+          "consumers": [
+            "data/newEvents.xml#/FTL[1]/eventList[37]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 66,
+      "id": "data/text_events.xml#/FTL[1]/text[2923]/text()",
+      "index": 3971,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 3971,
+          "id": "data/text_events.xml#/FTL[1]/text[2923]/text()",
+          "alias": "event_CONFUSED_MANTIS_DEFAULT_3_text",
+          "file": "data/text_events.xml",
+          "source": "The cornered and frightened Mantis attacks as soon as you approach. You're able to subdue him and leave him at a Mantis colony in a neighboring system. They don't seem pleased or grateful at his return.",
+          "target": "Загнанный в угол и испуганный богомол нападает при сближении. Его удаётся усмирить и оставить в колонии богомолов соседней системы. Возвращению там не рады и благодарности не выказывают.",
+          "sourceContext": [],
+          "consumers": [
+            "data/newEvents.xml#/FTL[1]/eventList[37]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 67,
+      "id": "data/text_events.xml#/FTL[1]/text[2936]/text()",
+      "index": 3984,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 3984,
+          "id": "data/text_events.xml#/FTL[1]/text[2936]/text()",
+          "alias": "event_CONFUSED_MANTIS_c1_c5_choice",
+          "file": "data/text_events.xml",
+          "source": "(Mind Control) Use your Mind control System to calm him down.",
+          "target": "(Контроль разума) Успокоить его системой контроля разума.",
+          "sourceContext": [],
+          "consumers": [
+            "data/newEvents.xml#/FTL[1]/event[36]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    },
+    {
+      "candidate": 68,
+      "id": "data/text_events.xml#/FTL[1]/text[2937]/text()",
+      "index": 3985,
+      "disposition": "retained",
+      "reason": "Actual containing/loaded roots and source pronouns retain fixed NPC identity or already neutral player wording; prior proposal decisions retained.",
+      "evidence": {
+        "row": {
+          "index": 3985,
+          "id": "data/text_events.xml#/FTL[1]/text[2937]/text()",
+          "alias": "event_CONFUSED_MANTIS_c1_c5_text",
+          "file": "data/text_events.xml",
+          "source": "The Mantis calms down and communicates thanks to the Engi and yourself for helping. He requests to be dropped off at a nearby planet, at the human colony where he was raised. They are grateful for his return and offer a reward.",
+          "target": "Богомол успокаивается и благодарит вас и энги за помощь. Он просит высадить его на соседней планете, в человеческой колонии, где вырос. За возвращение там благодарят наградой.",
+          "sourceContext": [],
+          "consumers": [
+            "data/newEvents.xml#/FTL[1]/event[36]"
+          ],
+          "protectedTokens": []
+        },
+        "speciesBindings": [],
+        "genericCrewSource": false,
+        "containingCrewContext": true
+      }
+    }
+  ],
+  "coverageEffect": "Bounded dependency reread, not additional full-corpus coverage."
+}

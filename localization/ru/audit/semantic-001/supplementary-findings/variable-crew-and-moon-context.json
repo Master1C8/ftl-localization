@@ -1,0 +1,278 @@
+{
+  "basis": "Full XML graph and 115-row bounded reread.",
+  "graphSha256": "dbc138ff287a228a8a96376b73d02527b4be19a5ccc8c2040821f5a6fcd6a4a1",
+  "findings": [
+    {
+      "reviewedRow": {
+        "index": 129,
+        "id": "data/nameEvents.xml#/FTL[1]/event[6]/choice[3]/text[1]/text()",
+        "alias": "u00130",
+        "file": "data/nameEvents.xml",
+        "source": "(Engi) Your crewmember wants to go aboard to see if he can provide any help personally. He requests some scrap to help.",
+        "target": "(Энги) Ваш член экипажа хочет подняться к ним на борт и выяснить, чем он может помочь лично. Для работы он просит немного лома.",
+        "sourceContext": [
+          {
+            "tag": "event",
+            "attributes": {
+              "name": "ENGI_REFUGEES",
+              "unique": "true"
+            }
+          },
+          {
+            "tag": "choice",
+            "attributes": {
+              "req": "engi",
+              "lvl": "1"
+            }
+          }
+        ],
+        "consumers": [
+          "data/nameEvents.xml#/FTL[1]/event[6]"
+        ],
+        "protectedTokens": []
+      },
+      "contextGroups": [
+        "data/nameEvents.xml#/FTL[1]/event[6]"
+      ],
+      "reason": "Actual crew binding is variable; earlier source-he acceptance did not distinguish player crew from fixed NPCs. Use neutral personal reference while retaining generic role-noun agreement, actor, recipient and complete outcome.",
+      "replacement": "(Энги) Ваш член экипажа хочет подняться к ним на борт и выяснить, чем можно помочь лично. Для работы энги просит немного лома.",
+      "decision": "accept",
+      "coverageEffect": "Bounded new context evidence; source/glossary/binding unchanged."
+    },
+    {
+      "reviewedRow": {
+        "index": 130,
+        "id": "data/nameEvents.xml#/FTL[1]/event[6]/choice[3]/event[1]/text[1]/text()",
+        "alias": "u00131",
+        "file": "data/nameEvents.xml",
+        "source": "He returns bearing good news. He was able to improve their engines and convinced one of their crew to join your cause.",
+        "target": "Он возвращается с хорошими новостями: ему удалось улучшить их двигатели и убедить одного из членов экипажа присоединиться к вам.",
+        "sourceContext": [
+          {
+            "tag": "event",
+            "attributes": {
+              "name": "ENGI_REFUGEES",
+              "unique": "true"
+            }
+          },
+          {
+            "tag": "choice",
+            "attributes": {
+              "req": "engi",
+              "lvl": "1"
+            }
+          }
+        ],
+        "consumers": [
+          "data/nameEvents.xml#/FTL[1]/event[6]"
+        ],
+        "protectedTokens": []
+      },
+      "contextGroups": [
+        "data/nameEvents.xml#/FTL[1]/event[6]"
+      ],
+      "reason": "Actual crew binding is variable; earlier source-he acceptance did not distinguish player crew from fixed NPCs. Use neutral personal reference while retaining generic role-noun agreement, actor, recipient and complete outcome.",
+      "replacement": "Энги возвращается с хорошими новостями: удалось улучшить их двигатели и убедить одного из членов их экипажа присоединиться к вам.",
+      "decision": "accept",
+      "coverageEffect": "Bounded new context evidence; source/glossary/binding unchanged."
+    },
+    {
+      "reviewedRow": {
+        "index": 1611,
+        "id": "data/text_events.xml#/FTL[1]/text[563]/text()",
+        "alias": "event_DONOR_PLAGUE_LIST_3_c1_text",
+        "file": "data/text_events.xml",
+        "source": "Your crewmember insists you leave them behind, not wanting to endanger the rest of the crew. Knowing the truth of this, you hurry back to the ship.",
+        "target": "Ваш член экипажа настаивает, чтобы его оставили, не желая подвергать остальных опасности. Понимая, что это верно, вы спешите на корабль.",
+        "sourceContext": [],
+        "consumers": [
+          "data/events.xml#/FTL[1]/eventList[47]"
+        ],
+        "protectedTokens": []
+      },
+      "contextGroups": [
+        "data/events.xml#/FTL[1]/eventList[47]"
+      ],
+      "reason": "Actual crew binding is variable; earlier source-he acceptance did not distinguish player crew from fixed NPCs. Use neutral personal reference while retaining generic role-noun agreement, actor, recipient and complete outcome.",
+      "replacement": "Ваш член экипажа настаивает на том, чтобы остаться здесь, не желая подвергать опасности остальных членов экипажа. Понимая, что это верно, вы спешите на корабль.",
+      "decision": "accept",
+      "coverageEffect": "Bounded new context evidence; source/glossary/binding unchanged."
+    },
+    {
+      "reviewedRow": {
+        "index": 1612,
+        "id": "data/text_events.xml#/FTL[1]/text[564]/text()",
+        "alias": "event_DONOR_PLAGUE_LIST_3_c1_c0_clone",
+        "file": "data/text_events.xml",
+        "source": "You stop your crew's clone from forming, knowing that the disease would follow into his next life.",
+        "target": "Вы останавливаете создание клона члена экипажа, понимая, что болезнь последует за ним и в новую жизнь.",
+        "sourceContext": [],
+        "consumers": [
+          "data/events.xml#/FTL[1]/eventList[47]"
+        ],
+        "protectedTokens": []
+      },
+      "contextGroups": [
+        "data/events.xml#/FTL[1]/eventList[47]"
+      ],
+      "reason": "Actual crew binding is variable; earlier source-he acceptance did not distinguish player crew from fixed NPCs. Use neutral personal reference while retaining generic role-noun agreement, actor, recipient and complete outcome.",
+      "replacement": "Вы останавливаете создание клона члена экипажа, понимая, что болезнь перейдёт и в следующую жизнь.",
+      "decision": "accept",
+      "coverageEffect": "Bounded new context evidence; source/glossary/binding unchanged."
+    },
+    {
+      "reviewedRow": {
+        "index": 1695,
+        "id": "data/text_events.xml#/FTL[1]/text[647]/text()",
+        "alias": "event_GHOST_STAND_3_c2_c0_clone",
+        "file": "data/text_events.xml",
+        "source": "You get back to find your crew-member cloned, though annoyed with the command decisions that lead to his death.",
+        "target": "По возвращении вы находите клона члена экипажа, недовольного командными решениями, которые привели к его гибели.",
+        "sourceContext": [],
+        "consumers": [
+          "data/events.xml#/FTL[1]/eventList[28]"
+        ],
+        "protectedTokens": []
+      },
+      "contextGroups": [
+        "data/events.xml#/FTL[1]/eventList[28]"
+      ],
+      "reason": "Actual crew binding is variable; earlier source-he acceptance did not distinguish player crew from fixed NPCs. Use neutral personal reference while retaining generic role-noun agreement, actor, recipient and complete outcome.",
+      "replacement": "По возвращении вы находите клона члена экипажа, недовольного командными решениями, которые привели к гибели прежнего воплощения.",
+      "decision": "accept",
+      "coverageEffect": "Bounded new context evidence; source/glossary/binding unchanged."
+    },
+    {
+      "reviewedRow": {
+        "index": 1719,
+        "id": "data/text_events.xml#/FTL[1]/text[671]/text()",
+        "alias": "event_MADMAN_SLUG_1_text",
+        "file": "data/text_events.xml",
+        "source": "You bring the ship closer. The Slug enters a trance-like state for 1 to 2 seconds, then quickly snaps out of it. He states, \"This person is clearly unstable. It is best we leave them alone.\"",
+        "target": "Вы подводите корабль ближе. Слизень на секунду-другую впадает в подобие транса, затем резко приходит в себя. Он говорит: «Этот человек явно нестабилен. Лучше оставить его в покое».",
+        "sourceContext": [],
+        "consumers": [
+          "data/events.xml#/FTL[1]/eventList[7]"
+        ],
+        "protectedTokens": []
+      },
+      "contextGroups": [
+        "data/events.xml#/FTL[1]/eventList[7]"
+      ],
+      "reason": "Actual crew binding is variable; earlier source-he acceptance did not distinguish player crew from fixed NPCs. Use neutral personal reference while retaining generic role-noun agreement, actor, recipient and complete outcome.",
+      "replacement": "Вы подводите корабль ближе. Слизень на секунду-другую впадает в подобие транса, затем резко приходит в себя и говорит: «Этот человек явно нестабилен. Лучше оставить его в покое».",
+      "decision": "accept",
+      "coverageEffect": "Bounded new context evidence; source/glossary/binding unchanged."
+    },
+    {
+      "reviewedRow": {
+        "index": 1917,
+        "id": "data/text_events.xml#/FTL[1]/text[869]/text()",
+        "alias": "event_STATION_SICK_LIST_3_c1_choice",
+        "file": "data/text_events.xml",
+        "source": "Drag him back to the ship and prepare for a fight.",
+        "target": "Утащить его на корабль и приготовиться к бою.",
+        "sourceContext": [],
+        "consumers": [
+          "data/events.xml#/FTL[1]/eventList[22]"
+        ],
+        "protectedTokens": []
+      },
+      "contextGroups": [
+        "data/events.xml#/FTL[1]/eventList[22]"
+      ],
+      "reason": "Actual crew binding is variable; earlier source-he acceptance did not distinguish player crew from fixed NPCs. Use neutral personal reference while retaining generic role-noun agreement, actor, recipient and complete outcome.",
+      "replacement": "Утащить члена экипажа на корабль и приготовиться к бою.",
+      "decision": "accept",
+      "coverageEffect": "Bounded new context evidence; source/glossary/binding unchanged."
+    },
+    {
+      "reviewedRow": {
+        "index": 1921,
+        "id": "data/text_events.xml#/FTL[1]/text[873]/text()",
+        "alias": "event_STATION_SICK_LIST_3_c3_choice",
+        "file": "data/text_events.xml",
+        "source": "(Medbay) Drag him back to the Medbay.",
+        "target": "(Медотсек) Утащить его в медотсек.",
+        "sourceContext": [],
+        "consumers": [
+          "data/events.xml#/FTL[1]/eventList[22]"
+        ],
+        "protectedTokens": []
+      },
+      "contextGroups": [
+        "data/events.xml#/FTL[1]/eventList[22]"
+      ],
+      "reason": "Actual crew binding is variable; earlier source-he acceptance did not distinguish player crew from fixed NPCs. Use neutral personal reference while retaining generic role-noun agreement, actor, recipient and complete outcome.",
+      "replacement": "(Медотсек) Утащить члена экипажа в медотсек.",
+      "decision": "accept",
+      "coverageEffect": "Bounded new context evidence; source/glossary/binding unchanged."
+    },
+    {
+      "reviewedRow": {
+        "index": 1922,
+        "id": "data/text_events.xml#/FTL[1]/text[874]/text()",
+        "alias": "event_STATION_SICK_LIST_3_c3_text",
+        "file": "data/text_events.xml",
+        "source": "You hold him down and the Medbay is able to stop whatever neurotoxin was on the ship from fully infecting your crew. Once he recovers, you prepare to fight off the scientists, who are beyond help.",
+        "target": "Вы удерживаете его, пока медотсек не даёт нейротоксину с того судна окончательно заразить вашу команду. Когда товарищ приходит в себя, вы готовитесь отбиваться от учёных, которым уже ничем не помочь.",
+        "sourceContext": [],
+        "consumers": [
+          "data/events.xml#/FTL[1]/eventList[22]"
+        ],
+        "protectedTokens": []
+      },
+      "contextGroups": [
+        "data/events.xml#/FTL[1]/eventList[22]"
+      ],
+      "reason": "Actual crew binding is variable; earlier source-he acceptance did not distinguish player crew from fixed NPCs. Use neutral personal reference while retaining generic role-noun agreement, actor, recipient and complete outcome.",
+      "replacement": "Вы удерживаете члена экипажа, пока медотсек не даёт нейротоксину с того судна окончательно заразить вашу команду. Когда товарищ приходит в себя, вы готовитесь отбиваться от учёных, которым уже ничем не помочь.",
+      "decision": "accept",
+      "coverageEffect": "Bounded new context evidence; source/glossary/binding unchanged."
+    },
+    {
+      "reviewedRow": {
+        "index": 3858,
+        "id": "data/text_events.xml#/FTL[1]/text[2810]/text()",
+        "alias": "event_ZOLTAN_ODD_MOON_CHECK_4_c1_choice",
+        "file": "data/text_events.xml",
+        "source": "Attempt to detonate some explosives to break through the surface. [ Missiles: -1 ]",
+        "target": "Взорвать поверхность, чтобы пробиться внутрь. [ Ракеты: -1 ]",
+        "sourceContext": [],
+        "consumers": [
+          "data/events_zoltan.xml#/FTL[1]/eventList[10]"
+        ],
+        "protectedTokens": []
+      },
+      "contextGroups": [
+        "data/events_zoltan.xml#/FTL[1]/eventList[10]"
+      ],
+      "reason": "Choice loads ZOLTAN_ODD_MOON_EXPLOSION, including failure outcome 2. Source attempt does not promise successful surface destruction. Restore attempt and retain missile debit.",
+      "replacement": "Попытаться пробиться сквозь поверхность с помощью взрывчатки. [ Ракеты: -1 ]",
+      "decision": "accept",
+      "coverageEffect": "Bounded new context evidence; source/glossary/binding unchanged."
+    },
+    {
+      "reviewedRow": {
+        "index": 3983,
+        "id": "data/text_events.xml#/FTL[1]/text[2935]/text()",
+        "alias": "event_CONFUSED_MANTIS_c1_c4_text",
+        "file": "data/text_events.xml",
+        "source": "The Mantis is terrified at the sight of your crewmember. He immediately attacks his Engi rescuers, and your crewmember is forced to kill him. The Engi are grateful for your help and offer a small reward.",
+        "target": "Увидев вашего члена экипажа, богомол впадает в ужас и сразу нападает на спасителей-энги. Ваш богомол вынужден его убить. Энги благодарят за помощь небольшой наградой.",
+        "sourceContext": [],
+        "consumers": [
+          "data/newEvents.xml#/FTL[1]/event[36]"
+        ],
+        "protectedTokens": []
+      },
+      "contextGroups": [
+        "data/newEvents.xml#/FTL[1]/event[36]"
+      ],
+      "reason": "Actual crew binding is variable; earlier source-he acceptance did not distinguish player crew from fixed NPCs. Use neutral personal reference while retaining generic role-noun agreement, actor, recipient and complete outcome.",
+      "replacement": "Увидев вашего члена экипажа, богомол впадает в ужас и сразу нападает на спасителей-энги. Вашему богомолу приходится его убить. Энги благодарят за помощь небольшой наградой.",
+      "decision": "accept",
+      "coverageEffect": "Bounded new context evidence; source/glossary/binding unchanged."
+    }
+  ]
+}

@@ -1,12 +1,602 @@
 [
-["button_close","ЗАКРЫТЬ"],["mainmenu_continue","ПРОДОЛЖИТЬ"],["mainmenu_newgame","НОВАЯ ИГРА"],["mainmenu_tutorial","ОБУЧЕНИЕ"],["mainmenu_stats","СТАТИСТИКА"],["mainmenu_options","НАСТРОЙКИ"],["mainmenu_credits","АВТОРЫ"],["mainmenu_quit","ВЫЙТИ"],["no_load","Предыдущей игры нет"],["new_player","В Game Center вошёл другой игрок. Возврат на главный экран."],
-["escape_continue","ПРОДОЛЖИТЬ"],["escape_mainmenu","ГЛАВНОЕ МЕНЮ"],["escape_hangar","АНГАР"],["escape_reset","НАЧАТЬ ЗАНОВО"],["escape_options","НАСТРОЙКИ"],["escape_controls","УПРАВЛЕНИЕ"],["escape_save","СОХРАНИТЬ И ВЫЙТИ"],["menu_status_difficulty","Сложность"],["menu_status_ae_content","Контент AE"],["menu_status_achievements","Достижения текущего корабля"],
-["help_crew_title","УПРАВЛЕНИЕ ЭКИПАЖЕМ"],["help_crew_text_top","Как отдавать приказы:"],["help_pause_title","ПАУЗА"],["help_pause_text_pc_1","Нажмите пробел, чтобы приостановить игру."],["help_power_title","УПРАВЛЕНИЕ ПИТАНИЕМ"],["help_power_text_top","Как добавлять и убирать питание систем:"],["help_weapons_title","ОРУЖИЕ И ДРОНЫ"],["help_weapons_text_top","Как стрелять:"],["help_weapons_text_pc_bottom1","Меняйте порядок оружия и дронов перетаскиванием левой кнопкой мыши."],["help_tap_close","Коснитесь экрана, чтобы вернуться в игру."],["help_customize","Это лишь общие сведения. Многие клавиши можно переназначить в настройках."],["no_save_tutorial","Во время обучения нельзя сохранить игру и выйти."],
-["options_tab","НАСТРОЙКИ"],["options_frame_video","ВИДЕО"],["options_frame_gameplay","ИГРОВОЙ ПРОЦЕСС"],["options_frame_audio","ЗВУК"],["on","Вкл."],["off","Выкл."],["disabled","Отключено"],["enabled","Включено"],["manual_override","Задано ручными настройками"],["stretch_not_supported","Эта система не поддерживает режим"],["restart_required","Требуется перезапуск"],["restart_required_dialog","Чтобы новые параметры изображения вступили в силу, перезапустите FTL."],["fullscreen_0","Выкл."],["fullscreen_1","Вкл. — растянуть"],["fullscreen_2","Вкл. — с полями"],["fullscreen_3","Вкл. — родное разрешение"],["change_language","Сменить язык"],["choose_language","Выберите язык:"],["language_name","Русский"],["event_choice_disable_hotkeys","Отключить клавиши выбора"],["event_choice_no_delay","Без задержки"],["event_choice_brief_delay","Короткая задержка"],["configure_controls","Назначить клавиши"],["sound_volume","Громкость звуков"],["music_volume","Громкость музыки"],["configure_controls_tab","НАСТРОЙКА УПРАВЛЕНИЯ"],["power_note","Shift + подача питания системе также убирает её питание."],["press_key","НАЖМИТЕ КЛАВИШУ"],["button_defaults","ПО УМОЛЧАНИЮ"],
-["hotkey_crew1","Выбрать члена экипажа 1"],["hotkey_crew2","Выбрать члена экипажа 2"],["hotkey_crew3","Выбрать члена экипажа 3"],["hotkey_crew4","Выбрать члена экипажа 4"],["hotkey_crew5","Выбрать члена экипажа 5"],["hotkey_crew6","Выбрать члена экипажа 6"],["hotkey_crew7","Выбрать члена экипажа 7"],["hotkey_crew8","Выбрать члена экипажа 8"],["hotkey_crew_all","Выбрать весь экипаж"],["hotkey_loadPositions","Вернуться на посты"],["hotkey_savePositions","Сохранить посты"],["hotkey_lockdown","Тайная инопланетная способность"],["hotkey_open","Открыть все двери"],["hotkey_close","Закрыть все двери"],["hotkey_activate_cloak","Включить маскировку"],["hotkey_send_tele","Телепорт — отправить"],["hotkey_ret_tele","Телепорт — вернуть"],["hotkey_start_hacking","Начать взлом"],["hotkey_mindControl","Контроль разума"],["hotkey_activate_battery","Включить батарею"],
-["hotkey_drone1","Слот дрона 1"],["hotkey_drone2","Слот дрона 2"],["hotkey_drone3","Слот дрона 3"],["hotkey_weapon1","Оружейный слот 1"],["hotkey_weapon2","Оружейный слот 2"],["hotkey_weapon3","Оружейный слот 3"],["hotkey_weapon4","Оружейный слот 4"],["hotkey_autofire","Переключить автоогонь"],["hotkey_force_autofire","Модификатор автоогня — удерживать при наведении"],["hotkey_pause","Приостановить игру"],["hotkey_jump","Сверхсветовой прыжок"],["hotkey_ship_info","Открыть улучшения"],["hotkey_ship_inv","Открыть оборудование"],["hotkey_store","Открыть магазин"],["hotkey_ship_crew","Открыть список экипажа"],["hotkey_options","Открыть настройки"],["hotkey_increase_font","Увеличить шрифт событий"],["hotkey_decrease_font","Уменьшить шрифт событий"],["hotkey_rightclick","Модификатор правого щелчка"],
-["hotkey_shields","Добавить питание щитам"],["hotkey_engines","Добавить питание двигателям"],["hotkey_oxygen","Добавить питание кислородной системе"],["hotkey_medbay","Добавить питание медотсеку или клон-отсеку"],["hotkey_teleporter","Добавить питание телепорту"],["hotkey_cloaking","Добавить питание маскировке"],["hotkey_mind","Добавить питание контролю разума"],["hotkey_hacking","Добавить питание взлому"],["hotkey_artillery","Добавить питание артиллерии"],["hotkey_weapons","Добавить питание оружию"],["hotkey_drones","Добавить питание дронам"],
-["hotkey_un_shields","Убрать питание щитов"],["hotkey_un_engines","Убрать питание двигателей"],["hotkey_un_oxygen","Убрать питание кислородной системы"],["hotkey_un_medbay","Убрать питание медотсека или клон-отсека"],["hotkey_un_teleporter","Убрать питание телепорта"],["hotkey_un_cloaking","Убрать питание маскировки"],["hotkey_un_mind","Убрать питание контроля разума"],["hotkey_un_hacking","Убрать питание взлома"],["hotkey_un_artillery","Убрать питание артиллерии"],["hotkey_un_weapons","Убрать питание оружия"],["hotkey_un_drones","Убрать питание дронов"],
-["hotkey_power_1","Подать питание системе 1"],["hotkey_power_2","Подать питание системе 2"],["hotkey_power_3","Подать питание системе 3"],["hotkey_power_4","Подать питание системе 4"],["hotkey_power_5","Подать питание системе 5"],["hotkey_power_6","Подать питание системе 6"],["hotkey_power_7","Подать питание системе 7"],["hotkey_power_8","Подать питание системе 8"],["hotkey_un_power_1","Убрать питание системы 1"],["hotkey_un_power_2","Убрать питание системы 2"],["hotkey_un_power_3","Убрать питание системы 3"],["hotkey_un_power_4","Убрать питание системы 4"],["hotkey_un_power_5","Убрать питание системы 5"],["hotkey_un_power_6","Убрать питание системы 6"],["hotkey_un_power_7","Убрать питание системы 7"],["hotkey_un_power_8","Убрать питание системы 8"],
-["keycap_none","Нет"],["keycap_altgr","ALT GR"],["keycap_backspace","BACKSPACE"],["keycap_break","BREAK"],["keycap_capslock","CAPS LOCK"],["keycap_clear","CLEAR"],["keycap_compose","COMPOSE"],["keycap_delete","DELETE"],["keycap_down","ВНИЗ"],["keycap_end","END"],["keycap_enter","ENTER"],["keycap_escape","ESCAPE"]
+  [
+    "button_close",
+    "ЗАКРЫТЬ"
+  ],
+  [
+    "mainmenu_continue",
+    "ПРОДОЛЖИТЬ"
+  ],
+  [
+    "mainmenu_newgame",
+    "НОВАЯ ИГРА"
+  ],
+  [
+    "mainmenu_tutorial",
+    "ОБУЧЕНИЕ"
+  ],
+  [
+    "mainmenu_stats",
+    "СТАТИСТИКА"
+  ],
+  [
+    "mainmenu_options",
+    "НАСТРОЙКИ"
+  ],
+  [
+    "mainmenu_credits",
+    "АВТОРЫ"
+  ],
+  [
+    "mainmenu_quit",
+    "ВЫЙТИ"
+  ],
+  [
+    "no_load",
+    "Предыдущей игры нет"
+  ],
+  [
+    "new_player",
+    "В Game Center вошёл другой игрок. Возврат на главный экран."
+  ],
+  [
+    "escape_continue",
+    "ПРОДОЛЖИТЬ"
+  ],
+  [
+    "escape_mainmenu",
+    "ГЛАВНОЕ МЕНЮ"
+  ],
+  [
+    "escape_hangar",
+    "АНГАР"
+  ],
+  [
+    "escape_reset",
+    "НАЧАТЬ ЗАНОВО"
+  ],
+  [
+    "escape_options",
+    "НАСТРОЙКИ"
+  ],
+  [
+    "escape_controls",
+    "УПРАВЛЕНИЕ"
+  ],
+  [
+    "escape_save",
+    "СОХРАНИТЬ И ВЫЙТИ"
+  ],
+  [
+    "menu_status_difficulty",
+    "Сложность"
+  ],
+  [
+    "menu_status_ae_content",
+    "Контент AE"
+  ],
+  [
+    "menu_status_achievements",
+    "Достижения текущего корабля"
+  ],
+  [
+    "help_crew_title",
+    "УПРАВЛЕНИЕ ЭКИПАЖЕМ"
+  ],
+  [
+    "help_crew_text_top",
+    "Как отдавать приказы:"
+  ],
+  [
+    "help_pause_title",
+    "ПАУЗА"
+  ],
+  [
+    "help_pause_text_pc_1",
+    "Нажмите пробел, чтобы приостановить игру."
+  ],
+  [
+    "help_power_title",
+    "УПРАВЛЕНИЕ ПИТАНИЕМ"
+  ],
+  [
+    "help_power_text_top",
+    "Как добавлять и убирать питание систем:"
+  ],
+  [
+    "help_weapons_title",
+    "ОРУЖИЕ И ДРОНЫ"
+  ],
+  [
+    "help_weapons_text_top",
+    "Как стрелять:"
+  ],
+  [
+    "help_weapons_text_pc_bottom1",
+    "Меняйте порядок оружия и дронов перетаскиванием левой кнопкой мыши."
+  ],
+  [
+    "help_tap_close",
+    "Коснитесь экрана, чтобы вернуться в игру."
+  ],
+  [
+    "help_customize",
+    "Это лишь общие сведения. Многие клавиши можно переназначить в настройках."
+  ],
+  [
+    "no_save_tutorial",
+    "Во время обучения нельзя сохранить игру и выйти."
+  ],
+  [
+    "options_tab",
+    "НАСТРОЙКИ"
+  ],
+  [
+    "options_frame_video",
+    "ВИДЕО"
+  ],
+  [
+    "options_frame_gameplay",
+    "ИГРОВОЙ ПРОЦЕСС"
+  ],
+  [
+    "options_frame_audio",
+    "ЗВУК"
+  ],
+  [
+    "on",
+    "Вкл."
+  ],
+  [
+    "off",
+    "Выкл."
+  ],
+  [
+    "disabled",
+    "Отключено"
+  ],
+  [
+    "enabled",
+    "Включено"
+  ],
+  [
+    "manual_override",
+    "Задано ручными настройками"
+  ],
+  [
+    "stretch_not_supported",
+    "Эта система не поддерживает режим"
+  ],
+  [
+    "restart_required",
+    "Требуется перезапуск"
+  ],
+  [
+    "restart_required_dialog",
+    "Чтобы новые параметры изображения вступили в силу, перезапустите FTL."
+  ],
+  [
+    "fullscreen_0",
+    "Выкл."
+  ],
+  [
+    "fullscreen_1",
+    "Вкл. — растянуть"
+  ],
+  [
+    "fullscreen_2",
+    "Вкл. — с полями"
+  ],
+  [
+    "fullscreen_3",
+    "Вкл. — родное разрешение"
+  ],
+  [
+    "change_language",
+    "Сменить язык"
+  ],
+  [
+    "choose_language",
+    "Выберите язык:"
+  ],
+  [
+    "language_name",
+    "Русский"
+  ],
+  [
+    "event_choice_disable_hotkeys",
+    "Отключить клавиши выбора"
+  ],
+  [
+    "event_choice_no_delay",
+    "Без задержки"
+  ],
+  [
+    "event_choice_brief_delay",
+    "Короткая задержка"
+  ],
+  [
+    "configure_controls",
+    "Назначить клавиши"
+  ],
+  [
+    "sound_volume",
+    "Громкость звуков"
+  ],
+  [
+    "music_volume",
+    "Громкость музыки"
+  ],
+  [
+    "configure_controls_tab",
+    "НАСТРОЙКА УПРАВЛЕНИЯ"
+  ],
+  [
+    "power_note",
+    "Shift + клавиша питания системы также позволяет убрать её питание."
+  ],
+  [
+    "press_key",
+    "НАЖМИТЕ КЛАВИШУ"
+  ],
+  [
+    "button_defaults",
+    "ПО УМОЛЧАНИЮ"
+  ],
+  [
+    "hotkey_crew1",
+    "Выбрать члена экипажа 1"
+  ],
+  [
+    "hotkey_crew2",
+    "Выбрать члена экипажа 2"
+  ],
+  [
+    "hotkey_crew3",
+    "Выбрать члена экипажа 3"
+  ],
+  [
+    "hotkey_crew4",
+    "Выбрать члена экипажа 4"
+  ],
+  [
+    "hotkey_crew5",
+    "Выбрать члена экипажа 5"
+  ],
+  [
+    "hotkey_crew6",
+    "Выбрать члена экипажа 6"
+  ],
+  [
+    "hotkey_crew7",
+    "Выбрать члена экипажа 7"
+  ],
+  [
+    "hotkey_crew8",
+    "Выбрать члена экипажа 8"
+  ],
+  [
+    "hotkey_crew_all",
+    "Выбрать весь экипаж"
+  ],
+  [
+    "hotkey_loadPositions",
+    "Вернуться на посты"
+  ],
+  [
+    "hotkey_savePositions",
+    "Сохранить посты"
+  ],
+  [
+    "hotkey_lockdown",
+    "Тайная инопланетная способность"
+  ],
+  [
+    "hotkey_open",
+    "Открыть все двери"
+  ],
+  [
+    "hotkey_close",
+    "Закрыть все двери"
+  ],
+  [
+    "hotkey_activate_cloak",
+    "Включить маскировку"
+  ],
+  [
+    "hotkey_send_tele",
+    "Телепорт — отправить"
+  ],
+  [
+    "hotkey_ret_tele",
+    "Телепорт — вернуть"
+  ],
+  [
+    "hotkey_start_hacking",
+    "Начать взлом"
+  ],
+  [
+    "hotkey_mindControl",
+    "Контроль разума"
+  ],
+  [
+    "hotkey_activate_battery",
+    "Включить батарею"
+  ],
+  [
+    "hotkey_drone1",
+    "Слот дрона 1"
+  ],
+  [
+    "hotkey_drone2",
+    "Слот дрона 2"
+  ],
+  [
+    "hotkey_drone3",
+    "Слот дрона 3"
+  ],
+  [
+    "hotkey_weapon1",
+    "Оружейный слот 1"
+  ],
+  [
+    "hotkey_weapon2",
+    "Оружейный слот 2"
+  ],
+  [
+    "hotkey_weapon3",
+    "Оружейный слот 3"
+  ],
+  [
+    "hotkey_weapon4",
+    "Оружейный слот 4"
+  ],
+  [
+    "hotkey_autofire",
+    "Переключить автоогонь"
+  ],
+  [
+    "hotkey_force_autofire",
+    "Модификатор автоогня — удерживать при наведении"
+  ],
+  [
+    "hotkey_pause",
+    "Приостановить игру"
+  ],
+  [
+    "hotkey_jump",
+    "Сверхсветовой прыжок"
+  ],
+  [
+    "hotkey_ship_info",
+    "Открыть улучшения"
+  ],
+  [
+    "hotkey_ship_inv",
+    "Открыть оборудование"
+  ],
+  [
+    "hotkey_store",
+    "Открыть магазин"
+  ],
+  [
+    "hotkey_ship_crew",
+    "Открыть список экипажа"
+  ],
+  [
+    "hotkey_options",
+    "Открыть настройки"
+  ],
+  [
+    "hotkey_increase_font",
+    "Увеличить шрифт событий"
+  ],
+  [
+    "hotkey_decrease_font",
+    "Уменьшить шрифт событий"
+  ],
+  [
+    "hotkey_rightclick",
+    "Модификатор правого щелчка"
+  ],
+  [
+    "hotkey_shields",
+    "Добавить питание щитам"
+  ],
+  [
+    "hotkey_engines",
+    "Добавить питание двигателям"
+  ],
+  [
+    "hotkey_oxygen",
+    "Добавить питание кислородной системе"
+  ],
+  [
+    "hotkey_medbay",
+    "Добавить питание медотсеку или клон-отсеку"
+  ],
+  [
+    "hotkey_teleporter",
+    "Добавить питание телепорту"
+  ],
+  [
+    "hotkey_cloaking",
+    "Добавить питание маскировке"
+  ],
+  [
+    "hotkey_mind",
+    "Добавить питание контролю разума"
+  ],
+  [
+    "hotkey_hacking",
+    "Добавить питание взлому"
+  ],
+  [
+    "hotkey_artillery",
+    "Добавить питание артиллерии"
+  ],
+  [
+    "hotkey_weapons",
+    "Добавить питание оружию"
+  ],
+  [
+    "hotkey_drones",
+    "Добавить питание дронам"
+  ],
+  [
+    "hotkey_un_shields",
+    "Убрать питание щитов"
+  ],
+  [
+    "hotkey_un_engines",
+    "Убрать питание двигателей"
+  ],
+  [
+    "hotkey_un_oxygen",
+    "Убрать питание кислородной системы"
+  ],
+  [
+    "hotkey_un_medbay",
+    "Убрать питание медотсека или клон-отсека"
+  ],
+  [
+    "hotkey_un_teleporter",
+    "Убрать питание телепорта"
+  ],
+  [
+    "hotkey_un_cloaking",
+    "Убрать питание маскировки"
+  ],
+  [
+    "hotkey_un_mind",
+    "Убрать питание контроля разума"
+  ],
+  [
+    "hotkey_un_hacking",
+    "Убрать питание взлома"
+  ],
+  [
+    "hotkey_un_artillery",
+    "Убрать питание артиллерии"
+  ],
+  [
+    "hotkey_un_weapons",
+    "Убрать питание оружия"
+  ],
+  [
+    "hotkey_un_drones",
+    "Убрать питание дронов"
+  ],
+  [
+    "hotkey_power_1",
+    "Подать питание системе 1"
+  ],
+  [
+    "hotkey_power_2",
+    "Подать питание системе 2"
+  ],
+  [
+    "hotkey_power_3",
+    "Подать питание системе 3"
+  ],
+  [
+    "hotkey_power_4",
+    "Подать питание системе 4"
+  ],
+  [
+    "hotkey_power_5",
+    "Подать питание системе 5"
+  ],
+  [
+    "hotkey_power_6",
+    "Подать питание системе 6"
+  ],
+  [
+    "hotkey_power_7",
+    "Подать питание системе 7"
+  ],
+  [
+    "hotkey_power_8",
+    "Подать питание системе 8"
+  ],
+  [
+    "hotkey_un_power_1",
+    "Убрать питание системы 1"
+  ],
+  [
+    "hotkey_un_power_2",
+    "Убрать питание системы 2"
+  ],
+  [
+    "hotkey_un_power_3",
+    "Убрать питание системы 3"
+  ],
+  [
+    "hotkey_un_power_4",
+    "Убрать питание системы 4"
+  ],
+  [
+    "hotkey_un_power_5",
+    "Убрать питание системы 5"
+  ],
+  [
+    "hotkey_un_power_6",
+    "Убрать питание системы 6"
+  ],
+  [
+    "hotkey_un_power_7",
+    "Убрать питание системы 7"
+  ],
+  [
+    "hotkey_un_power_8",
+    "Убрать питание системы 8"
+  ],
+  [
+    "keycap_none",
+    "Нет"
+  ],
+  [
+    "keycap_altgr",
+    "ALT GR"
+  ],
+  [
+    "keycap_backspace",
+    "BACKSPACE"
+  ],
+  [
+    "keycap_break",
+    "BREAK"
+  ],
+  [
+    "keycap_capslock",
+    "CAPS LOCK"
+  ],
+  [
+    "keycap_clear",
+    "CLEAR"
+  ],
+  [
+    "keycap_compose",
+    "COMPOSE"
+  ],
+  [
+    "keycap_delete",
+    "DELETE"
+  ],
+  [
+    "keycap_down",
+    "ВНИЗ"
+  ],
+  [
+    "keycap_end",
+    "END"
+  ],
+  [
+    "keycap_enter",
+    "ENTER"
+  ],
+  [
+    "keycap_escape",
+    "ESCAPE"
+  ]
 ]

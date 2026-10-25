@@ -51,14 +51,14 @@
         "probe": "not-run",
         "source": "passed",
         "glossary": "passed-with-owner-local-character-rule",
-        "translate-edit": "not-run",
-        "editorial": "not-run",
+        "translate-edit": "passed",
+        "editorial": "needs-review",
         "resources": "not-run",
-        "package": "not-run",
+        "package": "passed",
         "runtime": "not-run",
         "screenshot-upload": "not-run",
         "screenshot-review": "not-run",
-        "delivery": "not-run"
+        "delivery": "needs-review"
       },
       "feasibility": {
         "status": "unverified-owner-risk-accepted",
@@ -71,26 +71,40 @@
       "specialSceneLocaleDecisions": {
         "status": "passed-text-only",
         "file": "localization/ru/special-scene-decisions.json",
-        "sha256": "a1dfdc875335ab6277f14755044743941d9af1a47ccfb8f9743b17e1113ec93c",
+        "sha256": "1fa21e087fc169d45c312e6015701eab726fe00b321afc7733ef268c71b4a7f1",
         "cases": 13
       },
-      "independentDiffAudit": "pending; reviewer not authorized or assigned",
+      "independentDiffAudit": "pending: no independent reviewer authorized or assigned",
       "fonts": "native Cyrillic font path is a clue, not runtime proof",
       "textures": "not-applicable: excluded by owner",
-      "build": "not-run",
+      "build": "passed: reproducible static text exports; native integration unverified",
       "runtime": "not-run",
       "visual": "not-run",
       "screenshotUpload": "not-run: not requested",
       "screenshotReview": "not-run: no upload requested",
       "release": "not-run: publication not requested",
       "blocker": null,
-      "nextAction": "Adjudicate the complete proposal set against source, glossary and real consumer context; reject equivalent-valid/preference-only changes. Reconcile variable player crew dependencies, preflight accepted full replacements, apply one correction batch, rebuild and construct immutable dependency closure and independent review packet.",
+      "nextAction": "Obtain explicit authorization for independent review of the prepared diff-001 packet, or hand it to an independent human reviewer. Text-only ZIP and static checks are ready; do not launch the game or publish.",
       "editorial": {
         "audit": "localization/ru/audit/current.json",
         "read": 5496,
         "total": 5496,
-        "proposals": 331,
-        "status": "complete-with-findings; adjudication pending; no corrections applied"
+        "proposals": 342,
+        "status": "Author full read and 318 confirmed corrections complete; independent diff audit pending.",
+        "appliedCorrections": 318,
+        "closure": 4648
+      },
+      "package": {
+        "path": "dist/ftl-1.6.13-ru-text-review.zip",
+        "sha256": "791a5a36fbecf166a09e05bccad9729ea41e6afde18ee1404bfed191373fa86f",
+        "bytes": 2610179,
+        "members": 136,
+        "units": 5496,
+        "resourceSnapshot": "e99db922249219b8d83d40de9ace8ff65c276773c8baf042cfdb24e29190f960",
+        "packageManifestSha256": "4e61674e145c3cbbd455492d8120a0069294f949a51f23ca6c4adea450edaa94",
+        "checks": "Every ZIP member read back, CRC checked, complete canonical corpus compared; deterministic timestamps/order/modes",
+        "editorial": "Full author read and corrections complete; independent review pending",
+        "runtime": "Unverified under owner text-only decision; no game launch or installation"
       }
     }
   },

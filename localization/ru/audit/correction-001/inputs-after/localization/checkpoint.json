@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "game": "FTL: Faster Than Light",
+  "version": "1.6.13",
+  "steamBuildId": "4710954",
+  "sourceLocale": "en",
+  "canonicalRoot": "/Users/antonkrutov/Desktop/FTL",
+  "slug": "ftl-faster-than-light",
+  "deliveryType": "standard localization",
+  "scope": "Text-only independent Russian localization directly from English assets and approved glossary. Owner accepts unverified rendering; do not launch game. No textures, video, installer or publication.",
+  "processReferences": {
+    "/Users/antonkrutov/.codex/instructions/game-localization-prompt.md": "ff9d350389685ea11ee91f404c014c702c0d46fbb2fa4ac0f5a6b3652c66dd48",
+    "/Users/antonkrutov/.codex/instructions/game-localization-audit-workflow.md": "d48c07764d092293837d679bf9ccdba082c5d7b665b7db43d0e23e080e3af4b6",
+    "/Users/antonkrutov/.codex/skills/vn-game-localize/references/CHECKPOINT.md": "de6fcd0119aceda9edeed0850eaa659b10aaf8e7cfc7e7c22ce7c627c9849b25",
+    "/Users/antonkrutov/.codex/skills/vn-game-localize/references/EARLY-PROBE.md": "834ea4fe965447f00c59680d149fc1445fe08b8f042f30c99a0504354c9bc237",
+    "/Users/antonkrutov/.codex/skills/vn-game-localize/references/SPECIAL-SCENES.md": "905db2df1eaf945ec3a7c45e45c2478e2496bd98618464f5d9bcb0495861cc60"
+  },
+  "processBinding": "localization/PROCESS.md",
+  "source": {
+    "archiveSha256": "2f2d7107ced7498af188016fc2944e29572d9065119482803e094fc80b306b1d",
+    "inventory": "localization-assets/english.jsonl",
+    "inventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+    "platformInventorySha256": "076f1a1f933a915078313ccdaa75e11b2252660b4d025c3ce28b0caf9a5e7918",
+    "units": 5496,
+    "protectedFieldManifestSha256": "aaa7a5aa9eeac98f5bcea89e68d5eb821444e8a10be536c76f75ba22ce6568ba",
+    "specialScenesSha256": "2163322f4577aaafea43bf75f7c482a21c887cc6f5194ae1de985133c1da8779"
+  },
+  "locales": {
+    "ru": {
+      "runtimeLocale": "ru",
+      "phase": "editorial",
+      "translatedAndEdited": 5496,
+      "total": 5496,
+      "glossary": {
+        "source": "en",
+        "locale": "ru",
+        "entries": 279,
+        "canonicalSourceFingerprint": "97a1dc0e374d8838b4e7461593a288864a56a1c3e9f8c690b697570ed18a8e46",
+        "canonicalSourceRawSha256": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7",
+        "sourceSnapshotSha256": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7",
+        "ruSnapshotSha256": "25574bc36167df5ec3fdd8ed70a4e636b5ba7a7b59cf1edb50379f1781fd40a9",
+        "acceptanceRecordSha256": "ed50e21c4c859b693abaab36e60507ecc8acce237df3dd521b8635976870042f",
+        "editorialEvidence": "Two actual author self-review layers; coordinator acceptance and final name policy. No independent glossary review claimed.",
+        "characterPolicy": "Canonical glossary and recorded owner strategy: preserve explicit source facts, use neutral wording otherwise; do not invent gender, identity or agency.",
+        "canonicalNotes": "/Users/antonkrutov/Desktop/SiteForMods/data/games/ftl-faster-than-light/glossary-sources.md",
+        "canonicalNotesSha256": "3b60a54f346df279d87f060e13eafb3feab910d164a048a2de4418c686964bfa",
+        "newSourceFinding": "Tuco and Kaaazthwak absent from canonical glossary; local Russian rules explicitly approved by owner in localization/source-findings.json. Accepted 279-entry snapshots remain unchanged."
+      },
+      "stages": {
+        "scope": "passed",
+        "probe": "not-run",
+        "source": "passed",
+        "glossary": "passed-with-owner-local-character-rule",
+        "translate-edit": "not-run",
+        "editorial": "not-run",
+        "resources": "not-run",
+        "package": "not-run",
+        "runtime": "not-run",
+        "screenshot-upload": "not-run",
+        "screenshot-review": "not-run",
+        "delivery": "not-run"
+      },
+      "feasibility": {
+        "status": "unverified-owner-risk-accepted",
+        "probeArtifact": "/Users/antonkrutov/Desktop/FTL/dist/probes/ru/FTL-RU-Probe.app",
+        "probeArchiveSha256": "7e9509bc771ef58788211a16e3e827c3596991b9efeb41f7ffb9a4b9f8d865a3",
+        "staticArchiveRoundTrip": "passed; all 3218 members read back; only synthetic ru overlay changed",
+        "runtime": "not-run",
+        "ownerDecision": "Owner explicitly selected text-only work and accepted unverified rendering on 2026-10-25."
+      },
+      "specialSceneLocaleDecisions": {
+        "status": "passed-text-only",
+        "file": "localization/ru/special-scene-decisions.json",
+        "sha256": "1fa21e087fc169d45c312e6015701eab726fe00b321afc7733ef268c71b4a7f1",
+        "cases": 13
+      },
+      "independentDiffAudit": "pending; reviewer not authorized or assigned",
+      "fonts": "native Cyrillic font path is a clue, not runtime proof",
+      "textures": "not-applicable: excluded by owner",
+      "build": "not-run",
+      "runtime": "not-run",
+      "visual": "not-run",
+      "screenshotUpload": "not-run: not requested",
+      "screenshotReview": "not-run: no upload requested",
+      "release": "not-run: publication not requested",
+      "blocker": null,
+      "nextAction": "Rebuild the exact corrected static payload, generate the dependency closure and prepare independent review. Runtime remains excluded by owner.",
+      "editorial": {
+        "audit": "localization/ru/audit/current.json",
+        "read": 5496,
+        "total": 5496,
+        "proposals": 342,
+        "status": "Author corrections applied; dependency closure and independent review pending"
+      }
+    }
+  },
+  "usage": {
+    "exactTaskPhaseTelemetry": "unavailable; no token estimates recorded"
+  },
+  "updatedDate": "2026-10-25"
+}

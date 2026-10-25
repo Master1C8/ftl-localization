@@ -1,0 +1,12 @@
+{
+  "path": "dist/ftl-1.6.13-ru-text-review.zip",
+  "sha256": "791a5a36fbecf166a09e05bccad9729ea41e6afde18ee1404bfed191373fa86f",
+  "bytes": 2610179,
+  "members": 136,
+  "units": 5496,
+  "resourceSnapshot": "e99db922249219b8d83d40de9ace8ff65c276773c8baf042cfdb24e29190f960",
+  "packageManifestSha256": "4e61674e145c3cbbd455492d8120a0069294f949a51f23ca6c4adea450edaa94",
+  "checks": "Every ZIP member read back, CRC checked, complete canonical corpus compared; deterministic timestamps/order/modes",
+  "editorial": "Full author read and corrections complete; independent review pending",
+  "runtime": "Unverified under owner text-only decision; no game launch or installation"
+}
