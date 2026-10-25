@@ -1,0 +1,126 @@
+{
+  "cutoff": "2026-10-25T15:12:47.816466+00:00",
+  "workers": [
+    {
+      "job": "author-vi-001",
+      "locale": "vi",
+      "sessionId": "01a172e0-c39e-7a23-bc3b-85915851ee7e",
+      "model": "gpt-6-astra",
+      "reasoningEffort": "high",
+      "outcome": "stopped-by-owner",
+      "measuredCumulativeSessionUsage": {
+        "timestamp": "2026-10-25T15:11:45.602Z",
+        "usage": {
+          "input_tokens": 69592652,
+          "cached_input_tokens": 67509632,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 378772,
+          "reasoning_output_tokens": 26191,
+          "total_tokens": 69971424
+        }
+      },
+      "boundary": "Fresh session cumulative request telemetry, no inherited conversation. Latest available token_count before termination; unrecorded tail and platform overhead unknown. Cached input is a subset of input; reasoning is a subset of output."
+    },
+    {
+      "job": "author-uk-001",
+      "locale": "uk",
+      "sessionId": "01a1730e-4f1b-7be2-a708-15b037548795",
+      "model": "gpt-6-astra",
+      "reasoningEffort": "high",
+      "outcome": "stopped-by-owner",
+      "measuredCumulativeSessionUsage": {
+        "timestamp": "2026-10-25T15:08:13.326Z",
+        "usage": {
+          "input_tokens": 44757270,
+          "cached_input_tokens": 43400832,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 285887,
+          "reasoning_output_tokens": 14581,
+          "total_tokens": 45043157
+        }
+      },
+      "boundary": "Fresh session cumulative request telemetry, no inherited conversation. Latest available token_count before termination; unrecorded tail and platform overhead unknown. Cached input is a subset of input; reasoning is a subset of output."
+    },
+    {
+      "job": "author-ar-001",
+      "locale": "ar",
+      "sessionId": "01a17326-4e32-7c52-82d6-63e35586cb39",
+      "model": "gpt-6-astra",
+      "reasoningEffort": "high",
+      "outcome": "stopped-by-owner",
+      "measuredCumulativeSessionUsage": {
+        "timestamp": "2026-10-25T15:10:55.749Z",
+        "usage": {
+          "input_tokens": 59651537,
+          "cached_input_tokens": 58046720,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 336267,
+          "reasoning_output_tokens": 23819,
+          "total_tokens": 59987804
+        }
+      },
+      "boundary": "Fresh session cumulative request telemetry, no inherited conversation. Latest available token_count before termination; unrecorded tail and platform overhead unknown. Cached input is a subset of input; reasoning is a subset of output."
+    },
+    {
+      "job": "author-cs-001",
+      "locale": "cs",
+      "sessionId": "01a17326-564f-7583-a641-f6c41161bb5f",
+      "model": "gpt-6-astra",
+      "reasoningEffort": "high",
+      "outcome": "stopped-by-owner",
+      "measuredCumulativeSessionUsage": {
+        "timestamp": "2026-10-25T15:10:51.907Z",
+        "usage": {
+          "input_tokens": 30388008,
+          "cached_input_tokens": 29465984,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 234677,
+          "reasoning_output_tokens": 16882,
+          "total_tokens": 30622685
+        }
+      },
+      "boundary": "Fresh session cumulative request telemetry, no inherited conversation. Latest available token_count before termination; unrecorded tail and platform overhead unknown. Cached input is a subset of input; reasoning is a subset of output."
+    },
+    {
+      "job": "author-fa-001",
+      "locale": "fa",
+      "sessionId": "01a17373-e5d2-7133-b589-e6212af39fd3",
+      "model": "gpt-6-astra",
+      "reasoningEffort": "high",
+      "outcome": "stopped-by-owner",
+      "measuredCumulativeSessionUsage": {
+        "timestamp": "2026-10-25T15:10:58.190Z",
+        "usage": {
+          "input_tokens": 12277730,
+          "cached_input_tokens": 11841536,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 80429,
+          "reasoning_output_tokens": 4607,
+          "total_tokens": 12358159
+        }
+      },
+      "boundary": "Fresh session cumulative request telemetry, no inherited conversation. Latest available token_count before termination; unrecorded tail and platform overhead unknown. Cached input is a subset of input; reasoning is a subset of output."
+    },
+    {
+      "job": "author-ro-001",
+      "locale": "ro",
+      "sessionId": "01a17390-1a0c-7ba3-8a53-37b34ff3ec77",
+      "model": "gpt-6-astra",
+      "reasoningEffort": "high",
+      "outcome": "stopped-by-owner",
+      "measuredCumulativeSessionUsage": {
+        "timestamp": "2026-10-25T15:11:34.007Z",
+        "usage": {
+          "input_tokens": 3801140,
+          "cached_input_tokens": 3632384,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 30910,
+          "reasoning_output_tokens": 3127,
+          "total_tokens": 3832050
+        }
+      },
+      "boundary": "Fresh session cumulative request telemetry, no inherited conversation. Latest available token_count before termination; unrecorded tail and platform overhead unknown. Cached input is a subset of input; reasoning is a subset of output."
+    }
+  ],
+  "coordinatorUsage": "Unknown isolated orchestration telemetry; this parent turn covers stop execution, verification and accounting. Reporting tail unmeasured."
+}
