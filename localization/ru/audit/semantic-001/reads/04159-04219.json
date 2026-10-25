@@ -1,0 +1,35 @@
+{
+  "start": 4159,
+  "end": 4219,
+  "units": 60,
+  "reviewRowsSha256": "0bb8819125bdf8cbe6620ee3acc2ba7bcafeea5d0589950133e2cd8f9f739938",
+  "reviewer": "Assigned primary assistant; full author semantic pass",
+  "notes": "Full read of Rock-Slug billing dispute, rogue Rebel search, legacy starting-ship descriptions and terraforming setup. Prototype descriptions retained even where they are not modern equipment assertions. Offers distinguished from completed upgrades.",
+  "findings": [
+    {
+      "alias": "event_ROCK_SLUG_COMMAND_3_text",
+      "reason": "The exploding hull belongs to the Rock ship; restore vessel referent instead of корпус роков.",
+      "replacement": "Чудовищный взрыв разносит корпус корабля роков. Обломки летят в ваш корабль, и уклониться невозможно. Видимо, реактор и правда улучшили плохо. Слизни пользуются случаем и прыгают прочь.",
+      "id": "data/text_events.xml#/FTL[1]/text[3130]/text()"
+    },
+    {
+      "alias": "event_ROCK_SLUG_GRATEFUL_2_text",
+      "reason": "The captain offers a free upgrade; it is not yet stated as completed.",
+      "replacement": "Капитан слизней предлагает бесплатно улучшить реактор за помощь. Лишняя мощность не помешает!",
+      "id": "data/text_events.xml#/FTL[1]/text[3132]/text()"
+    },
+    {
+      "alias": "event_STEALTH_7_text",
+      "reason": "A past-tense verb invents male gender for the unnamed engineer. A present-tense liking retains the evidenced enthusiasm without inferring identity.",
+      "replacement": "Инженер, спроектировавший этот корабль, явно обожает ракеты. Мало кто выдержит такой ракетный шквал, но следите за боеприпасами.",
+      "id": "data/text_events.xml#/FTL[1]/text[3154]/text()"
+    },
+    {
+      "alias": "event_TRADER_UPGRADES_EXCHANGE_c2_text",
+      "reason": "Нужны самим leaves the dative referent incomplete in this sentence. The player needs their own existing supplies.",
+      "replacement": "Вы решаете, что имеющиеся припасы нужны вам самим.",
+      "id": "data/text_events.xml#/FTL[1]/text[3169]/text()"
+    }
+  ],
+  "status": "findings-recorded"
+}

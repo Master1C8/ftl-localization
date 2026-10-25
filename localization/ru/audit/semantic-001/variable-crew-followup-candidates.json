@@ -1,0 +1,278 @@
+[
+  {
+    "row": {
+      "index": 1947,
+      "id": "data/text_events.xml#/FTL[1]/text[899]/text()",
+      "alias": "event_STRANDED_2_c5_choice",
+      "file": "data/text_events.xml",
+      "source": "(Slug Crew) \"Sir, allow me to assess his mental state.\"",
+      "target": "(Член экипажа — слизень) «Командир, позвольте оценить его психическое состояние».",
+      "sourceContext": [],
+      "consumers": [
+        "data/events.xml#/FTL[1]/eventList[4]"
+      ],
+      "protectedTokens": []
+    },
+    "bindings": [
+      {
+        "file": "resource-inspection/source-data/data/events.xml",
+        "root": {
+          "name": "STRANDED"
+        },
+        "choice": {
+          "req": "slug",
+          "hidden": "true"
+        }
+      }
+    ]
+  },
+  {
+    "row": {
+      "index": 1889,
+      "id": "data/text_events.xml#/FTL[1]/text[841]/text()",
+      "alias": "event_ROCK_CRYSTAL_BEACON_c3_text",
+      "file": "data/text_events.xml",
+      "source": "Your Crystalline companion says, \"It looks like we have found the abandoned link to the Crystal home worlds. I can reactivate it.\" He transmits some codes to the device and it immediately powers on.",
+      "target": "Ваш спутник-кристаллин говорит: «Похоже, мы нашли заброшенный переход к родным мирам кристаллинов. Я могу его запустить». Он передаёт устройству коды, и оно тут же оживает.",
+      "sourceContext": [],
+      "consumers": [
+        "data/events.xml#/FTL[1]/event[91]"
+      ],
+      "protectedTokens": []
+    },
+    "bindings": [
+      {
+        "file": "resource-inspection/source-data/data/events.xml",
+        "root": {
+          "name": "ROCK_CRYSTAL_BEACON"
+        },
+        "choice": {
+          "hidden": "true",
+          "req": "crystal"
+        }
+      }
+    ]
+  },
+  {
+    "row": {
+      "index": 2683,
+      "id": "data/text_events.xml#/FTL[1]/text[1635]/text()",
+      "alias": "event_MANTIS_CAPTURE_COMMANDO_c3_choice",
+      "file": "data/text_events.xml",
+      "source": "(Mantis crewmember) Interrogate him.",
+      "target": "(Член экипажа — богомол) Допросить его.",
+      "sourceContext": [],
+      "consumers": [
+        "data/events_mantis.xml#/FTL[1]/event[4]"
+      ],
+      "protectedTokens": []
+    },
+    "bindings": [
+      {
+        "file": "resource-inspection/source-data/data/events_mantis.xml",
+        "root": {
+          "name": "MANTIS_CAPTURE_COMMANDO",
+          "unique": "true"
+        },
+        "choice": {
+          "req": "mantis",
+          "hidden": "true"
+        }
+      }
+    ]
+  },
+  {
+    "row": {
+      "index": 2747,
+      "id": "data/text_events.xml#/FTL[1]/text[1699]/text()",
+      "alias": "event_MANTIS_NAMED_THIEF_c1_text",
+      "file": "data/text_events.xml",
+      "source": "Your Mantis crew-member steps forward. He and KazaaakplethKilik perform a weird kind of alien haka. You, meanwhile, charge the battle systems.",
+      "target": "Ваш богомол выходит вперёд. Вместе с КазааакплетКиликом он исполняет странное подобие инопланетной хаки. Тем временем вы заряжаете боевые системы.",
+      "sourceContext": [],
+      "consumers": [
+        "data/events_mantis.xml#/FTL[1]/event[12]"
+      ],
+      "protectedTokens": []
+    },
+    "bindings": [
+      {
+        "file": "resource-inspection/source-data/data/events_mantis.xml",
+        "root": {
+          "name": "MANTIS_NAMED_THIEF",
+          "unique": "true"
+        },
+        "choice": {
+          "hidden": "true",
+          "req": "mantis"
+        }
+      }
+    ]
+  },
+  {
+    "row": {
+      "index": 3599,
+      "id": "data/text_events.xml#/FTL[1]/text[2551]/text()",
+      "alias": "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c3_text",
+      "file": "data/text_events.xml",
+      "source": "It looks like the merchant was trying to stall you while someone teleported on board. You catch him before he could finish and he teleports away. You immediately prepare for battle.",
+      "target": "Похоже, торговец тянул время, пока кто-то телепортировался на борт. Вы застаёте злоумышленника до завершения дела, и он телепортируется прочь. Вы немедленно готовитесь к бою.",
+      "sourceContext": [],
+      "consumers": [
+        "data/events_slug.xml#/FTL[1]/event[10]"
+      ],
+      "protectedTokens": []
+    },
+    "bindings": [
+      {
+        "file": "resource-inspection/source-data/data/events_slug.xml",
+        "root": {
+          "name": "NEBULA_SLUG_FAKE_STORE",
+          "unique": "true"
+        },
+        "choice": {
+          "hidden": "true",
+          "req": "slug"
+        }
+      }
+    ]
+  },
+  {
+    "row": {
+      "index": 3757,
+      "id": "data/text_events.xml#/FTL[1]/text[2709]/text()",
+      "alias": "event_SLUG_UNLOCK_2_c3_text",
+      "file": "data/text_events.xml",
+      "source": "You try to stay just far enough away that they won't detect your life signatures without actively searching for you. After a time, your Slug tells you the ship with a larger crew has jumped away. He guides the helm toward the platform...",
+      "target": "Вы держитесь достаточно далеко, чтобы без целенаправленных поисков вас не чувствовали. Спустя время слизень сообщает: корабль с большим экипажем ушёл в прыжок. Он направляет рулевого к платформе…",
+      "sourceContext": [],
+      "consumers": [
+        "data/events_slug.xml#/FTL[1]/event[26]"
+      ],
+      "protectedTokens": []
+    },
+    "bindings": [
+      {
+        "file": "resource-inspection/source-data/data/events_slug.xml",
+        "root": {
+          "name": "SLUG_UNLOCK_2"
+        },
+        "choice": {
+          "hidden": "true",
+          "req": "slug"
+        }
+      }
+    ]
+  },
+  {
+    "row": {
+      "index": 3658,
+      "id": "data/text_events.xml#/FTL[1]/text[2610]/text()",
+      "alias": "event_SECRET_WORD_ABADOTH_CONCLUSION_c2_text",
+      "file": "data/text_events.xml",
+      "source": "Your Engi crewman easily recalls the phrase the deadman used from its memory banks. There is a moment of silence, and the ship's captain solemnly thanks you for the information. He wishes you well on your journey, and he offers several upgrades to assist you in exchange for your service to the Zoltan race.",
+      "target": "Ваш энги без труда извлекает из памяти фразу, произнесённую умирающим. После недолгого молчания капитан корабля торжественно благодарит вас за сведения. Он желает вам удачи в пути и в знак признательности за услугу народу золтанов предлагает несколько улучшений для вашей миссии.",
+      "sourceContext": [],
+      "consumers": [
+        "data/events_slug.xml#/FTL[1]/event[38]"
+      ],
+      "protectedTokens": []
+    },
+    "bindings": [
+      {
+        "file": "resource-inspection/source-data/data/events_slug.xml",
+        "root": {
+          "name": "SECRET_WORD_ABADOTH_CONCLUSION"
+        },
+        "choice": {
+          "req": "engi",
+          "hidden": "true"
+        }
+      }
+    ]
+  },
+  {
+    "row": {
+      "index": 3981,
+      "id": "data/text_events.xml#/FTL[1]/text[2933]/text()",
+      "alias": "event_CONFUSED_MANTIS_c1_c3_text",
+      "file": "data/text_events.xml",
+      "source": "The Mantis is grateful to see 'another human', and introduces himself as Robert Smith. He explains he's from a nearby human colony and would appreciate being returned there.",
+      "target": "Богомол рад видеть «другого человека» и представляется Робертом Смитом. Он объясняет, что родом из соседней человеческой колонии, и просит вернуть его туда.",
+      "sourceContext": [],
+      "consumers": [
+        "data/newEvents.xml#/FTL[1]/event[36]"
+      ],
+      "protectedTokens": []
+    },
+    "bindings": [
+      {
+        "file": "resource-inspection/source-data/data/newEvents.xml",
+        "root": {
+          "name": "CONFUSED_MANTIS",
+          "unique": "true"
+        },
+        "choice": {
+          "req": "human",
+          "hidden": "true"
+        }
+      }
+    ]
+  },
+  {
+    "row": {
+      "index": 3979,
+      "id": "data/text_events.xml#/FTL[1]/text[2931]/text()",
+      "alias": "event_CONFUSED_MANTIS_c1_c3_c1_choice",
+      "file": "data/text_events.xml",
+      "source": "Return him home.",
+      "target": "Вернуть его домой.",
+      "sourceContext": [],
+      "consumers": [
+        "data/newEvents.xml#/FTL[1]/event[36]"
+      ],
+      "protectedTokens": []
+    },
+    "bindings": [
+      {
+        "file": "resource-inspection/source-data/data/newEvents.xml",
+        "root": {
+          "name": "CONFUSED_MANTIS",
+          "unique": "true"
+        },
+        "choice": {
+          "req": "human",
+          "hidden": "true"
+        }
+      }
+    ]
+  },
+  {
+    "row": {
+      "index": 3983,
+      "id": "data/text_events.xml#/FTL[1]/text[2935]/text()",
+      "alias": "event_CONFUSED_MANTIS_c1_c4_text",
+      "file": "data/text_events.xml",
+      "source": "The Mantis is terrified at the sight of your crewmember. He immediately attacks his Engi rescuers, and your crewmember is forced to kill him. The Engi are grateful for your help and offer a small reward.",
+      "target": "Увидев вашего члена экипажа, богомол впадает в ужас и сразу нападает на спасителей-энги. Ваш богомол вынужден его убить. Энги благодарят за помощь небольшой наградой.",
+      "sourceContext": [],
+      "consumers": [
+        "data/newEvents.xml#/FTL[1]/event[36]"
+      ],
+      "protectedTokens": []
+    },
+    "bindings": [
+      {
+        "file": "resource-inspection/source-data/data/newEvents.xml",
+        "root": {
+          "name": "CONFUSED_MANTIS",
+          "unique": "true"
+        },
+        "choice": {
+          "req": "mantis",
+          "hidden": "true"
+        }
+      }
+    ]
+  }
+]

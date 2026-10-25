@@ -84,13 +84,13 @@
       "screenshotReview": "not-run: no upload requested",
       "release": "not-run: publication not requested",
       "blocker": null,
-      "nextAction": "Continue the one complete source-target semantic pass at canonical index 3379. Adjudicate proposals as a whole, rejecting preference-only or already valid equivalents; do not apply before full coverage. Reconcile variable player crew versus fixed scene NPC evidence; then construct exact dependency closure and independent review packet.",
+      "nextAction": "Adjudicate the complete proposal set against source, glossary and real consumer context; reject equivalent-valid/preference-only changes. Reconcile variable player crew dependencies, preflight accepted full replacements, apply one correction batch, rebuild and construct immutable dependency closure and independent review packet.",
       "editorial": {
         "audit": "localization/ru/audit/current.json",
-        "read": 3379,
+        "read": 5496,
         "total": 5496,
-        "proposals": 232,
-        "status": "in-progress; no corrections applied"
+        "proposals": 331,
+        "status": "complete-with-findings; adjudication pending; no corrections applied"
       }
     }
   },

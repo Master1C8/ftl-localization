@@ -1,0 +1,53 @@
+{
+  "start": 3499,
+  "end": 3559,
+  "units": 60,
+  "reviewRowsSha256": "9dbd792b1064609f19d6e5bf571c333da4339e3169c8fcdb13c1019395170e0b",
+  "reviewer": "Assigned primary assistant; full author semantic pass",
+  "notes": "Full read including both Slug gratitude outcomes, Rock aftermath and Zoltan peaceful-ship guilt. Fixed liferaft Zoltan uses source he/him. Ion-storm term corrections limited to explicit hazard occurrences.",
+  "findings": [
+    {
+      "alias": "ship_STORM_PIRATE_SUPPLY_AMMO_deadCrew_text",
+      "reason": "Explicit ion-storm hazard uses approved Ионная буря; this is not an ordinary nebula storm.",
+      "replacement": "Корабль цел, и вы успеваете забрать большую часть боеприпасов до того, как ионная буря стихнет и придётся прыгать прочь.",
+      "id": "data/text_events.xml#/FTL[1]/text[2472]/text()"
+    },
+    {
+      "alias": "ship_STORM_PIRATE_SUPPLY_AMMO_destroyed_text",
+      "reason": "Explicit ion-storm hazard uses approved Ионная буря; this is not an ordinary nebula storm.",
+      "replacement": "Корабль уничтожен полностью. До окончания ионной бури и вынужденного прыжка удаётся собрать лишь немногие ящики боеприпасов.",
+      "id": "data/text_events.xml#/FTL[1]/text[2473]/text()"
+    },
+    {
+      "alias": "ship_STORM_PIRATE_SUPPLY_FUEL_deadCrew_text",
+      "reason": "Explicit ion-storm hazard uses approved Ионная буря; this is not an ordinary nebula storm.",
+      "replacement": "Корабль цел, и вы успеваете забрать большую часть топлива до того, как ионная буря стихнет и придётся прыгать прочь.",
+      "id": "data/text_events.xml#/FTL[1]/text[2475]/text()"
+    },
+    {
+      "alias": "ship_STORM_PIRATE_SUPPLY_FUEL_destroyed_text",
+      "reason": "Explicit ion-storm hazard uses approved Ионная буря; this is not an ordinary nebula storm.",
+      "replacement": "Корабль уничтожен полностью. До окончания ионной бури и вынужденного прыжка удаётся собрать лишь немногие топливные канистры.",
+      "id": "data/text_events.xml#/FTL[1]/text[2476]/text()"
+    },
+    {
+      "alias": "ship_ZOLTAN_PEACE_QUEST_ATTACK1_destroyed_text",
+      "reason": "Probably and the self-doubting question leave uncertainty; наверняка overstates the narrator’s justification of attacking a peaceful ship.",
+      "replacement": "Среди обломков вы невольно чувствуете вину. Это ведь, наверное, была ловушка… правда?",
+      "id": "data/text_events.xml#/FTL[1]/text[2485]/text()"
+    },
+    {
+      "alias": "ship_ZOLTAN_PRIMITIVES_ZOLTAN_destroyed_text",
+      "reason": "The salvage comes from remains of the Zoltan ship, not remains of Zoltan people.",
+      "replacement": "Повстанцы связываются с вами: «Прекрасно, вы сделали нашу работу! В благодарность оставим в живых. Но не могу обещать ту же любезность от флота». Они уходят в прыжок. Вы собираете всё полезное с останков корабля золтанов.",
+      "id": "data/text_events.xml#/FTL[1]/text[2494]/text()"
+    },
+    {
+      "alias": "ship_ZOLTAN_SHIP_SAVE_MANTIS2_destroyed_text",
+      "reason": "The wreck is a Mantis vessel. Preserve that referent and the three additional patrol ships, with departure before questioning.",
+      "replacement": "Пока вы разбираете остов корабля богомолов, патруль золтанов возвращается с тремя кораблями. Вы быстро забираете всё возможное и уходите, пока вас не задержали для допроса.",
+      "id": "data/text_events.xml#/FTL[1]/text[2505]/text()"
+    }
+  ],
+  "status": "findings-recorded"
+}

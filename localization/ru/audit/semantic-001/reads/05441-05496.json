@@ -1,0 +1,29 @@
+{
+  "start": 5441,
+  "end": 5496,
+  "units": 55,
+  "reviewRowsSha256": "b730b918ebb42a1cf756e24e2efdb95b9e49e9f134ed52b8ecabc28c64d71a39",
+  "reviewer": "Assigned primary assistant; full author semantic pass",
+  "notes": "Full read of every PC/iPad tutorial and three macOS startup strings. Direction, system-power thresholds, two laser shots/two shields, ammo costs, weapon-slot swaps, mouse/touch variants and final continuation preserved. Text-only review: no runtime, font or rendering acceptance claimed.",
+  "findings": [
+    {
+      "alias": "tutorial_DAMAGE_SYSTEM_2_IPAD",
+      "reason": "Avoid an unnecessary personal masculine pronoun for arbitrary player crew. Keep tap-versus-drag and all tutorial paragraphs.",
+      "replacement": "Экипаж не умеет ремонтировать корпус корабля, зато может починить двигатели!\\n\\nДля выбора КОСНИТЕСЬ члена экипажа или ПРОВЕДИТЕ пальцем по нескольким.\\n\\nДля продолжения выберите кого-нибудь из экипажа.",
+      "id": "data/text_tutorial.xml#/FTL[1]/text[12]/text()"
+    },
+    {
+      "alias": "tutorial_DAMAGE_SYSTEM_6",
+      "reason": "За управление is an unnatural destination phrase here. Send crew to the actual piloting post.",
+      "replacement": "Двигатели починены, пожары потушены — пора совершить сверхсветовой прыжок к следующей точке. Если пилота сейчас нет, стоит отправить кого-нибудь из экипажа на пост пилотирования.",
+      "id": "data/text_tutorial.xml#/FTL[1]/text[22]/text()"
+    },
+    {
+      "alias": "tutorial_COMBAT_4",
+      "reason": "Artemis is the equipped weapon, while missiles are its consumable ammunition. Ракеты installed in a weapon slot conflates the launcher and stock.",
+      "replacement": "«Артемида» автоматически установлена в свободный оружейный слот. При стрельбе расходуется запас ракет, зато ракеты проходят через все щиты противника.\\n\\nПовредите ракетой вражескую систему ЩИТОВ — и ваши лазеры тоже смогут пробиться.",
+      "id": "data/text_tutorial.xml#/FTL[1]/text[35]/text()"
+    }
+  ],
+  "status": "findings-recorded"
+}

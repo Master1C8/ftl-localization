@@ -1,0 +1,4 @@
+[
+ {"alias":"combat_0","reason":"Combat skill raises the crewmember's dealt damage; урон экипажу instead means damage received by crew, reversing agency.","replacement":"Повышает боевой урон члена экипажа"},
+ {"alias":"combat_skilled","reason":"The skill bonus is damage dealt by the crewmember, not damage to crew. Retain the dynamic percent.","replacement":"Боевой урон члена экипажа выше на \\1%"}
+]

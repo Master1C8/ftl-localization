@@ -1,0 +1,35 @@
+{
+  "start": 4219,
+  "end": 4279,
+  "units": 60,
+  "reviewRowsSha256": "4bde3592c02c3eb4942c62433c075369be61d53990f14f288eaaf91bb778b399",
+  "reviewer": "Assigned primary assistant; full author semantic pass",
+  "notes": "Full read of trader upgrades, wreck investigation and ship-outcome rewards. Four repeat refugee motivations collected together; dead-crew and destroyed outcomes and human-specific checkpoint exception retained.",
+  "findings": [
+    {
+      "alias": "ship_PIRATE_REFUGEE_deadCrew_c1_text",
+      "reason": "The parenthesis highlights that refugees saw how efficiently the enemy ship was defeated; after your reprisal reduces this to chronology and omits efficiency.",
+      "replacement": "Беженцы говорят, что пираты шли по их следу с отлёта от родной планеты. В знак доброй воли — и видя, как эффективно вы расправились с вражеским кораблём, — они предлагают припасы, которыми могут поделиться.",
+      "id": "data/text_events.xml#/FTL[1]/text[3196]/text()"
+    },
+    {
+      "alias": "ship_PIRATE_REFUGEE_destroyed_c1_text",
+      "reason": "The parenthesis highlights that refugees saw how efficiently the enemy ship was defeated; after your reprisal omits this motivation.",
+      "replacement": "Беженцы благодарят за помощь. В знак доброй воли — и видя, как эффективно вы расправились с вражеским кораблём, — они предлагают припасы, которыми могут поделиться.",
+      "id": "data/text_events.xml#/FTL[1]/text[3199]/text()"
+    },
+    {
+      "alias": "ship_SLUG_REFUGEE_destroyed_c1_text",
+      "reason": "The parenthesis highlights that refugees saw how efficiently the enemy ship was defeated; after your reprisal omits this motivation.",
+      "replacement": "Беженцы говорят, что слизни преследовали их с отлёта от родной планеты. В знак доброй воли — и видя, как эффективно вы расправились с вражеским кораблём, — они предлагают припасы, которыми могут поделиться.",
+      "id": "data/text_events.xml#/FTL[1]/text[3213]/text()"
+    },
+    {
+      "alias": "ship_ZOLTAN_REFUGEE_destroyed_c1_text",
+      "reason": "The parenthesis highlights that refugees saw how efficiently the enemy ship was defeated; after your reprisal omits this motivation.",
+      "replacement": "Беженцы благодарят за помощь. В знак доброй воли — и видя, как эффективно вы расправились с вражеским кораблём, — они предлагают припасы, которыми могут поделиться.",
+      "id": "data/text_events.xml#/FTL[1]/text[3217]/text()"
+    }
+  ],
+  "status": "findings-recorded"
+}

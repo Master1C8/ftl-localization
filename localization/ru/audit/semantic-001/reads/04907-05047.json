@@ -1,0 +1,23 @@
+{
+  "start": 4907,
+  "end": 5047,
+  "units": 140,
+  "reviewRowsSha256": "d672b24d5f147d2b7c95d706b24925a4fe817b26a46c20cc3d612d449ae4910f",
+  "reviewer": "Assigned primary assistant; full author semantic pass",
+  "notes": "Full read of shop, system levels, power states, crew skills and weapon statistics. Combat-skill receiver/agent reversal found in both base and skilled rows. Dynamic infoboxs and same-number FTL/power variants checked as related surfaces; native concatenation remains a closure/runtime context item, not claimed executed.",
+  "findings": [
+    {
+      "alias": "combat_0",
+      "reason": "Combat skill raises the crewmember's dealt damage; урон экипажу instead means damage received by crew, reversing agency.",
+      "replacement": "Повышает боевой урон члена экипажа",
+      "id": "data/text_misc.xml#/FTL[1]/text[657]/text()"
+    },
+    {
+      "alias": "combat_skilled",
+      "reason": "The skill bonus is damage dealt by the crewmember, not damage to crew. Retain the dynamic percent.",
+      "replacement": "Боевой урон члена экипажа выше на \\1%",
+      "id": "data/text_misc.xml#/FTL[1]/text[658]/text()"
+    }
+  ],
+  "status": "findings-recorded"
+}

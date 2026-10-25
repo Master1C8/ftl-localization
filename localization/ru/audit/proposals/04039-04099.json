@@ -1,0 +1,4 @@
+[
+ {"alias":"event_FUELING_STATION_PIRATE_LIST_1_c2_choice","reason":"Blast Doors is approved Укреплённые двери, not Бронедвери. Preserve both the requirement and action.","replacement":"(Укреплённые двери) Задраить укреплённые двери: при стыковке осторожность не помешает."},
+ {"alias":"event_QUEST_CONSTRUCTIONYARD_LIST_1_c1_choice","reason":"Им can refer to the immediately named Rebels instead of their captives. The scene states the cargo crew is being held by force; make the rescue recipient unambiguous.","replacement":"Атаковать повстанцев, чтобы помочь пленникам бежать."}
+]

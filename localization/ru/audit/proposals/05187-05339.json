@@ -1,0 +1,6 @@
+[
+ {"alias":"dead_crew","reason":"Runtime crew names are nominative and user-editable. Name + больше нет requires genitive in Russian and cannot inflect arbitrary input. Use a separate label.","replacement":"Больше нет в экипаже: \\1"},
+ {"alias":"screen_changed_1_second","reason":"The containing countdown screen_changed says через plus this value; use accusative секунду rather than nominative секунда.","replacement":"1 секунду"},
+ {"alias":"mind_blocked_blackout","reason":"Source requires detecting life, not visual sight; nonvisual life detection is relevant to this game. Preserve the actual targeting condition.","replacement":"Нельзя контролировать разум в отсеке, где вы не обнаруживаете живых существ."},
+ {"alias":"save_error","reason":"FTL не удаётся сохранить has an ungrammatical subject/impersonal construction. Make the game the subject of cannot save and retain all recovery instructions and contact address.","replacement":"Игра FTL: Faster Than Light не может сохранить прогресс.\\n\\nВыйдите из игры и проверьте, не блокирует ли её антивирус.\\n\\nЕсли проблема сохраняется, напишите нам: contact@subsetgames.com"}
+]

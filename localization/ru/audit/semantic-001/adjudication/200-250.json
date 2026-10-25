@@ -1,0 +1,410 @@
+{
+  "proposalFileSha256": "dcae827c770f84158bdd28fb207b89e2e946bb7f4fe8dd81ed1bd9930ba76dea",
+  "reviewer": "Primary author; not independent",
+  "reviewedProposalRange": [
+    200,
+    250
+  ],
+  "contextEvidence": [
+    "Source refers to two teams/alliance outcomes and the same one-death/one-control result; preserve both participants in the repeated nursery narrative.",
+    "Door-hacking consumer root was inspected with both ordinary and Hacking-counter branches; source attempt is meaningful before response selection."
+  ],
+  "decisions": [
+    {
+      "proposal": 200,
+      "id": "data/text_events.xml#/FTL[1]/text[2109]/text()",
+      "alias": "text_REBEL_4",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Федеративная refers to a constitutional form rather than affiliation with the named Federation. Keep the faction insult directly tied to Федерация.",
+      "replacement": "Корабль повстанцев выходит на связь: «Отребье Федерации! Давно мы этого ждали!»"
+    },
+    {
+      "proposal": 201,
+      "id": "data/text_events.xml#/FTL[1]/text[2126]/text()",
+      "alias": "text_START_BEACON_REBEL_3",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Source passive scattering does not establish who scattered Federation forces; the draft assigns that action to the Rebels. Also replace unnatural большое присутствие with the actual high concentration.",
+      "replacement": "Когда силы Федерации были рассеяны, повстанцы жестоко взялись за местных жителей. Из-за «сборщиков налогов» и военных баз в секторе очень много повстанцев."
+    },
+    {
+      "proposal": 202,
+      "id": "data/text_events.xml#/FTL[1]/text[2133]/text()",
+      "alias": "event_ROCK_ATHIEST_GOOD_2_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The singular Rock has no established gender; remove masculine обманутым. Preserve apparently tempted, the decision not to risk further deception, closed channel and departure.",
+      "replacement": "Рок, похоже, склоняется к вашему предложению, но решает не рисковать и не давать себя снова обмануть. Связь закрывается, корабль уходит в прыжок."
+    },
+    {
+      "proposal": 203,
+      "id": "data/text_events.xml#/FTL[1]/text[2137]/text()",
+      "alias": "event_ROCK_ATHIEST_c3_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Avoid masculine short adjective for the unknown-gender Rock captain; retain the data impression, voluntary stay and future acclimatization.",
+      "replacement": "Капитан роков под впечатлением от собранных данных и соглашается остаться с вами, пока не освоится в галактике."
+    },
+    {
+      "proposal": 204,
+      "id": "data/text_events.xml#/FTL[1]/text[2140]/text()",
+      "alias": "event_ROCK_LOOTING_LEAVE_3_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Before you have a chance to leave does not establish that you actually leave. Restore the interrupted opportunity before the mistaken patrol attack.",
+      "replacement": "Прежде чем вы успеваете уйти, появляется патруль роков. Вы перехватываете переговоры: «…кажется, наконец нашли их. Серия убийств закончится сейчас!» Вы не успеваете заявить о невиновности: они атакуют."
+    },
+    {
+      "proposal": 205,
+      "id": "data/text_events.xml#/FTL[1]/text[2148]/text()",
+      "alias": "event_ROCK_LOOTING_text",
+      "decision": "reject",
+      "reason": "Как он здесь оказался is a valid idiomatic Russian question about why/how the vessel came to be there. The source uncertainty is preserved; changing interrogative alone is preference."
+    },
+    {
+      "proposal": 206,
+      "id": "data/text_events.xml#/FTL[1]/text[2149]/text()",
+      "alias": "event_ROCK_MANTIS_FREIGHTER_LIST_1_text",
+      "decision": "revise",
+      "reason": "Clarify gained advantage rather than concluded victory; retain valid descriptive система оружия consistent with earlier adjudication.",
+      "replacement": "Оба корабля богомолов слишком заняты взаимной резнёй, чтобы заметить вас. В конце концов меньший получает преимущество, но при атаке, видимо, сгорел предохранитель и система оружия отказала. Сейчас самое время напасть!"
+    },
+    {
+      "proposal": 207,
+      "id": "data/text_events.xml#/FTL[1]/text[2157]/text()",
+      "alias": "event_ROCK_MANTIS_FREIGHTER_c4_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. One of the Mantis ships became одного из богомолов, which can identify an individual person rather than the pursued vessel. Preserve the three-ship topology explicitly.",
+      "replacement": "Пока богомолы дерутся, вы подходите к кораблю роков и ремонтируете его дроном. С устранением пробоин оживает жизнеобеспечение. Через мгновения роки уже преследуют один из кораблей богомолов, а второй разворачивается к вам."
+    },
+    {
+      "proposal": 208,
+      "id": "data/text_events.xml#/FTL[1]/text[2162]/text()",
+      "alias": "event_ROCK_MANTIS_HUNTER_c2_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The ambushed referent is the next Rock ship, not the next individual Rock. Restore the vessel while retaining its risky passage and the player's leisurely departure.",
+      "replacement": "Богомолы не интересуются вашим кораблём: они ждут следующего корабля роков, который рискнёт пройти здесь. Можно спокойно зарядить двигатели и прыгнуть."
+    },
+    {
+      "proposal": 209,
+      "id": "data/text_events.xml#/FTL[1]/text[2164]/text()",
+      "alias": "event_ROCK_MANTIS_HUNTER_c3_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Before they have a chance is an interrupted opportunity, not a later actual action. The final careening referent is also explicitly the Mantis ship, not its people.",
+      "replacement": "Прежде чем они успевают что-либо предпринять, вы тараните их корабль, нанося двигателям непоправимые повреждения. К счастью, бронекорпус вашего судна почти не помялся. Корабль богомолов отбрасывает в сторону, и вы идёте в атаку."
+    },
+    {
+      "proposal": 210,
+      "id": "data/text_events.xml#/FTL[1]/text[2165]/text()",
+      "alias": "event_ROCK_MANTIS_HUNTER_c4_choice",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Put the variable Rock crewmember on comm means establish the speaker, not necessarily conduct negotiations. Restore that action and remove masculine ему.",
+      "replacement": "(Член экипажа — рок) Вывести члена экипажа на связь."
+    },
+    {
+      "proposal": 211,
+      "id": "data/text_events.xml#/FTL[1]/text[2170]/text()",
+      "alias": "event_ROCK_NURSERY_AUTHORITY_2_c0_clone",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Variable crew them does not establish male был/его. Reuse the identical neutral proximity-cloning explanation.",
+      "replacement": "К счастью, до корабля было достаточно близко, чтобы клон-отсек смог вернуть члена экипажа к жизни."
+    },
+    {
+      "proposal": 212,
+      "id": "data/text_events.xml#/FTL[1]/text[2174]/text()",
+      "alias": "event_ROCK_NURSERY_AUTHORITY_4_text",
+      "decision": "revise",
+      "reason": "The proposed nominal steps-to-death construction obscures the physical fall and reads unnaturally. A role noun and present verbs preserve blindness, staggering, quarry fall, death and the second participant without a personal gendered pronoun.",
+      "replacement": "Группа попадает под плотный огонь. Член группы, ослепнув от светошумовой бомбы, пошатывается, срывается с края карьера и разбивается далеко внизу. Второму участнику группы удаётся соединиться с дружественными силами и в итоге взять учреждение под контроль!"
+    },
+    {
+      "proposal": 213,
+      "id": "data/text_events.xml#/FTL[1]/text[2179]/text()",
+      "alias": "event_ROCK_NURSERY_STUDENTS_2_c0_clone",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Same exact proximity-cloning source repeated under the alternative alliance; preserve neutral variable-crew wording.",
+      "replacement": "К счастью, до корабля было достаточно близко, чтобы клон-отсек смог вернуть члена экипажа к жизни."
+    },
+    {
+      "proposal": 214,
+      "id": "data/text_events.xml#/FTL[1]/text[2183]/text()",
+      "alias": "event_ROCK_NURSERY_STUDENTS_4_text",
+      "decision": "revise",
+      "reason": "Same exact source/target repetition as 212; use the same explicitly authored full correction.",
+      "replacement": "Группа попадает под плотный огонь. Член группы, ослепнув от светошумовой бомбы, пошатывается, срывается с края карьера и разбивается далеко внизу. Второму участнику группы удаётся соединиться с дружественными силами и в итоге взять учреждение под контроль!"
+    },
+    {
+      "proposal": 215,
+      "id": "data/text_events.xml#/FTL[1]/text[2200]/text()",
+      "alias": "event_ROCK_QUEST_MARRIAGE_START_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Take possession of her in a transport request does not promise benevolent guardianship опека. Preserve accepting custody/transport without adding a care relationship or prematurely revealing coercion.",
+      "replacement": "Капитан роков вызывает вас: «Обращаться к иномирцам неприлично, но у нас беда. Мы везли пассажирку к новому мужу — Великому Василиску с Нумы V, — когда сломались двигатели. Не возьмёте её к себе и не поспешите на Нуму V?»"
+    },
+    {
+      "proposal": 216,
+      "id": "data/text_events.xml#/FTL[1]/text[2210]/text()",
+      "alias": "event_ROCK_STARSHIP_MINE_DEFUSE2_2_c0_clone",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Remove avoidable masculine proximity/personal participle agreement for variable cloned crew; preserve sheepishness, apology and rejoining after revival.",
+      "replacement": "К счастью, до корабля было достаточно близко, чтобы клон-отсек смог вернуть члена экипажа к жизни. Клон возвращается к остальным, смущаясь и извиняясь."
+    },
+    {
+      "proposal": 217,
+      "id": "data/text_events.xml#/FTL[1]/text[2215]/text()",
+      "alias": "event_ROCK_STARSHIP_MINE_DEFUSE_2_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The crewmember panics, not an unspecified group. Keep the same subject through opening the casing and preserve the airlock route, two wire choices and countdown.",
+      "replacement": "Член экипажа надевает скафандр и выходит через шлюз наружу, но при вскрытии корпуса мины впадает в панику. Красный провод или синий?! 3… 2… 1…"
+    },
+    {
+      "proposal": 218,
+      "id": "data/text_events.xml#/FTL[1]/text[2218]/text()",
+      "alias": "event_ROCK_STARSHIP_MINE_c1_c2_text",
+      "decision": "reject",
+      "reason": "Бросив жребий does not assert the crewmember conducted the lottery alone; the selected participant can draw a lot. No actor conflict is established."
+    },
+    {
+      "proposal": 219,
+      "id": "data/text_events.xml#/FTL[1]/text[2244]/text()",
+      "alias": "ship_MANTIS_ROCK_MANTIS_FREIGHTER_destroyed_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The destroyed object is a Mantis ship, not unspecified Mantis people. Restore the vessel while retaining inferred Rock repair/escape and salvage from both Mantis ships.",
+      "replacement": "Пока вы уничтожали корабль богомолов, роки, видимо, починили сверхсветовой привод и прыгнули прочь. Вы обираете останки обоих кораблей богомолов."
+    },
+    {
+      "proposal": 220,
+      "id": "data/text_events.xml#/FTL[1]/text[2248]/text()",
+      "alias": "ship_ROCK_ZOLTAN_HELP_ROCK_destroyed_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Корпус роков omits the owning ship and can refer to the people/body. Preserve the explicitly collapsing ship hull.",
+      "replacement": "Корпус корабля роков разваливается. Вы собираете всё полезное, прежде чем связаться с кораблём золтанов."
+    },
+    {
+      "proposal": 221,
+      "id": "data/text_events.xml#/FTL[1]/text[2250]/text()",
+      "alias": "ship_ROCK_ZOLTAN_HELP_ZOLTAN_destroyed_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The finishing blows hit the Zoltan ship, not directly the Zoltan people. Restore that object without changing the hostile rescuers' reaction.",
+      "replacement": "Роки прибывают, когда вы наносите последние удары кораблю золтанов. Благодарить вас не намерены, и кажется, что лучше немедленно уйти…"
+    },
+    {
+      "proposal": 222,
+      "id": "data/text_events.xml#/FTL[1]/text[2263]/text()",
+      "alias": "text_ROCK_BOARDERS_SHIP_2",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Before a chance to hail is not a completed contact. Clarify which ship approaches and which disabled ship supplies the teleport signal, preserving the Mantis-tech reveal.",
+      "replacement": "Корабль роков состыкован с повреждённым истребителем богомолов. Прежде чем вы успеваете вызвать их, корабль роков идёт в атаку, а вы фиксируете сигналы телепорта с выведенного из строя судна. Они используют технологии богомолов для абордажа!"
+    },
+    {
+      "proposal": 223,
+      "id": "data/text_events.xml#/FTL[1]/text[2265]/text()",
+      "alias": "text_ROCK_BOARDERS_SUN_2",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Outlaw is a legal status, not merely social outcast изгой. Preserve that status without inventing a specific crime.",
+      "replacement": "Благодаря жаростойкости роки, живущие вне закона, часто селятся совсем близко к звёздам. Поэтому абордаж во время прохода мимо скрытого поселения едва ли удивляет."
+    },
+    {
+      "proposal": 224,
+      "id": "data/text_events.xml#/FTL[1]/text[2267]/text()",
+      "alias": "text_ROCK_FIGHT_ASTEROID_2",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Source rookie cargo ship describes an inexperienced vessel/crew, not one specifically male novice. Use the collective crew and retain literal orders, the most direct route and confused firing.",
+      "replacement": "Неопытный экипаж грузового корабля роков слишком буквально понял приказ и выбрал самый прямой путь к месту назначения… через астероидное поле. При вашем появлении они в замешательстве открывают беспорядочный огонь."
+    },
+    {
+      "proposal": 225,
+      "id": "data/text_events.xml#/FTL[1]/text[2278]/text()",
+      "alias": "text_ROCK_SHIP_2",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. В середину проекта is an unnatural literal spatial rendering of an ongoing excavation operation. Preserve arrival at the excavation site on the moon and the defensive reaction.",
+      "replacement": "Вы прыгаете прямо к раскопкам роков на соседней луне. Вторжению не рады и немедленно переходят к обороне!"
+    },
+    {
+      "proposal": 226,
+      "id": "data/text_events.xml#/FTL[1]/text[2281]/text()",
+      "alias": "text_ROCK_SHIP_5",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Before you can interject is not a completed interruption. Restore успеваете in the firing chronology.",
+      "replacement": "Вокруг тихо, но вы замечаете сканирование компьютера. Скрытый корабль роков вызывает вас: «Зачем заполняете компьютер ложью?! Это не святые слова!» Прежде чем вы успеваете вставить слово, они стреляют."
+    },
+    {
+      "proposal": 227,
+      "id": "data/text_events.xml#/FTL[1]/text[2286]/text()",
+      "alias": "text_ROCK_SHIP_SURRENDER_2",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The damaged systems belong to the ship, not the biological Rock people; source contact is attempted. State the vessel binding explicitly.",
+      "replacement": "Системы корабля роков повреждены; с него пытаются выйти на связь: «Корабль чужаков. Прекратите атаку. Мы заплатим»."
+    },
+    {
+      "proposal": 228,
+      "id": "data/text_events.xml#/FTL[1]/text[2293]/text()",
+      "alias": "text_STORE_ROCK_4",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Seem to respect qualifies the cultural inference about Rock attitudes; retain the apparent nature instead of adding an unqualified cultural fact.",
+      "replacement": "Роки терпят немногих чужаков в своём пространстве, но, похоже, даже они уважают мудрость золтанов. Несколько золтанов открыли торговый пост в остове заброшенного крупного боевого корабля."
+    },
+    {
+      "proposal": 229,
+      "id": "data/text_events.xml#/FTL[1]/text[2295]/text()",
+      "alias": "ship_AUTO_FEDERATION_BASE2_destroyed_c1_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The destroyed object is the Rebel ship, here an automated enemy, not necessarily any Rebel people. Restore the explicit vessel before contacting the station survivor.",
+      "replacement": "После уничтожения корабля повстанцев вы связываетесь со станцией. Единственный выживший отвечает: «База больше не безопасна. Возьмите меня в экипаж, и дроны станции подлатают ваш корабль»."
+    },
+    {
+      "proposal": 230,
+      "id": "data/text_events.xml#/FTL[1]/text[2306]/text()",
+      "alias": "ship_CRYSTAL_CONVOY_surrender_c1_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Reports are specifically of pirate/Rebel attacks, not merely their presence. Preserve inferred identities and the comparative more protected destination rather than guaranteed protection.",
+      "replacement": "Ваше объяснение принимают и разрешают приблизиться к флотилии. Это, похоже, шахтёры и колонисты окраинного поселения, бегущие в более защищённое пространство после сообщений о нападениях пиратов и повстанцев."
+    },
+    {
+      "proposal": 231,
+      "id": "data/text_events.xml#/FTL[1]/text[2315]/text()",
+      "alias": "ship_CRYSTAL_HUNTER_surrender_c1_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The prisoner has unknown gender; avoid рад. Preserve mild shock, suspected former Rebel identity without inventing military service, and apparent strong happiness at freedom.",
+      "replacement": "На ваш корабль отправляют пленника. Лёгкое потрясение ещё не прошло, и вы подозреваете повстанческое прошлое. Но свобода, похоже, приносит пленнику огромную радость."
+    },
+    {
+      "proposal": 232,
+      "id": "data/text_events.xml#/FTL[1]/text[2374]/text()",
+      "alias": "ship_PIRATE_BRIBER_destroyed_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The exploding object is the pirate vessel, not a pirate person. Make the vessel explicit while retaining salvage and the saved ship.",
+      "replacement": "Пиратский корабль взрывается, оставив внушительную груду полезного лома. Вы направляетесь осмотреть спасённый корабль."
+    },
+    {
+      "proposal": 233,
+      "id": "data/text_events.xml#/FTL[1]/text[2386]/text()",
+      "alias": "ship_PIRATE_NO_ESCAPE_deadCrew_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Its ship incorrectly gives the disabled pirate vessel a second ship. Salvage comes from that same disabled vessel.",
+      "replacement": "Пиратский корабль обезврежен, и двигатели снова работают. Вы забираете с него всё полезное."
+    },
+    {
+      "proposal": 234,
+      "id": "data/text_events.xml#/FTL[1]/text[2434]/text()",
+      "alias": "ship_REBEL_ENGI_UNLOCK_2FAKE_gotaway_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Destination is the place the departing ship headed to, not its purpose/function conveyed by следы его назначения. Preserve the unsuccessful base search.",
+      "replacement": "Корабль ушёл. Вы обыскиваете заброшенную базу в поисках сведений о том, куда он направился, но ничего не находите."
+    },
+    {
+      "proposal": 235,
+      "id": "data/text_events.xml#/FTL[1]/text[2438]/text()",
+      "alias": "ship_REBEL_ENGI_UNLOCK_2REAL_gotaway_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Destination is the place the departing ship headed to, not its purpose/function conveyed by следы его назначения. Preserve the unsuccessful base search.",
+      "replacement": "Корабль ушёл. Вы обыскиваете заброшенную базу в поисках сведений о том, куда он направился, но ничего не находите."
+    },
+    {
+      "proposal": 236,
+      "id": "data/text_events.xml#/FTL[1]/text[2447]/text()",
+      "alias": "ship_ROCK_UNLOCK2_deadCrew_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Вас колет вина is a broken Russian collocation for a twinge of guilt. Retain guilt, hypothetical help and both distinct ship outcomes.",
+      "replacement": "Их корабль затихает, и вы чувствуете укол вины. При ином исходе они могли бы помочь Федерации. Вы собираете всё полезное и готовитесь прыгнуть подальше от жара."
+    },
+    {
+      "proposal": 237,
+      "id": "data/text_events.xml#/FTL[1]/text[2448]/text()",
+      "alias": "ship_ROCK_UNLOCK2_destroyed_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Вас колет вина is a broken Russian collocation for a twinge of guilt. Retain guilt, hypothetical help and both distinct ship outcomes.",
+      "replacement": "Их корабль разваливается, и вы чувствуете укол вины. При ином исходе они могли бы помочь Федерации. Вы собираете всё полезное и готовитесь прыгнуть подальше от жара."
+    },
+    {
+      "proposal": 238,
+      "id": "data/text_events.xml#/FTL[1]/text[2472]/text()",
+      "alias": "ship_STORM_PIRATE_SUPPLY_AMMO_deadCrew_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Explicit ion-storm hazard uses approved Ионная буря; this is not an ordinary nebula storm.",
+      "replacement": "Корабль цел, и вы успеваете забрать большую часть боеприпасов до того, как ионная буря стихнет и придётся прыгать прочь."
+    },
+    {
+      "proposal": 239,
+      "id": "data/text_events.xml#/FTL[1]/text[2473]/text()",
+      "alias": "ship_STORM_PIRATE_SUPPLY_AMMO_destroyed_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Explicit ion-storm hazard uses approved Ионная буря; this is not an ordinary nebula storm.",
+      "replacement": "Корабль уничтожен полностью. До окончания ионной бури и вынужденного прыжка удаётся собрать лишь немногие ящики боеприпасов."
+    },
+    {
+      "proposal": 240,
+      "id": "data/text_events.xml#/FTL[1]/text[2475]/text()",
+      "alias": "ship_STORM_PIRATE_SUPPLY_FUEL_deadCrew_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Explicit ion-storm hazard uses approved Ионная буря; this is not an ordinary nebula storm.",
+      "replacement": "Корабль цел, и вы успеваете забрать большую часть топлива до того, как ионная буря стихнет и придётся прыгать прочь."
+    },
+    {
+      "proposal": 241,
+      "id": "data/text_events.xml#/FTL[1]/text[2476]/text()",
+      "alias": "ship_STORM_PIRATE_SUPPLY_FUEL_destroyed_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Explicit ion-storm hazard uses approved Ионная буря; this is not an ordinary nebula storm.",
+      "replacement": "Корабль уничтожен полностью. До окончания ионной бури и вынужденного прыжка удаётся собрать лишь немногие топливные канистры."
+    },
+    {
+      "proposal": 242,
+      "id": "data/text_events.xml#/FTL[1]/text[2485]/text()",
+      "alias": "ship_ZOLTAN_PEACE_QUEST_ATTACK1_destroyed_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Probably and the self-doubting question leave uncertainty; наверняка overstates the narrator’s justification of attacking a peaceful ship.",
+      "replacement": "Среди обломков вы невольно чувствуете вину. Это ведь, наверное, была ловушка… правда?"
+    },
+    {
+      "proposal": 243,
+      "id": "data/text_events.xml#/FTL[1]/text[2494]/text()",
+      "alias": "ship_ZOLTAN_PRIMITIVES_ZOLTAN_destroyed_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The salvage comes from remains of the Zoltan ship, not remains of Zoltan people.",
+      "replacement": "Повстанцы связываются с вами: «Прекрасно, вы сделали нашу работу! В благодарность оставим в живых. Но не могу обещать ту же любезность от флота». Они уходят в прыжок. Вы собираете всё полезное с останков корабля золтанов."
+    },
+    {
+      "proposal": 244,
+      "id": "data/text_events.xml#/FTL[1]/text[2505]/text()",
+      "alias": "ship_ZOLTAN_SHIP_SAVE_MANTIS2_destroyed_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The wreck is a Mantis vessel. Preserve that referent and the three additional patrol ships, with departure before questioning.",
+      "replacement": "Пока вы разбираете остов корабля богомолов, патруль золтанов возвращается с тремя кораблями. Вы быстро забираете всё возможное и уходите, пока вас не задержали для допроса."
+    },
+    {
+      "proposal": 245,
+      "id": "data/text_events.xml#/FTL[1]/text[2520]/text()",
+      "alias": "event_NEBULA_BATTLEFIELD_c1_choice",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Species-qualified player crew is variable; avoid the unnecessary personal masculine pronoun in the request while retaining the Slug requirement.",
+      "replacement": "(Член экипажа — слизень) Попросить поискать выживших."
+    },
+    {
+      "proposal": 246,
+      "id": "data/text_events.xml#/FTL[1]/text[2537]/text()",
+      "alias": "event_NEBULA_SLUG_DOORS_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Source describes an attempt to disable Doors, not a completed remote hack. Retain fire weapons and the threat to burn the player out.",
+      "replacement": "Мало в галактике тварей злобнее слизня, загнанного в угол. Шатающийся корабль с зажигательным оружием с помощью удалённого взлома пытается отключить систему дверей. Они собираются выжечь вас!"
+    },
+    {
+      "proposal": 247,
+      "id": "data/text_events.xml#/FTL[1]/text[2539]/text()",
+      "alias": "event_NEBULA_SLUG_FAKE_STORE_LEAVING_2_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Замечаете шум and едва приказываете are faulty sensory/time collocations. The crew hears noises and barely has time to order red alert before the ship appears.",
+      "replacement": "Вы готовитесь уйти, но слышите шум на борту. Похоже, торговец тянул время, пока взламывали системы. Вы едва успеваете приказать объявить боевую тревогу, как из облаков вылетает военный корабль с намерением вас уничтожить!"
+    },
+    {
+      "proposal": 248,
+      "id": "data/text_events.xml#/FTL[1]/text[2583]/text()",
+      "alias": "event_NEBULA_SLUG_MEDBAY_c2_choice",
+      "decision": "reject",
+      "reason": "Лишняя can mean spare/additional power in this engineering context, not necessarily unnecessary power. The proposed synonym is optional."
+    },
+    {
+      "proposal": 249,
+      "id": "data/text_events.xml#/FTL[1]/text[2588]/text()",
+      "alias": "event_NEBULA_SLUG_OXYGEN_c2_choice",
+      "decision": "reject",
+      "reason": "Same spare/additional-power meaning as 248; no objective difference."
+    }
+  ]
+}

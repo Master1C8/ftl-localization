@@ -1,0 +1,35 @@
+{
+  "start": 4279,
+  "end": 4347,
+  "units": 68,
+  "reviewRowsSha256": "26621e6d9c059336df35ee1e2cac2ea6423a90e6bc55cdbc3f0677641d5a2775",
+  "reviewer": "Assigned primary assistant; full author semantic pass",
+  "notes": "Full remaining events-table read, including all numbered tips and PC/iPad variants. Distinct leftmost/bottommost weapon order, SELL tab, macros, resource fractions and tutorial claims preserved. Entire events table now read.",
+  "findings": [
+    {
+      "alias": "text_REBEL_HELPERS_TEXT_2",
+      "reason": "Reassigned changes the vessel's task, not necessarily its physical equipment. Переоборудован invents a refit.",
+      "replacement": "Боевой корабль повстанцев переназначен для срочной доставки припасов. Гражданским нужна помощь, и повстанцы её оказывают.",
+      "id": "data/text_events.xml#/FTL[1]/text[3235]/text()"
+    },
+    {
+      "alias": "text_REBEL_HELPER_NO_SUPPLIES_TEXT_4",
+      "reason": "Нас забудут умирать is a broken complement and fails to state the likely death as a separate outcome. Preserve explicit son/he and the reason for supporting Rebels.",
+      "replacement": "До зарядки сверхсветового привода приходит вызов: «На том корабле был мой сын. Он помогал повстанцам лишь потому, что они помогали нам. Без него некому искать припасы, и нас, наверное, забудут, а мы здесь погибнем».",
+      "id": "data/text_events.xml#/FTL[1]/text[3242]/text()"
+    },
+    {
+      "alias": "text_TIPS_LIST_PC_3",
+      "reason": "Charge or arm are distinct source actions; включают и активируют collapses them. Preserve numeric ranges and customization.",
+      "replacement": "СОВЕТ: Горячие клавиши — числовыми клавишами можно заряжать или активировать оружие. Ячейки оружия — 1–4, дронов — 5–7. Назначения меняются в настройках.",
+      "id": "data/text_events.xml#/FTL[1]/text[3288]/text()"
+    },
+    {
+      "alias": "text_WRECKAGE_TEXT_2",
+      "reason": "Останки боя is an unnatural location phrase. The player jumps into the aftermath, where ships are still breaking up.",
+      "replacement": "Вы прыгаете туда, где, похоже, только что произошёл жестокий бой нескольких кораблей. Обломки проплывают перед экранами. Умирающие суда ещё искрят и разваливаются. Без осмотра вблизи трудно определить участников.",
+      "id": "data/text_events.xml#/FTL[1]/text[3298]/text()"
+    }
+  ],
+  "status": "findings-recorded"
+}

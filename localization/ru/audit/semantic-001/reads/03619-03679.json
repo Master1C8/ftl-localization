@@ -1,0 +1,53 @@
+{
+  "start": 3619,
+  "end": 3679,
+  "units": 60,
+  "reviewRowsSha256": "026be0c0088d1a854d84e147dd7692cfe95765b959197936a7d9153ca23e984d",
+  "reviewer": "Assigned primary assistant; full author semantic pass",
+  "notes": "Full source-target read of Slug repair, pirate-cache and password scenes. All three password spellings checked; fixed captain and overseer explicit he retained. Initial proposal-writing command failed before any file write; repaired using literal patch.",
+  "findings": [
+    {
+      "alias": "event_NEBULA_SLUG_MEDBAY_c2_choice",
+      "reason": "Extra power is additional power to restore the hacked system, not needless power.",
+      "replacement": "(Улучшенный медотсек) Попытаться подать системе дополнительную мощность.",
+      "id": "data/text_events.xml#/FTL[1]/text[2583]/text()"
+    },
+    {
+      "alias": "event_NEBULA_SLUG_OXYGEN_c2_choice",
+      "reason": "Extra power is additional power to restore the hacked system, not needless power.",
+      "replacement": "(Улучшенная система кислорода) Попытаться подать системе дополнительную мощность.",
+      "id": "data/text_events.xml#/FTL[1]/text[2588]/text()"
+    },
+    {
+      "alias": "event_NEBULA_SLUG_PIRATE_text",
+      "reason": "Stranded supplies the apparent reason for offering help; restore it without inventing the cause.",
+      "replacement": "Вы удивлены, обнаружив в такой глуши застрявший корабль без знаков слизней, и спешите помочь. Но пиратские эмблемы на корпусе быстро заставляют передумать.",
+      "id": "data/text_events.xml#/FTL[1]/text[2595]/text()"
+    },
+    {
+      "alias": "event_QUEST_SLUG_PIRATE_TRAP_c1_text",
+      "reason": "Infamous conveys a bad reputation, not neutral fame.",
+      "replacement": "Подслушав разговор, вы узнаёте о готовящемся налёте на печально известный и, вероятно, богатый пиратский корабль. Пара уходит в прыжок, а вы записываете координаты цели.",
+      "id": "data/text_events.xml#/FTL[1]/text[2603]/text()"
+    },
+    {
+      "alias": "event_SECRET_WORD_ABADOTH_c2_text",
+      "reason": "The second-person narration switches to an unintroduced first-person narrator. Keep the hopeful internal sentiment.",
+      "replacement": "Вы начинаете трудоёмкое полное сканирование системы. Хоть бы оно того стоило.",
+      "id": "data/text_events.xml#/FTL[1]/text[2618]/text()"
+    },
+    {
+      "alias": "event_SLUG_DISTRESS_MANTIS_c1_text",
+      "reason": "Weapons lock onto the Mantis ship, not directly onto individuals.",
+      "replacement": "Вы наводите оружие на корабль богомолов и вступаете в бой.",
+      "id": "data/text_events.xml#/FTL[1]/text[2623]/text()"
+    },
+    {
+      "alias": "event_SLUG_DISTRESS_MANTIS_text",
+      "reason": "Inanimate корабль requires который in this accusative construction, not которого.",
+      "replacement": "Похоже, сигнал бедствия идёт с корабля слизней, который застал в открытом космосе налётчик богомолов. На аварийной частоте вам передают: «Пожалуйс-с-ста, мы отдадим всё, только спас-с-сите нас-с-с!»",
+      "id": "data/text_events.xml#/FTL[1]/text[2627]/text()"
+    }
+  ],
+  "status": "findings-recorded"
+}

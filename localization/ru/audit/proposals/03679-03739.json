@@ -1,0 +1,8 @@
+[
+  {"alias":"event_SLUG_DISTRESS_QUESTION_FALSE_text","reason":"First-person past tense assigns an unsupported gender to the unnamed questioner. Preserve the source's unusual quotation boundary and completed theft.","replacement":"«А вот и… ош-ш-шибка». Вдобавок, благодаря вашей недогадливости мне удалось телепортироваться к вам на корабль и стащить ваши пожитки!"},
+  {"alias":"event_SLUG_DISTRESS_TRICK_LIST_3_text","reason":"Extra scrap is an additional reward, not unnecessary scrap.","replacement":"Вы осторожно поднимаетесь на корабль и сразу чувствуете затхлый воздух неисправного жизнеобеспечения. Проблему удаётся быстро устранить. Вы продолжаете путь, пополнив запас лома в трюме."},
+  {"alias":"event_SLUG_DISTRESS_TRICK_c1_choice","reason":"Some crew is a subset, not an instruction to send the whole crew.","replacement":"Отправить нескольких членов экипажа на помощь."},
+  {"alias":"event_SLUG_DISTRESS_TRICK_c3_choice","reason":"Avoid an unnecessary personal masculine pronoun for variable species-qualified player crew.","replacement":"(Член экипажа — богомол) Поручить надзор за ремонтом."},
+  {"alias":"event_SLUG_DRINK_c3_choice","reason":"Avoid an unnecessary personal masculine pronoun for variable species-qualified player crew.","replacement":"(Член экипажа — рок) Поручить выдать себя за капитана."},
+  {"alias":"event_SLUG_DRINK_ROCK_2_text","reason":"Anaesthetic is an anaesthetic substance, not specifically a sleeping drug; drowsiness is how the Rock identifies it.","replacement":"Член экипажа распознаёт во фляге сильное анестезирующее средство, почувствовав лёгкую сонливость: пищеварение роков очень выносливо. Уловка раскрыта, и слизень немедленно возвращается на свой корабль и открывает огонь."}
+]

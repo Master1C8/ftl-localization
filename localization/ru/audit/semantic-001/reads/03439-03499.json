@@ -1,0 +1,35 @@
+{
+  "start": 3439,
+  "end": 3499,
+  "units": 60,
+  "reviewRowsSha256": "a469cd292fdb6a6fb9811dda660141530a1665b6f51a22c74139419ae76cba0a",
+  "reviewer": "Assigned primary assistant; full author semantic pass",
+  "notes": "Full read of ship aftermath variants. Slug hiss, fleeing scout certainty and hypothetical Rock aid retained. Dead-crew text on the AUTO-labelled ship is source content, not silently rewritten engine behavior.",
+  "findings": [
+    {
+      "alias": "ship_REBEL_ENGI_UNLOCK_2FAKE_gotaway_text",
+      "reason": "Destination is the place the departing ship headed to, not its purpose/function conveyed by следы его назначения. Preserve the unsuccessful base search.",
+      "replacement": "Корабль ушёл. Вы обыскиваете заброшенную базу в поисках сведений о том, куда он направился, но ничего не находите.",
+      "id": "data/text_events.xml#/FTL[1]/text[2434]/text()"
+    },
+    {
+      "alias": "ship_REBEL_ENGI_UNLOCK_2REAL_gotaway_text",
+      "reason": "Destination is the place the departing ship headed to, not its purpose/function conveyed by следы его назначения. Preserve the unsuccessful base search.",
+      "replacement": "Корабль ушёл. Вы обыскиваете заброшенную базу в поисках сведений о том, куда он направился, но ничего не находите.",
+      "id": "data/text_events.xml#/FTL[1]/text[2438]/text()"
+    },
+    {
+      "alias": "ship_ROCK_UNLOCK2_deadCrew_text",
+      "reason": "Вас колет вина is a broken Russian collocation for a twinge of guilt. Retain guilt, hypothetical help and both distinct ship outcomes.",
+      "replacement": "Их корабль затихает, и вы чувствуете укол вины. При ином исходе они могли бы помочь Федерации. Вы собираете всё полезное и готовитесь прыгнуть подальше от жара.",
+      "id": "data/text_events.xml#/FTL[1]/text[2447]/text()"
+    },
+    {
+      "alias": "ship_ROCK_UNLOCK2_destroyed_text",
+      "reason": "Вас колет вина is a broken Russian collocation for a twinge of guilt. Retain guilt, hypothetical help and both distinct ship outcomes.",
+      "replacement": "Их корабль разваливается, и вы чувствуете укол вины. При ином исходе они могли бы помочь Федерации. Вы собираете всё полезное и готовитесь прыгнуть подальше от жара.",
+      "id": "data/text_events.xml#/FTL[1]/text[2448]/text()"
+    }
+  ],
+  "status": "findings-recorded"
+}

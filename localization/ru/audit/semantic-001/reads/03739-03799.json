@@ -1,0 +1,59 @@
+{
+  "start": 3739,
+  "end": 3799,
+  "units": 60,
+  "reviewRowsSha256": "f75ac315bbf7645296eb26edbe91b6ca6888350bf1d09e6b93ec66ca57df70d2",
+  "reviewer": "Assigned primary assistant; full author semantic pass",
+  "notes": "Full read of Slug cruiser tailing, ambient encounters and merchant interruption. Sensor action disambiguated by following consumer outcome, not by English lock in isolation. Newest/newly-developed and rogue wording retained for consolidated adjudication rather than presumed glossary replacements.",
+  "findings": [
+    {
+      "alias": "event_SLUG_UNLOCK_2_c3_choice",
+      "reason": "Avoid an unnecessary personal masculine pronoun for variable player Slug crew.",
+      "replacement": "(Член экипажа — слизень) Поручить следить за сигналами жизни.",
+      "id": "data/text_events.xml#/FTL[1]/text[2708]/text()"
+    },
+    {
+      "alias": "event_SLUG_UNLOCK_2_c3_text",
+      "reason": "The species-qualified player crewmember can vary. Replace the personal masculine pronoun with the role noun without changing guidance agency.",
+      "replacement": "Вы держитесь достаточно далеко, чтобы без целенаправленных поисков вас не чувствовали. Спустя время слизень сообщает: корабль с большим экипажем ушёл в прыжок. Слизень направляет рулевого к платформе…",
+      "id": "data/text_events.xml#/FTL[1]/text[2709]/text()"
+    },
+    {
+      "alias": "event_SLUG_UNLOCK_2_c4_choice",
+      "reason": "The Sensors option tracks the departing ships; it is not a weapon targeting action. The following event explicitly describes monitoring general position.",
+      "replacement": "(Улучшенные сенсоры) Попытаться отслеживать корабли издали.",
+      "id": "data/text_events.xml#/FTL[1]/text[2710]/text()"
+    },
+    {
+      "alias": "event_SLUG_UNLOCK_2_c4_text",
+      "reason": "Хватает для примерного местонахождения omits the action performed on the ships and is an incomplete Russian construction. Preserve tracking and all departures.",
+      "replacement": "Вы разгоняете сенсоры, пытаясь заставить их работать в облаках. Этого едва хватает, чтобы отслеживать примерное местоположение кораблей. Вскоре штурмовое судно и большая часть эскорта уходят от платформы в прыжок. Вы пользуетесь случаем и идёте в атаку.",
+      "id": "data/text_events.xml#/FTL[1]/text[2711]/text()"
+    },
+    {
+      "alias": "event_SLUG_UNLOCK_2_text",
+      "reason": "Likely is a risk, not near-certainty expressed by наверняка.",
+      "replacement": "Вы незаметно скользите в туманность, но с такой скоростью, вероятно, заблудитесь и потеряете их след.",
+      "id": "data/text_events.xml#/FTL[1]/text[2712]/text()"
+    },
+    {
+      "alias": "text_NEBULA_STORE_SLUG_1",
+      "reason": "Before you can open fire means the merchant interrupts before shooting, not before an actual shot.",
+      "replacement": "Огромный слизень телепортируется из ниоткуда прямо на мостик! Прежде чем вы успеваете открыть огонь, он раскладывает товары на рулевой консоли и машет ими у вас перед носом.",
+      "id": "data/text_events.xml#/FTL[1]/text[2732]/text()"
+    },
+    {
+      "alias": "text_NOTHING_SLUG_3",
+      "reason": "Сенсоры с облегчением для вас оживают attaches relief awkwardly to the sensors. The player feels relieved when they resume working.",
+      "replacement": "После прыжка вы с облегчением видите, как сенсоры оживают. Кораблей нет.",
+      "id": "data/text_events.xml#/FTL[1]/text[2736]/text()"
+    },
+    {
+      "alias": "text_STORM_SLUG_FIGHT_1",
+      "reason": "Explicit ion-storm hazard uses approved Ионная буря.",
+      "replacement": "Ионная буря угрожает отключить основные системы. Хуже того, вокруг, словно космические стервятники, кружат почти не пострадавшие корабли слизней.",
+      "id": "data/text_events.xml#/FTL[1]/text[2750]/text()"
+    }
+  ],
+  "status": "findings-recorded"
+}

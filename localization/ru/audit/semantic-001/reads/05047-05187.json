@@ -1,0 +1,29 @@
+{
+  "start": 5047,
+  "end": 5187,
+  "units": 140,
+  "reviewRowsSha256": "586c177316359047dfc6f444d0adea5c87e75fa193dbf62e8bb2e07e72c72c4f",
+  "reviewer": "Assigned primary assistant; full author semantic pass",
+  "notes": "Full read of weapon/drone tips, hacking outcomes, unlocks and dynamic upgrade notifications. Three template grammar findings bound to all 17 nominative system labels; compare all substitutions in correction closure rather than flatten-neighbor concatenation. Missile use, shield layer mechanics and clone/hack consequences preserved.",
+  "findings": [
+    {
+      "alias": "upgrade_success",
+      "reason": "The system-name substitutions are nominative (кислородная система, резервная батарея, etc.). Улучшение followed directly by that form is ungrammatical. Use a label template preserving both dynamic fields.",
+      "replacement": "Улучшено: \\1 (+\\2)",
+      "id": "data/text_misc.xml#/FTL[1]/text[801]/text()"
+    },
+    {
+      "alias": "upgrade_fail_max",
+      "reason": "The shared system-name values are nominative and cannot serve as bare accusative after улучшить. Delimit the label from the status.",
+      "replacement": "Улучшение невозможно: \\1. Достигнут предел.",
+      "id": "data/text_misc.xml#/FTL[1]/text[802]/text()"
+    },
+    {
+      "alias": "upgrade_fail_missing",
+      "reason": "The shared system-name values are nominative and vary in gender/number. Delimit the label and avoid singular отсутствует for plural systems.",
+      "replacement": "Улучшение невозможно: \\1. Нет на корабле.",
+      "id": "data/text_misc.xml#/FTL[1]/text[803]/text()"
+    }
+  ],
+  "status": "findings-recorded"
+}

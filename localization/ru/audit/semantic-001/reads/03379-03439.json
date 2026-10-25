@@ -1,0 +1,23 @@
+{
+  "start": 3379,
+  "end": 3439,
+  "units": 60,
+  "reviewRowsSha256": "d8a46ed606160226d80bb3f43414bae2ab42088c7b0a0f5776480e9fc9b58617",
+  "reviewer": "Assigned primary assistant; full author semantic pass",
+  "notes": "Full source-target read. Ship outcomes retain combat states and crew-death versus destruction distinctions. Two vessel referent proposals collected; source Slug breach-healing claim preserved without changing mechanics.",
+  "findings": [
+    {
+      "alias": "ship_PIRATE_BRIBER_destroyed_text",
+      "reason": "The exploding object is the pirate vessel, not a pirate person. Make the vessel explicit while retaining salvage and the saved ship.",
+      "replacement": "Пиратский корабль взрывается, оставив внушительную груду полезного лома. Вы направляетесь осмотреть спасённый корабль.",
+      "id": "data/text_events.xml#/FTL[1]/text[2374]/text()"
+    },
+    {
+      "alias": "ship_PIRATE_NO_ESCAPE_deadCrew_text",
+      "reason": "Its ship incorrectly gives the disabled pirate vessel a second ship. Salvage comes from that same disabled vessel.",
+      "replacement": "Пиратский корабль обезврежен, и двигатели снова работают. Вы забираете с него всё полезное.",
+      "id": "data/text_events.xml#/FTL[1]/text[2386]/text()"
+    }
+  ],
+  "status": "findings-recorded"
+}

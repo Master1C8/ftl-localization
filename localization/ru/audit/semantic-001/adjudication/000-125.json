@@ -1,0 +1,1007 @@
+{
+  "proposalFileSha256": "dcae827c770f84158bdd28fb207b89e2e946bb7f4fe8dd81ed1bd9930ba76dea",
+  "reviewer": "Primary author; not independent",
+  "reviewedProposalRange": [
+    0,
+    125
+  ],
+  "contextEvidence": [
+    "Actual PIRATE_STATION_CROPS event/ship root and introduction show vessel/crew metonymy.",
+    "Actual SAVE_CIVILIAN_LIST_LANIUS root binds the accepted survivor to crewMember amount=1.",
+    "Prior full semantic receipts pin scene/context reading; bounded player-crew gender reconciliation remains pending."
+  ],
+  "decisions": [
+    {
+      "proposal": 0,
+      "id": "data/nameEvents.xml#/FTL[1]/event[4]/choice[1]/text[1]/text()",
+      "alias": "u00104",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Source probably expresses likelihood; наверняка raises certainty. Preserve the cautious possibility in this choice.",
+      "replacement": "Сбить его. Вероятно, это просто брошенное судно, но лучше перестраховаться."
+    },
+    {
+      "proposal": 1,
+      "id": "data/nameEvents.xml#/FTL[1]/eventList[1]/event[1]/text[1]/text()",
+      "alias": "u00107",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. A lifesign scan establishes apparent absence of people, not that the shuttle is designed as an autonomous craft. Preserve the current occupancy state.",
+      "replacement": "Когда шаттл подлетает ближе, удаётся просканировать его на признаки жизни. Похоже, на борту никого нет. Вы забираете немногочисленные остатки топлива и летите дальше."
+    },
+    {
+      "proposal": 2,
+      "id": "data/nameEvents.xml#/FTL[1]/eventList[2]/event[1]/text[1]/text()",
+      "alias": "u00111",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. No biological remains concerns occupancy at the explosion, not whether the vessel is structurally unmanned/autonomous.",
+      "replacement": "Сканирование не выявляет на судне биологических останков. На борту никого не было… Очень странно."
+    },
+    {
+      "proposal": 3,
+      "id": "data/nameEvents.xml#/FTL[1]/eventList[3]/event[1]/text[1]/text()",
+      "alias": "u00120",
+      "decision": "reject",
+      "reason": "Equivalent rhetorical Russian asks why anyone would need such cruelty; no objective agency change."
+    },
+    {
+      "proposal": 4,
+      "id": "data/newEvents.xml#/FTL[1]/event[13]/text[1]/text()",
+      "alias": "u00316",
+      "decision": "reject",
+      "reason": "Descriptive система дронов is valid shorthand, distinct from the formal Drone Control title already translated Управление дронами. Do not expand every descriptive system mention."
+    },
+    {
+      "proposal": 5,
+      "id": "data/text_achievements.xml#/FTL[1]/text[63]/text()",
+      "alias": "ACH_ROBOTIC_desc",
+      "decision": "reject",
+      "reason": "Animate accusative for robotic drones is valid in this context; the proposed inanimate form is not the only grammatical choice."
+    },
+    {
+      "proposal": 6,
+      "id": "data/text_achievements.xml#/FTL[1]/text[92]/text()",
+      "alias": "ACH_FED_UPGRADE_desc",
+      "decision": "reject",
+      "reason": "Descriptive система оружия is valid shorthand for the installed system; formal Weapon Control title remains approved Управление оружием."
+    },
+    {
+      "proposal": 7,
+      "id": "data/text_blueprints.xml#/FTL[1]/text[263]/text()",
+      "alias": "ship_PLAYER_SHIP_ENERGY_3_desc",
+      "decision": "revise",
+      "reason": "Do not imply that the ship has no reactor at all: source contrasts a decent reactor with reliance on crew/battery, not total reactor absence.",
+      "replacement": "Разработчику этого корабля не захотелось тратиться на достойный реактор. Вместо этого корабль полагается на экипаж золтанов и резервную батарею."
+    },
+    {
+      "proposal": 8,
+      "id": "data/text_blueprints.xml#/FTL[1]/text[302]/text()",
+      "alias": "ship_PLAYER_SHIP_KESTREL_2_desc",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The aficionado has no established gender. Passive wording preserves the singular creator and their interest without adding masculine past-tense agreement.",
+      "replacement": "Эта модификация корабля класса «Пустельга» создана ценителем лазерного оружия."
+    },
+    {
+      "proposal": 9,
+      "id": "data/text_blueprints.xml#/FTL[1]/text[330]/text()",
+      "alias": "ship_PLAYER_SHIP_ROCK_3_desc",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Was offered does not establish a completed transfer. The draft передали states the gift already occurred; preserve the diplomatic offer.",
+      "replacement": "После установления контакта с кристаллинами этот крейсер предложили Федерации в ходе дипломатических переговоров между родственными видами."
+    },
+    {
+      "proposal": 10,
+      "id": "data/text_blueprints.xml#/FTL[1]/text[543]/text()",
+      "alias": "weapon_LASER_CHAINGUN_desc",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. С каждой стрельбой treats the mass/activity noun as a repeated shot/volley and reads unnaturally. State the per-volley cooldown change directly, retaining the three-volley/seven-second threshold.",
+      "replacement": "Время перезарядки этого двухзарядного лазера сокращается с каждым залпом. После 3 залпов зарядка занимает всего 7 секунд."
+    },
+    {
+      "proposal": 11,
+      "id": "data/text_blueprints.xml#/FTL[1]/text[563]/text()",
+      "alias": "weapon_LASER_HEAVY_1_desc",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Посеять разрушения is an unnatural collocation. Correct the verb without changing the comparison or destructive effect.",
+      "replacement": "Тяжёлые лазеры способны нанести больше разрушений, чем их меньшие залповые собратья."
+    },
+    {
+      "proposal": 12,
+      "id": "data/text_blueprints.xml#/FTL[1]/text[567]/text()",
+      "alias": "weapon_LASER_HEAVY_1_SP_desc",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Same unnatural collocation as the related Heavy Laser description; retain the additional shield-piercing sentence in the full replacement.",
+      "replacement": "Тяжёлые лазеры способны нанести больше разрушений, чем их меньшие залповые собратья. Эта модификация пробивает 1 щит."
+    },
+    {
+      "proposal": 13,
+      "id": "data/text_events.xml#/FTL[1]/text[23]/text()",
+      "alias": "event_STORE_REBELSIDE_SEARCH_3_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Source person does not establish the Human species. The actual store-search branch has no species constraint; retain a neutral interlocutor.",
+      "replacement": "Похоже, в поисках магазина вы обратились не к тому собеседнику. Раздаётся тревога: автоматический корабль повстанцев идёт в атаку."
+    },
+    {
+      "proposal": 14,
+      "id": "data/text_events.xml#/FTL[1]/text[35]/text()",
+      "alias": "text_PIRATE_PULSAR_TEXT_2",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The source describes a hostile ship approaching a firing position. Выходит на линию огня can instead mean entering someone else's line of fire; make the attacking agency clear.",
+      "replacement": "После прибытия большую часть обзорного экрана занимает пульсар. На фоне звезды мелькает маленький силуэт. Вы не успеваете понять, что это, как звучит тревога. Похоже, какой-то корабль выходит на позицию для стрельбы!"
+    },
+    {
+      "proposal": 15,
+      "id": "data/text_events.xml#/FTL[1]/text[47]/text()",
+      "alias": "ship_REBEL_FEDERATION_PDS_escape_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The squadron leader has no evidenced gender in the actual ship root. Avoid masculine short adjective готов while preserving observation, apparent intent and idiom.",
+      "replacement": "Увидев уничтожение своей эскадрильи, её командир, похоже, собирается поджать хвост и бежать."
+    },
+    {
+      "proposal": 16,
+      "id": "data/text_events.xml#/FTL[1]/text[55]/text()",
+      "alias": "event_LANIUS_AUTO_REBEL_c2_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The source weighs the risk of another fight; the draft states the fight itself as the cost. Retain the explicit risk in the leave branch.",
+      "replacement": "Какая бы польза ни была от выведенного из строя разведчика, она не стоит риска ещё одного боя с ланиусами. Вы готовитесь лететь дальше."
+    },
+    {
+      "proposal": 17,
+      "id": "data/text_events.xml#/FTL[1]/text[78]/text()",
+      "alias": "event_LANIUS_BEACON_EATER_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Stranded does not mean forever. Remove the unsupported permanence while retaining beacon destruction and the resulting inability to leave.",
+      "replacement": "Вы обнаруживаете повреждённое судно, пристыкованное к прыжковому маяку. Похоже, ланиусы поглощают металл маяка, рискуя уничтожить его и застрять здесь."
+    },
+    {
+      "proposal": 18,
+      "id": "data/text_events.xml#/FTL[1]/text[79]/text()",
+      "alias": "event_LANIUS_BOARDERS_PDS_LIST_1_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The singular address stranger became plural путники. Preserve a singular conventional role address; the noun itself is not evidence of the player's sex and no gender agreement is added.",
+      "replacement": "После вашей стычки бой стихает, и с вами связывается расчёт планетарной обороны. «Извините, что вас втянули в бой, путник. Сколько ни сбиваем этих чудовищ, они всё прибывают. Мы можем подлатать ваш корабль»."
+    },
+    {
+      "proposal": 19,
+      "id": "data/text_events.xml#/FTL[1]/text[87]/text()",
+      "alias": "event_LANIUS_DEAD_CREW_7_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The prisoner offers to join, rather than merely wanting it. Present-tense offer also removes avoidable masculine participle agreement without altering personhood, singular number or agency.",
+      "replacement": "Избавившись от всех врагов на корабле ланиусов, вы обыскиваете его. В конце концов находится пленник и предлагает присоединиться к вашему экипажу."
+    },
+    {
+      "proposal": 20,
+      "id": "data/text_events.xml#/FTL[1]/text[92]/text()",
+      "alias": "event_LANIUS_DISTRESS_FIGHT_LANIUS_1_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Source treatise is a written tract containing a promise; договор asserts an agreement with another party. Retain the stated document and promise without silently correcting the source to treaty.",
+      "replacement": "После разговора, с которым ваш переводчик не справляется, вражеский корабль отключает оружие. Вы узнаёте, что вашему члену экипажа удалось напомнить им об их трактате, в котором они обещают не трогать собственность других разумных существ. Если это правило действует для всей их расы, то многие с ним явно не согласны. Теперь, когда опасность миновала, вы пытаетесь вызвать гражданское судно."
+    },
+    {
+      "proposal": 21,
+      "id": "data/text_events.xml#/FTL[1]/text[98]/text()",
+      "alias": "event_LANIUS_DISTRESS_FIGHT_c3_choice",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Their/your Lanius crewmember has no established gender. Remove avoidable masculine pronoun while retaining the admonishing crew actor and captain recipient.",
+      "replacement": "(Член экипажа — ланиус) Поручить члену экипажа образумить капитана."
+    },
+    {
+      "proposal": 22,
+      "id": "data/text_events.xml#/FTL[1]/text[108]/text()",
+      "alias": "event_LANIUS_DORMANT_INVESTIGATE_c2_choice",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. A player-selected Lanius crewmember is not fixed male. Remove avoidable его while retaining the one crew actor and resource-salvage destination.",
+      "replacement": "(Член экипажа — ланиус) Отправить члена экипажа за ресурсами на корабль."
+    },
+    {
+      "proposal": 23,
+      "id": "data/text_events.xml#/FTL[1]/text[113]/text()",
+      "alias": "event_LANIUS_DORMANT_INVESTIGATE_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Likely is probability, not certainty наверняка. Preserve the uncertainty about occupants and their hibernation condition.",
+      "replacement": "Похоже, судно спит. Вероятно, на борту есть ланиусы, но они могут оставаться в спячке, пока поблизости не появятся новые материалы."
+    },
+    {
+      "proposal": 24,
+      "id": "data/text_events.xml#/FTL[1]/text[137]/text()",
+      "alias": "event_LANIUS_FUELING_STATION_c2_c2_choice",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Blast Doors has the approved term Укреплённые двери; бронедвери replaces it with an unapproved label in the requirement and action.",
+      "replacement": "(Укреплённые двери) Задраить укреплённые двери: при стыковке лучше подстраховаться."
+    },
+    {
+      "proposal": 25,
+      "id": "data/text_events.xml#/FTL[1]/text[159]/text()",
+      "alias": "event_LANIUS_HARVESTER_c2_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Without conflict concerns avoiding hostilities with the Lanius. Столкновения in a piloting/debris context can instead imply a physical collision; disambiguate the actual peaceful outcome.",
+      "replacement": "С помощью компьютера вы удерживаете безопасную дистанцию от корабля ланиусов и собираете ресурсы в поле обломков, не вступая в конфликт."
+    },
+    {
+      "proposal": 26,
+      "id": "data/text_events.xml#/FTL[1]/text[166]/text()",
+      "alias": "event_LANIUS_HARVESTER_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Minerals was narrowed to metals and navigation was compressed out. Preserve the resource category and movement through the rich debris field.",
+      "replacement": "Сканеры обнаружили в системе корабль ланиусов. Похоже, он перемещается по полю обломков, богатому минералами, и собирает их."
+    },
+    {
+      "proposal": 27,
+      "id": "data/text_events.xml#/FTL[1]/text[187]/text()",
+      "alias": "event_LANIUS_RESEARCHER_CONTACT_c2_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. A player-selected Lanius crewmember has no fixed gender. Preserve the already completed adjustment and ongoing self-improvement using a neutral nominal construction.",
+      "replacement": "После доработок ланиуса из вашего экипажа корабельный переводчик постепенно совершенствуется. Данные, собранные при общении с ланиусами, могут очень пригодиться этим учёным."
+    },
+    {
+      "proposal": 28,
+      "id": "data/text_events.xml#/FTL[1]/text[203]/text()",
+      "alias": "event_LANIUS_RESEARCHER_CRAFT_c1_c5_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. His help adds a fixed masculine pronoun for the variable crewmember. Source only says extra help; retain the offer, efficiency and discount without the added gender.",
+      "replacement": "Ваш член экипажа предлагает помочь, чтобы ускорить работу. Мастера считают, что с дополнительной помощью дело пойдёт эффективнее, и просят меньше лома."
+    },
+    {
+      "proposal": 29,
+      "id": "data/text_events.xml#/FTL[1]/text[205]/text()",
+      "alias": "event_LANIUS_RESEARCHER_CRAFT_c1_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. In Russian a final sentence period follows the closing guillemet. Retain the full three-sentence quoted explanation and demonstration condition.",
+      "replacement": "Они отвечают: «Мы совершенно не понимаем, как это работает. Похоже, они сливают часть тела с металлом и меняют его форму. Они готовы показать свою способность, если у вас найдётся лишний металл, который хочется во что-нибудь превратить»."
+    },
+    {
+      "proposal": 30,
+      "id": "data/text_events.xml#/FTL[1]/text[260]/text()",
+      "alias": "event_LANIUS_TRADER_TRANSLATOR_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. A Lanius merchant is singular; the draft turns the presenting merchant into plural traders. Preserve a singular speaker and the device/person ambiguity without gendered agreement.",
+      "replacement": "У торговца-ланиуса, похоже, гораздо более совершенный переводчик: теперь сообщение вполне понятно. «Содержание металла более чем достаточное. Ваш корабль желает обменять ресурсы на наш излишек металла?»"
+    },
+    {
+      "proposal": 31,
+      "id": "data/text_events.xml#/FTL[1]/text[265]/text()",
+      "alias": "event_LANIUS_TRADER_c3_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The trader comes back is singular. Restore the one trader after the short incomprehensible discussion.",
+      "replacement": "После короткого непонятного вам разговора торговец возвращается со вторым предложением."
+    },
+    {
+      "proposal": 32,
+      "id": "data/text_events.xml#/FTL[1]/text[267]/text()",
+      "alias": "event_SAVE_CIVILIAN_LIST_LANIUS_1_c1_text",
+      "decision": "revise",
+      "reason": "Actual crewMember amount=1 confirms one accepted recruit. Пополнение could erase singular personhood/identity; use a singular role noun.",
+      "replacement": "Новый член экипажа поднимается на борт."
+    },
+    {
+      "proposal": 33,
+      "id": "data/text_events.xml#/FTL[1]/text[269]/text()",
+      "alias": "event_SAVE_CIVILIAN_LIST_LANIUS_1_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The source states a proposal to join, not merely a desire. Preserve the offer and singular prospective recruit with neutral wording.",
+      "replacement": "Спасённый вами корабль сильно пострадал в бою. Большинство членов экипажа принимает предложение высадить их на ближайшей станции. Кто-то из них предлагает присоединиться к вашему экипажу."
+    },
+    {
+      "proposal": 34,
+      "id": "data/text_events.xml#/FTL[1]/text[331]/text()",
+      "alias": "text_LANIUS_SOLO_SALVAGE_TEXT_2",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Could probably attack is a likelihood assessment. The draft can attack removes the uncertainty that matters to this hostile choice.",
+      "replacement": "Здесь остались следы ожесточённого боя. Маленькие суда ланиусов медленно разбирают остовы среди обломков. Один корабль достаточно близко: вероятно, можно напасть на него, не поднимая немедленно тревогу среди остальных."
+    },
+    {
+      "proposal": 35,
+      "id": "data/text_events.xml#/FTL[1]/text[333]/text()",
+      "alias": "text_LANIUS_SOLO_SALVAGE_TEXT_4",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Mineral-rich was narrowed to metal-rich. Retain the source resource category without inferring it from Lanius feeding behavior.",
+      "replacement": "Возле прыжкового маяка есть небольшой пояс астероидов. Видимо, он богат минералами: корабль ланиусов пристыкован к большой скале и медленно её поглощает. Привлечь их внимание, пожалуй, будет несложно."
+    },
+    {
+      "proposal": 36,
+      "id": "data/text_events.xml#/FTL[1]/text[351]/text()",
+      "alias": "text_START_BEACON_LANIUS_1",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Decimated the local population states severe population casualties. Опустошивших местные миры replaces that human/alien loss with damage to worlds.",
+      "replacement": "После череды сражений, унёсших множество жизней среди местного населения, сектор почти заброшен. По сообщениям, здесь собирает лом необычная инопланетная раса. Будьте начеку."
+    },
+    {
+      "proposal": 37,
+      "id": "data/text_events.xml#/FTL[1]/text[364]/text()",
+      "alias": "event_ALISON_DEFECTOR_HELP_2_3_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Source relieved and light-headed states two conditions, not that relief causes dizziness. Remove the unsupported causal relation while retaining both conditions and the ongoing attack.",
+      "replacement": "Испытывая облегчение и лёгкое головокружение, ваш новый член экипажа принимается за работу, пока корабль повстанцев атакует."
+    },
+    {
+      "proposal": 38,
+      "id": "data/text_events.xml#/FTL[1]/text[368]/text()",
+      "alias": "event_ALISON_DEFECTOR_HELP_3_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Same exact repeated source and causal addition as the parallel defector outcome.",
+      "replacement": "Испытывая облегчение и лёгкое головокружение, ваш новый член экипажа принимается за работу, пока корабль повстанцев атакует."
+    },
+    {
+      "proposal": 39,
+      "id": "data/text_events.xml#/FTL[1]/text[461]/text()",
+      "alias": "event_DEAD_CREW_DEFAULT_8_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Offers to join is an explicit proposal, not merely a desire. Match the parallel Lanius prisoner outcome and avoid an unnecessary masculine participle.",
+      "replacement": "Избавившись от всех врагов на корабле, вы обыскиваете его. В конце концов находится пленник и предлагает присоединиться к вашему экипажу."
+    },
+    {
+      "proposal": 40,
+      "id": "data/text_events.xml#/FTL[1]/text[463]/text()",
+      "alias": "event_DEAD_CREW_SLAVER_1_c1_choice",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The Mantis in this branch has no explicit gender; вошёл is avoidable masculine agreement. Retain the forced recruitment and release of everyone else.",
+      "replacement": "Потребовать от богомола присоединиться к вашему экипажу, а остальных отпустить."
+    },
+    {
+      "proposal": 41,
+      "id": "data/text_events.xml#/FTL[1]/text[467]/text()",
+      "alias": "event_DEAD_CREW_SLAVER_1_c3_choice",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The Engi uses it in the response, not an evidenced male pronoun. Remove avoidable masculine вошёл while preserving coercive recruitment and freeing the rest.",
+      "replacement": "Потребовать от энги присоединиться к вашему экипажу, а остальных отпустить."
+    },
+    {
+      "proposal": 42,
+      "id": "data/text_events.xml#/FTL[1]/text[470]/text()",
+      "alias": "event_DEAD_CREW_SLAVER_2_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The survivor has no established gender. Replace avoidable он with the existing scene role, retaining every discovery, coughing, recovery and offer.",
+      "replacement": "Похоже, рабы не пережили бой. Вы находите их обгоревшие тела в трюме, но перед разборкой корабля слышите слабые звуки в стенах. Вы срываете защёлку, и из тайного отсека, кашляя, выпадает раб. Придя в себя, раб предлагает войти в ваш экипаж."
+    },
+    {
+      "proposal": 43,
+      "id": "data/text_events.xml#/FTL[1]/text[504]/text()",
+      "alias": "event_DISTRESS_STATION_DISEASE_LIST_1_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Player crew can have any species. Use crew rather than люди in the attacked group while retaining crowd escalation, mining tools, retreat, injuries and leaders' fate.",
+      "replacement": "Экипаж пытается сдержать толпу, но обстановка быстро накаляется. Обезумевшие от страха заражённые хватаются за шахтёрские инструменты и теснят членов вашего экипажа, заставляя поспешно отступить. Экипаж едва избегает ранений, чего нельзя сказать о руководителях колонии. Вы быстро улетаете."
+    },
+    {
+      "proposal": 44,
+      "id": "data/text_events.xml#/FTL[1]/text[505]/text()",
+      "alias": "event_DISTRESS_STATION_DISEASE_LIST_2_c0_clone",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The retained crewmember is variable, so short masculine жив is avoidable. Preserve being alive, working on the cure, the clone journey and Federation prohibition.",
+      "replacement": "Ваш член экипажа остаётся в живых и работает над лекарством. Создать клона для дальнейшего путешествия с вами означало бы нарушить устав Федерации."
+    },
+    {
+      "proposal": 45,
+      "id": "data/text_events.xml#/FTL[1]/text[510]/text()",
+      "alias": "event_DISTRESS_STATION_DISEASE_c3_choice",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The Rock in this branch uses it in source and has no fixed male evidence. Remove avoidable его.",
+      "replacement": "(Член экипажа — рок) Отправить члена экипажа предотвратить бунт."
+    },
+    {
+      "proposal": 46,
+      "id": "data/text_events.xml#/FTL[1]/text[511]/text()",
+      "alias": "event_DISTRESS_STATION_DISEASE_c3_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Source it does not establish a male Rock. Neutral role nouns and present verbs preserve the same crew actor, immunity uncertainty, intimidation, quarantine and reward.",
+      "replacement": "Мощная иммунная система рока вряд ли уязвима перед человеческим вирусом, так что вы отправляете члена экипажа на станцию. Припугнув рабочих, рок даёт силам колонии время установить карантин. Руководство предлагает награду и обещает как можно скорее найти лекарство."
+    },
+    {
+      "proposal": 47,
+      "id": "data/text_events.xml#/FTL[1]/text[512]/text()",
+      "alias": "event_DISTRESS_STATION_DISEASE_c4_choice",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The Engi crewmember has no fixed male evidence. Remove avoidable его while retaining the calming action.",
+      "replacement": "(Член экипажа — энги) Отправить члена экипажа успокоить заражённых."
+    },
+    {
+      "proposal": 48,
+      "id": "data/text_events.xml#/FTL[1]/text[513]/text()",
+      "alias": "event_DISTRESS_STATION_DISEASE_c4_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Avoidable Его assigns gender to the variable Engi. The knowledge remains attributed to the just-mentioned Engi through context; all source humans and actions stay intact.",
+      "replacement": "Не опасаясь болезни, энги из вашего экипажа успокаивает и организует заражённых людей. Обширные познания в человеческой физиологии внушают доверие. Заражённые соглашаются на карантин в надежде на скорое лекарство. Руководство колонии предлагает награду за предотвращённые беспорядки."
+    },
+    {
+      "proposal": 49,
+      "id": "data/text_events.xml#/FTL[1]/text[520]/text()",
+      "alias": "event_DISTRESS_STATION_FIRE_CREW_1_c0_clone",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Remove avoidable masculine participle for the variable crewmember's clone while retaining the humorous new respect for fire and unsteady emergence.",
+      "replacement": "С новообретённым уважением к огню клон вашего члена экипажа нетвёрдо выходит из клон-отсека."
+    },
+    {
+      "proposal": 50,
+      "id": "data/text_events.xml#/FTL[1]/text[524]/text()",
+      "alias": "event_DISTRESS_STATION_FIRE_RESCUE_2_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The source survivors are not restricted to Human species; люди narrows the casualties. Preserve the many-more-dead comparison, rescue, one recruit offer and survivor drop-off.",
+      "replacement": "Вы подходите к станции и прорезаете корпус. Некоторых удаётся спасти, но погибших гораздо больше. Кто-то из спасённых предлагает войти в ваш экипаж, остальных вы высаживаете на ближайшей станции."
+    },
+    {
+      "proposal": 51,
+      "id": "data/text_events.xml#/FTL[1]/text[531]/text()",
+      "alias": "event_DISTRESS_STATION_FIRE_c4_choice",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The variable Rock crewmember has no fixed gender. Remove avoidable его from the action.",
+      "replacement": "(Член экипажа — рок) Отправить члена экипажа на станцию."
+    },
+    {
+      "proposal": 52,
+      "id": "data/text_events.xml#/FTL[1]/text[532]/text()",
+      "alias": "event_DISTRESS_STATION_FIRE_c4_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Source it for the variable Rock does not establish male gender. Repeat the role in place of avoidable он; retain size/speed surprise and extinguisher action.",
+      "replacement": "Ваш солдат-рок прорывается через шлюз прямо в огонь. Вы и представить не могли, что кто-то столь крупный способен двигаться так быстро. Рок распыляет как можно больше огнетушащего вещества в самом сердце пожара, и в конце концов пламя начинает стихать."
+    },
+    {
+      "proposal": 53,
+      "id": "data/text_events.xml#/FTL[1]/text[550]/text()",
+      "alias": "event_DONOR_BLACK_RAVEN_SLUG_2_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Победа за ним adds a fixed masculine pronoun for the player's variable Slug. Preserve victorious appearance and the crew actor without that pronoun.",
+      "replacement": "Взгляд вашего слизня стекленеет, пока оба телепата сосредоточиваются. Вы ничем не можете помочь, но вскоре ваш товарищ стряхивает оцепенение и, похоже, одерживает победу."
+    },
+    {
+      "proposal": 54,
+      "id": "data/text_events.xml#/FTL[1]/text[562]/text()",
+      "alias": "event_DONOR_PLAGUE_LIST_2_text",
+      "decision": "revise",
+      "reason": "Do not imply multiple survivors with из уцелевших. Preserve one solitary survivor and self-locked hiding place without adding a sole-survivor claim.",
+      "replacement": "По станции разбросаны человеческие тела. Вы находите источник сигнала: в запертой изнутри кладовой кто-то прячется в одиночестве. Вы поспешно уводите выжившего на корабль, надеясь на выздоровление и посильную помощь."
+    },
+    {
+      "proposal": 55,
+      "id": "data/text_events.xml#/FTL[1]/text[581]/text()",
+      "alias": "event_DONOR_PONY_c1_c4_c1_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The rescued Engi uses it, not a male pronoun. Retain finding/deactivation, shuttle power, revival, reboot, self-repair and voluntary recruitment with role nouns instead of его/он.",
+      "replacement": "Следуя указаниям, вы находите древний корабль энги. Внутри — отключённый энги. Вы подаёте питание с шаттла, чтобы вернуть энги к жизни. Через некоторое время энги перезагружается, восстанавливает себя и предлагает войти в ваш экипаж."
+    },
+    {
+      "proposal": 56,
+      "id": "data/text_events.xml#/FTL[1]/text[598]/text()",
+      "alias": "event_FAMILY_RETURN_1_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Most valuable denotes enterprise value; most profitable asserts a different financial property.",
+      "replacement": "Оказывается, семье принадлежит одно из самых ценных горнодобывающих предприятий сектора. За благополучное возвращение сына глава семейства предлагает вам солидную награду."
+    },
+    {
+      "proposal": 57,
+      "id": "data/text_events.xml#/FTL[1]/text[603]/text()",
+      "alias": "event_FEDERATION_PLANET_SIGNAL_LIST_2_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Sister outpost means an affiliated outpost, not necessarily a neighboring one. Remove unsupported geographic proximity while preserving the urgent attack report.",
+      "replacement": "Вы находите скрытый аванпост Федерации. Вам передают: «Скорее! С другого нашего аванпоста только что сообщили, что повстанцы его обнаружили и атакуют! Если вы ещё верны Федерации, спасите их!»"
+    },
+    {
+      "proposal": 58,
+      "id": "data/text_events.xml#/FTL[1]/text[610]/text()",
+      "alias": "event_FINISH_BEACON_NEBULA_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Long-Range Beacon has the approved term маяк дальнего перехода; restore it on the sector-exit surface.",
+      "replacement": "Туманность почти скрывает этот маяк дальнего перехода. Когда сверхсветовой привод зарядится, вы сможете прыгнуть в следующий сектор."
+    },
+    {
+      "proposal": 59,
+      "id": "data/text_events.xml#/FTL[1]/text[611]/text()",
+      "alias": "event_FINISH_BEACON_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Use the approved маяк дальнего перехода for the same sector-exit beacon concept.",
+      "replacement": "Вы прибыли к маяку дальнего перехода. Когда сверхсветовой привод зарядится, вы сможете прыгнуть в следующий сектор."
+    },
+    {
+      "proposal": 60,
+      "id": "data/text_events.xml#/FTL[1]/text[622]/text()",
+      "alias": "event_FUEL_ESCAPE_STORM_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Ion Storm is the approved Ионная буря, not Ионный шторм.",
+      "replacement": "Ионная буря стихла. Корабль спокойно ждёт помощи."
+    },
+    {
+      "proposal": 61,
+      "id": "data/text_events.xml#/FTL[1]/text[629]/text()",
+      "alias": "event_GHOST_BOARDING_2_c2_choice",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Should be able is an assessment, not guaranteed victory. Retain that modality in the risky stand-ground order.",
+      "replacement": "Приказать стоять на своём: с несколькими призраками они должны справиться."
+    },
+    {
+      "proposal": 62,
+      "id": "data/text_events.xml#/FTL[1]/text[630]/text()",
+      "alias": "event_GHOST_BOARDING_2_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Preserve seem confident rather than asserting confidence as fact; use species-neutral команда for the variable player crew.",
+      "replacement": "Когда сбор ресурсов почти завершён, экипаж сообщает о нападении существ, которых считает призраками прежнего экипажа. Впрочем, ваша команда, похоже, уверена, что справится."
+    },
+    {
+      "proposal": 63,
+      "id": "data/text_events.xml#/FTL[1]/text[643]/text()",
+      "alias": "event_GHOST_SPACE_2_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Russian получили то, за чем пришли requires the missing correlative object то. Preserve the complete transmission and unchanged life-sign result.",
+      "replacement": "С корабля приходит сообщение: «Вы получили то, за чем пришли. Теперь оставьте нас!» Признаков жизни всё ещё нет."
+    },
+    {
+      "proposal": 64,
+      "id": "data/text_events.xml#/FTL[1]/text[664]/text()",
+      "alias": "event_MADMAN_2_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Immense improvement is stronger than merely noticeable, and the source twice marks the observations as apparent. Preserve degree and uncertainty while retaining recovery time and willing service.",
+      "replacement": "На корабле ему, похоже, становится гораздо лучше. Полное выздоровление, возможно, займёт время, но пока он, кажется, рад служить в вашем экипаже."
+    },
+    {
+      "proposal": 65,
+      "id": "data/text_events.xml#/FTL[1]/text[738]/text()",
+      "alias": "event_PIRATE_CIVILIAN_BEACON_BEAM_1_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Potential reward was made into a definitely more valuable prize. Preserve possibility without inventing a comparison in reward value.",
+      "replacement": "Заметив более серьёзную угрозу (и возможную добычу), они разворачиваются и вступают с вами в бой."
+    },
+    {
+      "proposal": 66,
+      "id": "data/text_events.xml#/FTL[1]/text[739]/text()",
+      "alias": "event_PIRATE_CIVILIAN_BEACON_BEAM_2_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The pirate has no established male gender; avoid masculine past agreement and personal он. The actual retreating actor is the pirate ship.",
+      "replacement": "Похоже, в планы пирата не входил бой с кем-то, кто способен дать отпор. Корабль уходит, а вы выходите на связь с гражданским судном."
+    },
+    {
+      "proposal": 67,
+      "id": "data/text_events.xml#/FTL[1]/text[752]/text()",
+      "alias": "event_PIRATE_STATION_CROPS_c3_choice",
+      "decision": "reject",
+      "reason": "Actual PIRATE_STATION_CROPS root loads a pirate ship and its crew, not a fixed single named NPC. Plural crew address is valid metonymy."
+    },
+    {
+      "proposal": 68,
+      "id": "data/text_events.xml#/FTL[1]/text[753]/text()",
+      "alias": "event_PIRATE_STATION_CROPS_c3_text",
+      "decision": "revise",
+      "reason": "Keep the established pirate crew plural consistently; remove the unnecessary singular masculine reaction rather than forcing a single pirate person.",
+      "replacement": "Пираты наблюдают, как вы поджигаете скудные посевы. Через несколько мгновений поселение сдаётся и предлагает дань, лишь бы его оставили в покое. Пираты, похоже, под впечатлением."
+    },
+    {
+      "proposal": 69,
+      "id": "data/text_events.xml#/FTL[1]/text[754]/text()",
+      "alias": "event_PIRATE_STATION_CROPS_c4_choice",
+      "decision": "reject",
+      "reason": "Same actual pirate-ship/crew binding as proposal 67; plural crew address is valid."
+    },
+    {
+      "proposal": 70,
+      "id": "data/text_events.xml#/FTL[1]/text[755]/text()",
+      "alias": "event_PIRATE_STATION_CROPS_c4_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Source reaction is apparent and does not establish male gender. Replace categorical masculine впечатлён with an apparent ungendered predicate, retaining all actions, tactical cause and tribute sharing.",
+      "replacement": "Пират наблюдает, как вы телепортируете в поселение зажигательный заряд. Пока поселенцы мечутся, туша пожары, их примитивная планетарная оборона отключается. Добиться капитуляции оказалось смехотворно легко, но пират, похоже, под впечатлением от вашей тактики и соглашается поделиться «данью»."
+    },
+    {
+      "proposal": 71,
+      "id": "data/text_events.xml#/FTL[1]/text[765]/text()",
+      "alias": "event_QUEST_CREWDEAD_CONTINUE_text",
+      "decision": "reject",
+      "reason": "Bandit here owns the enemy ship to be captured intact; plural offenders can denote its crew. No fixed single actor count is established."
+    },
+    {
+      "proposal": 72,
+      "id": "data/text_events.xml#/FTL[1]/text[773]/text()",
+      "alias": "event_QUEST_CREWDEAD_START_2_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. It seems is an inference; становится ясно presents certainty. Retain the evidential basis without raising certainty.",
+      "replacement": "Судя по подслушанному разговору, им нужно захватить вражеский корабль целым."
+    },
+    {
+      "proposal": 73,
+      "id": "data/text_events.xml#/FTL[1]/text[791]/text()",
+      "alias": "event_QUEST_MANTIS_INVASION_c2_text",
+      "decision": "reject",
+      "reason": "A direct exclamatory conclusion from the observed missile interception preserves the inferential force of must have; explicit Видимо is not required."
+    },
+    {
+      "proposal": 74,
+      "id": "data/text_events.xml#/FTL[1]/text[792]/text()",
+      "alias": "event_QUEST_MANTIS_INVASION_c3_c1_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Avoidable masculine participle for an Engi whose gender is not established can become a present-tense action. Preserve discovery, joy and acceptance of liberation.",
+      "replacement": "Пока большинство кораблей и сил отвлечены хаосом, вы незаметно пробираетесь к ближайшему складу. Там находятся полезные ресурсы и раб-энги. Энги с радостью принимает освобождение."
+    },
+    {
+      "proposal": 75,
+      "id": "data/text_events.xml#/FTL[1]/text[809]/text()",
+      "alias": "event_REBEL_VS_FEDERATION_SAVED_LIST_2_c2_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The shields operator has no fixed gender. Express surviving as a present-tense action, retaining all medical conditions, casualties, offer and salvage assistance.",
+      "replacement": "Вы перетаскиваете раненых и умирающих на свой корабль. Медботы помогают стабилизировать их состояние, но большинство всё же погибает. Оператор щитов выживает, предлагает войти в экипаж и помогает собрать лом со своего разбитого корабля."
+    },
+    {
+      "proposal": 76,
+      "id": "data/text_events.xml#/FTL[1]/text[814]/text()",
+      "alias": "event_REBEL_VS_FEDERATION_SAVED_LIST_2_c4_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. They refers to the rescued crew, with no Human species constraint. Replace people with crew to preserve the source species scope.",
+      "replacement": "Вы запускаете лечебную бомбу на их корабль. Наноботы стабилизируют состояние экипажа. Когда члены экипажа приходят в себя, вы отправляете припасы, чтобы они смогли добраться до дружественной территории."
+    },
+    {
+      "proposal": 77,
+      "id": "data/text_events.xml#/FTL[1]/text[841]/text()",
+      "alias": "event_ROCK_CRYSTAL_BEACON_c3_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The actual choice accepts any Crystal crew rather than binding a fixed male NPC. The approved roster preserves variable/unknown crew gender; use the existing role instead of avoidable Он.",
+      "replacement": "Ваш спутник-кристаллин говорит: «Похоже, мы нашли заброшенный переход к родным мирам кристаллинов. Я могу его запустить». Спутник передаёт устройству коды, и оно тут же оживает."
+    },
+    {
+      "proposal": 78,
+      "id": "data/text_events.xml#/FTL[1]/text[863]/text()",
+      "alias": "event_STATION_SICK_DRONE_LIST_3_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. No people is not a Human-only absence. Никого preserves all sentient species shown on the drone camera.",
+      "replacement": "Камеры противопехотного дрона показывают полный хаос. Никого не видно, но следы недавнего боя на борту очевидны. Перед уходом вы велите дрону забрать полезные материалы."
+    },
+    {
+      "proposal": 79,
+      "id": "data/text_events.xml#/FTL[1]/text[864]/text()",
+      "alias": "event_STATION_SICK_LIST_1_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The source describes the dead scientists as brutally dismembered; многие invents a subset qualification. Preserve the stated bodies without adding a quantity exception.",
+      "replacement": "Внутри повсюду следы жестокой схватки. Зверски расчленённые тела учёных лежат там, где их настигла смерть. Вы хватаете несколько деталей исследовательских дронов со стола у двери и поспешно уходите."
+    },
+    {
+      "proposal": 80,
+      "id": "data/text_events.xml#/FTL[1]/text[868]/text()",
+      "alias": "event_STATION_SICK_LIST_2_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Person/people do not establish Human species. Preserve the source-evidenced male survivor and all events, but remove the unsupported Human-only labels.",
+      "replacement": "Пристыковавшись к станции, вы видите, как кто-то в панике колотит в дверь шлюза. Попав внутрь вашего корабля, он валится на пол со словами: «Мои… друзья… Они обезумели… Они идут!» Вы вручаете ему бластер, оборачиваетесь и видите, как к кораблю бежит толпа."
+    },
+    {
+      "proposal": 81,
+      "id": "data/text_events.xml#/FTL[1]/text[879]/text()",
+      "alias": "event_STATION_SICK_SCANNER_2_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Use species-neutral crew for the player group. Воздушная инфекция is also an unnatural transmission label; express the apparent absence of airborne contagion directly.",
+      "replacement": "Признаков жизни на судне нет, зато видны тела нескольких членов команды. Похоже, в воздухе нет заразы, и ваш экипаж быстро собирает всё пригодное, прежде чем отправиться дальше. Остаётся лишь гадать, что случилось со станцией."
+    },
+    {
+      "proposal": 82,
+      "id": "data/text_events.xml#/FTL[1]/text[900]/text()",
+      "alias": "event_STRANDED_2_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. He looks healthy is appearance, not established physical health. Preserve the contrast with questionable mental state.",
+      "replacement": "В пещере в одиночестве живёт мужчина. Судя по останкам его корабля, он провёл здесь много лет. Он выглядит здоровым, но психическое состояние вызывает сомнения."
+    },
+    {
+      "proposal": 83,
+      "id": "data/text_events.xml#/FTL[1]/text[904]/text()",
+      "alias": "event_STRANDED_CHARLIES_1_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Being stranded does not establish a crash. The upstream first stranded variant is an attacked colony; preserve prior job and inability to leave without inventing a wreck.",
+      "replacement": "Он рассказывает, что до того, как застрял здесь, служил оператором оружия. В обмен на «спасение с этого камня» он охотно предлагает свои услуги на некоторое время."
+    },
+    {
+      "proposal": 84,
+      "id": "data/text_events.xml#/FTL[1]/text[905]/text()",
+      "alias": "event_STRANDED_CHARLIES_2_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Same unsupported crash assumption in the shields-operator variant.",
+      "replacement": "Он рассказывает, что до того, как застрял здесь, служил оператором щитов. В обмен на «спасение с этого камня» он охотно предлагает свои услуги на некоторое время."
+    },
+    {
+      "proposal": 85,
+      "id": "data/text_events.xml#/FTL[1]/text[906]/text()",
+      "alias": "event_STRANDED_CHARLIES_3_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Same unsupported crash assumption in the pilot variant.",
+      "replacement": "Он рассказывает, что до того, как застрял здесь, служил пилотом. В обмен на «спасение с этого камня» он охотно предлагает свои услуги на некоторое время."
+    },
+    {
+      "proposal": 86,
+      "id": "data/text_events.xml#/FTL[1]/text[907]/text()",
+      "alias": "event_STRANDED_CHARLIES_4_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Same unsupported crash assumption in the engineer variant.",
+      "replacement": "Он рассказывает, что до того, как застрял здесь, служил инженером. В обмен на «спасение с этого камня» он охотно предлагает свои услуги на некоторое время."
+    },
+    {
+      "proposal": 87,
+      "id": "data/text_events.xml#/FTL[1]/text[908]/text()",
+      "alias": "event_STRANDED_CHARLIES_5_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Same unsupported crash assumption in the infantryman variant.",
+      "replacement": "Он рассказывает, что до того, как застрял здесь, служил пехотинцем. В обмен на «спасение с этого камня» он охотно предлагает свои услуги на некоторое время."
+    },
+    {
+      "proposal": 88,
+      "id": "data/text_events.xml#/FTL[1]/text[909]/text()",
+      "alias": "event_STRANDED_CHARLIES_6_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Same unsupported crash assumption in the shipwright variant; retain the full prior profession and temporary service offer.",
+      "replacement": "Он рассказывает, что до того, как застрял здесь, занимался постройкой кораблей. В обмен на «спасение с этого камня» он охотно предлагает свои услуги на некоторое время."
+    },
+    {
+      "proposal": 89,
+      "id": "data/text_events.xml#/FTL[1]/text[919]/text()",
+      "alias": "event_TUTORIAL_START_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The player Captain has no fixed gender. Replace avoidable masculine выполняющий with a neutral mission phrase while retaining all welcome, role, ship and importance facts.",
+      "replacement": "Добро пожаловать в FTL! Вы — капитан звездолёта Федерации на крайне важном задании."
+    },
+    {
+      "proposal": 90,
+      "id": "data/text_events.xml#/FTL[1]/text[974]/text()",
+      "alias": "text_FIND_DRONE_3",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Should be secret is intended secrecy, not established secrecy; that distinction supports the knowingly ironic information leak.",
+      "replacement": "Сторонники Федерации связываются с вами сразу по прибытии: «Знаем, что ваша миссия должна быть секретной, так что не спрашивайте, откуда мы о ней знаем. Возьмите схему — это всё, чем можем помочь»."
+    },
+    {
+      "proposal": 91,
+      "id": "data/text_events.xml#/FTL[1]/text[975]/text()",
+      "alias": "text_FIND_DRONE_4",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Move in to engage is an approach to combat; the draft says combat already starts before the Mantis retreat. Preserve approach/retreat chronology and the offered schematic.",
+      "replacement": "Небольшое научное судно энги пытается отбиться от корабля богомолов. Вы идёте на сближение, готовясь к бою, но после быстрого сканирования вашего корабля богомолы отступают. В благодарность за своевременное появление энги предлагают вам схему дрона."
+    },
+    {
+      "proposal": 92,
+      "id": "data/text_events.xml#/FTL[1]/text[989]/text()",
+      "alias": "text_FREE_ITEMS_6",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. There appears to be some useful material marks apparent remaining supplies; the draft asserts their presence. Retain that inference.",
+      "replacement": "Вы натыкаетесь на останки станции. Почти всё уже растащили, но, похоже, осталось немного материалов, которые помогут в вашем задании."
+    },
+    {
+      "proposal": 93,
+      "id": "data/text_events.xml#/FTL[1]/text[1003]/text()",
+      "alias": "text_MERCENARY_1",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. This variant uses neutral their; готовый and Его add avoidable male forms. Preserve hire availability, one mercenary and unique skills using a neutral role construction.",
+      "replacement": "У этого маяка можно нанять наёмника с уникальными навыками, которые порой бывают полезны."
+    },
+    {
+      "proposal": 94,
+      "id": "data/text_events.xml#/FTL[1]/text[1008]/text()",
+      "alias": "text_MERCENARY_6",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The first-person mercenary has no established gender in this variant. Я бы помог adds masculine agreement; direct желание помочь preserves would like to help without it.",
+      "replacement": "С корабля передают: «Любезный командир! Похоже, у вас неприятности с повстанцами. Хочу помочь вам, но содержание этой развалины мне не по карману… Может, договоримся?»"
+    },
+    {
+      "proposal": 95,
+      "id": "data/text_events.xml#/FTL[1]/text[1015]/text()",
+      "alias": "text_NOTHING_7",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Restore the approved quarantine/law labels and in-effect meaning; habitation is evidence of occupants rather than merely biological life. Preserve FHA, act number and article exactly.",
+      "replacement": "Соседняя планета очень красива; на ней видны признаки обитания. Простейшая автоматическая система планетарной обороны повторяет в космос: «Внимание! Действует карантин 5-го уровня согласно закону FHA № 22, статье 11.2. Внимание! Карантин 5-го уровня…»"
+    },
+    {
+      "proposal": 96,
+      "id": "data/text_events.xml#/FTL[1]/text[1034]/text()",
+      "alias": "text_QUEST_ESCORT_TEXT_3",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Source weapon systems is plural, generic armament equipment. Системы вооружения preserves that meaning without conflating it with a single explicitly named installed Weapon Control system.",
+      "replacement": "«Здравствуйте, — доносится по связи с ближайшего корабля. — Системы вооружения неисправны, а лететь домой без сопровождения слишком страшно из-за пиратов. Не проводите нас?»"
+    },
+    {
+      "proposal": 97,
+      "id": "data/text_events.xml#/FTL[1]/text[1038]/text()",
+      "alias": "text_STORE_TEXT_1",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The ship engineer has no established gender. Remove avoidable masculine открыл while retaining the established shop and engineer role.",
+      "replacement": "Здесь открыта небольшая лавка корабельного инженера."
+    },
+    {
+      "proposal": 98,
+      "id": "data/text_events.xml#/FTL[1]/text[1048]/text()",
+      "alias": "text_TRADER_CIV_6",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Pawn broker is a lender/trader against pledged property, not simply a buyer скупщик. Preserve the job with владелец ломбарда and the source-evidenced male reference.",
+      "replacement": "У этого глухого маяка владелец ломбарда открыл лавку. Возможно, у него найдётся что-нибудь интересное."
+    },
+    {
+      "proposal": 99,
+      "id": "data/text_events.xml#/FTL[1]/text[1068]/text()",
+      "alias": "event_LAST_STAND_START_c1_c1_choice",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The Russian choice has a broken apposition after объяснить уязвимость. State the intended weakness/Flagship relationship as a complete subordinate clause.",
+      "replacement": "Объяснить, что слабое место вражеского флота — флагман повстанцев."
+    },
+    {
+      "proposal": 100,
+      "id": "data/text_events.xml#/FTL[1]/text[1080]/text()",
+      "alias": "text_BOSS_FLEETS_BOTH_3",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Sensors suggest the capsules' presence rather than asserting a confirmed detection. Retain the sensor evidence as an indication.",
+      "replacement": "Вдали бушует битва. Данные сенсоров указывают на множество беззащитных спасательных капсул, но вы знаете, что не можете остановиться ради помощи. Задание превыше всего."
+    },
+    {
+      "proposal": 101,
+      "id": "data/text_events.xml#/FTL[1]/text[1104]/text()",
+      "alias": "text_BOSS_REPAIR_STATION_3",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Dangling Получив assigns receiving mission information to the repaired player rather than station personnel. Preserve who forwards priority, who helps, and the inferred repair station.",
+      "replacement": "Судя по переговорам, на ближайшей базе Федерации есть ремонтная станция. Вы передаёте сведения о приоритетности задания, после чего персонал быстро помогает починить ваш корабль и даёт припасы."
+    },
+    {
+      "proposal": 102,
+      "id": "data/text_events.xml#/FTL[1]/text[1116]/text()",
+      "alias": "text_BOSS_SCOUT_RESCUE_4",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The Federation appears to be losing ships quickly; the draft makes the observation categorical.",
+      "replacement": "Рядом идёт бой небольших истребителей, по-видимому, за станцию. Похоже, Федерация быстро теряет корабли. Поможем?"
+    },
+    {
+      "proposal": 103,
+      "id": "data/text_events.xml#/FTL[1]/text[1130]/text()",
+      "alias": "event_CRYSTAL_CACHE_LIST_3_c3_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The rescued player crewmember is variable and them is neutral. Remove avoidable masculine его while preserving the successful last-moment onboard transfer.",
+      "replacement": "Вы даёте полный ход, вырываясь из гравитационного колодца, и пытаетесь захватить сигнал члена экипажа телепортом вопреки сильнейшим помехам. Едва удаётся завершить телепортацию на борт, как сингулярность поглощает весь район."
+    },
+    {
+      "proposal": 104,
+      "id": "data/text_events.xml#/FTL[1]/text[1138]/text()",
+      "alias": "event_CRYSTAL_CACHE_c3_choice",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The variable Crystal crewmember has no fixed gender. Remove avoidable его while preserving recalibration agency.",
+      "replacement": "(Член экипажа — кристаллин) Попросить члена экипажа перенастроить оружие."
+    },
+    {
+      "proposal": 105,
+      "id": "data/text_events.xml#/FTL[1]/text[1151]/text()",
+      "alias": "event_CRYSTAL_CHATTY_c3_choice",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Same variable Crystal role; remove avoidable masculine pronoun.",
+      "replacement": "(Член экипажа — кристаллин) Попросить члена экипажа поговорить с ними."
+    },
+    {
+      "proposal": 106,
+      "id": "data/text_events.xml#/FTL[1]/text[1153]/text()",
+      "alias": "event_CRYSTAL_CHATTY_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The alien addressed is the gender-variable player. Use polite second-person открыли rather than masculine third-person открыл, preserving alien address and portal-opening recognition.",
+      "replacement": "С небольшого гражданского судна передают: «Ого! Это ведь вы открыли портал, чужак, верно? Вы заняты? Можно вопрос?»"
+    },
+    {
+      "proposal": 107,
+      "id": "data/text_events.xml#/FTL[1]/text[1163]/text()",
+      "alias": "event_CRYSTAL_FED_LIST_2_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. One person is not Human-only and does not establish male gender. Preserve apparently one survivor, urgent rescue and voluntary offer with generic role wording instead of человек/он.",
+      "replacement": "Корабль изрядно потрёпан и вот-вот развалится. Вы спешите спасать уцелевших, но, похоже, в живых остаётся лишь кто-то один. В благодарность выживший предлагает войти в ваш экипаж."
+    },
+    {
+      "proposal": 108,
+      "id": "data/text_events.xml#/FTL[1]/text[1180]/text()",
+      "alias": "event_CRYSTAL_HELP_DIG_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The Crystal crew's men are not Human people. Use comrades for the collective to preserve living-person status and group membership without a species narrowing.",
+      "replacement": "В космосе стоит большой корабль кристаллинов. Вам передают: «Чужаки?! Как любопытно. Просим помощи. На соседней планете наших товарищей завалило, нужно их откопать»."
+    },
+    {
+      "proposal": 109,
+      "id": "data/text_events.xml#/FTL[1]/text[1182]/text()",
+      "alias": "event_CRYSTAL_HUMAN_TESTS_ACCEPT_1_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Keep the alien scientist's deliberately mechanical broken phrasing without assigning masculine agreement to the variable victim. Поломка preserves that dehumanizing alien perspective as quoted speech, not narrator fact.",
+      "replacement": "Вскоре учёный возвращается: «Мы… вынуждены сожалеть… мы допустили грубый просчёт. Ваши тела гораздо хрупче ожидаемого, и у вашего спутника… поломка. Приносим извинения и предлагаем хорошее военное орудие в утешение»."
+    },
+    {
+      "proposal": 110,
+      "id": "data/text_events.xml#/FTL[1]/text[1189]/text()",
+      "alias": "event_CRYSTAL_HUMAN_TESTS_c3_choice",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Remove avoidable его for the variable Rock crew actor.",
+      "replacement": "(Член экипажа — рок) Отправить члена экипажа к ним."
+    },
+    {
+      "proposal": 111,
+      "id": "data/text_events.xml#/FTL[1]/text[1190]/text()",
+      "alias": "event_CRYSTAL_HUMAN_TESTS_c3_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The evolutionary cousin is a variable Rock rather than an established male relative. The metaphor concerns related species, not a family-tree degree; retain warm scientific excitement using родня without sex agreement.",
+      "replacement": "«Ах! Моя дорогая эволюционная родня! Поистине чудесно! У нас бесчисленные исторические записи о вашем виде, но нет сведений за последние несколько сотен лет. Сканирования дадут столько нового, нужно скорее приступить к анализу! Прошу, возьмите это»."
+    },
+    {
+      "proposal": 112,
+      "id": "data/text_events.xml#/FTL[1]/text[1204]/text()",
+      "alias": "event_CRYSTAL_PIRATE_CRYSTAL_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Use the approved Long-Range Beacon term and retain reactivation. Almost charges is the impending attack, not an already completed rush/engagement; the next choice can intercept before it engages.",
+      "replacement": "Сразу после вас к маяку прыгает пиратский корабль. Наверняка он проследовал сюда после повторного запуска маяка дальнего перехода. С оружием наготове он вот-вот бросится на небольшой транспорт кристаллинов."
+    },
+    {
+      "proposal": 113,
+      "id": "data/text_events.xml#/FTL[1]/text[1206]/text()",
+      "alias": "event_CRYSTAL_REBEL_CRYSTAL2_c1_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Before you can engage means the player does not get to enter the original fight. Add успеваете and make the firing ship explicit without changing the subsequent attack.",
+      "replacement": "Прежде чем вы успеваете вступить в бой, прямое попадание с корабля кристаллинов уничтожает судно повстанцев! Вам передают: «Вы, вы такие же, как другие чужаки! Вы привели их сюда!» И направляют пушки на вас!"
+    },
+    {
+      "proposal": 114,
+      "id": "data/text_events.xml#/FTL[1]/text[1218]/text()",
+      "alias": "event_CRYSTAL_REQUEST_LIST_1_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Should describes the expected fleet delay; предстоит makes it categorical. Preserve the forecast and leisurely-cruise image.",
+      "replacement": "Не сумев расшифровать данные, кристаллины решают, что повстанцы в них разберутся. Преследующий флот, скорее всего, отправится на неторопливую прогулку, прежде чем снова выйдет на след."
+    },
+    {
+      "proposal": 115,
+      "id": "data/text_events.xml#/FTL[1]/text[1254]/text()",
+      "alias": "event_CRYSTAL_SHIP_SURRENDER_7_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The praised Captain is the gender-variable player. Express both skill and mercy as qualities without masculine personal adjectives; retain the young soldier's apparent identity and request.",
+      "replacement": "На экран протискивается кто-то похожий на молодого солдата: «Мастерство и милосердие в одном капитане? Мне всегда хотелось исследовать мир за пределами нашего закрытого сектора… Прошу, разрешите войти в экипаж?»"
+    },
+    {
+      "proposal": 116,
+      "id": "data/text_events.xml#/FTL[1]/text[1258]/text()",
+      "alias": "text_BOARDERS_CRYSTAL_1",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Before you can react is not before you react. Restore the lack of opportunity to react, retaining all prison-ship observations and teleport warning.",
+      "replacement": "Вы обнаруживаете тяжеловооружённый корабль кристаллинов с эскортируемым тюремным судном. Сканирование показывает на борту несколько некристаллических форм жизни. Наверняка они хватают всех нарушителей границ! Прежде чем вы успеваете отреагировать, раздаётся знакомый звук телепорта."
+    },
+    {
+      "proposal": 117,
+      "id": "data/text_events.xml#/FTL[1]/text[1276]/text()",
+      "alias": "text_NOTHING_CRYSTAL_2",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. It seems qualifies the developed-habitation observation; retain its apparent nature rather than a categorical planetary survey.",
+      "replacement": "В пределах досягаемости нет кораблей, и вы спокойно сканируете окрестности. Похоже, на каждой увиденной планете — высокоразвитые поселения без перенаселения. Видимо, общество здесь очень упорядочено и хорошо организовано."
+    },
+    {
+      "proposal": 118,
+      "id": "data/text_events.xml#/FTL[1]/text[1278]/text()",
+      "alias": "text_NOTHING_CRYSTAL_4",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. It looks like qualifies the buildings/ships/stations material observation. Preserve that evidence level.",
+      "replacement": "Вы прибываете к гражданскому поселению. Похоже, дома, корабли и станции здесь в основном сделаны из любопытного кристаллического материала. Вы гадаете, как они производят столько вещества, ещё не открытого в остальной галактике."
+    },
+    {
+      "proposal": 119,
+      "id": "data/text_events.xml#/FTL[1]/text[1280]/text()",
+      "alias": "text_NOTHING_CRYSTAL_6",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Retain seem in the apparent evacuation and the approved маяк дальнего перехода term.",
+      "replacement": "Похоже, несколько гражданских кораблей эвакуируют маленькую колонию. Перед прыжком один передаёт: «Будьте вы прокляты, чужаки! Именно поэтому мы когда-то закрыли маяк дальнего перехода!»"
+    },
+    {
+      "proposal": 120,
+      "id": "data/text_events.xml#/FTL[1]/text[1288]/text()",
+      "alias": "event_DISTRESS_ENGI_REACTOR_DRONE_1_c0_clone",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The lost player crewmember is variable. Use impersonal proximity instead of masculine находился/его, preserving the cloning range explanation.",
+      "replacement": "К счастью, до корабля было достаточно близко, чтобы клон-отсек смог вернуть члена экипажа к жизни."
+    },
+    {
+      "proposal": 121,
+      "id": "data/text_events.xml#/FTL[1]/text[1292]/text()",
+      "alias": "event_DISTRESS_ENGI_REACTOR_ENGI_1_c1_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Avoidable masculine rescued participle can become a neutral temporal phrase without losing the rescued Engi actor or voluntary offer.",
+      "replacement": "После спасения энги предлагает войти в ваш экипаж."
+    },
+    {
+      "proposal": 122,
+      "id": "data/text_events.xml#/FTL[1]/text[1293]/text()",
+      "alias": "event_DISTRESS_ENGI_REACTOR_ENGI_1_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Automatic Blast Doors uses the same approved Укреплённые двери term as the earlier requirement label.",
+      "replacement": "Один из ваших доблестно хватает энги и швыряет в шлюз за мгновение до взрыва реактора и захлопывания автоматических укреплённых дверей. Остаётся лишь оплакать эту жертву и лететь дальше."
+    },
+    {
+      "proposal": 123,
+      "id": "data/text_events.xml#/FTL[1]/text[1294]/text()",
+      "alias": "event_DISTRESS_ENGI_REACTOR_ENGI_2_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. The rescued Engi has no fixed gender. A prepositional phrase preserves being impressed and voluntarily joining without masculine participle agreement.",
+      "replacement": "Экипаж благополучно возвращается к шлюзу с раненым энги, и вы отходите от станции до взрыва. Под впечатлением от вашего экипажа энги добровольно присоединяется к вам."
+    },
+    {
+      "proposal": 124,
+      "id": "data/text_events.xml#/FTL[1]/text[1302]/text()",
+      "alias": "event_DISTRESS_ENGI_REACTOR_SCAN_c1_text",
+      "decision": "accept",
+      "reason": "Source comparison confirms the objective issue and the complete replacement retains the unchanged facts. Avoidable masculine впечатлён can become an ungendered predicate; retain the strong reaction, voluntary joining, timely return and pre-explosion withdrawal.",
+      "replacement": "Группа идёт прямо к энги и возвращается с запасом времени. Вы отходите от станции до взрыва, а энги под столь сильным впечатлением от вашего экипажа, что добровольно присоединяется к вам!"
+    }
+  ]
+}

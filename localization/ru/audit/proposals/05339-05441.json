@@ -1,0 +1,5 @@
+[
+ {"alias":"tooltip_pilot","reason":"Член экипажа за управлением is an unnatural Russian post-location phrase. State the required crew presence at the piloting station.","replacement":"Пилотирование: для уклонения в бою и прыжков на посту нужен член экипажа."},
+ {"alias":"tooltip_drones","reason":"The Drone System powers robots; drones do not themselves supply power to other robots. Restore the implicit system subject.","replacement":"Дроны: система питает автоматических роботов для атаки и защиты."},
+ {"alias":"tooltip_drones_enemy","reason":"Plural Дроны followed by singular питает has an unclear/ungrammatical subject. This tooltip describes the enemy Drone System's function.","replacement":"Дроны: система питает вражеских дронов. Уничтожьте систему, чтобы отключить их."}
+]

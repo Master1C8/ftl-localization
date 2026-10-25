@@ -1,0 +1,22 @@
+[
+  {
+    "alias": "ship_REBEL_ENGI_UNLOCK_2FAKE_gotaway_text",
+    "reason": "Destination is the place the departing ship headed to, not its purpose/function conveyed by следы его назначения. Preserve the unsuccessful base search.",
+    "replacement": "Корабль ушёл. Вы обыскиваете заброшенную базу в поисках сведений о том, куда он направился, но ничего не находите."
+  },
+  {
+    "alias": "ship_REBEL_ENGI_UNLOCK_2REAL_gotaway_text",
+    "reason": "Destination is the place the departing ship headed to, not its purpose/function conveyed by следы его назначения. Preserve the unsuccessful base search.",
+    "replacement": "Корабль ушёл. Вы обыскиваете заброшенную базу в поисках сведений о том, куда он направился, но ничего не находите."
+  },
+  {
+    "alias": "ship_ROCK_UNLOCK2_deadCrew_text",
+    "reason": "Вас колет вина is a broken Russian collocation for a twinge of guilt. Retain guilt, hypothetical help and both distinct ship outcomes.",
+    "replacement": "Их корабль затихает, и вы чувствуете укол вины. При ином исходе они могли бы помочь Федерации. Вы собираете всё полезное и готовитесь прыгнуть подальше от жара."
+  },
+  {
+    "alias": "ship_ROCK_UNLOCK2_destroyed_text",
+    "reason": "Вас колет вина is a broken Russian collocation for a twinge of guilt. Retain guilt, hypothetical help and both distinct ship outcomes.",
+    "replacement": "Их корабль разваливается, и вы чувствуете укол вины. При ином исходе они могли бы помочь Федерации. Вы собираете всё полезное и готовитесь прыгнуть подальше от жара."
+  }
+]

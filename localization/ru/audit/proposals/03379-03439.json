@@ -1,0 +1,12 @@
+[
+  {
+    "alias": "ship_PIRATE_BRIBER_destroyed_text",
+    "reason": "The exploding object is the pirate vessel, not a pirate person. Make the vessel explicit while retaining salvage and the saved ship.",
+    "replacement": "Пиратский корабль взрывается, оставив внушительную груду полезного лома. Вы направляетесь осмотреть спасённый корабль."
+  },
+  {
+    "alias": "ship_PIRATE_NO_ESCAPE_deadCrew_text",
+    "reason": "Its ship incorrectly gives the disabled pirate vessel a second ship. Salvage comes from that same disabled vessel.",
+    "replacement": "Пиратский корабль обезврежен, и двигатели снова работают. Вы забираете с него всё полезное."
+  }
+]
