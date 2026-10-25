@@ -1,5 +1,7 @@
 # FTL localization assets
 
+Independent Russian text localization is in progress under `localization/PROCESS.md` and `localization/checkpoint.json`. It uses the pinned English assets and accepted glossary, with the owner's approved local Tuco rule. The owner chose text-only delivery and accepted unverified rendering; do not launch the game for this assignment. The extraction baseline below remains the source reference.
+
 Read-only extraction for the installed macOS **FTL 1.6.13**, Steam build `4710954`, including Advanced Edition. Canonical project: `/Users/antonkrutov/Desktop/FTL`.
 
 The owner selected standard localization. This task extracts and documents assets; it does not translate, install, launch the game or establish renderer readiness.

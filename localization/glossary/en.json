@@ -1,0 +1,1955 @@
+[
+  {
+    "id": "ftl-001",
+    "priority": "P0",
+    "term": "Captain",
+    "meaning": "Second-person player role addressed as you; no fixed named identity in the narration.",
+    "category": "Player role"
+  },
+  {
+    "id": "ftl-002",
+    "priority": "P0",
+    "term": "KazaaakplethKilik",
+    "meaning": "Male; he/him. Mantis thief and captain; Kazaaak is the recruited crew name.",
+    "category": "Character"
+  },
+  {
+    "id": "ftl-003",
+    "priority": "P0",
+    "term": "Ruwen",
+    "meaning": "Crystal revived from the Damaged Stasis Pod. Gender/pronouns unestablished; neutral wording.",
+    "category": "Character"
+  },
+  {
+    "id": "ftl-004",
+    "priority": "P0",
+    "term": "Ariadne",
+    "meaning": "Female; she/her. Rock passenger resisting marriage to the Grand Basilisk.",
+    "category": "Character"
+  },
+  {
+    "id": "ftl-005",
+    "priority": "P0",
+    "term": "Slocknog",
+    "meaning": "Male; he/him. Recruitable Slug; stretches s sounds in dialogue.",
+    "category": "Character"
+  },
+  {
+    "id": "ftl-006",
+    "priority": "P0",
+    "term": "Robert Smith",
+    "meaning": "Male; he/him. A Mantis who believes he is human; preserve the mistaken self-identification.",
+    "category": "Character"
+  },
+  {
+    "id": "ftl-007",
+    "priority": "P0",
+    "term": "Virus",
+    "meaning": "Computer virus that can reconstitute an Engi crewmember; also that recruit's name. Gender/pronouns unestablished; neutral wording.",
+    "category": "Character / program"
+  },
+  {
+    "id": "ftl-008",
+    "priority": "P0",
+    "term": "Envoy",
+    "meaning": "Recruitable Zoltan peace representative. Gender/pronouns unestablished; neutral wording.",
+    "category": "Character / role"
+  },
+  {
+    "id": "ftl-009",
+    "priority": "P0",
+    "term": "Translator",
+    "meaning": "Recruitable Lanius mistaken for a translation device. Gender/pronouns unestablished; neutral wording.",
+    "category": "Character / role"
+  },
+  {
+    "id": "ftl-010",
+    "priority": "P0",
+    "term": "Admiral Tully",
+    "meaning": "Federation admiral at the final briefing. Gender/pronouns unestablished; neutral wording.",
+    "category": "Character"
+  },
+  {
+    "id": "ftl-011",
+    "priority": "P0",
+    "term": "General Turzil",
+    "meaning": "Engi Brigade general at the final briefing. Gender/pronouns unestablished; neutral wording.",
+    "category": "Character"
+  },
+  {
+    "id": "ftl-012",
+    "priority": "P0",
+    "term": "Grand Basilisk",
+    "meaning": "Male; his. Rock ruler and Ariadne's intended husband; distinct from the ship The Basilisk.",
+    "category": "Character / title"
+  },
+  {
+    "id": "ftl-013",
+    "priority": "P0",
+    "term": "Chief Aid",
+    "meaning": "The Grand Basilisk's spokesperson. Source spelling is Aid; gender/pronouns unestablished; neutral wording.",
+    "category": "Character / title"
+  },
+  {
+    "id": "ftl-014",
+    "priority": "P0",
+    "term": "Charlie",
+    "meaning": "Male; he/him in stranded-survivor branches. A recruitment name used across alternative survivor outcomes.",
+    "category": "Character"
+  },
+  {
+    "id": "ftl-015",
+    "priority": "P0",
+    "term": "Dr. Jones",
+    "meaning": "Rescued station survivor; gender/pronouns unestablished; neutral wording.",
+    "category": "Character"
+  },
+  {
+    "id": "ftl-016",
+    "priority": "P0",
+    "term": "Human",
+    "meaning": "Crew species; learns skills slightly faster.",
+    "category": "Species"
+  },
+  {
+    "id": "ftl-017",
+    "priority": "P0",
+    "term": "Engi",
+    "meaning": "Expert repairers; source leaves their organic/mechanical nature uncertain.",
+    "category": "Species"
+  },
+  {
+    "id": "ftl-018",
+    "priority": "P0",
+    "term": "Mantis",
+    "meaning": "Warrior species with strong close combat, fast movement and slow repairs.",
+    "category": "Species"
+  },
+  {
+    "id": "ftl-019",
+    "priority": "P0",
+    "term": "Rockman",
+    "meaning": "Singular of Rockmen; also called Rock. Fire-immune, slow-moving crew species.",
+    "category": "Species"
+  },
+  {
+    "id": "ftl-020",
+    "priority": "P0",
+    "term": "Slug",
+    "meaning": "Telepathic crew species that senses lifeforms and is immune to Mind Control.",
+    "category": "Species"
+  },
+  {
+    "id": "ftl-021",
+    "priority": "P0",
+    "term": "Zoltan",
+    "meaning": "Energy-based crew species that supplies power to its occupied system.",
+    "category": "Species"
+  },
+  {
+    "id": "ftl-022",
+    "priority": "P0",
+    "term": "Crystal",
+    "meaning": "Ancient relatives of Rockmen, also called Crystalline Beings; possess Lockdown.",
+    "category": "Species"
+  },
+  {
+    "id": "ftl-023",
+    "priority": "P0",
+    "term": "Lanius",
+    "meaning": "Anaerobic metal-scavenging species; drains room oxygen and survives without it.",
+    "category": "Species"
+  },
+  {
+    "id": "ftl-024",
+    "priority": "P0",
+    "term": "Federation",
+    "meaning": "The player's allied political/military organization; also called the Galactic Federation.",
+    "category": "Faction"
+  },
+  {
+    "id": "ftl-025",
+    "priority": "P0",
+    "term": "Rebels",
+    "meaning": "Insurgent faction pursuing the player and fighting the Federation.",
+    "category": "Faction"
+  },
+  {
+    "id": "ftl-026",
+    "priority": "P0",
+    "term": "Rebel fleet",
+    "meaning": "Pursuing force that advances across the beacon map.",
+    "category": "Faction / force"
+  },
+  {
+    "id": "ftl-027",
+    "priority": "P0",
+    "term": "Engi Brigade",
+    "meaning": "Force represented by General Turzil at the final briefing.",
+    "category": "Organization"
+  },
+  {
+    "id": "ftl-028",
+    "priority": "P0",
+    "term": "Rebel Flagship",
+    "meaning": "Final enemy warship; destroying it is the mission's objective.",
+    "category": "Ship / objective"
+  },
+  {
+    "id": "ftl-029",
+    "priority": "P0",
+    "term": "FTL Drive",
+    "meaning": "Faster-than-light propulsion used for jumps between beacons.",
+    "category": "System / travel"
+  },
+  {
+    "id": "ftl-030",
+    "priority": "P0",
+    "term": "FTL Fuel",
+    "meaning": "Consumable for the FTL Drive; one unit per jump.",
+    "category": "Resource"
+  },
+  {
+    "id": "ftl-031",
+    "priority": "P0",
+    "term": "Scrap",
+    "meaning": "Salvage used as the main purchasing and upgrade currency.",
+    "category": "Resource"
+  },
+  {
+    "id": "ftl-032",
+    "priority": "P0",
+    "term": "Missile",
+    "meaning": "Shared ammunition resource consumed by missile weapons and most bombs.",
+    "category": "Resource"
+  },
+  {
+    "id": "ftl-033",
+    "priority": "P0",
+    "term": "Drone Part",
+    "meaning": "Resource spent to deploy a drone schematic or launch Hacking.",
+    "category": "Resource"
+  },
+  {
+    "id": "ftl-034",
+    "priority": "P0",
+    "term": "Reactor",
+    "meaning": "Source of allocatable system power; subsystems need no reactor allocation.",
+    "category": "System"
+  },
+  {
+    "id": "ftl-035",
+    "priority": "P0",
+    "term": "Backup Battery",
+    "meaning": "Subsystem supplying temporary extra power for 30 seconds.",
+    "category": "Subsystem"
+  },
+  {
+    "id": "ftl-036",
+    "priority": "P0",
+    "term": "Cloaking",
+    "meaning": "System that raises evasion and prevents enemy weapon lock-on while active.",
+    "category": "System"
+  },
+  {
+    "id": "ftl-037",
+    "priority": "P0",
+    "term": "Clone Bay",
+    "meaning": "Clones dead crew with a skill penalty; provides passive jump healing. Replaces the Medbay.",
+    "category": "System"
+  },
+  {
+    "id": "ftl-038",
+    "priority": "P0",
+    "term": "Door System",
+    "meaning": "Controls doors; upgrades create blast doors that impede intruders and fire spread.",
+    "category": "Subsystem"
+  },
+  {
+    "id": "ftl-039",
+    "priority": "P0",
+    "term": "Drone Control",
+    "meaning": "System powering deployed drones.",
+    "category": "System"
+  },
+  {
+    "id": "ftl-040",
+    "priority": "P0",
+    "term": "Engines",
+    "meaning": "System enabling FTL charging and contributing evasion.",
+    "category": "System"
+  },
+  {
+    "id": "ftl-041",
+    "priority": "P0",
+    "term": "Hacking",
+    "meaning": "Drone-based disruption of one target system; also locks that room's doors.",
+    "category": "System"
+  },
+  {
+    "id": "ftl-042",
+    "priority": "P0",
+    "term": "Medbay",
+    "meaning": "Room system that heals friendly crew inside; mutually exclusive with Clone Bay.",
+    "category": "System"
+  },
+  {
+    "id": "ftl-043",
+    "priority": "P0",
+    "term": "Mind Control",
+    "meaning": "System temporarily turning an eligible enemy crewmember into an ally; Slugs are immune.",
+    "category": "System"
+  },
+  {
+    "id": "ftl-044",
+    "priority": "P0",
+    "term": "Oxygen",
+    "meaning": "Life-support system replenishing the ship's breathable air.",
+    "category": "System"
+  },
+  {
+    "id": "ftl-045",
+    "priority": "P0",
+    "term": "Piloting",
+    "meaning": "Subsystem enabling jumps and evasion; upgraded autopilot provides some unmanned evasion.",
+    "category": "Subsystem"
+  },
+  {
+    "id": "ftl-046",
+    "priority": "P0",
+    "term": "Sensors",
+    "meaning": "Subsystem revealing ship interiors and enemy information.",
+    "category": "Subsystem"
+  },
+  {
+    "id": "ftl-047",
+    "priority": "P0",
+    "term": "Shields",
+    "meaning": "System supplying ordinary shield barriers, each able to block a shot.",
+    "category": "System"
+  },
+  {
+    "id": "ftl-048",
+    "priority": "P0",
+    "term": "Crew Teleporter",
+    "meaning": "System transporting crew to board another vessel.",
+    "category": "System"
+  },
+  {
+    "id": "ftl-049",
+    "priority": "P0",
+    "term": "Weapon Control",
+    "meaning": "System powering equipped weapons.",
+    "category": "System"
+  },
+  {
+    "id": "ftl-050",
+    "priority": "P0",
+    "term": "Artillery Beam",
+    "meaning": "Automatically fired, shield-piercing beam; distinct from manually aimed beam weapons.",
+    "category": "Weapon / system"
+  },
+  {
+    "id": "ftl-051",
+    "priority": "P0",
+    "term": "Flak Artillery",
+    "meaning": "Automatically fired artillery launching seven flak projectiles.",
+    "category": "Weapon / system"
+  },
+  {
+    "id": "ftl-052",
+    "priority": "P0",
+    "term": "Lockdown",
+    "meaning": "Crystal crew ability sealing a room against movement in or out.",
+    "category": "Crew ability"
+  },
+  {
+    "id": "ftl-053",
+    "priority": "P1",
+    "term": "Ion Damage",
+    "meaning": "Temporary system-power disabling damage, distinct from hull or system destruction.",
+    "category": "Damage type"
+  },
+  {
+    "id": "ftl-054",
+    "priority": "P1",
+    "term": "Evasion",
+    "meaning": "Chance to dodge eligible incoming attacks; affected by Piloting, Engines and Cloaking.",
+    "category": "Combat mechanic"
+  },
+  {
+    "id": "ftl-055",
+    "priority": "P1",
+    "term": "Shield Piercing",
+    "meaning": "An attack's ability to pass through shield barriers.",
+    "category": "Weapon property"
+  },
+  {
+    "id": "ftl-056",
+    "priority": "P1",
+    "term": "Breach",
+    "meaning": "Hull opening that lets air escape; distinct from a weapon's hull damage.",
+    "category": "Combat hazard"
+  },
+  {
+    "id": "ftl-057",
+    "priority": "P1",
+    "term": "Stun",
+    "meaning": "Temporary incapacitation of crew; distinct from Mind Control.",
+    "category": "Combat effect"
+  },
+  {
+    "id": "ftl-058",
+    "priority": "P1",
+    "term": "Hacking Pulse",
+    "meaning": "Active disruption interval of a hacking drone.",
+    "category": "Combat mechanic"
+  },
+  {
+    "id": "ftl-059",
+    "priority": "P1",
+    "term": "Super Shields",
+    "meaning": "Special outer shield layer blocking effects such as teleportation, Hacking and Mind Control.",
+    "category": "Shield mechanic"
+  },
+  {
+    "id": "ftl-060",
+    "priority": "P1",
+    "term": "Beacon",
+    "meaning": "Jump destination on the local star map.",
+    "category": "Navigation"
+  },
+  {
+    "id": "ftl-061",
+    "priority": "P1",
+    "term": "Distress Beacon",
+    "meaning": "Signal marking a location where someone may need help; also a signal the player can activate.",
+    "category": "Navigation / signal"
+  },
+  {
+    "id": "ftl-062",
+    "priority": "P1",
+    "term": "Sector",
+    "meaning": "Region containing a local network of beacons.",
+    "category": "Navigation"
+  },
+  {
+    "id": "ftl-063",
+    "priority": "P1",
+    "term": "Nebula",
+    "meaning": "Cloud region that disrupts sensors and can slow fleet pursuit; some sectors reduce that hiding advantage.",
+    "category": "Environment"
+  },
+  {
+    "id": "ftl-064",
+    "priority": "P1",
+    "term": "Ion Storm",
+    "meaning": "Nebula storm, also called a plasma storm, halving main-reactor capacity.",
+    "category": "Environment"
+  },
+  {
+    "id": "ftl-065",
+    "priority": "P1",
+    "term": "Pulsar",
+    "meaning": "Stellar hazard producing dangerous electromagnetic pulses.",
+    "category": "Environment"
+  },
+  {
+    "id": "ftl-066",
+    "priority": "P1",
+    "term": "Asteroid Field",
+    "meaning": "Area of space with hazardous incoming asteroids.",
+    "category": "Environment"
+  },
+  {
+    "id": "ftl-067",
+    "priority": "P1",
+    "term": "Advanced Edition",
+    "meaning": "Expanded game content; distinct from ordinary equipment upgrade levels.",
+    "category": "Game mode / expansion"
+  },
+  {
+    "id": "ftl-068",
+    "priority": "P1",
+    "term": "Augmentations",
+    "meaning": "Installed passive ship enhancements; distinct from room systems and carried weapons.",
+    "category": "Equipment category"
+  },
+  {
+    "id": "ftl-069",
+    "priority": "P1",
+    "term": "Crew Skills",
+    "meaning": "Experience-based proficiency in crew tasks.",
+    "category": "Crew mechanic"
+  },
+  {
+    "id": "ftl-070",
+    "priority": "P1",
+    "term": "Return to Stations",
+    "meaning": "Command returning crew to previously saved positions.",
+    "category": "Crew command"
+  },
+  {
+    "id": "ftl-071",
+    "priority": "P1",
+    "term": "Power Surge",
+    "meaning": "Warning of a powerful incoming burst, including Flagship special attacks.",
+    "category": "Combat warning"
+  },
+  {
+    "id": "ftl-072",
+    "priority": "P1",
+    "term": "Numa V",
+    "meaning": "Rock world associated with the Grand Basilisk and Ariadne's marriage event.",
+    "category": "Location"
+  },
+  {
+    "id": "ftl-073",
+    "priority": "P1",
+    "term": "Vrachos IV",
+    "meaning": "World named in the Rockmen's species description.",
+    "category": "Location"
+  },
+  {
+    "id": "ftl-074",
+    "priority": "P1",
+    "term": "Long-Ranged Scanners",
+    "meaning": "Augmentation revealing extra information about nearby beacons.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-075",
+    "priority": "P1",
+    "term": "Automated Re-loader",
+    "meaning": "Augmentation reducing weapon cooldown.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-076",
+    "priority": "P1",
+    "term": "Backup DNA Bank",
+    "meaning": "Augmentation preserving stored crew when the Clone Bay is unpowered or broken.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-077",
+    "priority": "P1",
+    "term": "Battery Charger",
+    "meaning": "Augmentation halving the Backup Battery's lock time.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-078",
+    "priority": "P1",
+    "term": "Stealth Weapons",
+    "meaning": "Augmentation preventing weapon fire from disrupting Cloaking.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-079",
+    "priority": "P1",
+    "term": "Mantis Pheromones",
+    "meaning": "Augmentation increasing crew movement speed.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-080",
+    "priority": "P1",
+    "term": "Crystal Vengeance",
+    "meaning": "Augmentation that may launch a crystal shard when the ship takes damage.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-081",
+    "priority": "P1",
+    "term": "Defense Scrambler",
+    "meaning": "Augmentation preventing enemy defense drones from acquiring targets.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-082",
+    "priority": "P1",
+    "term": "Drone Recovery Arm",
+    "meaning": "Augmentation recovering reusable drone parts after an FTL jump.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-083",
+    "priority": "P1",
+    "term": "Drone Reactor Booster",
+    "meaning": "Augmentation increasing shipboard drones' movement speed.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-084",
+    "priority": "P1",
+    "term": "Zoltan Shield",
+    "meaning": "Augmentation providing an outer shield recharged by FTL jumps.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-085",
+    "priority": "P1",
+    "term": "Explosive Replicator",
+    "meaning": "Augmentation giving missile-based weapons a chance not to consume ammunition.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-086",
+    "priority": "P1",
+    "term": "Fire Suppression",
+    "meaning": "Augmentation automatically extinguishing shipboard fires.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-087",
+    "priority": "P1",
+    "term": "Distraction Buoys",
+    "meaning": "Augmentation delaying Rebel pursuit at the start of a sector.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-088",
+    "priority": "P1",
+    "term": "FTL Recharge Booster",
+    "meaning": "Augmentation speeding FTL Drive charging.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-089",
+    "priority": "P1",
+    "term": "FTL Jammer",
+    "meaning": "Augmentation delaying enemy FTL charging.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-090",
+    "priority": "P1",
+    "term": "Adv. FTL Navigation",
+    "meaning": "Augmentation allowing jumps directly to previously visited beacons.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-091",
+    "priority": "P1",
+    "term": "Hacking Stun",
+    "meaning": "Augmentation stunning crew inside a room during a Hacking Pulse.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-092",
+    "priority": "P1",
+    "term": "Reverse Ion Field",
+    "meaning": "Augmentation giving a chance to negate incoming ion damage.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-093",
+    "priority": "P1",
+    "term": "Lifeform Scanner",
+    "meaning": "Augmentation revealing lifeforms even without working Sensors.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-094",
+    "priority": "P1",
+    "term": "Engi Med-bot Dispersal",
+    "meaning": "Augmentation extending reduced-rate Medbay healing outside its room.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-095",
+    "priority": "P1",
+    "term": "Emergency Respirators",
+    "meaning": "Augmentation halving crew damage from low oxygen.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-096",
+    "priority": "P1",
+    "term": "Repair Arm",
+    "meaning": "Augmentation exchanging some collected scrap for hull repairs.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-097",
+    "priority": "P1",
+    "term": "Rock Plating",
+    "meaning": "Augmentation sometimes negating hull damage; hit systems can still be damaged.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-098",
+    "priority": "P1",
+    "term": "Scrap Recovery Arm",
+    "meaning": "Augmentation increasing scrap gains.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-099",
+    "priority": "P1",
+    "term": "Shield Charge Booster",
+    "meaning": "Augmentation speeding ordinary shield recharge.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-100",
+    "priority": "P1",
+    "term": "Slug Repair Gel",
+    "meaning": "Augmentation automatically repairing hull breaches.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-101",
+    "priority": "P1",
+    "term": "Damaged Stasis Pod",
+    "meaning": "Alien stasis artifact containing a Crystal; quest item rather than a working passive enhancement.",
+    "category": "Quest item"
+  },
+  {
+    "id": "ftl-102",
+    "priority": "P1",
+    "term": "Titanium System Casing",
+    "meaning": "Augmentation sometimes negating system damage; the hull can still be damaged.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-103",
+    "priority": "P1",
+    "term": "Reconstructive Teleport",
+    "meaning": "Augmentation fully healing crew during teleportation.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-104",
+    "priority": "P1",
+    "term": "Weapon Pre-igniter",
+    "meaning": "Augmentation making weapons ready immediately after an FTL jump.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-105",
+    "priority": "P1",
+    "term": "Zoltan Shield Bypass",
+    "meaning": "Augmentation allowing crew/bomb teleportation and Mind Control through Super Shields.",
+    "category": "Augmentation"
+  },
+  {
+    "id": "ftl-106",
+    "priority": "P1",
+    "term": "Anti-Combat Drone",
+    "meaning": "Drone that stuns attacking combat drones.",
+    "category": "Drone"
+  },
+  {
+    "id": "ftl-107",
+    "priority": "P1",
+    "term": "Anti-Personnel Drone",
+    "meaning": "Shipboard drone that fights intruders.",
+    "category": "Drone"
+  },
+  {
+    "id": "ftl-108",
+    "priority": "P1",
+    "term": "Boarding Drone",
+    "meaning": "Drone that breaches and boards an enemy ship.",
+    "category": "Drone"
+  },
+  {
+    "id": "ftl-109",
+    "priority": "P1",
+    "term": "Ion Intruder Drone",
+    "meaning": "Boarding drone that ionizes enemy systems.",
+    "category": "Drone"
+  },
+  {
+    "id": "ftl-110",
+    "priority": "P1",
+    "term": "Combat Drone Mark I",
+    "meaning": "External drone repeatedly shooting at an enemy ship.",
+    "category": "Drone"
+  },
+  {
+    "id": "ftl-111",
+    "priority": "P1",
+    "term": "Combat Drone Mark II",
+    "meaning": "Faster-moving and faster-firing counterpart to Combat Drone Mark I.",
+    "category": "Drone"
+  },
+  {
+    "id": "ftl-112",
+    "priority": "P1",
+    "term": "Anti-Ship Beam Drone I",
+    "meaning": "External drone repeatedly attacking with a small beam.",
+    "category": "Drone"
+  },
+  {
+    "id": "ftl-113",
+    "priority": "P1",
+    "term": "Anti-Ship Beam Drone II",
+    "meaning": "External drone attacking with a larger beam than Anti-Ship Beam Drone I.",
+    "category": "Drone"
+  },
+  {
+    "id": "ftl-114",
+    "priority": "P1",
+    "term": "Anti-Ship Fire Drone",
+    "meaning": "External beam drone that starts fires.",
+    "category": "Drone"
+  },
+  {
+    "id": "ftl-115",
+    "priority": "P1",
+    "term": "Defense Drone Mark I",
+    "meaning": "Defensive drone intercepting missiles, asteroids and flak debris.",
+    "category": "Drone"
+  },
+  {
+    "id": "ftl-116",
+    "priority": "P1",
+    "term": "Defense Drone Mark II",
+    "meaning": "Faster defensive drone that also intercepts lasers.",
+    "category": "Drone"
+  },
+  {
+    "id": "ftl-117",
+    "priority": "P1",
+    "term": "Shield Overcharger",
+    "meaning": "Drone periodically building an outer shield barrier; a modified version requires less power.",
+    "category": "Drone"
+  },
+  {
+    "id": "ftl-118",
+    "priority": "P1",
+    "term": "System Repair Drone",
+    "meaning": "Shipboard drone repairing damaged systems.",
+    "category": "Drone"
+  },
+  {
+    "id": "ftl-119",
+    "priority": "P1",
+    "term": "Hull Repair",
+    "meaning": "Drone repairing hull damage at the cost of a drone part.",
+    "category": "Drone"
+  },
+  {
+    "id": "ftl-120",
+    "priority": "P1",
+    "term": "Mini Beam",
+    "meaning": "Small beam dealing one damage per room hit.",
+    "category": "Beam weapon"
+  },
+  {
+    "id": "ftl-121",
+    "priority": "P1",
+    "term": "Halberd Beam",
+    "meaning": "Beam dealing two damage per room hit.",
+    "category": "Beam weapon"
+  },
+  {
+    "id": "ftl-122",
+    "priority": "P1",
+    "term": "Glaive Beam",
+    "meaning": "Powerful beam dealing three damage per room hit.",
+    "category": "Beam weapon"
+  },
+  {
+    "id": "ftl-123",
+    "priority": "P1",
+    "term": "Anti-Bio Beam",
+    "meaning": "Beam damaging crew without physical ship damage.",
+    "category": "Beam weapon"
+  },
+  {
+    "id": "ftl-124",
+    "priority": "P1",
+    "term": "Fire Beam",
+    "meaning": "Beam starting fires without direct physical damage.",
+    "category": "Beam weapon"
+  },
+  {
+    "id": "ftl-125",
+    "priority": "P1",
+    "term": "Hull Beam",
+    "meaning": "Beam dealing extra hull damage in systemless rooms.",
+    "category": "Beam weapon"
+  },
+  {
+    "id": "ftl-126",
+    "priority": "P1",
+    "term": "Pike Beam",
+    "meaning": "Long-path beam dealing one damage per room hit.",
+    "category": "Beam weapon"
+  },
+  {
+    "id": "ftl-127",
+    "priority": "P1",
+    "term": "Small Bomb",
+    "meaning": "Teleporting bomb damaging systems and crew but not hull; can target the player's ship.",
+    "category": "Bomb weapon"
+  },
+  {
+    "id": "ftl-128",
+    "priority": "P1",
+    "term": "Breach Bomb Mark I",
+    "meaning": "Teleporting bomb causing system damage and a hull breach.",
+    "category": "Bomb weapon"
+  },
+  {
+    "id": "ftl-129",
+    "priority": "P1",
+    "term": "Breach Bomb Mark II",
+    "meaning": "Slower breach bomb with greater system and crew damage than Mark I.",
+    "category": "Bomb weapon"
+  },
+  {
+    "id": "ftl-130",
+    "priority": "P1",
+    "term": "Fire Bomb",
+    "meaning": "Teleporting incendiary bomb.",
+    "category": "Bomb weapon"
+  },
+  {
+    "id": "ftl-131",
+    "priority": "P1",
+    "term": "Healing Burst",
+    "meaning": "Teleporting unit healing friendly crew in the target room.",
+    "category": "Bomb weapon"
+  },
+  {
+    "id": "ftl-132",
+    "priority": "P1",
+    "term": "Repair Burst",
+    "meaning": "Teleporting nanobot unit repairing a room's system damage.",
+    "category": "Bomb weapon"
+  },
+  {
+    "id": "ftl-133",
+    "priority": "P1",
+    "term": "Ion Bomb",
+    "meaning": "Teleporting bomb dealing ion damage to systems.",
+    "category": "Bomb weapon"
+  },
+  {
+    "id": "ftl-134",
+    "priority": "P1",
+    "term": "Crystal Lockdown Bomb",
+    "meaning": "Teleporting bomb sealing a room without dealing damage.",
+    "category": "Bomb weapon"
+  },
+  {
+    "id": "ftl-135",
+    "priority": "P1",
+    "term": "Stun Bomb",
+    "meaning": "Teleporting bomb ionizing a system and stunning all crew in its room.",
+    "category": "Bomb weapon"
+  },
+  {
+    "id": "ftl-136",
+    "priority": "P1",
+    "term": "Crystal Burst Mark I",
+    "meaning": "Weapon firing two crystals that pierce one shield layer.",
+    "category": "Crystal weapon"
+  },
+  {
+    "id": "ftl-137",
+    "priority": "P1",
+    "term": "Crystal Burst Mark II",
+    "meaning": "Weapon firing three crystals that pierce one shield layer.",
+    "category": "Crystal weapon"
+  },
+  {
+    "id": "ftl-138",
+    "priority": "P1",
+    "term": "Heavy Crystal Mark I",
+    "meaning": "Single heavy crystal projectile piercing one shield layer.",
+    "category": "Crystal weapon"
+  },
+  {
+    "id": "ftl-139",
+    "priority": "P1",
+    "term": "Heavy Crystal Mark II",
+    "meaning": "Stronger single-crystal weapon that pierces one shield layer and causes breaches.",
+    "category": "Crystal weapon"
+  },
+  {
+    "id": "ftl-140",
+    "priority": "P1",
+    "term": "Ion Blast",
+    "meaning": "Single-shot ion weapon disabling system power.",
+    "category": "Ion weapon"
+  },
+  {
+    "id": "ftl-141",
+    "priority": "P1",
+    "term": "Heavy Ion",
+    "meaning": "Ion weapon dealing two ion damage per shot.",
+    "category": "Ion weapon"
+  },
+  {
+    "id": "ftl-142",
+    "priority": "P1",
+    "term": "Ion Blast Mark II",
+    "meaning": "Rapidly recharging single-shot ion weapon.",
+    "category": "Ion weapon"
+  },
+  {
+    "id": "ftl-143",
+    "priority": "P1",
+    "term": "Chain Ion",
+    "meaning": "Ion weapon whose damage increases with repeated firing.",
+    "category": "Ion weapon"
+  },
+  {
+    "id": "ftl-144",
+    "priority": "P1",
+    "term": "Ion Charger",
+    "meaning": "Ion weapon storing multiple shots before release.",
+    "category": "Ion weapon"
+  },
+  {
+    "id": "ftl-145",
+    "priority": "P1",
+    "term": "Ion Stunner",
+    "meaning": "Ion weapon that also stuns crew in the struck room.",
+    "category": "Ion weapon"
+  },
+  {
+    "id": "ftl-146",
+    "priority": "P1",
+    "term": "Defense Laser Mark I",
+    "meaning": "Single-shot weapon displayed as Basic Laser in the short label.",
+    "category": "Laser weapon"
+  },
+  {
+    "id": "ftl-147",
+    "priority": "P1",
+    "term": "Dual Shot Laser",
+    "meaning": "Two-shot weapon displayed as Dual Lasers in the short label.",
+    "category": "Laser weapon"
+  },
+  {
+    "id": "ftl-148",
+    "priority": "P1",
+    "term": "Burst Laser Mark I",
+    "meaning": "Two-shot Burst Laser variant.",
+    "category": "Laser weapon"
+  },
+  {
+    "id": "ftl-149",
+    "priority": "P1",
+    "term": "Burst Laser Mark II",
+    "meaning": "Three-shot Burst Laser variant.",
+    "category": "Laser weapon"
+  },
+  {
+    "id": "ftl-150",
+    "priority": "P1",
+    "term": "Burst Laser Mark III",
+    "meaning": "Five-shot Burst Laser variant.",
+    "category": "Laser weapon"
+  },
+  {
+    "id": "ftl-151",
+    "priority": "P1",
+    "term": "Chain Burst Laser",
+    "meaning": "Two-shot laser whose cooldown decreases with repeated firing.",
+    "category": "Laser weapon"
+  },
+  {
+    "id": "ftl-152",
+    "priority": "P1",
+    "term": "Chain Vulcan",
+    "meaning": "Single-shot laser that accelerates through repeated firing.",
+    "category": "Laser weapon"
+  },
+  {
+    "id": "ftl-153",
+    "priority": "P1",
+    "term": "Laser Charger",
+    "meaning": "Laser storing up to two shots; a modified player version requires less power.",
+    "category": "Laser weapon"
+  },
+  {
+    "id": "ftl-154",
+    "priority": "P1",
+    "term": "Laser Charger Mark II",
+    "meaning": "Laser storing up to four shots.",
+    "category": "Laser weapon"
+  },
+  {
+    "id": "ftl-155",
+    "priority": "P1",
+    "term": "Heavy Laser Mark I",
+    "meaning": "Heavy single-shot laser dealing two damage.",
+    "category": "Laser weapon"
+  },
+  {
+    "id": "ftl-156",
+    "priority": "P1",
+    "term": "Heavy Pierce Laser Mark I",
+    "meaning": "Modified heavy laser piercing one shield layer.",
+    "category": "Laser weapon"
+  },
+  {
+    "id": "ftl-157",
+    "priority": "P1",
+    "term": "Heavy Laser Mark II",
+    "meaning": "Heavy laser firing two shots per volley.",
+    "category": "Laser weapon"
+  },
+  {
+    "id": "ftl-158",
+    "priority": "P1",
+    "term": "Hull Smasher Laser",
+    "meaning": "Laser dealing extra hull damage in systemless rooms.",
+    "category": "Laser weapon"
+  },
+  {
+    "id": "ftl-159",
+    "priority": "P1",
+    "term": "Hull Smasher Laser Mark II",
+    "meaning": "Three-shot counterpart to Hull Smasher Laser.",
+    "category": "Laser weapon"
+  },
+  {
+    "id": "ftl-160",
+    "priority": "P1",
+    "term": "Leto Missiles",
+    "meaning": "Low-damage missile launcher.",
+    "category": "Missile weapon"
+  },
+  {
+    "id": "ftl-161",
+    "priority": "P1",
+    "term": "Artemis Missiles",
+    "meaning": "Standard Federation missile launcher; player/enemy variants share this name.",
+    "category": "Missile weapon"
+  },
+  {
+    "id": "ftl-162",
+    "priority": "P1",
+    "term": "Hermes Missile",
+    "meaning": "Missile launcher dealing three damage per missile.",
+    "category": "Missile weapon"
+  },
+  {
+    "id": "ftl-163",
+    "priority": "P1",
+    "term": "Breach Missiles",
+    "meaning": "High-damage missile launcher with a high breach chance.",
+    "category": "Missile weapon"
+  },
+  {
+    "id": "ftl-164",
+    "priority": "P1",
+    "term": "Pegasus Missile",
+    "meaning": "Launcher firing two projectiles for one missile resource.",
+    "category": "Missile weapon"
+  },
+  {
+    "id": "ftl-165",
+    "priority": "P1",
+    "term": "Hull Missile",
+    "meaning": "Missile launcher dealing extra hull damage in systemless rooms.",
+    "category": "Missile weapon"
+  },
+  {
+    "id": "ftl-166",
+    "priority": "P1",
+    "term": "Swarm Missiles",
+    "meaning": "Charging launcher firing up to three projectiles for one missile resource.",
+    "category": "Missile weapon"
+  },
+  {
+    "id": "ftl-167",
+    "priority": "P1",
+    "term": "Flak Gun Mark I",
+    "meaning": "Flak weapon scattering three damaging projectiles over an area.",
+    "category": "Flak weapon"
+  },
+  {
+    "id": "ftl-168",
+    "priority": "P1",
+    "term": "Flak Gun Mark II",
+    "meaning": "Flak weapon scattering seven damaging projectiles over an area.",
+    "category": "Flak weapon"
+  },
+  {
+    "id": "ftl-169",
+    "priority": "P1",
+    "term": "Adv. Flak Gun",
+    "meaning": "Modified low-power flak weapon scattering three damaging projectiles.",
+    "category": "Flak weapon"
+  },
+  {
+    "id": "ftl-170",
+    "priority": "P1",
+    "term": "The Kestrel",
+    "meaning": "Default name of Kestrel Cruiser layout A.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-171",
+    "priority": "P1",
+    "term": "Red-Tail",
+    "meaning": "Default name of Kestrel Cruiser layout B.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-172",
+    "priority": "P1",
+    "term": "The Swallow",
+    "meaning": "Default name of Kestrel Cruiser layout C.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-173",
+    "priority": "P1",
+    "term": "The Torus",
+    "meaning": "Default name of Engi Cruiser layout A.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-174",
+    "priority": "P1",
+    "term": "The Vortex",
+    "meaning": "Default name of Engi Cruiser layout B.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-175",
+    "priority": "P1",
+    "term": "Tetragon",
+    "meaning": "Default name of Engi Cruiser layout C.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-176",
+    "priority": "P1",
+    "term": "The Osprey",
+    "meaning": "Default name of Federation Cruiser layout A.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-177",
+    "priority": "P1",
+    "term": "Nisos",
+    "meaning": "Default name of Federation Cruiser layout B.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-178",
+    "priority": "P1",
+    "term": "The Fregatidae",
+    "meaning": "Default name of Federation Cruiser layout C.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-179",
+    "priority": "P1",
+    "term": "The Adjudicator",
+    "meaning": "Default name of Zoltan Cruiser layout A.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-180",
+    "priority": "P1",
+    "term": "Noether",
+    "meaning": "Default name of Zoltan Cruiser layout B.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-181",
+    "priority": "P1",
+    "term": "Cerenkov",
+    "meaning": "Default name of Zoltan Cruiser layout C.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-182",
+    "priority": "P1",
+    "term": "The Gila Monster",
+    "meaning": "Default name of Mantis Cruiser layout A.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-183",
+    "priority": "P1",
+    "term": "The Basilisk",
+    "meaning": "Default name of Mantis Cruiser layout B; distinct from the Grand Basilisk.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-184",
+    "priority": "P1",
+    "term": "The Theseus",
+    "meaning": "Default name of Mantis Cruiser layout C.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-185",
+    "priority": "P1",
+    "term": "Man of War",
+    "meaning": "Default name of Slug Cruiser layout A.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-186",
+    "priority": "P1",
+    "term": "The Stormwalker",
+    "meaning": "Default name of Slug Cruiser layout B.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-187",
+    "priority": "P1",
+    "term": "Ariolimax",
+    "meaning": "Default name of Slug Cruiser layout C.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-188",
+    "priority": "P1",
+    "term": "Bulwark",
+    "meaning": "Default name of Rock Cruiser layout A.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-189",
+    "priority": "P1",
+    "term": "Shivan",
+    "meaning": "Default name of Rock Cruiser layout B.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-190",
+    "priority": "P1",
+    "term": "Tektite",
+    "meaning": "Default name of Rock Cruiser layout C.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-191",
+    "priority": "P1",
+    "term": "The Nesasio",
+    "meaning": "Default name of Stealth Cruiser layout A.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-192",
+    "priority": "P1",
+    "term": "DA-SR 12",
+    "meaning": "Default name of Stealth Cruiser layout B.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-193",
+    "priority": "P1",
+    "term": "Simo-H",
+    "meaning": "Default name of Stealth Cruiser layout C.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-194",
+    "priority": "P1",
+    "term": "Bravais",
+    "meaning": "Default name of Crystal Cruiser layout A.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-195",
+    "priority": "P1",
+    "term": "Carnelian",
+    "meaning": "Default name of Crystal Cruiser layout B.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-196",
+    "priority": "P1",
+    "term": "Kruos",
+    "meaning": "Default name of Lanius Cruiser layout A.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-197",
+    "priority": "P1",
+    "term": "The Shrike",
+    "meaning": "Default name of Lanius Cruiser layout B.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-198",
+    "priority": "P1",
+    "term": "Kestrel Cruiser",
+    "meaning": "Playable refitted former Federation ship class; layouts A, B and C.",
+    "category": "Ship class"
+  },
+  {
+    "id": "ftl-199",
+    "priority": "P1",
+    "term": "Engi Cruiser",
+    "meaning": "Playable Engi ship class, with layouts A, B and C.",
+    "category": "Ship class"
+  },
+  {
+    "id": "ftl-200",
+    "priority": "P1",
+    "term": "Federation Cruiser",
+    "meaning": "Playable artillery-equipped ship class, with layouts A, B and C.",
+    "category": "Ship class"
+  },
+  {
+    "id": "ftl-201",
+    "priority": "P1",
+    "term": "Zoltan Cruiser",
+    "meaning": "Playable Zoltan ship class, with layouts A, B and C.",
+    "category": "Ship class"
+  },
+  {
+    "id": "ftl-202",
+    "priority": "P1",
+    "term": "Mantis Cruiser",
+    "meaning": "Playable Mantis ship class, with layouts A, B and C.",
+    "category": "Ship class"
+  },
+  {
+    "id": "ftl-203",
+    "priority": "P1",
+    "term": "Slug Cruiser",
+    "meaning": "Playable Slug ship class, with layouts A, B and C.",
+    "category": "Ship class"
+  },
+  {
+    "id": "ftl-204",
+    "priority": "P1",
+    "term": "Rock Cruiser",
+    "meaning": "Playable Rock ship class, with layouts A, B and C.",
+    "category": "Ship class"
+  },
+  {
+    "id": "ftl-205",
+    "priority": "P1",
+    "term": "Stealth Cruiser",
+    "meaning": "Playable Engi-built ship class, with layouts A, B and C.",
+    "category": "Ship class"
+  },
+  {
+    "id": "ftl-206",
+    "priority": "P1",
+    "term": "Crystal Cruiser",
+    "meaning": "Playable Crystal ship class, with layouts A and B.",
+    "category": "Ship class"
+  },
+  {
+    "id": "ftl-207",
+    "priority": "P1",
+    "term": "Lanius Cruiser",
+    "meaning": "Playable Lanius ship class, with layouts A and B.",
+    "category": "Ship class"
+  },
+  {
+    "id": "ftl-208",
+    "priority": "P1",
+    "term": "Federation Space",
+    "meaning": "Federation-associated sector label.",
+    "category": "Sector"
+  },
+  {
+    "id": "ftl-209",
+    "priority": "P1",
+    "term": "The Last Stand",
+    "meaning": "Final sector containing the Federation Base and Flagship battle.",
+    "category": "Sector"
+  },
+  {
+    "id": "ftl-210",
+    "priority": "P1",
+    "term": "Civilian Sector",
+    "meaning": "Sector inhabited by civilians.",
+    "category": "Sector"
+  },
+  {
+    "id": "ftl-211",
+    "priority": "P1",
+    "term": "Engi Controlled Sector",
+    "meaning": "Sector controlled by the Engi.",
+    "category": "Sector"
+  },
+  {
+    "id": "ftl-212",
+    "priority": "P1",
+    "term": "Engi Homeworlds",
+    "meaning": "Engi home region.",
+    "category": "Sector"
+  },
+  {
+    "id": "ftl-213",
+    "priority": "P1",
+    "term": "Pirate Controlled Sector",
+    "meaning": "Sector dominated by pirates.",
+    "category": "Sector"
+  },
+  {
+    "id": "ftl-214",
+    "priority": "P1",
+    "term": "Rebel Controlled Sector",
+    "meaning": "Sector controlled by the Rebels.",
+    "category": "Sector"
+  },
+  {
+    "id": "ftl-215",
+    "priority": "P1",
+    "term": "Rebel Stronghold",
+    "meaning": "Rebel stronghold sector associated with the Flagship construction encounter.",
+    "category": "Sector"
+  },
+  {
+    "id": "ftl-216",
+    "priority": "P1",
+    "term": "Mantis Controlled Sector",
+    "meaning": "Sector controlled by the Mantis.",
+    "category": "Sector"
+  },
+  {
+    "id": "ftl-217",
+    "priority": "P1",
+    "term": "Mantis Homeworlds",
+    "meaning": "Mantis home region.",
+    "category": "Sector"
+  },
+  {
+    "id": "ftl-218",
+    "priority": "P1",
+    "term": "Uncharted Nebula",
+    "meaning": "Uncharted nebula sector.",
+    "category": "Sector"
+  },
+  {
+    "id": "ftl-219",
+    "priority": "P1",
+    "term": "Slug Controlled Nebula",
+    "meaning": "Nebula sector controlled by Slugs.",
+    "category": "Sector"
+  },
+  {
+    "id": "ftl-220",
+    "priority": "P1",
+    "term": "Slug Home Nebula",
+    "meaning": "Slug home nebula.",
+    "category": "Sector"
+  },
+  {
+    "id": "ftl-221",
+    "priority": "P1",
+    "term": "Zoltan Controlled Sector",
+    "meaning": "Sector controlled by the Zoltan.",
+    "category": "Sector"
+  },
+  {
+    "id": "ftl-222",
+    "priority": "P1",
+    "term": "Zoltan Homeworlds",
+    "meaning": "Zoltan home region.",
+    "category": "Sector"
+  },
+  {
+    "id": "ftl-223",
+    "priority": "P1",
+    "term": "Rock Controlled Sector",
+    "meaning": "Sector controlled by the Rockmen.",
+    "category": "Sector"
+  },
+  {
+    "id": "ftl-224",
+    "priority": "P1",
+    "term": "Rock Homeworlds",
+    "meaning": "Rock home region.",
+    "category": "Sector"
+  },
+  {
+    "id": "ftl-225",
+    "priority": "P1",
+    "term": "Hidden Crystal Worlds",
+    "meaning": "Hidden home sector of the Crystalline Beings.",
+    "category": "Sector"
+  },
+  {
+    "id": "ftl-226",
+    "priority": "P1",
+    "term": "Abandoned Sector",
+    "meaning": "Abandoned region associated with Lanius scavengers.",
+    "category": "Sector"
+  },
+  {
+    "id": "ftl-227",
+    "priority": "P1",
+    "term": "Auto-Assault",
+    "meaning": "Automated Rebel assault vessel; no living crew is implied.",
+    "category": "Enemy ship class"
+  },
+  {
+    "id": "ftl-228",
+    "priority": "P1",
+    "term": "Auto-Scout",
+    "meaning": "Automated Rebel scout vessel; no living crew is implied.",
+    "category": "Enemy ship class"
+  },
+  {
+    "id": "ftl-229",
+    "priority": "P1",
+    "term": "Auto-Hacker",
+    "meaning": "Automated Rebel vessel equipped for hacking.",
+    "category": "Enemy ship class"
+  },
+  {
+    "id": "ftl-230",
+    "priority": "P1",
+    "term": "Auto-Surveyor",
+    "meaning": "Automated Rebel survey vessel.",
+    "category": "Enemy ship class"
+  },
+  {
+    "id": "ftl-231",
+    "priority": "P1",
+    "term": "Rebel Rigger",
+    "meaning": "Rebel drone-carrier ship class.",
+    "category": "Enemy ship class"
+  },
+  {
+    "id": "ftl-232",
+    "priority": "P1",
+    "term": "Rebel Fighter",
+    "meaning": "Rebel combat ship class.",
+    "category": "Enemy ship class"
+  },
+  {
+    "id": "ftl-233",
+    "priority": "P1",
+    "term": "Elite Fighter",
+    "meaning": "Elite enemy fighter class.",
+    "category": "Enemy ship class"
+  },
+  {
+    "id": "ftl-234",
+    "priority": "P1",
+    "term": "Rebel Transport",
+    "meaning": "Rebel transport ship class.",
+    "category": "Enemy ship class"
+  },
+  {
+    "id": "ftl-235",
+    "priority": "P1",
+    "term": "Flagship Construction",
+    "meaning": "Unfinished Flagship encountered before the final battle.",
+    "category": "Enemy ship / quest"
+  },
+  {
+    "id": "ftl-236",
+    "priority": "P1",
+    "term": "Captain Nights",
+    "meaning": "Male; he/him. Slug pirate commanding The Black Raven; stretches s sounds.",
+    "category": "Character"
+  },
+  {
+    "id": "ftl-237",
+    "priority": "P1",
+    "term": "The Black Raven",
+    "meaning": "Captain Nights's Slug pirate ship.",
+    "category": "Ship name"
+  },
+  {
+    "id": "ftl-238",
+    "priority": "P1",
+    "term": "Slug Empire",
+    "meaning": "Polity to which a Slug extortionist demands allegiance.",
+    "category": "Faction"
+  },
+  {
+    "id": "ftl-239",
+    "priority": "P1",
+    "term": "Slug Empire Overseer",
+    "meaning": "Male; he/him. Slug assigned to monitor the player's claimed allegiance.",
+    "category": "Character / role"
+  },
+  {
+    "id": "ftl-240",
+    "priority": "P1",
+    "term": "Great Eye",
+    "meaning": "Monolith on a rogue planet, associated with an ancient alien voice.",
+    "category": "Entity / landmark"
+  },
+  {
+    "id": "ftl-241",
+    "priority": "P1",
+    "term": "Zoltan elder",
+    "meaning": "Speaker introducing the Great Eye. Gender/pronouns unestablished; preserve source facts and use neutral wording elsewhere.",
+    "category": "Character / role"
+  },
+  {
+    "id": "ftl-242",
+    "priority": "P1",
+    "term": "Federation Base",
+    "meaning": "Allied base that must survive the final Flagship battle.",
+    "category": "Location / objective"
+  },
+  {
+    "id": "ftl-243",
+    "priority": "P1",
+    "term": "Anti-Ship Battery",
+    "meaning": "Planetary artillery, abbreviated ASB; targeting can favor either side or threaten both.",
+    "category": "Combat hazard"
+  },
+  {
+    "id": "ftl-244",
+    "priority": "P1",
+    "term": "Federation-Mantis War",
+    "meaning": "Past conflict associated with an Engi equipment cache.",
+    "category": "Historical event"
+  },
+  {
+    "id": "ftl-245",
+    "priority": "P1",
+    "term": "Federation Terraforming Team C12",
+    "meaning": "Station research team requesting help with terraforming.",
+    "category": "Organization / speaker group"
+  },
+  {
+    "id": "ftl-246",
+    "priority": "P1",
+    "term": "Natural Mineral Protection Act",
+    "meaning": "Zoltan law invoked to justify confiscating weapons near a mining field.",
+    "category": "Law / narrative term"
+  },
+  {
+    "id": "ftl-247",
+    "priority": "P1",
+    "term": "FHA Act 22",
+    "meaning": "Law cited by an automated quarantine warning; the abbreviation is not expanded in that message.",
+    "category": "Law / narrative term"
+  },
+  {
+    "id": "ftl-248",
+    "priority": "P1",
+    "term": "Quarantine Level 5",
+    "meaning": "Quarantine classification repeated by an automated planetary warning.",
+    "category": "Narrative status"
+  },
+  {
+    "id": "ftl-249",
+    "priority": "P1",
+    "term": "Uncle Joe's Fix-it Shop",
+    "meaning": "Advertised repair business; Uncle is part of its name and does not establish the speaker's identity.",
+    "category": "Shop name"
+  },
+  {
+    "id": "ftl-250",
+    "priority": "P1",
+    "term": "Casvagarian Sea Slug",
+    "meaning": "Animal in a simile about conspicuously not fitting in.",
+    "category": "Narrative expression"
+  },
+  {
+    "id": "ftl-251",
+    "priority": "P1",
+    "term": "Plutonian Shrimp Stew",
+    "meaning": "Dish in the Casvagarian Sea Slug simile.",
+    "category": "Food / narrative expression"
+  },
+  {
+    "id": "ftl-252",
+    "priority": "P1",
+    "term": "ABADOTH",
+    "meaning": "Correct remembered password supplied by a dying survivor; distinguish it from both decoys.",
+    "category": "Password"
+  },
+  {
+    "id": "ftl-253",
+    "priority": "P1",
+    "term": "ABATODH",
+    "meaning": "Incorrect password alternative that transposes letters in ABADOTH.",
+    "category": "Password decoy"
+  },
+  {
+    "id": "ftl-254",
+    "priority": "P1",
+    "term": "ANODYNE",
+    "meaning": "Another incorrect password alternative; distinct from ABADOTH.",
+    "category": "Password decoy"
+  },
+  {
+    "id": "ftl-255",
+    "priority": "P1",
+    "term": "Hull",
+    "meaning": "The ship's outer structure and overall structural health.",
+    "category": "Ship component"
+  },
+  {
+    "id": "ftl-256",
+    "priority": "P1",
+    "term": "System Damage",
+    "meaning": "Damage to a room's system or subsystem, distinct from hull and crew damage.",
+    "category": "Damage type"
+  },
+  {
+    "id": "ftl-257",
+    "priority": "P1",
+    "term": "Crew Damage",
+    "meaning": "Damage to crewmembers' health, distinct from ship damage.",
+    "category": "Damage type"
+  },
+  {
+    "id": "ftl-258",
+    "priority": "P1",
+    "term": "Beam",
+    "meaning": "Weapon type drawing a path across rooms; damage is generally expressed per room hit.",
+    "category": "Weapon family"
+  },
+  {
+    "id": "ftl-259",
+    "priority": "P1",
+    "term": "Teleporting Bomb",
+    "meaning": "Weapon type delivering an effect directly to a room; ordinary shields do not block it.",
+    "category": "Weapon family"
+  },
+  {
+    "id": "ftl-260",
+    "priority": "P1",
+    "term": "Laser",
+    "meaning": "Projectile weapon family; distinct from continuous-path beams.",
+    "category": "Weapon family"
+  },
+  {
+    "id": "ftl-261",
+    "priority": "P1",
+    "term": "Flak",
+    "meaning": "Scattered projectile attack aimed over an area rather than precisely at one point.",
+    "category": "Weapon family"
+  },
+  {
+    "id": "ftl-262",
+    "priority": "P1",
+    "term": "Chain",
+    "meaning": "Weapon behavior improving through consecutive firing, rather than storing shots.",
+    "category": "Weapon behavior"
+  },
+  {
+    "id": "ftl-263",
+    "priority": "P1",
+    "term": "Charge",
+    "meaning": "Weapon behavior storing multiple shots before firing.",
+    "category": "Weapon behavior"
+  },
+  {
+    "id": "ftl-264",
+    "priority": "P1",
+    "term": "Autofire",
+    "meaning": "Mode repeatedly firing ready weapons at their selected targets.",
+    "category": "Weapon control"
+  },
+  {
+    "id": "ftl-265",
+    "priority": "P1",
+    "term": "Blast Doors",
+    "meaning": "Upgraded doors impeding intruders and fire spread.",
+    "category": "Ship component"
+  },
+  {
+    "id": "ftl-266",
+    "priority": "P1",
+    "term": "Manned",
+    "meaning": "A crew-operated system state; distinct from merely powered.",
+    "category": "System state"
+  },
+  {
+    "id": "ftl-267",
+    "priority": "P1",
+    "term": "Powered",
+    "meaning": "Receiving system power; distinct from deployed or manned.",
+    "category": "System state"
+  },
+  {
+    "id": "ftl-268",
+    "priority": "P1",
+    "term": "Systemless room",
+    "meaning": "Room containing neither a system nor a subsystem; relevant to bonus hull damage.",
+    "category": "Room category"
+  },
+  {
+    "id": "ftl-269",
+    "priority": "P1",
+    "term": "Solar Flares",
+    "meaning": "Stellar hazard causing fires and hull damage.",
+    "category": "Environment"
+  },
+  {
+    "id": "ftl-270",
+    "priority": "P1",
+    "term": "Long-Range Beacon",
+    "meaning": "Sector-exit beacon allowing travel to the next sector.",
+    "category": "Navigation"
+  },
+  {
+    "id": "ftl-271",
+    "priority": "P1",
+    "term": "Type A",
+    "meaning": "First ship layout; not an equipment tier.",
+    "category": "Ship layout"
+  },
+  {
+    "id": "ftl-272",
+    "priority": "P1",
+    "term": "Type B",
+    "meaning": "Second ship layout; not an equipment tier.",
+    "category": "Ship layout"
+  },
+  {
+    "id": "ftl-273",
+    "priority": "P1",
+    "term": "Type C",
+    "meaning": "Third layout for eligible ship classes; Crystal and Lanius have no Type C.",
+    "category": "Ship layout"
+  },
+  {
+    "id": "ftl-274",
+    "priority": "P1",
+    "term": "Anonymous event speakers",
+    "meaning": "Scene-local roles, not one recurring person. Preserve explicit pronouns, identity, agency and participant number; otherwise use neutral wording.",
+    "category": "Speaker reference group"
+  },
+  {
+    "id": "ftl-275",
+    "priority": "P1",
+    "term": "Crew",
+    "meaning": "Player-selected and recruited personnel. Names and individual gender cues vary; do not infer them from species or job.",
+    "category": "Character reference group"
+  },
+  {
+    "id": "ftl-276",
+    "priority": "P1",
+    "term": "Zoltan peace envoy",
+    "meaning": "Peace delegation's ship or representative according to context; Envoy is also a recruit's name.",
+    "category": "Speaker reference group / role"
+  },
+  {
+    "id": "ftl-277",
+    "priority": "P1",
+    "term": "Crystalline scientist",
+    "meaning": "Research-facility speaker interested in other species' physiology. Preserve local pronouns; neutral wording when none are given.",
+    "category": "Speaker reference group"
+  },
+  {
+    "id": "ftl-278",
+    "priority": "P1",
+    "term": "Stranded survivor",
+    "meaning": "Scene-local rescue role; some branches use the recruitment name Charlie and explicit he/him.",
+    "category": "Speaker reference group"
+  },
+  {
+    "id": "ftl-279",
+    "priority": "P1",
+    "term": "Automated warning",
+    "meaning": "Non-personal recorded announcement; do not invent a living speaker or gender.",
+    "category": "Speaker reference group"
+  }
+]

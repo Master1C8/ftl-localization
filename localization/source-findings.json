@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ftl-speaking-pirate-tuco",
+    "status": "resolved-owner-local-rule",
+    "sourceKey": "text_PIRATE_3",
+    "sourceFile": "data/text_events.xml",
+    "sourceText": "At first it appears you've arrived in an empty system, but a ship appears from behind a planet and hails you: \"Haha! I am the dread pirate Tuco, prepare to die!\"",
+    "finding": "The named speaking pirate Tuco is absent from the accepted 279-entry glossary. Its anonymous-speaker group does not explicitly identify this named role.",
+    "proposedLocalCharacterRule": {
+      "term": "Tuco",
+      "ruTerm": "Туко",
+      "meaning": "One-scene pirate who introduces themself. Gender/pronouns unestablished; retain the identity and use neutral wording without inventing gender.",
+      "scope": "Supplement for this text-only Russian assignment, subject to owner exception to the canonical glossary-entry gate. No canonical glossary mutation or publication."
+    },
+    "canonicalFilesModified": false,
+    "ordinaryTranslation": "not-started; 61 authored units belong to bounded special-scene preparation",
+    "owningContract": "/Users/antonkrutov/.codex/skills/vn-game-localize/references/CHARACTERS.md",
+    "ownerDecision": "Owner explicitly approved the local Tuco rule for this Russian text-only assignment, without changing the canonical glossary, on 2026-10-25."
+  }
+]
