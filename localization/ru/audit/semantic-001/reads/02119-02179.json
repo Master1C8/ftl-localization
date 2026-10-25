@@ -1,0 +1,35 @@
+{
+  "start": 2119,
+  "end": 2179,
+  "units": 60,
+  "reviewRowsSha256": "3facf1cf8ecf0aa51496154d51f6311bcf0f18aa818097a06851a69655c5180b",
+  "reviewer": "Assigned primary assistant; full author semantic pass",
+  "notes": "Read final briefing, all battlefield/fleet/repair/scout variants and first Crystal cache outcomes. Four proposals. Tully/Turzil neutral voice remains; ship/object agreement is not mistaken for personal gender.",
+  "findings": [
+    {
+      "alias": "text_BOSS_FLEETS_BOTH_3",
+      "reason": "Sensors suggest the capsules' presence rather than asserting a confirmed detection. Retain the sensor evidence as an indication.",
+      "replacement": "Вдали бушует битва. Данные сенсоров указывают на множество беззащитных спасательных капсул, но вы знаете, что не можете остановиться ради помощи. Задание превыше всего.",
+      "id": "data/text_events.xml#/FTL[1]/text[1080]/text()"
+    },
+    {
+      "alias": "text_BOSS_REPAIR_STATION_3",
+      "reason": "Dangling Получив assigns receiving mission information to the repaired player rather than station personnel. Preserve who forwards priority, who helps, and the inferred repair station.",
+      "replacement": "Судя по переговорам, на ближайшей базе Федерации есть ремонтная станция. Вы передаёте сведения о приоритетности задания, после чего персонал быстро помогает починить ваш корабль и даёт припасы.",
+      "id": "data/text_events.xml#/FTL[1]/text[1104]/text()"
+    },
+    {
+      "alias": "text_BOSS_SCOUT_RESCUE_4",
+      "reason": "The Federation appears to be losing ships quickly; the draft makes the observation categorical.",
+      "replacement": "Рядом идёт бой небольших истребителей, по-видимому, за станцию. Похоже, Федерация быстро теряет корабли. Поможем?",
+      "id": "data/text_events.xml#/FTL[1]/text[1116]/text()"
+    },
+    {
+      "alias": "event_CRYSTAL_CACHE_LIST_3_c3_text",
+      "reason": "The rescued player crewmember is variable and them is neutral. Remove avoidable masculine его while preserving the successful last-moment onboard transfer.",
+      "replacement": "Вы даёте полный ход, вырываясь из гравитационного колодца, и пытаетесь захватить сигнал члена экипажа телепортом вопреки сильнейшим помехам. Едва удаётся завершить телепортацию на борт, как сингулярность поглощает весь район.",
+      "id": "data/text_events.xml#/FTL[1]/text[1130]/text()"
+    }
+  ],
+  "status": "findings-recorded"
+}

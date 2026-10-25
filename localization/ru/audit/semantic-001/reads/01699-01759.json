@@ -1,0 +1,17 @@
+{
+  "start": 1699,
+  "end": 1759,
+  "units": 60,
+  "reviewRowsSha256": "1409c97f249b3d42333c7e7a433b0459478fa8614ed636d4deac71ec2b22116f",
+  "reviewer": "Assigned primary assistant; full author semantic pass",
+  "notes": "Read hidden bases, all Madman/Slug assessment outcomes, mercenary jobs and first merchant-delivery choices. Consulted actual STRANDED upstream bindings for person/sex context, not flattened neighbors. One degree/modality proposal; Madman explicit he preserved.",
+  "findings": [
+    {
+      "alias": "event_MADMAN_2_text",
+      "reason": "Immense improvement is stronger than merely noticeable, and the source twice marks the observations as apparent. Preserve degree and uncertainty while retaining recovery time and willing service.",
+      "replacement": "На корабле ему, похоже, становится гораздо лучше. Полное выздоровление, возможно, займёт время, но пока он, кажется, рад служить в вашем экипаже.",
+      "id": "data/text_events.xml#/FTL[1]/text[664]/text()"
+    }
+  ],
+  "status": "findings-recorded"
+}

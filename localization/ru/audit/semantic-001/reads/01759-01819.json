@@ -1,0 +1,53 @@
+{
+  "start": 1759,
+  "end": 1819,
+  "units": 60,
+  "reviewRowsSha256": "ba2ccc5f3ee2dc13596594b11acfcc6c7efce622803713a05c5a3e2dde884dd2",
+  "reviewer": "Assigned primary assistant; full author semantic pass",
+  "notes": "Read all 60 source-target pairs, merchant cargo/payment branches and pirate intimidation/capture choices. Seven proposals covering singular participants, reaction modality, reward comparison and neutral grammar. Generic weapon requirements remain descriptive source labels.",
+  "findings": [
+    {
+      "alias": "event_PIRATE_CIVILIAN_BEACON_BEAM_1_text",
+      "reason": "Potential reward was made into a definitely more valuable prize. Preserve possibility without inventing a comparison in reward value.",
+      "replacement": "Заметив более серьёзную угрозу (и возможную добычу), они разворачиваются и вступают с вами в бой.",
+      "id": "data/text_events.xml#/FTL[1]/text[738]/text()"
+    },
+    {
+      "alias": "event_PIRATE_CIVILIAN_BEACON_BEAM_2_text",
+      "reason": "The pirate has no established male gender; avoid masculine past agreement and personal он. The actual retreating actor is the pirate ship.",
+      "replacement": "Похоже, в планы пирата не входил бой с кем-то, кто способен дать отпор. Корабль уходит, а вы выходите на связь с гражданским судном.",
+      "id": "data/text_events.xml#/FTL[1]/text[739]/text()"
+    },
+    {
+      "alias": "event_PIRATE_STATION_CROPS_c3_choice",
+      "reason": "The addressed pirate is singular in the source and subsequent outcome. Retain that participant rather than switching to plural pirates.",
+      "replacement": "(Зажигательный луч) Показать пирату, как запугивать поселенцев: сжечь посевы!",
+      "id": "data/text_events.xml#/FTL[1]/text[752]/text()"
+    },
+    {
+      "alias": "event_PIRATE_STATION_CROPS_c3_text",
+      "reason": "The same singular pirate watches and seems impressed. Fix the draft's plural/singular switch and avoid gendered short adjective, retaining apparent rather than certain reaction.",
+      "replacement": "Пират наблюдает, как вы начинаете поджигать скудные посевы. Через несколько мгновений поселение сдаётся и предлагает дань, лишь бы его оставили в покое. Похоже, это впечатляет пирата.",
+      "id": "data/text_events.xml#/FTL[1]/text[753]/text()"
+    },
+    {
+      "alias": "event_PIRATE_STATION_CROPS_c4_choice",
+      "reason": "The pirate addressed by this parallel tactic is singular. Retain the same participant as the source and outcome.",
+      "replacement": "(Зажигательная бомба) Показать пирату, как запугивать поселенцев: поджечь их примитивные жилища.",
+      "id": "data/text_events.xml#/FTL[1]/text[754]/text()"
+    },
+    {
+      "alias": "event_PIRATE_STATION_CROPS_c4_text",
+      "reason": "Source reaction is apparent and does not establish male gender. Replace categorical masculine впечатлён with an apparent ungendered predicate, retaining all actions, tactical cause and tribute sharing.",
+      "replacement": "Пират наблюдает, как вы телепортируете в поселение зажигательный заряд. Пока поселенцы мечутся, туша пожары, их примитивная планетарная оборона отключается. Добиться капитуляции оказалось смехотворно легко, но пират, похоже, под впечатлением от вашей тактики и соглашается поделиться «данью».",
+      "id": "data/text_events.xml#/FTL[1]/text[755]/text()"
+    },
+    {
+      "alias": "event_QUEST_CREWDEAD_CONTINUE_text",
+      "reason": "A bandit is singular, not an established band of thieves. Preserve one perpetrator and uncertain understanding without inventing male gender.",
+      "replacement": "Они быстро сканируют ваш корабль и говорят: «Похоже, вы можете помочь. Бандиту удалось скрыться с очень важным грузом, хотя вряд ли похититель понимает, что именно было украдено. Нужно захватить корабль целым».",
+      "id": "data/text_events.xml#/FTL[1]/text[765]/text()"
+    }
+  ],
+  "status": "findings-recorded"
+}

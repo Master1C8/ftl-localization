@@ -1,0 +1,5 @@
+[
+ {"alias":"weapon_LASER_CHAINGUN_desc","reason":"С каждой стрельбой treats the mass/activity noun as a repeated shot/volley and reads unnaturally. State the per-volley cooldown change directly, retaining the three-volley/seven-second threshold.","replacement":"Время перезарядки этого двухзарядного лазера сокращается с каждым залпом. После 3 залпов зарядка занимает всего 7 секунд."},
+ {"alias":"weapon_LASER_HEAVY_1_desc","reason":"Посеять разрушения is an unnatural collocation. Correct the verb without changing the comparison or destructive effect.","replacement":"Тяжёлые лазеры способны нанести больше разрушений, чем их меньшие залповые собратья."},
+ {"alias":"weapon_LASER_HEAVY_1_SP_desc","reason":"Same unnatural collocation as the related Heavy Laser description; retain the additional shield-piercing sentence in the full replacement.","replacement":"Тяжёлые лазеры способны нанести больше разрушений, чем их меньшие залповые собратья. Эта модификация пробивает 1 щит."}
+]

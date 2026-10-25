@@ -1,0 +1,35 @@
+{
+  "start": 1259,
+  "end": 1329,
+  "units": 70,
+  "reviewRowsSha256": "18cb11d70962e3894603e11b8dbdfcf1fb3ef72df2213ca3e6efda5dadabc03f",
+  "reviewer": "Assigned primary assistant; full author semantic pass",
+  "notes": "Read all distress, broken translator, salvage, merchant/device-person reveal and civilian-rescue pairs. The lazy solder/припой pun remains deliberate, not corrected to soldier. Four proposals awaiting actual-consumer adjudication.",
+  "findings": [
+    {
+      "alias": "event_LANIUS_TRADER_TRANSLATOR_text",
+      "reason": "A Lanius merchant is singular; the draft turns the presenting merchant into plural traders. Preserve a singular speaker and the device/person ambiguity without gendered agreement.",
+      "replacement": "У торговца-ланиуса, похоже, гораздо более совершенный переводчик: теперь сообщение вполне понятно. «Содержание металла более чем достаточное. Ваш корабль желает обменять ресурсы на наш излишек металла?»",
+      "id": "data/text_events.xml#/FTL[1]/text[260]/text()"
+    },
+    {
+      "alias": "event_LANIUS_TRADER_c3_text",
+      "reason": "The trader comes back is singular. Restore the one trader after the short incomprehensible discussion.",
+      "replacement": "После короткого непонятного вам разговора торговец возвращается со вторым предложением.",
+      "id": "data/text_events.xml#/FTL[1]/text[265]/text()"
+    },
+    {
+      "alias": "event_SAVE_CIVILIAN_LIST_LANIUS_1_c1_text",
+      "reason": "Standalone nominalized спасённый adds an avoidable male survivor form. The accepted-recruit branch makes пополнение refer to that survivor; verify the actual one-person crew binding during adjudication.",
+      "replacement": "К вам на борт поднимается пополнение.",
+      "id": "data/text_events.xml#/FTL[1]/text[267]/text()"
+    },
+    {
+      "alias": "event_SAVE_CIVILIAN_LIST_LANIUS_1_text",
+      "reason": "The source states a proposal to join, not merely a desire. Preserve the offer and singular prospective recruit with neutral wording.",
+      "replacement": "Спасённый вами корабль сильно пострадал в бою. Большинство членов экипажа принимает предложение высадить их на ближайшей станции. Кто-то из них предлагает присоединиться к вашему экипажу.",
+      "id": "data/text_events.xml#/FTL[1]/text[269]/text()"
+    }
+  ],
+  "status": "findings-recorded"
+}

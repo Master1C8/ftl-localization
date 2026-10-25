@@ -84,7 +84,14 @@
       "screenshotReview": "not-run: no upload requested",
       "release": "not-run: publication not requested",
       "blocker": null,
-      "nextAction": "Read every pinned source-target unit in semantic-001; collect complete objective findings before batch correction and independent closure review."
+      "nextAction": "Continue one complete source-target semantic pass at canonical index 2419; then adjudicate whole correction batch and construct reproducible closure.",
+      "editorial": {
+        "audit": "localization/ru/audit/current.json",
+        "read": 2419,
+        "total": 5496,
+        "proposals": 132,
+        "status": "in-progress; no corrections applied"
+      }
     }
   },
   "usage": {

@@ -1,0 +1,17 @@
+{
+  "start": 741,
+  "end": 841,
+  "units": 100,
+  "reviewRowsSha256": "348ec0da212a9572f4afa94dd2aa121c35f9e777e25650da95c27fde20410b28",
+  "reviewer": "Assigned primary assistant; full author semantic pass",
+  "notes": "Read all remaining ship variants, system descriptions and initial artillery/beam entries. DA-SR 12 and Simo-H intentionally retain approved exact Latin names. One offer-versus-transfer finding.",
+  "findings": [
+    {
+      "alias": "ship_PLAYER_SHIP_ROCK_3_desc",
+      "reason": "Was offered does not establish a completed transfer. The draft передали states the gift already occurred; preserve the diplomatic offer.",
+      "replacement": "После установления контакта с кристаллинами этот крейсер предложили Федерации в ходе дипломатических переговоров между родственными видами.",
+      "id": "data/text_blueprints.xml#/FTL[1]/text[330]/text()"
+    }
+  ],
+  "status": "findings-recorded"
+}

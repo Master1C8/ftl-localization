@@ -1,0 +1,23 @@
+{
+  "start": 317,
+  "end": 421,
+  "units": 104,
+  "reviewRowsSha256": "5435019d48127f619cbdc05046e8cde5183b6106321e6f2784ce6085356c15cc",
+  "reviewer": "Assigned primary assistant; full author semantic pass",
+  "notes": "Read all achievement names, short names and conditions, including numeric thresholds, types, required/excluded actions and ship classes. Two terminology/grammar proposals; no preference-only rewrites.",
+  "findings": [
+    {
+      "alias": "ACH_ROBOTIC_desc",
+      "reason": "The numeral 3 requires inanimate accusative дрона for the mechanical drones being activated.",
+      "replacement": "На крейсере энги задействуйте 3 дрона одновременно.",
+      "id": "data/text_achievements.xml#/FTL[1]/text[63]/text()"
+    },
+    {
+      "alias": "ACH_FED_UPGRADE_desc",
+      "reason": "Weapons system refers to the installed Weapon Control system; use the approved term in the achievement condition.",
+      "replacement": "Доберитесь до сектора 5 на крейсере Федерации, не улучшая систему управления оружием.",
+      "id": "data/text_achievements.xml#/FTL[1]/text[92]/text()"
+    }
+  ],
+  "status": "findings-recorded"
+}

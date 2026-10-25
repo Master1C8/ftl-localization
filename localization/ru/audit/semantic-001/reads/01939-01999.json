@@ -1,0 +1,59 @@
+{
+  "start": 1939,
+  "end": 1999,
+  "units": 60,
+  "reviewRowsSha256": "f6503086a04414794cb43d4458f7a2843a4b741ac743fdc5863619c3c5ef381b",
+  "reviewer": "Assigned primary assistant; full author semantic pass",
+  "notes": "Read every stranded Charlie/Madman, tutorial, Zoltan study/stasis revival and Nights/Mantis ship outcome. Eight proposals; six crash assumptions bounded as one repeated source pattern using inspected STRANDED topology. Source-explicit Charlie gender and delayed unnamed stasis being are preserved.",
+  "findings": [
+    {
+      "alias": "event_STRANDED_2_text",
+      "reason": "He looks healthy is appearance, not established physical health. Preserve the contrast with questionable mental state.",
+      "replacement": "В пещере в одиночестве живёт мужчина. Судя по останкам его корабля, он провёл здесь много лет. Он выглядит здоровым, но психическое состояние вызывает сомнения.",
+      "id": "data/text_events.xml#/FTL[1]/text[900]/text()"
+    },
+    {
+      "alias": "event_STRANDED_CHARLIES_1_text",
+      "reason": "Being stranded does not establish a crash. The upstream first stranded variant is an attacked colony; preserve prior job and inability to leave without inventing a wreck.",
+      "replacement": "Он рассказывает, что до того, как застрял здесь, служил оператором оружия. В обмен на «спасение с этого камня» он охотно предлагает свои услуги на некоторое время.",
+      "id": "data/text_events.xml#/FTL[1]/text[904]/text()"
+    },
+    {
+      "alias": "event_STRANDED_CHARLIES_2_text",
+      "reason": "Same unsupported crash assumption in the shields-operator variant.",
+      "replacement": "Он рассказывает, что до того, как застрял здесь, служил оператором щитов. В обмен на «спасение с этого камня» он охотно предлагает свои услуги на некоторое время.",
+      "id": "data/text_events.xml#/FTL[1]/text[905]/text()"
+    },
+    {
+      "alias": "event_STRANDED_CHARLIES_3_text",
+      "reason": "Same unsupported crash assumption in the pilot variant.",
+      "replacement": "Он рассказывает, что до того, как застрял здесь, служил пилотом. В обмен на «спасение с этого камня» он охотно предлагает свои услуги на некоторое время.",
+      "id": "data/text_events.xml#/FTL[1]/text[906]/text()"
+    },
+    {
+      "alias": "event_STRANDED_CHARLIES_4_text",
+      "reason": "Same unsupported crash assumption in the engineer variant.",
+      "replacement": "Он рассказывает, что до того, как застрял здесь, служил инженером. В обмен на «спасение с этого камня» он охотно предлагает свои услуги на некоторое время.",
+      "id": "data/text_events.xml#/FTL[1]/text[907]/text()"
+    },
+    {
+      "alias": "event_STRANDED_CHARLIES_5_text",
+      "reason": "Same unsupported crash assumption in the infantryman variant.",
+      "replacement": "Он рассказывает, что до того, как застрял здесь, служил пехотинцем. В обмен на «спасение с этого камня» он охотно предлагает свои услуги на некоторое время.",
+      "id": "data/text_events.xml#/FTL[1]/text[908]/text()"
+    },
+    {
+      "alias": "event_STRANDED_CHARLIES_6_text",
+      "reason": "Same unsupported crash assumption in the shipwright variant; retain the full prior profession and temporary service offer.",
+      "replacement": "Он рассказывает, что до того, как застрял здесь, занимался постройкой кораблей. В обмен на «спасение с этого камня» он охотно предлагает свои услуги на некоторое время.",
+      "id": "data/text_events.xml#/FTL[1]/text[909]/text()"
+    },
+    {
+      "alias": "event_TUTORIAL_START_text",
+      "reason": "The player Captain has no fixed gender. Replace avoidable masculine выполняющий with a neutral mission phrase while retaining all welcome, role, ship and importance facts.",
+      "replacement": "Добро пожаловать в FTL! Вы — капитан звездолёта Федерации на крайне важном задании.",
+      "id": "data/text_events.xml#/FTL[1]/text[919]/text()"
+    }
+  ],
+  "status": "findings-recorded"
+}

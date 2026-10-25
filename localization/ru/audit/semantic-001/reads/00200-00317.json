@@ -1,0 +1,17 @@
+{
+  "start": 200,
+  "end": 317,
+  "units": 117,
+  "reviewRowsSha256": "270646f63f3d632375a8359e34f5e98b04975ca9d8adbd14ae8cf13d42552a6b",
+  "reviewer": "Assigned primary assistant; full author semantic pass",
+  "notes": "Read every crew display name and abbreviation, retaining source pair distinctions; no gender conclusions drawn from names. Read remaining inline/test/tutorial units.",
+  "findings": [
+    {
+      "alias": "u00316",
+      "reason": "Drone system denotes the installed Drone Control system. Use the approved term with a natural system qualifier, consistent with the owning mechanic.",
+      "replacement": "На вашем корабле сейчас нет системы управления дронами. Вы разбираете схему дрона на лом.",
+      "id": "data/newEvents.xml#/FTL[1]/event[13]/text[1]/text()"
+    }
+  ],
+  "status": "findings-recorded"
+}

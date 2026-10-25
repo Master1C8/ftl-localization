@@ -1,0 +1,41 @@
+{
+  "start": 1579,
+  "end": 1639,
+  "units": 60,
+  "reviewRowsSha256": "13718c7c69ab253fda99d937f7abf18c8171c8d89b70d561bcaf705a333e8b13",
+  "reviewer": "Assigned primary assistant; full author semantic pass",
+  "notes": "Read fire/miner rescues, Nights mind duel, fleeing Mantis callback, plague and six-legged pony scenes. Five proposals. Nights masculine agreement is source-evidenced; plague clone his is locally explicit and is retained. Opaque Dummy has a translated diagnostic label.",
+  "findings": [
+    {
+      "alias": "event_DISTRESS_STATION_FIRE_c4_choice",
+      "reason": "The variable Rock crewmember has no fixed gender. Remove avoidable его from the action.",
+      "replacement": "(Член экипажа — рок) Отправить члена экипажа на станцию.",
+      "id": "data/text_events.xml#/FTL[1]/text[531]/text()"
+    },
+    {
+      "alias": "event_DISTRESS_STATION_FIRE_c4_text",
+      "reason": "Source it for the variable Rock does not establish male gender. Repeat the role in place of avoidable он; retain size/speed surprise and extinguisher action.",
+      "replacement": "Ваш солдат-рок прорывается через шлюз прямо в огонь. Вы и представить не могли, что кто-то столь крупный способен двигаться так быстро. Рок распыляет как можно больше огнетушащего вещества в самом сердце пожара, и в конце концов пламя начинает стихать.",
+      "id": "data/text_events.xml#/FTL[1]/text[532]/text()"
+    },
+    {
+      "alias": "event_DONOR_BLACK_RAVEN_SLUG_2_text",
+      "reason": "Победа за ним adds a fixed masculine pronoun for the player's variable Slug. Preserve victorious appearance and the crew actor without that pronoun.",
+      "replacement": "Взгляд вашего слизня стекленеет, пока оба телепата сосредоточиваются. Вы ничем не можете помочь, но вскоре ваш товарищ стряхивает оцепенение и, похоже, одерживает победу.",
+      "id": "data/text_events.xml#/FTL[1]/text[550]/text()"
+    },
+    {
+      "alias": "event_DONOR_PLAGUE_LIST_2_text",
+      "reason": "The source lone survivor does not assert the sole survivor or a male person. Preserve solitary hiding behind a self-locked door, escort, hoped recovery and usefulness while removing avoidable past agreement and personal pronouns. The generic survivor noun remains a grammatical role, not sex evidence.",
+      "replacement": "По станции разбросаны человеческие тела. Вы находите источник сигнала: в кладовой за запертой изнутри дверью прячется кто-то из уцелевших. Вы поспешно уводите выжившего на корабль, надеясь на выздоровление и посильную помощь.",
+      "id": "data/text_events.xml#/FTL[1]/text[562]/text()"
+    },
+    {
+      "alias": "event_DONOR_PONY_c1_c4_c1_text",
+      "reason": "The rescued Engi uses it, not a male pronoun. Retain finding/deactivation, shuttle power, revival, reboot, self-repair and voluntary recruitment with role nouns instead of его/он.",
+      "replacement": "Следуя указаниям, вы находите древний корабль энги. Внутри — отключённый энги. Вы подаёте питание с шаттла, чтобы вернуть энги к жизни. Через некоторое время энги перезагружается, восстанавливает себя и предлагает войти в ваш экипаж.",
+      "id": "data/text_events.xml#/FTL[1]/text[581]/text()"
+    }
+  ],
+  "status": "findings-recorded"
+}
