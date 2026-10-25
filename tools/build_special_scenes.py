@@ -102,7 +102,8 @@ cases = [
          'Escaped XML substitution preserves all format arguments and the exact control skeleton.',
          'Dropping or renumbering an argument, or converting a literal escape into unrelated text, fails.'),
     case('ftl-slug-hiss', 'Slug sibilants and a legacy hiss-only text list', 'speech-typography',
-         ['BOARDERS_PIRATE'], lambda r: bool(re.search(r's{3,}', r['source'], re.I)),
+         ['BOARDERS_PIRATE', 'NEBULA_SLUG_CHOOSE_DEATH', 'NEBULA_SLUG_FAKE_STORE'],
+         lambda r: bool(re.search(r's{3,}', r['source'], re.I)),
          'Sibilant spellings mark Slug speech; the legacy hiss-only list is not ordinary text and its reachability is unknown.',
          'Choose a readable locale speech convention consistently; keep labels distinct from event IDs. No image output is in scope.',
          'The moon-quiz feedback and other Slug dialogue retain a consistent recognizable voice.',
@@ -125,7 +126,33 @@ cases = [
          'Initial apparent collision remains ambiguous. Engi dialogue reveals a personal union through euphemism and embarrassment; only post-combat explanation describes constructing a new vessel. Both destroyed and deadCrew lead to the same explanation.',
          'Translate the complete setup, choices, Engi explanation and aftermath without adding explicit sexual detail or revealing the ship-building purpose early.',
          'Engi-gated peaceful choice retains its reward; destructive and crew-defeat paths retain their common aftermath.',
-         'Prematurely calling the initial scene reproduction, removing the euphemism, or altering branch/reward controls fails.')
+         'Prematurely calling the initial scene reproduction, removing the euphemism, or altering branch/reward controls fails.'),
+    case('ftl-zoltan-peace-test', 'Peace dialogue test and disguised Rebel encounter', 'branch-dependent-dialogue',
+         ['ZOLTAN_PEACE_QUEST', 'ZOLTAN_PEACE_QUEST2', 'ZOLTAN_PEACE_QUEST_REWARD'],
+         lambda r: 'ZOLTAN_PEACE_QUEST' in r['attributes'].get('name', ''),
+         'Listen at the first encounter. At the second, hail, propose reconciliation without war, then affirm progress without bloodshed. Exile, threat and unity demands remain distinct losing answers; do not reveal the disguise early.',
+         'Prepare the complete conversation, four hostile alternatives, reveal, rewards and reachable ship aftermath together. Preserve reward variants and neutral Envoy identity.',
+         'The one reconciliation/bloodshed route reaches the reward; both reward variants unlock ship 7, and the second recruits name_Envoy.',
+         'Making the unity demand equivalent to reconciliation or exposing the Zoltan disguise before the source reveal fails.'),
+    case('ftl-robert-bug-reveal', 'Debugging misunderstanding and Robert Smith identity', 'technical-wordplay-and-reveal',
+         ['CONFUSED_MANTIS', 'CONFUSED_MANTIS_DEFAULT', 'CONFUSED_MANTIS_HOME'],
+         lambda r: 'CONFUSED_MANTIS' in r['attributes'].get('name', ''),
+         'Engi initially suggest a technical bug/debugging problem; the next line reveals a Mantis who believes he is human. Preserve his reported belief, Robert Smith name, family/older-brother information and class=mantis recruitment.',
+         'Use Russian computer-fault vocabulary before the reveal and Engi clinical wording afterwards; do not turn the Mantis into an object or rationalize away the human-family account.',
+         'The refusal still concerns programming; Human contact reassures him, Mantis contact causes fear, and home recruitment remains name_RobertSmith/class=mantis.',
+         'Revealing an insect in the opening debugging request, presenting his self-identification as narrator-confirmed biology, or changing his species fails.'),
+    case('ftl-zoltan-delirium', 'Nonsensical Zoltan transmission and combat', 'deliberate-nonsense',
+         ['ZOLTAN_FIGHT'], lambda r: r['attributes'].get('name', '') == 'text_ZOLTAN_FIGHT_1',
+         'Rotational day, emaciated fever and interrupted reason are deliberate incoherence. The following narration identifies a fictional condition before the attack.',
+         'Preserve semantic nonsense and the interrupted sentence; coherent neighbouring variants and aftermath remain coherent.',
+         'The nonsensical quote is still inexplicable in Russian and still followed by an attack.',
+         'Repairing it into a sensible astronomical or medical explanation fails.'),
+    case('ftl-great-eye', 'Great Eye prophecy and divergent consequences', 'prophetic-register-and-feedback',
+         ['NEBULA_ZOLTAN_EYE'], lambda r: 'NEBULA_ZOLTAN_EYE' in r['attributes'].get('name', ''),
+         'Just deserts promises deserved consequences rather than a guaranteed gift. Preserve the scriptural refusal, healing, scrap and reverse-aging disappearance, with cloning still unavailable.',
+         'Translate the entire approach/refusal/feedback group; retain prophetic register, ambiguity of the monolith and neutral elder identity.',
+         'All four listed consequences keep their distinct meaning; no future and no physical existence remain separate outcomes.',
+         'Promising only a beneficial reward, treating reverse aging as normal aging, or reviving the vanished crewmember fails.')
 ]
 
 # The exact shipped logic is the test subject; these checks are not a game simulation.
@@ -159,6 +186,20 @@ union_ship = definitions['ENGI_SEX_SHIP'][0][2]
 assert [union_ship.find(tag + '/choice/event').attrib['load'] for tag in ['destroyed', 'deadCrew']] == ['ENGI_SEX_SHIP_DONE'] * 2
 store_list = next(node for _, _, node in definitions['STORE_CRYSTAL'] if node.tag == 'textList')
 assert [n.attrib['id'] for n in store_list] == ['text_STORE_CRYSTAL_' + str(i) for i in [1, 2, 3, 4, 1, 2, 5, 6]]
+peace = definitions['ZOLTAN_PEACE_QUEST2'][0][2]
+talk = peace.findall('choice')[1].find('event')
+assert len(talk.findall('choice')) == 3
+reconcile = talk.findall('choice')[0].find('event')
+assert len(reconcile.findall('choice')) == 2
+assert reconcile.findall('choice')[1].find('event/choice/event').attrib == {'load': 'ZOLTAN_PEACE_QUEST_REWARD'}
+hostile = [peace.findall('choice')[0].find('event'), reconcile.findall('choice')[0].find('event')]
+hostile += [c.find('event') for c in talk.findall('choice')[1:]]
+assert all(node.find('ship').attrib == {'hostile': 'true'} for node in hostile)
+peace_rewards = definitions['ZOLTAN_PEACE_QUEST_REWARD'][0][2].findall('event')
+assert [e.find('unlockShip').attrib for e in peace_rewards] == [{'id': '7'}] * 2
+assert peace_rewards[1].find('crewMember').attrib == {'amount': '1', 'class': 'energy', 'all_skills': '2', 'id': 'name_Envoy'}
+robert = definitions['CONFUSED_MANTIS_HOME'][0][2]
+assert robert.findall('choice')[0].find('event/crewMember').attrib == {'amount': '1', 'class': 'mantis', 'id': 'name_RobertSmith'}
 
 # Replace illustrative unknown starts with actual complete named roots from nameEvents.xml.
 dynamic = next(c for c in cases if c['id'] == 'ftl-dynamic-crew')
@@ -181,6 +222,8 @@ registry = {'schemaVersion': 1, 'game': 'FTL 1.6.13 / Steam build 4710954',
                                  'translatorPurchase': 'passed: living Lanius recruit and -40 scrap',
                                  'engiUnion': 'passed: Engi-gated reward and two shared aftermath routes',
                                  'crystalStore': 'passed: all six keys and original eight-entry weighting',
+                                 'peaceDialogue': 'passed: one reward route, four hostile alternatives, two ship-7 reward variants',
+                                 'robertRecruitment': 'passed: name_RobertSmith remains class=mantis',
                                  'runtime': 'not-run'}}
 # Supporting official wording is evidence, never the replacement English source.
 comparison_keys = ['event_SECRET_WORD_ABADOTH_CONCLUSION_c2_choice',

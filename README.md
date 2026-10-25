@@ -1,12 +1,14 @@
 # FTL localization assets
 
-Independent Russian text localization is in progress under `localization/PROCESS.md` and `localization/checkpoint.json`. It uses the pinned English assets and accepted glossary, with the owner's approved local Tuco rule. The owner chose text-only delivery and accepted unverified rendering; do not launch the game for this assignment. The extraction baseline below remains the source reference.
+Independent Russian text localization is in progress under `localization/PROCESS.md` and `localization/checkpoint.json`. It uses the pinned English assets and accepted glossary, with the owner's approved local Tuco and Kaaazthwak rules. The owner chose text-only delivery and accepted unverified rendering; do not launch the game for this assignment. The extraction baseline below remains the source reference.
 
 Read-only extraction for the installed macOS **FTL 1.6.13**, Steam build `4710954`, including Advanced Edition. Canonical project: `/Users/antonkrutov/Desktop/FTL`.
 
 The extraction baseline documents assets without modifying the installed game. The current Russian assignment translates the extracted text; it does not install or launch the game or establish renderer readiness.
 
 Authoring batches live in `localization/ru/batches/`; `localization/ru/status.json` records exact progress and batch hashes. Run `python3 tools/localize_text.py validate` to verify input pins, source identity, formatting tokens and prepared special-scene wording. Run `python3 tools/localize_text.py build` to produce draft XML and the parallel corpus under `localization/ru/generated/`. Incomplete drafts are not a finished localization, and author preparation is not an independent semantic audit.
+
+All **5,496** source units now have directly authored Russian text. Deterministic preflight and two-build reproducibility passed; full semantic reading and independent review are still pending. The immutable editorial baseline and read receipts live in `localization/ru/audit/semantic-001/`. `tools/audit_ru.py` records explicit author review; it does not generate wording or certify independent acceptance.
 
 ## Deliverables
 
@@ -19,7 +21,7 @@ Authoring batches live in `localization/ru/batches/`; `localization/ru/status.js
 - `localization-assets/official/`: nine keyed official-text reference exports. The original `names.xml` and complete field manifest also retain every official crew-name pool.
 - `localization-assets/archive-inventory.json`: all **3,218** archive entries, source offsets, exact hashes, extraction decisions and exclusions.
 - `localization-assets/text-references.json`: exact display-reference inventory; **zero** unresolved references to English table keys.
-- `localization-assets/special-scenes.json` and `SPECIAL-SCENES.md`: nine bounded special-scene groups, exact source bindings, XML dependencies and acceptance scenarios.
+- `localization-assets/special-scenes.json` and `SPECIAL-SCENES.md`: thirteen bounded special-scene groups, exact source bindings, XML dependencies and acceptance scenarios.
 - `localization-assets/official-reference-analysis.json`: inspected Russian/Japanese/German examples and the Russian password-label defect.
 - `localization-assets/manifest.json`, `platform-manifest.json`, `resource-graph.json`, `validation.json`: provenance, counts, tool/runtime boundaries and verification results.
 - `dist/ftl-1.6.13-localization-assets.zip`: the complete extraction, records, recipe and tools, with package checksums in `dist/`.

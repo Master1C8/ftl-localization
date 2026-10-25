@@ -1,0 +1,171 @@
+{
+  "boundary": "Actual author source-target read of new full-group dependencies and restrained hiss adaptation. No full-corpus or independent audit claimed.",
+  "case": "ftl-slug-hiss",
+  "caseUnits": 135,
+  "registrySha256": "90a716ffbac3c8453ba75e9d6241d652ba34b1d3ffd05066176ddcf7527917b8",
+  "addedRows": [
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2340]/text()",
+      "alias": "ship_JELLY_STATUS_HACKING_deadCrew_text",
+      "source": "With their crew dead, you quickly shut off their hacking module and your system returns to normal. You strip the ship.",
+      "target": "Экипаж врага мёртв. Вы быстро отключаете модуль взлома, и система возвращается в норму. Вы разбираете корабль."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2341]/text()",
+      "alias": "ship_JELLY_STATUS_HACKING_destroyed_text",
+      "source": "The Slug ship breaks apart and their hacking module is destroyed. You collect what you can.",
+      "target": "Корабль слизней разваливается, и модуль взлома уничтожен. Вы собираете всё полезное."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2346]/text()",
+      "alias": "ship_JELLY_STATUS_OXYGEN_deadCrew_text",
+      "source": "With their crew dead, you quickly shut off their hacking module and your systems return to normal. You strip the ship.",
+      "target": "Экипаж врага мёртв. Вы быстро отключаете модуль взлома, и системы возвращаются в норму. Вы разбираете корабль."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2347]/text()",
+      "alias": "ship_JELLY_STATUS_OXYGEN_destroyed_text",
+      "source": "The Slug ship breaks apart and your systems return to normal. You collect what you can.",
+      "target": "Корабль слизней разваливается, и системы возвращаются в норму. Вы собираете всё полезное."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2350]/text()",
+      "alias": "ship_JELLY_STATUS_SHIELDS_deadCrew_text",
+      "source": "With their crew dead, you quickly shut off their hacking module and your shields return to normal. You strip the ship.",
+      "target": "Экипаж врага мёртв. Вы быстро отключаете модуль взлома, и щиты возвращаются в норму. Вы разбираете корабль."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2351]/text()",
+      "alias": "ship_JELLY_STATUS_SHIELDS_destroyed_text",
+      "source": "The Slug ship breaks apart and your shields return to normal. You collect what you can.",
+      "target": "Корабль слизней разваливается, и щиты возвращаются в норму. Вы собираете всё полезное."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2352]/text()",
+      "alias": "ship_JELLY_STATUS_WEAPONS_deadCrew_text",
+      "source": "With their crew dead, you quickly shut off their hacking module and your weapon system returns to normal. You strip the ship.",
+      "target": "Экипаж врага мёртв. Вы быстро отключаете модуль взлома, и система оружия возвращается в норму. Вы разбираете корабль."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2353]/text()",
+      "alias": "ship_JELLY_STATUS_WEAPONS_destroyed_text",
+      "source": "The Slug ship breaks apart and your weapon system returns to normal. You collect what you can.",
+      "target": "Корабль слизней разваливается, и система оружия возвращается в норму. Вы собираете всё полезное."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2524]/text()",
+      "alias": "event_NEBULA_SLUG_CHOOSE_DEATH_c1_choice",
+      "source": "Shields.",
+      "target": "Щиты."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2525]/text()",
+      "alias": "event_NEBULA_SLUG_CHOOSE_DEATH_c1_text",
+      "source": "\"Very good then!\" Your shield power suddenly drops and they charge.",
+      "target": "«Очень хорошо!» Мощность щитов вдруг падает, и они бросаются в атаку."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2526]/text()",
+      "alias": "event_NEBULA_SLUG_CHOOSE_DEATH_c2_choice",
+      "source": "Oxygen.",
+      "target": "Кислород."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2528]/text()",
+      "alias": "event_NEBULA_SLUG_CHOOSE_DEATH_c3_choice",
+      "source": "Weapons.",
+      "target": "Оружие."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2529]/text()",
+      "alias": "event_NEBULA_SLUG_CHOOSE_DEATH_c3_text",
+      "source": "\"Your acceptance of death is almosst admirable... Almosst.\" Your weapons system registers a hacking module. You hardly have time to respond before they attack.",
+      "target": "«Ваше с-с-согласие умереть почти восхищает… Почти». Система оружия фиксирует модуль взлома. Вы едва успеваете отреагировать до атаки."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2530]/text()",
+      "alias": "event_NEBULA_SLUG_CHOOSE_DEATH_c4_choice",
+      "source": "Offer 35 scrap to leave you alone.",
+      "target": "Предложить 35 ед. лома за покой."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2532]/text()",
+      "alias": "event_NEBULA_SLUG_CHOOSE_DEATH_c5_choice",
+      "source": "(Hacking System) Counter any hack attempt.",
+      "target": "(Система взлома) Отразить любую попытку взлома."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2538]/text()",
+      "alias": "event_NEBULA_SLUG_FAKE_STORE_LEAVING_1_text",
+      "source": "\"Very well... Impatient alienss...\" You prepare to jump.",
+      "target": "«Что ж… Нетерпеливые чужаки-с-с…» Вы готовитесь к прыжку."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2539]/text()",
+      "alias": "event_NEBULA_SLUG_FAKE_STORE_LEAVING_2_text",
+      "source": "You prepare to leave but notice noises in your ship. It looks like the merchant was trying to stall you while they hacked into your systems. You barely have time to order a red alert before a military ship flies through the clouds intent on your destruction!",
+      "target": "Вы готовитесь уйти, но замечаете шум на борту. Похоже, торговец тянул время, пока взламывали системы. Вы едва приказываете объявить боевую тревогу, как из облаков вылетает военный корабль с намерением вас уничтожить!"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2540]/text()",
+      "alias": "event_NEBULA_SLUG_FAKE_STORE_LIST_1_text",
+      "source": "\"Great. Let me show you our waress. It's not often I meet patient alienss, have this complimentary fuel as well.\"",
+      "target": "«Прекрас-с-сно. Покажу наши товары. Не час-с-сто встречаются терпеливые чужаки. Возьмите заодно бесплатное топливо»."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2543]/text()",
+      "alias": "event_NEBULA_SLUG_FAKE_STORE_c1_choice",
+      "source": "Decline.",
+      "target": "Отказаться."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2545]/text()",
+      "alias": "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c1_c1_choice",
+      "source": "Not a problem.",
+      "target": "Без проблем."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2546]/text()",
+      "alias": "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c1_c2_choice",
+      "source": "Forget this.",
+      "target": "Ну его."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2547]/text()",
+      "alias": "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c1_choice",
+      "source": "Understood.",
+      "target": "Понятно."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2549]/text()",
+      "alias": "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c2_text",
+      "source": "\"Fine... Not everyone appreciates good dealss...\"",
+      "target": "«Ладно… Не вс-с-се ценят хорошие с-с-сделки…»"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2550]/text()",
+      "alias": "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c3_choice",
+      "source": "(Slug crewmember) Our Slug senses someone aboard the ship. Investigate it.",
+      "target": "(Член экипажа — слизень) Наш слизень чувствует кого-то на борту. Проверить."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2551]/text()",
+      "alias": "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c3_text",
+      "source": "It looks like the merchant was trying to stall you while someone teleported on board. You catch him before he could finish and he teleports away. You immediately prepare for battle.",
+      "target": "Похоже, торговец тянул время, пока кто-то телепортировался на борт. Вы застаёте злоумышленника до завершения дела, и он телепортируется прочь. Вы немедленно готовитесь к бою."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2552]/text()",
+      "alias": "event_NEBULA_SLUG_FAKE_STORE_c2_c1_choice",
+      "source": "Continue.",
+      "target": "Продолжить."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2554]/text()",
+      "alias": "event_NEBULA_SLUG_FAKE_STORE_c2_choice",
+      "source": "Ask to see the goods.",
+      "target": "Попросить показать товар."
+    }
+  ],
+  "runtime": "not-run; owner text-only scope"
+}

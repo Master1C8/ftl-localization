@@ -23,5 +23,27 @@
     "route": "Prepared all six store variants and complete ENGI_SEX dependencies, including both combat aftermaths. Preserved initial ambiguity, euphemism and source negation distinction.",
     "reviewDelta": "localization/ru/history/2026-10-25-crystal-and-engi-scenes/reviewed-preparation.json",
     "runtime": "not-run; owner text-only scope"
+  },
+  {
+    "id": "slug-light-hiss-and-full-event-dependencies",
+    "status": "prepared-and-author-reviewed-text-only",
+    "sourceInventoryChanged": false,
+    "affectedCase": "ftl-slug-hiss",
+    "finding": "Narrative reading found light doubled-s hissing outside the initial s{3,} candidate selector.",
+    "repairSelector": "Complete named NEBULA_SLUG_CHOOSE_DEATH and NEBULA_SLUG_FAKE_STORE dependency groups, alongside existing occurrences.",
+    "reviewDelta": "localization/ru/history/2026-10-25-slug-voice-closure/reviewed-delta.json"
+  },
+  {
+    "id": "peace-test-robert-bug-delirium-and-great-eye",
+    "status": "prepared-and-author-reviewed-text-only",
+    "sourceInventoryChanged": false,
+    "affectedCases": [
+      "ftl-zoltan-peace-test",
+      "ftl-robert-bug-reveal",
+      "ftl-zoltan-delirium",
+      "ftl-great-eye"
+    ],
+    "finding": "Narrative reading exposed an ethical dialogue success route, computer-bug/Mantis reveal, deliberate incoherence and prophecy with divergent consequences.",
+    "reviewDelta": "localization/ru/history/2026-10-25-zoltan-and-robert-scenes/reviewed-preparation.json"
   }
 ]

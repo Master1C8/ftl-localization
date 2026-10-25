@@ -5,9 +5,11 @@ import collections
 import csv
 import hashlib
 import json
+import os
 from pathlib import Path
 import re
 import sys
+import tempfile
 from xml.sax.saxutils import escape, quoteattr
 import xml.etree.ElementTree as ET
 
@@ -83,10 +85,18 @@ def verify_scene_bindings(translations):
             assert translations.get(source_id) == target, 'Special-scene target changed; review delta: ' + source_id
 
 
-def build(rows, translations):
-    verify_scene_bindings(translations)
-    generated = OUT / 'generated'
-    generated.mkdir(parents=True, exist_ok=True)
+def write_exports(rows, translations, generated, fail_after=None):
+    writes = 0
+
+    def put(relative, data):
+        nonlocal writes
+        path = generated / relative
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(data)
+        writes += 1
+        if writes == fail_after:
+            raise RuntimeError('Injected export failure after write ' + str(writes))
+
     by_file = collections.defaultdict(list)
     for row in rows:
         if row['id'] in translations and row['file'].startswith('data/'):
@@ -102,23 +112,96 @@ def build(rows, translations):
                 encoded = escape(value, {'"': '&quot;'} if quote == '"' else {"'": '&apos;'}).encode()
             result = result[:row['byteStart']] + encoded + result[row['byteEnd']:]
         candidates_match(name, original, result)
-        path = generated / 'source-field-replacements' / name
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_bytes(result)
+        put(Path('source-field-replacements') / name, result)
     tree = ET.Element('FTL')
     for row in rows:
         if row['file'].startswith('data/text_') and row['id'] in translations:
             ET.SubElement(tree, 'text', {'name': row['alias'], 'language': 'ru'}).text = translations[row['id']]
-    (generated / 'text-ru.vnrevival.xml').write_bytes(ET.tostring(tree, encoding='utf-8', xml_declaration=True))
-    with (generated / 'corpus.jsonl').open('w') as stream:
-        for row in rows:
-            if row['id'] in translations:
-                stream.write(json.dumps({'id': row['id'], 'alias': row['alias'], 'file': row['file'], 'source': row['source'], 'translation': translations[row['id']]}, ensure_ascii=False) + '\n')
+    put('text-ru.vnrevival.xml', ET.tostring(tree, encoding='utf-8', xml_declaration=True))
+    corpus = [{'id': r['id'], 'alias': r['alias'], 'file': r['file'], 'source': r['source'],
+               'translation': translations[r['id']]} for r in rows if r['id'] in translations]
+    put('corpus.jsonl', ''.join(json.dumps(r, ensure_ascii=False) + '\n' for r in corpus).encode())
+    platform = {r['key']: translations[r['id']] for r in rows if 'key' in r and r['id'] in translations}
+    put('platform-macos-ru.json', (json.dumps(platform, ensure_ascii=False, indent=2) + '\n').encode())
+
+
+def export_binding(rows, translations, batches):
+    return {'locale': 'ru', 'totalUnits': len(rows), 'translatedUnits': len(translations),
+            'complete': len(rows) == len(translations), 'batches': batches,
+            'sourceInventorySha256': sha(SOURCE.read_bytes()),
+            'platformInventorySha256': sha((ROOT / 'localization-assets/platform-macos.jsonl').read_bytes()),
+            'glossaryManifestSha256': sha((ROOT / 'localization/glossary/manifest.json').read_bytes()),
+            'specialRegistrySha256': sha((ROOT / 'localization-assets/special-scenes.json').read_bytes()),
+            'specialDecisionsSha256': sha((OUT / 'special-scene-decisions.json').read_bytes()),
+            'builderSha256': sha(Path(__file__).read_bytes()),
+            'extractorSha256': sha((ROOT / 'tools/extract_assets.py').read_bytes())}
+
+
+def verify_exports(path, expected_binding=None):
+    manifest = json.loads((path / 'manifest.json').read_text())
+    binding = manifest['inputs']
+    if expected_binding is not None:
+        assert binding == expected_binding, 'Export inputs do not match current authored inputs'
+    assert manifest['snapshot'] == sha(json.dumps(binding, sort_keys=True, ensure_ascii=False).encode())
+    actual_paths = {str(p.relative_to(path)) for p in path.rglob('*') if p.is_file() and p.name != 'manifest.json'}
+    assert actual_paths == set(manifest['outputs']), 'Export file set changed'
+    for name, expected in manifest['outputs'].items():
+        data = (path / name).read_bytes()
+        assert sha(data) == expected['sha256'] and len(data) == expected['bytes'], 'Export content changed: ' + name
+    corpus = [json.loads(line) for line in (path / 'corpus.jsonl').read_text().splitlines()]
+    assert len(corpus) == binding['translatedUnits'] == len({r['id'] for r in corpus})
+    return manifest
+
+
+def select_export_snapshot(current, destination):
+    pending = current.parent / '.generated-link-next'
+    assert not pending.exists() and not pending.is_symlink(), 'Unreconciled pending export link'
+    assert not current.exists() or current.is_dir() or current.is_symlink(), 'Unexpected export selector file'
+    legacy = None
+    if current.is_dir() and not current.is_symlink():
+        legacy = destination.parent / ('legacy-' + sha((current / 'corpus.jsonl').read_bytes()))
+        assert not legacy.exists(), 'Legacy export destination already exists'
+        os.replace(current, legacy)
+    created_pending = False
+    try:
+        pending.symlink_to(destination.relative_to(current.parent), target_is_directory=True)
+        created_pending = True
+        os.replace(pending, current)
+    except BaseException:
+        if created_pending and pending.is_symlink():
+            pending.unlink()
+        if legacy is not None and not current.exists() and not current.is_symlink():
+            os.replace(legacy, current)
+        raise
+
+
+def build(rows, translations, batches, fail_after=None):
+    verify_scene_bindings(translations)
+    binding = export_binding(rows, translations, batches)
+    snapshot = sha(json.dumps(binding, sort_keys=True, ensure_ascii=False).encode())
+    runs = OUT / 'generated-runs'
+    runs.mkdir(parents=True, exist_ok=True)
+    destination = runs / snapshot
+    with tempfile.TemporaryDirectory(prefix='.generated-staging-', dir=OUT) as temporary:
+        staging = Path(temporary)
+        write_exports(rows, translations, staging, fail_after)
+        outputs = {str(p.relative_to(staging)): {'sha256': sha(p.read_bytes()), 'bytes': p.stat().st_size}
+                   for p in sorted(staging.rglob('*')) if p.is_file()}
+        manifest = {'schemaVersion': 1, 'snapshot': snapshot, 'inputs': binding, 'outputs': outputs,
+                    'boundary': 'Static text exports only; native consumption, locale wiring and rendering not verified.'}
+        (staging / 'manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n')
+        verify_exports(staging, binding)
+        if destination.exists():
+            assert verify_exports(destination, binding) == manifest, 'Rebuild is not byte-reproducible'
+        else:
+            os.replace(staging, destination)
+    select_export_snapshot(OUT / 'generated', destination)
+    return manifest
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('action', choices=['show', 'validate', 'build'])
+    parser.add_argument('action', choices=['show', 'validate', 'build', 'verify-export'])
     parser.add_argument('--file')
     parser.add_argument('--start', type=int, default=0)
     parser.add_argument('--limit', type=int, default=60)
@@ -138,20 +221,38 @@ def main():
             print(json.dumps([row['alias'], row['source']], ensure_ascii=False))
         print('Remaining selected units:', len(selected), file=sys.stderr)
         return
+    binding = export_binding(rows, translated, batches)
+    if args.action == 'verify-export':
+        verify_scene_bindings(translated)
+        manifest = verify_exports(OUT / 'generated', binding)
+        print(json.dumps({'snapshot': manifest['snapshot'], 'outputs': len(manifest['outputs']),
+                          'translatedUnits': len(translated), 'complete': binding['complete']}, indent=2))
+        return
     if args.action == 'build':
-        build(rows, translated)
+        build(rows, translated, batches)
     else:
         verify_scene_bindings(translated)
     status = {'locale': 'ru', 'sourceInventorySha256': sha(SOURCE.read_bytes()),
               'glossaryManifestSha256': sha((ROOT / 'localization/glossary/manifest.json').read_bytes()),
               'translatedAndAuthorEdited': len(translated), 'total': len(rows), 'batches': batches,
               'fullSemanticAudit': 'not-run', 'independentDiffAudit': 'not-run', 'runtime': 'not-run: owner accepted text-only scope'}
+    receipt = OUT / 'audit/current.json'
+    if receipt.exists():
+        audit = json.loads(receipt.read_text())
+        if audit['acceptedInputs'] == binding:
+            status['fullSemanticAudit'] = audit['fullSemanticAudit']
+            status['independentDiffAudit'] = audit['independentDiffAudit']
+        else:
+            status['fullSemanticAudit'] = 'needs-review: audit input binding changed; retain immutable evidence'
+            status['independentDiffAudit'] = 'needs-review: audit input binding changed'
+    status['exportInputFingerprint'] = sha(json.dumps(binding, sort_keys=True, ensure_ascii=False).encode())
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / 'status.json').write_text(json.dumps(status, ensure_ascii=False, indent=2) + '\n')
     checkpoint = ROOT / 'localization/checkpoint.json'
     state = json.loads(checkpoint.read_text())
     state['locales']['ru']['translatedAndEdited'] = len(translated)
-    state['locales']['ru']['phase'] = 'special-scene-preparation' if not (OUT / 'special-scene-decisions.json').exists() else 'translate-edit'
+    if state['locales']['ru']['phase'] not in {'editorial', 'package', 'delivery'}:
+        state['locales']['ru']['phase'] = 'special-scene-preparation' if not (OUT / 'special-scene-decisions.json').exists() else 'translate-edit'
     checkpoint.write_text(json.dumps(state, ensure_ascii=False, indent=2) + '\n')
     print(json.dumps({k:v for k,v in status.items() if k != 'batches'}, ensure_ascii=False, indent=2))
 

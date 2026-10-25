@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "locale": "ru",
-  "registrySha256": "73cc9c7c9036b26b15d9547ff7e0fbdf61e9106f4610f0fe4eb2fa90df75437b",
+  "registrySha256": "2163322f4577aaafea43bf75f7c482a21c887cc6f5194ae1de985133c1da8779",
   "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
   "glossaryManifestSha256": "1fbca64966191ab29f8205f3bed99613cac973ee0beac8e7b8897fcfb768f859",
   "targetBatches": [
@@ -69,6 +69,31 @@
       "path": "localization/ru/batches/036-special-crystal-translator-and-engi-union.json",
       "sha256": "12d12729365ae8d1908ff8fa7f9182726784c15e4827619015dd9d2717e2cef6",
       "entries": 16
+    },
+    {
+      "path": "localization/ru/batches/052-events-ship-aftermath-a.json",
+      "sha256": "70be4eef10debb38603c2496796269c10a9b75c13fe1b7fc0f6ab7bbef8199f2",
+      "entries": 76
+    },
+    {
+      "path": "localization/ru/batches/054-events-ship-aftermath-and-battlefield.json",
+      "sha256": "4d3bc5a139569b8f063047f400bd510ce01e6749ed838fcaf421e8d6bc769fd7",
+      "entries": 66
+    },
+    {
+      "path": "localization/ru/batches/055-events-slug-extortion-and-trade.json",
+      "sha256": "06025055d0d75c47c055474add9c1dfb6874be5ad6b646904d7bdee79ca013c1",
+      "entries": 84
+    },
+    {
+      "path": "localization/ru/batches/057-events-zoltan-eye-and-customs.json",
+      "sha256": "881e842efd48ae45c93129a2c45825f8d8ca924f356d7a577b1ff57bf112e0d5",
+      "entries": 67
+    },
+    {
+      "path": "localization/ru/batches/058-special-peace-bug-and-delirium.json",
+      "sha256": "c91317ca171db441af6210ccb1fbac7377f0a7bb3d6b192d9dbf51893c6f227d",
+      "entries": 61
     }
   ],
   "cases": [
@@ -3124,7 +3149,7 @@
     },
     {
       "id": "ftl-slug-hiss",
-      "decision": "Use moderate s-s-s or sh-sh-sh stretching where the Russian word supports it. Preserve readability and meaning. The standalone hiss is Cyrillic; two NOLOC placeholder strings ssss and Fsss intentionally remain exact.",
+      "decision": "Use moderate s-s-s or sh-sh-sh stretching where the Russian word supports it. Preserve readability and meaning. The standalone hiss is Cyrillic; two NOLOC placeholder strings ssss and Fsss intentionally remain exact. Complete named CHOOSE_DEATH and FAKE_STORE dependency groups also bind light doubled-s hissing and ordinary choices/aftermath; no change to their mechanical branches.",
       "sourceIds": [
         "data/blueprints.xml#/FTL[1]/weaponBlueprint[1]/desc[1]/text()",
         "data/blueprints.xml#/FTL[1]/weaponBlueprint[1]/tooltip[1]/text()",
@@ -3190,19 +3215,46 @@
         "data/text_events.xml#/FTL[1]/text[1987]/text()",
         "data/text_events.xml#/FTL[1]/text[1988]/text()",
         "data/text_events.xml#/FTL[1]/text[2333]/text()",
+        "data/text_events.xml#/FTL[1]/text[2340]/text()",
+        "data/text_events.xml#/FTL[1]/text[2341]/text()",
+        "data/text_events.xml#/FTL[1]/text[2346]/text()",
+        "data/text_events.xml#/FTL[1]/text[2347]/text()",
+        "data/text_events.xml#/FTL[1]/text[2350]/text()",
+        "data/text_events.xml#/FTL[1]/text[2351]/text()",
+        "data/text_events.xml#/FTL[1]/text[2352]/text()",
+        "data/text_events.xml#/FTL[1]/text[2353]/text()",
         "data/text_events.xml#/FTL[1]/text[2399]/text()",
         "data/text_events.xml#/FTL[1]/text[2404]/text()",
         "data/text_events.xml#/FTL[1]/text[2452]/text()",
         "data/text_events.xml#/FTL[1]/text[2456]/text()",
+        "data/text_events.xml#/FTL[1]/text[2524]/text()",
+        "data/text_events.xml#/FTL[1]/text[2525]/text()",
+        "data/text_events.xml#/FTL[1]/text[2526]/text()",
         "data/text_events.xml#/FTL[1]/text[2527]/text()",
+        "data/text_events.xml#/FTL[1]/text[2528]/text()",
+        "data/text_events.xml#/FTL[1]/text[2529]/text()",
+        "data/text_events.xml#/FTL[1]/text[2530]/text()",
         "data/text_events.xml#/FTL[1]/text[2531]/text()",
+        "data/text_events.xml#/FTL[1]/text[2532]/text()",
         "data/text_events.xml#/FTL[1]/text[2533]/text()",
         "data/text_events.xml#/FTL[1]/text[2534]/text()",
+        "data/text_events.xml#/FTL[1]/text[2538]/text()",
+        "data/text_events.xml#/FTL[1]/text[2539]/text()",
+        "data/text_events.xml#/FTL[1]/text[2540]/text()",
         "data/text_events.xml#/FTL[1]/text[2541]/text()",
         "data/text_events.xml#/FTL[1]/text[2542]/text()",
+        "data/text_events.xml#/FTL[1]/text[2543]/text()",
         "data/text_events.xml#/FTL[1]/text[2544]/text()",
+        "data/text_events.xml#/FTL[1]/text[2545]/text()",
+        "data/text_events.xml#/FTL[1]/text[2546]/text()",
+        "data/text_events.xml#/FTL[1]/text[2547]/text()",
         "data/text_events.xml#/FTL[1]/text[2548]/text()",
+        "data/text_events.xml#/FTL[1]/text[2549]/text()",
+        "data/text_events.xml#/FTL[1]/text[2550]/text()",
+        "data/text_events.xml#/FTL[1]/text[2551]/text()",
+        "data/text_events.xml#/FTL[1]/text[2552]/text()",
         "data/text_events.xml#/FTL[1]/text[2553]/text()",
+        "data/text_events.xml#/FTL[1]/text[2554]/text()",
         "data/text_events.xml#/FTL[1]/text[2555]/text()",
         "data/text_events.xml#/FTL[1]/text[2556]/text()",
         "data/text_events.xml#/FTL[1]/text[2561]/text()",
@@ -3557,6 +3609,46 @@
           "target": "Пиратский корабль уходит в прыжок в поисках добычи послабее."
         },
         {
+          "id": "data/text_events.xml#/FTL[1]/text[2340]/text()",
+          "alias": "ship_JELLY_STATUS_HACKING_deadCrew_text",
+          "target": "Экипаж врага мёртв. Вы быстро отключаете модуль взлома, и система возвращается в норму. Вы разбираете корабль."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2341]/text()",
+          "alias": "ship_JELLY_STATUS_HACKING_destroyed_text",
+          "target": "Корабль слизней разваливается, и модуль взлома уничтожен. Вы собираете всё полезное."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2346]/text()",
+          "alias": "ship_JELLY_STATUS_OXYGEN_deadCrew_text",
+          "target": "Экипаж врага мёртв. Вы быстро отключаете модуль взлома, и системы возвращаются в норму. Вы разбираете корабль."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2347]/text()",
+          "alias": "ship_JELLY_STATUS_OXYGEN_destroyed_text",
+          "target": "Корабль слизней разваливается, и системы возвращаются в норму. Вы собираете всё полезное."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2350]/text()",
+          "alias": "ship_JELLY_STATUS_SHIELDS_deadCrew_text",
+          "target": "Экипаж врага мёртв. Вы быстро отключаете модуль взлома, и щиты возвращаются в норму. Вы разбираете корабль."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2351]/text()",
+          "alias": "ship_JELLY_STATUS_SHIELDS_destroyed_text",
+          "target": "Корабль слизней разваливается, и щиты возвращаются в норму. Вы собираете всё полезное."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2352]/text()",
+          "alias": "ship_JELLY_STATUS_WEAPONS_deadCrew_text",
+          "target": "Экипаж врага мёртв. Вы быстро отключаете модуль взлома, и система оружия возвращается в норму. Вы разбираете корабль."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2353]/text()",
+          "alias": "ship_JELLY_STATUS_WEAPONS_destroyed_text",
+          "target": "Корабль слизней разваливается, и система оружия возвращается в норму. Вы собираете всё полезное."
+        },
+        {
           "id": "data/text_events.xml#/FTL[1]/text[2399]/text()",
           "alias": "ship_PIRATE_gotaway_text",
           "target": "Пиратский корабль ушёл в прыжок."
@@ -3577,14 +3669,49 @@
           "target": "Богомолы побеждены, и вы связываетесь с пострадавшим кораблём слизней. «Видите ли, — начинают они, — мы безмерно признательны, но, как бы это с-с-сказать… в данный момент у нас-с-с нет ликвидных с-с-средств, чтобы вознаградить вас-с-с»"
         },
         {
+          "id": "data/text_events.xml#/FTL[1]/text[2524]/text()",
+          "alias": "event_NEBULA_SLUG_CHOOSE_DEATH_c1_choice",
+          "target": "Щиты."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2525]/text()",
+          "alias": "event_NEBULA_SLUG_CHOOSE_DEATH_c1_text",
+          "target": "«Очень хорошо!» Мощность щитов вдруг падает, и они бросаются в атаку."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2526]/text()",
+          "alias": "event_NEBULA_SLUG_CHOOSE_DEATH_c2_choice",
+          "target": "Кислород."
+        },
+        {
           "id": "data/text_events.xml#/FTL[1]/text[2527]/text()",
           "alias": "event_NEBULA_SLUG_CHOOSE_DEATH_c2_text",
           "target": "«С-с-существо, которое выбирает удушье? Мне ли с-с-судить…» Ваше жизнеобеспечение выводят из строя и переходят в атаку."
         },
         {
+          "id": "data/text_events.xml#/FTL[1]/text[2528]/text()",
+          "alias": "event_NEBULA_SLUG_CHOOSE_DEATH_c3_choice",
+          "target": "Оружие."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2529]/text()",
+          "alias": "event_NEBULA_SLUG_CHOOSE_DEATH_c3_text",
+          "target": "«Ваше с-с-согласие умереть почти восхищает… Почти». Система оружия фиксирует модуль взлома. Вы едва успеваете отреагировать до атаки."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2530]/text()",
+          "alias": "event_NEBULA_SLUG_CHOOSE_DEATH_c4_choice",
+          "target": "Предложить 35 ед. лома за покой."
+        },
+        {
           "id": "data/text_events.xml#/FTL[1]/text[2531]/text()",
           "alias": "event_NEBULA_SLUG_CHOOSE_DEATH_c4_text",
           "target": "«У меня вс-с-сё-таки щедрое настроение…» Они забирают лом и уходят."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2532]/text()",
+          "alias": "event_NEBULA_SLUG_CHOOSE_DEATH_c5_choice",
+          "target": "(Система взлома) Отразить любую попытку взлома."
         },
         {
           "id": "data/text_events.xml#/FTL[1]/text[2533]/text()",
@@ -3597,6 +3724,21 @@
           "target": "Вас тут же вызывает грозный корабль, охраняющий станцию. «С-с-сегодня у меня щедрое настроение. Позволю вам с-с-самим выбрать смерть. Что вам меньше вс-с-сего нравится: щиты, кислород или оружие?»"
         },
         {
+          "id": "data/text_events.xml#/FTL[1]/text[2538]/text()",
+          "alias": "event_NEBULA_SLUG_FAKE_STORE_LEAVING_1_text",
+          "target": "«Что ж… Нетерпеливые чужаки-с-с…» Вы готовитесь к прыжку."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2539]/text()",
+          "alias": "event_NEBULA_SLUG_FAKE_STORE_LEAVING_2_text",
+          "target": "Вы готовитесь уйти, но замечаете шум на борту. Похоже, торговец тянул время, пока взламывали системы. Вы едва приказываете объявить боевую тревогу, как из облаков вылетает военный корабль с намерением вас уничтожить!"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2540]/text()",
+          "alias": "event_NEBULA_SLUG_FAKE_STORE_LIST_1_text",
+          "target": "«Прекрас-с-сно. Покажу наши товары. Не час-с-сто встречаются терпеливые чужаки. Возьмите заодно бесплатное топливо»."
+        },
+        {
           "id": "data/text_events.xml#/FTL[1]/text[2541]/text()",
           "alias": "event_NEBULA_SLUG_FAKE_STORE_LIST_2_text",
           "target": "«Пока мы бес-с-седовали, мой человек позволил с-с-себе отключить ваше оружие, чтобы избежать осложнений при с-с-совершении нашей… сделки…» Вы вдруг обнаруживаете, что вас взяли на прицел сразу несколько орудий, а ваше оружие не отвечает. Надо выбираться отсюда!"
@@ -3607,9 +3749,29 @@
           "target": "«С-с-спасибо. Если позволите ещё одну маленькую просьбу… умрите потише». Внезапно на корабле раздаются выстрелы. Должно быть, он тянул время, пока его сообщники пробирались к вам на борт!"
         },
         {
+          "id": "data/text_events.xml#/FTL[1]/text[2543]/text()",
+          "alias": "event_NEBULA_SLUG_FAKE_STORE_c1_choice",
+          "target": "Отказаться."
+        },
+        {
           "id": "data/text_events.xml#/FTL[1]/text[2544]/text()",
           "alias": "event_NEBULA_SLUG_FAKE_STORE_c1_text",
           "target": "«Ну что ж… Тогда мы подождём здес-с-сь». Вы осторожно отдаляетесь от их корабля и готовитесь к прыжку."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2545]/text()",
+          "alias": "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c1_c1_choice",
+          "target": "Без проблем."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2546]/text()",
+          "alias": "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c1_c2_choice",
+          "target": "Ну его."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2547]/text()",
+          "alias": "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c1_choice",
+          "target": "Понятно."
         },
         {
           "id": "data/text_events.xml#/FTL[1]/text[2548]/text()",
@@ -3617,9 +3779,34 @@
           "target": "«За товары, повреждённые пос-с-сле продажи, мы ответственности не несём. Страховки и клиентс-с-ского обслуживания не предоставляем. Возражений нет?»"
         },
         {
+          "id": "data/text_events.xml#/FTL[1]/text[2549]/text()",
+          "alias": "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c2_text",
+          "target": "«Ладно… Не вс-с-се ценят хорошие с-с-сделки…»"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2550]/text()",
+          "alias": "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c3_choice",
+          "target": "(Член экипажа — слизень) Наш слизень чувствует кого-то на борту. Проверить."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2551]/text()",
+          "alias": "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c3_text",
+          "target": "Похоже, торговец тянул время, пока кто-то телепортировался на борт. Вы застаёте злоумышленника до завершения дела, и он телепортируется прочь. Вы немедленно готовитесь к бою."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2552]/text()",
+          "alias": "event_NEBULA_SLUG_FAKE_STORE_c2_c1_choice",
+          "target": "Продолжить."
+        },
+        {
           "id": "data/text_events.xml#/FTL[1]/text[2553]/text()",
           "alias": "event_NEBULA_SLUG_FAKE_STORE_c2_c1_text",
           "target": "«Для начала… Обмена, купонов и возвратов у нас-с-с нет. Все покупки окончательны. Яс-с-сно?»"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2554]/text()",
+          "alias": "event_NEBULA_SLUG_FAKE_STORE_c2_choice",
+          "target": "Попросить показать товар."
         },
         {
           "id": "data/text_events.xml#/FTL[1]/text[2555]/text()",
@@ -6368,6 +6555,586 @@
       "positiveAndNegativeChecks": {
         "positive": "Engi-gated peaceful choice retains its reward; destructive and crew-defeat paths retain their common aftermath.",
         "negative": "Prematurely calling the initial scene reproduction, removing the euphemism, or altering branch/reward controls fails."
+      },
+      "localePreparation": "passed for text-only scope",
+      "runtime": "not-run"
+    },
+    {
+      "id": "ftl-zoltan-peace-test",
+      "decision": "Preserve the correct reconciliation/progress-without-bloodshed route and four distinct hostile alternatives. Keep the apparent Rebel identity until the reveal. Both reward variants stay separate, including neutral Envoy recruitment.",
+      "sourceIds": [
+        "data/text_events.xml#/FTL[1]/text[4]/text()",
+        "data/text_events.xml#/FTL[1]/text[2105]/text()",
+        "data/text_events.xml#/FTL[1]/text[2106]/text()",
+        "data/text_events.xml#/FTL[1]/text[2107]/text()",
+        "data/text_events.xml#/FTL[1]/text[2108]/text()",
+        "data/text_events.xml#/FTL[1]/text[2109]/text()",
+        "data/text_events.xml#/FTL[1]/text[2110]/text()",
+        "data/text_events.xml#/FTL[1]/text[2111]/text()",
+        "data/text_events.xml#/FTL[1]/text[2112]/text()",
+        "data/text_events.xml#/FTL[1]/text[2113]/text()",
+        "data/text_events.xml#/FTL[1]/text[2114]/text()",
+        "data/text_events.xml#/FTL[1]/text[2484]/text()",
+        "data/text_events.xml#/FTL[1]/text[2485]/text()",
+        "data/text_events.xml#/FTL[1]/text[2486]/text()",
+        "data/text_events.xml#/FTL[1]/text[2487]/text()",
+        "data/text_events.xml#/FTL[1]/text[2488]/text()",
+        "data/text_events.xml#/FTL[1]/text[2489]/text()",
+        "data/text_events.xml#/FTL[1]/text[2490]/text()",
+        "data/text_events.xml#/FTL[1]/text[2491]/text()",
+        "data/text_events.xml#/FTL[1]/text[2823]/text()",
+        "data/text_events.xml#/FTL[1]/text[2824]/text()",
+        "data/text_events.xml#/FTL[1]/text[2825]/text()",
+        "data/text_events.xml#/FTL[1]/text[2826]/text()",
+        "data/text_events.xml#/FTL[1]/text[2827]/text()",
+        "data/text_events.xml#/FTL[1]/text[2828]/text()",
+        "data/text_events.xml#/FTL[1]/text[2829]/text()",
+        "data/text_events.xml#/FTL[1]/text[2830]/text()",
+        "data/text_events.xml#/FTL[1]/text[2831]/text()",
+        "data/text_events.xml#/FTL[1]/text[2832]/text()",
+        "data/text_events.xml#/FTL[1]/text[2833]/text()",
+        "data/text_events.xml#/FTL[1]/text[2834]/text()",
+        "data/text_events.xml#/FTL[1]/text[2835]/text()",
+        "data/text_events.xml#/FTL[1]/text[2836]/text()",
+        "data/text_events.xml#/FTL[1]/text[2837]/text()",
+        "data/text_events.xml#/FTL[1]/text[2838]/text()",
+        "data/text_events.xml#/FTL[1]/text[2839]/text()",
+        "data/text_events.xml#/FTL[1]/text[2840]/text()",
+        "data/text_events.xml#/FTL[1]/text[2841]/text()",
+        "data/text_events.xml#/FTL[1]/text[2842]/text()",
+        "data/text_events.xml#/FTL[1]/text[2843]/text()",
+        "data/text_events.xml#/FTL[1]/text[2844]/text()",
+        "data/text_events.xml#/FTL[1]/text[2845]/text()",
+        "data/text_events.xml#/FTL[1]/text[2846]/text()",
+        "data/text_events.xml#/FTL[1]/text[2847]/text()",
+        "data/text_events.xml#/FTL[1]/text[2848]/text()",
+        "data/text_misc.xml#/FTL[1]/text[3]/text()"
+      ],
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[4]/text()",
+          "alias": "name_Envoy",
+          "target": "Посланник"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2105]/text()",
+          "alias": "text_REBEL_1",
+          "target": "Вам приходит вызов: «Наконец-то мы вас нашли. Приготовьтесь умереть!»"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2106]/text()",
+          "alias": "text_REBEL_10",
+          "target": "Маяк охраняет корабль повстанцев. Вы приказываете лечь на курс преследования и готовитесь добавить ещё одну отметку к своему боевому счёту."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2107]/text()",
+          "alias": "text_REBEL_2",
+          "target": "Небольшой корабль повстанцев пристыкован к маленькой станции. Вы стараетесь не привлекать внимания, но вас замечают. Подать питание на оружие!"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2108]/text()",
+          "alias": "text_REBEL_3",
+          "target": "Этот район патрулирует корабль повстанцев. Едва вы прибываете, он идёт в атаку."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2109]/text()",
+          "alias": "text_REBEL_4",
+          "target": "Корабль повстанцев выходит на связь: «Федеративная мразь! Давно мы этого ждали!»"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2110]/text()",
+          "alias": "text_REBEL_5",
+          "target": "Вам приходит сообщение: «Прошу прощения, командир. Ничего личного, мы выполняем приказ». Оружие корабля повстанцев приходит в боевую готовность."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2111]/text()",
+          "alias": "text_REBEL_6",
+          "target": "К тому времени, как вы замечаете корабль повстанцев за маяком, избежать боя уже невозможно."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2112]/text()",
+          "alias": "text_REBEL_7",
+          "target": "С корабля повстанцев передают: «Мы не ради того воевали, чтобы один-единственный корабль Федерации разбил наши мечты о лучшей галактике!» Говорящий берёт вас на прицел."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2113]/text()",
+          "alias": "text_REBEL_8",
+          "target": "Корабль повстанцев осторожно приближается. «Лично мне, — говорит капитан, — хотелось бы остаться с Федерацией. Но я солдат, командир, и без войны от меня никакого толку. Поднимайте щиты!»"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2114]/text()",
+          "alias": "text_REBEL_9",
+          "target": "Корабль повстанцев вызывает вас: «Когда восстание победит, увидите, насколько безопаснее станет мир при нас. Впрочем, вы уже не увидите, но смысл понятен». Они приводят оружие в боевую готовность."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2484]/text()",
+          "alias": "ship_ZOLTAN_PEACE_QUEST_ATTACK1_deadCrew_text",
+          "target": "Вы начинаете разбирать корабль и не находите ничего, что указывало бы на немирную миссию. Возможно, вы поспешили."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2485]/text()",
+          "alias": "ship_ZOLTAN_PEACE_QUEST_ATTACK1_destroyed_text",
+          "target": "Среди обломков вы невольно чувствуете вину. Это ведь наверняка была ловушка… правда?"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2486]/text()",
+          "alias": "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c1_choice",
+          "target": "Прикончить их."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2487]/text()",
+          "alias": "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c1_text",
+          "target": "Вы продолжаете атаку."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2488]/text()",
+          "alias": "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c2_choice",
+          "target": "Отпустить их."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2489]/text()",
+          "alias": "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c2_text",
+          "target": "Вы отключаете оружие. Через некоторое время корабль медленно ковыляет прочь, отвергая любую связь. Чувство вины не покидает вас."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2490]/text()",
+          "alias": "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_text",
+          "target": "Они явно не сопротивляются. Точно хотите уничтожить их?"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2491]/text()",
+          "alias": "ship_ZOLTAN_PEACE_QUEST_ATTACK2_destroyed_text",
+          "target": "Вы побеждаете нападавших, но мирный корабль ушёл в прыжок во время суматохи."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2823]/text()",
+          "alias": "event_ZOLTAN_PEACE_QUEST2_c1_choice",
+          "target": "Атаковать."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2824]/text()",
+          "alias": "event_ZOLTAN_PEACE_QUEST2_c1_text",
+          "target": "Вы включаете оружие и готовитесь к бою."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2825]/text()",
+          "alias": "event_ZOLTAN_PEACE_QUEST2_c2_c1_c1_choice",
+          "target": "Галактика огромна. Для ваших идеалов найдётся место и без этих разрушений."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2826]/text()",
+          "alias": "event_ZOLTAN_PEACE_QUEST2_c2_c1_c1_text",
+          "target": "«Нет! Нас не загонят в космическое захолустье лишь за несоответствие вашим „идеалам Федерации“!» Они атакуют."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2827]/text()",
+          "alias": "event_ZOLTAN_PEACE_QUEST2_c2_c1_c2_choice",
+          "target": "Истинный прогресс возможен лишь без кровопролития."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2828]/text()",
+          "alias": "event_ZOLTAN_PEACE_QUEST2_c2_c1_c2_text",
+          "target": "Вдруг все следы повстанцев исчезают, а вокруг возникает флот золтанов. Капитан ранее встреченного корабля материализуется на мостике."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2829]/text()",
+          "alias": "event_ZOLTAN_PEACE_QUEST2_c2_c1_choice",
+          "target": "«Возможно, наши идеалы можно примирить без войны?»"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2830]/text()",
+          "alias": "event_ZOLTAN_PEACE_QUEST2_c2_c1_text",
+          "target": "«Идеалы слишком различны для лёгкого примирения. Думаете, возможен иной исход, кроме войны?»"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2831]/text()",
+          "alias": "event_ZOLTAN_PEACE_QUEST2_c2_c2_choice",
+          "target": "«Сдавайтесь. Ваша гибель неизбежна. За нами уже десятки уничтоженных повстанцев»."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2832]/text()",
+          "alias": "event_ZOLTAN_PEACE_QUEST2_c2_c2_text",
+          "target": "Они обрывают связь и немедленно вступают в бой."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2833]/text()",
+          "alias": "event_ZOLTAN_PEACE_QUEST2_c2_c3_choice",
+          "target": "«Ваше восстание убивает миллионы. Убеждения раскалывают галактику. Единство — единственный путь!»"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2834]/text()",
+          "alias": "event_ZOLTAN_PEACE_QUEST2_c2_c3_text",
+          "target": "«В слабой Федерации люди „равны“ чужакам. Жертва МИЛЛИАРДОВ чужих или человеческих жизней оправданна, если раскроет весь наш потенциал!» Они атакуют."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2835]/text()",
+          "alias": "event_ZOLTAN_PEACE_QUEST2_c2_choice",
+          "target": "Попытаться связаться."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2836]/text()",
+          "alias": "event_ZOLTAN_PEACE_QUEST2_c2_text",
+          "target": "Они открывают связь: «Не представляю, какие слова вас спасут. Восстание должно уничтожить оставшихся приверженцев отжившей Федерации»."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2837]/text()",
+          "alias": "event_ZOLTAN_PEACE_QUEST2_text",
+          "target": "По координатам миролюбивых золтанов вас встречает лишь стремительно приближающийся корабль повстанцев! «Нашлись! На этот раз не уйдёте!»"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2838]/text()",
+          "alias": "event_ZOLTAN_PEACE_QUEST_ATTACK_1_text",
+          "target": "Вы заряжаете орудия. Многого здесь и не понадобится."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2839]/text()",
+          "alias": "event_ZOLTAN_PEACE_QUEST_ATTACK_2_text",
+          "target": "Перед самой атакой вы засекаете след прыжка неподалёку. На помощь приходит оборонный корабль золтанов!"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2840]/text()",
+          "alias": "event_ZOLTAN_PEACE_QUEST_REWARD_1_text",
+          "target": "«Ваши методы грубы и несомненно неэффективны, но ясно: прошлую встречу вы приняли близко к сердцу. Если корабль отражает готовность Федерации меняться, мы поможем в борьбе чем сможем. Эта технология пригодится в пути»."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2841]/text()",
+          "alias": "event_ZOLTAN_PEACE_QUEST_REWARD_2_text",
+          "target": "«Ваши методы грубы и несомненно неэффективны, но ясно: прошлую встречу вы приняли близко к сердцу. Если корабль отражает готовность Федерации меняться, мы поможем в борьбе чем сможем. Я помогу лично»."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2842]/text()",
+          "alias": "event_ZOLTAN_PEACE_QUEST_c1_choice",
+          "target": "Атаковать их."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2843]/text()",
+          "alias": "event_ZOLTAN_PEACE_QUEST_c2_c1_text",
+          "target": "Они заключают: «Прошу, несите слово просвещения тем, кто ещё не слышал. После этого свяжитесь с нашими собратьями». Вам передают координаты так называемых «собратьев»."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2844]/text()",
+          "alias": "event_ZOLTAN_PEACE_QUEST_c2_choice",
+          "target": "Выслушать их."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2845]/text()",
+          "alias": "event_ZOLTAN_PEACE_QUEST_c2_text",
+          "target": "Они продолжают: «Принимаем молчание за заинтересованное размышление». Долгая речь о мире и гармонии либо выше вашего простого разума, либо сплошная чепуха."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2846]/text()",
+          "alias": "event_ZOLTAN_PEACE_QUEST_c3_choice",
+          "target": "Улететь."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2847]/text()",
+          "alias": "event_ZOLTAN_PEACE_QUEST_c3_text",
+          "target": "В галактике война, на разговоры о мире нет времени. Вы не отвечаете и заряжаете прыжковый привод."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2848]/text()",
+          "alias": "event_ZOLTAN_PEACE_QUEST_text",
+          "target": "Безоружный транспорт золтанов медленно идёт к маяку. Вас вызывают: «Это мирный посланник золтанов. Без оружия и щитов мы полагаемся на милосердие других, чтобы донести послание»."
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[3]/text()",
+          "alias": "continue",
+          "target": "Продолжить…"
+        }
+      ],
+      "review": "Actual author source-target preparation, contextual XML inspection and immediate editing. Existing unchanged source-bound targets reused. Not independent and not a full-corpus semantic audit.",
+      "technicalContract": "Exact source XML controls retained; peace route and Robert recruitment source assertions passed. Runtime excluded by owner.",
+      "positiveAndNegativeChecks": {
+        "positive": "The one reconciliation/bloodshed route reaches the reward; both reward variants unlock ship 7, and the second recruits name_Envoy.",
+        "negative": "Making the unity demand equivalent to reconciliation or exposing the Zoltan disguise before the source reveal fails."
+      },
+      "localePreparation": "passed for text-only scope",
+      "runtime": "not-run"
+    },
+    {
+      "id": "ftl-robert-bug-reveal",
+      "decision": "Adapt bug/debugging as Странный сбой / отладка so the opening still suggests programming. Reveal a live Mantis in the next line. Preserve reported belief with Он объясняет, что... and quoted другого человека; do not confirm human biology as narrator. Keep Robert Smith, family, older brother and class=mantis identity.",
+      "sourceIds": [
+        "data/text_events.xml#/FTL[1]/text[6]/text()",
+        "data/text_events.xml#/FTL[1]/text[2920]/text()",
+        "data/text_events.xml#/FTL[1]/text[2921]/text()",
+        "data/text_events.xml#/FTL[1]/text[2922]/text()",
+        "data/text_events.xml#/FTL[1]/text[2923]/text()",
+        "data/text_events.xml#/FTL[1]/text[2924]/text()",
+        "data/text_events.xml#/FTL[1]/text[2925]/text()",
+        "data/text_events.xml#/FTL[1]/text[2926]/text()",
+        "data/text_events.xml#/FTL[1]/text[2927]/text()",
+        "data/text_events.xml#/FTL[1]/text[2928]/text()",
+        "data/text_events.xml#/FTL[1]/text[2929]/text()",
+        "data/text_events.xml#/FTL[1]/text[2930]/text()",
+        "data/text_events.xml#/FTL[1]/text[2931]/text()",
+        "data/text_events.xml#/FTL[1]/text[2932]/text()",
+        "data/text_events.xml#/FTL[1]/text[2933]/text()",
+        "data/text_events.xml#/FTL[1]/text[2934]/text()",
+        "data/text_events.xml#/FTL[1]/text[2935]/text()",
+        "data/text_events.xml#/FTL[1]/text[2936]/text()",
+        "data/text_events.xml#/FTL[1]/text[2937]/text()",
+        "data/text_events.xml#/FTL[1]/text[2938]/text()",
+        "data/text_events.xml#/FTL[1]/text[2939]/text()",
+        "data/text_events.xml#/FTL[1]/text[2940]/text()",
+        "data/text_events.xml#/FTL[1]/text[2941]/text()",
+        "data/text_misc.xml#/FTL[1]/text[3]/text()"
+      ],
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[6]/text()",
+          "alias": "name_RobertSmith",
+          "target": "Роберт Смит"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2920]/text()",
+          "alias": "event_CONFUSED_MANTIS_DEFAULT_1_text",
+          "target": "После часа уговоров богомол наконец успокаивается и представляется Робертом Смитом. Он объясняет, что родом из соседней человеческой колонии, и просит вернуть его туда."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2921]/text()",
+          "alias": "event_CONFUSED_MANTIS_DEFAULT_2_c0_clone",
+          "target": "По возвращении на корабль вас ждёт клон члена экипажа."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2922]/text()",
+          "alias": "event_CONFUSED_MANTIS_DEFAULT_2_text",
+          "target": "Загнанный в угол и испуганный богомол нападает при сближении. Он потрошит одного из ваших, прежде чем остальные останавливают его. Энги приносят соболезнования."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2923]/text()",
+          "alias": "event_CONFUSED_MANTIS_DEFAULT_3_text",
+          "target": "Загнанный в угол и испуганный богомол нападает при сближении. Его удаётся усмирить и оставить в колонии богомолов соседней системы. Возвращению там не рады и благодарности не выказывают."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2924]/text()",
+          "alias": "event_CONFUSED_MANTIS_HOME_c1_choice",
+          "target": "Предложить ему место на корабле."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2925]/text()",
+          "alias": "event_CONFUSED_MANTIS_HOME_c1_text",
+          "target": "Он с благодарностью соглашается: всегда мечтал служить в Федерации."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2926]/text()",
+          "alias": "event_CONFUSED_MANTIS_HOME_c2_choice",
+          "target": "Попросить осмотреть двигатели."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2927]/text()",
+          "alias": "event_CONFUSED_MANTIS_HOME_c2_text",
+          "target": "Они охотно осматривают двигатели и предлагают улучшения."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2928]/text()",
+          "alias": "event_CONFUSED_MANTIS_HOME_text",
+          "target": "Колония добывает сверхсветовое топливо. Семья Роберта, главные инженеры, радуется встрече и очень благодарна за возвращение. Оказывается, он сбежал «вступать в Федерацию», как старший брат, но на корабль его так и не взяли."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2929]/text()",
+          "alias": "event_CONFUSED_MANTIS_c1_c1_choice",
+          "target": "Отправить шаттл с группой на помощь."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2930]/text()",
+          "alias": "event_CONFUSED_MANTIS_c1_c2_choice",
+          "target": "Оставить их: загнанный в угол богомол слишком опасен."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2931]/text()",
+          "alias": "event_CONFUSED_MANTIS_c1_c3_c1_choice",
+          "target": "Вернуть его домой."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2932]/text()",
+          "alias": "event_CONFUSED_MANTIS_c1_c3_choice",
+          "target": "(Член экипажа — человек) Послать его поговорить с богомолом."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2933]/text()",
+          "alias": "event_CONFUSED_MANTIS_c1_c3_text",
+          "target": "Богомол рад видеть «другого человека» и представляется Робертом Смитом. Он объясняет, что родом из соседней человеческой колонии, и просит вернуть его туда."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2934]/text()",
+          "alias": "event_CONFUSED_MANTIS_c1_c4_choice",
+          "target": "(Член экипажа — богомол) Послать его поговорить с богомолом."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2935]/text()",
+          "alias": "event_CONFUSED_MANTIS_c1_c4_text",
+          "target": "Увидев вашего члена экипажа, богомол впадает в ужас и сразу нападает на спасителей-энги. Ваш богомол вынужден его убить. Энги благодарят за помощь небольшой наградой."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2936]/text()",
+          "alias": "event_CONFUSED_MANTIS_c1_c5_choice",
+          "target": "(Контроль разума) Успокоить его системой контроля разума."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2937]/text()",
+          "alias": "event_CONFUSED_MANTIS_c1_c5_text",
+          "target": "Богомол успокаивается и благодарит вас и энги за помощь. Он просит высадить его на соседней планете, в человеческой колонии, где вырос. За возвращение там благодарят наградой."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2938]/text()",
+          "alias": "event_CONFUSED_MANTIS_c1_choice",
+          "target": "Выслушать проблему."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2939]/text()",
+          "alias": "event_CONFUSED_MANTIS_c1_text",
+          "target": "«Обнаружен богомол со сбоем. Считает себя человеком. Принимает ввод лишь от человека. Оценка опасности: крайне высокая. Окажите помощь»."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2940]/text()",
+          "alias": "event_CONFUSED_MANTIS_c2_choice",
+          "target": "Объяснить, что вы не умеете программировать, и уйти."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2941]/text()",
+          "alias": "event_CONFUSED_MANTIS_text",
+          "target": "Сразу после прыжка ближайшее гражданское судно энги вызывает вас. На экране капитан: «Странный сбой. Поможете с отладкой?»"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[3]/text()",
+          "alias": "continue",
+          "target": "Продолжить…"
+        }
+      ],
+      "review": "Actual author source-target preparation, contextual XML inspection and immediate editing. Existing unchanged source-bound targets reused. Not independent and not a full-corpus semantic audit.",
+      "technicalContract": "Exact source XML controls retained; peace route and Robert recruitment source assertions passed. Runtime excluded by owner.",
+      "positiveAndNegativeChecks": {
+        "positive": "The refusal still concerns programming; Human contact reassures him, Mantis contact causes fear, and home recruitment remains name_RobertSmith/class=mantis.",
+        "negative": "Revealing an insect in the opening debugging request, presenting his self-identification as narrator-confirmed biology, or changing his species fails."
+      },
+      "localePreparation": "passed for text-only scope",
+      "runtime": "not-run"
+    },
+    {
+      "id": "ftl-zoltan-delirium",
+      "decision": "Preserve deliberately incoherent Природа дня вращательна / Лихорадка истощена and the interrupted Причина; retain the fictional dementia narration and attack. Coherent neighbouring encounters remain coherent.",
+      "sourceIds": [
+        "data/text_events.xml#/FTL[1]/text[2900]/text()",
+        "data/text_events.xml#/FTL[1]/text[2901]/text()",
+        "data/text_events.xml#/FTL[1]/text[2902]/text()",
+        "data/text_events.xml#/FTL[1]/text[2903]/text()",
+        "data/text_events.xml#/FTL[1]/text[2904]/text()",
+        "data/text_events.xml#/FTL[1]/text[2905]/text()",
+        "data/text_events.xml#/FTL[1]/text[2906]/text()"
+      ],
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2900]/text()",
+          "alias": "text_ZOLTAN_FIGHT_1",
+          "target": "Корабль золтанов выходит на связь: «Природа дня вращательна. Лихорадка истощена. Причина —…» Они подхватили тяжёлую деменцию глубокого космоса. Прежде чем вы решаете, где искать помощь, они открывают огонь."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2901]/text()",
+          "alias": "text_ZOLTAN_FIGHT_2",
+          "target": "Неподвижный корабль золтанов неожиданно открывает огонь. Даже среди «просветлённых» есть агрессивные драчуны."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2902]/text()",
+          "alias": "text_ZOLTAN_FIGHT_3",
+          "target": "Приходит сообщение: «Район закрыт. Предъявите корабль для разбирательства». У одинокого маяка лишь один страж. Вы решаете пробиться с боем."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2903]/text()",
+          "alias": "text_ZOLTAN_FIGHT_4",
+          "target": "Несколько гражданских кораблей золтанов отбиваются от пиратов. К несчастью, один неверно понимает ваши намерения и нападает! Все вызовы отвергают, остаётся драться."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2904]/text()",
+          "alias": "text_ZOLTAN_FIGHT_5",
+          "target": "Как и многие районы золтанов, этот сектор хорошо подготовлен к галактической войне. Военные, похоже, больше не уговаривают чужаков, предпочитая стрелять без предупреждения!"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2905]/text()",
+          "alias": "text_ZOLTAN_FIGHT_6",
+          "target": "У маяка ждёт корабль золтанов. От вас требуют опознания, но излучение местной звезды глушит связь. Молчание принимают за агрессию и атакуют."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2906]/text()",
+          "alias": "text_ZOLTAN_FIGHT_7",
+          "target": "Патруль золтанов вызывает вас: «Район закрыт. Секретность жизненно важна». Они включают оружие."
+        }
+      ],
+      "review": "Actual author source-target preparation, contextual XML inspection and immediate editing. Existing unchanged source-bound targets reused. Not independent and not a full-corpus semantic audit.",
+      "technicalContract": "Exact source XML controls retained; peace route and Robert recruitment source assertions passed. Runtime excluded by owner.",
+      "positiveAndNegativeChecks": {
+        "positive": "The nonsensical quote is still inexplicable in Russian and still followed by an attack.",
+        "negative": "Repairing it into a sensible astronomical or medical explanation fails."
+      },
+      "localePreparation": "passed for text-only scope",
+      "runtime": "not-run"
+    },
+    {
+      "id": "ftl-great-eye",
+      "decision": "Use prophetic register and получите по заслугам without promising benefit. Preserve all four consequences, reverse aging to disappearance, unavailable cloning and neutral elder identity.",
+      "sourceIds": [
+        "data/text_events.xml#/FTL[1]/text[2754]/text()",
+        "data/text_events.xml#/FTL[1]/text[2755]/text()",
+        "data/text_events.xml#/FTL[1]/text[2756]/text()",
+        "data/text_events.xml#/FTL[1]/text[2757]/text()",
+        "data/text_events.xml#/FTL[1]/text[2758]/text()",
+        "data/text_events.xml#/FTL[1]/text[2759]/text()",
+        "data/text_events.xml#/FTL[1]/text[2760]/text()",
+        "data/text_events.xml#/FTL[1]/text[2761]/text()",
+        "data/text_events.xml#/FTL[1]/text[2762]/text()"
+      ],
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2754]/text()",
+          "alias": "event_NEBULA_ZOLTAN_EYE_LIST_1_text",
+          "target": "При сближении с вами говорит древний голос чужака: «Миссия принесла великие битвы и великие потери. Это облегчит боль». Через несколько минут сообщают, что на корабле появилось медицинское оборудование!"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2755]/text()",
+          "alias": "event_NEBULA_ZOLTAN_EYE_LIST_2_text",
+          "target": "Вы подходите к планете и ждёте, но ничего не происходит. Золтаны передают: «И в грядущие времена тот, с кем монолит не заговорит, не имеет будущего и да останется в нужде»."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2756]/text()",
+          "alias": "event_NEBULA_ZOLTAN_EYE_LIST_3_text",
+          "target": "Вы осторожно подходите к планете, стараясь не развалиться на орбите. Чем бы ни был монолит, он словно чувствует это: внезапно у вас оказывается лома с избытком для ремонта!"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2757]/text()",
+          "alias": "event_NEBULA_ZOLTAN_EYE_LIST_4_c0_clone",
+          "target": "Вы проверяете клон-отсек, но он бездействует. Что бы ни случилось с членом экипажа, это, видимо, необратимо."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2758]/text()",
+          "alias": "event_NEBULA_ZOLTAN_EYE_LIST_4_text",
+          "target": "При сближении экран наполняется калейдоскопом цветов. Один из ваших стремительно молодеет и в конце концов исчезает в ничто. Будем надеяться, что это выход за пределы телесного бытия, а не изгнание из него."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2759]/text()",
+          "alias": "event_NEBULA_ZOLTAN_EYE_c1_choice",
+          "target": "Подвести корабль ближе."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2760]/text()",
+          "alias": "event_NEBULA_ZOLTAN_EYE_c2_choice",
+          "target": "Улететь."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2761]/text()",
+          "alias": "event_NEBULA_ZOLTAN_EYE_c2_text",
+          "target": "Ваша миссия — спасти Федерацию, а не искать галактические чудеса. Вы готовитесь к прыжку."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2762]/text()",
+          "alias": "event_NEBULA_ZOLTAN_EYE_text",
+          "target": "В туманности дрейфует планета-сирота. Огромный монолит на поверхности виден даже отсюда невооружённым глазом. С планеты вас вызывает старейшина золтанов: «По воле случая или намеренно вы нашли Великое око. Взгляните в глубины и получите по заслугам»."
+        }
+      ],
+      "review": "Actual author source-target preparation, contextual XML inspection and immediate editing. Existing unchanged source-bound targets reused. Not independent and not a full-corpus semantic audit.",
+      "technicalContract": "Exact source XML controls retained; peace route and Robert recruitment source assertions passed. Runtime excluded by owner.",
+      "positiveAndNegativeChecks": {
+        "positive": "All four listed consequences keep their distinct meaning; no future and no physical existence remain separate outcomes.",
+        "negative": "Promising only a beneficial reward, treating reverse aging as normal aging, or reviving the vanished crewmember fails."
       },
       "localePreparation": "passed for text-only scope",
       "runtime": "not-run"

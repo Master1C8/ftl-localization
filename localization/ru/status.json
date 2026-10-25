@@ -2,7 +2,7 @@
   "locale": "ru",
   "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
   "glossaryManifestSha256": "1fbca64966191ab29f8205f3bed99613cac973ee0beac8e7b8897fcfb768f859",
-  "translatedAndAuthorEdited": 4568,
+  "translatedAndAuthorEdited": 5496,
   "total": 5496,
   "batches": [
     {
@@ -259,9 +259,70 @@
       "path": "localization/ru/batches/051-events-rock-encounters.json",
       "sha256": "415f93f59258b5f5ccc464c116e12aad1a115fb83af31db7a46de3e41c4c4a20",
       "entries": 52
+    },
+    {
+      "path": "localization/ru/batches/052-events-ship-aftermath-a.json",
+      "sha256": "70be4eef10debb38603c2496796269c10a9b75c13fe1b7fc0f6ab7bbef8199f2",
+      "entries": 76
+    },
+    {
+      "path": "localization/ru/batches/053-events-ship-aftermath-b.json",
+      "sha256": "662c40774598ee5bc76a772ec484851c37fc47454632941a9c914a78b9bedd67",
+      "entries": 74
+    },
+    {
+      "path": "localization/ru/batches/054-events-ship-aftermath-and-battlefield.json",
+      "sha256": "4d3bc5a139569b8f063047f400bd510ce01e6749ed838fcaf421e8d6bc769fd7",
+      "entries": 66
+    },
+    {
+      "path": "localization/ru/batches/055-events-slug-extortion-and-trade.json",
+      "sha256": "06025055d0d75c47c055474add9c1dfb6874be5ad6b646904d7bdee79ca013c1",
+      "entries": 84
+    },
+    {
+      "path": "localization/ru/batches/056-events-slug-sector.json",
+      "sha256": "31cda0965294a8a1a52b53c526a06c9e18d8ac073761bfd2ba50e2ad1d70ef3b",
+      "entries": 83
+    },
+    {
+      "path": "localization/ru/batches/057-events-zoltan-eye-and-customs.json",
+      "sha256": "881e842efd48ae45c93129a2c45825f8d8ca924f356d7a577b1ff57bf112e0d5",
+      "entries": 67
+    },
+    {
+      "path": "localization/ru/batches/058-special-peace-bug-and-delirium.json",
+      "sha256": "c91317ca171db441af6210ccb1fbac7377f0a7bb3d6b192d9dbf51893c6f227d",
+      "entries": 61
+    },
+    {
+      "path": "localization/ru/batches/059-events-zoltan-and-stations.json",
+      "sha256": "f6ceaf0f6a08f39b7b6c2ae16fba8617973b285711a37b8cc761deafeacfa0b3",
+      "entries": 99
+    },
+    {
+      "path": "localization/ru/batches/060-events-fuel-miners-and-construction.json",
+      "sha256": "f840183c3f7e6607a3f61104e3d7867301b776079a0f2d8b7c98672ba84129d0",
+      "entries": 79
+    },
+    {
+      "path": "localization/ru/batches/061-events-refugees-and-arguments.json",
+      "sha256": "4e1bcf24c8e7cfb51654028209d7fcadd4fd0799358805c909a142a181c76d6e",
+      "entries": 81
+    },
+    {
+      "path": "localization/ru/batches/062-events-ships-and-final-encounters.json",
+      "sha256": "ca865cda134ff28203127634e82c34518edfe4a67efe0f59c020950c9e09948c",
+      "entries": 109
+    },
+    {
+      "path": "localization/ru/batches/063-events-tips-and-remaining-text.json",
+      "sha256": "7c5503028af03bd7d3de3a6a0c4926fc975c330f260f87b1f84028400b616a2c",
+      "entries": 49
     }
   ],
   "fullSemanticAudit": "not-run",
   "independentDiffAudit": "not-run",
-  "runtime": "not-run: owner accepted text-only scope"
+  "runtime": "not-run: owner accepted text-only scope",
+  "exportInputFingerprint": "2339baeb3bf7fa39ec2f8322608c69a2e076ff178145f5acfd6fcdfd1bfd7d7e"
 }

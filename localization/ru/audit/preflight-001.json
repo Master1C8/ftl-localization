@@ -1,0 +1,430 @@
+{
+  "schemaVersion": 1,
+  "scope": "Complete static 5496-unit text payload; no native game or renderer check",
+  "inputs": {
+    "locale": "ru",
+    "totalUnits": 5496,
+    "translatedUnits": 5496,
+    "complete": true,
+    "batches": [
+      {
+        "path": "localization/ru/batches/001-special-puzzles.json",
+        "sha256": "bca489f3f7aaf7668ecfe29bcf5ad329a05a34f7163263ba33bea0d2fc8020a7",
+        "entries": 61
+      },
+      {
+        "path": "localization/ru/batches/002-special-dynamic.json",
+        "sha256": "a54aa87e2c0509d609a84f9803640f41f5e7f9030dd12ee4e9d477be6a84aa40",
+        "entries": 53
+      },
+      {
+        "path": "localization/ru/batches/003-special-slug-voice.json",
+        "sha256": "5184d1f121d3f05a572be9b8f8037f6e8609d6a5a0afa217edc4cccbfe8d44e9",
+        "entries": 98
+      },
+      {
+        "path": "localization/ru/batches/004-special-format-a.json",
+        "sha256": "44eb26c1313a8011235d20ccb8395f5d7a643a8d0b0402122f839fa52ecac315",
+        "entries": 95
+      },
+      {
+        "path": "localization/ru/batches/005-special-format-b.json",
+        "sha256": "c47b8f9ae8c54e937f0cc95d727aa8f9c0ce422744717cb7b518ab6f9be0b003",
+        "entries": 95
+      },
+      {
+        "path": "localization/ru/batches/006-special-format-c.json",
+        "sha256": "a81227b4e137f599671d240465467aa8baeec41fd7d2457a1a6b7dceedd10b0b",
+        "entries": 72
+      },
+      {
+        "path": "localization/ru/batches/007-special-crew-names.json",
+        "sha256": "e505b1d23a7b44bda476b8cd3ef6fe895f642001332980ea2c06b061fc4368d8",
+        "entries": 179
+      },
+      {
+        "path": "localization/ru/batches/008-special-achievements.json",
+        "sha256": "953f7859cce72cb4c886911aa966f09b650fffd888ae91f01636d4ed23bad7fa",
+        "entries": 104
+      },
+      {
+        "path": "localization/ru/batches/009-special-ship-names.json",
+        "sha256": "1d7ee424786b101f57734d377185b584f38738d67967e5ec72f4d441d9849631",
+        "entries": 122
+      },
+      {
+        "path": "localization/ru/batches/010-sectors-tooltips-tutorial-platform.json",
+        "sha256": "fea34f981c395bd1ace10393d54c5fd66840e91809ae2d8fd1d9d4602de3b45c",
+        "entries": 107
+      },
+      {
+        "path": "localization/ru/batches/011-interface-a.json",
+        "sha256": "252d3d6fad4323adb3f2132c69fce32e1ab819fd3d631c9502d72e75bd4e5188",
+        "entries": 150
+      },
+      {
+        "path": "localization/ru/batches/012-interface-b.json",
+        "sha256": "c8448406b31ee2e08c378fbfb1a0b1dd82be9bc6bc0addf29820ef3b77d7e793",
+        "entries": 160
+      },
+      {
+        "path": "localization/ru/batches/013-interface-c.json",
+        "sha256": "0d50080f6a14721b6a53b563ecabbd95fd4c35bccbc400fd1bbc0b6eea0a83c8",
+        "entries": 170
+      },
+      {
+        "path": "localization/ru/batches/014-interface-d.json",
+        "sha256": "58becda4d298142ff7553c7aa3a75c8e4ee18887119f90030fcd179de8f3152f",
+        "entries": 140
+      },
+      {
+        "path": "localization/ru/batches/015-interface-e-credits.json",
+        "sha256": "4830c0a85a757ca575a1954db243be218592edf00c55238a4f47b7278d7f6325",
+        "entries": 159
+      },
+      {
+        "path": "localization/ru/batches/016-equipment-augments-species.json",
+        "sha256": "843a72e1e01d4b13a1951e70d00422909b889eb2c8583b1376ed22a1fefa0312",
+        "entries": 110
+      },
+      {
+        "path": "localization/ru/batches/017-equipment-drones-ship-classes-a.json",
+        "sha256": "0ca9533cfd55ced4c1b5bbf1f2b06902c5e1e46bf178075f63564442b9c0ac60",
+        "entries": 120
+      },
+      {
+        "path": "localization/ru/batches/018-equipment-systems-beams-bombs-a.json",
+        "sha256": "ac5f42b577fda35e653973221407acca1a1ea79273814d1986fc09879e6c1697",
+        "entries": 130
+      },
+      {
+        "path": "localization/ru/batches/019-equipment-bombs-ion-lasers-missiles-flak.json",
+        "sha256": "6aa6dab1101684d7e6df84562a2c3e76e75a1bdd3828599a7f26b79825fed844",
+        "entries": 155
+      },
+      {
+        "path": "localization/ru/batches/020-inline-data-and-diagnostics.json",
+        "sha256": "03aa417f5b83206884e31630daa1de1275a8312262bfd2eb9e8a9b12ae4aa1fa",
+        "entries": 98
+      },
+      {
+        "path": "localization/ru/batches/021-events-asb-and-rebel-store.json",
+        "sha256": "cb5fc9a8b38697dc13f531c6e67530328d49dd23fcc10d93af30b3bfa45fa0fe",
+        "entries": 39
+      },
+      {
+        "path": "localization/ru/batches/022-events-lanius-a.json",
+        "sha256": "390295723ee8073850a01b100c933d6ab8c5afa4ec932684724ec8cff884cea7",
+        "entries": 110
+      },
+      {
+        "path": "localization/ru/batches/023-events-lanius-b.json",
+        "sha256": "02e289db6595c31ea90324f433b283568fbccb36aab2d81a760b25962128a759",
+        "entries": 165
+      },
+      {
+        "path": "localization/ru/batches/024-events-lanius-shared-rescue.json",
+        "sha256": "18b9821a64446b8fe2201ee95a04eef045163f7fa86d192272bba8eb0fdb446b",
+        "entries": 10
+      },
+      {
+        "path": "localization/ru/batches/025-events-rescues-and-asteroids.json",
+        "sha256": "f87c795fb6f469c7be2f60c66d6d453af66d4b5b926078dd74203e02b264bfd5",
+        "entries": 134
+      },
+      {
+        "path": "localization/ru/batches/026-events-stations-and-distress.json",
+        "sha256": "94fe5737df8a3a700098001494e6ff42dfc36d78f1f04e981658e24f588493cc",
+        "entries": 80
+      },
+      {
+        "path": "localization/ru/batches/027-events-pony-escort-and-ghosts.json",
+        "sha256": "f0deeec0a565c6e67a90496b4d884ac1bd8d9c4e3a070e57eec6ad1bc8566ee8",
+        "entries": 65
+      },
+      {
+        "path": "localization/ru/batches/028-events-ghosts-and-hidden-bases.json",
+        "sha256": "fc834aeb8484fc867a16fc8a647d0dfd160b8f7e0790d14892f519242dcdce70",
+        "entries": 57
+      },
+      {
+        "path": "localization/ru/batches/029-events-merchants-and-pirates.json",
+        "sha256": "a61be7db84ae0e68e81d404bc13f4da5031ba19adf682edc082993ef75d83f72",
+        "entries": 78
+      },
+      {
+        "path": "localization/ru/batches/030-events-quests-and-stations.json",
+        "sha256": "f369f5113d27e791b7e72a061e99cac2591ac27b7785c924f8486362d44c7051",
+        "entries": 94
+      },
+      {
+        "path": "localization/ru/batches/031-events-stranded-tutorial-and-crystal.json",
+        "sha256": "b577b00872eb85c1738cdfbfbb4482fa89019bec1962091105449e665a52c31b",
+        "entries": 41
+      },
+      {
+        "path": "localization/ru/batches/032-events-encounters-and-surrenders.json",
+        "sha256": "18f014f7fde3559ed549676720426a97ac7f3c41197dc7dc0fa0268c707de98f",
+        "entries": 116
+      },
+      {
+        "path": "localization/ru/batches/033-events-final-stand.json",
+        "sha256": "bc923251416b3433af02fc08e18e9a79cd1b62ec502328d8f81bf7b2fbf6e202",
+        "entries": 24
+      },
+      {
+        "path": "localization/ru/batches/034-events-fleets-and-repairs.json",
+        "sha256": "741bb1c62b3c5cb72bf6bc3161403fe4ba1e4add809bc652d0ff04d09b2ceb2c",
+        "entries": 41
+      },
+      {
+        "path": "localization/ru/batches/035-events-crystal-cache-and-contact.json",
+        "sha256": "a541fba9204b0a1433c1ac6e46aedf2e6ab8be6ce33311f29fea5e09f4d1f0a3",
+        "entries": 104
+      },
+      {
+        "path": "localization/ru/batches/036-special-crystal-translator-and-engi-union.json",
+        "sha256": "12d12729365ae8d1908ff8fa7f9182726784c15e4827619015dd9d2717e2cef6",
+        "entries": 16
+      },
+      {
+        "path": "localization/ru/batches/037-events-crystal-culture.json",
+        "sha256": "12d718edcd7715c57dd488cbfcc8bdce73954d36232177a07032e949793d0c21",
+        "entries": 60
+      },
+      {
+        "path": "localization/ru/batches/038-events-engi-distress-and-technology.json",
+        "sha256": "a588911db57741204bf8cc54b9969b9afd695270bf643dd4e009e36258958f75",
+        "entries": 71
+      },
+      {
+        "path": "localization/ru/batches/039-events-engi-virus-and-stealth.json",
+        "sha256": "c50ec651ee2eb305be0f6962a59a028200114b2acbf5c3a65627898edd254c7e",
+        "entries": 74
+      },
+      {
+        "path": "localization/ru/batches/040-events-fuel-rescue-and-rocks.json",
+        "sha256": "29f4bf25cbc6dccd9dc71bbf585fbcd69f19cee9be77303996fb4f89bb74fecc",
+        "entries": 71
+      },
+      {
+        "path": "localization/ru/batches/041-events-fuel-trade-and-waiting.json",
+        "sha256": "b5e2771bfcb3dd4efb76a0982bb10bdcd9c90c54c84ea386bd29c7df872fc03b",
+        "entries": 78
+      },
+      {
+        "path": "localization/ru/batches/042-events-waiting-and-mantis.json",
+        "sha256": "1b656a8cddf4177e759c7928009d98e9b4d83f489629807a69b9b6f0b0b128d7",
+        "entries": 67
+      },
+      {
+        "path": "localization/ru/batches/043-events-mantis-gamble-and-thief.json",
+        "sha256": "2788f7bcf2f0c23e53b2e79a6adc45648f25d5dfbaf97c9e87498d7688ed9932",
+        "entries": 45
+      },
+      {
+        "path": "localization/ru/batches/044-events-mantis-encounters.json",
+        "sha256": "99e3cdf66ded5b4f1160b49bf0d2ce07731360f957653b0908da24fb90bfad05",
+        "entries": 49
+      },
+      {
+        "path": "localization/ru/batches/045-events-nebula-scouts.json",
+        "sha256": "4ea3c9ac1114f85d3a28002204fa28dd5b634317fc44786111e1aa260eb0f766",
+        "entries": 51
+      },
+      {
+        "path": "localization/ru/batches/046-events-nebula-and-storms.json",
+        "sha256": "2316ab7288f9ecd9fdadfc17714c5b827bfc59c90ba1ee32a420093b96308e1b",
+        "entries": 103
+      },
+      {
+        "path": "localization/ru/batches/047-events-pirates-and-slavers.json",
+        "sha256": "c40afc7e8222077a8dc35c29c93eb94da099f19fcdedf25ef5abe5052fb17625",
+        "entries": 47
+      },
+      {
+        "path": "localization/ru/batches/048-events-automated-ships-and-caches.json",
+        "sha256": "e15cb6c47ff8712289cf43b5706a5618ad475ee916c0b59a3a1bea4f81ee6ec6",
+        "entries": 74
+      },
+      {
+        "path": "localization/ru/batches/049-events-rebel-fleet-and-rocks.json",
+        "sha256": "4cf95c7108562de9ada107bcbfc7e0bf484d6ae3991fe9e313807d81d0cf4dda",
+        "entries": 76
+      },
+      {
+        "path": "localization/ru/batches/050-events-rock-religion-marriage-and-mine.json",
+        "sha256": "7248f66f8d79e8185e75decd29afed2d5fdf45632550c0480b981416e6dc41a5",
+        "entries": 98
+      },
+      {
+        "path": "localization/ru/batches/051-events-rock-encounters.json",
+        "sha256": "415f93f59258b5f5ccc464c116e12aad1a115fb83af31db7a46de3e41c4c4a20",
+        "entries": 52
+      },
+      {
+        "path": "localization/ru/batches/052-events-ship-aftermath-a.json",
+        "sha256": "70be4eef10debb38603c2496796269c10a9b75c13fe1b7fc0f6ab7bbef8199f2",
+        "entries": 76
+      },
+      {
+        "path": "localization/ru/batches/053-events-ship-aftermath-b.json",
+        "sha256": "662c40774598ee5bc76a772ec484851c37fc47454632941a9c914a78b9bedd67",
+        "entries": 74
+      },
+      {
+        "path": "localization/ru/batches/054-events-ship-aftermath-and-battlefield.json",
+        "sha256": "4d3bc5a139569b8f063047f400bd510ce01e6749ed838fcaf421e8d6bc769fd7",
+        "entries": 66
+      },
+      {
+        "path": "localization/ru/batches/055-events-slug-extortion-and-trade.json",
+        "sha256": "06025055d0d75c47c055474add9c1dfb6874be5ad6b646904d7bdee79ca013c1",
+        "entries": 84
+      },
+      {
+        "path": "localization/ru/batches/056-events-slug-sector.json",
+        "sha256": "31cda0965294a8a1a52b53c526a06c9e18d8ac073761bfd2ba50e2ad1d70ef3b",
+        "entries": 83
+      },
+      {
+        "path": "localization/ru/batches/057-events-zoltan-eye-and-customs.json",
+        "sha256": "881e842efd48ae45c93129a2c45825f8d8ca924f356d7a577b1ff57bf112e0d5",
+        "entries": 67
+      },
+      {
+        "path": "localization/ru/batches/058-special-peace-bug-and-delirium.json",
+        "sha256": "c91317ca171db441af6210ccb1fbac7377f0a7bb3d6b192d9dbf51893c6f227d",
+        "entries": 61
+      },
+      {
+        "path": "localization/ru/batches/059-events-zoltan-and-stations.json",
+        "sha256": "f6ceaf0f6a08f39b7b6c2ae16fba8617973b285711a37b8cc761deafeacfa0b3",
+        "entries": 99
+      },
+      {
+        "path": "localization/ru/batches/060-events-fuel-miners-and-construction.json",
+        "sha256": "f840183c3f7e6607a3f61104e3d7867301b776079a0f2d8b7c98672ba84129d0",
+        "entries": 79
+      },
+      {
+        "path": "localization/ru/batches/061-events-refugees-and-arguments.json",
+        "sha256": "4e1bcf24c8e7cfb51654028209d7fcadd4fd0799358805c909a142a181c76d6e",
+        "entries": 81
+      },
+      {
+        "path": "localization/ru/batches/062-events-ships-and-final-encounters.json",
+        "sha256": "ca865cda134ff28203127634e82c34518edfe4a67efe0f59c020950c9e09948c",
+        "entries": 109
+      },
+      {
+        "path": "localization/ru/batches/063-events-tips-and-remaining-text.json",
+        "sha256": "7c5503028af03bd7d3de3a6a0c4926fc975c330f260f87b1f84028400b616a2c",
+        "entries": 49
+      }
+    ],
+    "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+    "platformInventorySha256": "076f1a1f933a915078313ccdaa75e11b2252660b4d025c3ce28b0caf9a5e7918",
+    "glossaryManifestSha256": "1fbca64966191ab29f8205f3bed99613cac973ee0beac8e7b8897fcfb768f859",
+    "specialRegistrySha256": "2163322f4577aaafea43bf75f7c482a21c887cc6f5194ae1de985133c1da8779",
+    "specialDecisionsSha256": "a1dfdc875335ab6277f14755044743941d9af1a47ccfb8f9743b17e1113ec93c",
+    "builderSha256": "4f87828626fc3021a785d2c83d8c6a4676e618726707a6a46718e6b49ba3c600",
+    "extractorSha256": "5bff63f19a4090c188c478d10153c62988a7a5e42151aef03d6265fec613f2e8"
+  },
+  "snapshot": "2339baeb3bf7fa39ec2f8322608c69a2e076ff178145f5acfd6fcdfd1bfd7d7e",
+  "exportManifestSha256": "edad879f81d34d3614be950f4b0506f36cd55c00c93d4d5456d2a410c77c2f26",
+  "outputs": {
+    "corpus.jsonl": {
+      "sha256": "8a152a20eb969dc23e6e2609fdf90c8618a6255b87886f4b04b084486c11cd3c",
+      "bytes": 2134724
+    },
+    "platform-macos-ru.json": {
+      "sha256": "70620f8465db5945a105ff7d1abf5d27b2393e1a506fd96c2481051b345801a8",
+      "bytes": 171
+    },
+    "source-field-replacements/data/blueprints.xml": {
+      "sha256": "8aef50450b905cdd49fca135694f7d7a09a8c8146031be592105a9747862da9e",
+      "bytes": 135460
+    },
+    "source-field-replacements/data/dlcBlueprints.xml": {
+      "sha256": "2162d989deca5249d5956db2001b93b5c9253e34ce28d5ff0616521194a0b696",
+      "bytes": 40854
+    },
+    "source-field-replacements/data/dlcEvents.xml": {
+      "sha256": "0467d441f9a5c3b276065f01eb71b651369b6c5ab173fefefeabe4cb517abd16",
+      "bytes": 7031
+    },
+    "source-field-replacements/data/events.xml": {
+      "sha256": "c443a67c20d9b8fd39739d423766b4cf7e67ecf0ae0743157f866727de8b65fe",
+      "bytes": 99393
+    },
+    "source-field-replacements/data/events_pirate.xml": {
+      "sha256": "1ca15720f232d3229812066cf9e3ff49cb9841b9302169de7d407d6454a4d33a",
+      "bytes": 14504
+    },
+    "source-field-replacements/data/events_ships.xml": {
+      "sha256": "9968c4d54bf94b721c46bbdfb8fa1c7a161165a83d7455b7c9ccfac344c7f5f3",
+      "bytes": 51093
+    },
+    "source-field-replacements/data/nameEvents.xml": {
+      "sha256": "91e898f4162cfa4b63f3639a17965ca038cf56a1c56deb84880499190683cdab",
+      "bytes": 11782
+    },
+    "source-field-replacements/data/names.xml": {
+      "sha256": "7c35c85365452b623bccef5534e7df79461dd09f4120270363d0cdbdbd743ad4",
+      "bytes": 47130
+    },
+    "source-field-replacements/data/newEvents.xml": {
+      "sha256": "f96afbc366e866d9d5d901a30e254f9c6290257c787e9e904e06d411dac82312",
+      "bytes": 61980
+    },
+    "source-field-replacements/data/text_achievements.xml": {
+      "sha256": "1e1d7e5cbe4b107eba4221c44a8a34bc79f3976bd1004aaf97784eff66083fef",
+      "bytes": 13670
+    },
+    "source-field-replacements/data/text_blueprints.xml": {
+      "sha256": "6d46511ea8d41c595faba09dabb87f367d6bc5029ab3b07c7033e09e64a902a3",
+      "bytes": 81013
+    },
+    "source-field-replacements/data/text_events.xml": {
+      "sha256": "f8973ef145692949d81a8a9e901937c4317b9d64381f3c8dacdd941550e02d81",
+      "bytes": 807336
+    },
+    "source-field-replacements/data/text_misc.xml": {
+      "sha256": "514be11a386e73483ab542748774ef6c376d17b945ee65e912d069a6db9eb3d7",
+      "bytes": 119577
+    },
+    "source-field-replacements/data/text_sectorname.xml": {
+      "sha256": "3303d6ab0ee1a10b00790590027630f62980a02a4ba954c342936803cf2bc0f8",
+      "bytes": 3549
+    },
+    "source-field-replacements/data/text_tooltips.xml": {
+      "sha256": "7391e54c764286cfd06a06a19155c614d927c8b572ba67c366b6811f3196bb66",
+      "bytes": 11912
+    },
+    "source-field-replacements/data/text_tutorial.xml": {
+      "sha256": "74cb65585e4a1821354a672bf606541c484027f59945286c2dba28b0df0cc00c",
+      "bytes": 19745
+    },
+    "text-ru.vnrevival.xml": {
+      "sha256": "06598c797bbd3d7b877df462d1419ddb53cac1be0f5342bec43c9073728a5002",
+      "bytes": 1095076
+    }
+  },
+  "checks": {
+    "completeCanonicalOrderReadback": 5496,
+    "duplicateOrMissingIds": 0,
+    "protectedTokens": "passed by full authored load",
+    "protectedXmlFields": "passed by all 16 translated XML-file replacements; excluded files are untouched context, not a packaged game",
+    "specialSceneBindings": "passed for 13 prepared groups",
+    "platformStartupStrings": 3,
+    "midExportFailure": "injected after third real staged write; original selected snapshot and operational records unchanged",
+    "initialMigrationFailure": "injected publish syscall failure; legacy directory and unique content restored",
+    "subsequentSelectorFailure": "injected publish syscall failure; old symlink and payload unchanged",
+    "reproducibility": "two complete normal builds with byte-identical manifests and all output hashes"
+  },
+  "testBoundary": "Real filesystem staging/readback/rename paths. Selector publish syscall failure was deliberately substituted. No test replaces or establishes a native game consumer.",
+  "runtime": "not-run: owner accepted text-only scope",
+  "semanticAudit": "not-run",
+  "independentDiffAudit": "not-run"
+}
