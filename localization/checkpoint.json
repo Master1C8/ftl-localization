@@ -608,6 +608,8 @@
     "launchReceipt": "localization/cli-runs/20261025T114347Z-six-workers/launch-receipt.json",
     "liveState": "localization/cli-runs/20261025T114347Z-six-workers/state.json",
     "observedLiveWorkers": 6,
-    "observedAt": "2026-10-25T11:46:23.517689+00:00"
+    "observedAt": "2026-10-25T11:46:23.517689+00:00",
+    "continuationRun": "localization/cli-runs/20261025T150735Z-checkpoint-continuations",
+    "continuationPolicy": "Wait for original queue to fully finish, then resume material saved progress in six exclusive slots; no original interruption."
   }
 }

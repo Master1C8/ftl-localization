@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "originalRun": "localization/cli-runs/20261025T114347Z-six-workers",
+  "parallelLimit": 6,
+  "model": "gpt-6-astra",
+  "reasoningEffort": "high",
+  "codexExecutable": "/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex",
+  "sessionPolicy": "Fresh CLI exec only; no inherited history, nested delegation or worktrees. Existing text and actual audit receipts are the resume inputs.",
+  "handoffBoundary": "No continuation may start until original state has no active/queued jobs and the verified original observer has exited. Original processes and helpers remain unchanged.",
+  "pins": {
+    "tools/continue_locale_queue.py": "1dc15913c49082a124beda7c3102f99434acce70d066c516afa7a17e7070e953",
+    "tools/check_locale_continuation.py": "4b29d03d2cd428b529d6514055488d8d5d944eba6ed7c2f4622530677b459ffb",
+    "tools/prepare_locale_run.py": "83749dd86479c8e5e0a56e2e6d805232e66890c90b033487bfc560462d5190a2",
+    "tools/run_locale_queue.py": "712f5b6db5dd9a8970892b35abf620f3ce562903c0b6e664c6bba9019aa3bd67",
+    "localization/multilingual.json": "7ec7754dacaac00a39c9df8a63fbda74ddb63e6e17a3cfd10b5e5b93b3d7cf34",
+    "localization/cli-runs/20261025T114347Z-six-workers/manifest.json": "ea0816c77038abfd116b723bb2f574182844b02eed83bf5c8cb03b333075b289"
+  },
+  "gitCoordinator": "Parent only; no Git mutations by this dispatcher or CLI workers",
+  "accounting": "Actual turn.completed events for each distinct new CLI session; input includes cached, total=input+output. Isolated root coordinator usage unavailable."
+}
