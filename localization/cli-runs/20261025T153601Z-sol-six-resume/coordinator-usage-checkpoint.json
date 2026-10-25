@@ -1,0 +1,35 @@
+{
+  "sessionId": "01a171cb-872e-7e31-93ad-be9408872834",
+  "turnId": "01a173ad-0a41-7262-8fe2-e533350099b0",
+  "category": "Mixed coordinator model-policy implementation, source-finding reconciliation, preparation, dispatch, verification and accounting; no artificial per-worker allocation.",
+  "baselineBeforeCurrentTurn": {
+    "timestamp": "2026-10-25T15:27:19.797Z",
+    "usage": {
+      "input_tokens": 129744848,
+      "cached_input_tokens": 127911424,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 718424,
+      "reasoning_output_tokens": 275861,
+      "total_tokens": 130463272
+    }
+  },
+  "latestRecordedCutoff": {
+    "timestamp": "2026-10-25T15:39:03.823Z",
+    "usage": {
+      "input_tokens": 132595889,
+      "cached_input_tokens": 130742656,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 741338,
+      "reasoning_output_tokens": 289835,
+      "total_tokens": 133337227
+    }
+  },
+  "measuredDelta": {
+    "input_tokens": 2851041,
+    "cached_input_tokens": 2831232,
+    "output_tokens": 22914,
+    "reasoning_output_tokens": 13974,
+    "total_tokens": 2873955
+  },
+  "boundary": "Parent current-turn cumulative delta only; prior conversation excluded. This reporting tail, later output and platform overhead are unmeasured. Cached input and reasoning are subsets; do not add twice."
+}
