@@ -19,10 +19,12 @@ Authoring batches live in `localization/ru/batches/`; `localization/ru/status.js
 - `localization-assets/official/`: nine keyed official-text reference exports. The original `names.xml` and complete field manifest also retain every official crew-name pool.
 - `localization-assets/archive-inventory.json`: all **3,218** archive entries, source offsets, exact hashes, extraction decisions and exclusions.
 - `localization-assets/text-references.json`: exact display-reference inventory; **zero** unresolved references to English table keys.
-- `localization-assets/special-scenes.json` and `SPECIAL-SCENES.md`: seven bounded special-scene groups, exact source bindings, XML dependencies and acceptance scenarios.
+- `localization-assets/special-scenes.json` and `SPECIAL-SCENES.md`: nine bounded special-scene groups, exact source bindings, XML dependencies and acceptance scenarios.
 - `localization-assets/official-reference-analysis.json`: inspected Russian/Japanese/German examples and the Russian password-label defect.
 - `localization-assets/manifest.json`, `platform-manifest.json`, `resource-graph.json`, `validation.json`: provenance, counts, tool/runtime boundaries and verification results.
 - `dist/ftl-1.6.13-localization-assets.zip`: the complete extraction, records, recipe and tools, with package checksums in `dist/`.
+
+The extraction ZIP is the immutable extraction baseline; subsequent authored text and expanded editorial scene decisions live in the canonical checkout.
 
 The earlier image research in `resource-inspection/` is historical and unchanged. It is excluded from the deliverable archive, along with all video, standalone textures and audio. The archive contains 2,837 PNG textures and 174 music/sound-effect resources; no video entries were present. Image links inside XML remain intact as metadata. Existing `english-text.json` is an older seven-table research index, not the complete working source.
 

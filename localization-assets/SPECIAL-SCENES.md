@@ -9,3 +9,5 @@ Source discovery is static. Locale adaptation and game runtime remain pending. T
 - `ftl-ui-format` — Parameterized UI labels and literal newline escapes: 262 source fields.
 - `ftl-slug-hiss` — Slug sibilants and a legacy hiss-only text list: 108 source fields.
 - `ftl-names-wordplay` — Names, ship labels and achievement titles: 406 source fields.
+- `ftl-crystal-translator` — Crystal store translator grammar and duplicate variants: 6 source fields.
+- `ftl-engi-union` — Ship union mistaken for a collision: 11 source fields.

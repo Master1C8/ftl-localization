@@ -2,7 +2,7 @@
   "locale": "ru",
   "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
   "glossaryManifestSha256": "1fbca64966191ab29f8205f3bed99613cac973ee0beac8e7b8897fcfb768f859",
-  "translatedAndAuthorEdited": 2981,
+  "translatedAndAuthorEdited": 3683,
   "total": 5496,
   "batches": [
     {
@@ -132,13 +132,68 @@
     },
     {
       "path": "localization/ru/batches/026-events-stations-and-distress.json",
-      "sha256": "a5cceb1e76988bc6ce44273d77008ed84f19c9bab8ae6aeeb222a12035be1082",
+      "sha256": "94fe5737df8a3a700098001494e6ff42dfc36d78f1f04e981658e24f588493cc",
       "entries": 80
     },
     {
       "path": "localization/ru/batches/027-events-pony-escort-and-ghosts.json",
-      "sha256": "8ea76a7b8a2a5424d437e3d4799b32c54467a2dc1db315115ee78a67a71d86fc",
+      "sha256": "f0deeec0a565c6e67a90496b4d884ac1bd8d9c4e3a070e57eec6ad1bc8566ee8",
       "entries": 65
+    },
+    {
+      "path": "localization/ru/batches/028-events-ghosts-and-hidden-bases.json",
+      "sha256": "fc834aeb8484fc867a16fc8a647d0dfd160b8f7e0790d14892f519242dcdce70",
+      "entries": 57
+    },
+    {
+      "path": "localization/ru/batches/029-events-merchants-and-pirates.json",
+      "sha256": "a61be7db84ae0e68e81d404bc13f4da5031ba19adf682edc082993ef75d83f72",
+      "entries": 78
+    },
+    {
+      "path": "localization/ru/batches/030-events-quests-and-stations.json",
+      "sha256": "f369f5113d27e791b7e72a061e99cac2591ac27b7785c924f8486362d44c7051",
+      "entries": 94
+    },
+    {
+      "path": "localization/ru/batches/031-events-stranded-tutorial-and-crystal.json",
+      "sha256": "b577b00872eb85c1738cdfbfbb4482fa89019bec1962091105449e665a52c31b",
+      "entries": 41
+    },
+    {
+      "path": "localization/ru/batches/032-events-encounters-and-surrenders.json",
+      "sha256": "18f014f7fde3559ed549676720426a97ac7f3c41197dc7dc0fa0268c707de98f",
+      "entries": 116
+    },
+    {
+      "path": "localization/ru/batches/033-events-final-stand.json",
+      "sha256": "bc923251416b3433af02fc08e18e9a79cd1b62ec502328d8f81bf7b2fbf6e202",
+      "entries": 24
+    },
+    {
+      "path": "localization/ru/batches/034-events-fleets-and-repairs.json",
+      "sha256": "741bb1c62b3c5cb72bf6bc3161403fe4ba1e4add809bc652d0ff04d09b2ceb2c",
+      "entries": 41
+    },
+    {
+      "path": "localization/ru/batches/035-events-crystal-cache-and-contact.json",
+      "sha256": "a541fba9204b0a1433c1ac6e46aedf2e6ab8be6ce33311f29fea5e09f4d1f0a3",
+      "entries": 104
+    },
+    {
+      "path": "localization/ru/batches/036-special-crystal-translator-and-engi-union.json",
+      "sha256": "12d12729365ae8d1908ff8fa7f9182726784c15e4827619015dd9d2717e2cef6",
+      "entries": 16
+    },
+    {
+      "path": "localization/ru/batches/037-events-crystal-culture.json",
+      "sha256": "12d718edcd7715c57dd488cbfcc8bdce73954d36232177a07032e949793d0c21",
+      "entries": 60
+    },
+    {
+      "path": "localization/ru/batches/038-events-engi-distress-and-technology.json",
+      "sha256": "a588911db57741204bf8cc54b9969b9afd695270bf643dd4e009e36258958f75",
+      "entries": 71
     }
   ],
   "fullSemanticAudit": "not-run",

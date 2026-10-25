@@ -10,5 +10,18 @@
     "unaffectedEvidence": "Previously authored puzzle, UI, names and equipment units keep their unchanged source/target evidence. Full-corpus semantic acceptance has not been claimed.",
     "expandedCaseUnits": 144,
     "reviewDelta": "localization/ru/history/2026-10-25-lanius-expansion/reviewed-delta.json"
+  },
+  {
+    "id": "crystal-translator-and-engi-union",
+    "status": "prepared-and-author-reviewed-text-only",
+    "sourceInventoryChanged": false,
+    "affectedCases": [
+      "ftl-crystal-translator",
+      "ftl-engi-union"
+    ],
+    "finding": "Source reading found broken Crystal merchant translator variants and delayed ship-union innuendo.",
+    "route": "Prepared all six store variants and complete ENGI_SEX dependencies, including both combat aftermaths. Preserved initial ambiguity, euphemism and source negation distinction.",
+    "reviewDelta": "localization/ru/history/2026-10-25-crystal-and-engi-scenes/reviewed-preparation.json",
+    "runtime": "not-run; owner text-only scope"
   }
 ]

@@ -113,7 +113,19 @@ cases = [
          'Source key identity and named-entity consistency must survive descriptive names, references and achievement wordplay; use accepted glossary renderings.',
          'Terminology/editorial group, not a state adapter. Resolve only genuinely new choices under the current authorized translation workflow.',
          'Repeated named entities agree with the approved locale glossary and relevant clue/reveal groups.',
-         'Reinventing an approved name independently or changing a technical blueprint/name-list selector fails.')
+         'Reinventing an approved name independently or changing a technical blueprint/name-list selector fails.'),
+    case('ftl-crystal-translator', 'Crystal store translator grammar and duplicate variants', 'deliberate-broken-language',
+         ['STORE_CRYSTAL'], lambda r: r['attributes'].get('name', '').startswith('text_STORE_CRYSTAL_'),
+         'Variants 4 and 6 use deliberately broken translator grammar; the source differs by no necessary versus necessary. All six distinct keys survive, including similar merchant offers.',
+         'Prepare all six store variants together; retain awkward speech without fixing it into fluent translation or merging keys.',
+         'Both grammatical failures retain their source distinction; ordinary merchant variants remain coherent.',
+         'Merging variants 4/6 or normalizing every translator line into fluent speech fails.'),
+    case('ftl-engi-union', 'Ship union mistaken for a collision', 'innuendo-and-delayed-reveal',
+         ['ENGI_SEX', 'ENGI_SEX_SHIP', 'ENGI_SEX_SHIP_DONE'], lambda r: 'ENGI_SEX' in r['attributes'].get('name', ''),
+         'Initial apparent collision remains ambiguous. Engi dialogue reveals a personal union through euphemism and embarrassment; only post-combat explanation describes constructing a new vessel. Both destroyed and deadCrew lead to the same explanation.',
+         'Translate the complete setup, choices, Engi explanation and aftermath without adding explicit sexual detail or revealing the ship-building purpose early.',
+         'Engi-gated peaceful choice retains its reward; destructive and crew-defeat paths retain their common aftermath.',
+         'Prematurely calling the initial scene reproduction, removing the euphemism, or altering branch/reward controls fails.')
 ]
 
 # The exact shipped logic is the test subject; these checks are not a game simulation.
@@ -139,6 +151,14 @@ translator = definitions['LANIUS_TRADER_TRANSLATOR'][0][2]
 purchase = translator.findall('choice')[2].find('event/choice/event')
 assert purchase.find('crewMember').attrib == {'amount': '1', 'class': 'anaerobic', 'id': 'name_Translator'}
 assert purchase.find('item_modify/item').attrib == {'type': 'scrap', 'min': '-40', 'max': '-40'}
+union = definitions['ENGI_SEX'][0][2]
+assert len(union.findall('choice')) == 3
+assert union.findall('choice')[2].attrib == {'req': 'engi'}
+assert union.findall('choice')[2].find('event/choice/event/autoReward').attrib == {'level': 'MEDIUM'}
+union_ship = definitions['ENGI_SEX_SHIP'][0][2]
+assert [union_ship.find(tag + '/choice/event').attrib['load'] for tag in ['destroyed', 'deadCrew']] == ['ENGI_SEX_SHIP_DONE'] * 2
+store_list = next(node for _, _, node in definitions['STORE_CRYSTAL'] if node.tag == 'textList')
+assert [n.attrib['id'] for n in store_list] == ['text_STORE_CRYSTAL_' + str(i) for i in [1, 2, 3, 4, 1, 2, 5, 6]]
 
 # Replace illustrative unknown starts with actual complete named roots from nameEvents.xml.
 dynamic = next(c for c in cases if c['id'] == 'ftl-dynamic-crew')
@@ -159,6 +179,8 @@ registry = {'schemaVersion': 1, 'game': 'FTL 1.6.13 / Steam build 4710954',
             'structuralChecks': {'passwordBranches': 'passed: choices 2/4 reward, 1/3/5 fight',
                                  'moonQuiz': 'passed: 4 positive and 12 negative XML branch pairings',
                                  'translatorPurchase': 'passed: living Lanius recruit and -40 scrap',
+                                 'engiUnion': 'passed: Engi-gated reward and two shared aftermath routes',
+                                 'crystalStore': 'passed: all six keys and original eight-entry weighting',
                                  'runtime': 'not-run'}}
 # Supporting official wording is evidence, never the replacement English source.
 comparison_keys = ['event_SECRET_WORD_ABADOTH_CONCLUSION_c2_choice',

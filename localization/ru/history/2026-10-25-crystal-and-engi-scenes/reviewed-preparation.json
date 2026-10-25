@@ -1,0 +1,150 @@
+{
+  "sourceInventoryChanged": false,
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "registrySha256": "73cc9c7c9036b26b15d9547ff7e0fbdf61e9106f4610f0fe4eb2fa90df75437b",
+  "boundary": "Newly discovered literary effects during source reading; complete actual groups prepared before further ordinary translation. Author preparation only.",
+  "cases": [
+    {
+      "id": "ftl-crystal-translator",
+      "decision": "Retain broken syntax in variants 4 and 6 and their differing negation. Keep all six named store entries; other merchant speech is coherent. No normalization or duplicate-key merge.",
+      "sourceIds": [
+        "data/text_events.xml#/FTL[1]/text[1282]/text()",
+        "data/text_events.xml#/FTL[1]/text[1283]/text()",
+        "data/text_events.xml#/FTL[1]/text[1284]/text()",
+        "data/text_events.xml#/FTL[1]/text[1285]/text()",
+        "data/text_events.xml#/FTL[1]/text[1286]/text()",
+        "data/text_events.xml#/FTL[1]/text[1287]/text()"
+      ],
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1282]/text()",
+          "alias": "text_STORE_CRYSTAL_1",
+          "target": "Вокруг оживлённое движение кораблей кристаллинов и множество станций. Торговец быстро связывается с вами: «Вы извне, верно? Отличная возможность для нас обоих! Есть что продать или обменять?»"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1283]/text()",
+          "alias": "text_STORE_CRYSTAL_2",
+          "target": "«Ах! Здравствуйте, чужаки», — говорит округлое кристаллическое существо на экране. «Как же хотелось встретить кого-нибудь из вас. Я собираю инопланетные артефакты и надеюсь, что у вас есть оборудование для обмена!»"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1284]/text()",
+          "alias": "text_STORE_CRYSTAL_3",
+          "target": "В торговом центре находится магазин, готовый выйти с вами на связь. «С вашим видом ещё не доводилось торговать, но, может, получится договориться об обмене»."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1285]/text()",
+          "alias": "text_STORE_CRYSTAL_4",
+          "target": "Входящая передача сильно искажена. В конце концов вы понимаете: это реклама магазина оборудования. «Извинения, — говорит продавец, когда наконец появляется на экране. — Давно универсальный переводчик использовать не нужно. Прошу, покупать, покупать!»"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1286]/text()",
+          "alias": "text_STORE_CRYSTAL_5",
+          "target": "В торговом центре находится магазин, готовый выйти с вами на связь. «С вашим видом ещё не доводилось торговать, но, может, получится какой-то обмен?»"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1287]/text()",
+          "alias": "text_STORE_CRYSTAL_6",
+          "target": "Входящая передача сильно искажена. В конце концов вы понимаете: это реклама магазина оборудования. «Извинения, — говорит продавец, когда наконец появляется на экране. — Давно универсальный переводчик использовать нужно. Прошу, покупать, покупать!»"
+        }
+      ],
+      "review": "Actual author source-target preparation and immediate editing of the complete listed group; not independent and not a full-corpus semantic audit.",
+      "technicalContract": "All source XML controls retained; source branch assertions passed. Runtime excluded by owner.",
+      "positiveAndNegativeChecks": {
+        "positive": "Both grammatical failures retain their source distinction; ordinary merchant variants remain coherent.",
+        "negative": "Merging variants 4/6 or normalizing every translator line into fluent speech fails."
+      },
+      "localePreparation": "passed for text-only scope",
+      "runtime": "not-run"
+    },
+    {
+      "id": "ftl-engi-union",
+      "decision": "Keep apparent collision in the setup. Use союз/объединение and personal embarrassment in the Engi explanation; only post-combat explanation states construction of a new vessel. No added explicit detail. Preserve peaceful Engi-gated choice and both aftermath routes.",
+      "sourceIds": [
+        "data/text_events.xml#/FTL[1]/text[1334]/text()",
+        "data/text_events.xml#/FTL[1]/text[1335]/text()",
+        "data/text_events.xml#/FTL[1]/text[1336]/text()",
+        "data/text_events.xml#/FTL[1]/text[1337]/text()",
+        "data/text_events.xml#/FTL[1]/text[1338]/text()",
+        "data/text_events.xml#/FTL[1]/text[1339]/text()",
+        "data/text_events.xml#/FTL[1]/text[1340]/text()",
+        "data/text_events.xml#/FTL[1]/text[1341]/text()",
+        "data/text_events.xml#/FTL[1]/text[1414]/text()",
+        "data/text_events.xml#/FTL[1]/text[1415]/text()",
+        "data/text_misc.xml#/FTL[1]/text[3]/text()"
+      ],
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1334]/text()",
+          "alias": "event_ENGI_SEX_SHIP_DONE_text",
+          "target": "Оказывается, вы прервали своего рода «объединение»: два корабля использовали детали друг друга для создания нового судна. Энги на самом деле не были враждебны, просто компьютеры наведения ещё не закончили настройку. Теперь ничего не исправить. Вы оставляете обломки уцелевшему кораблю."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1335]/text()",
+          "alias": "event_ENGI_SEX_c1_choice",
+          "target": "Попытаться помочь, разъединив корабли."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1336]/text()",
+          "alias": "event_ENGI_SEX_c1_text",
+          "target": "К вашему удивлению, одно из судов энги атакует! Корабль отделяется, оставшись на удивление целым, и открывает огонь. Похоже, он каким-то образом счёл вас врагом!"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1337]/text()",
+          "alias": "event_ENGI_SEX_c2_choice",
+          "target": "Не трогать повреждённые суда."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1338]/text()",
+          "alias": "event_ENGI_SEX_c3_c1_text",
+          "target": "Вы решаете оставить два корабля энги… заниматься своим «делом». Впрочем, расспросив энги из экипажа, вы собираете немного лома по краям, хотя чувствуете себя при этом слегка грязно."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1339]/text()",
+          "alias": "event_ENGI_SEX_c3_choice",
+          "target": "(Член экипажа — энги) Попросить его связаться с судном и оценить повреждения."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1340]/text()",
+          "alias": "event_ENGI_SEX_c3_text",
+          "target": "Энги из экипажа отказывается. Запинаясь среди прилагательных и существительных и подкрепляя слова оживлёнными голограммами, он объясняет: корабли… используют друг друга, чтобы, в вольном переводе, «достичь союза». Почему-то такое объединение корабельной материи звучит смущающе и очень лично."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1341]/text()",
+          "alias": "event_ENGI_SEX_text",
+          "target": "То, что казалось одним повреждённым кораблём, на самом деле — два столкнувшихся судна. Среди шквала сигналов связи и повреждений трудно разобрать, что произошло. Это, похоже… энги? После удара они сцепились и никак не могут разъединиться."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1414]/text()",
+          "alias": "ship_ENGI_SEX_SHIP_deadCrew_text",
+          "target": "Когда корабль выведен из строя, оставшееся судно энги спешно связывается с вами и объясняет ситуацию."
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1415]/text()",
+          "alias": "ship_ENGI_SEX_SHIP_destroyed_text",
+          "target": "Когда корабль уничтожен, оставшееся судно энги спешно связывается с вами и объясняет ситуацию."
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[3]/text()",
+          "alias": "continue",
+          "target": "Продолжить…"
+        }
+      ],
+      "review": "Actual author source-target preparation and immediate editing of the complete listed group; not independent and not a full-corpus semantic audit.",
+      "technicalContract": "All source XML controls retained; source branch assertions passed. Runtime excluded by owner.",
+      "positiveAndNegativeChecks": {
+        "positive": "Engi-gated peaceful choice retains its reward; destructive and crew-defeat paths retain their common aftermath.",
+        "negative": "Prematurely calling the initial scene reproduction, removing the euphemism, or altering branch/reward controls fails."
+      },
+      "localePreparation": "passed for text-only scope",
+      "runtime": "not-run"
+    }
+  ],
+  "staticChecks": {
+    "passwordBranches": "passed: choices 2/4 reward, 1/3/5 fight",
+    "moonQuiz": "passed: 4 positive and 12 negative XML branch pairings",
+    "translatorPurchase": "passed: living Lanius recruit and -40 scrap",
+    "engiUnion": "passed: Engi-gated reward and two shared aftermath routes",
+    "crystalStore": "passed: all six keys and original eight-entry weighting",
+    "runtime": "not-run"
+  }
+}

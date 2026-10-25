@@ -4731,12 +4731,165 @@
       },
       "completenessLimits": "Exact listed XML groups and their reachable named XML loads; compiled consumer and runtime reachability not verified.",
       "localeDecisions": {}
+    },
+    {
+      "id": "ftl-crystal-translator",
+      "title": "Crystal store translator grammar and duplicate variants",
+      "category": "deliberate-broken-language",
+      "occurrences": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1282]/text()",
+          "sourceSha256": "08019ee7e2947bf8b97e13f69cafc6420d7f0b1c61227c6062bad1aaee7c0b31"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1283]/text()",
+          "sourceSha256": "bafc7f6d7a943e01252e9a96e0b6875982d314341ac34ca19c59c9ce4780a42a"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1284]/text()",
+          "sourceSha256": "37f2b3764fcabad27963c54a1ce2118d2a025314797118fb75be6489d9c447ba"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1285]/text()",
+          "sourceSha256": "82d12664abb68addf5e9a2f4929b311b466228abd86ca2e4ff580a6ec0cbd04b"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1286]/text()",
+          "sourceSha256": "2801ab11f09a70db0ce791b9710a6266a0f33ae86715d48de41e2ce3476575c6"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1287]/text()",
+          "sourceSha256": "1428b323b8b57e665824e41cf2ae06f61b1d520cca606e0fda7dda00abdaec36"
+        }
+      ],
+      "dependencyNodes": [
+        {
+          "name": "STORE_CRYSTAL",
+          "file": "data/events_crystal.xml",
+          "locator": "/FTL[1]/event[3]",
+          "fileSha256": "b3fbe406844223e898f72029b27a35d25f723042dcefa883cf923287fe59830e",
+          "subtreeSha256": "2269587b3fa8259251390b19c02770cb72350edc0c38d504d0383d80b3e88f8e"
+        },
+        {
+          "name": "STORE_CRYSTAL",
+          "file": "data/events_crystal.xml",
+          "locator": "/FTL[1]/textList[1]",
+          "fileSha256": "b3fbe406844223e898f72029b27a35d25f723042dcefa883cf923287fe59830e",
+          "subtreeSha256": "72dfd4c994224458db8654cbb52f37707db2a95be10871259240b021239e75e8"
+        }
+      ],
+      "externalOrUnresolvedLoads": [],
+      "invariant": "Variants 4 and 6 use deliberately broken translator grammar; the source differs by no necessary versus necessary. All six distinct keys survive, including similar merchant offers.",
+      "adaptationRoute": "Prepare all six store variants together; retain awkward speech without fixing it into fluent translation or merging keys.",
+      "acceptance": {
+        "positive": "Both grammatical failures retain their source distinction; ordinary merchant variants remain coherent.",
+        "negative": "Merging variants 4/6 or normalizing every translator line into fluent speech fails."
+      },
+      "status": {
+        "sourceAnalysis": "passed-static-XML",
+        "localeEditorial": "needs-review-before-translation",
+        "adapter": "not-run",
+        "runtime": "not-run"
+      },
+      "completenessLimits": "Exact listed XML groups and their reachable named XML loads; compiled consumer and runtime reachability not verified.",
+      "localeDecisions": {}
+    },
+    {
+      "id": "ftl-engi-union",
+      "title": "Ship union mistaken for a collision",
+      "category": "innuendo-and-delayed-reveal",
+      "occurrences": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1334]/text()",
+          "sourceSha256": "e56452330df4ebaf9942365c9a0e0ffc84a44b4d5016c24bc605d7f35fedeb1a"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1335]/text()",
+          "sourceSha256": "032068c1b6fafce14ee3204f0151134776cf52516db1b5bdf9c2c02aa0e665cd"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1336]/text()",
+          "sourceSha256": "a4807b5136a9e11a063b53e76a5e5ccf88c43af4a22f9b09c1655bceb13cfaf3"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1337]/text()",
+          "sourceSha256": "5e87a73cef787246211f22c6e9711cf5b6e204dee0a5df7c66f46d3141c4b29a"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1338]/text()",
+          "sourceSha256": "f2610faa9148d81136bb5cfa6b550f12aae5a3a83d3b104764dd364510c87073"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1339]/text()",
+          "sourceSha256": "13161fb43c680ee16f0bb766c6b3b2187d41ab31a61987c99424daaa666f0f14"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1340]/text()",
+          "sourceSha256": "aac13ca5cbade47ae1a99812bd798626c1879fc0e0e9188b0dcc51638303c610"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1341]/text()",
+          "sourceSha256": "3be461caf1d3ba71be0623f40a61c433eb827809cfa0f5afaf357693d1a393ea"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1414]/text()",
+          "sourceSha256": "ae6aac56ab0216292fd162d1ad97b4b62247da86ef0233676e4267a3e1f38bae"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1415]/text()",
+          "sourceSha256": "76d12b946eba488677733867f3f00a4889b5a96d3213989bac234ff1572c3800"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[3]/text()",
+          "sourceSha256": "e25820cc5418c78930adf2b395939710b3df1db1fe990bcaa3d15ce6183172bc"
+        }
+      ],
+      "dependencyNodes": [
+        {
+          "name": "ENGI_SEX",
+          "file": "data/events_engi.xml",
+          "locator": "/FTL[1]/event[24]",
+          "fileSha256": "4beed45cab084594eb01e5049518f89cbd01f5fa25639b7537fcb75d00f9f872",
+          "subtreeSha256": "a78297db08a969bc14cae6122042cf6c79fcde6e917fab7756fe45dc79b886e2"
+        },
+        {
+          "name": "ENGI_SEX_SHIP",
+          "file": "data/events_engi.xml",
+          "locator": "/FTL[1]/ship[1]",
+          "fileSha256": "4beed45cab084594eb01e5049518f89cbd01f5fa25639b7537fcb75d00f9f872",
+          "subtreeSha256": "1f374c2effcd7584bdc1ca013a65c1e419933df62c530c47953d942a69734dcb"
+        },
+        {
+          "name": "ENGI_SEX_SHIP_DONE",
+          "file": "data/events_engi.xml",
+          "locator": "/FTL[1]/event[25]",
+          "fileSha256": "4beed45cab084594eb01e5049518f89cbd01f5fa25639b7537fcb75d00f9f872",
+          "subtreeSha256": "48ebacc4816394b45c768391af75caa6d200c7fbae58d00246728c536731c988"
+        }
+      ],
+      "externalOrUnresolvedLoads": [],
+      "invariant": "Initial apparent collision remains ambiguous. Engi dialogue reveals a personal union through euphemism and embarrassment; only post-combat explanation describes constructing a new vessel. Both destroyed and deadCrew lead to the same explanation.",
+      "adaptationRoute": "Translate the complete setup, choices, Engi explanation and aftermath without adding explicit sexual detail or revealing the ship-building purpose early.",
+      "acceptance": {
+        "positive": "Engi-gated peaceful choice retains its reward; destructive and crew-defeat paths retain their common aftermath.",
+        "negative": "Prematurely calling the initial scene reproduction, removing the euphemism, or altering branch/reward controls fails."
+      },
+      "status": {
+        "sourceAnalysis": "passed-static-XML",
+        "localeEditorial": "needs-review-before-translation",
+        "adapter": "not-run",
+        "runtime": "not-run"
+      },
+      "completenessLimits": "Exact listed XML groups and their reachable named XML loads; compiled consumer and runtime reachability not verified.",
+      "localeDecisions": {}
     }
   ],
   "structuralChecks": {
     "passwordBranches": "passed: choices 2/4 reward, 1/3/5 fight",
     "moonQuiz": "passed: 4 positive and 12 negative XML branch pairings",
     "translatorPurchase": "passed: living Lanius recruit and -40 scrap",
+    "engiUnion": "passed: Engi-gated reward and two shared aftermath routes",
+    "crystalStore": "passed: all six keys and original eight-entry weighting",
     "runtime": "not-run"
   },
   "officialReferenceFinding": {
