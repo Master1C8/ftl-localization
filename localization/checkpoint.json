@@ -632,9 +632,11 @@
       ],
       "model": "gpt-6.1-sol",
       "reasoning": "high",
-      "state": "prepared-waiting-parent",
+      "state": "waiting-original-queue",
       "preserveMainQueue": true,
-      "ownerStopCancels": true
+      "ownerStopCancels": true,
+      "observerPid": 16454,
+      "launchReceipt": "localization/cli-runs/20261025T201150Z-sol-hu-recovery/launch-receipt.json"
     }
   }
 }
