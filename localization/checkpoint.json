@@ -633,11 +633,18 @@
       ],
       "model": "gpt-6.1-sol",
       "reasoning": "high",
-      "state": "prepared-waiting-parent",
+      "state": "waiting-original-queue",
       "previousRun": "localization/cli-runs/20261025T201150Z-sol-hu-recovery",
       "sourceAdjudication": "localization/source-findings-mine-wire-001.json",
       "preserveMainQueue": true,
-      "ownerStopCancels": true
+      "ownerStopCancels": true,
+      "observerPid": 49772,
+      "launchReceipt": "localization/cli-runs/20261025T231941Z-sol-deferred-recovery/launch-receipt.json"
+    },
+    "progressReporter": {
+      "command": "python3 tools/localization_status.py",
+      "coverageCounters": "Top-level or nested counts; unknown/conflicting counters are not reported as zero.",
+      "regressionCommand": "python3 tools/check_localization_status.py"
     }
   }
 }
