@@ -1,0 +1,183 @@
+{
+  "capturedAt": "2026-10-26T03:30:34.769361+00:00",
+  "outcomes": [
+    {
+      "id": "review-sw-priority-003",
+      "locale": "sw",
+      "role": "review",
+      "state": "partial-progress-saved",
+      "finishedAt": "2026-10-26T02:42:28.593623+00:00",
+      "exitCode": 0,
+      "usage": {
+        "input_tokens": 27160079,
+        "cached_input_tokens": 26799104,
+        "output_tokens": 45845,
+        "total_tokens": 27205924,
+        "completedTurnRecords": 1,
+        "boundary": "Measured completed CLI turns only; active turn and platform overhead unavailable. Cached input is a subset of input."
+      },
+      "eventsPath": "localization/cli-runs/20261026T004105Z-sol-priority-six/events/review-sw-priority-003.jsonl",
+      "sessionId": "01a175fa-26d8-7e70-b991-5e86fcd7c25f",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high"
+    },
+    {
+      "id": "review-he-priority-002",
+      "locale": "he",
+      "role": "review",
+      "state": "review-finished-integration-pending",
+      "finishedAt": "2026-10-26T02:31:06.955930+00:00",
+      "exitCode": 0,
+      "usage": {
+        "input_tokens": 18658517,
+        "cached_input_tokens": 18290944,
+        "output_tokens": 32047,
+        "total_tokens": 18690564,
+        "completedTurnRecords": 1,
+        "boundary": "Measured completed CLI turns only; active turn and platform overhead unavailable. Cached input is a subset of input."
+      },
+      "eventsPath": "localization/cli-runs/20261026T004105Z-sol-priority-six/events/review-he-priority-002.jsonl",
+      "sessionId": "01a175fe-9112-7831-ac43-26dab158e8a9",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high"
+    },
+    {
+      "id": "review-hi-priority-006",
+      "locale": "hi",
+      "role": "review",
+      "state": "partial-progress-saved",
+      "finishedAt": "2026-10-26T02:49:14.461142+00:00",
+      "exitCode": 0,
+      "usage": {
+        "input_tokens": 15487252,
+        "cached_input_tokens": 15192832,
+        "output_tokens": 28891,
+        "total_tokens": 15516143,
+        "completedTurnRecords": 1,
+        "boundary": "Measured completed CLI turns only; active turn and platform overhead unavailable. Cached input is a subset of input."
+      },
+      "eventsPath": "localization/cli-runs/20261026T004105Z-sol-priority-six/events/review-hi-priority-006.jsonl",
+      "sessionId": "01a1760a-4739-7ce0-b206-d90a44bca612",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high"
+    },
+    {
+      "id": "repair-fil-priority-005",
+      "locale": "fil",
+      "role": "repair",
+      "state": "needs-attention",
+      "finishedAt": "2026-10-26T02:31:10.218809+00:00",
+      "exitCode": 1,
+      "usage": null,
+      "eventsPath": "localization/cli-runs/20261026T004105Z-sol-priority-six/events/repair-fil-priority-005.jsonl",
+      "sessionId": "01a1760a-72c1-76b3-aa9a-ffa0023cdd94",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high"
+    },
+    {
+      "id": "repair-sw-priority-004",
+      "locale": "sw",
+      "role": "repair",
+      "state": "author-finished",
+      "finishedAt": "2026-10-26T02:57:13.814668+00:00",
+      "exitCode": 0,
+      "usage": {
+        "input_tokens": 4714657,
+        "cached_input_tokens": 4578560,
+        "output_tokens": 30596,
+        "total_tokens": 4745253,
+        "completedTurnRecords": 1,
+        "boundary": "Measured completed CLI turns only; active turn and platform overhead unavailable. Cached input is a subset of input."
+      },
+      "eventsPath": "localization/cli-runs/20261026T004105Z-sol-priority-six/events/repair-sw-priority-004.jsonl",
+      "sessionId": "01a17616-9857-7df2-afa1-6dbd00e04b1e",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high"
+    },
+    {
+      "id": "repair-hi-priority-007",
+      "locale": "hi",
+      "role": "repair",
+      "state": "author-finished",
+      "finishedAt": "2026-10-26T03:13:41.842484+00:00",
+      "exitCode": 0,
+      "usage": {
+        "input_tokens": 9519566,
+        "cached_input_tokens": 9332096,
+        "output_tokens": 40075,
+        "total_tokens": 9559641,
+        "completedTurnRecords": 1,
+        "boundary": "Measured completed CLI turns only; active turn and platform overhead unavailable. Cached input is a subset of input."
+      },
+      "eventsPath": "localization/cli-runs/20261026T004105Z-sol-priority-six/events/repair-hi-priority-007.jsonl",
+      "sessionId": "01a1761c-dd3e-7360-b79b-8f742c2c6549",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high"
+    },
+    {
+      "id": "review-sw-priority-005",
+      "locale": "sw",
+      "role": "review",
+      "state": "review-finished-integration-pending",
+      "finishedAt": "2026-10-26T03:21:29.537730+00:00",
+      "exitCode": 0,
+      "usage": {
+        "input_tokens": 23387281,
+        "cached_input_tokens": 23023104,
+        "output_tokens": 31782,
+        "total_tokens": 23419063,
+        "completedTurnRecords": 1,
+        "boundary": "Measured completed CLI turns only; active turn and platform overhead unavailable. Cached input is a subset of input."
+      },
+      "eventsPath": "localization/cli-runs/20261026T004105Z-sol-priority-six/events/review-sw-priority-005.jsonl",
+      "sessionId": "01a17624-134e-7081-b608-f3e34bc9fbfa",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high"
+    },
+    {
+      "id": "review-hi-priority-008",
+      "locale": "hi",
+      "role": "review",
+      "state": "partial-progress-saved",
+      "finishedAt": "2026-10-26T03:30:18.875035+00:00",
+      "exitCode": 0,
+      "usage": {
+        "input_tokens": 12804448,
+        "cached_input_tokens": 12240896,
+        "output_tokens": 28593,
+        "total_tokens": 12833041,
+        "completedTurnRecords": 1,
+        "boundary": "Measured completed CLI turns only; active turn and platform overhead unavailable. Cached input is a subset of input."
+      },
+      "eventsPath": "localization/cli-runs/20261026T004105Z-sol-priority-six/events/review-hi-priority-008.jsonl",
+      "sessionId": "01a17633-4ba9-7c72-8ab0-e265c1e37515",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high"
+    }
+  ],
+  "measuredSubtotal": {
+    "input_tokens": 111731800,
+    "cached_input_tokens": 109457536,
+    "output_tokens": 237829,
+    "total_tokens": 111969629
+  },
+  "unknownUsageJobs": [
+    "localization/cli-runs/20261026T004105Z-sol-priority-six/events/repair-fil-priority-005.jsonl"
+  ],
+  "coordinator": {
+    "sessionId": "01a171cb-872e-7e31-93ad-be9408872834",
+    "model": "gpt-6.1-sol",
+    "reasoning": "high",
+    "baseline": "2026-10-26T02:30:08.640Z",
+    "measurementCutoff": "2026-10-26T03:29:30.834Z",
+    "usage": {
+      "input_tokens": 21059030,
+      "cached_input_tokens": 20914944,
+      "output_tokens": 110509,
+      "total_tokens": 21169539
+    },
+    "attribution": "Mixed: remaining Russian reread/QA reporting, Windows installer adaptation/build/testing/runtime, passive background monitoring and accounting. Exact orchestration-only attribution unavailable.",
+    "boundary": "Nonoverlapping same-rollout monotonic cumulative delta since report 012; report tail and platform overhead unmeasured."
+  },
+  "boundary": "Distinct terminal sessions newly observed; completed-turn measurements only, not financial charges. Cached input is part of input. Unrelated background outcomes do not imply Russian/Windows visual acceptance. No new agent was launched for the Windows installer task."
+}

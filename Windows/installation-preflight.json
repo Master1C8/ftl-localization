@@ -1,0 +1,21 @@
+{
+  "at": "2026-10-26T03:10:59.062363+00:00",
+  "profile": "/Users/antonkrutov/Documents/My Games/FasterThanLight",
+  "files": {
+    "ae_prof.sav": {
+      "bytes": 1368,
+      "sha256": "6aa43cef3479a5604476af9650e5a2dd2a9397464cae21214f8bc8d43794d566"
+    },
+    "continue.sav": {
+      "bytes": 8369,
+      "sha256": "0e077ce3df0929fa0c0e0ab398aee063c3c0c1f19934623d4dd4b81759abc983"
+    },
+    "steam_autocloud.vdf": {
+      "bytes": 52,
+      "sha256": "32b26bf9089c68538ae99309c68a0ef687de67296227f70a97489afe0226638e"
+    }
+  },
+  "installedGame": "/Users/antonkrutov/Library/Application Support/CrossOver/Bottles/Steam/drive_c/Program Files (x86)/Steam/steamapps/common/FTL Faster Than Light",
+  "fixtureTests": "Windows/test-receipt.json",
+  "actualGameUnchangedByFixtures": true
+}

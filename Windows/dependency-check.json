@@ -1,0 +1,35 @@
+{
+  "result": "pass",
+  "imports": {
+    "FTL Russian VN Installer.exe": [
+      "COMCTL32.dll",
+      "GDI32.dll",
+      "KERNEL32.dll",
+      "api-ms-win-crt-environment-l1-1-0.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-locale-l1-1-0.dll",
+      "api-ms-win-crt-math-l1-1-0.dll",
+      "api-ms-win-crt-private-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll",
+      "ole32.dll",
+      "SHELL32.dll",
+      "USER32.dll"
+    ],
+    "FTLInstallerCore.exe": [
+      "ADVAPI32.dll",
+      "KERNEL32.dll",
+      "api-ms-win-crt-environment-l1-1-0.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-locale-l1-1-0.dll",
+      "api-ms-win-crt-math-l1-1-0.dll",
+      "api-ms-win-crt-private-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll"
+    ]
+  },
+  "target": "Windows 10/11 x64; system Universal CRT API sets",
+  "boundary": "Windows OS DLL imports only. CrossOver is the validation environment, not a Windows runtime dependency. No Python, PowerShell, .NET or developer tooling required."
+}

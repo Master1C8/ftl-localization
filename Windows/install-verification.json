@@ -1,0 +1,65 @@
+{
+  "at": "2026-10-26T03:29:30.595501+00:00",
+  "status": "installed; complete archive/EXE readback and actual native Windows vector passed; visual UI gate unverified",
+  "installedGame": "/Users/antonkrutov/Library/Application Support/CrossOver/Bottles/Steam/drive_c/Program Files (x86)/Steam/steamapps/common/FTL Faster Than Light",
+  "gameVersion": "1.6.14",
+  "installer": "Windows/build-receipt.json",
+  "installedHashes": {
+    "ftl.dat": "cbf2edde8f1250ba4f3ef26ec27a1064a958255ae318ece158619e7aaaff09c8",
+    "FTLGame.exe": "fde9cb23f8c7d732c082540451056692139120becdfaf2f55b241550504fe563"
+  },
+  "archiveMembersReadBack": 3219,
+  "changedMembers": [
+    "data/events_ships.xml",
+    "data/nameEvents.xml",
+    "data/names.xml",
+    "data/text_misc.xml",
+    "data/dlcBlueprints.xml",
+    "data/blueprints.xml",
+    "data/dlcEvents.xml",
+    "data/newEvents.xml",
+    "data/events.xml",
+    "data/events_pirate.xml"
+  ],
+  "officialOverlaysByteIdentical": 9,
+  "originalBackupsVerified": true,
+  "journalFinalized": true,
+  "realProfileByteExactImmediatelyAfterInstall": true,
+  "profile": "/Users/antonkrutov/Documents/My Games/FasterThanLight",
+  "profileFiles": {
+    "ae_prof.sav": {
+      "bytes": 1368,
+      "sha256": "6aa43cef3479a5604476af9650e5a2dd2a9397464cae21214f8bc8d43794d566"
+    },
+    "continue.sav": {
+      "bytes": 8369,
+      "sha256": "0e077ce3df0929fa0c0e0ab398aee063c3c0c1f19934623d4dd4b81759abc983"
+    },
+    "steam_autocloud.vdf": {
+      "bytes": 52,
+      "sha256": "32b26bf9089c68538ae99309c68a0ef687de67296227f70a97489afe0226638e"
+    }
+  },
+  "autoDiscovery": "Actual GUI auto-install resolved the existing Steam game; no explicit game path supplied.",
+  "nativeGUIStatus": "unverified: CUA could not address the installer/game windows; Windows Steam navigation worked",
+  "nativeRuntime": "Passed only the actual Windows process/native-vector assertion. Completed main-menu boot, active locale application, picker selection and rendering were not established through CUA.",
+  "publication": "not requested or performed",
+  "runningGameRefusal": {
+    "result": "pass",
+    "exitCode": 1,
+    "status": "Close FTL before installing the translation.",
+    "boundary": "Actual distributed core against the supported installed game while that exact game executable is running. All payload/version guards satisfied; matching positive actual install already passed."
+  },
+  "runtimeSaveRestoration": "Windows/runtime-restoration.json",
+  "runtimeEnded": true,
+  "fixtureTestsPassed": 9,
+  "standaloneABIPlacementsPassed": 3,
+  "additionalWindowsArchiveMember": "fonts/ja/ja.zip; preserved",
+  "nativeLaunchMethod": "Windows Steam library Play; offline Cloud warning handled under a verified save write guard",
+  "remaining": [
+    "native language picker selection and restart persistence",
+    "Windows full glyph/layout and gameplay QA",
+    "existing Russian text findings"
+  ],
+  "supportedRuntime": "CrossOver 26.3"
+}

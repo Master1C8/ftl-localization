@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "platform": "Windows-x86",
+  "gameVersion": "1.6.14",
+  "runtimeCode": "ru-vnrevival",
+  "sourceExecutableSha256": "216ab7ec04af5c9c5d09c9c449d409a4cf0501e6c09c8cf252f650d5674d634c",
+  "patchedExecutableSha256": "fde9cb23f8c7d732c082540451056692139120becdfaf2f55b241550504fe563",
+  "patches": [
+    {
+      "offset": 4625156,
+      "beforeHex": "f0000000",
+      "afterHex": "08010000"
+    },
+    {
+      "offset": 4625184,
+      "beforeHex": "f0000000",
+      "afterHex": "08010000"
+    },
+    {
+      "offset": 4625376,
+      "beforeHex": "891d44689100",
+      "afterHex": "e82b48000090"
+    },
+    {
+      "offset": 4643856,
+      "beforeHex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "afterHex": "9c50538d43088903c743040c000000c7430872752d76c7430c6e726576c743106976616cc743140000000083c318e800000000580501800a0089185b589dc3"
+    },
+    {
+      "offset": 384,
+      "beforeHex": "08d84600",
+      "afterHex": "4fd84600"
+    },
+    {
+      "offset": 5470910,
+      "beforeHex": "e23f",
+      "afterHex": "e20f"
+    }
+  ],
+  "nativeEntriesBefore": [
+    "",
+    "de",
+    "es",
+    "fr",
+    "it",
+    "pl",
+    "pt",
+    "ru",
+    "ja",
+    "zh-Hans"
+  ],
+  "nativeEntriesAfter": [
+    "",
+    "de",
+    "es",
+    "fr",
+    "it",
+    "pl",
+    "pt",
+    "ru",
+    "ja",
+    "zh-Hans",
+    "ru-vnrevival"
+  ],
+  "cave": {
+    "offset": 4643856,
+    "va": "0x86e810",
+    "bytes": 63
+  },
+  "removedAbsoluteRelocations": [
+    "0x469fe2"
+  ],
+  "registerContract": "Preserve registers and flags; 24-byte GCC SSO string; PIC thunk; append one initialized slot before publishing vector end.",
+  "runtime": "not-run; separate actual game check required"
+}

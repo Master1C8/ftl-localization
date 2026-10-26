@@ -1,0 +1,34 @@
+{
+  "initialGuardResult": {
+    "outcome": "game exited",
+    "gameStopped": true,
+    "aclAndModesRestored": true,
+    "savesBefore": {
+      "ae_prof.sav": "6aa43cef3479a5604476af9650e5a2dd2a9397464cae21214f8bc8d43794d566",
+      "continue.sav": "0e077ce3df0929fa0c0e0ab398aee063c3c0c1f19934623d4dd4b81759abc983"
+    },
+    "savesAfter": {
+      "ae_prof.new.sav": "6aa43cef3479a5604476af9650e5a2dd2a9397464cae21214f8bc8d43794d566",
+      "ae_prof.sav": "6aa43cef3479a5604476af9650e5a2dd2a9397464cae21214f8bc8d43794d566",
+      "continue.sav": "0e077ce3df0929fa0c0e0ab398aee063c3c0c1f19934623d4dd4b81759abc983"
+    },
+    "savesByteExact": false,
+    "at": "2026-10-26T03:25:42.786889+00:00"
+  },
+  "reconciliation": {
+    "at": "2026-10-26T03:26:48.419731+00:00",
+    "classification": "The guard prevented writes/replacement of both existing saves. The game created one new atomic-save temporary before its rename was denied. Existing save bytes and ACLs were preserved.",
+    "exactTaskOwnedTemporary": "/Users/antonkrutov/Documents/My Games/FasterThanLight/ae_prof.new.sav",
+    "absentBeforeRun": true,
+    "sha256": "6aa43cef3479a5604476af9650e5a2dd2a9397464cae21214f8bc8d43794d566",
+    "contentsByteIdenticalToOriginal": "ae_prof.sav",
+    "action": "Remove only this run-created, exact verified temporary; no restoration over original saves.",
+    "finalSaveSetByteExact": true,
+    "originalSavesOverwritten": false
+  },
+  "finalOriginalSavesByteExact": true,
+  "finalSaveSetByteExact": true,
+  "aclAndModesRestored": true,
+  "WindowsGameStopped": true,
+  "nativeMacSession": "A separately running native macOS FTL process was observed; ownership was not established and it was left untouched. Windows runtime evidence comes only from FTLGame.exe PID 2142, never the com.example.FTL app."
+}

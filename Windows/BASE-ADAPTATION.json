@@ -1,0 +1,19 @@
+{
+  "baseProject": "/Users/antonkrutov/Desktop/StardewTranslationInstaller",
+  "baseCommit": "f0a10f8b71d294d98c43575715d141e4562d9e88",
+  "baseFiles": {
+    "Windows/StardewTranslationInstaller.c": "893e11567bd9041def074414d650af5e61f7aaa80d5b2d6950a21ceea6d581b9",
+    "Windows/install.ps1": "9e8e26ec4f00f4c33b515ff940d826744870994cc224697491c8f5620fb3c5ff",
+    "Windows/Installer.manifest": "ccd8aba6711f174453f3ee06438f59fedf83a8ff0f19a51500dbbdd62bd6f5ae",
+    "Windows/Installer.rc": "353995311b5edd229938923c940a0d2113f5a1c890d8e6a7fa49f4c1843b4bf4",
+    "Scripts/build-windows-release.sh": "4f19e56f4fc41ba3b0d109562ee2e4bd2a5716725d26156e0f908d993aebf3e0"
+  },
+  "reuse": "Preserved native Win32 window, fonts, status/error/success states, auto-install worker, child-process boundary, folder picker, retry and launch action. Same MinGW/resource/ZIP packaging.",
+  "gameSpecificChanges": [
+    "FTL identity, discovery, native locale registration and SIL archive integration.",
+    "Native FTL helper implements the engine adapter behind the same status/game-path-file child-process contract. No downloadable dependencies.",
+    "CrossOver powershell.exe probe exited 0 without executing the requested output marker; the helper avoids depending on its incomplete PowerShell implementation.",
+    "Steam 212680 launch keeps storefront behavior; no game copy."
+  ],
+  "scope": "Windows installer for the existing Russian VN payload. No translation changes, no new locale readiness claims, no publication."
+}

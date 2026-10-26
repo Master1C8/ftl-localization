@@ -1,0 +1,26 @@
+{
+  "windowsPid": 2612,
+  "moduleBase": "0x400000",
+  "size": 11,
+  "capacity": 11,
+  "nativeLocales": [
+    "",
+    "de",
+    "es",
+    "fr",
+    "it",
+    "pl",
+    "pt",
+    "ru",
+    "ja",
+    "zh-Hans",
+    "ru-vnrevival"
+  ],
+  "result": "pass",
+  "boundary": "ReadProcessMemory on the actual running Windows FTL vector; no UI selection or rendering assertion",
+  "actualMacOSPid": 2142,
+  "runtimeGuard": "dist/validation/windows-installed/runtime-002",
+  "gameVersion": "1.6.14",
+  "visualSelectionAndPersistence": "not-verified; CUA cannot address this CrossOver FTL window",
+  "source": "tools/check_windows_native_locale.c"
+}
