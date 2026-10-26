@@ -71,26 +71,26 @@
       "specialSceneLocaleDecisions": {
         "status": "passed-text-only",
         "file": "localization/ru/special-scene-decisions.json",
-        "sha256": "1fa21e087fc169d45c312e6015701eab726fe00b321afc7733ef268c71b4a7f1",
+        "sha256": "909e71f5e0e53508717245f839d93b3cc6c943754cacf0b8be2489a4fe12ceb4",
         "cases": 13
       },
       "independentDiffAudit": "not-performed: owner requested author self-review instead; independent criterion remains unfulfilled",
       "fonts": "native Cyrillic font path is a clue, not runtime proof",
       "textures": "not-applicable: excluded by owner",
       "build": "passed: reproducible static text exports; native integration unverified",
-      "runtime": "needs-review: basic native launch and coexistence checked; complete owner-requested QA started",
-      "visual": "not-run",
+      "runtime": "Installed macOS 1.1.1 settings repair visually passed; full game and Windows visual acceptance incomplete.",
+      "visual": "Settings frame passed on 1.1.1; full game visual acceptance incomplete",
       "screenshotUpload": "not-run: not requested",
       "screenshotReview": "not-run: no upload requested",
       "release": "not-run: publication not requested",
       "blocker": null,
-      "nextAction": "Owner-requested complete 5496-unit Russian reread and guarded in-game QA; retain original and VN native languages separately.",
+      "nextAction": "Settings repair delivered locally; retain existing non-settings findings and independent-review limitation.",
       "editorial": {
         "audit": "localization/ru/audit/current.json",
         "read": 5496,
         "total": 5496,
         "proposals": 342,
-        "status": "Author-complete: all 5496 units read and 318 corrections applied; all 4648 dependency-closure units reread on unchanged inputs, no new confirmed defects.",
+        "status": "Author coverage retained for 5486 byte-identical targets; 10 changed settings targets and full 28-unit settings closure author-reviewed. Prior two semantic findings in owner-review-002 remain open.",
         "appliedCorrections": 318,
         "closure": 4648,
         "selfReview": 4648,
@@ -137,6 +137,19 @@
         "installationEvidence": "App/install-verification.json",
         "basicUIEvidence": "App/ui-verification.json",
         "runtime": "needs-review: native launch and picker checked; complete owner-requested QA pending"
+      },
+      "settingsRepair": {
+        "status": "passed-local-settings-scope",
+        "evidence": "localization/ru/audit/settings-layout-001/result.json",
+        "model": "gpt-6.1-sol",
+        "reasoning": "high",
+        "changedUnits": 10,
+        "layoutCases": 27,
+        "runtime": "macOS settings passed; remaining scenarios and Windows not verified",
+        "verification": {
+          "path": "localization/ru/audit/settings-layout-001/verification.json",
+          "sha256": "5f4982cbedfdce05ac16737594b807768d5f321aebe27eb1d268f7c075e8d9ed"
+        }
       }
     },
     "es-419": {

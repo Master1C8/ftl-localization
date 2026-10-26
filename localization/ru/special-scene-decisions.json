@@ -2225,17 +2225,17 @@
         {
           "id": "data/text_misc.xml#/FTL[1]/text[87]/text()",
           "alias": "event_choice",
-          "target": "Выбор ответов в событиях: \\1"
+          "target": "Выбор ответа: \\1"
         },
         {
           "id": "data/text_misc.xml#/FTL[1]/text[91]/text()",
           "alias": "show_paths",
-          "target": "Пути между маяками при наведении: \\1"
+          "target": "Пути маяков при наведении: \\1"
         },
         {
           "id": "data/text_misc.xml#/FTL[1]/text[92]/text()",
           "alias": "show_paths_ipad",
-          "target": "Пути между маяками при касании: \\1"
+          "target": "Пути маяков при касании: \\1"
         },
         {
           "id": "data/text_misc.xml#/FTL[1]/text[93]/text()",
@@ -2250,7 +2250,7 @@
         {
           "id": "data/text_misc.xml#/FTL[1]/text[95]/text()",
           "alias": "touch_autopause",
-          "target": "Автопауза при сенсорных командах: \\1"
+          "target": "Пауза при сенсорном вводе: \\1"
         },
         {
           "id": "data/text_misc.xml#/FTL[1]/text[99]/text()",

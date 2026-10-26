@@ -1,0 +1,28 @@
+{"id": "data/text_misc.xml#/FTL[1]/text[67]/text()", "alias": "on", "source": "On", "before": "Вкл.", "after": "Вкл."}
+{"id": "data/text_misc.xml#/FTL[1]/text[68]/text()", "alias": "off", "source": "Off", "before": "Выкл.", "after": "Выкл."}
+{"id": "data/text_misc.xml#/FTL[1]/text[69]/text()", "alias": "disabled", "source": "Disabled", "before": "Отключено", "after": "Отключено"}
+{"id": "data/text_misc.xml#/FTL[1]/text[70]/text()", "alias": "enabled", "source": "Enabled", "before": "Включено", "after": "Включено"}
+{"id": "data/text_misc.xml#/FTL[1]/text[75]/text()", "alias": "fullscreen", "source": "Fullscreen: \\1", "before": "Полный экран: \\1", "after": "Полный экран: \\1"}
+{"id": "data/text_misc.xml#/FTL[1]/text[76]/text()", "alias": "fullscreen_0", "source": "Off", "before": "Выкл.", "after": "Выкл."}
+{"id": "data/text_misc.xml#/FTL[1]/text[77]/text()", "alias": "fullscreen_1", "source": "On (Stretch)", "before": "Вкл. — растянуть", "after": "Вкл. (растянуть)"}
+{"id": "data/text_misc.xml#/FTL[1]/text[78]/text()", "alias": "fullscreen_2", "source": "On (Borders)", "before": "Вкл. — с полями", "after": "Вкл. (с полями)"}
+{"id": "data/text_misc.xml#/FTL[1]/text[79]/text()", "alias": "fullscreen_3", "source": "On (Native)", "before": "Вкл. — родное разрешение", "after": "Вкл. (родное разреш.)"}
+{"id": "data/text_misc.xml#/FTL[1]/text[80]/text()", "alias": "v_sync", "source": "Vertical Sync: \\1", "before": "Вертикальная синхронизация: \\1", "after": "Вертикальная синхронизация: \\1"}
+{"id": "data/text_misc.xml#/FTL[1]/text[81]/text()", "alias": "frame_limit", "source": "Frame Limit: \\1", "before": "Ограничение частоты кадров: \\1", "after": "Ограничение частоты кадров: \\1"}
+{"id": "data/text_misc.xml#/FTL[1]/text[82]/text()", "alias": "dynamic_back", "source": "Dynamic Backgrounds: \\1", "before": "Динамические фоны: \\1", "after": "Динамические фоны: \\1"}
+{"id": "data/text_misc.xml#/FTL[1]/text[83]/text()", "alias": "colorblind", "source": "Colorblind Mode: \\1", "before": "Режим для дальтоников: \\1", "after": "Режим для дальтоников: \\1"}
+{"id": "data/text_misc.xml#/FTL[1]/text[84]/text()", "alias": "change_language", "source": "Change Language", "before": "Сменить язык", "after": "Сменить язык"}
+{"id": "data/text_misc.xml#/FTL[1]/text[85]/text()", "alias": "choose_language", "source": "Choose a language:", "before": "Выберите язык:", "after": "Выберите язык:"}
+{"id": "data/text_misc.xml#/FTL[1]/text[87]/text()", "alias": "event_choice", "source": "Event choice selection: \\1", "before": "Выбор ответов в событиях: \\1", "after": "Выбор ответа: \\1"}
+{"id": "data/text_misc.xml#/FTL[1]/text[88]/text()", "alias": "event_choice_disable_hotkeys", "source": "Disable hotkeys", "before": "Отключить клавиши выбора", "after": "Без горячих клавиш"}
+{"id": "data/text_misc.xml#/FTL[1]/text[89]/text()", "alias": "event_choice_no_delay", "source": "No delay", "before": "Без задержки", "after": "Без задержки"}
+{"id": "data/text_misc.xml#/FTL[1]/text[90]/text()", "alias": "event_choice_brief_delay", "source": "Brief delay", "before": "Короткая задержка", "after": "Короткая задержка"}
+{"id": "data/text_misc.xml#/FTL[1]/text[91]/text()", "alias": "show_paths", "source": "Show beacon paths on hover: \\1", "before": "Пути между маяками при наведении: \\1", "after": "Пути маяков при наведении: \\1"}
+{"id": "data/text_misc.xml#/FTL[1]/text[92]/text()", "alias": "show_paths_ipad", "source": "Show beacon paths on touch: \\1", "before": "Пути между маяками при касании: \\1", "after": "Пути маяков при касании: \\1"}
+{"id": "data/text_misc.xml#/FTL[1]/text[93]/text()", "alias": "achievement_popup", "source": "Achievement Popups: \\1", "before": "Уведомления о достижениях: \\1", "after": "Уведомления о достижениях: \\1"}
+{"id": "data/text_misc.xml#/FTL[1]/text[94]/text()", "alias": "window_focus", "source": "Window Focus Auto-Pause: \\1", "before": "Автопауза при потере фокуса: \\1", "after": "Автопауза при потере фокуса: \\1"}
+{"id": "data/text_misc.xml#/FTL[1]/text[95]/text()", "alias": "touch_autopause", "source": "Touch Command Auto-Pause: \\1", "before": "Автопауза при сенсорных командах: \\1", "after": "Пауза при сенсорном вводе: \\1"}
+{"id": "data/text_misc.xml#/FTL[1]/text[96]/text()", "alias": "configure_controls", "source": "Configure Keyboard Hotkeys", "before": "Назначить клавиши", "after": "Назначить клавиши"}
+{"id": "data/text_misc.xml#/FTL[1]/text[97]/text()", "alias": "sound_volume", "source": "Sound Volume", "before": "Громкость звуков", "after": "Звуки"}
+{"id": "data/text_misc.xml#/FTL[1]/text[98]/text()", "alias": "music_volume", "source": "Music Volume", "before": "Громкость музыки", "after": "Музыка"}
+{"id": "data/text_misc.xml#/FTL[1]/text[99]/text()", "alias": "button_delete_profile", "source": "DELETE\\nPROFILE", "before": "УДАЛИТЬ\\nПРОФИЛЬ", "after": "УДАЛИТЬ\\nПРОФИЛЬ"}

@@ -1,0 +1,36 @@
+{
+  "at": "2026-10-26T04:35:38.410317+00:00",
+  "scope": "Owner-attached settings screen; bounded Russian layout and glyph repair",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "sourceVersion": "FTL macOS 1.6.13 / Steam 4710954; same XML text bound to Windows 1.6.14",
+  "priorExportSnapshot": "e99db922249219b8d83d40de9ace8ff65c276773c8baf042cfdb24e29190f960",
+  "exportSnapshot": "971812893131426dfb0706b818791c8b8ea3ce2f0d7f394fbcf78f06f0922335",
+  "changedUnits": 10,
+  "unchangedTargetsVerified": 5486,
+  "closureUnits": 28,
+  "closureRecipe": "All settings format labels, their complete enum dependencies, sound labels, adjacent keyboard/language/delete controls, exact source/old/new repetitions in canonical corpus order. No other wording or binding changed.",
+  "authorSourceTargetRead": "Read all 28 closure rows against source; all 10 compact corrections preserve setting behavior and exact formatter. Volume remains explicit through sound section and sliders. Native fullscreen resolution is abbreviated unambiguously.",
+  "independentReview": "not-performed; no independent acceptance claim",
+  "sourceGlossaryParsingAndBindingUnchanged": true,
+  "fullStructuralGate": "localize_text build and verify-export: all 5496 units, exact XML protected fields, unchanged placeholders and special-scene binding",
+  "layoutCases": 27,
+  "layoutFailures": 0,
+  "nativeSettings": "passed, same ru-vnrevival client viewport; full-frame checks and ledger in dist/validation/ru-settings-20261026",
+  "nativeScopeLimits": [
+    "Other enum states checked statically, not visually",
+    "No iPad runtime",
+    "Windows rendering not run",
+    "English main-menu and promotional textures retained",
+    "Previous non-settings semantic/HUD/punctuation findings remain open"
+  ],
+  "nativeReviewEvidence": "dist/validation/ru-settings-20261026/review.json",
+  "restorationEvidence": "dist/validation/ru-settings-20261026/native/restoration.json",
+  "files": {
+    "changed-ids.txt": "9696efa1bb8322b4184839607a3492983f698ce5c6f56cb9eb3ff3d74c8a8e95",
+    "closure-ids.txt": "7a913e8f18f6a676064d629a5ca67ace60f1f8cb40502d2bf96066046f81e423",
+    "rows.jsonl": "d0a19682937e823f3d1fc26a0eb6ebf13f0739654bcd9cbc05e05b724993a957",
+    "corrections.json": "59729bbe8a1c0a50189585c93bf1626b96c5796098dd575a6a1ffa98f5eb973a",
+    "prior-current.json": "f9175c55ab7a7f745a26385f4f85b312de1ab52979ee9e0b9b6519e6c632a0c0"
+  }
+}

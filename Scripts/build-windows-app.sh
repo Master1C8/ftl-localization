@@ -7,6 +7,7 @@ windres="${WINDOWS_WINDRES:-/opt/homebrew/bin/x86_64-w64-mingw32-windres}"
 for tool in "$compiler" "$windres" /opt/homebrew/bin/magick /usr/bin/sips /usr/bin/zip /usr/bin/unzip; do
   [[ -x "$tool" ]] || { echo "Required build tool is missing: $tool" >&2; exit 1; }
 done
+python3 tools/check_ru_settings_layout.py
 python3 tools/prepare_windows_installer.py
 version="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' App/Info.plist)"
 [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || exit 1

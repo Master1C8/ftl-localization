@@ -22,7 +22,7 @@
       },
       {
         "path": "localization/ru/batches/004-special-format-a.json",
-        "sha256": "9d342f23cc1e610514dcd63a6e2980bf1044faff0154e0f6852da35963beb0ee",
+        "sha256": "380ae8c2421872d7a192926bf2e28bbfb5f8badd3328a06b41e1d97d7622734d",
         "entries": 95
       },
       {
@@ -57,7 +57,7 @@
       },
       {
         "path": "localization/ru/batches/011-interface-a.json",
-        "sha256": "942e04cc4b1f44637c98854c93c01adf8c72ca9f24af1c77cf13c1083ddd4115",
+        "sha256": "857a47d9d2887e9cab86e6b69dfdc5863548a211f0dacf8f10bdb48766c4de95",
         "entries": 150
       },
       {
@@ -325,12 +325,12 @@
     "platformInventorySha256": "076f1a1f933a915078313ccdaa75e11b2252660b4d025c3ce28b0caf9a5e7918",
     "glossaryManifestSha256": "1fbca64966191ab29f8205f3bed99613cac973ee0beac8e7b8897fcfb768f859",
     "specialRegistrySha256": "2163322f4577aaafea43bf75f7c482a21c887cc6f5194ae1de985133c1da8779",
-    "specialDecisionsSha256": "1fa21e087fc169d45c312e6015701eab726fe00b321afc7733ef268c71b4a7f1",
+    "specialDecisionsSha256": "909e71f5e0e53508717245f839d93b3cc6c943754cacf0b8be2489a4fe12ceb4",
     "builderSha256": "4f87828626fc3021a785d2c83d8c6a4676e618726707a6a46718e6b49ba3c600",
     "extractorSha256": "5bff63f19a4090c188c478d10153c62988a7a5e42151aef03d6265fec613f2e8"
   },
   "inputBindingStatus": "Unchanged corrected inputs; owner-requested author closure review complete.",
-  "fullSemanticAudit": "Author-complete: all 5496 units read and 318 corrections applied; all 4648 dependency-closure units reread on unchanged inputs, no new confirmed defects.",
+  "fullSemanticAudit": "Author coverage retained for 5486 byte-identical targets; 10 changed settings targets and full 28-unit settings closure author-reviewed. Prior two semantic findings in owner-review-002 remain open.",
   "independentDiffAudit": "not-performed: owner requested author self-review instead; independent criterion remains unfulfilled",
   "readReceipts": {
     "localization/ru/audit/semantic-001/reads/00000-00094.json": "692f94a94b200473d0ef925244c59f1ef7535ddebe358e095e6f989ff8895c57",
@@ -409,8 +409,8 @@
   },
   "coverage": 5496,
   "proposedFindings": 342,
-  "runtime": "not-run: owner accepted text-only scope",
-  "nextAction": "Requested author review and versioned text handoff complete. No further action without a new owner request; no independent review, game launch, installation or publication performed.",
+  "runtime": "Installed macOS 1.1.1 settings repair visually passed; full game and Windows visual acceptance incomplete.",
+  "nextAction": "Settings repair delivered locally; retain existing non-settings findings and independent-review limitation.",
   "supplementaryFindings": {
     "localization/ru/audit/semantic-001/supplementary-findings/02814-station-faction.json": "99a774f41837b612edc8ad13d9c96b55c24879cea85158cdb02ac6b495b2efb1",
     "localization/ru/audit/semantic-001/supplementary-findings/variable-crew-and-moon-context.json": "3a680faa218401d00a5faa7b1fe76f485c059d33765f781918d9a3f45dd75de7"
@@ -498,5 +498,9 @@
   "selfReviewStaticEvidence": {
     "path": "localization/ru/audit/self-review-static-001.json",
     "sha256": "89d047434dc831632d83fc67f81687e265eea8cd36614016dbf7d72028c25da3"
+  },
+  "settingsRepair": {
+    "path": "localization/ru/audit/settings-layout-001/result.json",
+    "sha256": "28d422e5a9bb42981f7172982f50817846b2a82acff5f0ea9cf823704e423983"
   }
 }

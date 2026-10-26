@@ -22,7 +22,7 @@
     },
     {
       "path": "localization/ru/batches/004-special-format-a.json",
-      "sha256": "9d342f23cc1e610514dcd63a6e2980bf1044faff0154e0f6852da35963beb0ee",
+      "sha256": "380ae8c2421872d7a192926bf2e28bbfb5f8badd3328a06b41e1d97d7622734d",
       "entries": 95
     },
     {
@@ -57,7 +57,7 @@
     },
     {
       "path": "localization/ru/batches/011-interface-a.json",
-      "sha256": "942e04cc4b1f44637c98854c93c01adf8c72ca9f24af1c77cf13c1083ddd4115",
+      "sha256": "857a47d9d2887e9cab86e6b69dfdc5863548a211f0dacf8f10bdb48766c4de95",
       "entries": 150
     },
     {
@@ -321,8 +321,13 @@
       "entries": 49
     }
   ],
-  "fullSemanticAudit": "Author-complete: all 5496 units read and 318 corrections applied; all 4648 dependency-closure units reread on unchanged inputs, no new confirmed defects.",
+  "fullSemanticAudit": "Author coverage retained for 5486 byte-identical targets; 10 changed settings targets and full 28-unit settings closure author-reviewed. Prior two semantic findings in owner-review-002 remain open.",
   "independentDiffAudit": "not-performed: owner requested author self-review instead; independent criterion remains unfulfilled",
-  "runtime": "not-run: owner accepted text-only scope",
-  "exportInputFingerprint": "e99db922249219b8d83d40de9ace8ff65c276773c8baf042cfdb24e29190f960"
+  "runtime": "Installed macOS 1.1.1 settings passed; remaining game scenarios and Windows not verified",
+  "exportInputFingerprint": "971812893131426dfb0706b818791c8b8ea3ce2f0d7f394fbcf78f06f0922335",
+  "settingsRepair": {
+    "evidence": "localization/ru/audit/settings-layout-001/result.json",
+    "layoutCases": 27,
+    "nativeFramesReviewed": 1
+  }
 }

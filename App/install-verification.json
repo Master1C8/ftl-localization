@@ -1,11 +1,11 @@
 {
-  "verifiedAt": "2026-10-26T02:07:57.779416+00:00",
-  "installerVersion": "1.1.0",
-  "status": "installed-and-native-coexistence-verified",
+  "verifiedAt": "2026-10-26T04:36:46.593178+00:00",
+  "installerVersion": "1.1.1",
+  "status": "settings-repair-verified; full game acceptance incomplete",
   "game": "/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/FTL Faster Than Light/FTL.app",
-  "gamePid": 82188,
+  "gamePid": 13088,
   "gameCopyCreated": false,
-  "archiveSha256": "8f0f5b0229f1304b61f6e229fea5279890956ed9eb37d97d3405f6fa444118d0",
+  "archiveSha256": "c3057255a7c047f68a4ca62a51a38e52f3825ae9c113f9a146293f2e1c64c3c1",
   "executableSha256": "36eec3120482c94fb2bf8b6a4240299652447c88967ac721dd1bdb0fdf54aacf",
   "nativeBuiltinEntriesPreserved": [
     "",
@@ -39,25 +39,16 @@
   "UIBackend": "CUA native application binding; Oculix fallback after Mouse.init blocked before any route action. No CGEvent helper was used.",
   "captures": [
     {
-      "path": "/Users/antonkrutov/Desktop/FTL/dist/validation/ru-installer/ru-02-native-language-picker.png",
-      "sha256": "75f7f71f80a99072364879daf6dafb5eb4cd022ad584df01d302a60a0292418e",
+      "path": "/Users/antonkrutov/Desktop/FTL/dist/validation/ru-settings-20261026/native/settings-window.jpg",
+      "sha256": "b27b7caa594d3ccaa7c296b6f086b39b61fc66be44a9f0d4f455c3e882f39b00",
       "width": 2560,
       "height": 1496,
-      "role": "Native selector visibly contains all 10 built-in entries and separate Russian VN",
-      "actualFormat": "jpeg",
-      "uploadablePNG": false
-    },
-    {
-      "path": "/Users/antonkrutov/Desktop/FTL/dist/validation/ru-installer/ru-03-vn-options.png",
-      "sha256": "5187734667b1c0134a4b6bd461aec34bc6c3f1e9827e3665157545e2bc69720e",
-      "width": 2560,
-      "height": 1496,
-      "role": "Options after choosing Russian VN; Cyrillic visible; broad layout review pending",
+      "role": "Corrected Russian VN settings, complete frame reviewed",
       "actualFormat": "jpeg",
       "uploadablePNG": false
     }
   ],
-  "saveProtection": "All 4 existing profile files were identical immediately before/after installation. After game launch, game/user activity changed ae_prof.sav and continue.sav; no claim that the UI route preserved their pre-launch hashes. No save restoration performed.",
+  "saveProtection": "Protected native run: profile byte-exact, ACL and modes restored. Preliminary automatic CUA launch changed only FTL.log; both saves and settings match the owner reference baseline.",
   "tests": {
     "swiftAdapterTests": 6,
     "standaloneNativeABI": "Real macOS x86_64 libc++ harness preserved 10 entries, appended one and completed destructors.",
@@ -65,16 +56,17 @@
     "boundary": "Synthetic installer fixtures replace signature verification only; actual signed native delta and installed game startup/selector also checked separately."
   },
   "limits": [
-    "No full Russian literary reread in this installer task; current owner request starts a separate 5496-unit read.",
-    "Full gameplay, tooltip, tutorial and layout QA still pending.",
-    "English graphical main-menu labels remain; texture changes were excluded.",
+    "Scope: settings screen only; other enum states static checked, no iPad/Windows visual run.",
+    "Earlier two semantic findings, weapon HUD overflow and general em-dash coverage remain open.",
+    "English graphical main-menu and promotion textures remain; texture changes excluded.",
     "3 macOS startup-error strings remain static-only.",
-    "138 inline fields use explicit native IDs and retained literal text; engine selects IDs but emits redundant-literal warnings. Candidate recipe cleanup recorded for QA."
+    "138 inline native ID/literal warnings remain."
   ],
   "publication": "not performed",
   "captureMetadataCorrection": {
     "at": "2026-10-26T02:31:44.376981+00:00",
     "reason": "Historical .png paths contain JPEG bytes. Previous raw PNG-IHDR offset parsing produced invalid dimensions. Decoded metadata is JPEG 2560x1496; original bytes and hashes preserved. These are diagnostic evidence, not validated PNG upload assets.",
     "recipe": "tools/screenshot_metadata.py; --require-png rejects this mismatch before upload."
-  }
+  },
+  "coexistenceEvidence": "Prior native selector check retained: exact executable unchanged; all original overlays and pools retained by archive read-back. Picker was not rerun in this settings check."
 }

@@ -7,7 +7,7 @@
   "translatedSourceUnits": 5496,
   "nativeArchiveSourceUnits": 5493,
   "platformStartupUnits": "3 authored in the text delivery; native startup binding is not changed by this archive installer",
-  "expectedInstalledArchiveSha256": "8f0f5b0229f1304b61f6e229fea5279890956ed9eb37d97d3405f6fa444118d0",
+  "expectedInstalledArchiveSha256": "c3057255a7c047f68a4ca62a51a38e52f3825ae9c113f9a146293f2e1c64c3c1",
   "archiveMembersReadBack": 3218,
   "ownCrewNameFieldsAppliedToSeparateNativePools": 179,
   "preservation": "Every official overlay including data/text-ru.xml is byte-identical. Original name pools and English strings are retained. New ru-vnrevival values are separately gated; formerly inline fields retain exact English fallback values through declared native id bindings.",
@@ -17,7 +17,7 @@
     "after": "русский VN",
     "authority": "Owner request, 2026-10-26"
   },
-  "runtime": "not-run",
+  "runtime": "Installed macOS settings visually checked; full runtime acceptance incomplete",
   "independentEditorial": "Owner-approved author self-review; no independent Russian audit claim",
   "executablePatch": {
     "path": "Contents/MacOS/FTL",

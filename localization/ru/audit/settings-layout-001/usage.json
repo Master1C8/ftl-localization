@@ -1,0 +1,16 @@
+{
+  "sessionId": "01a17670-7a91-71a2-b115-c55eee9ce770",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "scope": "Cumulative current chat through cutoff; mixed screenshot review, settings repair, builds, testing and operational instruction reads. No subagents.",
+  "cutoff": "2026-10-26T04:38:22.841Z",
+  "measuredTokenUsage": {
+    "input_tokens": 7122933,
+    "cached_input_tokens": 6958592,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 27660,
+    "reasoning_output_tokens": 9378,
+    "total_tokens": 7150593
+  },
+  "note": "Actual session telemetry, not monetary charges. Cached input and reasoning output are subsets. Subsequent work/reporting tail not measured here."
+}

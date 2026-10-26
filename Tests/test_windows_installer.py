@@ -27,9 +27,14 @@ FAULT=Path(BUILD['buildDirectory'])/'FTLInstallerCore-Tests.exe'
 PACKAGE=json.loads((BASE/'Resources/ModPayload/manifest.json').read_text())
 RUN=Path(tempfile.mkdtemp(prefix='windows-installer-tests-',dir=ROOT/'dist/validation'))
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
-original={name:sha(GAME/name) for name in ['ftl.dat','FTLGame.exe']}
+live_before={name:sha(GAME/name) for name in ['ftl.dat','FTLGame.exe']}
+original={'ftl.dat':PACKAGE['sourceArchiveSha256'],'FTLGame.exe':PACKAGE['sourceExecutableSha256']}
+fixture_sources={}
+for name, expected_hash in original.items():
+    source=GAME/name if live_before[name]==expected_hash else GAME/'.vnrevival-ftl-ru'/('original-'+name)
+    assert source.is_file() and not source.is_symlink() and sha(source)==expected_hash, 'Verified original fixture input unavailable: '+name
+    fixture_sources[name]=source
 expected={'ftl.dat':PACKAGE['expectedInstalledArchiveSha256'],'FTLGame.exe':PACKAGE['expectedInstalledExecutableSha256']}
-assert original=={'ftl.dat':PACKAGE['sourceArchiveSha256'],'FTLGame.exe':PACKAGE['sourceExecutableSha256']}
 report={'at':datetime.now(timezone.utc).isoformat(),'runtime':'Actual Windows x64 binaries through CrossOver Steam bottle','build':BUILD['sha256'],'coreSha256':sha(CORE),'faultBinarySha256':sha(FAULT),'fixtureBoundary':'Exact supported archive/EXE in non-runnable fixtures; hard links when possible, temporary copies across volumes. Same replacement code; only fault injection uses a test-build flag. Not proof of game rendering or Windows hardware behavior.','tests':[]}
 
 def win(p):return 'Z:'+str(p).replace('/','\\')
@@ -37,10 +42,10 @@ def fixture(name):
     case=RUN/name;case.mkdir();game=case/'Проверка FTL 中文';game.mkdir()
     (case/'fixture-owner.json').write_text(json.dumps({'run':str(RUN),'case':name}))
     for file in original:
-        try:os.link(GAME/file,game/file)
+        try:os.link(fixture_sources[file],game/file)
         except OSError as error:
             if error.errno!=errno.EXDEV:raise
-            shutil.copyfile(GAME/file,game/file)
+            shutil.copyfile(fixture_sources[file],game/file)
     (case/'save-sentinel.sav').write_bytes(b'FTL QA SAVE SENTINEL\0\xff')
     return case,game
 def invoke(core,base,case,game,*args):
@@ -54,7 +59,8 @@ def invoke(core,base,case,game,*args):
     return result.returncode,text
 def hashes(game):return {file:sha(game/file) for file in original}
 def record(name,**evidence):
-    assert original=={file:sha(GAME/file) for file in original},'The actual game changed during fixture testing.'
+    assert live_before=={file:sha(GAME/file) for file in original},'The actual game changed during fixture testing.'
+    assert original=={file:sha(fixture_sources[file]) for file in original},'The original fixture inputs changed.'
     report['tests'].append({'name':name,'result':'pass',**evidence})
     (RUN/'results.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
     print('PASS',name,flush=True)

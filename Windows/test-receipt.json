@@ -1,16 +1,16 @@
 {
-  "at": "2026-10-26T03:02:44.142966+00:00",
+  "at": "2026-10-26T04:33:28.852274+00:00",
   "runtime": "Actual Windows x64 binaries through CrossOver Steam bottle",
-  "build": "502902d58f3c4b89549d5aa816dcdb0f8275fc108e190bea0b2bf40ae1f5dd0a",
-  "coreSha256": "7b9509bed460355f2b208cf8da523b6c4bd5cf020f9a3d9b2b373dba9602e594",
-  "faultBinarySha256": "f8703970863de5e7a1ae31241c44f4bda1095e562cdbe094a6ccf434dcad2b33",
+  "build": "f41557fb7e9370dafdc4786873b3ec9721132c7955b237a51ca8d4d11271d010",
+  "coreSha256": "4d9fcf8390d5d91186fe797b4ddef2cf94124f73d92d0b2f517cc6673cf1c9c3",
+  "faultBinarySha256": "259d21154da063c55dd24d57e553df9d2d127702dfae3c55852b99625855d9ae",
   "fixtureBoundary": "Exact supported archive/EXE in non-runnable fixtures; hard links when possible, temporary copies across volumes. Same replacement code; only fault injection uses a test-build flag. Not proof of game rendering or Windows hardware behavior.",
   "tests": [
     {
       "name": "Actual apply, Unicode/spaced path, expected whole-file hashes, original backups and repeat without target/receipt rewrites",
       "result": "pass",
       "installedHashes": {
-        "ftl.dat": "cbf2edde8f1250ba4f3ef26ec27a1064a958255ae318ece158619e7aaaff09c8",
+        "ftl.dat": "44b1a384cbf57c075229f695e43f88bf472500f422c267a5776429885933718c",
         "FTLGame.exe": "fde9cb23f8c7d732c082540451056692139120becdfaf2f55b241550504fe563"
       }
     },
@@ -67,6 +67,6 @@
   "result": "pass",
   "count": 9,
   "actualGameUnchanged": true,
-  "completedAt": "2026-10-26T03:10:14.274875+00:00",
-  "evidenceDirectory": "/Users/antonkrutov/Desktop/FTL/dist/validation/windows-installer-tests-84hfu_17"
+  "completedAt": "2026-10-26T04:39:07.294257+00:00",
+  "evidenceDirectory": "/Users/antonkrutov/Desktop/FTL/dist/validation/windows-installer-tests-5_1hze69"
 }

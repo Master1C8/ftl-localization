@@ -1,0 +1,804 @@
+{
+  "nativeReview": {
+    "scope": "Installed macOS 1.1.1 settings, same ru-vnrevival locale and 1280x720 logical viewport as owner reference",
+    "reviewer": "gpt-6.1-sol/high",
+    "reviewedAt": "2026-10-26T04:32:00.992667+00:00",
+    "filename": "/Users/antonkrutov/Desktop/FTL/dist/validation/ru-settings-20261026/native/settings-window.jpg",
+    "sha256": "b27b7caa594d3ccaa7c296b6f086b39b61fc66be44a9f0d4f455c3e882f39b00",
+    "checks": {
+      "layout": "passed",
+      "glyphs": "passed",
+      "content": "passed for settings text; English background textures retained",
+      "contamination": "passed",
+      "rtl": "not-applicable"
+    },
+    "observations": "Complete native frame inspected. Выбор ответа: Без задержки ends well within right panel. Пути маяков при наведении: Включено retains visible padding. Звуки and Музыка are centered in their label regions with a clear gap before each slider. Remaining video/gameplay rows, headings, close/delete-profile buttons are legible without clipping or overlap. Unmodified native titlebar accepted. English main-menu and promotional textures remain a separate pre-existing excluded surface.",
+    "result": "settings-repair-pass; not full game graphical localization acceptance",
+    "runtimeStatesActuallyViewed": [
+      "event_choice_no_delay",
+      "show_paths enabled",
+      "fullscreen off"
+    ],
+    "otherEnumStates": "Static shipped-font check; not visually exercised",
+    "installedArchiveSha256": "c3057255a7c047f68a4ca62a51a38e52f3825ae9c113f9a146293f2e1c64c3c1"
+  },
+  "restoration": {
+    "outcome": "game-exited",
+    "pid": 13088,
+    "gameStopped": true,
+    "aclAndModesRestored": true,
+    "realProfileByteExact": true,
+    "realProfileAfter": {
+      "FTL.log": {
+        "bytes": 10092,
+        "sha256": "9a94b565b722057e4ecbc12f0efb58815caa541abd9c28142361af776ff6b0eb"
+      },
+      "ae_prof.sav": {
+        "bytes": 1368,
+        "sha256": "1714f530c49df4eab86ea1fb2160c05d51cd8a0b9959e62331844fc22c4ec1db"
+      },
+      "continue.sav": {
+        "bytes": 4814,
+        "sha256": "e443dbfe50999219e16c0b2dcb29bc0b5272ace17311b5cf11925e3b22765589"
+      },
+      "settings.ini": {
+        "bytes": 1600,
+        "sha256": "e192dfd99a7a8afa190d1b88d12a30a4cdf629ade47c2f5bf297d85bae15221a"
+      },
+      "steam_autocloud.vdf": {
+        "bytes": 52,
+        "sha256": "32b26bf9089c68538ae99309c68a0ef687de67296227f70a97489afe0226638e"
+      }
+    },
+    "at": "2026-10-26T04:32:06.688752+00:00"
+  },
+  "captureInventory": {
+    "schemaVersion": 1,
+    "kind": "native-screenshots",
+    "scope": "One corrected macOS settings frame; all settings text and bounds. Same locale, content, zoom and client viewport as owner screenshot. Standard native titlebar and existing English backdrop textures accepted as declared scope exceptions, not full graphical localization.",
+    "provenance": {
+      "context": {
+        "path": "/Users/antonkrutov/Desktop/FTL/dist/validation/ru-settings-20261026/acceptance-context.json",
+        "sha256": "e0beea924219c369c2bb2d7f3b6dcc3dbd5ab5c83bf756562d394fc9ff573a56"
+      },
+      "launch": {
+        "path": "/Users/antonkrutov/Desktop/FTL/dist/validation/ru-settings-20261026/native/launch.json",
+        "sha256": "14a2796bf6f6aabae4491ec83a9f6d8a2d212f307c0d79e98a50e6dd7613481c"
+      },
+      "restoration": {
+        "path": "/Users/antonkrutov/Desktop/FTL/dist/validation/ru-settings-20261026/native/restoration.json",
+        "sha256": "152c2bd39353f7f3d796fce3993c8f66ff1d03fe19b0ed37f2bb12ed9deb67b4"
+      }
+    },
+    "images": [
+      {
+        "game": "ftl",
+        "locale": "ru",
+        "order": 1,
+        "direction": "ltr",
+        "filename": "settings-window.jpg",
+        "sha256": "b27b7caa594d3ccaa7c296b6f086b39b61fc66be44a9f0d4f455c3e882f39b00",
+        "width": 2560,
+        "height": 1496
+      }
+    ]
+  },
+  "reviewLedger": {
+    "schemaVersion": 1,
+    "inputs": {
+      "nativeManifest": "dd216a9adfc864091e91e1c841a26121ab1255e98f3ef69a54410b9731b38f4d",
+      "provenance:context": "e0beea924219c369c2bb2d7f3b6dcc3dbd5ab5c83bf756562d394fc9ff573a56",
+      "provenance:launch": "14a2796bf6f6aabae4491ec83a9f6d8a2d212f307c0d79e98a50e6dd7613481c",
+      "provenance:restoration": "152c2bd39353f7f3d796fce3993c8f66ff1d03fe19b0ed37f2bb12ed9deb67b4"
+    },
+    "images": [
+      {
+        "game": "ftl",
+        "locale": "ru",
+        "order": 1,
+        "direction": "ltr",
+        "filename": "settings-window.jpg",
+        "sha256": "b27b7caa594d3ccaa7c296b6f086b39b61fc66be44a9f0d4f455c3e882f39b00",
+        "width": 2560,
+        "height": 1496,
+        "url": null,
+        "reviewer": "gpt-6.1-sol/high",
+        "reviewedAt": "2026-10-26T04:32:00.992667+00:00",
+        "observations": "Complete native frame inspected. Выбор ответа: Без задержки ends well within right panel. Пути маяков при наведении: Включено retains visible padding. Звуки and Музыка are centered in their label regions with a clear gap before each slider. Remaining video/gameplay rows, headings, close/delete-profile buttons are legible without clipping or overlap. Unmodified native titlebar accepted. English main-menu and promotional textures remain a separate pre-existing excluded surface.",
+        "findings": [],
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      }
+    ]
+  },
+  "layoutBefore": {
+    "font": "resource-inspection/source-data/fonts/JustinFont12Bold.font",
+    "fontSha256": "11463777db52bb5602694ef140939606d6589374c30285e6e08dc6ddc5503a3a",
+    "cases": [
+      {
+        "alias": "fullscreen",
+        "state": "fullscreen_0",
+        "text": "Полный экран: Выкл.",
+        "width": 179,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "fullscreen",
+        "state": "fullscreen_1",
+        "text": "Полный экран: Вкл. — растянуть",
+        "width": 267,
+        "budget": 360,
+        "missingGlyphs": [
+          "—"
+        ],
+        "passed": false
+      },
+      {
+        "alias": "fullscreen",
+        "state": "fullscreen_2",
+        "text": "Полный экран: Вкл. — с полями",
+        "width": 254,
+        "budget": 360,
+        "missingGlyphs": [
+          "—"
+        ],
+        "passed": false
+      },
+      {
+        "alias": "fullscreen",
+        "state": "fullscreen_3",
+        "text": "Полный экран: Вкл. — родное разрешение",
+        "width": 355,
+        "budget": 360,
+        "missingGlyphs": [
+          "—"
+        ],
+        "passed": false
+      },
+      {
+        "alias": "v_sync",
+        "state": "on",
+        "text": "Вертикальная синхронизация: Вкл.",
+        "width": 309,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "v_sync",
+        "state": "off",
+        "text": "Вертикальная синхронизация: Выкл.",
+        "width": 322,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "frame_limit",
+        "state": "on",
+        "text": "Ограничение частоты кадров: Вкл.",
+        "width": 304,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "frame_limit",
+        "state": "off",
+        "text": "Ограничение частоты кадров: Выкл.",
+        "width": 317,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "dynamic_back",
+        "state": "on",
+        "text": "Динамические фоны: Вкл.",
+        "width": 224,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "dynamic_back",
+        "state": "off",
+        "text": "Динамические фоны: Выкл.",
+        "width": 237,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "colorblind",
+        "state": "enabled",
+        "text": "Режим для дальтоников: Включено",
+        "width": 307,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "colorblind",
+        "state": "disabled",
+        "text": "Режим для дальтоников: Отключено",
+        "width": 314,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "event_choice",
+        "state": "event_choice_no_delay",
+        "text": "Выбор ответов в событиях: Без задержки",
+        "width": 376,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": false
+      },
+      {
+        "alias": "event_choice",
+        "state": "event_choice_brief_delay",
+        "text": "Выбор ответов в событиях: Короткая задержка",
+        "width": 427,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": false
+      },
+      {
+        "alias": "event_choice",
+        "state": "event_choice_disable_hotkeys",
+        "text": "Выбор ответов в событиях: Отключить клавиши выбора",
+        "width": 489,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": false
+      },
+      {
+        "alias": "show_paths",
+        "state": "enabled",
+        "text": "Пути между маяками при наведении: Включено",
+        "width": 416,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": false
+      },
+      {
+        "alias": "show_paths",
+        "state": "disabled",
+        "text": "Пути между маяками при наведении: Отключено",
+        "width": 423,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": false
+      },
+      {
+        "alias": "show_paths_ipad",
+        "state": "enabled",
+        "text": "Пути между маяками при касании: Включено",
+        "width": 392,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": false
+      },
+      {
+        "alias": "show_paths_ipad",
+        "state": "disabled",
+        "text": "Пути между маяками при касании: Отключено",
+        "width": 399,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": false
+      },
+      {
+        "alias": "achievement_popup",
+        "state": "enabled",
+        "text": "Уведомления о достижениях: Включено",
+        "width": 352,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "achievement_popup",
+        "state": "disabled",
+        "text": "Уведомления о достижениях: Отключено",
+        "width": 359,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "window_focus",
+        "state": "on",
+        "text": "Автопауза при потере фокуса: Вкл.",
+        "width": 314,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "window_focus",
+        "state": "off",
+        "text": "Автопауза при потере фокуса: Выкл.",
+        "width": 327,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "touch_autopause",
+        "state": "on",
+        "text": "Автопауза при сенсорных командах: Вкл.",
+        "width": 368,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": false
+      },
+      {
+        "alias": "touch_autopause",
+        "state": "off",
+        "text": "Автопауза при сенсорных командах: Выкл.",
+        "width": 381,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": false
+      },
+      {
+        "alias": "sound_volume",
+        "state": null,
+        "text": "Громкость звуков",
+        "width": 159,
+        "budget": 138,
+        "missingGlyphs": [],
+        "passed": false
+      },
+      {
+        "alias": "music_volume",
+        "state": null,
+        "text": "Громкость музыки",
+        "width": 160,
+        "budget": 138,
+        "missingGlyphs": [],
+        "passed": false
+      }
+    ],
+    "checked": 27,
+    "failed": 14,
+    "boundary": "Shipped glyph advances and assembled enum variants; native runtime remains a separate check."
+  },
+  "layoutAfter": {
+    "font": "resource-inspection/source-data/fonts/JustinFont12Bold.font",
+    "fontSha256": "11463777db52bb5602694ef140939606d6589374c30285e6e08dc6ddc5503a3a",
+    "cases": [
+      {
+        "alias": "fullscreen",
+        "state": "fullscreen_0",
+        "text": "Полный экран: Выкл.",
+        "width": 179,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "fullscreen",
+        "state": "fullscreen_1",
+        "text": "Полный экран: Вкл. (растянуть)",
+        "width": 274,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "fullscreen",
+        "state": "fullscreen_2",
+        "text": "Полный экран: Вкл. (с полями)",
+        "width": 261,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "fullscreen",
+        "state": "fullscreen_3",
+        "text": "Полный экран: Вкл. (родное разреш.)",
+        "width": 325,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "v_sync",
+        "state": "on",
+        "text": "Вертикальная синхронизация: Вкл.",
+        "width": 309,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "v_sync",
+        "state": "off",
+        "text": "Вертикальная синхронизация: Выкл.",
+        "width": 322,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "frame_limit",
+        "state": "on",
+        "text": "Ограничение частоты кадров: Вкл.",
+        "width": 304,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "frame_limit",
+        "state": "off",
+        "text": "Ограничение частоты кадров: Выкл.",
+        "width": 317,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "dynamic_back",
+        "state": "on",
+        "text": "Динамические фоны: Вкл.",
+        "width": 224,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "dynamic_back",
+        "state": "off",
+        "text": "Динамические фоны: Выкл.",
+        "width": 237,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "colorblind",
+        "state": "enabled",
+        "text": "Режим для дальтоников: Включено",
+        "width": 307,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "colorblind",
+        "state": "disabled",
+        "text": "Режим для дальтоников: Отключено",
+        "width": 314,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "event_choice",
+        "state": "event_choice_no_delay",
+        "text": "Выбор ответа: Без задержки",
+        "width": 259,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "event_choice",
+        "state": "event_choice_brief_delay",
+        "text": "Выбор ответа: Короткая задержка",
+        "width": 310,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "event_choice",
+        "state": "event_choice_disable_hotkeys",
+        "text": "Выбор ответа: Без горячих клавиш",
+        "width": 308,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "show_paths",
+        "state": "enabled",
+        "text": "Пути маяков при наведении: Включено",
+        "width": 342,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "show_paths",
+        "state": "disabled",
+        "text": "Пути маяков при наведении: Отключено",
+        "width": 349,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "show_paths_ipad",
+        "state": "enabled",
+        "text": "Пути маяков при касании: Включено",
+        "width": 318,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "show_paths_ipad",
+        "state": "disabled",
+        "text": "Пути маяков при касании: Отключено",
+        "width": 325,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "achievement_popup",
+        "state": "enabled",
+        "text": "Уведомления о достижениях: Включено",
+        "width": 352,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "achievement_popup",
+        "state": "disabled",
+        "text": "Уведомления о достижениях: Отключено",
+        "width": 359,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "window_focus",
+        "state": "on",
+        "text": "Автопауза при потере фокуса: Вкл.",
+        "width": 314,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "window_focus",
+        "state": "off",
+        "text": "Автопауза при потере фокуса: Выкл.",
+        "width": 327,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "touch_autopause",
+        "state": "on",
+        "text": "Пауза при сенсорном вводе: Вкл.",
+        "width": 298,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "touch_autopause",
+        "state": "off",
+        "text": "Пауза при сенсорном вводе: Выкл.",
+        "width": 311,
+        "budget": 360,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "sound_volume",
+        "state": null,
+        "text": "Звуки",
+        "width": 51,
+        "budget": 138,
+        "missingGlyphs": [],
+        "passed": true
+      },
+      {
+        "alias": "music_volume",
+        "state": null,
+        "text": "Музыка",
+        "width": 66,
+        "budget": 138,
+        "missingGlyphs": [],
+        "passed": true
+      }
+    ],
+    "checked": 27,
+    "failed": 0,
+    "boundary": "Shipped glyph advances and assembled enum variants; native runtime remains a separate check."
+  },
+  "originalReview": {
+    "schemaVersion": 1,
+    "scope": "One owner-attached settings screenshot only; other capture slots not reviewed here",
+    "game": "FTL 1.6.13 macOS Steam",
+    "locale": "ru",
+    "runtimeLocale": "ru-vnrevival",
+    "filename": "/Users/antonkrutov/Desktop/20261026-ru-retake-03/upload/ru-01-settings.png",
+    "sha256": "d542c18ba5321dd5552503c17f5ce04b0f1dfe6f9fa29340722d79afc3c3a653",
+    "width": 2560,
+    "height": 1440,
+    "reviewer": "gpt-6.1-sol/high",
+    "reviewedAt": "2026-10-26T04:24:18.978861+00:00",
+    "status": "failed",
+    "checks": {
+      "layout": "failed",
+      "glyphs": "passed",
+      "content": "needs-review",
+      "contamination": "passed",
+      "rtl": "not-applicable"
+    },
+    "observations": "Read complete original frame: video/gameplay labels and all values, sound sliders, settings/video/gameplay/sound headings, delete-profile and close buttons. Cyrillic glyphs are legible. No notification contamination. English menu textures and Into the Breach promo remain visible behind modal; existing package explicitly excluded texture localization. Both sound labels meet their slider left border; path-hover value crosses the right panel; event-choice row has no safe right padding. Other settings rows currently fit. Not a gallery acceptance receipt.",
+    "findings": [
+      {
+        "id": "settings-path-overflow",
+        "severity": "major",
+        "region": "Gameplay: show_paths row",
+        "observed": "Enabled value extends outside the right panel",
+        "expected": "Whole label and every value fit with padding",
+        "nextAction": "Shorten authored label without losing beacon/hover behavior; test enabled and disabled"
+      },
+      {
+        "id": "settings-event-padding",
+        "severity": "minor",
+        "region": "Gameplay: event_choice row",
+        "observed": "No-delay row reaches right edge; other longer variants are unverified",
+        "expected": "All three assembled option values fit",
+        "nextAction": "Bound label and variants against actual native font and all enum states"
+      },
+      {
+        "id": "settings-sound-overlap",
+        "severity": "major",
+        "region": "Sound: sound_volume and music_volume",
+        "observed": "Labels touch/overlap the left border of both sliders",
+        "expected": "Visible gap before slider",
+        "nextAction": "Use concise sound/music labels and check native result"
+      },
+      {
+        "id": "main-menu-source-textures",
+        "severity": "minor",
+        "region": "Dimmed main-menu backdrop",
+        "observed": "CONTINUE, NEW GAME, TUTORIAL, STATS, OPTIONS, CREDITS, QUIT and promotional art remain English",
+        "expected": "Record separately from the settings text binding; texture localization not part of this repair",
+        "nextAction": "Keep explicit limitation; do not claim complete graphical localization"
+      }
+    ]
+  },
+  "automaticInitialLaunch": {
+    "pid": 12837,
+    "guarded": false,
+    "reason": "First CUA getApp launched existing game automatically; quit via Cmd+Q before installation",
+    "sideEffects": "FTL.log changed; saves, settings and steam_autocloud.vdf match original capture baseline; no restoration over owner files"
+  },
+  "modelVerification": {
+    "sessionId": "01a17670-7a91-71a2-b115-c55eee9ce770",
+    "turnContextModel": "gpt-6.1-sol",
+    "effort": "high",
+    "newWorkers": 0
+  },
+  "macOSBuild": {
+    "app": "/Users/antonkrutov/Desktop/FTL/dist/FTL русский VN Installer 1.1.1.app",
+    "appBytes": 3212276,
+    "architectures": "x86_64 arm64",
+    "zip": "/Users/antonkrutov/Desktop/FTL/dist/FTL-ru-VN-Installer-1.1.1-macOS.zip",
+    "zipBytes": 815607,
+    "zipSha256": "26ca0329374390b02232197af1cac3888182cb414ebdeba627ab57572b0e886a",
+    "payloadManifestSha256": "de6a015eae9ec528ebe7137d24008a23c1b420adee263e3303f25fb744ee39c5",
+    "codesign": "ad-hoc, verified",
+    "runtime": "Installed macOS 1.1.1 settings verified; full gameplay visual acceptance remains incomplete",
+    "distribution": "local macOS app; no publication",
+    "settingsEvidence": "localization/ru/audit/settings-layout-001/native-evidence.json"
+  },
+  "windowsBuild": {
+    "version": "1.1.1",
+    "platform": "Windows-x64",
+    "gameVersion": "1.6.14",
+    "createdAt": "2026-10-26T04:30:39.194826+00:00",
+    "buildDirectory": "/Users/antonkrutov/Desktop/FTL/dist/windows-builds/build.QirYjr",
+    "stage": "/Users/antonkrutov/Desktop/FTL/dist/windows-builds/build.QirYjr/FTL-ru-VN-Installer-1.1.1-Windows",
+    "archive": "/Users/antonkrutov/Desktop/FTL/dist/windows-builds/build.QirYjr/FTL-ru-VN-Installer-1.1.1-Windows.zip",
+    "bytes": 537955,
+    "sha256": "f41557fb7e9370dafdc4786873b3ec9721132c7955b237a51ca8d4d11271d010",
+    "files": [
+      {
+        "path": "FTL Russian VN Installer.exe",
+        "bytes": 543503,
+        "sha256": "3d96129caf8edb849c4ce9b4457d03c927f958c003f3e7ff08604326a05092fa"
+      },
+      {
+        "path": "README.txt",
+        "bytes": 1013,
+        "sha256": "d72d4772ee47934b85d38c8902e63389fcda46e478e9f42f03994e38e184236c"
+      },
+      {
+        "path": "Resources/FTLInstallerCore.exe",
+        "bytes": 185073,
+        "sha256": "4d9fcf8390d5d91186fe797b4ddef2cf94124f73d92d0b2f517cc6673cf1c9c3"
+      },
+      {
+        "path": "Resources/ModPayload/01-blueprints.xml",
+        "bytes": 135520,
+        "sha256": "f204ed0bfb96ecf2feca02c67f4b826ddbae8cbc91bc1f2ebe2e4d85124b0e95"
+      },
+      {
+        "path": "Resources/ModPayload/02-dlcBlueprints.xml",
+        "bytes": 40846,
+        "sha256": "511e2b74f5c325615ac716132d92a633cd0306a1ba9efcf6395ff418eadbc502"
+      },
+      {
+        "path": "Resources/ModPayload/03-dlcEvents.xml",
+        "bytes": 7003,
+        "sha256": "23c28784986dfae8e9a279a4fd7648416264c6add6df0f178051d68c9e564a5e"
+      },
+      {
+        "path": "Resources/ModPayload/04-events.xml",
+        "bytes": 99418,
+        "sha256": "7d098240495a347c2ce004f7e92a575068ec87663cf698e71ee4127a60dd30f0"
+      },
+      {
+        "path": "Resources/ModPayload/05-events_pirate.xml",
+        "bytes": 14513,
+        "sha256": "db277d20bdbef13627172f62f32dead077f22e19848e12c86a6b83e049f2668a"
+      },
+      {
+        "path": "Resources/ModPayload/06-events_ships.xml",
+        "bytes": 51095,
+        "sha256": "b3cf6e66769811a6752fb0aa6afb5ea6e81d9f9edae6411d788e829f4f1f3b9b"
+      },
+      {
+        "path": "Resources/ModPayload/07-nameEvents.xml",
+        "bytes": 9144,
+        "sha256": "26a31e219a61671d9002cb35189e7917d03a49ec0cff0196fb6d0b84a82f84a5"
+      },
+      {
+        "path": "Resources/ModPayload/08-names.xml",
+        "bytes": 51183,
+        "sha256": "7717ab1fa494e9476b45e555bba0a01494fb42e6a8c512d108fe494ab4146bc3"
+      },
+      {
+        "path": "Resources/ModPayload/09-newEvents.xml",
+        "bytes": 61676,
+        "sha256": "da720f710346484cea6977efd2f3002a2e4f62297d2ae4fe254e4404df4a0bf0"
+      },
+      {
+        "path": "Resources/ModPayload/10-text_misc.xml",
+        "bytes": 1282560,
+        "sha256": "a4c04fd33cbdb58461e72d45c09519aef762da5ed25e118c4b44661833975b66"
+      },
+      {
+        "path": "Resources/ModPayload/manifest.bin",
+        "bytes": 1534,
+        "sha256": "58b0d3bc1d38e6e3b2ee6d9a96c8adbdd0d794b63cb923c7e9013e32b6f99bf9"
+      },
+      {
+        "path": "Resources/ModPayload/manifest.json",
+        "bytes": 22821,
+        "sha256": "64ec4564359509ceddc1f6d4e59a4f6528f098e0887e4c34f19d0685b07d5f21"
+      }
+    ],
+    "base": "Windows/BASE-ADAPTATION.json",
+    "tests": "not-run",
+    "note": "Build and payload verification only; runtime and native rendering are separate gates.",
+    "deliveredArchive": "/Users/antonkrutov/Desktop/FTL/dist/FTL-ru-VN-Installer-1.1.1-Windows.zip",
+    "deliveredStage": "/Users/antonkrutov/Desktop/FTL/dist/FTL-ru-VN-Installer-1.1.1-Windows"
+  },
+  "originalScreenshotRetention": "Owner attachment remains unchanged at its original path; source and failure evidence retained."
+}
