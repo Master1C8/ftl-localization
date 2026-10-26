@@ -670,6 +670,18 @@
       "state": "prepared-waiting-parent",
       "combinedDeferredConcurrencyBound": 4,
       "skipIfMainAlreadyAccepted": true
+    },
+    "priorityQueue": {
+      "run": "localization/cli-runs/20261026T003856Z-sol-priority-six",
+      "state": "handoff-prepared",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "parallelLimit": 6,
+      "priorityLocales": [
+        "hu"
+      ],
+      "preservation": "Existing six workers continue; old dispatcher and waiting observers transfer to one queue. No locale text or audit receipts reset.",
+      "manifestSha256": "6dbd3a2880741738b6145a0efb2966c35ab0e6886c06807038eb4f13a7c714a0"
     }
   }
 }
