@@ -1,11 +1,11 @@
 {
-  "verifiedAt": "2026-10-26T04:36:46.593178+00:00",
-  "installerVersion": "1.1.1",
-  "status": "settings-repair-verified; full game acceptance incomplete",
+  "verifiedAt": "2026-10-26T04:58:43.732398+00:00",
+  "installerVersion": "1.1.2",
+  "status": "hangar-repair-verified; previous settings evidence retained; full game acceptance incomplete",
   "game": "/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/FTL Faster Than Light/FTL.app",
-  "gamePid": 13088,
+  "gamePid": 15980,
   "gameCopyCreated": false,
-  "archiveSha256": "c3057255a7c047f68a4ca62a51a38e52f3825ae9c113f9a146293f2e1c64c3c1",
+  "archiveSha256": "78d0adede81ed03ae3f49b79877a9e3176abcc50c6cce1fb1aeb11cf8d7dea8e",
   "executableSha256": "36eec3120482c94fb2bf8b6a4240299652447c88967ac721dd1bdb0fdf54aacf",
   "nativeBuiltinEntriesPreserved": [
     "",
@@ -39,16 +39,16 @@
   "UIBackend": "CUA native application binding; Oculix fallback after Mouse.init blocked before any route action. No CGEvent helper was used.",
   "captures": [
     {
-      "path": "/Users/antonkrutov/Desktop/FTL/dist/validation/ru-settings-20261026/native/settings-window.jpg",
-      "sha256": "b27b7caa594d3ccaa7c296b6f086b39b61fc66be44a9f0d4f455c3e882f39b00",
+      "path": "/Users/antonkrutov/Desktop/FTL/dist/validation/ru-hangar-20261026/native/hangar-window.jpg",
+      "sha256": "c8c4f93fa711f1841e973613afdf428f3ec0889101ae8054863bc36ddbd7ffea",
       "width": 2560,
       "height": 1496,
-      "role": "Corrected Russian VN settings, complete frame reviewed",
       "actualFormat": "jpeg",
-      "uploadablePNG": false
+      "uploadablePNG": false,
+      "role": "Corrected Kestrel A hangar and complete frame review"
     }
   ],
-  "saveProtection": "Protected native run: profile byte-exact, ACL and modes restored. Preliminary automatic CUA launch changed only FTL.log; both saves and settings match the owner reference baseline.",
+  "saveProtection": "Native run guarded against writes and deletion; complete profile byte-exact after exit; ACLs/modes restored. No flight started and no save restoration performed.",
   "tests": {
     "swiftAdapterTests": 6,
     "standaloneNativeABI": "Real macOS x86_64 libc++ harness preserved 10 entries, appended one and completed destructors.",
@@ -56,11 +56,11 @@
     "boundary": "Synthetic installer fixtures replace signature verification only; actual signed native delta and installed game startup/selector also checked separately."
   },
   "limits": [
-    "Scope: settings screen only; other enum states static checked, no iPad/Windows visual run.",
-    "Earlier two semantic findings, weapon HUD overflow and general em-dash coverage remain open.",
-    "English graphical main-menu and promotion textures remain; texture changes excluded.",
-    "3 macOS startup-error strings remain static-only.",
-    "138 inline native ID/literal warnings remain."
+    "Only default Kestrel A weapons loaded natively; all 66 short labels checked statically.",
+    "Combat HUD/equipment fields and Windows visuals not run.",
+    "Previous two semantic findings and broad em-dash coverage remain open.",
+    "English main-menu textures remain excluded.",
+    "3 startup-error strings remain static-only; inline ID/literal warnings remain."
   ],
   "publication": "not performed",
   "captureMetadataCorrection": {

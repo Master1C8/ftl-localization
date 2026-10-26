@@ -1,0 +1,162 @@
+[
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[349]/text()",
+    "alias": "ship_rename_button",
+    "source": "RENAME",
+    "before": "ПЕРЕИМЕНОВАТЬ",
+    "after": "ИМЯ",
+    "reason": "Compact shared hangar field; retain full title, description, controls and exact Roman tier."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[358]/text()",
+    "alias": "crewbox_rename",
+    "source": "RENAME",
+    "before": "ПЕРЕИМЕНОВАТЬ",
+    "after": "ИМЯ",
+    "reason": "Compact shared hangar field; retain full title, description, controls and exact Roman tier."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[336]/text()",
+    "alias": "normal_button",
+    "source": "NORMAL",
+    "before": "НОРМАЛЬНО",
+    "after": "ОБЫЧНО",
+    "reason": "Compact shared hangar field; retain full title, description, controls and exact Roman tier."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[331]/text()",
+    "alias": "start_button",
+    "source": "START",
+    "before": "НАЧАТЬ",
+    "after": "СТАРТ",
+    "reason": "Compact shared hangar field; retain full title, description, controls and exact Roman tier."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[422]/text()",
+    "alias": "weapon_BEAM_2_short",
+    "source": "Halberd Beam",
+    "before": "Алебардный луч",
+    "after": "Алебард. луч",
+    "reason": "Compact shared hangar field; retain full title, description, controls and exact Roman tier."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[438]/text()",
+    "alias": "weapon_BEAM_HULL_short",
+    "source": "Hull Beam",
+    "before": "Противокорп. луч",
+    "after": "Противок. луч",
+    "reason": "Compact shared hangar field; retain full title, description, controls and exact Roman tier."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[506]/text()",
+    "alias": "weapon_ION_4_short",
+    "source": "Ion Blast II",
+    "before": "Ионный разряд II",
+    "after": "Ион. разряд II",
+    "reason": "Compact shared hangar field; retain full title, description, controls and exact Roman tier."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[518]/text()",
+    "alias": "weapon_ION_STUN_short",
+    "source": "Ion Stunner",
+    "before": "Ион. оглушитель",
+    "after": "Ион. оглуш.",
+    "reason": "Compact shared hangar field; retain full title, description, controls and exact Roman tier."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[526]/text()",
+    "alias": "weapon_LASER_BURST_2_short",
+    "source": "Dual Lasers",
+    "before": "Спаренные лазеры",
+    "after": "Спар. лаз.",
+    "reason": "Compact shared hangar field; retain full title, description, controls and exact Roman tier."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[530]/text()",
+    "alias": "weapon_LASER_BURST_2_A_short",
+    "source": "Burst Laser I",
+    "before": "Залповый лазер I",
+    "after": "Залп. лаз. I",
+    "reason": "Compact shared hangar field; retain full title, description, controls and exact Roman tier."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[534]/text()",
+    "alias": "weapon_LASER_BURST_3_short",
+    "source": "Burst Laser II",
+    "before": "Залповый лазер II",
+    "after": "Залп. лаз. II",
+    "reason": "Compact shared hangar field; retain full title, description, controls and exact Roman tier."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[538]/text()",
+    "alias": "weapon_LASER_BURST_5_short",
+    "source": "Burst L. III",
+    "before": "Залповый лаз. III",
+    "after": "Залп. лаз. III",
+    "reason": "Compact shared hangar field; retain full title, description, controls and exact Roman tier."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[562]/text()",
+    "alias": "weapon_LASER_HEAVY_1_short",
+    "source": "Heavy Laser I",
+    "before": "Тяжёлый лазер I",
+    "after": "Тяж. лазер I",
+    "reason": "Compact shared hangar field; retain full title, description, controls and exact Roman tier."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[566]/text()",
+    "alias": "weapon_LASER_HEAVY_1_SP_short",
+    "source": "Heavy Pierce I",
+    "before": "Тяж. пробивной I",
+    "after": "Тяж. проб. I",
+    "reason": "Compact shared hangar field; retain full title, description, controls and exact Roman tier."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[570]/text()",
+    "alias": "weapon_LASER_HEAVY_2_short",
+    "source": "Heavy Laser II",
+    "before": "Тяжёлый лазер II",
+    "after": "Тяж. лазер II",
+    "reason": "Compact shared hangar field; retain full title, description, controls and exact Roman tier."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[625]/text()",
+    "alias": "weapon_SHOTGUN_PLAYER_short",
+    "source": "Adv. Flak",
+    "before": "Улучш. осколочное",
+    "after": "Улучш. оскол.",
+    "reason": "Compact shared hangar field; retain full title, description, controls and exact Roman tier."
+  },
+  {
+    "id": "data/blueprints.xml#/FTL[1]/weaponBlueprint[4]/short[1]/text()",
+    "alias": "u00016",
+    "source": "Boss Ion",
+    "before": "Ионное орудие босса",
+    "after": "Ион. босса",
+    "reason": "Compact shared hangar field; retain full title, description, controls and exact Roman tier."
+  },
+  {
+    "id": "data/blueprints.xml#/FTL[1]/weaponBlueprint[49]/short[2]/text()",
+    "alias": "u00038",
+    "source": "STUPID MISSILES",
+    "before": "ДУРАЦКИЕ РАКЕТЫ",
+    "after": "ДУРАЦ. РАК.",
+    "reason": "Compact shared hangar field; retain full title, description, controls and exact Roman tier."
+  },
+  {
+    "id": "data/dlcBlueprints.xml#/FTL[1]/weaponBlueprint[3]/short[1]/text()",
+    "alias": "u00065",
+    "source": "Fire Beam",
+    "before": "Зажигательный луч",
+    "after": "Зажиг. луч",
+    "reason": "Compact shared hangar field; retain full title, description, controls and exact Roman tier."
+  },
+  {
+    "id": "data/dlcBlueprints.xml#/FTL[1]/weaponBlueprint[19]/short[1]/text()",
+    "alias": "u00068",
+    "source": "PDS SHOT",
+    "before": "ВЫСТРЕЛ ПЛАНЕТАРНОЙ БАТАРЕИ",
+    "after": "ВЫСТРЕЛ ПБ",
+    "reason": "Compact shared hangar field; retain full title, description, controls and exact Roman tier."
+  }
+]

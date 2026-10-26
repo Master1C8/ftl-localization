@@ -1,0 +1,16 @@
+{
+  "sessionId": "01a17670-7a91-71a2-b115-c55eee9ce770",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "cutoff": "2026-10-26T05:00:14.752Z",
+  "measuredTokenUsage": {
+    "input_tokens": 17523915,
+    "cached_input_tokens": 17292672,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 57700,
+    "reasoning_output_tokens": 23201,
+    "total_tokens": 17581615
+  },
+  "scope": "Cumulative conversation including previous settings repair and this hangar repair; no exact task/phase attribution claimed; no new agents. Cached input/reasoning are subsets, not additive.",
+  "unmeasuredTail": "Final checks, integration and reporting after cutoff; not billing."
+}

@@ -1,18 +1,18 @@
 {
-  "version": "1.1.1",
+  "version": "1.1.2",
   "platform": "Windows-x64",
   "gameVersion": "1.6.14",
-  "createdAt": "2026-10-26T04:30:39.194826+00:00",
-  "buildDirectory": "/Users/antonkrutov/Desktop/FTL/dist/windows-builds/build.QirYjr",
-  "stage": "/Users/antonkrutov/Desktop/FTL/dist/windows-builds/build.QirYjr/FTL-ru-VN-Installer-1.1.1-Windows",
-  "archive": "/Users/antonkrutov/Desktop/FTL/dist/windows-builds/build.QirYjr/FTL-ru-VN-Installer-1.1.1-Windows.zip",
-  "bytes": 537955,
-  "sha256": "f41557fb7e9370dafdc4786873b3ec9721132c7955b237a51ca8d4d11271d010",
+  "createdAt": "2026-10-26T04:53:11.301111+00:00",
+  "buildDirectory": "/Users/antonkrutov/Desktop/FTL/dist/windows-builds/build.zJp9TC",
+  "stage": "/Users/antonkrutov/Desktop/FTL/dist/windows-builds/build.zJp9TC/FTL-ru-VN-Installer-1.1.2-Windows",
+  "archive": "/Users/antonkrutov/Desktop/FTL/dist/windows-builds/build.zJp9TC/FTL-ru-VN-Installer-1.1.2-Windows.zip",
+  "bytes": 537976,
+  "sha256": "4ab3ef99d5d1b082b69628c5b686bdd970bcca00250512c8b3e0fd5af3d5ed2a",
   "files": [
     {
       "path": "FTL Russian VN Installer.exe",
       "bytes": 543503,
-      "sha256": "3d96129caf8edb849c4ce9b4457d03c927f958c003f3e7ff08604326a05092fa"
+      "sha256": "08e9156dbd2c34591256e691fab998495e9079f364bbfcf12f0ce521ed2759e2"
     },
     {
       "path": "README.txt",
@@ -22,7 +22,7 @@
     {
       "path": "Resources/FTLInstallerCore.exe",
       "bytes": 185073,
-      "sha256": "4d9fcf8390d5d91186fe797b4ddef2cf94124f73d92d0b2f517cc6673cf1c9c3"
+      "sha256": "cbf4a226c02def568f414b7b9114763e81fff42bcd0f1ff4b35ea5b1fa68bc54"
     },
     {
       "path": "Resources/ModPayload/01-blueprints.xml",
@@ -71,32 +71,32 @@
     },
     {
       "path": "Resources/ModPayload/10-text_misc.xml",
-      "bytes": 1282560,
-      "sha256": "a4c04fd33cbdb58461e72d45c09519aef762da5ed25e118c4b44661833975b66"
+      "bytes": 1282338,
+      "sha256": "a3444e2bb3d6c7f7cd08aa449a962c13e5e6b8b8f534a085ad6689b3f8b60513"
     },
     {
       "path": "Resources/ModPayload/manifest.bin",
       "bytes": 1534,
-      "sha256": "58b0d3bc1d38e6e3b2ee6d9a96c8adbdd0d794b63cb923c7e9013e32b6f99bf9"
+      "sha256": "2cf350a9d6799c2cf67c3fca0ffab604531365a25f06bdfaeca2926566be22bd"
     },
     {
       "path": "Resources/ModPayload/manifest.json",
       "bytes": 22821,
-      "sha256": "64ec4564359509ceddc1f6d4e59a4f6528f098e0887e4c34f19d0685b07d5f21"
+      "sha256": "ccbc8aa7c13033d972853da90a505a8cb4282939313c421aab6b9f32738a5d20"
     }
   ],
   "base": "Windows/BASE-ADAPTATION.json",
   "tests": "pass: 9 fixture checks through CrossOver; Windows/test-receipt.json",
   "note": "Build and payload verification only; runtime and native rendering are separate gates.",
-  "deliveredArchive": "/Users/antonkrutov/Desktop/FTL/dist/FTL-ru-VN-Installer-1.1.1-Windows.zip",
-  "deliveredStage": "/Users/antonkrutov/Desktop/FTL/dist/FTL-ru-VN-Installer-1.1.1-Windows",
-  "fixtureTests": "pass; actual distributed adapter, rollback, interrupted recovery, foreign modifications and payload rejection",
-  "fullVisualAcceptance": "not-run on Windows; macOS settings checked separately",
+  "deliveredArchive": "/Users/antonkrutov/Desktop/FTL/dist/FTL-ru-VN-Installer-1.1.2-Windows.zip",
+  "deliveredStage": "/Users/antonkrutov/Desktop/FTL/dist/FTL-ru-VN-Installer-1.1.2-Windows",
+  "fixtureTests": "pass; distributed adapter apply/repeat, two-stage rollback, interrupted recovery and damaged/foreign input rejection",
+  "fullVisualAcceptance": "Windows rendering not-run; macOS hangar verified separately",
   "sourceFiles": {
     "Windows/FTLInstallerCore.c": "0ad0a14378bf1ab796815e8ce5351307973b74fa3f6ab9306425ac16a72d7b81",
     "Windows/FTLTranslationInstaller.c": "4c22f5b6a3c1e51e05aada620e1f8bb85efa7411ea951e465846c89bfdb675f5",
-    "Windows/payload-identity.h": "d9b75c086c8ab0358548c960cf566f69408f667bd09f15594b5028a45a15d94a",
-    "Scripts/build-windows-app.sh": "09bf744d4ad0728eedfad0e3108a0b9c7e84b9afac63cb04791a9c8075123a80",
+    "Windows/payload-identity.h": "fd788b0209ba3db4accb357fcbe0282c8ff48934bda8b6264b4b80bcc8a66d3f",
+    "Scripts/build-windows-app.sh": "af13fd5b9437df94886640c83d80eca831893049d2f6ea172973d9801b69f071",
     "tools/prepare_windows_installer.py": "6ecc4fd498c2f7165eae077347e9ac459f8ccacfa98c52fb7efe7884774c43db"
   }
 }

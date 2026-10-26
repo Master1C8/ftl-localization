@@ -77,20 +77,20 @@
       "independentDiffAudit": "not-performed: owner requested author self-review instead; independent criterion remains unfulfilled",
       "fonts": "native Cyrillic font path is a clue, not runtime proof",
       "textures": "not-applicable: excluded by owner",
-      "build": "passed: reproducible static text exports; native integration unverified",
-      "runtime": "Installed macOS 1.1.1 settings repair visually passed; full game and Windows visual acceptance incomplete.",
-      "visual": "Settings frame passed on 1.1.1; full game visual acceptance incomplete",
+      "build": "Installer 1.1.2 built for macOS universal and Windows x64; macOS hangar visually verified; full runtime acceptance incomplete",
+      "runtime": "macOS 1.1.2 hangar passed with save protection; unchanged prior settings evidence retained; full game/Windows visual acceptance incomplete",
+      "visual": "Hangar passed on 1.1.2; earlier settings evidence valid on unchanged dependencies; full visual acceptance incomplete",
       "screenshotUpload": "not-run: not requested",
       "screenshotReview": "not-run: no upload requested",
       "release": "not-run: publication not requested",
       "blocker": null,
-      "nextAction": "Settings repair delivered locally; retain existing non-settings findings and independent-review limitation.",
+      "nextAction": "Local hangar repair delivered; keep other semantic, punctuation and untested HUD/native scenarios explicit",
       "editorial": {
         "audit": "localization/ru/audit/current.json",
         "read": 5496,
         "total": 5496,
         "proposals": 342,
-        "status": "Author coverage retained for 5486 byte-identical targets; 10 changed settings targets and full 28-unit settings closure author-reviewed. Prior two semantic findings in owner-review-002 remain open.",
+        "status": "Author read coverage retained for 5476 identical targets; 20 changed short/button fields and 111-unit hangar closure author-reviewed. Two previous non-hangar semantic findings remain open.",
         "appliedCorrections": 318,
         "closure": 4648,
         "selfReview": 4648,
@@ -106,7 +106,8 @@
         "packageManifestSha256": "219cb272ca6dc2612a14aa56fa530168a0a93f4d339c50bfe517f7ebeb695325",
         "checks": "Every ZIP member read back, CRC checked, complete canonical corpus compared; deterministic timestamps/order/modes",
         "editorial": "Full 5496-unit author audit and 318 corrections; owner-requested 4648-unit author reread clean. Independent review not performed.",
-        "runtime": "Unverified under owner text-only decision; no game launch or installation"
+        "runtime": "Unverified under owner text-only decision; no game launch or installation",
+        "applicability": "Historical standalone text snapshot; current authored corpus and installer 1.1.2 are bound by hangarRepair verification"
       },
       "fullSemanticAudit": "Author-complete: all 5496 units read and 318 corrections applied; all 4648 dependency-closure units reread on unchanged inputs, no new confirmed defects.",
       "deliveryAcceptance": "Requested author review complete; independent editorial criterion and runtime remain unverified. Text-stage delivery only.",
@@ -149,6 +150,28 @@
         "verification": {
           "path": "localization/ru/audit/settings-layout-001/verification.json",
           "sha256": "5f4982cbedfdce05ac16737594b807768d5f321aebe27eb1d268f7c075e8d9ed"
+        }
+      },
+      "hangarRepair": {
+        "status": "passed-local-hangar-scope",
+        "evidence": "localization/ru/audit/hangar-layout-001/result.json",
+        "nativeEvidence": "localization/ru/audit/hangar-layout-001/native-evidence.json",
+        "changedUnits": 20,
+        "shortWeaponLabelsChecked": 66,
+        "runtime": "macOS Kestrel A hangar passed; other weapons static only; no Windows visual check",
+        "verification": {
+          "path": "localization/ru/audit/hangar-layout-001/verification.json",
+          "sha256": "804c1c5cd3aca1d9c5644b7a7340fc435f894edfab6badef84bee4c9d7e650e0"
+        }
+      },
+      "installerPackages": {
+        "macOS": {
+          "path": "/Users/antonkrutov/Desktop/FTL/dist/FTL-ru-VN-Installer-1.1.2-macOS.zip",
+          "sha256": "9c12378339d9872492708b4cbfd0ff7fbd196efea08360836ffa1689be14385a"
+        },
+        "Windows": {
+          "path": "/Users/antonkrutov/Desktop/FTL/dist/FTL-ru-VN-Installer-1.1.2-Windows.zip",
+          "sha256": "4ab3ef99d5d1b082b69628c5b686bdd970bcca00250512c8b3e0fd5af3d5ed2a"
         }
       }
     },

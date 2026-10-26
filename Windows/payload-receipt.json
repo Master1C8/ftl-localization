@@ -7,9 +7,9 @@
   "nativeDisplayName": "русский VN",
   "sourceArchiveSha256": "d7c4744f91f96303c0342b30c2dcb63843050e0f489426200c683d02fb8abc7d",
   "sourceExecutableSha256": "216ab7ec04af5c9c5d09c9c449d409a4cf0501e6c09c8cf252f650d5674d634c",
-  "expectedInstalledArchiveSha256": "44b1a384cbf57c075229f695e43f88bf472500f422c267a5776429885933718c",
+  "expectedInstalledArchiveSha256": "e1e1721a1e01886e2ca6129848f682373d435a2c9553b60d4d3d072d7662ef5d",
   "expectedInstalledExecutableSha256": "fde9cb23f8c7d732c082540451056692139120becdfaf2f55b241550504fe563",
-  "manifestBinarySha256": "58b0d3bc1d38e6e3b2ee6d9a96c8adbdd0d794b63cb923c7e9013e32b6f99bf9",
+  "manifestBinarySha256": "2cf350a9d6799c2cf67c3fca0ffab604531365a25f06bdfaeca2926566be22bd",
   "members": [
     {
       "path": "data/events_ships.xml",
@@ -39,9 +39,9 @@
       "path": "data/text_misc.xml",
       "file": "10-text_misc.xml",
       "index": 1647,
-      "bytes": 1282560,
+      "bytes": 1282338,
       "originalSha256": "375abace9251077743ae3df69f6472b6b71f8803145bed7580e0b5aaab651104",
-      "sha256": "a4c04fd33cbdb58461e72d45c09519aef762da5ed25e118c4b44661833975b66"
+      "sha256": "a3444e2bb3d6c7f7cd08aa449a962c13e5e6b8b8f534a085ad6689b3f8b60513"
     },
     {
       "path": "data/dlcBlueprints.xml",
@@ -195,5 +195,5 @@
   "translatedArchiveUnits": 5493,
   "macOSStartupUnitsExcluded": 3,
   "knownLocalizationFindings": "localization/ru/audit/owner-review-002/SUMMARY.md; unchanged text/rendering, not a clean visual release claim",
-  "payloadBytes": 1754492
+  "payloadBytes": 1754270
 }

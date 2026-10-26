@@ -62,7 +62,7 @@
     },
     {
       "path": "localization/ru/batches/012-interface-b.json",
-      "sha256": "c8448406b31ee2e08c378fbfb1a0b1dd82be9bc6bc0addf29820ef3b77d7e793",
+      "sha256": "a3f6bb7f5d0e4798db387510b5762e0aa7ff04d3a9c907554c53c406ad7ef2ec",
       "entries": 160
     },
     {
@@ -92,17 +92,17 @@
     },
     {
       "path": "localization/ru/batches/018-equipment-systems-beams-bombs-a.json",
-      "sha256": "ac5f42b577fda35e653973221407acca1a1ea79273814d1986fc09879e6c1697",
+      "sha256": "c93d82bf1eefde62cb3d29fd1dedc63a2588229f8eb413c652dca7492b53510d",
       "entries": 130
     },
     {
       "path": "localization/ru/batches/019-equipment-bombs-ion-lasers-missiles-flak.json",
-      "sha256": "d9e3c683945cf6f6c2de26e5e3128ff7642829da5a03bbc1ab7b73204c613b9a",
+      "sha256": "d122e80a663cd8178873b13a3758ff0433853d988fa8de8e1fcc06107d1cbe55",
       "entries": 155
     },
     {
       "path": "localization/ru/batches/020-inline-data-and-diagnostics.json",
-      "sha256": "03aa417f5b83206884e31630daa1de1275a8312262bfd2eb9e8a9b12ae4aa1fa",
+      "sha256": "4d22ad592f4f46ee4c7fb9d836eb39adce9324948b66a097e30f2858864a31ea",
       "entries": 98
     },
     {
@@ -321,13 +321,18 @@
       "entries": 49
     }
   ],
-  "fullSemanticAudit": "Author coverage retained for 5486 byte-identical targets; 10 changed settings targets and full 28-unit settings closure author-reviewed. Prior two semantic findings in owner-review-002 remain open.",
+  "fullSemanticAudit": "Author read coverage retained for 5476 identical targets; 20 changed short/button fields and 111-unit hangar closure author-reviewed. Two previous non-hangar semantic findings remain open.",
   "independentDiffAudit": "not-performed: owner requested author self-review instead; independent criterion remains unfulfilled",
-  "runtime": "Installed macOS 1.1.1 settings passed; remaining game scenarios and Windows not verified",
-  "exportInputFingerprint": "971812893131426dfb0706b818791c8b8ea3ce2f0d7f394fbcf78f06f0922335",
+  "runtime": "Installed macOS 1.1.2 hangar passed; prior settings evidence retained on unchanged dependencies; other native scenarios and Windows visuals unverified",
+  "exportInputFingerprint": "df61e5f86796b8ed31890f71d36002f2a814c1b30fcba464966bd105aa68a180",
+  "hangarRepair": {
+    "evidence": "localization/ru/audit/hangar-layout-001/result.json",
+    "weaponShortLabelsChecked": 66,
+    "nativeFramesReviewed": 1
+  },
   "settingsRepair": {
     "evidence": "localization/ru/audit/settings-layout-001/result.json",
     "layoutCases": 27,
-    "nativeFramesReviewed": 1
+    "applicability": "All prior 28 settings dependencies and renderer unchanged"
   }
 }

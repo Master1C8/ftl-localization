@@ -1,0 +1,72 @@
+{
+  "verifiedAt": "2026-10-26T04:36:46.593178+00:00",
+  "installerVersion": "1.1.1",
+  "status": "settings-repair-verified; full game acceptance incomplete",
+  "game": "/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/FTL Faster Than Light/FTL.app",
+  "gamePid": 13088,
+  "gameCopyCreated": false,
+  "archiveSha256": "c3057255a7c047f68a4ca62a51a38e52f3825ae9c113f9a146293f2e1c64c3c1",
+  "executableSha256": "36eec3120482c94fb2bf8b6a4240299652447c88967ac721dd1bdb0fdf54aacf",
+  "nativeBuiltinEntriesPreserved": [
+    "",
+    "de",
+    "es",
+    "fr",
+    "it",
+    "pl",
+    "pt",
+    "ru",
+    "ja",
+    "zh-Hans"
+  ],
+  "nativeEntriesAfter": [
+    "",
+    "de",
+    "es",
+    "fr",
+    "it",
+    "pl",
+    "pt",
+    "ru",
+    "ja",
+    "zh-Hans",
+    "ru-vnrevival"
+  ],
+  "officialRussian": "Original data/text-ru.xml restored byte-for-byte; original ru remains a distinct visible native selector entry. All 9 official overlays retain their original bytes.",
+  "selectedLanguage": "ru-vnrevival",
+  "persistedSettingsLanguage": "ru-vnrevival",
+  "nativeDisplayName": "русский VN",
+  "UIBackend": "CUA native application binding; Oculix fallback after Mouse.init blocked before any route action. No CGEvent helper was used.",
+  "captures": [
+    {
+      "path": "/Users/antonkrutov/Desktop/FTL/dist/validation/ru-settings-20261026/native/settings-window.jpg",
+      "sha256": "b27b7caa594d3ccaa7c296b6f086b39b61fc66be44a9f0d4f455c3e882f39b00",
+      "width": 2560,
+      "height": 1496,
+      "role": "Corrected Russian VN settings, complete frame reviewed",
+      "actualFormat": "jpeg",
+      "uploadablePNG": false
+    }
+  ],
+  "saveProtection": "Protected native run: profile byte-exact, ACL and modes restored. Preliminary automatic CUA launch changed only FTL.log; both saves and settings match the owner reference baseline.",
+  "tests": {
+    "swiftAdapterTests": 6,
+    "standaloneNativeABI": "Real macOS x86_64 libc++ harness preserved 10 entries, appended one and completed destructors.",
+    "nativeSignature": "Real codesign --verify --strict on staged executable and signed app",
+    "boundary": "Synthetic installer fixtures replace signature verification only; actual signed native delta and installed game startup/selector also checked separately."
+  },
+  "limits": [
+    "Scope: settings screen only; other enum states static checked, no iPad/Windows visual run.",
+    "Earlier two semantic findings, weapon HUD overflow and general em-dash coverage remain open.",
+    "English graphical main-menu and promotion textures remain; texture changes excluded.",
+    "3 macOS startup-error strings remain static-only.",
+    "138 inline native ID/literal warnings remain."
+  ],
+  "publication": "not performed",
+  "captureMetadataCorrection": {
+    "at": "2026-10-26T02:31:44.376981+00:00",
+    "reason": "Historical .png paths contain JPEG bytes. Previous raw PNG-IHDR offset parsing produced invalid dimensions. Decoded metadata is JPEG 2560x1496; original bytes and hashes preserved. These are diagnostic evidence, not validated PNG upload assets.",
+    "recipe": "tools/screenshot_metadata.py; --require-png rejects this mismatch before upload."
+  },
+  "coexistenceEvidence": "Prior native selector check retained: exact executable unchanged; all original overlays and pools retained by archive read-back. Picker was not rerun in this settings check."
+}

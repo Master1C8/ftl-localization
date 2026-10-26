@@ -62,7 +62,7 @@
       },
       {
         "path": "localization/ru/batches/012-interface-b.json",
-        "sha256": "c8448406b31ee2e08c378fbfb1a0b1dd82be9bc6bc0addf29820ef3b77d7e793",
+        "sha256": "a3f6bb7f5d0e4798db387510b5762e0aa7ff04d3a9c907554c53c406ad7ef2ec",
         "entries": 160
       },
       {
@@ -92,17 +92,17 @@
       },
       {
         "path": "localization/ru/batches/018-equipment-systems-beams-bombs-a.json",
-        "sha256": "ac5f42b577fda35e653973221407acca1a1ea79273814d1986fc09879e6c1697",
+        "sha256": "c93d82bf1eefde62cb3d29fd1dedc63a2588229f8eb413c652dca7492b53510d",
         "entries": 130
       },
       {
         "path": "localization/ru/batches/019-equipment-bombs-ion-lasers-missiles-flak.json",
-        "sha256": "d9e3c683945cf6f6c2de26e5e3128ff7642829da5a03bbc1ab7b73204c613b9a",
+        "sha256": "d122e80a663cd8178873b13a3758ff0433853d988fa8de8e1fcc06107d1cbe55",
         "entries": 155
       },
       {
         "path": "localization/ru/batches/020-inline-data-and-diagnostics.json",
-        "sha256": "03aa417f5b83206884e31630daa1de1275a8312262bfd2eb9e8a9b12ae4aa1fa",
+        "sha256": "4d22ad592f4f46ee4c7fb9d836eb39adce9324948b66a097e30f2858864a31ea",
         "entries": 98
       },
       {
@@ -330,7 +330,7 @@
     "extractorSha256": "5bff63f19a4090c188c478d10153c62988a7a5e42151aef03d6265fec613f2e8"
   },
   "inputBindingStatus": "Unchanged corrected inputs; owner-requested author closure review complete.",
-  "fullSemanticAudit": "Author coverage retained for 5486 byte-identical targets; 10 changed settings targets and full 28-unit settings closure author-reviewed. Prior two semantic findings in owner-review-002 remain open.",
+  "fullSemanticAudit": "Author read coverage retained for 5476 identical targets; 20 changed short/button fields and 111-unit hangar closure author-reviewed. Two previous non-hangar semantic findings remain open.",
   "independentDiffAudit": "not-performed: owner requested author self-review instead; independent criterion remains unfulfilled",
   "readReceipts": {
     "localization/ru/audit/semantic-001/reads/00000-00094.json": "692f94a94b200473d0ef925244c59f1ef7535ddebe358e095e6f989ff8895c57",
@@ -409,8 +409,8 @@
   },
   "coverage": 5496,
   "proposedFindings": 342,
-  "runtime": "Installed macOS 1.1.1 settings repair visually passed; full game and Windows visual acceptance incomplete.",
-  "nextAction": "Settings repair delivered locally; retain existing non-settings findings and independent-review limitation.",
+  "runtime": "macOS 1.1.2 hangar passed with save protection; unchanged prior settings evidence retained; full game/Windows visual acceptance incomplete",
+  "nextAction": "Local hangar repair delivered; keep other semantic, punctuation and untested HUD/native scenarios explicit",
   "supplementaryFindings": {
     "localization/ru/audit/semantic-001/supplementary-findings/02814-station-faction.json": "99a774f41837b612edc8ad13d9c96b55c24879cea85158cdb02ac6b495b2efb1",
     "localization/ru/audit/semantic-001/supplementary-findings/variable-crew-and-moon-context.json": "3a680faa218401d00a5faa7b1fe76f485c059d33765f781918d9a3f45dd75de7"
@@ -502,5 +502,9 @@
   "settingsRepair": {
     "path": "localization/ru/audit/settings-layout-001/result.json",
     "sha256": "28d422e5a9bb42981f7172982f50817846b2a82acff5f0ea9cf823704e423983"
+  },
+  "hangarRepair": {
+    "path": "localization/ru/audit/hangar-layout-001/result.json",
+    "sha256": "3391364eb0c56ea884b31ffa0d57ebc10d22d4e7f788cf359d04ad968891b105"
   }
 }

@@ -1,0 +1,111 @@
+{"id": "data/blueprints.xml#/FTL[1]/weaponBlueprint[1]/short[1]/text()", "alias": "u00004", "source": "Boss Laser", "before": "Лазер босса", "after": "Лазер босса"}
+{"id": "data/blueprints.xml#/FTL[1]/weaponBlueprint[2]/short[1]/text()", "alias": "u00008", "source": "Boss M.", "before": "Рак. босса", "after": "Рак. босса"}
+{"id": "data/blueprints.xml#/FTL[1]/weaponBlueprint[3]/short[1]/text()", "alias": "u00012", "source": "Boss Beam", "before": "Луч босса", "after": "Луч босса"}
+{"id": "data/blueprints.xml#/FTL[1]/weaponBlueprint[4]/title[1]/text()", "alias": "u00015", "source": "Boss Ion", "before": "Ионное орудие босса", "after": "Ионное орудие босса"}
+{"id": "data/blueprints.xml#/FTL[1]/weaponBlueprint[4]/short[1]/text()", "alias": "u00016", "source": "Boss Ion", "before": "Ионное орудие босса", "after": "Ион. босса"}
+{"id": "data/blueprints.xml#/FTL[1]/weaponBlueprint[14]/short[1]/text()", "alias": "u00020", "source": "Crystal", "before": "Кристалл", "after": "Кристалл"}
+{"id": "data/blueprints.xml#/FTL[1]/weaponBlueprint[47]/short[1]/text()", "alias": "u00032", "source": "Drone Beam", "before": "Луч дрона", "after": "Луч дрона"}
+{"id": "data/blueprints.xml#/FTL[1]/weaponBlueprint[48]/short[1]/text()", "alias": "u00035", "source": "Ion Blast", "before": "Ионный разряд", "after": "Ионный разряд"}
+{"id": "data/blueprints.xml#/FTL[1]/weaponBlueprint[49]/title[1]/text()", "alias": "u00036", "source": "Drone Missile", "before": "Ракета дрона", "after": "Ракета дрона"}
+{"id": "data/blueprints.xml#/FTL[1]/weaponBlueprint[49]/short[1]/text()", "alias": "u00037", "source": "M. 0", "before": "Рак. 0", "after": "Рак. 0"}
+{"id": "data/blueprints.xml#/FTL[1]/weaponBlueprint[49]/short[2]/text()", "alias": "u00038", "source": "STUPID MISSILES", "before": "ДУРАЦКИЕ РАКЕТЫ", "after": "ДУРАЦ. РАК."}
+{"id": "data/dlcBlueprints.xml#/FTL[1]/weaponBlueprint[2]/short[1]/text()", "alias": "u00062", "source": "Mini Beam", "before": "Мини-луч", "after": "Мини-луч"}
+{"id": "data/dlcBlueprints.xml#/FTL[1]/weaponBlueprint[3]/title[1]/text()", "alias": "u00064", "source": "Fire Beam", "before": "Зажигательный луч", "after": "Зажигательный луч"}
+{"id": "data/dlcBlueprints.xml#/FTL[1]/weaponBlueprint[3]/short[1]/text()", "alias": "u00065", "source": "Fire Beam", "before": "Зажигательный луч", "after": "Зажиг. луч"}
+{"id": "data/dlcBlueprints.xml#/FTL[1]/weaponBlueprint[19]/title[1]/text()", "alias": "u00067", "source": "PDS SHOT", "before": "ВЫСТРЕЛ ПЛАНЕТАРНОЙ БАТАРЕИ", "after": "ВЫСТРЕЛ ПЛАНЕТАРНОЙ БАТАРЕИ"}
+{"id": "data/dlcBlueprints.xml#/FTL[1]/weaponBlueprint[19]/short[1]/text()", "alias": "u00068", "source": "PDS SHOT", "before": "ВЫСТРЕЛ ПЛАНЕТАРНОЙ БАТАРЕИ", "after": "ВЫСТРЕЛ ПБ"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[409]/text()", "alias": "weapon_ARTILLERY_FED_short", "source": "Artillery", "before": "Артиллерия", "after": "Артиллерия"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[413]/text()", "alias": "weapon_ARTILLERY_FED_C_short", "source": "Flak A.", "before": "Оскол. арт.", "after": "Оскол. арт."}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[418]/text()", "alias": "weapon_BEAM_1_short", "source": "Mini Beam", "before": "Мини-луч", "after": "Мини-луч"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[421]/text()", "alias": "weapon_BEAM_2_title", "source": "Halberd Beam", "before": "Алебардный луч", "after": "Алебардный луч"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[422]/text()", "alias": "weapon_BEAM_2_short", "source": "Halberd Beam", "before": "Алебардный луч", "after": "Алебард. луч"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[426]/text()", "alias": "weapon_BEAM_3_short", "source": "Glaive Beam", "before": "Глефный луч", "after": "Глефный луч"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[430]/text()", "alias": "weapon_BEAM_BIO_short", "source": "Anti-Bio Beam", "before": "Антибиолуч", "after": "Антибиолуч"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[433]/text()", "alias": "weapon_BEAM_FIRE_title", "source": "Fire Beam", "before": "Зажигательный луч", "after": "Зажигательный луч"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[434]/text()", "alias": "weapon_BEAM_FIRE_short", "source": "Fire Beam", "before": "Зажиг. луч", "after": "Зажиг. луч"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[437]/text()", "alias": "weapon_BEAM_HULL_title", "source": "Hull Beam", "before": "Противокорпусный луч", "after": "Противокорпусный луч"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[438]/text()", "alias": "weapon_BEAM_HULL_short", "source": "Hull Beam", "before": "Противокорп. луч", "after": "Противок. луч"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[442]/text()", "alias": "weapon_BEAM_LONG_short", "source": "Pike Beam", "before": "Луч «Пика»", "after": "Луч «Пика»"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[446]/text()", "alias": "weapon_BOMB_1_short", "source": "S. Bomb", "before": "Мал. бомба", "after": "Мал. бомба"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[450]/text()", "alias": "weapon_BOMB_BREACH_1_short", "source": "Breach I", "before": "Пробойная I", "after": "Пробойная I"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[454]/text()", "alias": "weapon_BOMB_BREACH_2_short", "source": "Breach II", "before": "Пробойная II", "after": "Пробойная II"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[458]/text()", "alias": "weapon_BOMB_FIRE_short", "source": "Fire B.", "before": "Зажиг. бомба", "after": "Зажиг. бомба"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[462]/text()", "alias": "weapon_BOMB_HEAL_short", "source": "Heal B.", "before": "Леч. импульс", "after": "Леч. импульс"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[466]/text()", "alias": "weapon_BOMB_HEAL_SYSTEM_short", "source": "Repair B.", "before": "Рем. импульс", "after": "Рем. импульс"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[470]/text()", "alias": "weapon_BOMB_ION_short", "source": "I. Bomb", "before": "Ион. бомба", "after": "Ион. бомба"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[474]/text()", "alias": "weapon_BOMB_LOCK_short", "source": "Lock B.", "before": "Блок. бомба", "after": "Блок. бомба"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[478]/text()", "alias": "weapon_BOMB_STUN_short", "source": "Stun B.", "before": "Оглуш. бомба", "after": "Оглуш. бомба"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[482]/text()", "alias": "weapon_CRYSTAL_BURST_1_short", "source": "Crystal B. I", "before": "Крист. залп I", "after": "Крист. залп I"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[486]/text()", "alias": "weapon_CRYSTAL_BURST_2_short", "source": "Crystal B. II", "before": "Крист. залп II", "after": "Крист. залп II"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[490]/text()", "alias": "weapon_CRYSTAL_HEAVY_1_short", "source": "Crystal H. I", "before": "Тяж. крист. I", "after": "Тяж. крист. I"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[494]/text()", "alias": "weapon_CRYSTAL_HEAVY_2_short", "source": "Crystal H. II", "before": "Тяж. крист. II", "after": "Тяж. крист. II"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[498]/text()", "alias": "weapon_ION_1_short", "source": "Ion Blast", "before": "Ионный разряд", "after": "Ионный разряд"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[502]/text()", "alias": "weapon_ION_2_short", "source": "Heavy Ion", "before": "Тяж. ионное", "after": "Тяж. ионное"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[505]/text()", "alias": "weapon_ION_4_title", "source": "Ion Blast Mark II", "before": "Ионный разряд II", "after": "Ионный разряд II"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[506]/text()", "alias": "weapon_ION_4_short", "source": "Ion Blast II", "before": "Ионный разряд II", "after": "Ион. разряд II"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[510]/text()", "alias": "weapon_ION_CHAINGUN_short", "source": "Chain I.", "before": "Разгонное ион.", "after": "Разгонное ион."}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[514]/text()", "alias": "weapon_ION_CHARGEGUN_short", "source": "Charge I.", "before": "Накоп. ионное", "after": "Накоп. ионное"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[517]/text()", "alias": "weapon_ION_STUN_title", "source": "Ion Stunner", "before": "Ионный оглушитель", "after": "Ионный оглушитель"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[518]/text()", "alias": "weapon_ION_STUN_short", "source": "Ion Stunner", "before": "Ион. оглушитель", "after": "Ион. оглуш."}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[522]/text()", "alias": "weapon_LASER_BURST_1_short", "source": "Basic Laser", "before": "Базовый лазер", "after": "Базовый лазер"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[525]/text()", "alias": "weapon_LASER_BURST_2_title", "source": "Dual Shot Laser", "before": "Двухзарядный лазер", "after": "Двухзарядный лазер"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[526]/text()", "alias": "weapon_LASER_BURST_2_short", "source": "Dual Lasers", "before": "Спаренные лазеры", "after": "Спар. лаз."}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[529]/text()", "alias": "weapon_LASER_BURST_2_A_title", "source": "Burst Laser Mark I", "before": "Залповый лазер I", "after": "Залповый лазер I"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[530]/text()", "alias": "weapon_LASER_BURST_2_A_short", "source": "Burst Laser I", "before": "Залповый лазер I", "after": "Залп. лаз. I"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[533]/text()", "alias": "weapon_LASER_BURST_3_title", "source": "Burst Laser Mark II", "before": "Залповый лазер II", "after": "Залповый лазер II"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[534]/text()", "alias": "weapon_LASER_BURST_3_short", "source": "Burst Laser II", "before": "Залповый лазер II", "after": "Залп. лаз. II"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[537]/text()", "alias": "weapon_LASER_BURST_5_title", "source": "Burst Laser Mark III", "before": "Залповый лазер III", "after": "Залповый лазер III"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[538]/text()", "alias": "weapon_LASER_BURST_5_short", "source": "Burst L. III", "before": "Залповый лаз. III", "after": "Залп. лаз. III"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[542]/text()", "alias": "weapon_LASER_CHAINGUN_short", "source": "Chain L.", "before": "Разгон. лазер", "after": "Разгон. лазер"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[546]/text()", "alias": "weapon_LASER_CHAINGUN_2_short", "source": "Vulcan", "before": "Вулкан", "after": "Вулкан"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[550]/text()", "alias": "weapon_LASER_CHARGEGUN_short", "source": "Charge L", "before": "Накоп. лазер", "after": "Накоп. лазер"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[554]/text()", "alias": "weapon_LASER_CHARGEGUN_2_short", "source": "Charge II", "before": "Накоп. лазер II", "after": "Накоп. лазер II"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[558]/text()", "alias": "weapon_LASER_CHARGEGUN_PLAYER_short", "source": "Charge L", "before": "Накоп. лазер", "after": "Накоп. лазер"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[561]/text()", "alias": "weapon_LASER_HEAVY_1_title", "source": "Heavy Laser Mark I", "before": "Тяжёлый лазер I", "after": "Тяжёлый лазер I"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[562]/text()", "alias": "weapon_LASER_HEAVY_1_short", "source": "Heavy Laser I", "before": "Тяжёлый лазер I", "after": "Тяж. лазер I"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[565]/text()", "alias": "weapon_LASER_HEAVY_1_SP_title", "source": "Heavy Pierce Laser Mark I", "before": "Тяжёлый пробивающий лазер I", "after": "Тяжёлый пробивающий лазер I"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[566]/text()", "alias": "weapon_LASER_HEAVY_1_SP_short", "source": "Heavy Pierce I", "before": "Тяж. пробивной I", "after": "Тяж. проб. I"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[569]/text()", "alias": "weapon_LASER_HEAVY_2_title", "source": "Heavy Laser Mark II", "before": "Тяжёлый лазер II", "after": "Тяжёлый лазер II"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[570]/text()", "alias": "weapon_LASER_HEAVY_2_short", "source": "Heavy Laser II", "before": "Тяжёлый лазер II", "after": "Тяж. лазер II"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[574]/text()", "alias": "weapon_LASER_HULL_1_short", "source": "Hull Laser I", "before": "Противокорп. I", "after": "Противокорп. I"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[578]/text()", "alias": "weapon_LASER_HULL_2_short", "source": "Hull Laser II", "before": "Противокорп. II", "after": "Противокорп. II"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[582]/text()", "alias": "weapon_MISSILES_1_short", "source": "Leto", "before": "Лето", "after": "Лето"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[586]/text()", "alias": "weapon_MISSILES_2_short", "source": "Artemis", "before": "Артемида", "after": "Артемида"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[590]/text()", "alias": "weapon_MISSILES_2_PLAYER_short", "source": "Artemis", "before": "Артемида", "after": "Артемида"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[594]/text()", "alias": "weapon_MISSILES_3_short", "source": "Hermes", "before": "Гермес", "after": "Гермес"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[598]/text()", "alias": "weapon_MISSILES_BREACH_short", "source": "Breach", "before": "Пробойные", "after": "Пробойные"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[602]/text()", "alias": "weapon_MISSILES_BURST_short", "source": "Pegasus", "before": "Пегас", "after": "Пегас"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[606]/text()", "alias": "weapon_MISSILES_HULL_short", "source": "Hull Mi.", "before": "Противокорп.", "after": "Противокорп."}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[610]/text()", "alias": "weapon_MISSILE_CHARGEGUN_short", "source": "Swarm", "before": "Рой", "after": "Рой"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[615]/text()", "alias": "weapon_SHOTGUN_short", "source": "Flak I", "before": "Осколочное I", "after": "Осколочное I"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[620]/text()", "alias": "weapon_SHOTGUN_2_short", "source": "Flak II", "before": "Осколочное II", "after": "Осколочное II"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[624]/text()", "alias": "weapon_SHOTGUN_PLAYER_title", "source": "Adv. Flak Gun", "before": "Улучшенное осколочное орудие", "after": "Улучшенное осколочное орудие"}
+{"id": "data/text_blueprints.xml#/FTL[1]/text[625]/text()", "alias": "weapon_SHOTGUN_PLAYER_short", "source": "Adv. Flak", "before": "Улучш. осколочное", "after": "Улучш. оскол."}
+{"id": "data/text_misc.xml#/FTL[1]/text[315]/text()", "alias": "normal", "source": "Normal", "before": "Нормально", "after": "Нормально"}
+{"id": "data/text_misc.xml#/FTL[1]/text[328]/text()", "alias": "hangar_achievements_title", "source": "Complete 2 for Layout B", "before": "Выполните 2 для компоновки B", "after": "Выполните 2 для компоновки B"}
+{"id": "data/text_misc.xml#/FTL[1]/text[329]/text()", "alias": "hangar_advanced_title", "source": "Advanced Edition Content", "before": "Контент Advanced Edition", "after": "Контент Advanced Edition"}
+{"id": "data/text_misc.xml#/FTL[1]/text[331]/text()", "alias": "start_button", "source": "START", "before": "НАЧАТЬ", "after": "СТАРТ"}
+{"id": "data/text_misc.xml#/FTL[1]/text[332]/text()", "alias": "hangar_exit_button", "source": "MAIN MENU", "before": "ГЛАВНОЕ МЕНЮ", "after": "ГЛАВНОЕ МЕНЮ"}
+{"id": "data/text_misc.xml#/FTL[1]/text[333]/text()", "alias": "easy_button", "source": "EASY", "before": "ЛЕГКО", "after": "ЛЕГКО"}
+{"id": "data/text_misc.xml#/FTL[1]/text[334]/text()", "alias": "easy_title", "source": "Easy Mode", "before": "Лёгкий режим", "after": "Лёгкий режим"}
+{"id": "data/text_misc.xml#/FTL[1]/text[335]/text()", "alias": "easy_text", "source": "Increased scrap rewards and easier enemy generation.", "before": "Больше лома в награду и более слабые противники.", "after": "Больше лома в награду и более слабые противники."}
+{"id": "data/text_misc.xml#/FTL[1]/text[336]/text()", "alias": "normal_button", "source": "NORMAL", "before": "НОРМАЛЬНО", "after": "ОБЫЧНО"}
+{"id": "data/text_misc.xml#/FTL[1]/text[337]/text()", "alias": "normal_title", "source": "Normal Mode", "before": "Обычный режим", "after": "Обычный режим"}
+{"id": "data/text_misc.xml#/FTL[1]/text[338]/text()", "alias": "normal_text", "source": "Standard scrap rewards and enemies.\\n\\nYour score gets a 25 percent boost.", "before": "Обычные награды ломом и противники.\\n\\nИтоговый счёт увеличивается на 25 процентов.", "after": "Обычные награды ломом и противники.\\n\\nИтоговый счёт увеличивается на 25 процентов."}
+{"id": "data/text_misc.xml#/FTL[1]/text[339]/text()", "alias": "hard_button", "source": "HARD", "before": "СЛОЖНО", "after": "СЛОЖНО"}
+{"id": "data/text_misc.xml#/FTL[1]/text[340]/text()", "alias": "hard_title", "source": "Hard Mode", "before": "Сложный режим", "after": "Сложный режим"}
+{"id": "data/text_misc.xml#/FTL[1]/text[341]/text()", "alias": "hard_text", "source": "Low scrap rewards and harder enemies.\\n\\nYour score gets a 50 percent boost.", "before": "Меньше лома в награду и более сильные противники.\\n\\nИтоговый счёт увеличивается на 50 процентов.", "after": "Меньше лома в награду и более сильные противники.\\n\\nИтоговый счёт увеличивается на 50 процентов."}
+{"id": "data/text_misc.xml#/FTL[1]/text[342]/text()", "alias": "advanced_on_button", "source": "ENABLED", "before": "ВКЛЮЧЁН", "after": "ВКЛЮЧЁН"}
+{"id": "data/text_misc.xml#/FTL[1]/text[343]/text()", "alias": "advanced_on_title", "source": "Advanced Content", "before": "Расширенный контент", "after": "Расширенный контент"}
+{"id": "data/text_misc.xml#/FTL[1]/text[344]/text()", "alias": "advanced_on_text", "source": "New systems, weapons, alien race, and more! Recommended for experienced players.", "before": "Новые системы, оружие, инопланетный вид и многое другое! Рекомендуется опытным игрокам.", "after": "Новые системы, оружие, инопланетный вид и многое другое! Рекомендуется опытным игрокам."}
+{"id": "data/text_misc.xml#/FTL[1]/text[346]/text()", "alias": "advanced_off_button", "source": "DISABLED", "before": "ОТКЛЮЧЁН", "after": "ОТКЛЮЧЁН"}
+{"id": "data/text_misc.xml#/FTL[1]/text[347]/text()", "alias": "advanced_off_title", "source": "Default Content", "before": "Стандартный контент", "after": "Стандартный контент"}
+{"id": "data/text_misc.xml#/FTL[1]/text[348]/text()", "alias": "advanced_off_text", "source": "The default Faster Than Light experience.", "before": "Первоначальный игровой контент Faster Than Light.", "after": "Первоначальный игровой контент Faster Than Light."}
+{"id": "data/text_misc.xml#/FTL[1]/text[349]/text()", "alias": "ship_rename_button", "source": "RENAME", "before": "ПЕРЕИМЕНОВАТЬ", "after": "ИМЯ"}
+{"id": "data/text_misc.xml#/FTL[1]/text[350]/text()", "alias": "ship_list_button", "source": "LIST", "before": "СПИСОК", "after": "СПИСОК"}
+{"id": "data/text_misc.xml#/FTL[1]/text[351]/text()", "alias": "ship_random_button", "source": "RANDOM SHIP", "before": "СЛУЧАЙНЫЙ КОРАБЛЬ", "after": "СЛУЧАЙНЫЙ КОРАБЛЬ"}
+{"id": "data/text_misc.xml#/FTL[1]/text[355]/text()", "alias": "ship_showrooms_button", "source": "SHOW ROOMS", "before": "ПОКАЗАТЬ ОТСЕКИ", "after": "ПОКАЗАТЬ ОТСЕКИ"}
+{"id": "data/text_misc.xml#/FTL[1]/text[356]/text()", "alias": "ship_hiderooms_button", "source": "HIDE ROOMS", "before": "СКРЫТЬ ОТСЕКИ", "after": "СКРЫТЬ ОТСЕКИ"}
+{"id": "data/text_misc.xml#/FTL[1]/text[357]/text()", "alias": "crewbox_customize", "source": "CUSTOMIZE", "before": "НАСТРОИТЬ", "after": "НАСТРОИТЬ"}
+{"id": "data/text_misc.xml#/FTL[1]/text[358]/text()", "alias": "crewbox_rename", "source": "RENAME", "before": "ПЕРЕИМЕНОВАТЬ", "after": "ИМЯ"}
+{"id": "data/text_misc.xml#/FTL[1]/text[359]/text()", "alias": "crewbox_accept", "source": "ACCEPT", "before": "ПРИНЯТЬ", "after": "ПРИНЯТЬ"}

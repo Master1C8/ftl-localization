@@ -1,0 +1,163 @@
+{
+  "nativeReview": {
+    "scope": "Full corrected hangar frame, macOS FTL 1.6.13 / installer 1.1.2",
+    "filename": "/Users/antonkrutov/Desktop/FTL/dist/validation/ru-hangar-20261026/native/hangar-window.jpg",
+    "sha256": "c8c4f93fa711f1841e973613afdf428f3ec0889101ae8054863bc36ddbd7ffea",
+    "reviewer": "gpt-6.1-sol/high",
+    "reviewedAt": "2026-10-26T04:55:18.364971+00:00",
+    "checks": {
+      "layout": "passed",
+      "glyphs": "passed",
+      "content": "passed",
+      "contamination": "passed",
+      "rtl": "not-applicable"
+    },
+    "observations": "Entire final frame inspected: name button ИМЯ fits with margins and no overlap into Kestrel name. All three difficulty buttons fit; ОБЫЧНО is separated from СТАРТ, which stays within its own border. Weapon Залп. лаз. II including complete Roman numeral fits inside the second name bar with padding; Artemis fits unchanged. Ship/list/random/layout/achievement/room controls, full Advanced Edition options, crew names/customization, all headings, system icons, empty augment slots and drone notice are legible without overlap. Full native titlebar accepted. No OS notification. Advanced Edition retained as edition name.",
+    "sameReferenceConditions": "Same Russian VN locale, Kestrel A, two default weapons, easy difficulty, Advanced Edition on, room view and 2560x1440 game client; original 56px native titlebar retained in new capture. Freshly randomized crew names differ and are outside changed fields.",
+    "result": "passed-hangar-repair-scope",
+    "limits": [
+      "Other 65 weapon labels checked statically, not all loaded natively",
+      "Combat HUD, equipment menu and Windows rendering not exercised",
+      "No full game visual acceptance claim"
+    ],
+    "installedArchiveSha256": "78d0adede81ed03ae3f49b79877a9e3176abcc50c6cce1fb1aeb11cf8d7dea8e"
+  },
+  "restoration": {
+    "outcome": "game-exited",
+    "pid": 15980,
+    "gameStopped": true,
+    "aclAndModesRestored": true,
+    "realProfileByteExact": true,
+    "realProfileAfter": {
+      "FTL.log": {
+        "bytes": 10092,
+        "sha256": "9a94b565b722057e4ecbc12f0efb58815caa541abd9c28142361af776ff6b0eb"
+      },
+      "ae_prof.sav": {
+        "bytes": 1368,
+        "sha256": "1714f530c49df4eab86ea1fb2160c05d51cd8a0b9959e62331844fc22c4ec1db"
+      },
+      "continue.sav": {
+        "bytes": 4814,
+        "sha256": "e443dbfe50999219e16c0b2dcb29bc0b5272ace17311b5cf11925e3b22765589"
+      },
+      "settings.ini": {
+        "bytes": 1600,
+        "sha256": "e192dfd99a7a8afa190d1b88d12a30a4cdf629ade47c2f5bf297d85bae15221a"
+      },
+      "steam_autocloud.vdf": {
+        "bytes": 52,
+        "sha256": "32b26bf9089c68538ae99309c68a0ef687de67296227f70a97489afe0226638e"
+      }
+    },
+    "at": "2026-10-26T04:55:29.937581+00:00"
+  },
+  "reviewLedger": {
+    "schemaVersion": 1,
+    "inputs": {
+      "nativeManifest": "745214c26d0e1a8298ac0053b57a0f04b559861208b802c4c3f089ec68756719",
+      "provenance:context": "4b009e6a8dd3f83876e06fca481e47d5135e5f333c993f7e570c8b1b6310572a",
+      "provenance:launch": "149669a0686f514f52579a2692aabca432b75fe72bbbba73d095502b171fc6c0",
+      "provenance:restoration": "843967f0058e17e8bb6ea8b748dbfb6f622fcb02c85d53a710db95c8dfeb6c79"
+    },
+    "images": [
+      {
+        "game": "ftl",
+        "locale": "ru",
+        "order": 1,
+        "direction": "ltr",
+        "filename": "hangar-window.jpg",
+        "sha256": "c8c4f93fa711f1841e973613afdf428f3ec0889101ae8054863bc36ddbd7ffea",
+        "width": 2560,
+        "height": 1496,
+        "url": null,
+        "reviewer": "gpt-6.1-sol/high",
+        "reviewedAt": "2026-10-26T04:55:18.364971+00:00",
+        "observations": "Entire final frame inspected: name button ИМЯ fits with margins and no overlap into Kestrel name. All three difficulty buttons fit; ОБЫЧНО is separated from СТАРТ, which stays within its own border. Weapon Залп. лаз. II including complete Roman numeral fits inside the second name bar with padding; Artemis fits unchanged. Ship/list/random/layout/achievement/room controls, full Advanced Edition options, crew names/customization, all headings, system icons, empty augment slots and drone notice are legible without overlap. Full native titlebar accepted. No OS notification. Advanced Edition retained as edition name.",
+        "findings": [],
+        "checks": {
+          "layout": "passed",
+          "glyphs": "passed",
+          "content": "passed",
+          "contamination": "passed",
+          "rtl": "not-applicable"
+        }
+      }
+    ]
+  },
+  "sourceFailure": {
+    "scope": "One owner-attached hangar screenshot",
+    "game": "FTL macOS 1.6.13",
+    "runtimeLocale": "ru-vnrevival",
+    "publishingLocale": "ru",
+    "filename": "/Users/antonkrutov/Desktop/20261026-ru-retake-03/upload/ru-02-hangar-weapon.png",
+    "sha256": "0fa80a450118e7b60b63c3ca67aea1291439a5d8a848eb9d7b4c8cf6b20a85a2",
+    "reviewer": "gpt-6.1-sol/high",
+    "reviewedAt": "2026-10-26T04:47:02.423502+00:00",
+    "status": "failed",
+    "checks": {
+      "layout": "failed",
+      "glyphs": "passed",
+      "content": "passed",
+      "contamination": "passed",
+      "rtl": "not-applicable"
+    },
+    "observations": "Full original frame inspected: ship name/rename, all difficulty/start controls, ship/layout/achievement controls, advanced-content options, systems, crew names/customization, weapons/drones, augmentation slots. Weapon II suffix lies outside the short-label border. Ship rename extends into ship name area. Normal difficulty touches Start. Other visible text fits; Advanced Edition is the edition name. No notification contamination.",
+    "findings": [
+      {
+        "id": "weapon-short-overflow",
+        "severity": "major",
+        "region": "Second weapon short label",
+        "observed": "Roman II suffix outside right field border",
+        "expected": "Whole label inside border with padding",
+        "nextAction": "Audit all weapon short labels sharing this field; retain full tooltip titles"
+      },
+      {
+        "id": "rename-overflow",
+        "severity": "major",
+        "region": "Top-left ship rename",
+        "observed": "Label extends into name field",
+        "expected": "Action text stays inside button",
+        "nextAction": "Compact label and inspect related customization controls"
+      },
+      {
+        "id": "difficulty-start-overlap",
+        "severity": "major",
+        "region": "Top-right difficulty and start",
+        "observed": "Normal difficulty label reaches start-button region",
+        "expected": "Separated labels within own controls",
+        "nextAction": "Check all difficulty/start states"
+      }
+    ]
+  },
+  "retainedSettingsEvidence": {
+    "path": "localization/ru/audit/settings-layout-001/native-evidence.json",
+    "sha256": "94eb01a4098971fd5e043d3406e0d6858358e1a63621585177b2c5f763cfe18b",
+    "all28SourceTargetDependenciesUnchanged": true,
+    "rendererExecutableUnchanged": true
+  },
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "newAgents": 0,
+  "artifact": {
+    "app": "/Users/antonkrutov/Desktop/FTL/dist/FTL русский VN Installer 1.1.2.app",
+    "appBytes": 3211978,
+    "architectures": "x86_64 arm64",
+    "zip": "/Users/antonkrutov/Desktop/FTL/dist/FTL-ru-VN-Installer-1.1.2-macOS.zip",
+    "zipBytes": 815624,
+    "zipSha256": "9c12378339d9872492708b4cbfd0ff7fbd196efea08360836ffa1689be14385a",
+    "payloadManifestSha256": "a764bafdbb85cafdf532345c3cf32a7b77c1b71ceac5a7cb7b1fe6ddd35857c4",
+    "codesign": "ad-hoc, verified",
+    "runtime": "Installed macOS 1.1.2 hangar visually checked; other runtime surfaces remain separate",
+    "distribution": "local macOS app; no publication",
+    "hangarEvidence": "localization/ru/audit/hangar-layout-001/native-evidence.json"
+  },
+  "evidenceFiles": {
+    "dist/validation/ru-hangar-20261026/before-layout.json": "dc789c830de6f40ec664708d93a32815b917e0aac6be55ccefe3a800e16f5d1c",
+    "dist/validation/ru-hangar-20261026/after-layout.json": "6abec0935e98d2e61751597f91247052edc23aab2ee83ce996340ba96a2fa9d2",
+    "dist/validation/ru-hangar-20261026/native-manifest.json": "745214c26d0e1a8298ac0053b57a0f04b559861208b802c4c3f089ec68756719",
+    "dist/validation/ru-hangar-20261026/native/launch.json": "149669a0686f514f52579a2692aabca432b75fe72bbbba73d095502b171fc6c0",
+    "dist/validation/ru-hangar-20261026/native/before.json": "f9c2e37c17d82d13d9284a32da8e89725b0ae0c7215611ac763e7f0ed498108f",
+    "dist/validation/ru-hangar-20261026/native/restoration.json": "843967f0058e17e8bb6ea8b748dbfb6f622fcb02c85d53a710db95c8dfeb6c79"
+  }
+}

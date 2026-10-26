@@ -1,13 +1,13 @@
 {
-  "app": "/Users/antonkrutov/Desktop/FTL/dist/FTL русский VN Installer 1.1.1.app",
-  "appBytes": 3212276,
+  "app": "/Users/antonkrutov/Desktop/FTL/dist/FTL русский VN Installer 1.1.2.app",
+  "appBytes": 3211978,
   "architectures": "x86_64 arm64",
-  "zip": "/Users/antonkrutov/Desktop/FTL/dist/FTL-ru-VN-Installer-1.1.1-macOS.zip",
-  "zipBytes": 815607,
-  "zipSha256": "26ca0329374390b02232197af1cac3888182cb414ebdeba627ab57572b0e886a",
-  "payloadManifestSha256": "de6a015eae9ec528ebe7137d24008a23c1b420adee263e3303f25fb744ee39c5",
+  "zip": "/Users/antonkrutov/Desktop/FTL/dist/FTL-ru-VN-Installer-1.1.2-macOS.zip",
+  "zipBytes": 815624,
+  "zipSha256": "9c12378339d9872492708b4cbfd0ff7fbd196efea08360836ffa1689be14385a",
+  "payloadManifestSha256": "a764bafdbb85cafdf532345c3cf32a7b77c1b71ceac5a7cb7b1fe6ddd35857c4",
   "codesign": "ad-hoc, verified",
-  "runtime": "Installed macOS 1.1.1 settings verified; full gameplay visual acceptance remains incomplete",
+  "runtime": "Installed macOS 1.1.2 hangar visually checked; other runtime surfaces remain separate",
   "distribution": "local macOS app; no publication",
-  "settingsEvidence": "localization/ru/audit/settings-layout-001/native-evidence.json"
+  "hangarEvidence": "localization/ru/audit/hangar-layout-001/native-evidence.json"
 }
