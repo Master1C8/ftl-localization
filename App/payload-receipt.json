@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "uniqueID": "VNRevival.FTL.Russian",
+  "sourceArchiveSha256": "2f2d7107ced7498af188016fc2944e29572d9065119482803e094fc80b306b1d",
+  "runtimeCode": "ru",
+  "languageName": "русский VN",
+  "translatedSourceUnits": 5496,
+  "nativeArchiveSourceUnits": 5493,
+  "platformStartupUnits": "3 authored in the text delivery; native startup binding is not changed by this archive installer",
+  "expectedInstalledArchiveSha256": "ae5a9c37a7c78eb3ecd053068c1ed7dc6e0cf9b0c7f616cec636718782b37b8c",
+  "archiveMembersReadBack": 3218,
+  "ownCrewNameFieldsAppliedToNativeRuPools": 179,
+  "languageNeutralInlineBindings": [
+    "data/blueprints.xml",
+    "data/dlcBlueprints.xml",
+    "data/dlcEvents.xml",
+    "data/events.xml",
+    "data/events_pirate.xml",
+    "data/events_ships.xml",
+    "data/nameEvents.xml",
+    "data/newEvents.xml"
+  ],
+  "preservation": "Original English tables, other language overlays, foreign/English name pools, textures/fonts/audio and all other archive members byte-identical. Inline non-table display fields have no locale selector and use the authored Russian values in the installed mod.",
+  "brandingOverride": {
+    "key": "language_name",
+    "before": "Русский",
+    "after": "русский VN",
+    "authority": "Owner request, 2026-10-26"
+  },
+  "runtime": "not-run",
+  "independentEditorial": "Owner-approved author self-review; no independent Russian audit claim"
+}

@@ -1,0 +1,115 @@
+import Foundation
+import Testing
+@testable import FTLTranslationInstaller
+
+private func archive(_ members: [(String, Data)]) -> Data {
+    func be(_ value: Int, _ bytes: Int) -> [UInt8] {
+        (0..<bytes).reversed().map { UInt8((value >> ($0 * 8)) & 255) }
+    }
+    let names = members.reduce(Data()) { $0 + Data($1.0.utf8) + Data([0]) }
+    var result = Data([80, 75, 71, 10] + be(16, 2) + be(20, 2) + be(members.count, 4) + be(names.count, 4))
+    var start = 16 + members.count * 20 + names.count, nameOffset = 0
+    for (name, value) in members {
+        result.append(contentsOf: be(0, 4) + be(nameOffset, 4) + be(start, 4) + be(value.count, 4) + be(value.count, 4))
+        nameOffset += name.utf8.count + 1
+        start += value.count
+    }
+    result.append(names)
+    for member in members { result.append(member.1) }
+    return result
+}
+
+private struct Fixture {
+    let root: URL, game: GameInstallation, payload: URL, package: TranslationPackage, source: Data
+    init() throws {
+        root = FileManager.default.temporaryDirectory.resolvingSymlinksInPath().appendingPathComponent("ftl-installer-test-" + UUID().uuidString)
+        game = GameInstallation(root: root.appendingPathComponent("FTL.app"))
+        payload = root.appendingPathComponent("payload")
+        try FileManager.default.createDirectory(at: game.root.appendingPathComponent("Contents/MacOS"), withIntermediateDirectories: true)
+        try FileManager.default.createDirectory(at: game.archive.deletingLastPathComponent(), withIntermediateDirectories: true)
+        try FileManager.default.createDirectory(at: payload, withIntermediateDirectories: true)
+        try Data().write(to: game.root.appendingPathComponent("Contents/MacOS/FTL"))
+        let plist: [String: String] = ["CFBundleExecutable": "FTL", "CFBundleShortVersionString": "1.6.13"]
+        try PropertyListSerialization.data(fromPropertyList: plist, format: .xml, options: 0).write(to: game.root.appendingPathComponent("Contents/Info.plist"))
+        source = archive([("data/text-ru.xml", Data("official Russian".utf8)), ("img/unchanged.png", Data([1, 2, 3, 4])), ("data/text_misc.xml", Data("English".utf8))])
+        try source.write(to: game.archive)
+        let config = try TranslationPackage.load(from: InstallerResources.urls().config)
+        package = TranslationPackage(schemaVersion: 1, siteLocale: "ru", runtimeCode: "ru", nativeLanguageName: "русский VN",
+            uniqueID: config.uniqueID, steamAppID: "212680", languageCodes: ["ru"], gameVersion: "1.6.13",
+            sourceArchiveSha256: digest(source), copy: config.copy)
+        let target = Data("our русский VN".utf8)
+        try target.write(to: payload.appendingPathComponent("ru.xml"))
+        let manifest = PayloadManifest(schemaVersion: 1, uniqueID: package.uniqueID, sourceArchiveSha256: package.sourceArchiveSha256,
+            runtimeCode: "ru", languageName: "русский VN", members: [.init(path: "data/text-ru.xml", file: "ru.xml", sha256: digest(target), bytes: target.count)], translatedSourceUnits: 5496)
+        try JSONEncoder().encode(manifest).write(to: payload.appendingPathComponent("manifest.json"))
+    }
+    func clean() { try? FileManager.default.removeItem(at: root) }
+}
+
+@Test func archiveReadbackAndNegativeControls() throws {
+    let original = archive([("data/a.xml", Data("before".utf8)), ("img/preserved.png", Data([4, 5, 6]))])
+    let parsed = try SILArchive(original)
+    #expect(try parsed.replacing([:]) == original)
+    let changed = try SILArchive(parsed.replacing(["data/a.xml": Data("longer русский VN".utf8)]))
+    #expect(changed.bytes(changed.entries[0]) == Data("longer русский VN".utf8))
+    #expect(changed.bytes(changed.entries[1]) == parsed.bytes(parsed.entries[1]))
+    #expect(throws: (any Error).self) { try parsed.replacing(["missing.xml": Data()]) }
+    var corrupt = original
+    corrupt[20] = 0x80
+    #expect(throws: (any Error).self) { try SILArchive(corrupt) }
+}
+
+@Test func installPreservesOriginalAndRepeatsWithoutWriting() throws {
+    let fixture = try Fixture(); defer { fixture.clean() }
+    let core = InstallerCore()
+    let save = fixture.root.appendingPathComponent("continue.sav")
+    try Data("untouched player save".utf8).write(to: save)
+    let hash = try core.install(payload: fixture.payload, package: fixture.package, into: fixture.game)
+    #expect(hash != fixture.package.sourceArchiveSha256)
+    #expect(digest(try Data(contentsOf: fixture.game.archive)) == hash)
+    let backup = fixture.game.backupDirectory.appendingPathComponent("original-\(fixture.package.sourceArchiveSha256).dat")
+    #expect(try Data(contentsOf: backup) == fixture.source)
+    #expect(try String(contentsOf: save, encoding: .utf8) == "untouched player save")
+    let attributes = try FileManager.default.attributesOfItem(atPath: fixture.game.archive.path)
+    let repeated = try core.install(payload: fixture.payload, package: fixture.package, into: fixture.game)
+    #expect(repeated == hash)
+    #expect(try FileManager.default.attributesOfItem(atPath: fixture.game.archive.path)[.modificationDate] as? Date == attributes[.modificationDate] as? Date)
+}
+
+@Test func replacementFailureRestoresExactPriorStateAndContinues() throws {
+    let fixture = try Fixture(); defer { fixture.clean() }
+    let core = InstallerCore()
+    #expect(throws: (any Error).self) {
+        try core.install(payload: fixture.payload, package: fixture.package, into: fixture.game, failAfterReplacement: true)
+    }
+    #expect(try Data(contentsOf: fixture.game.archive) == fixture.source)
+    #expect(!FileManager.default.fileExists(atPath: fixture.game.backupDirectory.appendingPathComponent("receipt.json").path))
+    let installed = try core.install(payload: fixture.payload, package: fixture.package, into: fixture.game)
+    #expect(digest(try Data(contentsOf: fixture.game.archive)) == installed)
+    // Simulate a process interruption after archive commit but before journal finalization.
+    let receiptURL = fixture.game.backupDirectory.appendingPathComponent("receipt.json")
+    var receipt = try JSONDecoder().decode(InstallReceipt.self, from: Data(contentsOf: receiptURL))
+    receipt.state = "prepared"
+    try JSONEncoder().encode(receipt).write(to: receiptURL)
+    #expect(try core.install(payload: fixture.payload, package: fixture.package, into: fixture.game) == installed)
+    #expect(try JSONDecoder().decode(InstallReceipt.self, from: Data(contentsOf: receiptURL)).state == "installed")
+}
+
+@Test func foreignModAndBadPayloadAreRejectedAtTheirBoundaries() throws {
+    let fixture = try Fixture(); defer { fixture.clean() }
+    let core = InstallerCore()
+    let foreign = fixture.source + Data("another mod".utf8)
+    try foreign.write(to: fixture.game.archive)
+    do {
+        _ = try core.install(payload: fixture.payload, package: fixture.package, into: fixture.game)
+        Issue.record("Foreign archive accepted")
+    } catch { #expect(error.localizedDescription.contains("Other mods will not be overwritten")) }
+    #expect(try Data(contentsOf: fixture.game.archive) == foreign)
+    try fixture.source.write(to: fixture.game.archive)
+    try Data("tampered".utf8).write(to: fixture.payload.appendingPathComponent("ru.xml"))
+    do {
+        _ = try core.install(payload: fixture.payload, package: fixture.package, into: fixture.game)
+        Issue.record("Corrupt payload accepted")
+    } catch { #expect(error.localizedDescription.contains("Translation checksum failed")) }
+    #expect(try Data(contentsOf: fixture.game.archive) == fixture.source)
+}

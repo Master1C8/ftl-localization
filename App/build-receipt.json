@@ -1,0 +1,12 @@
+{
+  "app": "/Users/antonkrutov/Desktop/FTL/dist/FTL русский VN Installer.app",
+  "appBytes": 2536208,
+  "architectures": "x86_64 arm64",
+  "zip": "/Users/antonkrutov/Desktop/FTL/dist/FTL-ru-VN-Installer-1.0.0-macOS.zip",
+  "zipBytes": 576458,
+  "zipSha256": "6c3f64edc5302fdf3177a662bf4204ffd489d3d26b7c37271de408ce8a4ce1d2",
+  "payloadManifestSha256": "325907f6d89ae471adb2c7cb0f2f3f53ec28866b3472909ed13e78c1b3d96cef",
+  "codesign": "ad-hoc, verified",
+  "runtime": "not-run",
+  "distribution": "local macOS app; no publication"
+}

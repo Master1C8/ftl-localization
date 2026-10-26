@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "siteLocale": "ru",
+  "runtimeCode": "ru",
+  "languageCodes": [
+    "ru"
+  ],
+  "nativeLanguageName": "русский VN",
+  "uniqueID": "VNRevival.FTL.Russian",
+  "steamAppID": "212680",
+  "gameVersion": "1.6.13",
+  "sourceArchiveSha256": "2f2d7107ced7498af188016fc2944e29572d9065119482803e094fc80b306b1d",
+  "copy": {
+    "windowTitle": "FTL — русский VN",
+    "preparingTitle": "FTL — русский VN",
+    "installingTitle": "Installing translations",
+    "readyTitle": "Ready",
+    "failedTitle": "Installation failed",
+    "preparingMessage": "Preparing installation…",
+    "findingGameMessage": "Finding FTL…",
+    "gameNotFoundMessage": "FTL was not found. Choose the game folder.",
+    "chooseGameTitle": "Choose FTL",
+    "chooseGameMessage": "Choose FTL.app or the FTL Faster Than Light folder.",
+    "chooseGamePrompt": "Choose",
+    "installingTranslationMessage": "Installing русский VN…",
+    "installedMessage": "русский VN installed",
+    "launchingMessage": "Launching FTL…",
+    "steamFailedMessage": "Steam could not be opened. Launch FTL from your Steam library.",
+    "installationErrorMessage": "Installation did not finish. The original game is preserved. Try again.",
+    "downloadingSMAPI": "Downloading SMAPI {version}…",
+    "downloadingContentPatcher": "Downloading Content Patcher {version}…",
+    "launchButton": "Launch game",
+    "chooseGameButton": "Choose game…",
+    "retryButton": "Retry",
+    "waitHint": "This may take a few minutes"
+  }
+}

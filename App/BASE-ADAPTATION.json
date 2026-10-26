@@ -1,0 +1,26 @@
+{
+  "baseProject": "/Users/antonkrutov/Desktop/StardewTranslationInstaller",
+  "baseCommit": "f0a10f8b71d294d98c43575715d141e4562d9e88",
+  "baseFiles": {
+    "Sources/StardewTranslationInstaller/InstallerApp.swift": "7177b82bc99043eb5a1188f199ca785f1c28246bba4e9413b40f662ca22a2ccf",
+    "Sources/StardewTranslationInstaller/AppState.swift": "e617614bed9d6ba89e4d20761941aed55f045dedaf74d7cd36a4cecacd8d38ad",
+    "Sources/StardewTranslationInstaller/InstallerCore.swift": "fee8e37e03b37d5f0a19638d62f9861e9462ac2ad3614b7cbebf527704b7278f",
+    "Sources/StardewTranslationInstaller/TranslationPackage.swift": "690ad63b112c2d7a8f653a446f8810a426962920138b9e09e34b6de66a8edf1b",
+    "Scripts/build-app.sh": "9c2aaf0acfdd5f215f9e1055bef69e4be9d050c20f289a8ad994e5a0da41676f",
+    "App/App.icns": "b02370ec1afc5a0af1acd39a5e0f5f886a67d88ad83ae28c66eb1255947b988a",
+    "Scripts/test-swift.sh": "b7fd500cabf03ce9160474542d8e267564db3a6f87477b1afb02baa6c26a7546"
+  },
+  "reuse": {
+    "InstallerApp.swift": "Existing SwiftUI layout, status/error states, automatic installation, folder chooser/retry and launch action; only app identity/CLI entry adapted.",
+    "AppState.swift": "Existing lifecycle and resource loading; native FTL adapter replaces Stardew dependency steps.",
+    "InstallerCore.swift": "Existing Steam discovery and staged ownership/rollback patterns; FTL SIL archive replaces SMAPI/Content Patcher.",
+    "build": "Existing dual-architecture SwiftPM, bundle and ad-hoc-signing recipe."
+  },
+  "gameSpecificChanges": [
+    "FTL archive version/hash guard and append/index replacement with complete member readback.",
+    "Verified original archive backup, atomic replacement, interrupted-replacement journal and safe repeat installs.",
+    "Native ru slot displays русский VN; the original official pack remains recoverable in the verified backup.",
+    "No downloaded dependency, model service, game copy, installer language wizard or save writes."
+  ],
+  "scope": "Current owner requests Russian installer, modification of the existing Steam installation, and launch. Other locales remain text-only background work."
+}

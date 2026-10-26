@@ -1,4 +1,7 @@
 .DS_Store
+.build-ftl/
+.build-ftl-*/
+Sources/FTLTranslationInstaller/Resources/ModPayload/
 __pycache__/
 resource-inspection/
 dist/

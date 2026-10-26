@@ -1,0 +1,189 @@
+import Darwin
+import Foundation
+
+struct GameInstallation: Equatable, Sendable {
+    let root: URL
+    var archive: URL { root.appendingPathComponent("Contents/Resources/ftl.dat") }
+    var backupDirectory: URL { root.deletingLastPathComponent().appendingPathComponent(".vnrevival-ftl-ru", isDirectory: true) }
+}
+
+struct InstallReceipt: Codable {
+    let schemaVersion: Int
+    let uniqueID, gameArchivePath, originalSha256, installedSha256, backupFile, payloadSha256: String
+    var state: String
+}
+
+struct InstallerCore {
+    let fileManager = FileManager.default
+
+    // Steam discovery adapted from the Stardew installer; no mounted game copy.
+    func detectInstallation() -> GameInstallation? {
+        let userDirectory = fileManager.homeDirectoryForCurrentUser
+        let steamRoot = userDirectory.appendingPathComponent("Library/Application Support/Steam")
+        var libraries = [steamRoot]
+        if let text = try? String(contentsOf: steamRoot.appendingPathComponent("steamapps/libraryfolders.vdf"), encoding: .utf8) {
+            for pattern in [#"(?m)^\s*"path"\s*"([^"]+)"\s*$"#, #"(?m)^\s*"\d+"\s*"([^"]+)"\s*$"#] {
+                if let regex = try? NSRegularExpression(pattern: pattern) {
+                    for match in regex.matches(in: text, range: NSRange(text.startIndex..., in: text)) {
+                        if let range = Range(match.range(at: 1), in: text) {
+                            libraries.append(URL(fileURLWithPath: String(text[range]).replacingOccurrences(of: #"\\"#, with: #"\"#)))
+                        }
+                    }
+                }
+            }
+        }
+        let candidates = libraries.map { $0.appendingPathComponent("steamapps/common/FTL Faster Than Light/FTL.app") }
+            + [URL(fileURLWithPath: "/Applications/FTL.app"), userDirectory.appendingPathComponent("Applications/FTL.app")]
+        return candidates.compactMap(resolveInstallation).first
+    }
+
+    func resolveInstallation(_ selected: URL) -> GameInstallation? {
+        for candidate in [selected, selected.appendingPathComponent("FTL.app"), selected.deletingLastPathComponent().deletingLastPathComponent()] {
+            let app = candidate.standardizedFileURL.resolvingSymlinksInPath()
+            guard app.pathExtension == "app", fileManager.fileExists(atPath: app.appendingPathComponent("Contents/MacOS/FTL").path),
+                  let bytes = try? Data(contentsOf: app.appendingPathComponent("Contents/Info.plist")),
+                  let plist = try? PropertyListSerialization.propertyList(from: bytes, format: nil) as? [String: Any],
+                  plist["CFBundleExecutable"] as? String == "FTL", plist["CFBundleShortVersionString"] as? String == "1.6.13",
+                  fileManager.fileExists(atPath: app.appendingPathComponent("Contents/Resources/ftl.dat").path) else { continue }
+            return GameInstallation(root: app)
+        }
+        return nil
+    }
+
+    func refuseRunningGame(_ installation: GameInstallation) throws {
+        let process = Process(), output = Pipe()
+        process.executableURL = URL(fileURLWithPath: "/bin/ps")
+        process.arguments = ["-axo", "comm="]
+        process.standardOutput = output
+        try process.run()
+        let data = output.fileHandleForReading.readDataToEndOfFile()
+        process.waitUntilExit()
+        guard process.terminationStatus == 0 else { throw InstallerError.invalid("Could not verify that FTL is closed.") }
+        let executable = installation.root.appendingPathComponent("Contents/MacOS/FTL").path
+        guard !String(decoding: data, as: UTF8.self).split(separator: "\n").contains(where: {
+            $0.trimmingCharacters(in: .whitespaces) == executable
+        }) else { throw InstallerError.invalid("Close FTL before installing the translation.") }
+    }
+
+    func regularFile(_ path: URL) throws {
+        let values = try path.resourceValues(forKeys: [.isRegularFileKey, .isSymbolicLinkKey])
+        guard values.isRegularFile == true, values.isSymbolicLink != true else {
+            throw InstallerError.invalid("Refusing an unexpected file or symbolic link: \(path.lastPathComponent)")
+        }
+    }
+
+    func install(payload: URL, package: TranslationPackage, into installation: GameInstallation,
+                 failAfterReplacement: Bool = false) throws -> String {
+        guard let installation = resolveInstallation(installation.root) else { throw InstallerError.invalid("Select FTL 1.6.13.") }
+        try refuseRunningGame(installation)
+        try regularFile(installation.archive)
+        let manifestBytes = try Data(contentsOf: payload.appendingPathComponent("manifest.json"))
+        let manifest = try JSONDecoder().decode(PayloadManifest.self, from: manifestBytes)
+        guard manifest.schemaVersion == 1, manifest.uniqueID == package.uniqueID,
+              manifest.sourceArchiveSha256 == package.sourceArchiveSha256,
+              manifest.runtimeCode == package.runtimeCode, manifest.languageName == package.nativeLanguageName,
+              manifest.translatedSourceUnits == 5496, !manifest.members.isEmpty,
+              Set(manifest.members.map(\.path)).count == manifest.members.count else {
+            throw InstallerError.invalid("The translation payload does not match this FTL package.")
+        }
+        var replacements: [String: Data] = [:]
+        for member in manifest.members {
+            guard member.path.hasPrefix("data/"), !member.path.split(separator: "/").contains(".."),
+                  !member.file.contains("/"), !member.file.contains("\\"), !member.file.hasPrefix(".") else {
+                throw InstallerError.invalid("Unsafe translation payload path.")
+            }
+            let file = payload.appendingPathComponent(member.file)
+            try regularFile(file)
+            let bytes = try Data(contentsOf: file)
+            guard bytes.count == member.bytes, digest(bytes) == member.sha256 else {
+                throw InstallerError.invalid("Translation checksum failed: \(member.path)")
+            }
+            replacements[member.path] = bytes
+        }
+        let directory = installation.backupDirectory
+        if fileManager.fileExists(atPath: directory.path) {
+            let attributes = try directory.resourceValues(forKeys: [.isDirectoryKey, .isSymbolicLinkKey])
+            guard attributes.isDirectory == true, attributes.isSymbolicLink != true else { throw InstallerError.invalid("Unsafe FTL backup directory.") }
+        }
+        try fileManager.createDirectory(at: directory, withIntermediateDirectories: true)
+        let lockURL = directory.appendingPathComponent("install.lock")
+        let lock = open(lockURL.path, O_CREAT | O_RDWR | O_NOFOLLOW, S_IRUSR | S_IWUSR)
+        guard lock >= 0 else { throw InstallerError.invalid("Could not create the FTL installation lock.") }
+        defer { close(lock) }
+        guard flock(lock, LOCK_EX | LOCK_NB) == 0 else { throw InstallerError.invalid("Another FTL installation is running.") }
+        defer { flock(lock, LOCK_UN) }
+        let receiptURL = directory.appendingPathComponent("receipt.json")
+        let current = try Data(contentsOf: installation.archive)
+        let currentHash = digest(current)
+        var previous: InstallReceipt?
+        if fileManager.fileExists(atPath: receiptURL.path) {
+            try regularFile(receiptURL)
+            let receipt = try JSONDecoder().decode(InstallReceipt.self, from: Data(contentsOf: receiptURL))
+            guard receipt.schemaVersion == 1, receipt.uniqueID == package.uniqueID,
+                  receipt.gameArchivePath == installation.archive.path,
+                  receipt.originalSha256 == package.sourceArchiveSha256,
+                  receipt.backupFile == "original-\(package.sourceArchiveSha256).dat",
+                  ["prepared", "installed"].contains(receipt.state) else { throw InstallerError.invalid("The existing backup is not owned by this FTL package.") }
+            previous = receipt
+        }
+        guard currentHash == package.sourceArchiveSha256 || currentHash == previous?.installedSha256 else {
+            throw InstallerError.invalid("FTL resources differ from the supported original or our recorded installation. Other mods will not be overwritten.")
+        }
+        let backup = directory.appendingPathComponent("original-\(package.sourceArchiveSha256).dat")
+        let source: Data
+        if fileManager.fileExists(atPath: backup.path) {
+            try regularFile(backup)
+            source = try Data(contentsOf: backup)
+            guard digest(source) == package.sourceArchiveSha256 else { throw InstallerError.invalid("The original FTL backup checksum failed.") }
+        } else {
+            guard currentHash == package.sourceArchiveSha256 else { throw InstallerError.invalid("The original FTL backup is missing.") }
+            source = current
+            try source.write(to: backup, options: .withoutOverwriting)
+            guard digest(try Data(contentsOf: backup)) == package.sourceArchiveSha256 else { throw InstallerError.invalid("FTL backup verification failed.") }
+        }
+        let patched = try SILArchive(source).replacing(replacements)
+        let installedHash = digest(patched)
+        if currentHash == installedHash, previous?.state == "installed", previous?.payloadSha256 == digest(manifestBytes) {
+            return installedHash // Verified backup, payload and installed bytes; no repeated writes.
+        }
+        let oldReceipt = try? Data(contentsOf: receiptURL)
+        var receipt = InstallReceipt(schemaVersion: 1, uniqueID: package.uniqueID, gameArchivePath: installation.archive.path,
+                                     originalSha256: package.sourceArchiveSha256, installedSha256: installedHash,
+                                     backupFile: backup.lastPathComponent, payloadSha256: digest(manifestBytes), state: "prepared")
+        try JSONEncoder().encode(receipt).write(to: receiptURL, options: .atomic)
+        var replaced = false
+        do {
+            try refuseRunningGame(installation)
+            guard digest(try Data(contentsOf: installation.archive)) == currentHash else { throw InstallerError.invalid("FTL changed while preparing the translation.") }
+            try atomicReplace(patched, at: installation.archive)
+            replaced = true
+            if failAfterReplacement { throw InstallerError.invalid("Injected failure after archive replacement.") }
+            guard digest(try Data(contentsOf: installation.archive)) == installedHash else { throw InstallerError.invalid("Installed FTL checksum failed.") }
+            receipt.state = "installed"
+            try JSONEncoder().encode(receipt).write(to: receiptURL, options: .atomic)
+        } catch {
+            if replaced {
+                guard digest(try Data(contentsOf: installation.archive)) == installedHash else {
+                    throw InstallerError.invalid("FTL was changed externally after installation. The verified original backup is retained; automatic rollback was withheld.")
+                }
+                try atomicReplace(current, at: installation.archive)
+            }
+            if let oldReceipt { try oldReceipt.write(to: receiptURL, options: .atomic) }
+            else { try? fileManager.removeItem(at: receiptURL) }
+            throw error
+        }
+        return installedHash
+    }
+
+    func atomicReplace(_ data: Data, at destination: URL) throws {
+        let staging = destination.deletingLastPathComponent().appendingPathComponent(".vnrevival-ftl-\(UUID().uuidString).stage")
+        try data.write(to: staging, options: .withoutOverwriting)
+        defer { try? fileManager.removeItem(at: staging) }
+        let permissions = try fileManager.attributesOfItem(atPath: destination.path)[.posixPermissions]
+        if let permissions { try fileManager.setAttributes([.posixPermissions: permissions], ofItemAtPath: staging.path) }
+        let handle = try FileHandle(forWritingTo: staging)
+        try handle.synchronize()
+        try handle.close()
+        guard rename(staging.path, destination.path) == 0 else { throw InstallerError.invalid("Could not atomically replace FTL resources.") }
+    }
+}
