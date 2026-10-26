@@ -1,0 +1,87 @@
+{
+  "at": "2026-10-26T02:31:44.639752+00:00",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "fullReread": {
+    "read": 5496,
+    "total": 5496,
+    "percent": 100,
+    "receipts": 48,
+    "independent": false
+  },
+  "confirmedTextFindings": 2,
+  "rejectedPreferenceOnly": 2,
+  "authoredTextChanged": false,
+  "glossaryChanged": false,
+  "payloadChanged": false,
+  "sourceTargetBindingUnchanged": true,
+  "protectedTokens": "pass",
+  "specialSceneBinding": "pass",
+  "exportsBoundAndReadBack": "pass",
+  "exportSnapshot": "e99db922249219b8d83d40de9ace8ff65c276773c8baf042cfdb24e29190f960",
+  "installedExecutableSha256": "36eec3120482c94fb2bf8b6a4240299652447c88967ac721dd1bdb0fdf54aacf",
+  "installedArchiveSha256": "8f0f5b0229f1304b61f6e229fea5279890956ed9eb37d97d3405f6fa444118d0",
+  "realProfileByteExact": true,
+  "newGameplayCoverage": 2,
+  "nativeLaunches": [
+    {
+      "pid": 94136,
+      "profileMode": "isolated HOME and Cocoa home",
+      "result": "loaded; CUA native binding unavailable; stopped via verified PID SIGTERM"
+    },
+    {
+      "pid": 94269,
+      "profileMode": "isolated HOME only",
+      "result": "loaded; same CUA binding failure; stopped via verified PID SIGTERM"
+    },
+    {
+      "pid": 94393,
+      "profileMode": "normal HOME, profile writes denied",
+      "result": "loaded; same CUA binding failure; stopped via verified PID SIGTERM"
+    }
+  ],
+  "nativeQaStatus": "checked-limited-scope; visual-gate-failed",
+  "priorCaptureScope": "Historical two-frame packet remains pending; current findings use the new native tutorial frames.",
+  "priorCaptures": [
+    {
+      "path": "/Users/antonkrutov/Desktop/FTL/dist/validation/ru-installer/ru-02-native-language-picker.png",
+      "sha256": "75f7f71f80a99072364879daf6dafb5eb4cd022ad584df01d302a60a0292418e",
+      "bytes": 378256,
+      "format": "jpeg",
+      "width": 2560,
+      "height": 1496
+    },
+    {
+      "path": "/Users/antonkrutov/Desktop/FTL/dist/validation/ru-installer/ru-03-vn-options.png",
+      "sha256": "5187734667b1c0134a4b6bd461aec34bc6c3f1e9827e3665157545e2bc69720e",
+      "bytes": 410532,
+      "format": "jpeg",
+      "width": 2560,
+      "height": 1496
+    }
+  ],
+  "warnings": {
+    "storeSystemDetailsOverflow": "Engine emits System details strings too long for store window, some will overflow twice; not yet visually reproduced in store.",
+    "idAndLiteral": "138 inline localized-ID fields retain English literal fallback and generate engine warnings; no parser crash observed.",
+    "macosStartupErrors": "3 translated static-only macOS error strings have no native binding."
+  },
+  "screenshotMetadataRegression": {
+    "positivePNG": "pass",
+    "negativeJPEGWithPNGSuffix": "rejected for actual format mismatch",
+    "oldFalseDimensionsCorrected": true
+  },
+  "remainingNativeScenarios": [
+    "tutorial dialogue and semantic advancement",
+    "hangar and item tooltips",
+    "objective/event choices",
+    "store system detail bounds",
+    "long help/hotkey labels"
+  ],
+  "nextAction": "Resolve two confirmed text findings and two native visual findings under an explicit repair request; repeat affected native surfaces and complete remaining five-screen coverage. No product wording, payload, fonts or installer changes made by this review.",
+  "confirmedRuntimeFindings": 2,
+  "aclAndModesRestored": true,
+  "disposableProfileRuntimeProven": false,
+  "dialogueProgression": "pass: first numbered choice reaches a different semantic tutorial state",
+  "nativeLiveReview": "native-live-review.json",
+  "runtimeTrace": "runtime-trace.json"
+}

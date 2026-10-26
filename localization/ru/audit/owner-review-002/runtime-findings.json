@@ -1,0 +1,34 @@
+[
+  {
+    "id": "ru-vqa-001",
+    "severity": "major",
+    "check": "glyphs",
+    "alias": "event_TUTORIAL_START_text",
+    "region": [
+      1150,
+      395,
+      300,
+      38
+    ],
+    "observed": "U+2014 em dash is absent in the rendered introductory sentence; the installed localized string retains it.",
+    "expected": "Вы — капитан, including the em dash.",
+    "nextAction": "Identify the active native font/text decoder and establish a shared punctuation rendering repair before release; recheck affected codepoints and scenes.",
+    "applied": false
+  },
+  {
+    "id": "ru-vqa-002",
+    "severity": "major",
+    "check": "layout",
+    "alias": "weapon_LASER_BURST_2_short",
+    "region": [
+      555,
+      1305,
+      145,
+      78
+    ],
+    "observed": "Спаренные лазеры wraps after Спаренны; е лазеры reaches past the weapon-label field and collides with the hotkey area.",
+    "expected": "The localized short weapon label stays readable inside the HUD field without a broken word or overlap.",
+    "nextAction": "Review the short-label/layout mechanism across weapon entries, then recapture this HUD at the same native size.",
+    "applied": false
+  }
+]

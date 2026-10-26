@@ -1,0 +1,30 @@
+{
+  "outcome": "game-exited",
+  "pid": 95369,
+  "gameStopped": true,
+  "aclAndModesRestored": true,
+  "realProfileByteExact": true,
+  "realProfileAfter": {
+    "FTL.log": {
+      "bytes": 10092,
+      "sha256": "3829f08064d71dff7cff33218e513faef3bcc20e15ba4492beea13c503385f92"
+    },
+    "ae_prof.sav": {
+      "bytes": 1368,
+      "sha256": "1714f530c49df4eab86ea1fb2160c05d51cd8a0b9959e62331844fc22c4ec1db"
+    },
+    "continue.sav": {
+      "bytes": 4814,
+      "sha256": "e443dbfe50999219e16c0b2dcb29bc0b5272ace17311b5cf11925e3b22765589"
+    },
+    "settings.ini": {
+      "bytes": 1600,
+      "sha256": "e192dfd99a7a8afa190d1b88d12a30a4cdf629ade47c2f5bf297d85bae15221a"
+    },
+    "steam_autocloud.vdf": {
+      "bytes": 52,
+      "sha256": "32b26bf9089c68538ae99309c68a0ef687de67296227f70a97489afe0226638e"
+    }
+  },
+  "at": "2026-10-26T02:38:08.802538+00:00"
+}

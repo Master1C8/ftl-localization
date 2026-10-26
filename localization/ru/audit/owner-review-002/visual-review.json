@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "inputs": {
+    "nativeManifest": "7a639dfe7f9d20bb0befffcd0227fbbd669171065dccd8dd53a588a42102a2e1",
+    "provenance:context": "d4079d668ce5821b9f994d4740c9c46fa64a2386cca07e67c7efbd2bc800526f",
+    "provenance:runtimeEvidence": "7b08b5d4d76627190478f7b4f720d2bf724c38cd19b5fa83a3bd2aa53f09ef13",
+    "provenance:installer": "0f8b8f9b7e91e58140eeb1aa6b7c0f1cb521040d54e835c3b680421db777e615",
+    "provenance:restoration": "369357c9e429e9671d375b778a38420b5bcbadc577320086681c096649338192"
+  },
+  "images": [
+    {
+      "game": "ftl",
+      "locale": "ru",
+      "order": 2,
+      "direction": "ltr",
+      "filename": "ru-02-native-language-picker.png",
+      "sha256": "75f7f71f80a99072364879daf6dafb5eb4cd022ad584df01d302a60a0292418e",
+      "width": 2560,
+      "height": 1496,
+      "url": null,
+      "reviewer": null,
+      "reviewedAt": null,
+      "observations": "",
+      "findings": [],
+      "checks": {
+        "layout": "pending",
+        "glyphs": "pending",
+        "content": "pending",
+        "contamination": "pending",
+        "rtl": "pending"
+      }
+    },
+    {
+      "game": "ftl",
+      "locale": "ru",
+      "order": 3,
+      "direction": "ltr",
+      "filename": "ru-03-vn-options.png",
+      "sha256": "5187734667b1c0134a4b6bd461aec34bc6c3f1e9827e3665157545e2bc69720e",
+      "width": 2560,
+      "height": 1496,
+      "url": null,
+      "reviewer": null,
+      "reviewedAt": null,
+      "observations": "",
+      "findings": [],
+      "checks": {
+        "layout": "pending",
+        "glyphs": "pending",
+        "content": "pending",
+        "contamination": "pending",
+        "rtl": "pending"
+      }
+    }
+  ]
+}

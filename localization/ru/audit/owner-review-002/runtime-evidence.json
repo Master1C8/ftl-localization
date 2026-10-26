@@ -1,0 +1,125 @@
+{
+  "preflight": {
+    "at": "2026-10-26T02:24:54.997071+00:00",
+    "game": "/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/FTL Faster Than Light/FTL.app",
+    "runtimeLocale": "ru-vnrevival",
+    "publishingLocale": "ru",
+    "executableSha256": "36eec3120482c94fb2bf8b6a4240299652447c88967ac721dd1bdb0fdf54aacf",
+    "archiveSha256": "8f0f5b0229f1304b61f6e229fea5279890956ed9eb37d97d3405f6fa444118d0",
+    "realProfileBefore": {
+      "FTL.log": {
+        "bytes": 10092,
+        "sha256": "3829f08064d71dff7cff33218e513faef3bcc20e15ba4492beea13c503385f92"
+      },
+      "ae_prof.sav": {
+        "bytes": 1368,
+        "sha256": "1714f530c49df4eab86ea1fb2160c05d51cd8a0b9959e62331844fc22c4ec1db"
+      },
+      "continue.sav": {
+        "bytes": 4814,
+        "sha256": "e443dbfe50999219e16c0b2dcb29bc0b5272ace17311b5cf11925e3b22765589"
+      },
+      "settings.ini": {
+        "bytes": 1600,
+        "sha256": "e192dfd99a7a8afa190d1b88d12a30a4cdf629ade47c2f5bf297d85bae15221a"
+      },
+      "steam_autocloud.vdf": {
+        "bytes": 52,
+        "sha256": "32b26bf9089c68538ae99309c68a0ef687de67296227f70a97489afe0226638e"
+      }
+    },
+    "guardControl": "positive-write-pass; protected-write-denied 1",
+    "guardSha256": "238d793277128de7061a8b96238d8710da29b5555114efc2cb7daf29165c4370",
+    "ui": "CUA only; Oculix/Sikuli route previously incompatible with this native Retina window.",
+    "profile": "/Users/antonkrutov/Desktop/FTL/dist/validation/ru-owner-review-002/profile-home/Library/Application Support/FasterThanLight",
+    "normalProfileNeverRestored": true
+  },
+  "restoration": {
+    "at": "2026-10-26T02:27:44.925063+00:00",
+    "gameStopped": true,
+    "realProfileBefore": {
+      "FTL.log": {
+        "bytes": 10092,
+        "sha256": "3829f08064d71dff7cff33218e513faef3bcc20e15ba4492beea13c503385f92"
+      },
+      "ae_prof.sav": {
+        "bytes": 1368,
+        "sha256": "1714f530c49df4eab86ea1fb2160c05d51cd8a0b9959e62331844fc22c4ec1db"
+      },
+      "continue.sav": {
+        "bytes": 4814,
+        "sha256": "e443dbfe50999219e16c0b2dcb29bc0b5272ace17311b5cf11925e3b22765589"
+      },
+      "settings.ini": {
+        "bytes": 1600,
+        "sha256": "e192dfd99a7a8afa190d1b88d12a30a4cdf629ade47c2f5bf297d85bae15221a"
+      },
+      "steam_autocloud.vdf": {
+        "bytes": 52,
+        "sha256": "32b26bf9089c68538ae99309c68a0ef687de67296227f70a97489afe0226638e"
+      }
+    },
+    "realProfileAfter": {
+      "FTL.log": {
+        "bytes": 10092,
+        "sha256": "3829f08064d71dff7cff33218e513faef3bcc20e15ba4492beea13c503385f92"
+      },
+      "ae_prof.sav": {
+        "bytes": 1368,
+        "sha256": "1714f530c49df4eab86ea1fb2160c05d51cd8a0b9959e62331844fc22c4ec1db"
+      },
+      "continue.sav": {
+        "bytes": 4814,
+        "sha256": "e443dbfe50999219e16c0b2dcb29bc0b5272ace17311b5cf11925e3b22765589"
+      },
+      "settings.ini": {
+        "bytes": 1600,
+        "sha256": "e192dfd99a7a8afa190d1b88d12a30a4cdf629ade47c2f5bf297d85bae15221a"
+      },
+      "steam_autocloud.vdf": {
+        "bytes": 52,
+        "sha256": "32b26bf9089c68538ae99309c68a0ef687de67296227f70a97489afe0226638e"
+      }
+    },
+    "realProfileByteExact": true,
+    "disposableProfile": {
+      "FTL.log": {
+        "bytes": 10092,
+        "sha256": "7f6c40aa8406d92b0992cc83660ad3bb81a7545c1f3328c587c5b4ab7833aae5"
+      },
+      "ae_prof.sav": {
+        "bytes": 236,
+        "sha256": "238e2bcadab584bbaf647107978f52110f9782da5ecf69f40e95d828399c25d8"
+      },
+      "guard-control.txt": {
+        "bytes": 23,
+        "sha256": "9f354c315e24325aaa8f17bad80a156cecfee7845629ffde5ede27884006a8bb"
+      },
+      "settings.ini": {
+        "bytes": 1596,
+        "sha256": "8a29fae0770eb0abfd05e86dd3064e894e373bede339446def0f33084118b485"
+      }
+    },
+    "noOriginalProfileRestorationPerformed": true
+  },
+  "artifactBindingsMatchInstaller": true,
+  "captureMetadata": [
+    {
+      "path": "/Users/antonkrutov/Desktop/FTL/dist/validation/ru-installer/ru-02-native-language-picker.png",
+      "sha256": "75f7f71f80a99072364879daf6dafb5eb4cd022ad584df01d302a60a0292418e",
+      "bytes": 378256,
+      "format": "jpeg",
+      "width": 2560,
+      "height": 1496
+    },
+    {
+      "path": "/Users/antonkrutov/Desktop/FTL/dist/validation/ru-installer/ru-03-vn-options.png",
+      "sha256": "5187734667b1c0134a4b6bd461aec34bc6c3f1e9827e3665157545e2bc69720e",
+      "bytes": 410532,
+      "format": "jpeg",
+      "width": 2560,
+      "height": 1496
+    }
+  ],
+  "captureEvidenceRoot": "/Users/antonkrutov/Desktop/FTL/dist/validation/ru-owner-review-002"
+}

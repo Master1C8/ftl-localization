@@ -1,0 +1,59 @@
+[
+  {
+    "alias": "event_DISTRESS_STATION_FIRE_text",
+    "reason": "The source says a small laboratory fire; the target substitutes an ordinary fire, changing the stated initial scale into normality.",
+    "replacement": "Источник сигнала бедствия — небольшая исследовательская станция. Похоже, небольшой пожар в лаборатории вышел из-под контроля и угрожает уничтожить её. Система пожаротушения не отвечает.",
+    "severity": "minor",
+    "decision": "confirmed-open",
+    "id": "data/text_events.xml#/FTL[1]/text[536]/text()",
+    "index": 1584,
+    "source": "You find the source of the distress call, a small research station. It appears a small laboratory fire got out of control and is threatening to destroy the station. Their fire suppression system is not responding.",
+    "current": "Источник сигнала бедствия — небольшая исследовательская станция. Похоже, обычный пожар в лаборатории вышел из-под контроля и угрожает уничтожить её. Система пожаротушения не отвечает.",
+    "receipt": "localization/ru/audit/owner-review-002/findings/1514-1587.json",
+    "applied": false,
+    "adjudication": "Confirmed against English source/context and the approved glossary where applicable. Review-only request: proposal recorded, target and installed payload unchanged."
+  },
+  {
+    "alias": "event_MERCHANT_INVESTIGATE_LIST_2_c1_text",
+    "reason": "The recruit is unspecified in the source. Standalone masculine Один assigns avoidable masculine agreement; a singular indefinite construction preserves the one-person outcome without specifying gender.",
+    "replacement": "Поднявшись на борт, они загружают координаты доставки. Кто-то соглашается войти в ваш экипаж, остальных вы высаживаете на ближайшей станции.",
+    "severity": "minor",
+    "decision": "rejected-preference-only",
+    "id": "data/text_events.xml#/FTL[1]/text[721]/text()",
+    "index": 1769,
+    "source": "They upload the delivery destination once on board. One takes you up on your offer, the rest you drop off at a nearby station.",
+    "current": "Поднявшись на борт, они загружают координаты доставки. Один принимает предложение о службе, остальных вы высаживаете на ближайшей станции.",
+    "receipt": "localization/ru/audit/owner-review-002/findings/1676-1776.json",
+    "applied": false,
+    "adjudication": "Both source branches recruit exactly one unspecified crew member. Russian один elliptically agrees with член экипажа; it does not establish character sex. No named glossary character or sex-specific fact is introduced. A stylistic neutral alternative is optional, not an objective defect."
+  },
+  {
+    "alias": "event_NEBULA_LOST_SHIP_c3_text",
+    "reason": "Same standalone masculine recruit-selection construction as merchant rescue. The source gives no recruit gender; use a singular indefinite formulation pending contextual adjudication.",
+    "replacement": "Вы переносите экипаж Федерации на борт. Кто-то охотно присоединяется к вашему экипажу, остальные ждут высадки на следующей станции.",
+    "severity": "minor",
+    "decision": "rejected-preference-only",
+    "id": "data/text_events.xml#/FTL[1]/text[1776]/text()",
+    "index": 2824,
+    "source": "You beam the Federation crew aboard. One gladly joins your crew, the rest wait to be dropped off at the next station.",
+    "current": "Вы переносите экипаж Федерации на борт. Один охотно присоединяется к вашему экипажу, остальные ждут высадки на следующей станции.",
+    "receipt": "localization/ru/audit/owner-review-002/findings/2824-2928.json",
+    "applied": false,
+    "adjudication": "Both source branches recruit exactly one unspecified crew member. Russian один elliptically agrees with член экипажа; it does not establish character sex. No named glossary character or sex-specific fact is introduced. A stylistic neutral alternative is optional, not an objective defect."
+  },
+  {
+    "alias": "event_ZOLTAN_ASTEROID_text",
+    "reason": "The named Natural Mineral Protection Act does not use approved ftl-246 term Закон об охране природных минералов; currently substitutes минеральных ресурсов.",
+    "replacement": "В астероидном поле вас встречает страж золтанов: «Попытка доступа к закрытым месторождениям нарушает Закон об охране природных минералов. Оружие конфискуется для разбирательства». На это нет времени.",
+    "severity": "terminology",
+    "concept": "ftl-246",
+    "decision": "confirmed-open",
+    "id": "data/text_events.xml#/FTL[1]/text[2771]/text()",
+    "index": 3819,
+    "source": "You arrive in an asteroid field and are greeted by a Zoltan guard, \"By attempting to access these closed mining fields, you are in violation of the Natural Mineral Protection Act. Your weaponry will be confiscated for processing.\" You don't have time for this.",
+    "current": "В астероидном поле вас встречает страж золтанов: «Попытка доступа к закрытым месторождениям нарушает Закон об охране минеральных ресурсов. Оружие конфискуется для разбирательства». На это нет времени.",
+    "receipt": "localization/ru/audit/owner-review-002/findings/3747-3828.json",
+    "applied": false,
+    "adjudication": "Confirmed against English source/context and the approved glossary where applicable. Review-only request: proposal recorded, target and installed payload unchanged."
+  }
+]

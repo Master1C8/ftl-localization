@@ -1,0 +1,17 @@
+{
+  "start": 5489,
+  "end": 5496,
+  "ids": [
+    "data/text_tutorial.xml#/FTL[1]/text[49]/text()",
+    "data/text_tutorial.xml#/FTL[1]/text[50]/text()",
+    "data/text_tutorial.xml#/FTL[1]/text[51]/text()",
+    "data/text_tutorial.xml#/FTL[1]/text[52]/text()",
+    "platform/macos/en.lproj/SIL.strings#MACOSX_INIT_ERROR_TEXT",
+    "platform/macos/en.lproj/SIL.strings#MACOSX_ERROR_TITLE",
+    "platform/macos/en.lproj/SIL.strings#MACOSX_FRIENDLY_ERROR_TITLE"
+  ],
+  "selectedSha256": "61b8b870f03a55b56fe00f263d6d65c2377419ca22e115155390cb966fd7e393",
+  "reviewer": "Primary author; actual source/target read",
+  "notes": "Read final PC/iPad tutorial ordering and completion plus all three macOS platform-error strings. Full 5496-unit source-target author reread complete. macOS strings remain static-only until native bindings exist.",
+  "findings": []
+}

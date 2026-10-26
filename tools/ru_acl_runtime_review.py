@@ -1,0 +1,137 @@
+#!/usr/bin/env python3
+"""Bounded native QA launch with temporary filesystem save guards.
+
+The ordinary LaunchServices path remains available to CUA. Only game/profile
+processes owned by this run may be stopped. ACL restoration runs independently
+of model/tool availability. Never restore old save contents over the owner files.
+
+HOME is only a request: FTL can still resolve its Cocoa profile to the real home.
+Do not claim isolation from the launch arguments. Verify the actual file writes;
+the independently verified ACL guard protects the real profile in either case.
+"""
+import hashlib
+import json
+import os
+from pathlib import Path
+import signal
+import subprocess
+import time
+from datetime import datetime, timezone
+
+ROOT = Path(__file__).resolve().parents[1]
+RUN = ROOT / 'dist/validation/ru-owner-review-002/acl-launch'
+GAME = Path('/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/FTL Faster Than Light/FTL.app')
+REAL = Path('/Users/antonkrutov/Library/Application Support/FasterThanLight')
+STEAM = Path('/Users/antonkrutov/Library/Application Support/Steam/userdata')
+QA_HOME = RUN / 'profile-home'
+PROFILE = QA_HOME / 'Library/Application Support/FasterThanLight'
+EXE = str(GAME / 'Contents/MacOS/FTL')
+
+def sha(p):
+    return hashlib.sha256(p.read_bytes()).hexdigest()
+
+def snapshot():
+    return {str(p.relative_to(REAL)): {'bytes': p.stat().st_size, 'sha256': sha(p)}
+            for p in sorted(REAL.rglob('*')) if p.is_file()}
+
+def acl(path):
+    text = subprocess.check_output(['ls', '-lde', str(path)], text=True)
+    return text.splitlines()[1:]
+
+def pids():
+    result = subprocess.check_output(['ps', '-axo', 'pid,args'], text=True)
+    return [int(parts[0]) for line in result.splitlines()
+            if len(parts := line.strip().split(maxsplit=1)) == 2 and parts[1] == EXE]
+
+def write(name, value):
+    (RUN / name).write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n')
+
+def main():
+    assert not RUN.exists(), 'Existing run must be reconciled, never overwritten.'
+    assert not pids(), 'FTL already running.'
+    PROFILE.mkdir(parents=True)
+    owner = subprocess.check_output(['id', '-un'], text=True).strip()
+    rule = f'user:{owner} deny write,append,delete,delete_child,writeattr,writeextattr,chown'
+    roots = [REAL] + sorted(STEAM.glob('*/212680'))
+    paths = []
+    for root in roots:
+        assert not root.is_symlink()
+        paths += [root] + sorted(root.rglob('*'))
+    assert not any(p.is_symlink() for p in paths), 'Do not traverse unverified save symlinks.'
+    baseline = [{'path': str(p), 'acl': acl(p), 'mode': p.stat().st_mode} for p in paths]
+    before = snapshot()
+    write('before.json', {'profile': before, 'acl': baseline, 'toolSha256': sha(Path(__file__)),
+                          'rule': rule, 'at': datetime.now(timezone.utc).isoformat()})
+    settings = (REAL / 'settings.ini').read_text().replace('music=100', 'music=0').replace('sound=100', 'sound=0')
+    assert 'language=ru-vnrevival' in settings
+    (PROFILE / 'settings.ini').write_text(settings)
+    guarded = []
+    pid = None
+    outcome = 'preparing'
+    try:
+        for entry in baseline:
+            subprocess.run(['chmod', '+a', rule, entry['path']], check=True)
+            guarded.append(entry)
+        positive = PROFILE / 'guard-control.txt'
+        positive.write_text('qa-write-positive\n')
+        for path in [REAL / 'settings.ini'] + [p for p in REAL.glob('*.sav')]:
+            try:
+                fd = os.open(path, os.O_WRONLY)
+            except PermissionError:
+                pass
+            else:
+                os.close(fd)
+                raise RuntimeError('Real-profile write-open was not rejected: ' + str(path))
+        assert snapshot() == before
+        command = ['/usr/bin/open', '-n', '-g', '--env', 'HOME=' + str(QA_HOME),
+                   '--stdout', str(RUN / 'game-stdout.log'), '--stderr', str(RUN / 'game-stderr.log'), str(GAME)]
+        result = subprocess.run(command, capture_output=True, text=True)
+        assert result.returncode == 0, result.stderr
+        deadline = time.monotonic() + 15
+        while time.monotonic() < deadline:
+            found = pids()
+            if found:
+                assert len(found) == 1
+                pid = found[0]
+                break
+            time.sleep(.2)
+        assert pid is not None, 'LaunchServices accepted launch but no game PID appeared.'
+        write('launch.json', {'pid': pid, 'command': command, 'runtimeLocale': 'ru-vnrevival',
+            'requestedProfile': str(PROFILE), 'profileIsolationVerified': False,
+            'originalProfileWriteDenied': True, 'executableSha256': sha(Path(EXE)),
+            'archiveSha256': sha(GAME / 'Contents/Resources/ftl.dat'),
+            'guardedPaths': len(guarded), 'profileWriteOpenNegativeControls': 'pass',
+            'positiveControl': 'qa profile write succeeds', 'deadlineSeconds': 600,
+            'at': datetime.now(timezone.utc).isoformat()})
+        print(json.dumps({'pid': pid, 'profile': str(PROFILE), 'guardedPaths': len(guarded)}), flush=True)
+        outcome = 'running'
+        deadline = time.monotonic() + 600
+        while pid in pids():
+            if time.monotonic() > deadline:
+                # Exact identity was rechecked by pids immediately above.
+                os.kill(pid, signal.SIGTERM)
+                outcome = 'deadline-stopped-owned-game'
+                break
+            time.sleep(1)
+        if outcome == 'running':
+            outcome = 'game-exited'
+    finally:
+        if pid is not None and pid in pids():
+            os.kill(pid, signal.SIGTERM)
+            deadline = time.monotonic() + 8
+            while pid in pids() and time.monotonic() < deadline:
+                time.sleep(.2)
+            if pid in pids():
+                raise RuntimeError('Owned game did not stop; ACL guard retained, inspect PID before restoration.')
+        for entry in reversed(guarded):
+            subprocess.run(['chmod', '-a', rule, entry['path']], check=True)
+        restored = all(acl(Path(e['path'])) == e['acl'] and Path(e['path']).stat().st_mode == e['mode'] for e in baseline)
+        after = snapshot()
+        write('restoration.json', {'outcome': outcome, 'pid': pid, 'gameStopped': pid not in pids(),
+            'aclAndModesRestored': restored, 'realProfileByteExact': before == after,
+            'realProfileAfter': after, 'at': datetime.now(timezone.utc).isoformat()})
+        assert restored and before == after
+        print('Game stopped, ACL/modes restored, real profile byte-exact.', flush=True)
+
+if __name__ == '__main__':
+    main()

@@ -9,18 +9,27 @@
     {
       "path": "/Users/antonkrutov/Desktop/FTL/dist/validation/ru-installer/ru-02-native-language-picker.png",
       "sha256": "75f7f71f80a99072364879daf6dafb5eb4cd022ad584df01d302a60a0292418e",
-      "width": 4718592,
-      "height": 4292935744,
-      "role": "Native selector visibly contains all 10 built-in entries and separate Russian VN"
+      "width": 2560,
+      "height": 1496,
+      "role": "Native selector visibly contains all 10 built-in entries and separate Russian VN",
+      "actualFormat": "jpeg",
+      "uploadablePNG": false
     },
     {
       "path": "/Users/antonkrutov/Desktop/FTL/dist/validation/ru-installer/ru-03-vn-options.png",
       "sha256": "5187734667b1c0134a4b6bd461aec34bc6c3f1e9827e3665157545e2bc69720e",
-      "width": 4718592,
-      "height": 4292935744,
-      "role": "Options after choosing Russian VN; Cyrillic visible; broad layout review pending"
+      "width": 2560,
+      "height": 1496,
+      "role": "Options after choosing Russian VN; Cyrillic visible; broad layout review pending",
+      "actualFormat": "jpeg",
+      "uploadablePNG": false
     }
   ],
   "acceptedChrome": "Unmodified native FTL titlebar, including native capture/status control; no annotation added.",
-  "visualScope": "Native selector labels and basic Cyrillic only; not complete visual QA, not uploaded/gallery acceptance."
+  "visualScope": "Native selector labels and basic Cyrillic only; not complete visual QA, not uploaded/gallery acceptance.",
+  "captureMetadataCorrection": {
+    "at": "2026-10-26T02:31:44.339332+00:00",
+    "reason": "Historical .png paths contain JPEG bytes. Previous raw PNG-IHDR offset parsing produced invalid dimensions. Decoded metadata is JPEG 2560x1496; original bytes and hashes preserved. These are diagnostic evidence, not validated PNG upload assets.",
+    "recipe": "tools/screenshot_metadata.py; --require-png rejects this mismatch before upload."
+  }
 }
