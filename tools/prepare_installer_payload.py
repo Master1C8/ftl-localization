@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Package the accepted Russian text for the existing native ru slot.
+"""Package the accepted Russian text as a separate native locale.
 
-No translated wording is generated here. The sole branding override is the
-owner's exact language_name. Original English tables and other locale overlays
-are preserved; the game's language-neutral inline display fields are explicit.
+No translated wording is generated here. All official overlays are retained.
+Inline display fields get explicit native IDs with exact English fallback and
+separately gated ru-vnrevival wording. A backup is not locale coexistence.
 """
 from collections import defaultdict
 from pathlib import Path
@@ -40,53 +40,65 @@ def prepare():
         original = (backup_dir / receipt['backupFile']).read_bytes()
     assert sha(original) == SHA
     source_entries = pkg_entries(original)
+    runtime = 'ru-vnrevival'
     replacements = {}
-    for file in sorted((generated / 'source-field-replacements/data').glob('*.xml')):
-        if file.name.startswith('text_') or file.name == 'names.xml':
-            continue
-        replacements['data/' + file.name] = file.read_bytes()
+    named_nodes = []
     overlay = ET.fromstring((generated / 'text-ru.vnrevival.xml').read_bytes())
-    named = {node.attrib['name']: node for node in overlay}
-    assert len(named) == 5176 and named['language_name'].text == 'Русский'
-    named['language_name'].text = 'русский VN'
-    replacements['data/text-ru.xml'] = ET.tostring(overlay, encoding='utf-8', xml_declaration=True)
-
-    # Project authoring contains English-pool occurrences. Native ru selects the
-    # two ru pools instead: transfer their corresponding authored values by sex
-    # and stable list order, replacing only recorded ru display byte spans.
+    for node in overlay:
+        node.set('language', runtime)
+        if node.get('name') == 'language_name':
+            assert node.text == 'Русский'
+            node.text = 'русский VN'
+        named_nodes.append(node)
+    assert len(named_nodes) == 5176
+    bindings = []
+    by_file = defaultdict(list)
+    for row in rows:
+        if row['file'].startswith('data/') and not row['file'].startswith('data/text_') and row['file'] != 'data/names.xml':
+            by_file[row['file']].append(row)
+    for filename, selected in by_file.items():
+        content = source_entries[filename]['data']
+        edits = []
+        for row in selected:
+            key = 'vnrevival_ftl_' + row['alias']
+            assert key not in {n.get('name') for n in named_nodes}
+            before = ET.Element('text', {'name': key}); before.text = row['source']
+            target = ET.Element('text', {'name': key, 'language': runtime}); target.text = translations[row['id']]
+            named_nodes.extend([before, target])
+            start = content.rfind(b'<', 0, row['byteStart'])
+            opening = content[start:row['byteStart']]
+            assert re.fullmatch(rb'<' + row['tag'].encode() + rb'\s*>', opening), (row['id'], opening)
+            changed = opening[:-1] + b' id="' + key.encode() + b'">'
+            edits.append((start, row['byteStart'], changed))
+            bindings.append({'id': row['id'], 'alias': row['alias'], 'key': key, 'file': filename,
+                             'source': row['source'], 'target': translations[row['id']], 'contract': 'Native id lookup; exact English fallback retained; target entry gated by ru-vnrevival'})
+        for start, end, value in sorted(edits, reverse=True):
+            content = content[:start] + value + content[end:]
+        ET.fromstring(content)
+        replacements[filename] = content
+    assert len(bindings) == 138
+    # Add language-gated strings to an already loaded table, retaining every
+    # original English field and all nine official overlay members unchanged.
+    misc = source_entries['data/text_misc.xml']['data']
+    closing = misc.rfind(b'</FTL>'); assert closing >= 0
+    added = b'\n<!-- VN Revival: separate ru-vnrevival entries; original locales retained -->\n' + b'\n'.join(ET.tostring(n, encoding='utf-8') for n in named_nodes) + b'\n'
+    replacements['data/text_misc.xml'] = misc[:closing] + added + misc[closing:]
     authored_names = ET.fromstring((generated / 'source-field-replacements/data/names.xml').read_bytes())
     pools = defaultdict(list)
     for group in authored_names.findall('nameList'):
         if not group.get('language'):
             pools[(group.get('race'), group.get('sex'))].extend(group.findall('name'))
-    source_names = source_entries['data/names.xml']['data']
-    original_names = ET.fromstring(source_names)
-    native_groups = {index: node for index, node in enumerate(original_names.findall('nameList'), 1)
-                     if node.get('language') == 'ru'}
-    for group in native_groups.values():
-        assert len(group.findall('name')) == len(pools[(group.get('race'), group.get('sex'))])
-    changes = []
-    for line in (ROOT / 'localization-assets/fields.jsonl').open():
-        field = json.loads(line)
-        if field['file'] != 'data/names.xml' or field['locale'] != 'ru' or field['role'] != 'reference-only':
-            continue
-        match = re.fullmatch(r'/FTL\[1\]/nameList\[(\d+)\]/name\[(\d+)\]/(text\(\)|@short)', field['locator'])
-        assert match, field['locator']
-        group = native_groups[int(match[1])]
-        node = pools[(group.get('race'), group.get('sex'))][int(match[2]) - 1]
-        target = node.text if match[3] == 'text()' else node.get('short', node.text)
-        encoded = escape(target, {'"': '&quot;', "'": '&apos;'} if match[3] == '@short' else {}).encode()
-        changes.append((field['byteStart'], field['byteEnd'], encoded))
-    names = source_names
-    for start, end, value in sorted(changes, reverse=True):
-        names = names[:start] + value + names[end:]
-    assert len(changes) == 179
-    replacements['data/names.xml'] = names
-    verified_names = ET.fromstring(names)
-    for before, after in zip(original_names.findall('nameList'), verified_names.findall('nameList')):
-        assert before.attrib == after.attrib
-        if before.get('language') != 'ru':
-            assert ET.tostring(before) == ET.tostring(after)
+    original_names = source_entries['data/names.xml']['data']
+    new_pools = []
+    for (race, sex), names in pools.items():
+        node = ET.Element('nameList', {'race': race, 'sex': sex, 'language': runtime})
+        node.extend(names); new_pools.append(node)
+    closing = original_names.rfind(b'</FTL>'); assert closing >= 0
+    replacements['data/names.xml'] = original_names[:closing] + b'\n' + b'\n'.join(ET.tostring(n, encoding='utf-8') for n in new_pools) + b'\n' + original_names[closing:]
+    assert sum(len(node) + sum('short' in name.attrib for name in node) for node in new_pools) == 179
+    for filename in replacements: ET.fromstring(replacements[filename])
+    assert 'data/text-ru.xml' not in replacements
+    assert source_entries['data/text-ru.xml']['data'] == pkg_entries(original)['data/text-ru.xml']['data']
     # The native Swift writer appends in canonical archive-index order. Pin the
     # same order so its complete archive digest is reproducible across writers.
     replacements = {name: replacements[name] for name in source_entries if name in replacements}
@@ -95,22 +107,40 @@ def prepare():
     assert len(actual) == 3218
     for name, member in source_entries.items():
         assert actual[name]['data'] == replacements.get(name, member['data'])
+        if re.fullmatch(r'data/text-[^/]+\.xml', name):
+            assert actual[name]['data'] == member['data'], 'Official overlay changed: ' + name
     OUT.mkdir(parents=True, exist_ok=True)
+    prior_path = OUT / 'manifest.json'
+    if prior_path.exists():
+        prior = json.loads(prior_path.read_text())
+        allowed = {m['file']: m['sha256'] for m in prior['members']}
+        if prior.get('executablePatch'): allowed[prior['executablePatch']['file']] = prior['executablePatch']['sha256']
+        assert {p.name for p in OUT.iterdir() if p.is_file()} <= set(allowed) | {'manifest.json'}
+        for filename, expected in allowed.items():
+            path = OUT / filename
+            assert sha(path.read_bytes()) == expected, filename
+        for filename in allowed: (OUT / filename).unlink()
     members = []
     for index, (name, value) in enumerate(sorted(replacements.items()), 1):
         filename = f'{index:02d}-{Path(name).name}'
         (OUT / filename).write_bytes(value)
         members.append({'path': name, 'file': filename, 'sha256': sha(value), 'bytes': len(value)})
     manifest = {'schemaVersion': 1, 'uniqueID': 'VNRevival.FTL.Russian', 'sourceArchiveSha256': SHA,
-                'runtimeCode': 'ru', 'languageName': 'русский VN', 'translatedSourceUnits': 5496,
+                'runtimeCode': runtime, 'languageName': 'русский VN', 'translatedSourceUnits': 5496,
                 'nativeArchiveSourceUnits': 5493, 'platformStartupUnits': '3 authored in the text delivery; native startup binding is not changed by this archive installer',
                 'authoredSnapshot': binding, 'members': members,
                 'expectedInstalledArchiveSha256': sha(rebuilt), 'archiveMembersReadBack': len(actual),
-                'ownCrewNameFieldsAppliedToNativeRuPools': len(changes),
-                'languageNeutralInlineBindings': sorted(name for name in replacements if name not in ['data/names.xml', 'data/text-ru.xml']),
-                'preservation': 'Original English tables, other language overlays, foreign/English name pools, textures/fonts/audio and all other archive members byte-identical. Inline non-table display fields have no locale selector and use the authored Russian values in the installed mod.',
+                'ownCrewNameFieldsAppliedToSeparateNativePools': 179,
+                'nativeInlineIdBindings': bindings,
+                'preservation': 'Every official overlay including data/text-ru.xml is byte-identical. Original name pools and English strings are retained. New ru-vnrevival values are separately gated; formerly inline fields retain exact English fallback values through declared native id bindings.',
                 'brandingOverride': {'key': 'language_name', 'before': 'Русский', 'after': 'русский VN', 'authority': 'Owner request, 2026-10-26'},
                 'runtime': 'not-run', 'independentEditorial': 'Owner-approved author self-review; no independent Russian audit claim'}
+    native = (ROOT / 'App/native-locale-patch.json').read_bytes()
+    native_plan = json.loads(native)
+    assert native_plan['runtimeCode'] == runtime and runtime not in native_plan['nativeEntriesBefore']
+    assert native_plan['nativeEntriesAfter'] == native_plan['nativeEntriesBefore'] + [runtime]
+    (OUT / 'native-locale-patch.json').write_bytes(native)
+    manifest['executablePatch'] = {'path': 'Contents/MacOS/FTL', 'file': 'native-locale-patch.json', 'sha256': sha(native), 'bytes': len(native)}
     (OUT / 'manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n')
     print(json.dumps({'members': len(members), 'payloadBytes': sum(x['bytes'] for x in members),
                       'expectedInstalledArchiveSha256': sha(rebuilt), 'archiveReadBack': len(actual)}, indent=2))

@@ -6,6 +6,7 @@ export DEVELOPER_DIR="${DEVELOPER_DIR:-$(xcode-select -p)}"
 export CLANG_MODULE_CACHE_PATH="$project_dir/.build-ftl/arm64-apple-macosx/debug/ModuleCache"
 export SWIFT_MODULECACHE_PATH="$CLANG_MODULE_CACHE_PATH"
 export SWIFTPM_MODULECACHE_OVERRIDE="$CLANG_MODULE_CACHE_PATH"
+python3 tools/build_native_locale_patch.py
 python3 tools/prepare_installer_payload.py
 scratch_root="$project_dir/.build-ftl-release"
 for architecture in arm64 x86_64; do
@@ -26,11 +27,11 @@ cp App/Info.plist "$app/Contents/Info.plist"
 cp App/App.icns "$app/Contents/Resources/App.icns"
 codesign --force --deep --sign - "$app"
 codesign --verify --deep --strict "$app"
-ditto -c -k --sequesterRsrc --keepParent "$app" "$project_dir/dist/FTL-ru-VN-Installer-1.0.0-macOS.zip"
+ditto -c -k --sequesterRsrc --keepParent "$app" "$project_dir/dist/FTL-ru-VN-Installer-1.1.0-macOS.zip"
 python3 - <<'PY'
 from pathlib import Path
 import hashlib, json, subprocess
-root=Path.cwd();app=root/'dist/FTL русский VN Installer.app';zipfile=root/'dist/FTL-ru-VN-Installer-1.0.0-macOS.zip'
+root=Path.cwd();app=root/'dist/FTL русский VN Installer.app';zipfile=root/'dist/FTL-ru-VN-Installer-1.1.0-macOS.zip'
 size=sum(p.stat().st_size for p in app.rglob('*') if p.is_file());assert size<=100_000_000
 bundle=app/'Contents/Resources/FTLTranslationInstaller_FTLTranslationInstaller.bundle'
 source=root/'Sources/FTLTranslationInstaller/Resources'

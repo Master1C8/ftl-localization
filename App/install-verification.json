@@ -1,0 +1,71 @@
+{
+  "verifiedAt": "2026-10-26T02:07:57.779416+00:00",
+  "installerVersion": "1.1.0",
+  "status": "installed-and-native-coexistence-verified",
+  "game": "/Users/antonkrutov/Library/Application Support/Steam/steamapps/common/FTL Faster Than Light/FTL.app",
+  "gamePid": 82188,
+  "gameCopyCreated": false,
+  "archiveSha256": "8f0f5b0229f1304b61f6e229fea5279890956ed9eb37d97d3405f6fa444118d0",
+  "executableSha256": "36eec3120482c94fb2bf8b6a4240299652447c88967ac721dd1bdb0fdf54aacf",
+  "nativeBuiltinEntriesPreserved": [
+    "",
+    "de",
+    "es",
+    "fr",
+    "it",
+    "pl",
+    "pt",
+    "ru",
+    "ja",
+    "zh-Hans"
+  ],
+  "nativeEntriesAfter": [
+    "",
+    "de",
+    "es",
+    "fr",
+    "it",
+    "pl",
+    "pt",
+    "ru",
+    "ja",
+    "zh-Hans",
+    "ru-vnrevival"
+  ],
+  "officialRussian": "Original data/text-ru.xml restored byte-for-byte; original ru remains a distinct visible native selector entry. All 9 official overlays retain their original bytes.",
+  "selectedLanguage": "ru-vnrevival",
+  "persistedSettingsLanguage": "ru-vnrevival",
+  "nativeDisplayName": "русский VN",
+  "UIBackend": "CUA native application binding; Oculix fallback after Mouse.init blocked before any route action. No CGEvent helper was used.",
+  "captures": [
+    {
+      "path": "/Users/antonkrutov/Desktop/FTL/dist/validation/ru-installer/ru-02-native-language-picker.png",
+      "sha256": "75f7f71f80a99072364879daf6dafb5eb4cd022ad584df01d302a60a0292418e",
+      "width": 4718592,
+      "height": 4292935744,
+      "role": "Native selector visibly contains all 10 built-in entries and separate Russian VN"
+    },
+    {
+      "path": "/Users/antonkrutov/Desktop/FTL/dist/validation/ru-installer/ru-03-vn-options.png",
+      "sha256": "5187734667b1c0134a4b6bd461aec34bc6c3f1e9827e3665157545e2bc69720e",
+      "width": 4718592,
+      "height": 4292935744,
+      "role": "Options after choosing Russian VN; Cyrillic visible; broad layout review pending"
+    }
+  ],
+  "saveProtection": "All 4 existing profile files were identical immediately before/after installation. After game launch, game/user activity changed ae_prof.sav and continue.sav; no claim that the UI route preserved their pre-launch hashes. No save restoration performed.",
+  "tests": {
+    "swiftAdapterTests": 6,
+    "standaloneNativeABI": "Real macOS x86_64 libc++ harness preserved 10 entries, appended one and completed destructors.",
+    "nativeSignature": "Real codesign --verify --strict on staged executable and signed app",
+    "boundary": "Synthetic installer fixtures replace signature verification only; actual signed native delta and installed game startup/selector also checked separately."
+  },
+  "limits": [
+    "No full Russian literary reread in this installer task; current owner request starts a separate 5496-unit read.",
+    "Full gameplay, tooltip, tutorial and layout QA still pending.",
+    "English graphical main-menu labels remain; texture changes were excluded.",
+    "3 macOS startup-error strings remain static-only.",
+    "138 inline fields use explicit native IDs and retained literal text; engine selects IDs but emits redundant-literal warnings. Candidate recipe cleanup recorded for QA."
+  ],
+  "publication": "not performed"
+}

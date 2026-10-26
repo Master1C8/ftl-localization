@@ -13,15 +13,15 @@ struct TranslationPackage: Codable, Sendable {
     let schemaVersion: Int
     let siteLocale, runtimeCode, nativeLanguageName, uniqueID, steamAppID: String
     let languageCodes: [String]
-    let gameVersion, sourceArchiveSha256: String
+    let gameVersion, sourceArchiveSha256, sourceExecutableSha256: String
     let copy: InstallerCopy
 
     static func load(from url: URL) throws -> Self {
         let value = try JSONDecoder().decode(Self.self, from: Data(contentsOf: url))
-        guard value.schemaVersion == 1, value.siteLocale == "ru", value.runtimeCode == "ru",
-              value.languageCodes == ["ru"], value.nativeLanguageName == "русский VN",
+        guard value.schemaVersion == 1, value.siteLocale == "ru", value.runtimeCode == "ru-vnrevival",
+              value.languageCodes == ["ru-vnrevival"], value.nativeLanguageName == "русский VN",
               value.uniqueID == "VNRevival.FTL.Russian", value.steamAppID == "212680",
-              value.gameVersion == "1.6.13", value.sourceArchiveSha256.count == 64 else {
+              value.gameVersion == "1.6.13", value.sourceArchiveSha256.count == 64, value.sourceExecutableSha256.count == 64 else {
             throw InstallerError.invalid("The FTL language configuration does not match the package.")
         }
         return value
@@ -33,7 +33,42 @@ struct PayloadManifest: Codable {
     let schemaVersion: Int
     let uniqueID, sourceArchiveSha256, runtimeCode, languageName: String
     let members: [Member]
+    let executablePatch: Member
     let translatedSourceUnits: Int
+}
+
+struct ExecutablePatch: Codable {
+    struct Edit: Codable { let offset: Int; let beforeHex, afterHex: String }
+    let sourceExecutableSha256, patchedExecutableSha256, runtimeCode, uniqueID: String
+    let patches: [Edit]
+
+    func apply(to source: Data) throws -> Data {
+        guard digest(source) == sourceExecutableSha256, !patches.isEmpty else {
+            throw InstallerError.invalid("Unsupported FTL executable; other native mods will not be overwritten.")
+        }
+        func bytes(_ hex: String) throws -> Data {
+            guard hex.count % 2 == 0 else { throw InstallerError.invalid("Invalid native patch encoding.") }
+            var data = Data(); var index = hex.startIndex
+            while index < hex.endIndex {
+                let next = hex.index(index, offsetBy: 2)
+                guard let value = UInt8(hex[index..<next], radix: 16) else { throw InstallerError.invalid("Invalid native patch byte.") }
+                data.append(value); index = next
+            }
+            return data
+        }
+        var output = source, previousStart = source.count
+        for edit in patches.sorted(by: { $0.offset > $1.offset }) {
+            let before = try bytes(edit.beforeHex), after = try bytes(edit.afterHex)
+            guard edit.offset >= 0, edit.offset + before.count <= previousStart,
+                  source[edit.offset..<(edit.offset + before.count)] == before else {
+                throw InstallerError.invalid("Native FTL patch does not match its exact source bytes.")
+            }
+            output.replaceSubrange(edit.offset..<(edit.offset + before.count), with: after)
+            previousStart = edit.offset
+        }
+        guard digest(output) == patchedExecutableSha256 else { throw InstallerError.invalid("Native FTL patch checksum failed.") }
+        return output
+    }
 }
 
 enum InstallerError: LocalizedError {

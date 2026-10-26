@@ -27,7 +27,7 @@
   },
   "locales": {
     "ru": {
-      "runtimeLocale": "ru",
+      "runtimeLocale": "ru-vnrevival",
       "phase": "editorial",
       "translatedAndEdited": 5496,
       "total": 5496,
@@ -55,7 +55,7 @@
         "editorial": "needs-review",
         "resources": "not-run",
         "package": "passed",
-        "runtime": "not-run",
+        "runtime": "needs-review",
         "screenshot-upload": "not-run",
         "screenshot-review": "not-run",
         "delivery": "passed-text-only"
@@ -78,13 +78,13 @@
       "fonts": "native Cyrillic font path is a clue, not runtime proof",
       "textures": "not-applicable: excluded by owner",
       "build": "passed: reproducible static text exports; native integration unverified",
-      "runtime": "not-run",
+      "runtime": "needs-review: basic native launch and coexistence checked; complete owner-requested QA started",
       "visual": "not-run",
       "screenshotUpload": "not-run: not requested",
       "screenshotReview": "not-run: no upload requested",
       "release": "not-run: publication not requested",
       "blocker": null,
-      "nextAction": "Requested author review and versioned text handoff complete. No further action without a new owner request; no independent review, game launch, installation or publication performed.",
+      "nextAction": "Owner-requested complete 5496-unit Russian reread and guarded in-game QA; retain original and VN native languages separately.",
       "editorial": {
         "audit": "localization/ru/audit/current.json",
         "read": 5496,
@@ -125,6 +125,18 @@
       "selfReviewStaticEvidence": {
         "path": "localization/ru/audit/self-review-static-001.json",
         "sha256": "89d047434dc831632d83fc67f81687e265eea8cd36614016dbf7d72028c25da3"
+      },
+      "nativeInstaller": {
+        "version": "1.1.0",
+        "app": "/Users/antonkrutov/Desktop/FTL/dist/FTL русский VN Installer.app",
+        "archive": "/Users/antonkrutov/Desktop/FTL/dist/FTL-ru-VN-Installer-1.1.0-macOS.zip",
+        "archiveSha256": "63ad86c9c09ffc8e2de872760c5a89dfb8b79244b48003ea9ccf4e101b7fd424",
+        "runtimeCode": "ru-vnrevival",
+        "languageName": "русский VN",
+        "officialLocalePreserved": true,
+        "installationEvidence": "App/install-verification.json",
+        "basicUIEvidence": "App/ui-verification.json",
+        "runtime": "needs-review: native launch and picker checked; complete owner-requested QA pending"
       }
     },
     "es-419": {

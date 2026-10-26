@@ -2,25 +2,15 @@
   "schemaVersion": 1,
   "uniqueID": "VNRevival.FTL.Russian",
   "sourceArchiveSha256": "2f2d7107ced7498af188016fc2944e29572d9065119482803e094fc80b306b1d",
-  "runtimeCode": "ru",
+  "runtimeCode": "ru-vnrevival",
   "languageName": "русский VN",
   "translatedSourceUnits": 5496,
   "nativeArchiveSourceUnits": 5493,
   "platformStartupUnits": "3 authored in the text delivery; native startup binding is not changed by this archive installer",
-  "expectedInstalledArchiveSha256": "ae5a9c37a7c78eb3ecd053068c1ed7dc6e0cf9b0c7f616cec636718782b37b8c",
+  "expectedInstalledArchiveSha256": "8f0f5b0229f1304b61f6e229fea5279890956ed9eb37d97d3405f6fa444118d0",
   "archiveMembersReadBack": 3218,
-  "ownCrewNameFieldsAppliedToNativeRuPools": 179,
-  "languageNeutralInlineBindings": [
-    "data/blueprints.xml",
-    "data/dlcBlueprints.xml",
-    "data/dlcEvents.xml",
-    "data/events.xml",
-    "data/events_pirate.xml",
-    "data/events_ships.xml",
-    "data/nameEvents.xml",
-    "data/newEvents.xml"
-  ],
-  "preservation": "Original English tables, other language overlays, foreign/English name pools, textures/fonts/audio and all other archive members byte-identical. Inline non-table display fields have no locale selector and use the authored Russian values in the installed mod.",
+  "ownCrewNameFieldsAppliedToSeparateNativePools": 179,
+  "preservation": "Every official overlay including data/text-ru.xml is byte-identical. Original name pools and English strings are retained. New ru-vnrevival values are separately gated; formerly inline fields retain exact English fallback values through declared native id bindings.",
   "brandingOverride": {
     "key": "language_name",
     "before": "Русский",
@@ -28,5 +18,15 @@
     "authority": "Owner request, 2026-10-26"
   },
   "runtime": "not-run",
-  "independentEditorial": "Owner-approved author self-review; no independent Russian audit claim"
+  "independentEditorial": "Owner-approved author self-review; no independent Russian audit claim",
+  "executablePatch": {
+    "path": "Contents/MacOS/FTL",
+    "file": "native-locale-patch.json",
+    "sha256": "224df87ac97a7f8ad93e9240eb4f197a7808bcb8f74797d5638efbacc88c4c68",
+    "bytes": 288579
+  },
+  "nativeInlineIdBindings": {
+    "count": 138,
+    "sha256": "5c8994c56c633671d0377e990c033eb2bd561386c1bee2112e3e25c754da0402"
+  }
 }

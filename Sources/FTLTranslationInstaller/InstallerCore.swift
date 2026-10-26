@@ -4,6 +4,7 @@ import Foundation
 struct GameInstallation: Equatable, Sendable {
     let root: URL
     var archive: URL { root.appendingPathComponent("Contents/Resources/ftl.dat") }
+    var executable: URL { root.appendingPathComponent("Contents/MacOS/FTL") }
     var backupDirectory: URL { root.deletingLastPathComponent().appendingPathComponent(".vnrevival-ftl-ru", isDirectory: true) }
 }
 
@@ -11,10 +12,31 @@ struct InstallReceipt: Codable {
     let schemaVersion: Int
     let uniqueID, gameArchivePath, originalSha256, installedSha256, backupFile, payloadSha256: String
     var state: String
+    var installedExecutableSha256: String? = nil
+    var previousArchiveSha256: String? = nil
+    var previousExecutableSha256: String? = nil
 }
 
 struct InstallerCore {
     let fileManager = FileManager.default
+    let verifyNativeSignature: (URL) throws -> Void
+
+    init(verifyNativeSignature: @escaping (URL) throws -> Void = InstallerCore.verifySignature) {
+        self.verifyNativeSignature = verifyNativeSignature
+    }
+
+    static func verifySignature(_ url: URL) throws {
+        let process = Process(), output = Pipe()
+        process.executableURL = URL(fileURLWithPath: "/usr/bin/codesign")
+        process.arguments = ["--verify", "--strict", url.path]
+        process.standardError = output
+        try process.run()
+        let error = output.fileHandleForReading.readDataToEndOfFile()
+        process.waitUntilExit()
+        guard process.terminationStatus == 0 else {
+            throw InstallerError.invalid("Native FTL signature verification failed: " + String(decoding: error, as: UTF8.self))
+        }
+    }
 
     // Steam discovery adapted from the Stardew installer; no mounted game copy.
     func detectInstallation() -> GameInstallation? {
@@ -73,10 +95,11 @@ struct InstallerCore {
     }
 
     func install(payload: URL, package: TranslationPackage, into installation: GameInstallation,
-                 failAfterReplacement: Bool = false) throws -> String {
+                 failAfterReplacement: Bool = false, failAfterExecutableReplacement: Bool = false) throws -> String {
         guard let installation = resolveInstallation(installation.root) else { throw InstallerError.invalid("Select FTL 1.6.13.") }
         try refuseRunningGame(installation)
         try regularFile(installation.archive)
+        try regularFile(installation.executable)
         let manifestBytes = try Data(contentsOf: payload.appendingPathComponent("manifest.json"))
         let manifest = try JSONDecoder().decode(PayloadManifest.self, from: manifestBytes)
         guard manifest.schemaVersion == 1, manifest.uniqueID == package.uniqueID,
@@ -100,6 +123,22 @@ struct InstallerCore {
             }
             replacements[member.path] = bytes
         }
+        let nativeMember = manifest.executablePatch
+        guard nativeMember.path == "Contents/MacOS/FTL", !nativeMember.file.contains("/"),
+              !nativeMember.file.contains("\\"), !nativeMember.file.hasPrefix(".") else {
+            throw InstallerError.invalid("Unsafe native FTL patch path.")
+        }
+        let nativeFile = payload.appendingPathComponent(nativeMember.file)
+        try regularFile(nativeFile)
+        let nativeBytes = try Data(contentsOf: nativeFile)
+        guard nativeBytes.count == nativeMember.bytes, digest(nativeBytes) == nativeMember.sha256 else {
+            throw InstallerError.invalid("Native FTL patch checksum failed.")
+        }
+        let native = try JSONDecoder().decode(ExecutablePatch.self, from: nativeBytes)
+        guard native.uniqueID == "VNRevival.FTL.NativeLocale", native.runtimeCode == package.runtimeCode,
+              native.sourceExecutableSha256 == package.sourceExecutableSha256 else {
+            throw InstallerError.invalid("The native FTL patch does not match its language package.")
+        }
         let directory = installation.backupDirectory
         if fileManager.fileExists(atPath: directory.path) {
             let attributes = try directory.resourceValues(forKeys: [.isDirectoryKey, .isSymbolicLinkKey])
@@ -115,19 +154,26 @@ struct InstallerCore {
         let receiptURL = directory.appendingPathComponent("receipt.json")
         let current = try Data(contentsOf: installation.archive)
         let currentHash = digest(current)
+        let currentExecutable = try Data(contentsOf: installation.executable)
+        let currentExecutableHash = digest(currentExecutable)
         var previous: InstallReceipt?
         if fileManager.fileExists(atPath: receiptURL.path) {
             try regularFile(receiptURL)
             let receipt = try JSONDecoder().decode(InstallReceipt.self, from: Data(contentsOf: receiptURL))
-            guard receipt.schemaVersion == 1, receipt.uniqueID == package.uniqueID,
+            guard [1, 2].contains(receipt.schemaVersion), receipt.uniqueID == package.uniqueID,
                   receipt.gameArchivePath == installation.archive.path,
                   receipt.originalSha256 == package.sourceArchiveSha256,
                   receipt.backupFile == "original-\(package.sourceArchiveSha256).dat",
                   ["prepared", "installed"].contains(receipt.state) else { throw InstallerError.invalid("The existing backup is not owned by this FTL package.") }
             previous = receipt
         }
-        guard currentHash == package.sourceArchiveSha256 || currentHash == previous?.installedSha256 else {
+        guard currentHash == package.sourceArchiveSha256 || currentHash == previous?.installedSha256
+                || (previous?.state == "prepared" && currentHash == previous?.previousArchiveSha256) else {
             throw InstallerError.invalid("FTL resources differ from the supported original or our recorded installation. Other mods will not be overwritten.")
+        }
+        guard currentExecutableHash == package.sourceExecutableSha256 || currentExecutableHash == previous?.installedExecutableSha256
+                || (previous?.state == "prepared" && currentExecutableHash == previous?.previousExecutableSha256) else {
+            throw InstallerError.invalid("FTL executable differs from the supported original or our recorded native patch. Other native mods will not be overwritten.")
         }
         let backup = directory.appendingPathComponent("original-\(package.sourceArchiveSha256).dat")
         let source: Data
@@ -143,25 +189,66 @@ struct InstallerCore {
         }
         let patched = try SILArchive(source).replacing(replacements)
         let installedHash = digest(patched)
-        if currentHash == installedHash, previous?.state == "installed", previous?.payloadSha256 == digest(manifestBytes) {
+        let executableBackup = directory.appendingPathComponent("original-executable-\(package.sourceExecutableSha256).bin")
+        let sourceExecutable: Data
+        if fileManager.fileExists(atPath: executableBackup.path) {
+            try regularFile(executableBackup)
+            sourceExecutable = try Data(contentsOf: executableBackup)
+            guard digest(sourceExecutable) == package.sourceExecutableSha256 else { throw InstallerError.invalid("The original FTL executable backup checksum failed.") }
+        } else {
+            guard currentExecutableHash == package.sourceExecutableSha256 else { throw InstallerError.invalid("The original FTL executable backup is missing.") }
+            sourceExecutable = currentExecutable
+            try sourceExecutable.write(to: executableBackup, options: .withoutOverwriting)
+            guard digest(try Data(contentsOf: executableBackup)) == package.sourceExecutableSha256 else { throw InstallerError.invalid("FTL executable backup verification failed.") }
+        }
+        let patchedExecutable = try native.apply(to: sourceExecutable)
+        let installedExecutableHash = digest(patchedExecutable)
+        let nativeStaging = directory.appendingPathComponent("native-\(UUID().uuidString)")
+        try fileManager.createDirectory(at: nativeStaging, withIntermediateDirectories: false)
+        defer { try? fileManager.removeItem(at: nativeStaging) }
+        let stagedExecutable = nativeStaging.appendingPathComponent("FTL")
+        try patchedExecutable.write(to: stagedExecutable, options: .withoutOverwriting)
+        try fileManager.setAttributes([.posixPermissions: 0o755], ofItemAtPath: stagedExecutable.path)
+        try verifyNativeSignature(stagedExecutable)
+        if currentHash == installedHash, currentExecutableHash == installedExecutableHash,
+           previous?.state == "installed", previous?.payloadSha256 == digest(manifestBytes) {
             return installedHash // Verified backup, payload and installed bytes; no repeated writes.
         }
         let oldReceipt = try? Data(contentsOf: receiptURL)
-        var receipt = InstallReceipt(schemaVersion: 1, uniqueID: package.uniqueID, gameArchivePath: installation.archive.path,
+        var receipt = InstallReceipt(schemaVersion: 2, uniqueID: package.uniqueID, gameArchivePath: installation.archive.path,
                                      originalSha256: package.sourceArchiveSha256, installedSha256: installedHash,
                                      backupFile: backup.lastPathComponent, payloadSha256: digest(manifestBytes), state: "prepared")
+        receipt.installedExecutableSha256 = installedExecutableHash
+        receipt.previousArchiveSha256 = currentHash
+        receipt.previousExecutableSha256 = currentExecutableHash
         try JSONEncoder().encode(receipt).write(to: receiptURL, options: .atomic)
         var replaced = false
+        var executableReplaced = false
         do {
             try refuseRunningGame(installation)
             guard digest(try Data(contentsOf: installation.archive)) == currentHash else { throw InstallerError.invalid("FTL changed while preparing the translation.") }
-            try atomicReplace(patched, at: installation.archive)
-            replaced = true
+            guard digest(try Data(contentsOf: installation.executable)) == currentExecutableHash else { throw InstallerError.invalid("FTL executable changed while preparing the translation.") }
+            if currentHash != installedHash {
+                try atomicReplace(patched, at: installation.archive)
+                replaced = true
+            }
             if failAfterReplacement { throw InstallerError.invalid("Injected failure after archive replacement.") }
+            if currentExecutableHash != installedExecutableHash {
+                try atomicReplace(patchedExecutable, at: installation.executable)
+                executableReplaced = true
+            }
+            if failAfterExecutableReplacement { throw InstallerError.invalid("Injected failure after executable replacement.") }
             guard digest(try Data(contentsOf: installation.archive)) == installedHash else { throw InstallerError.invalid("Installed FTL checksum failed.") }
+            guard digest(try Data(contentsOf: installation.executable)) == installedExecutableHash else { throw InstallerError.invalid("Installed FTL executable checksum failed.") }
             receipt.state = "installed"
             try JSONEncoder().encode(receipt).write(to: receiptURL, options: .atomic)
         } catch {
+            if executableReplaced {
+                guard digest(try Data(contentsOf: installation.executable)) == installedExecutableHash else {
+                    throw InstallerError.invalid("FTL executable was externally changed after replacement; original backups retained and automatic rollback withheld.")
+                }
+                try atomicReplace(currentExecutable, at: installation.executable)
+            }
             if replaced {
                 guard digest(try Data(contentsOf: installation.archive)) == installedHash else {
                     throw InstallerError.invalid("FTL was changed externally after installation. The verified original backup is retained; automatic rollback was withheld.")

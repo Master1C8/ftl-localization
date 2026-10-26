@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "siteLocale": "ru",
-  "runtimeCode": "ru",
+  "runtimeCode": "ru-vnrevival",
   "languageCodes": [
-    "ru"
+    "ru-vnrevival"
   ],
   "nativeLanguageName": "русский VN",
   "uniqueID": "VNRevival.FTL.Russian",
@@ -33,5 +33,6 @@
     "chooseGameButton": "Choose game…",
     "retryButton": "Retry",
     "waitHint": "This may take a few minutes"
-  }
+  },
+  "sourceExecutableSha256": "3bf3ea9dedc7a22b3ca3661cd7a6a2e4e218f5cadc96d23991517393f33b3003"
 }

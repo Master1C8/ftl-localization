@@ -1,0 +1,26 @@
+{
+  "status": "basic-native-picker-check-passed",
+  "runtimeCode": "ru-vnrevival",
+  "officialEntry": "Русский",
+  "newEntry": "русский VN",
+  "allElevenEntriesVisible": true,
+  "selectionPersisted": true,
+  "images": [
+    {
+      "path": "/Users/antonkrutov/Desktop/FTL/dist/validation/ru-installer/ru-02-native-language-picker.png",
+      "sha256": "75f7f71f80a99072364879daf6dafb5eb4cd022ad584df01d302a60a0292418e",
+      "width": 4718592,
+      "height": 4292935744,
+      "role": "Native selector visibly contains all 10 built-in entries and separate Russian VN"
+    },
+    {
+      "path": "/Users/antonkrutov/Desktop/FTL/dist/validation/ru-installer/ru-03-vn-options.png",
+      "sha256": "5187734667b1c0134a4b6bd461aec34bc6c3f1e9827e3665157545e2bc69720e",
+      "width": 4718592,
+      "height": 4292935744,
+      "role": "Options after choosing Russian VN; Cyrillic visible; broad layout review pending"
+    }
+  ],
+  "acceptedChrome": "Unmodified native FTL titlebar, including native capture/status control; no annotation added.",
+  "visualScope": "Native selector labels and basic Cyrillic only; not complete visual QA, not uploaded/gallery acceptance."
+}

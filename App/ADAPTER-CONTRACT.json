@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "principle": "Every official locale retains its ID, display name, selector entry and content. A backup is not a substitute for coexistence.",
+  "siteLocale": "ru",
+  "nativeRuntimeCode": "ru-vnrevival",
+  "nativeDisplayName": "русский VN",
+  "officialRuntimeCode": "ru",
+  "officialDisplayName": "Русский",
+  "regressions": [
+    "All 10 built-in native entries remain in their original order; one new entry appended.",
+    "Official data/text-ru.xml and the eight other official overlays are byte-identical to the supported source.",
+    "Original English and official crew-name pools are retained; our pools use only ru-vnrevival.",
+    "Formerly inline display values retain exact English fallback; our values are selected only by the separate locale.",
+    "Native picker shows both Russian choices, activates them independently and retains selection after restart.",
+    "Failure between archive and executable writes restores both prior files; a prepared mixed state can continue.",
+    "Unknown archive/native mods are rejected at the intended ownership boundary; saves are never installer targets."
+  ],
+  "transactionBoundary": "Each file replacement is atomic; the pair is journaled and recoverable, not one filesystem transaction. An interrupted archive-first state retains valid original official locales.",
+  "authorization": "Game launch authorized; do not close an actively used owner session without permission."
+}

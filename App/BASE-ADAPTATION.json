@@ -19,8 +19,9 @@
   "gameSpecificChanges": [
     "FTL archive version/hash guard and append/index replacement with complete member readback.",
     "Verified original archive backup, atomic replacement, interrupted-replacement journal and safe repeat installs.",
-    "Native ru slot displays русский VN; the original official pack remains recoverable in the verified backup.",
-    "No downloaded dependency, model service, game copy, installer language wizard or save writes."
+    "No downloaded dependency, model service, game copy, installer language wizard or save writes.",
+    "Separate native ru-vnrevival selector entry, retaining all 10 official entries and every official overlay including Russian.",
+    "Pinned signed executable delta extends the native vector by one entry. Both resource archive and original executable are backed up; prepared-journal continuation and rollback cover both writes."
   ],
   "scope": "Current owner requests Russian installer, modification of the existing Steam installation, and launch. Other locales remain text-only background work."
 }

@@ -20,7 +20,7 @@ private func archive(_ members: [(String, Data)]) -> Data {
 }
 
 private struct Fixture {
-    let root: URL, game: GameInstallation, payload: URL, package: TranslationPackage, source: Data
+    let root: URL, game: GameInstallation, payload: URL, package: TranslationPackage, source: Data, sourceExecutable: Data
     init() throws {
         root = FileManager.default.temporaryDirectory.resolvingSymlinksInPath().appendingPathComponent("ftl-installer-test-" + UUID().uuidString)
         game = GameInstallation(root: root.appendingPathComponent("FTL.app"))
@@ -28,19 +28,26 @@ private struct Fixture {
         try FileManager.default.createDirectory(at: game.root.appendingPathComponent("Contents/MacOS"), withIntermediateDirectories: true)
         try FileManager.default.createDirectory(at: game.archive.deletingLastPathComponent(), withIntermediateDirectories: true)
         try FileManager.default.createDirectory(at: payload, withIntermediateDirectories: true)
-        try Data().write(to: game.root.appendingPathComponent("Contents/MacOS/FTL"))
+        sourceExecutable = Data("native original fixture".utf8)
+        try sourceExecutable.write(to: game.executable)
         let plist: [String: String] = ["CFBundleExecutable": "FTL", "CFBundleShortVersionString": "1.6.13"]
         try PropertyListSerialization.data(fromPropertyList: plist, format: .xml, options: 0).write(to: game.root.appendingPathComponent("Contents/Info.plist"))
         source = archive([("data/text-ru.xml", Data("official Russian".utf8)), ("img/unchanged.png", Data([1, 2, 3, 4])), ("data/text_misc.xml", Data("English".utf8))])
         try source.write(to: game.archive)
         let config = try TranslationPackage.load(from: InstallerResources.urls().config)
-        package = TranslationPackage(schemaVersion: 1, siteLocale: "ru", runtimeCode: "ru", nativeLanguageName: "русский VN",
-            uniqueID: config.uniqueID, steamAppID: "212680", languageCodes: ["ru"], gameVersion: "1.6.13",
-            sourceArchiveSha256: digest(source), copy: config.copy)
+        package = TranslationPackage(schemaVersion: 1, siteLocale: "ru", runtimeCode: "ru-vnrevival", nativeLanguageName: "русский VN",
+            uniqueID: config.uniqueID, steamAppID: "212680", languageCodes: ["ru-vnrevival"], gameVersion: "1.6.13",
+            sourceArchiveSha256: digest(source), sourceExecutableSha256: digest(sourceExecutable), copy: config.copy)
         let target = Data("our русский VN".utf8)
         try target.write(to: payload.appendingPathComponent("ru.xml"))
+        let nativeTarget = Data("native target fixture".utf8)
+        let native = ExecutablePatch(sourceExecutableSha256: digest(sourceExecutable), patchedExecutableSha256: digest(nativeTarget),
+            runtimeCode: "ru-vnrevival", uniqueID: "VNRevival.FTL.NativeLocale",
+            patches: [.init(offset: 0, beforeHex: sourceExecutable.map { String(format: "%02x", $0) }.joined(), afterHex: nativeTarget.map { String(format: "%02x", $0) }.joined())])
+        let nativeBytes = try JSONEncoder().encode(native)
+        try nativeBytes.write(to: payload.appendingPathComponent("native.json"))
         let manifest = PayloadManifest(schemaVersion: 1, uniqueID: package.uniqueID, sourceArchiveSha256: package.sourceArchiveSha256,
-            runtimeCode: "ru", languageName: "русский VN", members: [.init(path: "data/text-ru.xml", file: "ru.xml", sha256: digest(target), bytes: target.count)], translatedSourceUnits: 5496)
+            runtimeCode: "ru-vnrevival", languageName: "русский VN", members: [.init(path: "data/text-ru.xml", file: "ru.xml", sha256: digest(target), bytes: target.count)], executablePatch: .init(path: "Contents/MacOS/FTL", file: "native.json", sha256: digest(nativeBytes), bytes: nativeBytes.count), translatedSourceUnits: 5496)
         try JSONEncoder().encode(manifest).write(to: payload.appendingPathComponent("manifest.json"))
     }
     func clean() { try? FileManager.default.removeItem(at: root) }
@@ -61,7 +68,7 @@ private struct Fixture {
 
 @Test func installPreservesOriginalAndRepeatsWithoutWriting() throws {
     let fixture = try Fixture(); defer { fixture.clean() }
-    let core = InstallerCore()
+    let core = InstallerCore(verifyNativeSignature: { _ in })
     let save = fixture.root.appendingPathComponent("continue.sav")
     try Data("untouched player save".utf8).write(to: save)
     let hash = try core.install(payload: fixture.payload, package: fixture.package, into: fixture.game)
@@ -78,11 +85,12 @@ private struct Fixture {
 
 @Test func replacementFailureRestoresExactPriorStateAndContinues() throws {
     let fixture = try Fixture(); defer { fixture.clean() }
-    let core = InstallerCore()
+    let core = InstallerCore(verifyNativeSignature: { _ in })
     #expect(throws: (any Error).self) {
         try core.install(payload: fixture.payload, package: fixture.package, into: fixture.game, failAfterReplacement: true)
     }
     #expect(try Data(contentsOf: fixture.game.archive) == fixture.source)
+    #expect(try Data(contentsOf: fixture.game.executable) == fixture.sourceExecutable)
     #expect(!FileManager.default.fileExists(atPath: fixture.game.backupDirectory.appendingPathComponent("receipt.json").path))
     let installed = try core.install(payload: fixture.payload, package: fixture.package, into: fixture.game)
     #expect(digest(try Data(contentsOf: fixture.game.archive)) == installed)
@@ -97,7 +105,7 @@ private struct Fixture {
 
 @Test func foreignModAndBadPayloadAreRejectedAtTheirBoundaries() throws {
     let fixture = try Fixture(); defer { fixture.clean() }
-    let core = InstallerCore()
+    let core = InstallerCore(verifyNativeSignature: { _ in })
     let foreign = fixture.source + Data("another mod".utf8)
     try foreign.write(to: fixture.game.archive)
     do {
@@ -111,5 +119,40 @@ private struct Fixture {
         _ = try core.install(payload: fixture.payload, package: fixture.package, into: fixture.game)
         Issue.record("Corrupt payload accepted")
     } catch { #expect(error.localizedDescription.contains("Translation checksum failed")) }
+    #expect(try Data(contentsOf: fixture.game.archive) == fixture.source)
+}
+
+@Test func bothFileFailureAndMixedPreparedContinuation() throws {
+    let fixture = try Fixture(); defer { fixture.clean() }
+    // Only platform signature verification is replaced in synthetic fixtures.
+    // Byte guards, staging, both real file writes, journal and rollback remain real.
+    let core = InstallerCore(verifyNativeSignature: { _ in })
+    #expect(throws: (any Error).self) {
+        try core.install(payload: fixture.payload, package: fixture.package, into: fixture.game, failAfterExecutableReplacement: true)
+    }
+    #expect(try Data(contentsOf: fixture.game.archive) == fixture.source)
+    #expect(try Data(contentsOf: fixture.game.executable) == fixture.sourceExecutable)
+    let installed = try core.install(payload: fixture.payload, package: fixture.package, into: fixture.game)
+    let receiptURL = fixture.game.backupDirectory.appendingPathComponent("receipt.json")
+    var receipt = try JSONDecoder().decode(InstallReceipt.self, from: Data(contentsOf: receiptURL))
+    receipt.state = "prepared"
+    receipt.previousExecutableSha256 = fixture.package.sourceExecutableSha256
+    try JSONEncoder().encode(receipt).write(to: receiptURL)
+    // Exact partial state: new archive committed, old executable remains.
+    try fixture.sourceExecutable.write(to: fixture.game.executable)
+    #expect(try core.install(payload: fixture.payload, package: fixture.package, into: fixture.game) == installed)
+    #expect(digest(try Data(contentsOf: fixture.game.executable)) == receipt.installedExecutableSha256)
+}
+
+@Test func foreignNativeExecutableIsPreserved() throws {
+    let fixture = try Fixture(); defer { fixture.clean() }
+    let foreign = Data("another native mod".utf8)
+    try foreign.write(to: fixture.game.executable)
+    let core = InstallerCore(verifyNativeSignature: { _ in })
+    do {
+        _ = try core.install(payload: fixture.payload, package: fixture.package, into: fixture.game)
+        Issue.record("Foreign native code was accepted")
+    } catch { #expect(error.localizedDescription.contains("Other native mods will not be overwritten")) }
+    #expect(try Data(contentsOf: fixture.game.executable) == foreign)
     #expect(try Data(contentsOf: fixture.game.archive) == fixture.source)
 }

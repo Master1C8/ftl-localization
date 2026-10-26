@@ -109,7 +109,7 @@ enum InstallerCLI {
                 guard manifest.uniqueID == package.uniqueID, manifest.languageName == package.nativeLanguageName else {
                     throw InstallerError.invalid("The bundled translation does not match its configuration.")
                 }
-                for member in manifest.members {
+                for member in manifest.members + [manifest.executablePatch] {
                     guard !member.file.contains("/"), !member.file.contains("\\"), !member.file.hasPrefix(".") else {
                         throw InstallerError.invalid("Unsafe bundled payload path.")
                     }
