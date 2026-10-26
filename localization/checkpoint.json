@@ -653,9 +653,11 @@
       ],
       "model": "gpt-6.1-sol",
       "reasoning": "high",
-      "state": "prepared-waiting-parent",
+      "state": "waiting-original-queue",
       "sharedDeferredConcurrencyBound": 3,
-      "mainQueueUnchanged": true
+      "mainQueueUnchanged": true,
+      "observerPid": 57606,
+      "launchReceipt": "localization/cli-runs/20261026T000324Z-sol-fil-review/launch-receipt.json"
     },
     "authorResultContract": "localization/author-result-contract.json"
   }
