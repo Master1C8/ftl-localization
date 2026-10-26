@@ -125,6 +125,12 @@ static BOOL asciiPath(const char *s,BOOL member) {
 static void payloadFile(WCHAR *out,const Member *m) {
     WCHAR name[100]; MultiByteToWideChar(CP_UTF8,MB_ERR_INVALID_CHARS,m->file,-1,name,100); pathJoin(out,packageRoot,name);
 }
+static BOOL fontMember(const char *path) {
+    static const char *allowed[]={"fonts/HL1.font","fonts/HL2.font","fonts/JustinFont10.font","fonts/JustinFont11Bold.font",
+        "fonts/JustinFont12Bold.font","fonts/JustinFont8.font","fonts/c&c.font","fonts/c&cnew.font","fonts/num_font.font"};
+    for(size_t i=0;i<sizeof(allowed)/sizeof(*allowed);i++)if(!strcmp(path,allowed[i]))return TRUE;
+    return FALSE;
+}
 static BOOL loadPackage(Package *p) {
     WCHAR path[PATH_CAP]; pathJoin(path,packageRoot,L"manifest.bin");
     p->raw=readFile(path,&p->length); if(!p->raw) return FALSE;
@@ -141,7 +147,8 @@ static BOOL loadPackage(Package *p) {
         if(!nameLength || nameLength>=sizeof(m->path)||!fileLength||fileLength>=sizeof(m->file)||at+80+nameLength+fileLength>p->length||m->index>=p->archiveCount||!m->size) return fail(L"Unsafe FTL member metadata.");
         memcpy(m->before,b+at+16,32);memcpy(m->after,b+at+48,32);at+=80;
         memcpy(m->path,b+at,nameLength);at+=nameLength;memcpy(m->file,b+at,fileLength);at+=fileLength;
-        if(!asciiPath(m->path,TRUE)||!asciiPath(m->file,FALSE)||strncmp(m->path,"data/",5)||strstr(m->path,"data/text-")) return fail(L"Unsafe FTL payload path or official overlay replacement.");
+        BOOL font=fontMember(m->path);
+        if((!font&&!asciiPath(m->path,TRUE))||!asciiPath(m->file,FALSE)||(!font&&strncmp(m->path,"data/",5))||strstr(m->path,"data/text-")) return fail(L"Unsafe FTL payload path or official overlay replacement.");
         if(i && p->member[i-1].index>=m->index) return fail(L"Duplicate or unordered FTL members.");
         payloadFile(path,m);
         if(!hasHash(path,m->after)) return fail(L"Translation payload checksum failed: %hs",m->file);

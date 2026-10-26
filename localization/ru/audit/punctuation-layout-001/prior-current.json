@@ -1,0 +1,510 @@
+{
+  "acceptedInputs": {
+    "locale": "ru",
+    "totalUnits": 5496,
+    "translatedUnits": 5496,
+    "complete": true,
+    "batches": [
+      {
+        "path": "localization/ru/batches/001-special-puzzles.json",
+        "sha256": "0a0e2eb4d3953444863aada5fec1b840fdc0dd4b5b04c4ac9bf9dd8e2e03a2b4",
+        "entries": 61
+      },
+      {
+        "path": "localization/ru/batches/002-special-dynamic.json",
+        "sha256": "57606c3fa89afb5b1f4699b332489033219f844e930773ef4fd7dd00e51c6484",
+        "entries": 53
+      },
+      {
+        "path": "localization/ru/batches/003-special-slug-voice.json",
+        "sha256": "20c4c9f4268da7a5284323e3ae110668b509c44f4ce31e19695f81a33ce0cba3",
+        "entries": 98
+      },
+      {
+        "path": "localization/ru/batches/004-special-format-a.json",
+        "sha256": "380ae8c2421872d7a192926bf2e28bbfb5f8badd3328a06b41e1d97d7622734d",
+        "entries": 95
+      },
+      {
+        "path": "localization/ru/batches/005-special-format-b.json",
+        "sha256": "602c178d57d19e8b8dbc81a0708e1cf06e87efe405016a732361d3e1e581e6c5",
+        "entries": 95
+      },
+      {
+        "path": "localization/ru/batches/006-special-format-c.json",
+        "sha256": "5b5b96b6bf3622a6818fd52393a62d21e3f1bd323d395480d0a81d06fc00a868",
+        "entries": 72
+      },
+      {
+        "path": "localization/ru/batches/007-special-crew-names.json",
+        "sha256": "e505b1d23a7b44bda476b8cd3ef6fe895f642001332980ea2c06b061fc4368d8",
+        "entries": 179
+      },
+      {
+        "path": "localization/ru/batches/008-special-achievements.json",
+        "sha256": "953f7859cce72cb4c886911aa966f09b650fffd888ae91f01636d4ed23bad7fa",
+        "entries": 104
+      },
+      {
+        "path": "localization/ru/batches/009-special-ship-names.json",
+        "sha256": "a7851ff9ff7d2e0199d027d64b28d238ed93c99f0b5f0014f2c7e9f08b327b19",
+        "entries": 122
+      },
+      {
+        "path": "localization/ru/batches/010-sectors-tooltips-tutorial-platform.json",
+        "sha256": "e943bc71020b1b858f495038ab7d4c861751d364be0030fa117c7f52f881c7ca",
+        "entries": 107
+      },
+      {
+        "path": "localization/ru/batches/011-interface-a.json",
+        "sha256": "857a47d9d2887e9cab86e6b69dfdc5863548a211f0dacf8f10bdb48766c4de95",
+        "entries": 150
+      },
+      {
+        "path": "localization/ru/batches/012-interface-b.json",
+        "sha256": "a3f6bb7f5d0e4798db387510b5762e0aa7ff04d3a9c907554c53c406ad7ef2ec",
+        "entries": 160
+      },
+      {
+        "path": "localization/ru/batches/013-interface-c.json",
+        "sha256": "728cc73120a53ad758b95504b26862f8cabc7dbb64d760442e318aab53bac366",
+        "entries": 170
+      },
+      {
+        "path": "localization/ru/batches/014-interface-d.json",
+        "sha256": "3339224072bf4f1ff572411cc5301dff0d24af89d72e8249fa002a4c9bb6ca79",
+        "entries": 140
+      },
+      {
+        "path": "localization/ru/batches/015-interface-e-credits.json",
+        "sha256": "bdb1f1cf44cb0cdd77e73805dbf6ecc9d3afe81b6858e46fe7a69544ea0a5ae2",
+        "entries": 159
+      },
+      {
+        "path": "localization/ru/batches/016-equipment-augments-species.json",
+        "sha256": "843a72e1e01d4b13a1951e70d00422909b889eb2c8583b1376ed22a1fefa0312",
+        "entries": 110
+      },
+      {
+        "path": "localization/ru/batches/017-equipment-drones-ship-classes-a.json",
+        "sha256": "0ca9533cfd55ced4c1b5bbf1f2b06902c5e1e46bf178075f63564442b9c0ac60",
+        "entries": 120
+      },
+      {
+        "path": "localization/ru/batches/018-equipment-systems-beams-bombs-a.json",
+        "sha256": "c93d82bf1eefde62cb3d29fd1dedc63a2588229f8eb413c652dca7492b53510d",
+        "entries": 130
+      },
+      {
+        "path": "localization/ru/batches/019-equipment-bombs-ion-lasers-missiles-flak.json",
+        "sha256": "d122e80a663cd8178873b13a3758ff0433853d988fa8de8e1fcc06107d1cbe55",
+        "entries": 155
+      },
+      {
+        "path": "localization/ru/batches/020-inline-data-and-diagnostics.json",
+        "sha256": "4d22ad592f4f46ee4c7fb9d836eb39adce9324948b66a097e30f2858864a31ea",
+        "entries": 98
+      },
+      {
+        "path": "localization/ru/batches/021-events-asb-and-rebel-store.json",
+        "sha256": "1d31daf97677e4f0778063f3974c5e9880c7e68d9409447b1dec1948406e6dc3",
+        "entries": 39
+      },
+      {
+        "path": "localization/ru/batches/022-events-lanius-a.json",
+        "sha256": "d180d877dc81e8a78abf3f6ec5192673c7935d3cdac01db9cd8d36788cd61d24",
+        "entries": 110
+      },
+      {
+        "path": "localization/ru/batches/023-events-lanius-b.json",
+        "sha256": "2f734772dfdf51f023e6b85197c324462b39b7fd82ab11d4d9ee21fa6f02e9fc",
+        "entries": 165
+      },
+      {
+        "path": "localization/ru/batches/024-events-lanius-shared-rescue.json",
+        "sha256": "4eca879ba6c3494e300f57172a503c55564b52db33d1b84bd8ce891e8097bc01",
+        "entries": 10
+      },
+      {
+        "path": "localization/ru/batches/025-events-rescues-and-asteroids.json",
+        "sha256": "ed80d56bc72a6d0c7606c6f3f16411275323f551dc197082b29f82ac50ba6ab1",
+        "entries": 134
+      },
+      {
+        "path": "localization/ru/batches/026-events-stations-and-distress.json",
+        "sha256": "553c82a142d624dfe51e6573d065903d558198d528a9054245ec6944e4dde94d",
+        "entries": 80
+      },
+      {
+        "path": "localization/ru/batches/027-events-pony-escort-and-ghosts.json",
+        "sha256": "3f4034539a07acc6f49f7a8c215cabb1cc16a40d3daeb9a8b8b85358c22d3847",
+        "entries": 65
+      },
+      {
+        "path": "localization/ru/batches/028-events-ghosts-and-hidden-bases.json",
+        "sha256": "a5f6a13ce996421db95871b11e3fc8def29fba9e79836a30a12569901ff8c73d",
+        "entries": 57
+      },
+      {
+        "path": "localization/ru/batches/029-events-merchants-and-pirates.json",
+        "sha256": "b956f8c5acd748269473a4669037489dfc5ba4cfa1709032d809cf44a14a2164",
+        "entries": 78
+      },
+      {
+        "path": "localization/ru/batches/030-events-quests-and-stations.json",
+        "sha256": "d010834f825f9c0c4ca1550bf996c1e9e0c3bd9b6b20f601c18f82de97774236",
+        "entries": 94
+      },
+      {
+        "path": "localization/ru/batches/031-events-stranded-tutorial-and-crystal.json",
+        "sha256": "c2ac9a0ec6808b79a8582f634ec20bc5cae1175402578941bb34bcdc7b4d63b2",
+        "entries": 41
+      },
+      {
+        "path": "localization/ru/batches/032-events-encounters-and-surrenders.json",
+        "sha256": "164e2706ffff4cee3ba2123ae965b49ce99f2d52d97e6caa73321a3903153332",
+        "entries": 116
+      },
+      {
+        "path": "localization/ru/batches/033-events-final-stand.json",
+        "sha256": "8d4c2e45b1dac1e47d6c9499d581abbb88321cc05a57dc7474afc9937ae86a9a",
+        "entries": 24
+      },
+      {
+        "path": "localization/ru/batches/034-events-fleets-and-repairs.json",
+        "sha256": "1f5bdf93a0c438c433501c8fcd97e8611046071a533e61d56cf06afd562243c2",
+        "entries": 41
+      },
+      {
+        "path": "localization/ru/batches/035-events-crystal-cache-and-contact.json",
+        "sha256": "0695137bc9dc9fb0efac3cb1f473b81f85b7885eff42092347b20a16067b51f4",
+        "entries": 104
+      },
+      {
+        "path": "localization/ru/batches/036-special-crystal-translator-and-engi-union.json",
+        "sha256": "a2e40b046bc7761f50d20e52447ebcdca4c28a1e45ebdeaabda25c7391692011",
+        "entries": 16
+      },
+      {
+        "path": "localization/ru/batches/037-events-crystal-culture.json",
+        "sha256": "f2e17631051151f86ab8d55ea760fae8d8e1c93b0305d67bdc45138628ab77b7",
+        "entries": 60
+      },
+      {
+        "path": "localization/ru/batches/038-events-engi-distress-and-technology.json",
+        "sha256": "b2558d1112b83c449fc653f5a9853d948b0b59bd5318f4bb6130acedc8389225",
+        "entries": 71
+      },
+      {
+        "path": "localization/ru/batches/039-events-engi-virus-and-stealth.json",
+        "sha256": "39c5974b5c4e313a7c6626fe33c1e5d9728c08de729d25054dc8c2a339f0c822",
+        "entries": 74
+      },
+      {
+        "path": "localization/ru/batches/040-events-fuel-rescue-and-rocks.json",
+        "sha256": "bc1276056099e1d8fa266f06fc3fd4b3dc599b7d6e33b3da07efbb4344ec52b9",
+        "entries": 71
+      },
+      {
+        "path": "localization/ru/batches/041-events-fuel-trade-and-waiting.json",
+        "sha256": "ec23e6bd667583322ad333e579f8e3dc77eda6c0d4b6bf2af0def14aa968c6e1",
+        "entries": 78
+      },
+      {
+        "path": "localization/ru/batches/042-events-waiting-and-mantis.json",
+        "sha256": "3d23550a8763d9ef54dd58362cb5453f2581b64eae561422bd17fa48ab5ff288",
+        "entries": 67
+      },
+      {
+        "path": "localization/ru/batches/043-events-mantis-gamble-and-thief.json",
+        "sha256": "3bc5e5c888f83dc9162732e9a1a217e8321148ff443a1b70f7dd4bdbb0eeb868",
+        "entries": 45
+      },
+      {
+        "path": "localization/ru/batches/044-events-mantis-encounters.json",
+        "sha256": "3a501d3e0c4915925e1b8ddbeeb90543207a3379468abd44ee0285677d6bb594",
+        "entries": 49
+      },
+      {
+        "path": "localization/ru/batches/045-events-nebula-scouts.json",
+        "sha256": "4f0483afbb93210afbe3a776b8c0eb4d78dc6a6b8bd3dfde12fd72e8e093ad92",
+        "entries": 51
+      },
+      {
+        "path": "localization/ru/batches/046-events-nebula-and-storms.json",
+        "sha256": "9fbfd4104a19877310028fb6934b863a8e93e07dbd0ca3845bf96735c9a86e05",
+        "entries": 103
+      },
+      {
+        "path": "localization/ru/batches/047-events-pirates-and-slavers.json",
+        "sha256": "c8a7ff47fdaf1fd18aec9b4cb26b9c421a22fad57cbc3ce206a03e195304cfae",
+        "entries": 47
+      },
+      {
+        "path": "localization/ru/batches/048-events-automated-ships-and-caches.json",
+        "sha256": "bde914a63543daf2ad72f4292af49e0b50ef6fcf4ddfb27ae8358ff102669618",
+        "entries": 74
+      },
+      {
+        "path": "localization/ru/batches/049-events-rebel-fleet-and-rocks.json",
+        "sha256": "4c40baadb51044cfec900efd848b677de2150bf9ca6ee2160281444b773f05c9",
+        "entries": 76
+      },
+      {
+        "path": "localization/ru/batches/050-events-rock-religion-marriage-and-mine.json",
+        "sha256": "6e5e46a39b5e670c6ab18e6b8d46a68ea54f8c1f19d1af43effc9f2b476cd1ed",
+        "entries": 98
+      },
+      {
+        "path": "localization/ru/batches/051-events-rock-encounters.json",
+        "sha256": "bbccef1ff6ae1ab418b2596d6fb38ec1f1339e20bb3708dbac67ba385a4940de",
+        "entries": 52
+      },
+      {
+        "path": "localization/ru/batches/052-events-ship-aftermath-a.json",
+        "sha256": "5ad14ea6f95f696076023166ccd756491a41a648a94191b07f80392cce1a431b",
+        "entries": 76
+      },
+      {
+        "path": "localization/ru/batches/053-events-ship-aftermath-b.json",
+        "sha256": "f7de10f39f8b0353bfb28065e506e297ec81e6b6bf27bca39835802259379c99",
+        "entries": 74
+      },
+      {
+        "path": "localization/ru/batches/054-events-ship-aftermath-and-battlefield.json",
+        "sha256": "3cfa0550e6809a3de856285b4253e447f634ddefe33330bd2d211978fee9a30a",
+        "entries": 66
+      },
+      {
+        "path": "localization/ru/batches/055-events-slug-extortion-and-trade.json",
+        "sha256": "978566f36290858efc39ebddc4223096cdea700f5d01e303c19a00a9c2e2f062",
+        "entries": 84
+      },
+      {
+        "path": "localization/ru/batches/056-events-slug-sector.json",
+        "sha256": "adf3a59bde003843cf5dd63f60845c0e49989d1091acef009418659010a6c2d7",
+        "entries": 83
+      },
+      {
+        "path": "localization/ru/batches/057-events-zoltan-eye-and-customs.json",
+        "sha256": "473c33b79cb1ba5698f3f92b5563915f9070973a3c1e8121a47ae3bb4a4ceeaf",
+        "entries": 67
+      },
+      {
+        "path": "localization/ru/batches/058-special-peace-bug-and-delirium.json",
+        "sha256": "9c7542155ded885ec77229adc338bb0759f9a2dfb56831469f0aec763b7ddee5",
+        "entries": 61
+      },
+      {
+        "path": "localization/ru/batches/059-events-zoltan-and-stations.json",
+        "sha256": "97b113806f9dd57c1f4c8c3033395475769e458a85836a6b1a42700c434115e4",
+        "entries": 99
+      },
+      {
+        "path": "localization/ru/batches/060-events-fuel-miners-and-construction.json",
+        "sha256": "f691dd0b60aa682a4263af289f8c78e3bc0b812705c6f539620909abf91ed97b",
+        "entries": 79
+      },
+      {
+        "path": "localization/ru/batches/061-events-refugees-and-arguments.json",
+        "sha256": "4b66c923023e8a925e7140fe294963c5858ff73bd3219fc3ced75d8457f346a0",
+        "entries": 81
+      },
+      {
+        "path": "localization/ru/batches/062-events-ships-and-final-encounters.json",
+        "sha256": "14fa2eaaddf4eb0efdd94ca7e3ff29cb3e79283bff1cf6550a2ad9739c71ba17",
+        "entries": 109
+      },
+      {
+        "path": "localization/ru/batches/063-events-tips-and-remaining-text.json",
+        "sha256": "acdbd8a61f8c1244ff7ac8f115c2f095b2ae7b0f22e76c133419c135e0b2e6d9",
+        "entries": 49
+      }
+    ],
+    "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+    "platformInventorySha256": "076f1a1f933a915078313ccdaa75e11b2252660b4d025c3ce28b0caf9a5e7918",
+    "glossaryManifestSha256": "1fbca64966191ab29f8205f3bed99613cac973ee0beac8e7b8897fcfb768f859",
+    "specialRegistrySha256": "2163322f4577aaafea43bf75f7c482a21c887cc6f5194ae1de985133c1da8779",
+    "specialDecisionsSha256": "909e71f5e0e53508717245f839d93b3cc6c943754cacf0b8be2489a4fe12ceb4",
+    "builderSha256": "4f87828626fc3021a785d2c83d8c6a4676e618726707a6a46718e6b49ba3c600",
+    "extractorSha256": "5bff63f19a4090c188c478d10153c62988a7a5e42151aef03d6265fec613f2e8"
+  },
+  "inputBindingStatus": "Unchanged corrected inputs; owner-requested author closure review complete.",
+  "fullSemanticAudit": "Author read coverage retained for 5476 identical targets; 20 changed short/button fields and 111-unit hangar closure author-reviewed. Two previous non-hangar semantic findings remain open.",
+  "independentDiffAudit": "not-performed: owner requested author self-review instead; independent criterion remains unfulfilled",
+  "readReceipts": {
+    "localization/ru/audit/semantic-001/reads/00000-00094.json": "692f94a94b200473d0ef925244c59f1ef7535ddebe358e095e6f989ff8895c57",
+    "localization/ru/audit/semantic-001/reads/00094-00200.json": "19579b926c93b8af3d7496974db81407864212f687e7f8705441b47531c6e3d3",
+    "localization/ru/audit/semantic-001/reads/00200-00317.json": "21b57d2128e69e538b3a313495496a3a72eb4623b7f476480569b1dca43cd1ab",
+    "localization/ru/audit/semantic-001/reads/00317-00421.json": "45e4c10f4bbf58c31ebb6ed5ebd544a28fefa9adb2d6125e5799e2ef8c1fb4c7",
+    "localization/ru/audit/semantic-001/reads/00421-00521.json": "5faa3b94053778ed14c3b2a9f947689f69bc906c36f43013df3669dacac1c269",
+    "localization/ru/audit/semantic-001/reads/00521-00621.json": "873092780f374f77e6f273afa3b50bacd3ece55a8d6035d3e5ac24c86b2bb583",
+    "localization/ru/audit/semantic-001/reads/00621-00741.json": "73011222532bbe83af4ef5b2606ce6a860c7ccc808aa1dff02944cec19f03c87",
+    "localization/ru/audit/semantic-001/reads/00741-00841.json": "7c951ed2ce582a74fa8ac1e0b39bcd9d5321aef861e4812d972f0ad43f14dffc",
+    "localization/ru/audit/semantic-001/reads/00841-00941.json": "4b8663af85a3a0de8968cf4fea3cc5174f7008452adafedba9bca7de592508b3",
+    "localization/ru/audit/semantic-001/reads/00941-01049.json": "c6f3efef61e626c7a7d75e030e4e15d7a47650909865d2858b310c8d39dba55f",
+    "localization/ru/audit/semantic-001/reads/01049-01119.json": "0eaf7ff707f2d83706c82532ce14697abd6bc9bdf274fefdca924b1b12ec0139",
+    "localization/ru/audit/semantic-001/reads/01119-01189.json": "f5de295549f9ac907d53e48675267ffbb7f2cc746c5f4007f7af1c6cf272d4c0",
+    "localization/ru/audit/semantic-001/reads/01189-01259.json": "4c73974f3efea1c67bed463ea606e348aab89b1df8a04f7c66c9d889f7c97544",
+    "localization/ru/audit/semantic-001/reads/01259-01329.json": "589b21ebd94b2af8dab49f115c2d0edc1f83a18e988fcc87613f199420325f7a",
+    "localization/ru/audit/semantic-001/reads/01329-01409.json": "87c290eed3c6fc3b0d86306bacfc40090d365d4fe68c8a71a10537c464c930c1",
+    "localization/ru/audit/semantic-001/reads/01409-01459.json": "c58d74bb88914f36a6d35ce9cc77216525eb695849ee80f6ee571bead5438188",
+    "localization/ru/audit/semantic-001/reads/01459-01519.json": "6ebebdfe26bac31366ce5fb05148fc58a348b666b7db0bf8c8161cf7bbdf8327",
+    "localization/ru/audit/semantic-001/reads/01519-01579.json": "3729b7776a4e02dd133e350f3888f8a7ec1ce16b2c9fa0edc2ee1bfe446e41f2",
+    "localization/ru/audit/semantic-001/reads/01579-01639.json": "08239d10a01b8720acdd3fedb532c78c313eeea4552e0a3624dc45b976df58c8",
+    "localization/ru/audit/semantic-001/reads/01639-01699.json": "766fcbc91f030e195d4857a2bdb7a6a17b38bd42cc8531ce61513565a5b9918b",
+    "localization/ru/audit/semantic-001/reads/01699-01759.json": "f68a42754f14f9c2cd81d28d4a0b661183f3e635852501cfacb59e86966e1eb2",
+    "localization/ru/audit/semantic-001/reads/01759-01819.json": "9ce0fd1547d5c8245fdab53301aa4c9b34d8590211d088d9a6f946101790186e",
+    "localization/ru/audit/semantic-001/reads/01819-01879.json": "4fc42b3dc1fa9be8548128dacf656e66ce1403b06a7daf25283cd46197cffaf0",
+    "localization/ru/audit/semantic-001/reads/01879-01939.json": "9f702c1df1e0237791c247b737aa0ee0d9a693afbf8f0b94574d0c314b63369a",
+    "localization/ru/audit/semantic-001/reads/01939-01999.json": "c6987e6d012357c63be329425ed121fbc7b7a61910410044dbfb93c1f0493ce2",
+    "localization/ru/audit/semantic-001/reads/01999-02059.json": "5c3a7e24b27ba18ced83d9ef9d1576440a35f184d44a42d551dfcec0e977fb18",
+    "localization/ru/audit/semantic-001/reads/02059-02119.json": "3c18f61ff91693586197e02ce47cb6e2e08e6f5368ccd0041552ff360ddff45d",
+    "localization/ru/audit/semantic-001/reads/02119-02179.json": "c6600e4b4b2a291ea503cf569b704b9f54ba10dff2d442d53d8488d26ca80358",
+    "localization/ru/audit/semantic-001/reads/02179-02239.json": "b3fb911404056fa72001630a8ba2dfcad50f646fe60ec9f07bd1d686a4a8e4d7",
+    "localization/ru/audit/semantic-001/reads/02239-02299.json": "630434d6b17f1826712081347967cee0cb31309a8a532e4b7268cb32dc765abb",
+    "localization/ru/audit/semantic-001/reads/02299-02359.json": "864359ccf699eac83b3aeff7947185d0a3168ca11d940ca25fca25f677c9eb62",
+    "localization/ru/audit/semantic-001/reads/02359-02419.json": "1c67363d290c69df6ab1c7deb6d248b375309d93be90fa58172982febbeedb28",
+    "localization/ru/audit/semantic-001/reads/02419-02479.json": "85f0772f1616ae8efb96c290d911ccdc95dd274f9adca52ddf369a1f46c01963",
+    "localization/ru/audit/semantic-001/reads/02479-02539.json": "47b79804a90753873e1dfb1ac17a9296bd01a843a4cc06b893211824a26c870b",
+    "localization/ru/audit/semantic-001/reads/02539-02599.json": "606129b078501ed2c66674931f1f9ef034d60d3d7f2da835e8ab1c4215bacbe3",
+    "localization/ru/audit/semantic-001/reads/02599-02659.json": "f0b739400edae54c4c58b598c23d9df62caf1a62708c704a4d94149a72371dd7",
+    "localization/ru/audit/semantic-001/reads/02659-02719.json": "8dab9ab3857c58ca00116ef23ab564f16cf45b39e58305b277b49d97d7c52832",
+    "localization/ru/audit/semantic-001/reads/02719-02779.json": "7f612d6d65866db699cfedbac16e874b12c462cc5efe55c88546d6ab5e73cbc4",
+    "localization/ru/audit/semantic-001/reads/02779-02839.json": "4089a2d7b6be4f8609b5b129433e260b185fd80c5051e85b743b90aadd6236a6",
+    "localization/ru/audit/semantic-001/reads/02839-02899.json": "b3eb6f4bea9d9dd545bf0bddf6766c63842917b200b67f46847a0997aaad30e3",
+    "localization/ru/audit/semantic-001/reads/02899-02959.json": "a09ace861bb57d61d6f418a9c7f2b20e0406a871575c7c7780ce6283e4a5de33",
+    "localization/ru/audit/semantic-001/reads/02959-03019.json": "1aa468fbfe6ac03a8180e508cdfd33d44cf276fc37ce40b0b4697f4659283636",
+    "localization/ru/audit/semantic-001/reads/03019-03079.json": "6f498c67e8f73ce34a84af7519e0b1f3ec6a27863f7290a7b2b40ebd550bffe9",
+    "localization/ru/audit/semantic-001/reads/03079-03139.json": "54f67ca772bc9efd5aafabee5f727f464ebda4f74fb8bbee74294786edb7bd8a",
+    "localization/ru/audit/semantic-001/reads/03139-03199.json": "25bedbfab902504005562379d52be96fb969f882d0ddbd76178c664479271315",
+    "localization/ru/audit/semantic-001/reads/03199-03259.json": "371e4b10d4d869cb45684345f7952f8b0e3b1f4d447c6380a6f16e09b8cbfdc9",
+    "localization/ru/audit/semantic-001/reads/03259-03319.json": "70bac420637e2692d1de52c15817496354ed6c68fc9cffeb6f42aafaabcfa5a6",
+    "localization/ru/audit/semantic-001/reads/03319-03379.json": "0aa525f1565e0300b37ba38a0bd566c5d414200186e4693e43775b8c304c5803",
+    "localization/ru/audit/semantic-001/reads/03379-03439.json": "aa53a2f8599657a9c2f895f6cb6a282006e17674ef9f8e662b17279244c24809",
+    "localization/ru/audit/semantic-001/reads/03439-03499.json": "d2c908810f8b2f928b1ac6097bdde28ac100faee478d0392731a52b928e1a618",
+    "localization/ru/audit/semantic-001/reads/03499-03559.json": "2fe91ae340573414903a6e1dcf18413cf2aea306e17f3a84bdbc177145582f1f",
+    "localization/ru/audit/semantic-001/reads/03559-03619.json": "bd9d5a05e411dd45bdcdaea08afc06d9929be56e90d2bbab6d0b81b6b654dee3",
+    "localization/ru/audit/semantic-001/reads/03619-03679.json": "9ad584fc53caedae2328404824cff1bdb9d5d05c533f132d1b18c1ee5d73b4bc",
+    "localization/ru/audit/semantic-001/reads/03679-03739.json": "40d9c62c625f0159dbb4d557e77a4e539e074ae34d29cc7431ad12e3289c9aaa",
+    "localization/ru/audit/semantic-001/reads/03739-03799.json": "69c7acc89c623523cdcc9dc5f7a0dd956f8d60fd48ea3c68a6357642ffdd28d7",
+    "localization/ru/audit/semantic-001/reads/03799-03859.json": "d4d2f1ea08d027f6d44c27cf25dc4f45d2e7786db8e9247a11c95bcc9a87b923",
+    "localization/ru/audit/semantic-001/reads/03859-03919.json": "bfa7bf85ef00bac8c6f194674e8ad8fd2257ab5e4c4ef4326927242ecd86de9e",
+    "localization/ru/audit/semantic-001/reads/03919-03979.json": "0bdd31a81f3cd2597276f8dfe161ab4fc03abcfe2f6fc78fe955fe526d92ac32",
+    "localization/ru/audit/semantic-001/reads/03979-04039.json": "25a1cae2ee1eb39e9a5d420a4301df14322f409cc2d3aa142efd1fc4acb0cf17",
+    "localization/ru/audit/semantic-001/reads/04039-04099.json": "6a25649b4ca85cc20801e2e3834cd731da9292079bbbd05ca70e0509193fa8cc",
+    "localization/ru/audit/semantic-001/reads/04099-04159.json": "3cb2374b756db4687978e51ef57ff87b8456a64f5c4640946edc90788dee9878",
+    "localization/ru/audit/semantic-001/reads/04159-04219.json": "449e80442f8928db916d1299e5e7d9c23c5a914214463c0d8a2f1f79d781a546",
+    "localization/ru/audit/semantic-001/reads/04219-04279.json": "f94729ac4ed02c5790dc7db609103144fa5eb4b4c7a3f4410a1707f0f2b21c4e",
+    "localization/ru/audit/semantic-001/reads/04279-04347.json": "12c57249215f1bb9837d036c82b44f6a24ea6b95e30ca1a42488b84272be9154",
+    "localization/ru/audit/semantic-001/reads/04347-04467.json": "989892c4a70ec02cae36c5dbff4a8074ba3ea3a25240bfe79c2389c3c44c80da",
+    "localization/ru/audit/semantic-001/reads/04467-04647.json": "da7e2d4fd9bc406ffc652f96bdf7bd514ded2534bb63b49ac18d8a54c7903995",
+    "localization/ru/audit/semantic-001/reads/04647-04787.json": "bb19c318a6719916668c307af140d01236d7580af5f1a5e83e05ae96b9dd864f",
+    "localization/ru/audit/semantic-001/reads/04787-04907.json": "39aa18a87ce468145cc4615173060ac7a5d3fd73a212d9e67c1cf026b51a5e38",
+    "localization/ru/audit/semantic-001/reads/04907-05047.json": "87c0306a5d2fcb4712d3c3d28a425396a90aa7e0045091417d524c3b4d5aea51",
+    "localization/ru/audit/semantic-001/reads/05047-05187.json": "274465a2dad13a2c88afd63d72ccc15d58bd2c7478d5af8aa1a801f3448e5c9a",
+    "localization/ru/audit/semantic-001/reads/05187-05339.json": "a3a3486dc06863d579cff2c7d1280f3022972d5f7e9a8d2241e9a882abd204a6",
+    "localization/ru/audit/semantic-001/reads/05339-05441.json": "8f9a2f18ec18da5e4d24331caeb4c96fc7e6d8e84c9349d6373ee30464c60ca5",
+    "localization/ru/audit/semantic-001/reads/05441-05496.json": "f5f1067b02911329fc9688e0ae1f0c81f76fdb8674a91c1d96ea63fcf53eca3b"
+  },
+  "coverage": 5496,
+  "proposedFindings": 342,
+  "runtime": "macOS 1.1.2 hangar passed with save protection; unchanged prior settings evidence retained; full game/Windows visual acceptance incomplete",
+  "nextAction": "Local hangar repair delivered; keep other semantic, punctuation and untested HUD/native scenarios explicit",
+  "supplementaryFindings": {
+    "localization/ru/audit/semantic-001/supplementary-findings/02814-station-faction.json": "99a774f41837b612edc8ad13d9c96b55c24879cea85158cdb02ac6b495b2efb1",
+    "localization/ru/audit/semantic-001/supplementary-findings/variable-crew-and-moon-context.json": "3a680faa218401d00a5faa7b1fe76f485c059d33765f781918d9a3f45dd75de7"
+  },
+  "adjudicationReceipts": {
+    "localization/ru/audit/semantic-001/adjudication/000-125.json": "6efed0255dbe6914ffe9252c0dd09b54fc080d3f53908a0df107076232a903ca",
+    "localization/ru/audit/semantic-001/adjudication/125-200.json": "cd383751c7c1302b80e1c8af1c2674b87de1d940990911a67eae7c87b4cb522d",
+    "localization/ru/audit/semantic-001/adjudication/200-250.json": "f6579aad1da07b074dbd8e513e8aa726153d4602fcae9abf7535595c6de5f2c9",
+    "localization/ru/audit/semantic-001/adjudication/250-331.json": "a331e38b56357c63e46988608e1768c879b30253b6a622e07685891398f08e4f",
+    "localization/ru/audit/semantic-001/adjudication/context-delta-080.json": "81b15392ba43de751bac2b1bbeca278dd93b98205fc85932cc4aed584426ae2f"
+  },
+  "adjudication": {
+    "reviewed": 331,
+    "rejected": 24,
+    "selectedForPreflight": 318,
+    "revisedProposals": 20,
+    "status": "318 confirmed corrections applied as one consolidated batch; author context follow-up complete.",
+    "boundedAdditionalFindings": 11,
+    "contextDecisionRevisions": 1
+  },
+  "correctionApplication": {
+    "plan": "localization/ru/audit/correction-001/plan.json",
+    "planSha256": "d1d290b97d73e571109da1ce72175b182b0ccea0170b4032b19034aa1a309b60",
+    "appliedUnits": 318,
+    "unchangedTargets": 5178,
+    "state": {
+      "status": "applied-and-verified",
+      "planSha256": "d1d290b97d73e571109da1ce72175b182b0ccea0170b4032b19034aa1a309b60"
+    }
+  },
+  "dependencyReview": {
+    "packet": "localization/ru/audit/diff-001",
+    "manifestSha256": "ac612b4c7ea26880e828dd3c04e9c974af1b42ccf888925b6f2feae4acd111b4",
+    "counts": {
+      "changed": 318,
+      "context": 2110,
+      "repetitions": 319,
+      "concepts-referents-grammar": 765,
+      "runtime-bindings": 1095,
+      "mandatory-regressions": 2892,
+      "closure": 4648
+    },
+    "status": "Complete owner-requested author reread of all 4648 units; no independent acceptance claimed."
+  },
+  "package": {
+    "path": "dist/ftl-1.6.13-ru-text-self-reviewed-001.zip",
+    "sha256": "ba5aa7f5930f62e0e8b0c0613159348453e81e7a1ec4391c52eab9a61155fadc",
+    "bytes": 2671798,
+    "members": 210,
+    "units": 5496,
+    "resourceSnapshot": "e99db922249219b8d83d40de9ace8ff65c276773c8baf042cfdb24e29190f960",
+    "packageManifestSha256": "219cb272ca6dc2612a14aa56fa530168a0a93f4d339c50bfe517f7ebeb695325",
+    "checks": "Every ZIP member read back, CRC checked, complete canonical corpus compared; deterministic timestamps/order/modes",
+    "editorial": "Full 5496-unit author audit and 318 corrections; owner-requested 4648-unit author reread clean. Independent review not performed.",
+    "runtime": "Unverified under owner text-only decision; no game launch or installation"
+  },
+  "finalStaticEvidence": {
+    "path": "localization/ru/audit/final-static-001.json",
+    "sha256": "2a8618cdf1529aab3e78d0226b2c3e527a442baed0fae272fda0b822a8b621b0"
+  },
+  "selectorBoundsEvidence": {
+    "path": "localization/ru/audit/context-bound-check-001.json",
+    "sha256": "1f9492266edda05a72a91edda0cb29d7d49b5b1808b978fb4c790821088600c7"
+  },
+  "selfReview": {
+    "path": "localization/ru/audit/self-review-001/result.json",
+    "sha256": "766a8abb09848262ad8aa1e9dac71b6d756197150b50b82b7155909ba8a5784d",
+    "reviewed": 4648,
+    "proposals": 1,
+    "rejected": 1,
+    "applied": 0
+  },
+  "previousPackage": {
+    "path": "dist/ftl-1.6.13-ru-text-review.zip",
+    "sha256": "791a5a36fbecf166a09e05bccad9729ea41e6afde18ee1404bfed191373fa86f",
+    "bytes": 2610179,
+    "members": 136,
+    "units": 5496,
+    "resourceSnapshot": "e99db922249219b8d83d40de9ace8ff65c276773c8baf042cfdb24e29190f960",
+    "packageManifestSha256": "4e61674e145c3cbbd455492d8120a0069294f949a51f23ca6c4adea450edaa94",
+    "checks": "Every ZIP member read back, CRC checked, complete canonical corpus compared; deterministic timestamps/order/modes",
+    "editorial": "Full author read and corrections complete; independent review pending",
+    "runtime": "Unverified under owner text-only decision; no game launch or installation"
+  },
+  "selfReviewStaticEvidence": {
+    "path": "localization/ru/audit/self-review-static-001.json",
+    "sha256": "89d047434dc831632d83fc67f81687e265eea8cd36614016dbf7d72028c25da3"
+  },
+  "settingsRepair": {
+    "path": "localization/ru/audit/settings-layout-001/result.json",
+    "sha256": "28d422e5a9bb42981f7172982f50817846b2a82acff5f0ea9cf823704e423983"
+  },
+  "hangarRepair": {
+    "path": "localization/ru/audit/hangar-layout-001/result.json",
+    "sha256": "3391364eb0c56ea884b31ffa0d57ebc10d22d4e7f788cf359d04ad968891b105"
+  }
+}

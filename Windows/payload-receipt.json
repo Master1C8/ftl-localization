@@ -7,9 +7,9 @@
   "nativeDisplayName": "русский VN",
   "sourceArchiveSha256": "d7c4744f91f96303c0342b30c2dcb63843050e0f489426200c683d02fb8abc7d",
   "sourceExecutableSha256": "216ab7ec04af5c9c5d09c9c449d409a4cf0501e6c09c8cf252f650d5674d634c",
-  "expectedInstalledArchiveSha256": "e1e1721a1e01886e2ca6129848f682373d435a2c9553b60d4d3d072d7662ef5d",
+  "expectedInstalledArchiveSha256": "8bad0ab2f05fb5cd6ad86a15e058ee9594ecbeed2c0d831ef29aab760e441662",
   "expectedInstalledExecutableSha256": "fde9cb23f8c7d732c082540451056692139120becdfaf2f55b241550504fe563",
-  "manifestBinarySha256": "2cf350a9d6799c2cf67c3fca0ffab604531365a25f06bdfaeca2926566be22bd",
+  "manifestBinarySha256": "4a25d43e9cdc6ffe0cb484aa200979ecdb28409a1e6073a619824df9eba74016",
   "members": [
     {
       "path": "data/events_ships.xml",
@@ -28,6 +28,14 @@
       "sha256": "26a31e219a61671d9002cb35189e7917d03a49ec0cff0196fb6d0b84a82f84a5"
     },
     {
+      "path": "fonts/c&c.font",
+      "file": "17-c_and_c.font",
+      "index": 584,
+      "bytes": 37536,
+      "originalSha256": "806556d0c0e44dc13195cea024d000ae51848e93869f82481eee9e2b8005e419",
+      "sha256": "cc921c8cadc096de5c3e9e94116b78dee52bd08604dcddf385b00911b554d9f0"
+    },
+    {
       "path": "data/names.xml",
       "file": "08-names.xml",
       "index": 822,
@@ -36,12 +44,44 @@
       "sha256": "7717ab1fa494e9476b45e555bba0a01494fb42e6a8c512d108fe494ab4146bc3"
     },
     {
+      "path": "fonts/HL2.font",
+      "file": "12-HL2.font",
+      "index": 1042,
+      "bytes": 36960,
+      "originalSha256": "7f35046ba1240fff8a93314576f80c94c3619295153c85f009c2d890f24f0cb2",
+      "sha256": "3845fd596a3c38328e6df7305e5b069e95aa5ae7993b65749e00a3920dcdf906"
+    },
+    {
+      "path": "fonts/HL1.font",
+      "file": "11-HL1.font",
+      "index": 1043,
+      "bytes": 37664,
+      "originalSha256": "a98bfcaaed58546a75acf36aaf4a3839618465a4b262709d60f46d47f7242592",
+      "sha256": "02284790e64d7947960cd22186ea57bfc7566f9ae38108688fb22bd664d9405f"
+    },
+    {
+      "path": "fonts/JustinFont8.font",
+      "file": "16-JustinFont8.font",
+      "index": 1251,
+      "bytes": 71904,
+      "originalSha256": "7328d8206149b775a018919f99be9569062a440115dda417db413fcd125dc0d9",
+      "sha256": "dd258a5aba377204bc143e9351d8807295560eeebd58285a2aada6abce893796"
+    },
+    {
+      "path": "fonts/c&cnew.font",
+      "file": "18-c_and_cnew.font",
+      "index": 1609,
+      "bytes": 71968,
+      "originalSha256": "13054ec40c3124365fca0e675eca7a286378125a0a99e8d42534f30fa6513614",
+      "sha256": "ec4e973031633304704cf8f36018ebe8bf29dfa506b15c289e0757e00de76e62"
+    },
+    {
       "path": "data/text_misc.xml",
       "file": "10-text_misc.xml",
       "index": 1647,
-      "bytes": 1282338,
+      "bytes": 1282007,
       "originalSha256": "375abace9251077743ae3df69f6472b6b71f8803145bed7580e0b5aaab651104",
-      "sha256": "a3444e2bb3d6c7f7cd08aa449a962c13e5e6b8b8f534a085ad6689b3f8b60513"
+      "sha256": "78f736c50d41e884620d4201e983700d3894c4f6ec89698f7ae0152fbd372947"
     },
     {
       "path": "data/dlcBlueprints.xml",
@@ -50,6 +90,14 @@
       "bytes": 40846,
       "originalSha256": "b73566c0194ec15e2cace4be62cb737355c8c1f634d576239c1d9d15dbcc16ed",
       "sha256": "511e2b74f5c325615ac716132d92a633cd0306a1ba9efcf6395ff418eadbc502"
+    },
+    {
+      "path": "fonts/JustinFont10.font",
+      "file": "13-JustinFont10.font",
+      "index": 1850,
+      "bytes": 36768,
+      "originalSha256": "67385e959d8a599bbf29290ff88d76ac36ea1cf2cad226885a2c4f188169e652",
+      "sha256": "132f3a4422c6dc0d743ab417031636bcb83f1b391abc42a2d18e062a412409d2"
     },
     {
       "path": "data/blueprints.xml",
@@ -76,12 +124,36 @@
       "sha256": "da720f710346484cea6977efd2f3002a2e4f62297d2ae4fe254e4404df4a0bf0"
     },
     {
+      "path": "fonts/num_font.font",
+      "file": "19-num_font.font",
+      "index": 2196,
+      "bytes": 136352,
+      "originalSha256": "8c52638d3cb5d19f53fbba4e31993d35a75f8e8362adf00de0a973eea1f4e416",
+      "sha256": "4dd11ba31377f4ddaa483efefbe0b0b3289e4e3cd9adb55acefa182402d40979"
+    },
+    {
       "path": "data/events.xml",
       "file": "04-events.xml",
       "index": 2291,
       "bytes": 99418,
       "originalSha256": "0ec43f76b856c154586748949c6c9e150c5f399ee0cadd90a0ba5797bfbd11b8",
       "sha256": "7d098240495a347c2ce004f7e92a575068ec87663cf698e71ee4127a60dd30f0"
+    },
+    {
+      "path": "fonts/JustinFont11Bold.font",
+      "file": "14-JustinFont11Bold.font",
+      "index": 2575,
+      "bytes": 71776,
+      "originalSha256": "336833cccf8a77cd71b0ba4e62812018c94591b51cf7100ae3e7f1f1edcc3239",
+      "sha256": "930a087fff77440e04b73c6e0188c37dc6d2890f54014028e00af215a0ba97cc"
+    },
+    {
+      "path": "fonts/JustinFont12Bold.font",
+      "file": "15-JustinFont12Bold.font",
+      "index": 2579,
+      "bytes": 69536,
+      "originalSha256": "11463777db52bb5602694ef140939606d6589374c30285e6e08dc6ddc5503a3a",
+      "sha256": "f5a62d5477c66a9fdb3be4a6222ab28366b0bea6c9dc332f50fc96e77c5800a7"
     },
     {
       "path": "data/events_pirate.xml",
@@ -194,6 +266,174 @@
   "officialOverlaysByteIdentical": 9,
   "translatedArchiveUnits": 5493,
   "macOSStartupUnitsExcluded": 3,
-  "knownLocalizationFindings": "localization/ru/audit/owner-review-002/SUMMARY.md; unchanged text/rendering, not a clean visual release claim",
-  "payloadBytes": 1754270
+  "fontPunctuation": {
+    "policy": "App/font-patch-policy.json",
+    "policySha256": "f31e64540f70e3f94bf869f6307d1c77565ec39b8ad2c97458a18c8b621fc549",
+    "fonts": [
+      {
+        "path": "fonts/HL1.font",
+        "sourceSha256": "a98bfcaaed58546a75acf36aaf4a3839618465a4b262709d60f46d47f7242592",
+        "patchedSha256": "02284790e64d7947960cd22186ea57bfc7566f9ae38108688fb22bd664d9405f",
+        "addedCodepoints": [
+          "U+201C",
+          "U+2116"
+        ],
+        "originalGlyphs": 300,
+        "finalGlyphs": 302,
+        "atlas": [
+          128,
+          256
+        ],
+        "preservedExistingGlyphs": true
+      },
+      {
+        "path": "fonts/HL2.font",
+        "sourceSha256": "7f35046ba1240fff8a93314576f80c94c3619295153c85f009c2d890f24f0cb2",
+        "patchedSha256": "3845fd596a3c38328e6df7305e5b069e95aa5ae7993b65749e00a3920dcdf906",
+        "addedCodepoints": [
+          "U+2013",
+          "U+2014",
+          "U+201C",
+          "U+2026",
+          "U+2116"
+        ],
+        "originalGlyphs": 252,
+        "finalGlyphs": 257,
+        "atlas": [
+          256,
+          128
+        ],
+        "preservedExistingGlyphs": true
+      },
+      {
+        "path": "fonts/JustinFont10.font",
+        "sourceSha256": "67385e959d8a599bbf29290ff88d76ac36ea1cf2cad226885a2c4f188169e652",
+        "patchedSha256": "132f3a4422c6dc0d743ab417031636bcb83f1b391abc42a2d18e062a412409d2",
+        "addedCodepoints": [
+          "U+00D7",
+          "U+2013",
+          "U+2014",
+          "U+201C",
+          "U+2026",
+          "U+2116"
+        ],
+        "originalGlyphs": 238,
+        "finalGlyphs": 244,
+        "atlas": [
+          256,
+          128
+        ],
+        "preservedExistingGlyphs": true
+      },
+      {
+        "path": "fonts/JustinFont11Bold.font",
+        "sourceSha256": "336833cccf8a77cd71b0ba4e62812018c94591b51cf7100ae3e7f1f1edcc3239",
+        "patchedSha256": "930a087fff77440e04b73c6e0188c37dc6d2890f54014028e00af215a0ba97cc",
+        "addedCodepoints": [
+          "U+2013",
+          "U+2014",
+          "U+201C",
+          "U+2026",
+          "U+2116"
+        ],
+        "originalGlyphs": 381,
+        "finalGlyphs": 386,
+        "atlas": [
+          256,
+          256
+        ],
+        "preservedExistingGlyphs": true
+      },
+      {
+        "path": "fonts/JustinFont12Bold.font",
+        "sourceSha256": "11463777db52bb5602694ef140939606d6589374c30285e6e08dc6ddc5503a3a",
+        "patchedSha256": "f5a62d5477c66a9fdb3be4a6222ab28366b0bea6c9dc332f50fc96e77c5800a7",
+        "addedCodepoints": [
+          "U+00D7",
+          "U+2013",
+          "U+2014",
+          "U+201C",
+          "U+2026",
+          "U+2116"
+        ],
+        "originalGlyphs": 238,
+        "finalGlyphs": 244,
+        "atlas": [
+          256,
+          256
+        ],
+        "preservedExistingGlyphs": true
+      },
+      {
+        "path": "fonts/JustinFont8.font",
+        "sourceSha256": "7328d8206149b775a018919f99be9569062a440115dda417db413fcd125dc0d9",
+        "patchedSha256": "dd258a5aba377204bc143e9351d8807295560eeebd58285a2aada6abce893796",
+        "addedCodepoints": [
+          "U+2013",
+          "U+2014",
+          "U+201C",
+          "U+2026",
+          "U+2116"
+        ],
+        "originalGlyphs": 388,
+        "finalGlyphs": 393,
+        "atlas": [
+          256,
+          256
+        ],
+        "preservedExistingGlyphs": true
+      },
+      {
+        "path": "fonts/c&c.font",
+        "sourceSha256": "806556d0c0e44dc13195cea024d000ae51848e93869f82481eee9e2b8005e419",
+        "patchedSha256": "cc921c8cadc096de5c3e9e94116b78dee52bd08604dcddf385b00911b554d9f0",
+        "addedCodepoints": [
+          "U+2116"
+        ],
+        "originalGlyphs": 292,
+        "finalGlyphs": 293,
+        "atlas": [
+          256,
+          128
+        ],
+        "preservedExistingGlyphs": true
+      },
+      {
+        "path": "fonts/c&cnew.font",
+        "sourceSha256": "13054ec40c3124365fca0e675eca7a286378125a0a99e8d42534f30fa6513614",
+        "patchedSha256": "ec4e973031633304704cf8f36018ebe8bf29dfa506b15c289e0757e00de76e62",
+        "addedCodepoints": [
+          "U+2013",
+          "U+2014",
+          "U+2026",
+          "U+2116"
+        ],
+        "originalGlyphs": 392,
+        "finalGlyphs": 396,
+        "atlas": [
+          256,
+          256
+        ],
+        "preservedExistingGlyphs": true
+      },
+      {
+        "path": "fonts/num_font.font",
+        "sourceSha256": "8c52638d3cb5d19f53fbba4e31993d35a75f8e8362adf00de0a973eea1f4e416",
+        "patchedSha256": "4dd11ba31377f4ddaa483efefbe0b0b3289e4e3cd9adb55acefa182402d40979",
+        "addedCodepoints": [
+          "U+2116"
+        ],
+        "originalGlyphs": 325,
+        "finalGlyphs": 326,
+        "atlas": [
+          256,
+          512
+        ],
+        "preservedExistingGlyphs": true
+      }
+    ],
+    "preservation": "Existing glyph records, bitmaps, atlas dimensions and metrics unchanged. Missing native punctuation added; this additive common-font repair is shared by native locales."
+  },
+  "knownLocalizationFindings": "See current App/install-verification.json and localization/ru/audit/current.json; full visual acceptance remains separate",
+  "payloadBytes": 2325458
 }

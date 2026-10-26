@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "game": "FTL 1.6.13 / shared Windows 1.6.14 fonts",
+  "sourceArchiveSha256": "2f2d7107ced7498af188016fc2944e29572d9065119482803e094fc80b306b1d",
+  "requiredCodepoints": [
+    215,
+    171,
+    187,
+    8211,
+    8212,
+    8220,
+    8222,
+    8230,
+    8470
+  ],
+  "fonts": {
+    "HL1.font": "a98bfcaaed58546a75acf36aaf4a3839618465a4b262709d60f46d47f7242592",
+    "HL2.font": "7f35046ba1240fff8a93314576f80c94c3619295153c85f009c2d890f24f0cb2",
+    "JustinFont10.font": "67385e959d8a599bbf29290ff88d76ac36ea1cf2cad226885a2c4f188169e652",
+    "JustinFont11Bold.font": "336833cccf8a77cd71b0ba4e62812018c94591b51cf7100ae3e7f1f1edcc3239",
+    "JustinFont12Bold.font": "11463777db52bb5602694ef140939606d6589374c30285e6e08dc6ddc5503a3a",
+    "JustinFont8.font": "7328d8206149b775a018919f99be9569062a440115dda417db413fcd125dc0d9",
+    "c&c.font": "806556d0c0e44dc13195cea024d000ae51848e93869f82481eee9e2b8005e419",
+    "c&cnew.font": "13054ec40c3124365fca0e675eca7a286378125a0a99e8d42534f30fa6513614",
+    "num_font.font": "8c52638d3cb5d19f53fbba4e31993d35a75f8e8362adf00de0a973eea1f4e416"
+  },
+  "preservation": "Existing character records, glyph rectangles, nonzero texture pixels, atlas size, metrics and font roles remain unchanged. Add missing symbols in free atlas rectangles only.",
+  "provenance": "Owned pinned FTL resources; no external/system font substituted. Original credits retain Half-Life font permission from freakyfonts.de. Standalone font redistribution permission is not claimed; local repair only, no publication."
+}

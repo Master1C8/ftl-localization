@@ -3,6 +3,17 @@
 The universal audit algorithm remains authoritative. These project checks make its
 context and regression selectors reproducible; they do not replace a human/model read.
 
+For fixed-width equipment UI, reconcile selectors against actual blueprint title
+references, including inline/test fields; checking only the reported item misses
+other names sharing the same field. Store/augmentation regression:
+`python3 tools/check_ru_store_layout.py` and
+`python3 -m unittest discover -s Tests -p test_ru_store_layout.py`.
+The original med-bot title measures 259px in the shipped JustinFont12Bold while
+the native field is about 235px wide; keep a 220px text budget. Preserve the
+full descriptions and contextual event names when abbreviating display titles.
+Keep `FIX 1` and `FIX ALL` distinct, and check the complete sale heading at
+outline scale. Static width success is separate from native final-frame review.
+
 `tools/review_context.py` builds all 2,543 actual top-level XML roots, including
 1,325 without direct display fields and 183 text-free load bridges. Resolve `event`
 and outcome loads to event/eventList roots, text loads to textList roots, ship loads

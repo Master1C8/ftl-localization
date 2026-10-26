@@ -62,12 +62,12 @@
     },
     {
       "path": "localization/ru/batches/012-interface-b.json",
-      "sha256": "a3f6bb7f5d0e4798db387510b5762e0aa7ff04d3a9c907554c53c406ad7ef2ec",
+      "sha256": "6d263729ae24916dba90dc722f3291994faa05173951ec75a91ede8ce5ecee94",
       "entries": 160
     },
     {
       "path": "localization/ru/batches/013-interface-c.json",
-      "sha256": "728cc73120a53ad758b95504b26862f8cabc7dbb64d760442e318aab53bac366",
+      "sha256": "1f44fdcc74413f3b49c0aa26d3e57a5c1897e4b13ff0455b24521a5e3df8d40a",
       "entries": 170
     },
     {
@@ -82,7 +82,7 @@
     },
     {
       "path": "localization/ru/batches/016-equipment-augments-species.json",
-      "sha256": "843a72e1e01d4b13a1951e70d00422909b889eb2c8583b1376ed22a1fefa0312",
+      "sha256": "d151d2b424aa0eb59f2b5ec2f3c3846bd8f4ae4118c147f5d56798424e080e12",
       "entries": 110
     },
     {
@@ -321,18 +321,8 @@
       "entries": 49
     }
   ],
-  "fullSemanticAudit": "Author read coverage retained for 5476 identical targets; 20 changed short/button fields and 111-unit hangar closure author-reviewed. Two previous non-hangar semantic findings remain open.",
-  "independentDiffAudit": "not-performed: owner requested author self-review instead; independent criterion remains unfulfilled",
-  "runtime": "Installed macOS 1.1.2 hangar passed; prior settings evidence retained on unchanged dependencies; other native scenarios and Windows visuals unverified",
-  "exportInputFingerprint": "df61e5f86796b8ed31890f71d36002f2a814c1b30fcba464966bd105aa68a180",
-  "hangarRepair": {
-    "evidence": "localization/ru/audit/hangar-layout-001/result.json",
-    "weaponShortLabelsChecked": 66,
-    "nativeFramesReviewed": 1
-  },
-  "settingsRepair": {
-    "evidence": "localization/ru/audit/settings-layout-001/result.json",
-    "layoutCases": 27,
-    "applicability": "All prior 28 settings dependencies and renderer unchanged"
-  }
+  "fullSemanticAudit": "needs-review: audit input binding changed; retain immutable evidence",
+  "independentDiffAudit": "needs-review: audit input binding changed",
+  "runtime": "not-run: owner accepted text-only scope",
+  "exportInputFingerprint": "7bc720dac4ee280e645a7b77f2906f110adb556c0c236866781abc32aceb65e6"
 }

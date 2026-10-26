@@ -9,6 +9,8 @@ for tool in "$compiler" "$windres" /opt/homebrew/bin/magick /usr/bin/sips /usr/b
 done
 python3 tools/check_ru_settings_layout.py
 python3 tools/check_ru_hangar_layout.py
+python3 tools/check_ru_ftl_hud.py
+python3 tools/check_ru_store_layout.py
 python3 tools/prepare_windows_installer.py
 version="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' App/Info.plist)"
 [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || exit 1

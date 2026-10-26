@@ -110,8 +110,11 @@ struct InstallerCore {
             throw InstallerError.invalid("The translation payload does not match this FTL package.")
         }
         var replacements: [String: Data] = [:]
+        let fontPaths: Set<String> = ["HL1.font", "HL2.font", "JustinFont10.font", "JustinFont11Bold.font",
+                                      "JustinFont12Bold.font", "JustinFont8.font", "c&c.font", "c&cnew.font", "num_font.font"]
+            .reduce(into: Set<String>()) { $0.insert("fonts/" + $1) }
         for member in manifest.members {
-            guard member.path.hasPrefix("data/"), !member.path.split(separator: "/").contains(".."),
+            guard (member.path.hasPrefix("data/") || fontPaths.contains(member.path)), !member.path.split(separator: "/").contains(".."),
                   !member.file.contains("/"), !member.file.contains("\\"), !member.file.hasPrefix(".") else {
                 throw InstallerError.invalid("Unsafe translation payload path.")
             }

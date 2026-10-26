@@ -1,0 +1,162 @@
+[
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[562]/text()",
+    "alias": "repair_all_button",
+    "source": "FIX ALL",
+    "before": "ПОЧИНИТЬ ВСЁ",
+    "after": "РЕМ. ВСЁ",
+    "reason": "Native fixed-width field overflow; compact wording retains equipment identity or repair quantity. Full descriptions and contextual event names stay unchanged."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[565]/text()",
+    "alias": "repair_one_button",
+    "source": "FIX 1",
+    "before": "ПОЧИНИТЬ 1",
+    "after": "РЕМ. 1",
+    "reason": "Native fixed-width field overflow; compact wording retains equipment identity or repair quantity. Full descriptions and contextual event names stay unchanged."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[569]/text()",
+    "alias": "sell_box_title",
+    "source": "SELL ITEM",
+    "before": "ПРОДАТЬ ПРЕДМЕТ",
+    "after": "ПРОДАЖА",
+    "reason": "Native fixed-width field overflow; compact wording retains equipment identity or repair quantity. Full descriptions and contextual event names stay unchanged."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[1]/text()",
+    "alias": "aug_ADV_SCANNERS_title",
+    "source": "Long-Ranged Scanners",
+    "before": "Сканеры дальнего действия",
+    "after": "Дальние сканеры",
+    "reason": "Native fixed-width field overflow; compact wording retains equipment identity or repair quantity. Full descriptions and contextual event names stay unchanged."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[3]/text()",
+    "alias": "aug_AUTO_COOLDOWN_title",
+    "source": "Automated Re-loader",
+    "before": "Автоматический перезарядчик",
+    "after": "Автоперезарядчик",
+    "reason": "Native fixed-width field overflow; compact wording retains equipment identity or repair quantity. Full descriptions and contextual event names stay unchanged."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[7]/text()",
+    "alias": "aug_BATTERY_BOOSTER_title",
+    "source": "Battery Charger",
+    "before": "Зарядное устройство батареи",
+    "after": "Зарядник батареи",
+    "reason": "Native fixed-width field overflow; compact wording retains equipment identity or repair quantity. Full descriptions and contextual event names stay unchanged."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[15]/text()",
+    "alias": "aug_DEFENSE_SCRAMBLER_title",
+    "source": "Defense Scrambler",
+    "before": "Подавитель защитных дронов",
+    "after": "Подавитель защ. дронов",
+    "reason": "Native fixed-width field overflow; compact wording retains equipment identity or repair quantity. Full descriptions and contextual event names stay unchanged."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[17]/text()",
+    "alias": "aug_DRONE_RECOVERY_title",
+    "source": "Drone Recovery Arm",
+    "before": "Манипулятор возврата дронов",
+    "after": "Манип. возврата дронов",
+    "reason": "Native fixed-width field overflow; compact wording retains equipment identity or repair quantity. Full descriptions and contextual event names stay unchanged."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[19]/text()",
+    "alias": "aug_DRONE_SPEED_title",
+    "source": "Drone Reactor Booster",
+    "before": "Усилитель реакторов дронов",
+    "after": "Усил. реакторов дронов",
+    "reason": "Native fixed-width field overflow; compact wording retains equipment identity or repair quantity. Full descriptions and contextual event names stay unchanged."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[23]/text()",
+    "alias": "aug_EXPLOSIVE_REPLICATOR_title",
+    "source": "Explosive Replicator",
+    "before": "Репликатор боеприпасов",
+    "after": "Репликатор боеприп.",
+    "reason": "Native fixed-width field overflow; compact wording retains equipment identity or repair quantity. Full descriptions and contextual event names stay unchanged."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[29]/text()",
+    "alias": "aug_FTL_BOOSTER_title",
+    "source": "FTL Recharge Booster",
+    "before": "Ускоритель зарядки сверхсветового привода",
+    "after": "Ускор. зарядки СС",
+    "reason": "Native fixed-width field overflow; compact wording retains equipment identity or repair quantity. Full descriptions and contextual event names stay unchanged."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[31]/text()",
+    "alias": "aug_FTL_JAMMER_title",
+    "source": "FTL Jammer",
+    "before": "Глушитель сверхсветового привода",
+    "after": "Глушитель СС-привода",
+    "reason": "Native fixed-width field overflow; compact wording retains equipment identity or repair quantity. Full descriptions and contextual event names stay unchanged."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[33]/text()",
+    "alias": "aug_FTL_JUMPER_title",
+    "source": "Adv. FTL Navigation",
+    "before": "Улучшенная сверхсветовая навигация",
+    "after": "Улучш. СС-навигация",
+    "reason": "Native fixed-width field overflow; compact wording retains equipment identity or repair quantity. Full descriptions and contextual event names stay unchanged."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[41]/text()",
+    "alias": "aug_NANO_MEDBAY_title",
+    "source": "Engi Med-bot Dispersal",
+    "before": "Рассеиватель медботов энги",
+    "after": "Рассеив. медботов энги",
+    "reason": "Native fixed-width field overflow; compact wording retains equipment identity or repair quantity. Full descriptions and contextual event names stay unchanged."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[43]/text()",
+    "alias": "aug_O2_MASKS_title",
+    "source": "Emergency Respirators",
+    "before": "Аварийные респираторы",
+    "after": "Авар. респираторы",
+    "reason": "Native fixed-width field overflow; compact wording retains equipment identity or repair quantity. Full descriptions and contextual event names stay unchanged."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[49]/text()",
+    "alias": "aug_SCRAP_COLLECTOR_title",
+    "source": "Scrap Recovery Arm",
+    "before": "Манипулятор сбора лома",
+    "after": "Манип. сбора лома",
+    "reason": "Native fixed-width field overflow; compact wording retains equipment identity or repair quantity. Full descriptions and contextual event names stay unchanged."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[51]/text()",
+    "alias": "aug_SHIELD_RECHARGE_title",
+    "source": "Shield Charge Booster",
+    "before": "Ускоритель зарядки щитов",
+    "after": "Ускор. зарядки щитов",
+    "reason": "Native fixed-width field overflow; compact wording retains equipment identity or repair quantity. Full descriptions and contextual event names stay unchanged."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[55]/text()",
+    "alias": "aug_STASIS_POD_title",
+    "source": "Damaged Stasis Pod",
+    "before": "Повреждённая стазис-капсула",
+    "after": "Повр. стазис-капсула",
+    "reason": "Native fixed-width field overflow; compact wording retains equipment identity or repair quantity. Full descriptions and contextual event names stay unchanged."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[57]/text()",
+    "alias": "aug_SYSTEM_CASING_title",
+    "source": "Titanium System Casing",
+    "before": "Титановая обшивка систем",
+    "after": "Титан. обшивка систем",
+    "reason": "Native fixed-width field overflow; compact wording retains equipment identity or repair quantity. Full descriptions and contextual event names stay unchanged."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[59]/text()",
+    "alias": "aug_TELEPORT_HEAL_title",
+    "source": "Reconstructive Teleport",
+    "before": "Восстанавливающий телепорт",
+    "after": "Восстанавл. телепорт",
+    "reason": "Native fixed-width field overflow; compact wording retains equipment identity or repair quantity. Full descriptions and contextual event names stay unchanged."
+  }
+]

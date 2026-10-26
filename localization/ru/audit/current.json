@@ -506,5 +506,9 @@
   "hangarRepair": {
     "path": "localization/ru/audit/hangar-layout-001/result.json",
     "sha256": "3391364eb0c56ea884b31ffa0d57ebc10d22d4e7f788cf359d04ad968891b105"
+  },
+  "storeRepair": {
+    "path": "localization/ru/audit/store-layout-001/result.json",
+    "sha256": "4a69ed022ebad8486210d832621e3a1b36969cc043bc8682632bd242a9b00fd9"
   }
 }

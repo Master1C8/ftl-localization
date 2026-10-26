@@ -14,6 +14,7 @@ import xml.etree.ElementTree as ET
 from xml.sax.saxutils import escape
 
 import localize_text as text
+from build_font_punctuation import replacements as font_replacements
 from build_ru_probe import pkg_entries, replace_members, GAME, SHA
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -42,6 +43,11 @@ def prepare():
     source_entries = pkg_entries(original)
     runtime = 'ru-vnrevival'
     replacements = {}
+    patched_fonts, font_evidence = font_replacements()
+    for filename, value in patched_fonts.items():
+        original_font = (ROOT / 'resource-inspection/source-data' / filename).read_bytes()
+        assert source_entries[filename]['data'] == original_font
+        replacements[filename] = value
     named_nodes = []
     overlay = ET.fromstring((generated / 'text-ru.vnrevival.xml').read_bytes())
     for node in overlay:
@@ -96,7 +102,9 @@ def prepare():
     closing = original_names.rfind(b'</FTL>'); assert closing >= 0
     replacements['data/names.xml'] = original_names[:closing] + b'\n' + b'\n'.join(ET.tostring(n, encoding='utf-8') for n in new_pools) + b'\n' + original_names[closing:]
     assert sum(len(node) + sum('short' in name.attrib for name in node) for node in new_pools) == 179
-    for filename in replacements: ET.fromstring(replacements[filename])
+    for filename in replacements:
+        if filename.startswith('data/'):
+            ET.fromstring(replacements[filename])
     assert 'data/text-ru.xml' not in replacements
     assert source_entries['data/text-ru.xml']['data'] == pkg_entries(original)['data/text-ru.xml']['data']
     # The native Swift writer appends in canonical archive-index order. Pin the
@@ -122,7 +130,7 @@ def prepare():
         for filename in allowed: (OUT / filename).unlink()
     members = []
     for index, (name, value) in enumerate(sorted(replacements.items()), 1):
-        filename = f'{index:02d}-{Path(name).name}'
+        filename = f'{index:02d}-{Path(name).name}'.replace('&', '_and_')
         (OUT / filename).write_bytes(value)
         members.append({'path': name, 'file': filename, 'sha256': sha(value), 'bytes': len(value)})
     manifest = {'schemaVersion': 1, 'uniqueID': 'VNRevival.FTL.Russian', 'sourceArchiveSha256': SHA,
@@ -134,6 +142,8 @@ def prepare():
                 'nativeInlineIdBindings': bindings,
                 'preservation': 'Every official overlay including data/text-ru.xml is byte-identical. Original name pools and English strings are retained. New ru-vnrevival values are separately gated; formerly inline fields retain exact English fallback values through declared native id bindings.',
                 'brandingOverride': {'key': 'language_name', 'before': 'Русский', 'after': 'русский VN', 'authority': 'Owner request, 2026-10-26'},
+                'fontPunctuation': {'policy': 'App/font-patch-policy.json', 'policySha256': sha((ROOT / 'App/font-patch-policy.json').read_bytes()),
+                                    'fonts': font_evidence, 'preservation': 'Existing glyph records, bitmaps, atlas dimensions and metrics unchanged. Missing native punctuation added; this additive common-font repair is shared by native locales.'},
                 'runtime': 'not-run', 'independentEditorial': 'Owner-approved author self-review; no independent Russian audit claim'}
     native = (ROOT / 'App/native-locale-patch.json').read_bytes()
     native_plan = json.loads(native)

@@ -15,6 +15,13 @@
     "Failure between archive and executable writes restores both prior files; a prepared mixed state can continue.",
     "Unknown archive/native mods are rejected at the intended ownership boundary; saves are never installer targets."
   ],
+  "fontPunctuationRepair": {
+    "policy": "App/font-patch-policy.json",
+    "scope": "Add missing glyphs to nine explicitly allowed common native fonts; preserve original glyph metadata, bitmaps, atlas size, source order and duplicate records. Original locale XML/pools remain byte-identical.",
+    "transaction": "Font members are part of the same archive write and rollback; no separate installed font files.",
+    "regression": "Unapproved font paths fail before writes; c&c ampersand names are accepted only by exact path allowlist. QA random-tip selection is restored independently and never shipped.",
+    "distribution": "Local derived game resources only; no standalone font redistribution permission claimed."
+  },
   "transactionBoundary": "Each file replacement is atomic; the pair is journaled and recoverable, not one filesystem transaction. An interrupted archive-first state retains valid original official locales.",
   "authorization": "Game launch authorized; do not close an actively used owner session without permission."
 }

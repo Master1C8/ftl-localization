@@ -1,18 +1,18 @@
 {
-  "version": "1.1.2",
+  "version": "1.1.4",
   "platform": "Windows-x64",
   "gameVersion": "1.6.14",
-  "createdAt": "2026-10-26T04:53:11.301111+00:00",
-  "buildDirectory": "/Users/antonkrutov/Desktop/FTL/dist/windows-builds/build.zJp9TC",
-  "stage": "/Users/antonkrutov/Desktop/FTL/dist/windows-builds/build.zJp9TC/FTL-ru-VN-Installer-1.1.2-Windows",
-  "archive": "/Users/antonkrutov/Desktop/FTL/dist/windows-builds/build.zJp9TC/FTL-ru-VN-Installer-1.1.2-Windows.zip",
-  "bytes": 537976,
-  "sha256": "4ab3ef99d5d1b082b69628c5b686bdd970bcca00250512c8b3e0fd5af3d5ed2a",
+  "createdAt": "2026-10-26T06:26:28.529061+00:00",
+  "buildDirectory": "/Users/antonkrutov/Desktop/FTL/dist/windows-builds/build.n8AW7J",
+  "stage": "/Users/antonkrutov/Desktop/FTL/dist/windows-builds/build.n8AW7J/FTL-ru-VN-Installer-1.1.4-Windows",
+  "archive": "/Users/antonkrutov/Desktop/FTL/dist/windows-builds/build.n8AW7J/FTL-ru-VN-Installer-1.1.4-Windows.zip",
+  "bytes": 586348,
+  "sha256": "149e92641af5c487fc47d12a1a06948cd5c43be24fc0e0eccd98becc855272c2",
   "files": [
     {
       "path": "FTL Russian VN Installer.exe",
       "bytes": 543503,
-      "sha256": "08e9156dbd2c34591256e691fab998495e9079f364bbfcf12f0ce521ed2759e2"
+      "sha256": "abfcffc7effd7d649a6a4abfb62c4ff992205f57b3eb0a6901c0cc46635504f7"
     },
     {
       "path": "README.txt",
@@ -21,8 +21,8 @@
     },
     {
       "path": "Resources/FTLInstallerCore.exe",
-      "bytes": 185073,
-      "sha256": "cbf4a226c02def568f414b7b9114763e81fff42bcd0f1ff4b35ea5b1fa68bc54"
+      "bytes": 185101,
+      "sha256": "ca48a76da68f0144fa53b6398801f68422223b040b61917bb1b7cf579cbeb743"
     },
     {
       "path": "Resources/ModPayload/01-blueprints.xml",
@@ -71,32 +71,68 @@
     },
     {
       "path": "Resources/ModPayload/10-text_misc.xml",
-      "bytes": 1282338,
-      "sha256": "a3444e2bb3d6c7f7cd08aa449a962c13e5e6b8b8f534a085ad6689b3f8b60513"
+      "bytes": 1282007,
+      "sha256": "78f736c50d41e884620d4201e983700d3894c4f6ec89698f7ae0152fbd372947"
+    },
+    {
+      "path": "Resources/ModPayload/11-HL1.font",
+      "bytes": 37664,
+      "sha256": "02284790e64d7947960cd22186ea57bfc7566f9ae38108688fb22bd664d9405f"
+    },
+    {
+      "path": "Resources/ModPayload/12-HL2.font",
+      "bytes": 36960,
+      "sha256": "3845fd596a3c38328e6df7305e5b069e95aa5ae7993b65749e00a3920dcdf906"
+    },
+    {
+      "path": "Resources/ModPayload/13-JustinFont10.font",
+      "bytes": 36768,
+      "sha256": "132f3a4422c6dc0d743ab417031636bcb83f1b391abc42a2d18e062a412409d2"
+    },
+    {
+      "path": "Resources/ModPayload/14-JustinFont11Bold.font",
+      "bytes": 71776,
+      "sha256": "930a087fff77440e04b73c6e0188c37dc6d2890f54014028e00af215a0ba97cc"
+    },
+    {
+      "path": "Resources/ModPayload/15-JustinFont12Bold.font",
+      "bytes": 69536,
+      "sha256": "f5a62d5477c66a9fdb3be4a6222ab28366b0bea6c9dc332f50fc96e77c5800a7"
+    },
+    {
+      "path": "Resources/ModPayload/16-JustinFont8.font",
+      "bytes": 71904,
+      "sha256": "dd258a5aba377204bc143e9351d8807295560eeebd58285a2aada6abce893796"
+    },
+    {
+      "path": "Resources/ModPayload/17-c_and_c.font",
+      "bytes": 37536,
+      "sha256": "cc921c8cadc096de5c3e9e94116b78dee52bd08604dcddf385b00911b554d9f0"
+    },
+    {
+      "path": "Resources/ModPayload/18-c_and_cnew.font",
+      "bytes": 71968,
+      "sha256": "ec4e973031633304704cf8f36018ebe8bf29dfa506b15c289e0757e00de76e62"
+    },
+    {
+      "path": "Resources/ModPayload/19-num_font.font",
+      "bytes": 136352,
+      "sha256": "4dd11ba31377f4ddaa483efefbe0b0b3289e4e3cd9adb55acefa182402d40979"
     },
     {
       "path": "Resources/ModPayload/manifest.bin",
-      "bytes": 1534,
-      "sha256": "2cf350a9d6799c2cf67c3fca0ffab604531365a25f06bdfaeca2926566be22bd"
+      "bytes": 2589,
+      "sha256": "4a25d43e9cdc6ffe0cb484aa200979ecdb28409a1e6073a619824df9eba74016"
     },
     {
       "path": "Resources/ModPayload/manifest.json",
-      "bytes": 22821,
-      "sha256": "ccbc8aa7c13033d972853da90a505a8cb4282939313c421aab6b9f32738a5d20"
+      "bytes": 30591,
+      "sha256": "5c9e863ebe52ec5f56ba67e514323fa7783eb37ad6c7f09898921a28137db974"
     }
   ],
   "base": "Windows/BASE-ADAPTATION.json",
-  "tests": "pass: 9 fixture checks through CrossOver; Windows/test-receipt.json",
+  "tests": "not-run",
   "note": "Build and payload verification only; runtime and native rendering are separate gates.",
-  "deliveredArchive": "/Users/antonkrutov/Desktop/FTL/dist/FTL-ru-VN-Installer-1.1.2-Windows.zip",
-  "deliveredStage": "/Users/antonkrutov/Desktop/FTL/dist/FTL-ru-VN-Installer-1.1.2-Windows",
-  "fixtureTests": "pass; distributed adapter apply/repeat, two-stage rollback, interrupted recovery and damaged/foreign input rejection",
-  "fullVisualAcceptance": "Windows rendering not-run; macOS hangar verified separately",
-  "sourceFiles": {
-    "Windows/FTLInstallerCore.c": "0ad0a14378bf1ab796815e8ce5351307973b74fa3f6ab9306425ac16a72d7b81",
-    "Windows/FTLTranslationInstaller.c": "4c22f5b6a3c1e51e05aada620e1f8bb85efa7411ea951e465846c89bfdb675f5",
-    "Windows/payload-identity.h": "fd788b0209ba3db4accb357fcbe0282c8ff48934bda8b6264b4b80bcc8a66d3f",
-    "Scripts/build-windows-app.sh": "af13fd5b9437df94886640c83d80eca831893049d2f6ea172973d9801b69f071",
-    "tools/prepare_windows_installer.py": "6ecc4fd498c2f7165eae077347e9ac459f8ccacfa98c52fb7efe7884774c43db"
-  }
+  "deliveredArchive": "/Users/antonkrutov/Desktop/FTL/dist/FTL-ru-VN-Installer-1.1.4-Windows.zip",
+  "deliveredStage": "/Users/antonkrutov/Desktop/FTL/dist/FTL-ru-VN-Installer-1.1.4-Windows"
 }

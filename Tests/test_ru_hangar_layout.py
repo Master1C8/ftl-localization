@@ -37,7 +37,13 @@ class HangarLayoutTests(unittest.TestCase):
         path = ROOT / 'localization/ru/generated-runs' / fingerprint
         layout.text.verify_exports(path, prior)
         original = {r['id']: r['translation'] for r in map(json.loads, (path / 'corpus.jsonl').read_text().splitlines())}
-        changed = {key for key in self.targets if self.targets[key] != original[key]}
+        # Bind the historical delta to its immutable final snapshot. Later
+        # authorized repairs may change other fields in the current corpus.
+        receipt = json.loads((ROOT / 'localization/ru/audit/hangar-layout-001/result.json').read_text())
+        audited_path = ROOT / 'localization/ru/generated-runs' / receipt['exportSnapshot']
+        layout.text.verify_exports(audited_path)
+        audited = {r['id']: r['translation'] for r in map(json.loads, (audited_path / 'corpus.jsonl').read_text().splitlines())}
+        changed = {key for key in audited if audited[key] != original[key]}
         self.assertEqual(changed, {r['id'] for r in self.fixes})
         weapon_ids = {r['id'] for r in layout.selected(self.rows)}
         buttons = {r['id'] for r in self.rows if r['alias'] in

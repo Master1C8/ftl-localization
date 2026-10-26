@@ -21,7 +21,7 @@ private func archive(_ members: [(String, Data)]) -> Data {
 
 private struct Fixture {
     let root: URL, game: GameInstallation, payload: URL, package: TranslationPackage, source: Data, sourceExecutable: Data
-    init() throws {
+    init(fontPath: String? = nil) throws {
         root = FileManager.default.temporaryDirectory.resolvingSymlinksInPath().appendingPathComponent("ftl-installer-test-" + UUID().uuidString)
         game = GameInstallation(root: root.appendingPathComponent("FTL.app"))
         payload = root.appendingPathComponent("payload")
@@ -32,7 +32,9 @@ private struct Fixture {
         try sourceExecutable.write(to: game.executable)
         let plist: [String: String] = ["CFBundleExecutable": "FTL", "CFBundleShortVersionString": "1.6.13"]
         try PropertyListSerialization.data(fromPropertyList: plist, format: .xml, options: 0).write(to: game.root.appendingPathComponent("Contents/Info.plist"))
-        source = archive([("data/text-ru.xml", Data("official Russian".utf8)), ("img/unchanged.png", Data([1, 2, 3, 4])), ("data/text_misc.xml", Data("English".utf8))])
+        var sourceMembers = [("data/text-ru.xml", Data("official Russian".utf8)), ("img/unchanged.png", Data([1, 2, 3, 4])), ("data/text_misc.xml", Data("English".utf8))]
+        if let fontPath { sourceMembers.append((fontPath, Data("original font fixture".utf8))) }
+        source = archive(sourceMembers)
         try source.write(to: game.archive)
         let config = try TranslationPackage.load(from: InstallerResources.urls().config)
         package = TranslationPackage(schemaVersion: 1, siteLocale: "ru", runtimeCode: "ru-vnrevival", nativeLanguageName: "русский VN",
@@ -46,11 +48,42 @@ private struct Fixture {
             patches: [.init(offset: 0, beforeHex: sourceExecutable.map { String(format: "%02x", $0) }.joined(), afterHex: nativeTarget.map { String(format: "%02x", $0) }.joined())])
         let nativeBytes = try JSONEncoder().encode(native)
         try nativeBytes.write(to: payload.appendingPathComponent("native.json"))
+        var members: [PayloadManifest.Member] = [.init(path: "data/text-ru.xml", file: "ru.xml", sha256: digest(target), bytes: target.count)]
+        if let fontPath {
+            let value = Data("added punctuation fixture".utf8)
+            try value.write(to: payload.appendingPathComponent("font.bin"))
+            members.append(.init(path: fontPath, file: "font.bin", sha256: digest(value), bytes: value.count))
+        }
         let manifest = PayloadManifest(schemaVersion: 1, uniqueID: package.uniqueID, sourceArchiveSha256: package.sourceArchiveSha256,
-            runtimeCode: "ru-vnrevival", languageName: "русский VN", members: [.init(path: "data/text-ru.xml", file: "ru.xml", sha256: digest(target), bytes: target.count)], executablePatch: .init(path: "Contents/MacOS/FTL", file: "native.json", sha256: digest(nativeBytes), bytes: nativeBytes.count), translatedSourceUnits: 5496)
+            runtimeCode: "ru-vnrevival", languageName: "русский VN", members: members, executablePatch: .init(path: "Contents/MacOS/FTL", file: "native.json", sha256: digest(nativeBytes), bytes: nativeBytes.count), translatedSourceUnits: 5496)
         try JSONEncoder().encode(manifest).write(to: payload.appendingPathComponent("manifest.json"))
     }
     func clean() { try? FileManager.default.removeItem(at: root) }
+}
+
+@Test func knownFontMemberCommitsAndRollsBackWithTheArchive() throws {
+    let fixture = try Fixture(fontPath: "fonts/c&c.font"); defer { fixture.clean() }
+    let core = InstallerCore(verifyNativeSignature: { _ in })
+    #expect(throws: (any Error).self) {
+        try core.install(payload: fixture.payload, package: fixture.package, into: fixture.game, failAfterReplacement: true)
+    }
+    #expect(try Data(contentsOf: fixture.game.archive) == fixture.source)
+    _ = try core.install(payload: fixture.payload, package: fixture.package, into: fixture.game)
+    let installed = try SILArchive(Data(contentsOf: fixture.game.archive))
+    let font = try #require(installed.entries.first { $0.name == "fonts/c&c.font" })
+    #expect(installed.bytes(font) == Data("added punctuation fixture".utf8))
+    let image = try #require(installed.entries.first { $0.name == "img/unchanged.png" })
+    #expect(installed.bytes(image) == Data([1, 2, 3, 4]))
+}
+
+@Test func unknownFontPathFailsBeforeAnyWrites() throws {
+    let fixture = try Fixture(fontPath: "fonts/unapproved.font"); defer { fixture.clean() }
+    do {
+        _ = try InstallerCore(verifyNativeSignature: { _ in }).install(payload: fixture.payload, package: fixture.package, into: fixture.game)
+        Issue.record("Unapproved font member accepted")
+    } catch { #expect(error.localizedDescription.contains("Unsafe translation payload path")) }
+    #expect(try Data(contentsOf: fixture.game.archive) == fixture.source)
+    #expect(!FileManager.default.fileExists(atPath: fixture.game.backupDirectory.path))
 }
 
 @Test func archiveReadbackAndNegativeControls() throws {

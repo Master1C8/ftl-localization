@@ -12,6 +12,8 @@ if [[ -e "$app" || -e "$archive" ]]; then
 fi
 python3 tools/check_ru_settings_layout.py
 python3 tools/check_ru_hangar_layout.py
+python3 tools/check_ru_ftl_hud.py
+python3 tools/check_ru_store_layout.py
 export DEVELOPER_DIR="${DEVELOPER_DIR:-$(xcode-select -p)}"
 export CLANG_MODULE_CACHE_PATH="$project_dir/.build-ftl/arm64-apple-macosx/debug/ModuleCache"
 export SWIFT_MODULECACHE_PATH="$CLANG_MODULE_CACHE_PATH"
