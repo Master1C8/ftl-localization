@@ -90,8 +90,15 @@ def accepted(locale):
     folder = ROOT / 'localization' / locale
     result = q.read_json(folder / 'review-result.json', {})
     manifest = folder / 'generated/manifest.json'
-    return (result.get('status') == 'clean' and manifest.exists()
-            and result.get('artifactManifestSha256') == q.sha(manifest.read_bytes()))
+    if result.get('status') != 'clean' or not manifest.exists():
+        return False
+    # Historical workers used both canonical hash field names and a keyed
+    # source/glossary/artifact map. Reuse the verified binding, not its spelling.
+    bindings = [result.get('artifactManifestSha256'), result.get('generatedManifestSha256'),
+                result.get('sourceGlossaryArtifactClosureHashes', {}).get(
+                    str(manifest.relative_to(ROOT)))]
+    hashes = [value for value in bindings if value is not None]
+    return bool(hashes) and all(value == q.sha(manifest.read_bytes()) for value in hashes)
 
 
 def initial_pending(config, active, priorities):

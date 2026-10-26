@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "parallelLimit": 6,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "high",
+  "ownerAuthorizedResume": true,
+  "ownerInstruction": "2026-10-26: Fix the queue; Hungarian must continue in the first available slot; maximum six streams, Sol only.",
+  "modelVerification": {
+    "coordinatorActualSession": "gpt-6.1-sol/high verified in current turn_context",
+    "ownerCliConfig": "model=gpt-6.1-sol; model_reasoning_effort=high",
+    "workerSelection": "Explicit -m gpt-6.1-sol with high reasoning; guard rejects every Astra and unverified alias before Popen"
+  },
+  "codexExecutable": "/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex",
+  "sessionPolicy": "Fresh explicit CLI prompts; no inherited history, resume/fork, worktree or nested delegation. Retain verified file checkpoints.",
+  "gitCoordinator": "Parent only; workers and supervisor never mutate Git.",
+  "accounting": "Actual per-session completed-turn telemetry. Coordinator preparation mixes model-policy implementation and orchestration; no invented token counts.",
+  "originalRun": "localization/cli-runs/20261026T003856Z-sol-priority-six",
+  "priorityLocales": [
+    "hu"
+  ],
+  "resumeBrief": "localization/cli-runs/20261026T004105Z-sol-priority-six/resume-brief.txt",
+  "dispatchLock": "localization/cli-runs/20261026T004105Z-sol-priority-six/events/dispatcher.lock",
+  "executionVersion": "tools/priority_locale_queue.py with all imported queue dependencies frozen by pins",
+  "handoffBoundary": "Transfer observer ownership only; no worker restarted or signalled. Adopted OS exit codes remain unknown; terminal CLI events and actual process exit checked.",
+  "pins": {
+    "tools/continue_locale_queue.py": "2ccf7477f51aa288e12c2f94f03e13af5725105fc8dbed805d55e653d197fbc4",
+    "tools/check_locale_continuation.py": "e9586b7531c35071e9d776310061ad80229543c48f3d16dc48ad8b1a45bd1fd3",
+    "tools/prepare_locale_run.py": "9b196799c924ea2ff164de363b6be8b156a92423e39b4dd6bd11d6f298371543",
+    "tools/run_locale_queue.py": "0108990ac0f16c8ed3758faaf1e015beb57a24f5e4fe12b6c79b86ff79833bba",
+    "tools/localization_model_policy.py": "282d443a6f91e8fcf9144b299f65464bf2b5c6b873648b67beade7cde27a4120",
+    "tools/check_localization_model_policy.py": "68754f5f09d6dbd463baa395e9e49fe19025d94989b906cd8d27a649e668c52a",
+    "localization/multilingual.json": "7ec7754dacaac00a39c9df8a63fbda74ddb63e6e17a3cfd10b5e5b93b3d7cf34",
+    "localization/cli-runs/20261025T153601Z-sol-six-resume/resume-brief.txt": "99d20211b1fa1432b8764b03ad9119c9c393be54df7d105d750bd209ef0a3fe1",
+    "localization/cli-runs/20261025T153601Z-sol-six-resume/resume-inputs.json": "c60e6f36885f11adbb5d8e8a77b85ffa9f4405921eca3b019ff8b77c9bc432b4",
+    "localization-assets/special-scenes-supplement-001.json": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+    "/Users/antonkrutov/.codex/AGENTS.md": "a7d85b39f4de2a3aca379eeab84025c38375736a530c9bea1ee53a4f16105c47",
+    "tools/priority_locale_queue.py": "08a924484a2eabcbbe70fe632f1955179794fa0f7991883602c151eee713ebc7",
+    "tools/check_priority_locale_queue.py": "3bbc41f7ebfc2e8997e62d9673c3f35369739b6d2549d0283282debdd7bae8e5",
+    "tools/recover_locale_queue.py": "b5728efc23e7546022fc94548b2c7828f48ee60923de2958c82d70c04870083d",
+    "tools/check_locale_recovery.py": "fe77fd1e8d7c594b1f30a648ee6c0ede9d6adfe790b77a324a9928f3fd48b66c",
+    "AGENTS.md": "aef4bcc1fcf6c90efdffd41d4f8e0dad3e49225660af61af5bb6f7087c172b62",
+    "localization/author-result-contract.json": "546449188c38d4e7ae42569fdfc94e9d58148b1352fa2ff5286345a81e773cd3",
+    "localization/cli-runs/20261026T004105Z-sol-priority-six/adoption.json": "9b8c7813d3b68714e9b89883d919706c4d975d593516733593408e9d903fcaa7",
+    "localization/cli-runs/20261026T004105Z-sol-priority-six/resume-brief.txt": "c80396e3c4ef6964b5560f3c049919443c76f126b55e7d74662063d0ae0f39c2"
+  }
+}

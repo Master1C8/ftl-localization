@@ -50,6 +50,23 @@ def main():
     assert queue.inspect_process(process.pid) is None
     with tempfile.TemporaryDirectory() as temporary:
         root = Path(temporary).resolve()
+        folder = root / 'localization/accepted/generated'
+        folder.mkdir(parents=True)
+        (folder / 'manifest.json').write_text('accepted artifact')
+        digest = queue.q.sha((folder / 'manifest.json').read_bytes())
+        for binding in [{'artifactManifestSha256': digest}, {'generatedManifestSha256': digest},
+                        {'sourceGlossaryArtifactClosureHashes': {'localization/accepted/generated/manifest.json': digest}}]:
+            result = root / 'localization/accepted/review-result.json'
+            result.write_text(json.dumps({'status': 'clean', **binding}))
+            with patch.object(queue, 'ROOT', root):
+                assert queue.accepted('accepted')
+                (folder / 'manifest.json').write_text('changed artifact')
+                assert not queue.accepted('accepted')
+                (folder / 'manifest.json').write_text('accepted artifact')
+        result.write_text(json.dumps({'status': 'clean', 'artifactManifestSha256': digest,
+                                      'generatedManifestSha256': 'conflicting'}))
+        with patch.object(queue, 'ROOT', root):
+            assert not queue.accepted('accepted')
         events = root / 'events.jsonl'
         events.write_text('{"type":"turn.completed","usage":{}}\n')
         assert queue.completed_cli(events)
@@ -58,7 +75,7 @@ def main():
         # Positive approved-model control reaches the normal prerequisites; Astra
         # and aliases fail at the model boundary before state/process creation.
         config = {'pins': {}, 'referencePins': {}, 'locales': {'hu': {'pins': {}}}}
-        (root / 'localization').mkdir()
+        (root / 'localization').mkdir(exist_ok=True)
         (root / 'localization/multilingual.json').write_text(json.dumps(config))
         for model, expected in [('gpt-6-astra', 'NEVER use Astra'), ('provider/ASTRA-v2', 'NEVER use Astra'),
                                 ('default', 'Unverified'), ('gpt-6.1-sol', 'Six-slot invariant')]:
@@ -141,6 +158,7 @@ def main():
         'No seventh CLI; five permits exactly the next launch; unowned CLI fails closed',
         'Hungarian stays first while inherited jobs finish; active locales are not duplicated',
         'Actual dispatcher loop adopts six, observes one exit and launches only Hungarian as slot six',
+        'All three saved artifact-binding formats reused; changed or conflicting bindings rejected',
         'Real local child identity and exit observed without terminating any game worker',
         'PID reuse is rejected; zombies free a slot; terminal failure is not success',
         'Astra/aliases rejected before Popen and state writes; Sol reaches scheduling guard'],

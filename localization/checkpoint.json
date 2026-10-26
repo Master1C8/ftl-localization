@@ -672,7 +672,7 @@
       "skipIfMainAlreadyAccepted": true
     },
     "priorityQueue": {
-      "run": "localization/cli-runs/20261026T003856Z-sol-priority-six",
+      "run": "localization/cli-runs/20261026T004105Z-sol-priority-six",
       "state": "handoff-prepared",
       "model": "gpt-6.1-sol",
       "reasoning": "high",
@@ -681,7 +681,20 @@
         "hu"
       ],
       "preservation": "Existing six workers continue; old dispatcher and waiting observers transfer to one queue. No locale text or audit receipts reset.",
-      "manifestSha256": "6dbd3a2880741738b6145a0efb2966c35ab0e6886c06807038eb4f13a7c714a0"
+      "manifestSha256": "8e4c2fc166e12cdc8928af52edfe0e5150b2fd5dbfaf7c70e91ed4809e31e12d",
+      "acceptedLocalesPreserved": [
+        "es-419",
+        "ko",
+        "tr",
+        "zh-TW",
+        "th",
+        "vi",
+        "uk",
+        "ar",
+        "cs",
+        "nl",
+        "fa"
+      ]
     }
   }
 }
