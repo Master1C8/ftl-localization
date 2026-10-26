@@ -645,6 +645,18 @@
       "command": "python3 tools/localization_status.py",
       "coverageCounters": "Top-level or nested counts; unknown/conflicting counters are not reported as zero.",
       "regressionCommand": "python3 tools/check_localization_status.py"
-    }
+    },
+    "deferredFilipinoReview": {
+      "run": "localization/cli-runs/20261026T000324Z-sol-fil-review",
+      "locales": [
+        "fil"
+      ],
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "state": "prepared-waiting-parent",
+      "sharedDeferredConcurrencyBound": 3,
+      "mainQueueUnchanged": true
+    },
+    "authorResultContract": "localization/author-result-contract.json"
   }
 }

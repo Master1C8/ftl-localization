@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "appliesTo": "All FTL locale author-result metadata under the existing text-only assignment; same universal editorial protocol.",
+  "blockingField": "unresolvedFindings",
+  "blockingMeaning": "Actual unresolved target meaning, terminology, character evidence, coverage, structure, protected-value, placeholder or parse defects block author completion.",
+  "knownSourceField": "knownSourceFindings",
+  "knownSourceMeaning": "Faithfully preserved source/native questions explicitly classified nonblocking under owner scope belong here, with source IDs, evidence, disposition and runtime-not-run. An unrun native check is never marked passed.",
+  "producerRule": "Do not place a declared nonblocking native/source uncertainty in unresolvedFindings merely to make it visible. Retain it in knownSourceFindings and the handoff; do not erase the evidence.",
+  "positiveRegression": "5496 authored/reviewed units and valid static exports; ARTILLERY_BOSS_3 source tooltip mentions breach while XML sets 0; faithful target and unchanged controls. Keep the source/native uncertainty visible without blocking independent text review.",
+  "negativeRegression": "Missing %s, changed choice load, omitted source fact or unresolved gender/address error remains blocking even if someone labels it a source question. This contract does not waive editorial acceptance.",
+  "historicalEvidence": "Original reports remain in immutable locale history; metadata reconciliation does not relabel old model work or change target wording."
+}
