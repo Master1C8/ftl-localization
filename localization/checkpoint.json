@@ -673,7 +673,7 @@
     },
     "priorityQueue": {
       "run": "localization/cli-runs/20261026T004105Z-sol-priority-six",
-      "state": "handoff-prepared",
+      "state": "running",
       "model": "gpt-6.1-sol",
       "reasoning": "high",
       "parallelLimit": 6,
@@ -694,7 +694,11 @@
         "cs",
         "nl",
         "fa"
-      ]
+      ],
+      "supervisorPid": 66138,
+      "hungarianPid": 65750,
+      "verification": "localization/cli-runs/20261026T004105Z-sol-priority-six/verification.json",
+      "firstReleasedSlotVerified": true
     }
   }
 }
