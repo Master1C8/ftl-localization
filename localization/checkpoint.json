@@ -659,6 +659,17 @@
       "observerPid": 57606,
       "launchReceipt": "localization/cli-runs/20261026T000324Z-sol-fil-review/launch-receipt.json"
     },
-    "authorResultContract": "localization/author-result-contract.json"
+    "authorResultContract": "localization/author-result-contract.json",
+    "deferredSwahiliReview": {
+      "run": "localization/cli-runs/20261026T002914Z-sol-sw-review",
+      "locales": [
+        "sw"
+      ],
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "state": "prepared-waiting-parent",
+      "combinedDeferredConcurrencyBound": 4,
+      "skipIfMainAlreadyAccepted": true
+    }
   }
 }
