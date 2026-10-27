@@ -26,3 +26,16 @@ model selection. These rules grant no new model calls, game launch or publicatio
 - Read progress with python3 tools/localization_status.py. Checkpoint semantic
   counters can be top-level or inside counts; missing is unknown, not zero.
   Translation coverage and author reading do not establish independent acceptance.
+
+<!-- BEGIN: unified-screenshot-review -->
+## Screenshot review for new work
+
+Use `python3 tools/review_screenshots.py` and read `SCREENSHOT_REVIEW.md` before new
+native or delivered screenshot review. Keep the coordinator text-only.
+Each packet uses one fresh, explicitly pinned non-Astra review process;
+never resume/fork an image-bearing chat or load the next packet into it.
+Do not start new review jobs through historical per-language CLI queues.
+Preserve active jobs, their helpers, captures and ledgers. Migrate only
+future work after the old owner has reconciled its output. No game launch,
+new review/model request, publication or deployment is authorized by this rule.
+<!-- END: unified-screenshot-review -->
