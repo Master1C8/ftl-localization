@@ -1,7 +1,7 @@
 {
   "version": "1.2.2",
   "build": "10204",
-  "status": "launch-verified-final-archive-prepared",
+  "status": "published-launch-verified",
   "languages": 32,
   "installedVNPacks": 22,
   "sourceHashes": {
@@ -22,7 +22,7 @@
   "swiftTests": 18,
   "gameLaunch": "passed: actual installer \u2192 Steam app212680 \u2192 Hebrew Settings, same PID15176",
   "nativeInstallerUIInteraction": "passed: all32 menu entries, selection and reopening persistence",
-  "website": "upload-pending",
+  "website": "macOS installer1.2.2 published; ModFiles81; CLI stored-byte SHA verified; repeatSKIP; public changelog read clean",
   "launchReceipt": "/Users/antonkrutov/Desktop/FTL/dist/validation/installer-launch-20261028/live-003/restoration.json",
   "launchReceiptSha256": "543c25ce2aacef69a3691539bb56071a59ccb4e2052ed95c875ac63466b3edc0",
   "functionalReview": "/Users/antonkrutov/Desktop/FTL/dist/validation/installer-launch-20261028/settings-review/review.json",
@@ -30,5 +30,6 @@
   "artifactEquivalence": "/Users/antonkrutov/Desktop/FTL/dist/validation/installer-launch-20261028/final-artifact-equivalence.json",
   "artifactEquivalenceSha256": "44ed36b5cd1fa5f126ae9fd02459fcbada118a428d958ada03b251de02d605d8",
   "finalArchive": "/Users/antonkrutov/Desktop/FTL/dist/FTL-VN-Installer-1.2.2-macOS.zip",
-  "finalArchiveSha256": "7045bda1bf69692e8ad1ac8e5963e60989656dd250a0f3fc75c1d8d20133310a"
+  "finalArchiveSha256": "7045bda1bf69692e8ad1ac8e5963e60989656dd250a0f3fc75c1d8d20133310a",
+  "publicationReceipt": "/Users/antonkrutov/Desktop/FTL/App/site-installer-release-20261028.json"
 }

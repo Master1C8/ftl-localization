@@ -69,3 +69,49 @@ visibility, publication, glossary and changelog descriptions. Each write has its
 own CLI transaction and readback; verify archive identity before updating the
 version. The existing screenshot-gallery update remains a separate unfinished
 scope.
+
+## Publication and measured usage
+
+The macOS archive and displayed release version are now 1.2.2. ModFiles81 is
+6,210,289 bytes with SHA-256
+`7045bda1bf69692e8ad1ac8e5963e60989656dd250a0f3fc75c1d8d20133310a`.
+CLI stored-byte readback matched; repeat sync returned SKIP. All31 public game
+pages passed version/wording inspection. The version hook appended an empty
+current-version metadata row and retained the historical row and descriptions.
+The site registry still lacks a matching artifact metadata entry; its reported
+sourceCommit remains null. This was retained as a metadata notice, not treated
+as an archive/runtime failure or permission for deployment. Publication and
+per-write evidence are in `App/site-installer-release-20261028.json`.
+
+All workers used gpt-6.1-sol/high in fresh restricted processes. Cached input is
+part of input, and reasoning is part of output; neither subset is added twice.
+The failed main-menu judgment is included. Persian/Hebrew frame reviews completed
+with caption placement accepted and separate fine-glyph/content uncertainty;
+Hebrew Settings fully passed its original frame review. Actual launch Settings
+confirmed Hebrew, while mixed-paragraph coverage remained unexercised there.
+
+| Worker/packet | Input | Cached input | Output | Total |
+|---|---:|---:|---:|---:|
+| Launch menu | 32,707 | 23,040 | 779 | 33,486 |
+| Launch Settings | 32,824 | 15,616 | 1,466 | 34,290 |
+| fa 2 | 33,384 | 16,000 | 1,418 | 34,802 |
+| fa 3 | 49,838 | 39,680 | 1,638 | 51,476 |
+| fa 4 | 49,710 | 32,000 | 1,715 | 51,425 |
+| fa 5 | 49,930 | 32,128 | 2,415 | 52,345 |
+| he 2 | 49,656 | 39,424 | 2,260 | 51,916 |
+| he 3 | 33,353 | 23,424 | 1,202 | 34,555 |
+| he 4 | 49,781 | 32,128 | 2,055 | 51,836 |
+| he 5 | 33,480 | 16,000 | 1,897 | 35,377 |
+
+Worker subtotal: 414,663 input (269,440 cached), 16,845 output, 431,508 total;
+10,936 reasoning tokens are included in output. No descendant workers were used.
+
+Coordinator measurement is mixed implementation, testing and orchestration,
+not an exact orchestration-only allocation: 24,780,986 input
+(24,660,608 cached), 50,840 output,
+24,831,826 total; 29,287 reasoning is within output.
+The cutoff is 2026-10-28 05:02:42 Asia/Ho_Chi_Minh, measured as one cumulative
+delta from the recorded pre-review baseline. This supersedes no worker counters
+and is not added separately for each worker. Later publication, commit, reporting
+and platform overhead are unmeasured; the current report cannot measure itself.
+Usage is tokens, not monetary charges.
