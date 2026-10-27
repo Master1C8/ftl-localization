@@ -21,6 +21,17 @@ ENCODE=lambda data:(json.dumps(data,ensure_ascii=False,indent=2)+'\n').encode()
 def prepare():
     verification=json.loads((ROOT/'native/verification.json').read_bytes())
     assert verification['status']=='installed-and-verified' and verification['visual']['images']==84
+    runtime_update=ROOT/'App/native-runtime-update.json'
+    runtime_directory=D/'renderer-046'
+    runtime_artifact=verification['artifact']
+    if runtime_update.exists():
+        update=json.loads(runtime_update.read_bytes());review=Path(update['reviewPath'])
+        assert SHA(review)==update['reviewSha256']
+        accepted=json.loads(review.read_bytes())
+        assert accepted['alignmentStatus']=='passed', 'RTL caption review incomplete; release payload generation is blocked'
+        assert accepted['images']==12 and accepted['locales']==['ar','fa','he'] and accepted['evidence']
+        for evidence in accepted['evidence']:assert SHA(Path(evidence['path']))==evidence['sha256']
+        runtime_directory=Path(update['rendererDirectory']);runtime_artifact=accepted
     old=json.loads((OUT/'manifest.json').read_bytes())
     base_hash=old.get('baseRussianArchiveSha256',old['expectedInstalledArchiveSha256'])
     # Canonical Desktop projects are independent of the installed game location.
@@ -54,8 +65,8 @@ def prepare():
     native.update(uniqueID='VNRevival.FTL.NativeLocale',runtimeCode='ru-vnrevival')
     patch=ENCODE(native);(OUT/'native-locale-patch.json').write_bytes(patch)
     runtime=[]
-    for name,source in [('FTLMultilingual.dylib',D/'renderer-046/FTLMultilingual.dylib'),('multilingual-native.json',D/'renderer-046/source/multilingual-native.json')]:
-        expected=verification['artifact']['rendererSha256' if name.endswith('.dylib') else 'registrySha256'];assert SHA(source)==expected
+    for name,source in [('FTLMultilingual.dylib',runtime_directory/'FTLMultilingual.dylib'),('multilingual-native.json',runtime_directory/'source/multilingual-native.json')]:
+        expected=runtime_artifact['rendererSha256' if name.endswith('.dylib') else 'registrySha256'];assert SHA(source)==expected
         filename='runtime-'+name;shutil.copyfile(source,OUT/filename)
         runtime.append({'path':name,'file':filename,'bytes':source.stat().st_size,'sha256':expected})
     registry=json.loads((ROOT/'App/multilingual-native.json').read_bytes());codes=['ru-vnrevival']+[row['runtimeCode'] for row in registry['locales'].values()]

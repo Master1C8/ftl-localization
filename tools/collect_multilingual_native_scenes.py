@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 D = ROOT / 'dist/validation/multilingual-integration-20261026'
 
 
-def collect(run, output, helper, require_ready_jump=False):
+def collect(run, output, helper, require_ready_jump=False, settings_only=False, capture_helper=None):
     run, output, helper = run.resolve(), output.resolve(), helper.resolve()
     assert run.is_relative_to(D) and output.is_relative_to(ROOT / 'dist')
     fixture = json.loads((run / 'fixture.json').read_bytes())
@@ -28,6 +28,8 @@ def collect(run, output, helper, require_ready_jump=False):
     initial = require_live_session(run / 'native')
     pid = initial['pid']
     helper_hash = hashlib.sha256(helper.read_bytes()).hexdigest()
+    capture_helper = Path(capture_helper or D / 'capture-ftl-nominal').resolve()
+    assert not (settings_only and require_ready_jump)
     progress = {'locale': locale, 'pid': pid, 'helper': str(helper),
                 'helperSha256': helper_hash, 'captured': [], 'status': 'running'}
 
@@ -89,7 +91,7 @@ def collect(run, output, helper, require_ready_jump=False):
             assert len(matches) == 1, 'Existing frame lacks unique matching immutable capture receipt'
             progress.setdefault('reusedRecords', {})[filename] = matches[0]
         else:
-            capture(run, scene, target, tooltip, D / 'capture-ftl-nominal')
+            capture(run, scene, target, tooltip, capture_helper)
         progress['captured'].append(filename)
         save()
 
@@ -114,6 +116,9 @@ def collect(run, output, helper, require_ready_jump=False):
         wait('menu')
         input_('click', 1105, 538)
         shot(1, 'settings', 'settings')
+        if settings_only:
+            progress['status'] = 'captured-pending-restoration-and-review'
+            return  # finally still stops only this exact QA PID.
         input_('escape')
         wait('menu')
         input_('click', 1078, 365)
@@ -150,7 +155,7 @@ def collect(run, output, helper, require_ready_jump=False):
         try:
             observed=read_scene(run)
             diagnostic=run/('failed-state-'+str(time.time_ns())+'.png')
-            capture(run,observed['scene']['scene'],diagnostic,False,D/'capture-ftl-nominal')
+            capture(run,observed['scene']['scene'],diagnostic,False,capture_helper)
             progress['diagnosticCapture']=str(diagnostic)
         except Exception as diagnostic_error:
             progress['diagnosticCaptureError']=str(diagnostic_error)

@@ -1,0 +1,14 @@
+{
+  "status": "pending-independent-review-not-published",
+  "rendererDirectory": "/Users/antonkrutov/Desktop/FTL/dist/validation/multilingual-integration-20261026/rtl-caption-repair-20261027/renderer-001",
+  "rendererSha256": "1f9a523b565dda5351f77b0ce960262fb900ca653ec46dbfb38fc49b7cf574e2",
+  "registrySha256": "414b9f509e447b609d1eb5478a540e826618350f25995ee6e0311f8373243249",
+  "reviewPath": "/Users/antonkrutov/Desktop/FTL/dist/validation/multilingual-integration-20261026/rtl-caption-repair-20261027/candidate-native-evidence.json",
+  "reviewSha256": "83e6ebc8633d96a4d2743315a92232168dec58cc2fcb308a632d43e42f065d43",
+  "candidatePackageReceipt": "/Users/antonkrutov/Desktop/FTL/dist/releases/rtl-caption-repair-10203-candidate/verification.json",
+  "candidatePackageReceiptSha256": "347fd679302021a4fb716c5bf32cb80be2783f3030605541e821d21b6359dfc1",
+  "nativeCaptureDirectory": "/Users/antonkrutov/Desktop/FTL/dist/validation/multilingual-integration-20261026/rtl-caption-repair-20261027/screenshots-001",
+  "nativeFrames": 12,
+  "scope": "RTL TextButton caption centering in ar/fa/he; previous21-locale text/archive/native executable/icon preserved. Persian/Hebrew visual review held after transport failures.",
+  "releaseBuildBoundary": "Regular payload factory rejects pending review before writes; local candidate exists only through explicit prepare-only mode."
+}

@@ -1,6 +1,14 @@
 #pragma once
 #include <algorithm>
 
+// Center the complete caption ink block, including multiple native print calls,
+// inside the actual TextButton rectangle. Never center individual glyphs.
+inline double FTLButtonCaptionShift(double buttonY,double buttonHeight,
+                                    double inkTop,double inkBottom) {
+    if(buttonHeight<=0 || inkBottom<=inkTop)return 0;
+    return buttonY+buttonHeight/2-(inkTop+inkBottom)/2;
+}
+
 // The large c&cnew name role has native blank space above its capitals.
 // freetype::print adds font.baseline; SIL subtracts the bitmap glyph bearing
 // scaled by font.size / bitmapHeight. Preserve that actual native top inset

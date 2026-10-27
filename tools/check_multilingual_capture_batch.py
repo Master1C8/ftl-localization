@@ -47,11 +47,17 @@ def check(batch):
             run = path.parent.parent
             archive_restored = json.loads((run / 'archive-restoration.json').read_bytes())
             profile_restored = json.loads((run / 'native/restoration.json').read_bytes())
-            assert all(archive_restored[k] for k in ['productArchiveRestored', 'productExecutableRestored', 'temporaryRuntimeRemoved', 'gameStopped'])
+            assert all(archive_restored[k] for k in ['productArchiveRestored', 'productExecutableRestored', 'gameStopped'])
+            if archive_restored.get('baselineRuntimeFiles'):
+                assert archive_restored['installedRuntimeRestored'] and archive_restored['runtimeFilesAfter']==archive_restored['baselineRuntimeFiles'], 'Installed runtime was not restored exactly'
+                fixture=json.loads((run/'fixture.json').read_bytes())
+                assert archive_restored['baselineRuntimeFiles']==fixture['baselineRuntimeFiles'], 'Runtime restoration baseline differs from the pinned fixture'
+            else:
+                assert archive_restored['temporaryRuntimeRemoved']
             assert all(profile_restored[k] for k in ['gameStopped', 'aclAndModesRestored', 'realProfileByteExact'])
             count += 1
         counts[locale] = count
-        if count == 4:
+        if count == len(manifest['scenes']):
             restored.append(locale)
     progress = {'captured': len(records), 'expected': manifest['expectedImages'],
                 'restoredLocales': restored, 'perLocale': counts, 'pending': pending,

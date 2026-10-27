@@ -50,6 +50,13 @@ void replayDriveCaptions();
 struct Vertex { float x, y, z, u, v; };
 struct Role { float cap, nativeHeight; bool bold; float topInset=0; };
 struct Block { int texture=0, width=0, height=0; float advance=0, lineHeight=0, baseline=0,inkAbove=0,inkBelow=0; int lines=0; int maxAlpha=0,maxAlphaX=0,maxAlphaY=0; };
+struct ButtonCaptionDraw { FontData font;float x,y;int width,align;std::string text;Color color; };
+struct ButtonCaptionContext {
+    double y,height,inkTop=1e20,inkBottom=-1e20;
+    bool flushing=false,hasRTL=false,profileDelete=false;
+    std::vector<ButtonCaptionDraw> draws;
+};
+ButtonCaptionContext *buttonCaptionContext=nullptr;
 using Print = Point (*)(const FontData&, float, float, int, int, const std::string&);
 using Init = void (*)(FontData*, const void*, int, int, int);
 using Measure = Point (*)(const FontData&, int, const std::string&);
@@ -76,6 +83,8 @@ using ChooserOperation = void (*)(void*);
 ChooserOperation originalChooserInit;
 ChooserOperation originalChooserRender;
 ChooserOperation originalDriveButton;
+ChooserOperation originalTextButtonRender;
+void textButtonRender(void *self);
 using WeaponSet = void (*)(void*,const void*,int,bool,int);
 WeaponSet originalWeaponSet;
 void fitWeaponInfoBox(void *self);
@@ -411,6 +420,8 @@ void installNativeComposition() {
     qaOriginalEquipment=(QARender)hook(0x1000d2d80,(void*)qaEquipment,equipment,sizeof(equipment));
     qaOriginalHangar=(QARender)hook(0x1001014f0,(void*)qaHangar,equipment,sizeof(equipment));
     originalDriveButton=(ChooserOperation)hook(0x1000db0a0,(void*)driveButton,drive,sizeof(drive));
+    const uint8_t textButton[]={0x55,0x48,0x89,0xe5,0x41,0x57,0x41,0x56,0x41,0x55,0x41,0x54,0x53,0x48,0x83,0xec,0x48};
+    originalTextButtonRender=(ChooserOperation)hook(0x1000a9c00,(void*)textButtonRender,textButton,sizeof(textButton));
 }
 
 void installQASceneObservation() {
@@ -588,6 +599,8 @@ Block raster(const FontData& font,const std::string& text,int wrap,double budget
 
 const Block& getBlock(const FontData& font,int width,const std::string& text) {
     double budget=captionBudget(font,text);
+    if(buttonCaptionContext && buttonCaptionContext->profileDelete)
+        budget=budget>0?std::min(budget,120.0):120.0;
     double heightBudget=captionHeightBudget(font,text);
     auto preferred=rtlCaptionMetrics(font,text);
     for(const auto& rule:captionBudgets())if(rule.matches(text,int(font.nativeSize),activeLocale())) {
@@ -688,6 +701,15 @@ Point print(const FontData& font,float x,float y,int width,int align,const std::
     float nativeInset=!renderingNativeHangar||nativeRole==roles().end()||nativeRole->second.topInset==0?0:
         FTLNativeNameBaseline(font.baseline,image.inkAbove,image.inkBelow)-image.baseline;
     float top=y-4+nativeInset+rtlCaptionMetrics(font,text).second+placement.first,right=left+image.width,bottom=top+image.height;
+    if(buttonCaptionContext && !buttonCaptionContext->flushing) {
+        auto& context=*buttonCaptionContext;
+        NSString *value=[NSString stringWithUTF8String:text.c_str()];
+        context.hasRTL=context.hasRTL||FTLParagraphUsesRTL((__bridge CFStringRef)value,true);
+        context.inkTop=std::min(context.inkTop,double(top+4+image.baseline-image.inkAbove));
+        context.inkBottom=std::max(context.inkBottom,double(top+4+image.baseline+(image.lines-1)*image.lineHeight+image.inkBelow));
+        context.draws.push_back({font,x,y,width,align,text,at<Color(*)()>(0x100146f40)()});
+        return {x+image.advance,y+image.lines*image.lineHeight};
+    }
     Vertex vertices[]={{left,top,0,0,0},{right,top,0,1,0},{right,bottom,0,1,1},{left,bottom,0,0,1}};
     const uint32_t format[]={0x00a30000,0x10a2000c,0};
     int primitive=at<int(*)(int,const void*,const uint32_t*,int,int)>(0x100203b90)(6,vertices,format,sizeof(Vertex),4);
@@ -720,6 +742,35 @@ Point print(const FontData& font,float x,float y,int width,int align,const std::
     if(collectingDrive&&!replayingDrive&&placement.second>0)
         driveCaptions().push_back({font,x,y,width,align,text,activeLocale(),combined});
     return {x+image.advance,y+image.lines*image.lineHeight};
+}
+
+void textButtonRender(void *self) {
+    if(!rtlLocales().count(activeLocale())) {originalTextButtonRender(self);return;}
+    // Supported native TextButton: Button position at8/12, dimensions at196/200.
+    // OnRender splits multiline captions itself; collect its complete ink block
+    // and replay only those text draws after its single background render.
+    const char *bytes=static_cast<const char*>(self);
+    int y=*reinterpret_cast<const int*>(bytes+0xc),height=*reinterpret_cast<const int*>(bytes+0xc8);
+    if(height<=0||height>720) {originalTextButtonRender(self);return;}
+    ButtonCaptionContext context{double(y),double(height)};
+    context.profileDelete=*reinterpret_cast<const std::string*>(bytes+0xe0)=="button_delete_profile";
+    struct Restore {ButtonCaptionContext *old;~Restore(){buttonCaptionContext=old;}} restore{buttonCaptionContext};
+    buttonCaptionContext=&context;
+    originalTextButtonRender(self);
+    context.flushing=true;
+    double shift=context.hasRTL?FTLButtonCaptionShift(context.y,context.height,context.inkTop,context.inkBottom):0;
+    Color saved=at<Color(*)()>(0x100146f40)();
+    for(const auto& draw:context.draws) {
+        at<void(*)(Color)>(0x100146f00)(draw.color);
+        print(draw.font,draw.x,draw.y+shift,draw.width,draw.align,draw.text);
+    }
+    at<void(*)(Color)>(0x100146f00)(saved);
+    if(qaScenesEnabled&&logFile&&!context.draws.empty()) {
+        static std::unordered_set<std::string> logged;
+        const auto& key=*reinterpret_cast<const std::string*>(bytes+0xe0);
+        if(logged.insert(activeLocale()+":"+key).second)
+            std::fprintf(logFile,"button-caption key=%s y=%d height=%d ink=%g:%g shift=%g rtl=%d draws=%zu\n",key.c_str(),y,height,context.inkTop,context.inkBottom,shift,context.hasRTL,context.draws.size());
+    }
 }
 
 void replayDriveCaptions() {

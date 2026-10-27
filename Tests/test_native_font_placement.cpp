@@ -4,6 +4,12 @@
 #include <cstdio>
 
 int main() {
+    assert(FTLButtonCaptionShift(10,40,30,50)==-10);
+    assert(FTLButtonCaptionShift(10,40,20,40)==0);
+    // The same correction translates both lines, retaining native line spacing.
+    assert(FTLButtonCaptionShift(100,80,125,175)==-10);
+    assert(FTLButtonCaptionShift(10,0,30,50)==0);
+    assert(FTLButtonCaptionShift(10,40,30,30)==0);
     // Actual c&cnew bitmap/header and native font_data values. Native print
     // starts at y7, adds baseline36 and subtracts A bearing7 *57/19.
     auto inset=FTLNativeLargeNameInset(36,57,36,19,7,7);

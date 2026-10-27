@@ -15,6 +15,7 @@ import time
 
 ROOT = Path(__file__).resolve().parents[1]
 FILES = ['run_multilingual_capture_queue.py', 'run_multilingual_native_qa.py',
+         'ftl_native_qa_input.py',
          'native_capture_compatibility.py',
          'native_renderer_compatibility.py',
          'native_single_word_compatibility.py',
@@ -37,6 +38,10 @@ def work(batch, snapshot, helper, mouse_filter, locales, overrides):
     manifest = json.loads((batch / 'manifest.json').read_bytes())
     input_backend=manifest.get('inputBackend','coregraphics')
     assert input_backend in ['coregraphics','native-bridge']
+    settings_only=manifest.get('captureSettingsOnly',False)
+    if settings_only:
+        assert manifest['scenes']==[{'order':1,'key':'settings','nativeScene':'settings'}]
+        assert not manifest.get('requireReadyJumpLocales')
     assert all(locale in manifest['locales'] for locale in locales)
     pins = json.loads((snapshot / 'pins.json').read_bytes())
     native_pins = json.loads((snapshot / 'native-helper-pins.json').read_bytes())
@@ -68,6 +73,7 @@ def work(batch, snapshot, helper, mouse_filter, locales, overrides):
                      'native': str(D / 'native-all-locales'),
                      'renderer': manifest['rendererDirectory'] + '/FTLMultilingual.dylib',
                      'run': str(run), 'seconds': 600, 'helper_directory': str(snapshot), 'input_backend':input_backend}
+        arguments['renderer_update']=manifest.get('rendererUpdate',False)
         bootstrap = "import sys,json;from pathlib import Path;from types import SimpleNamespace;sys.path.insert(0,sys.argv[1]);import run_multilingual_native_qa as m;m.ROOT=Path(sys.argv[2]);a=json.loads(sys.argv[3]);a={k:Path(v) if k in ['payload','native','renderer','run','helper_directory'] else v for k,v in a.items()};m.run(SimpleNamespace(**a))"
         log_path = snapshot.parent / (locale + '-supervisor.log')
         with log_path.open('xb') as log:
@@ -120,7 +126,8 @@ def work(batch, snapshot, helper, mouse_filter, locales, overrides):
                 save(status='capturing')
                 with (run/'collection-stdout.log').open('x') as capture_log,contextlib.redirect_stdout(capture_log):
                     collector.collect(run, Path(manifest['screenshotsDirectory']), helper,
-                                      locale in manifest.get('requireReadyJumpLocales',[]))
+                                      locale in manifest.get('requireReadyJumpLocales',[]),
+                                      settings_only=settings_only,capture_helper=snapshot/'capture-ftl-nominal')
                 assert process.wait(timeout=40) == 0, 'Restoration supervisor failed; inspect exact log'
                 if filter_process is not None:
                     assert filter_process.wait(timeout=5) == 0, 'Input filter did not finish normally'
@@ -161,7 +168,9 @@ if __name__ == '__main__':
         shutil.copy2(path,snapshot / name)
     for name in ['ftl_owned_input.swift','isolate_ftl_qa_mouse.swift']:
         shutil.copyfile(ROOT/'tools'/name,snapshot/name)
-    (snapshot / 'native-helper-pins.json').write_text(json.dumps({name:hashlib.sha256((snapshot/name).read_bytes()).hexdigest() for name in ['ftl-owned-input','isolate-ftl-qa-mouse','ftl_owned_input.swift','isolate_ftl_qa_mouse.swift']},indent=2))
+    shutil.copy2(ROOT/'dist/validation/multilingual-integration-20261026/capture-ftl-nominal',snapshot/'capture-ftl-nominal')
+    shutil.copyfile(ROOT/'tools/capture_ftl_nominal.swift',snapshot/'capture_ftl_nominal.swift')
+    (snapshot / 'native-helper-pins.json').write_text(json.dumps({name:hashlib.sha256((snapshot/name).read_bytes()).hexdigest() for name in ['ftl-owned-input','isolate-ftl-qa-mouse','ftl_owned_input.swift','isolate_ftl_qa_mouse.swift','capture-ftl-nominal','capture_ftl_nominal.swift']},indent=2))
     bootstrap = "import sys,json;from pathlib import Path;sys.path.insert(0,sys.argv[1]);import run_multilingual_capture_queue as m;m.ROOT=Path(sys.argv[2]);m.work(Path(sys.argv[3]),Path(sys.argv[1]),Path(sys.argv[1])/'ftl-owned-input',Path(sys.argv[1])/'isolate-ftl-qa-mouse',json.loads(sys.argv[4]),json.loads(sys.argv[5]))"
     os.execv(sys.executable, [sys.executable, '-B', '-c', bootstrap, str(snapshot), str(ROOT),
                              str(batch), json.dumps(args.locales), args.run_overrides])

@@ -12,11 +12,11 @@ sha = lambda value: hashlib.sha256(value).hexdigest()
 
 with tempfile.TemporaryDirectory(prefix='native-rollback-', dir=ROOT / 'dist') as temp:
     root = Path(temp)
-    for completed in [0, 1, 2]:
+    for completed in range(5):
         folder = root / str(completed)
         folder.mkdir()
         records = []
-        for name, mode in [('archive', 0o640), ('executable', 0o755)]:
+        for name, mode in [('archive', 0o640), ('executable', 0o755), ('renderer',0o644), ('registry',0o644)]:
             old, candidate = (name + '-candidate-old').encode(), (name + '-candidate').encode()
             path, backup = folder / name, folder / (name + '.backup')
             path.write_bytes(old)
