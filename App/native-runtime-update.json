@@ -1,15 +1,15 @@
 {
-  "status": "pending-independent-review-not-published",
+  "status": "caption-alignment-verified-installer-launch-verified",
   "rendererDirectory": "/Users/antonkrutov/Desktop/FTL/dist/validation/multilingual-integration-20261026/rtl-caption-repair-20261027/renderer-001",
   "rendererSha256": "1f9a523b565dda5351f77b0ce960262fb900ca653ec46dbfb38fc49b7cf574e2",
   "registrySha256": "414b9f509e447b609d1eb5478a540e826618350f25995ee6e0311f8373243249",
-  "reviewPath": "/Users/antonkrutov/Desktop/FTL/dist/validation/multilingual-integration-20261026/rtl-caption-repair-20261027/candidate-native-evidence.json",
-  "reviewSha256": "83e6ebc8633d96a4d2743315a92232168dec58cc2fcb308a632d43e42f065d43",
+  "reviewPath": "/Users/antonkrutov/Desktop/FTL/dist/validation/installer-launch-20261028/caption-alignment-acceptance.json",
+  "reviewSha256": "1a381dbc27699c5e56ab486cb7beafa3889942a61e7ec5e4b7ce6d9612d4c592",
   "candidatePackageReceipt": "/Users/antonkrutov/Desktop/FTL/dist/releases/rtl-caption-repair-10203-candidate/verification.json",
   "candidatePackageReceiptSha256": "347fd679302021a4fb716c5bf32cb80be2783f3030605541e821d21b6359dfc1",
   "nativeCaptureDirectory": "/Users/antonkrutov/Desktop/FTL/dist/validation/multilingual-integration-20261026/rtl-caption-repair-20261027/screenshots-001",
   "nativeFrames": 12,
-  "scope": "RTL TextButton caption centering in ar/fa/he; previous21-locale text/archive/native executable/icon preserved. Persian/Hebrew visual review held after transport failures.",
+  "scope": "RTL TextButton centering verified across all12 ar/fa/he frames and a source-bound Arabic crop; separate fine-glyph/content questions retained. Actual installer-to-Steam Hebrew Settings verified.",
   "releaseBuildBoundary": "Regular payload factory rejects pending review before writes; local candidate exists only through explicit prepare-only mode.",
   "latestInstallerCandidate": {
     "version": "1.2.2",
@@ -18,5 +18,16 @@
     "receiptSha256": "86c415ae389260e01fe93eb521ab280803e21c17070a273592434dacd2ddae8f",
     "publicationReady": false,
     "change": "Installer launch-language selector; same native RTL runtime and translation payload as the prepared 10203 input."
+  },
+  "latestInstallerRelease": {
+    "version": "1.2.2",
+    "build": "10204",
+    "archive": "/Users/antonkrutov/Desktop/FTL/dist/FTL-VN-Installer-1.2.2-macOS.zip",
+    "archiveSha256": "7045bda1bf69692e8ad1ac8e5963e60989656dd250a0f3fc75c1d8d20133310a",
+    "receipt": "/Users/antonkrutov/Desktop/FTL/dist/ftl-installer-build.json",
+    "receiptSha256": "a339921d5569a6f8b9e8c71495c4db4a07391ca2e1fe92810864af67c80fe1e0",
+    "launch": "verified same Steam PID15176 and Hebrew Settings",
+    "captionPlacement": "passed:12frames plus source-bound Arabic crop",
+    "fullScreenshotReview": "needs-review for separate fine-glyph/content questions"
   }
 }

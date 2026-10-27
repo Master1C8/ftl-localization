@@ -33,7 +33,10 @@ No base-project files or translation text were changed.
 - The actual candidate CLI installed all 22 packs into a fresh disposable FTL
   fixture. Repeat preserved every fixture file's bytes and mtime. The owner game,
   settings and saves retained their hashes and mtimes. No game was launched.
-- Native installer UI interaction and a new end-to-end Steam launch were not run.
+- Native installer UI interaction and a real Steam launch were verified on
+  October 28. The same Steam-launched PID rendered Hebrew Settings labels.
+  Reopening the installer retained the selected language. See
+  `App/INSTALLER-LAUNCH-20261028.md` for evidence and test boundaries.
 
 Local candidate:
 `dist/releases/installer-1.2.2-10204-candidate/FTL-VN-Installer-1.2.2-macOS.zip`
@@ -43,8 +46,11 @@ Local candidate:
 The RTL runtime and translations are exact copies of the verified, prepared
 10203 candidate. `--prepare-only` checks that input archive, its pinned receipt,
 current configuration, translation bytes and runtime hashes before reusing it.
-It writes a local candidate with `publicationReady: false`; regular release
-payload generation still refuses the pending RTL screenshot review. The
-Arabic/Persian/Hebrew review hold and website upload remain pending. Keep the
-10203 receipt as immutable runtime-input provenance; the latest installer
-candidate is 1.2.2/10204.
+It writes a local candidate with `publicationReady: false`. The regular payload
+factory requires the separately bound caption-placement acceptance. All 12
+affected frames and the Arabic source-pixel padding crop now satisfy that
+narrow gate. Fine-glyph and content-context questions remain recorded in the
+full screenshot reviews; gallery replacement is separate. Keep the 10203
+receipt as immutable runtime-input provenance. The final installer is
+`dist/FTL-VN-Installer-1.2.2-macOS.zip`, with the exact tested installer code,
+translations, runtime and icon; the manifest release version is updated to 1.2.2.
