@@ -40,3 +40,17 @@ Uniscribe/GDI adapter port. Current probe artifacts, game/profile restoration an
 the separate hosted-image review remain under
 `dist/validation/installer-site-update-20261027`; their unfinished gates are not
 macOS rendering acceptance or Windows release acceptance.
+
+The icon update keeps release version 1.2.1 and advances the internal bundle build
+to 10202. `App/App.icns` is the exact original FTL macOS game icon. The regular
+build recipe already consumes that file. For this branding-only release, use
+`Scripts/repackage-app-icon.py` with the verified original 1.2.1 ZIP and a new
+output directory; it preserves all payload files and verifies that executable
+code is unchanged after stripping signatures from inspection copies. It checks
+the signed app, package self-check, every final ZIP member and the size limit.
+Only the icon, bundle build metadata and resulting signatures may differ.
+`App/icon-update-20261027.json` records the source and resulting archive hashes.
+Regression: a changed translation resource or executable code must reject the
+repackage; an icon replacement plus increasing build number must preserve the
+19-member payload and verify after final ZIP read-back. This does not establish
+new game-rendering acceptance.

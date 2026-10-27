@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "app": "/Users/antonkrutov/Desktop/FTL/dist/icon-update-20261027/FTL VN Revival Installer 1.2.1.app",
+  "archive": "/Users/antonkrutov/Desktop/FTL/dist/icon-update-20261027/FTL-VN-Installer-1.2.1-macOS.zip",
+  "sourceArchiveSha256": "52c6be7af5b31f91137510e42db06b5cdf192904c390b0bf371cbc7c955fcf57",
+  "archiveSha256": "d125ab698291fe2030bc9746d27e55b1bbdc2fb37cd2e2b16beb2a96277f4cc8",
+  "archiveBytes": 6160140,
+  "appBytes": 28474455,
+  "iconSha256": "b3c878ff9405e07428ccd659d895492bb652259ca639e72a1f6d246b3112e729",
+  "version": "1.2.1",
+  "build": "10202",
+  "changedFiles": [
+    "Contents/Info.plist",
+    "Contents/MacOS/FTL Translation Installer",
+    "Contents/Resources/App.icns",
+    "Contents/_CodeSignature/CodeResources"
+  ],
+  "executableCodeUnchanged": true,
+  "payloadFilesByteExact": true,
+  "signedApplicationVerified": true,
+  "finalZipReadbackVerified": true,
+  "packageCheck": "{\"config\":\"\\/Users\\/antonkrutov\\/Desktop\\/FTL\\/dist\\/icon-update-20261027\\/FTL VN Revival Installer 1.2.1.app\\/Contents\\/Resources\\/FTLTranslationInstaller_FTLTranslationInstaller.bundle\\/PackageConfig.json\",\"language\":\"VN Revival\",\"members\":\"19\",\"payload\":\"\\/Users\\/antonkrutov\\/Desktop\\/FTL\\/dist\\/icon-update-20261027\\/FTL VN Revival Installer 1.2.1.app\\/Contents\\/Resources\\/FTLTranslationInstaller_FTLTranslationInstaller.bundle\\/ModPayload\",\"status\":\"verified\"}",
+  "runtime": "not-run; branding-only package verification",
+  "iconSource": "Installed Steam FTL1.6.13: FTL.app/Contents/Resources/FTL.icns",
+  "recipe": "python3 -B Scripts/repackage-app-icon.py --source-archive dist/FTL-VN-Installer-1.2.1-macOS.zip --output dist/icon-update-20261027",
+  "boundary": "Branding-only replacement of verified published1.2.1. No translation, runtime or game image changes; no new game execution or screenshot acceptance."
+}
