@@ -1,0 +1,222 @@
+[
+  [
+    "tooltip_teleporter",
+    "Teleporter: Ipadala ang mga tripulante sa silid ng teleporter upang sumakay sa mga barko ng kalaban."
+  ],
+  [
+    "tooltip_cloaking",
+    "Pagkukubli: Bahagyang naglalaho sa ibang dimensiyon, nagbibigay ng +60 sa pag-iwas at pansamantalang pumipigil sa pagkarga at pagpuntirya ng mga sandata ng kalaban."
+  ],
+  [
+    "tooltip_artillery",
+    "Artilyeriya: Awtomatikong nagpapaputok ng sinag na may 1 puntos ng pinsala at tumatagos sa lahat ng kalasag."
+  ],
+  [
+    "tooltip_powerTotal",
+    "Reactor: Hindi pa nagagamit na enerhiya ng reactor na maaaring magbigay ng kuryente sa mga sistema mo."
+  ],
+  [
+    "tooltip_battery",
+    "Baterya: Paganahin upang pansamantalang dagdagan ang magagamit na kuryente ng reactor."
+  ],
+  [
+    "tooltip_clonebay",
+    "Silid ng Pag-clone: Awtomatikong gumagawa ng clone ng sinumang namatay na tripulante."
+  ],
+  [
+    "tooltip_mind",
+    "Pagkontrol sa Isip: Pansamantalang gawing kakampi ang mga kalaban."
+  ],
+  [
+    "tooltip_hacking",
+    "Pag-hack: Isara ang silid ng sistema habang pana-panahong ginagambala ang sistema at pinaparalisa ang mga tripulante."
+  ],
+  [
+    "tooltip_oxygen_enemy",
+    "Oksiheno: Muling pinupuno ang suplay ng oksiheno ng barko ng kalaban."
+  ],
+  [
+    "tooltip_doors_enemy",
+    "Mga Pinto: Nagbibigay ng kuryente sa mga pintong panangga ng kalaban, na nagpapabagal sa galaw ng mga sumasalakay sa loob."
+  ],
+  [
+    "tooltip_shields_enemy",
+    "Mga Kalasag: Nagbibigay ng kuryente sa mga kalasag ng kalaban na humaharang sa mga proyektil."
+  ],
+  [
+    "tooltip_pilot_enemy",
+    "Pagpipiloto: Kung gumagana at may tripulante, makaiiwas ang kalaban sa mga putok mo."
+  ],
+  [
+    "tooltip_engines_enemy",
+    "Mga Makina: Kinakargahan ang makina ng FTL ng kalaban at nagbibigay ng kakayahang umiwas."
+  ],
+  [
+    "tooltip_sensors_enemy",
+    "Mga Sensor: Walang silbi para sa kalaban."
+  ],
+  [
+    "tooltip_medbay_enemy",
+    "Pagamutan: Nagpapagaling ng mga tripulante ng kalaban."
+  ],
+  [
+    "tooltip_weapons_enemy",
+    "Mga Sandata: Nagbibigay ng kuryente sa mga sandata ng kalaban."
+  ],
+  [
+    "tooltip_weapons_touch_enemy",
+    "Mga Sandata: Nagbibigay ng kuryente sa mga sandata ng kalaban. Wasakin ito upang mapatigil ang pagpapaputok nila."
+  ],
+  [
+    "tooltip_drones_enemy",
+    "Mga Drone: Nagbibigay ng kuryente sa mga drone ng kalaban. Wasakin ito upang patigilin ang mga iyon."
+  ],
+  [
+    "tooltip_teleporter_enemy",
+    "Teleporter: Ginagamit ito ng kalaban upang mag-teleport ng mga nanghihimasok sa barko mo."
+  ],
+  [
+    "tooltip_cloaking_enemy",
+    "Pagkukubli: Habang ginagamit, hindi makakarga ang mga sandata mo at tumataas nang 60 ang pag-iwas ng kalaban."
+  ],
+  [
+    "tooltip_artillery_enemy",
+    "Artilyeriya: Nagbibigay ng kuryente sa iisang malakas na sandata."
+  ],
+  [
+    "tooltip_battery_enemy",
+    "Baterya: Nagbibigay ng pansamantalang kuryente sa kalaban."
+  ],
+  [
+    "tooltip_clonebay_enemy",
+    "Silid ng Pag-clone: Awtomatikong gagawa ng clone ng sinumang tripulanteng papatayin mo, na bubuhaying muli upang lumaban!"
+  ],
+  [
+    "tooltip_mind_enemy",
+    "Pagkontrol sa Isip: Maaaring pansamantalang kontrolin ang mga tripulante mo. Wasakin ito upang pigilan iyon."
+  ],
+  [
+    "tooltip_hacking_enemy",
+    "Pag-hack: Naglulunsad ng drone ng pag-hack na maaaring pansamantalang patigilin ang isang sistema."
+  ],
+  [
+    "tooltip_hull",
+    "Kasalukuyang tibay ng kaha. Kung bumaba ito sa sero, mawawasak ang barko."
+  ],
+  [
+    "tooltip_droneCount",
+    "Bilang ng mga Piyesa ng Drone. Nauubos ang isang Piyesa ng Drone sa paggamit ng isang Drone."
+  ],
+  [
+    "tooltip_fuelCount",
+    "Dami ng gatong. Bawat pagtalon ay umuubos ng isang gatong."
+  ],
+  [
+    "tooltip_missileCount",
+    "Bilang ng mga Misil. May mga sandatang umuubos ng isang Misil kapag ipinaputok."
+  ],
+  [
+    "tooltip_scrapCount",
+    "Kasalukuyang kabuuang iskrap"
+  ],
+  [
+    "tooltip_FTLButton",
+    "Binubuksan ang mapa ng mga bituin upang pumili ng lokasyon ng pagtalon."
+  ],
+  [
+    "tooltip_jump_noPiloting",
+    "Kailangang gumagana ang Sistema ng Pagpipiloto mo upang Tumalon."
+  ],
+  [
+    "tooltip_jump_noCrew",
+    "Kailangan mong may tripulante sa Sistema ng Pagpipiloto upang Tumalon."
+  ],
+  [
+    "tooltip_jump_noEngines",
+    "Kailangang gumagana ang Sistema ng mga Makina mo upang Tumalon."
+  ],
+  [
+    "tooltip_jump_noFuel",
+    "Hindi ka makatalon kapag ubos na ang gatong mo."
+  ],
+  [
+    "tooltip_shieldDisplay",
+    "Kasalukuyang kalagayan ng kalasag."
+  ],
+  [
+    "tooltip_evadeDisplay",
+    "Pag-iwas: Ang porsiyentong tsansang sasablay sa barko mo ang mga papalapit na putok. Itinatakda ng Antas ng Kuryente ng mga Makina mo."
+  ],
+  [
+    "tooltip_oxygenDisplay",
+    "Oksiheno: Ang average na antas ng oksiheno sa barko mo. Kailangan ng karamihan ng tripulante ng oksiheno upang mabuhay. Muling pupunuin ito ng Sistema ng Oksiheno mo kung may kuryente."
+  ],
+  [
+    "tooltip_energyShieldDisplay",
+    "Kalasag ng Enerhiya ng Zoltan: Ganap na haharang sa papalapit na pinsala ng anumang uri ng sandata."
+  ],
+  [
+    "tooltip_asteroids",
+    "Nasa kumpol ka ng mga asteroid. Pana-panahong tatama ang mga asteroid sa barko mo."
+  ],
+  [
+    "tooltip_sun",
+    "Masyado kang malapit sa isang bituin. Susunugin ng mga pagsiklab ng araw ang barko. Babawasan ng mga kalasag ang epekto."
+  ],
+  [
+    "tooltip_nebula",
+    "Nasa loob ka ng nebula. Hindi gagana ang mga sensor mo, ngunit mas mabagal na uusad patungo sa iyo ang armada ng mga Rebelde."
+  ],
+  [
+    "tooltip_storm",
+    "May bagyong plasma sa bahaging ito ng nebula. Kalahati lang ng kapasidad ng pangunahing reactor mo ang magagamit."
+  ],
+  [
+    "tooltip_pulsar",
+    "Malapit ka sa isang pulsar. Guguluhin ng mga pana-panahong alon ng enerhiyang elektromagnetiko ang mga sistema mo."
+  ],
+  [
+    "tooltip_PDS_FLEET",
+    "Pinupuntirya ka ng mga Bateryang Panlaban sa Barko ng Armada."
+  ],
+  [
+    "tooltip_PDS_PLAYER",
+    "Pinupuntirya ka ng isang Bateryang Panlaban sa Barko sa planeta."
+  ],
+  [
+    "tooltip_PDS_ENEMY",
+    "Pinupuntirya ng isang Bateryang Panlaban sa Barko sa planeta ang mga kalaban mo."
+  ],
+  [
+    "tooltip_PDS_ALL",
+    "Pinapaputukan ng isang Bateryang Panlaban sa Barko sa planeta ang lahat ng barko sa lugar."
+  ],
+  [
+    "tooltip_map_wait",
+    "Hintaying dumating ang tulong."
+  ],
+  [
+    "tooltip_map_distress",
+    "Maaaring tumaas ang tsansang matagpuan ka sa pag-on ng beacon ng saklolo, ngunit hindi masasabi kung sino ang unang makakakita sa iyo."
+  ],
+  [
+    "tooltip_rename",
+    "I-click upang palitan ang pangalan"
+  ],
+  [
+    "tooltip_subsystems",
+    "May libreng kuryente ang mga subsistema hangga't gumagana ang mga ito."
+  ],
+  [
+    "tutorial_SHIP_INTRO_1",
+    "Ang barko mong Kestrel ang sentro ng karaniwang tanawin ng laro."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_6",
+    "Ngayong ayos na ang mga makina mo at patay na ang mga apoy, dapat na tayong tumalon gamit ang FTL sa susunod na lokasyon. Kung wala kang piloto sa ngayon, mas mabuting magpadala ka ng tripulante sa puwesto ng piloto."
+  ],
+  [
+    "tutorial_UPGRADES_1_2_PC",
+    "I-LEFT-CLICK ang Sistema ng mga Sandata mo upang pahusayin ito. Pagkatapos ay i-click ang TANGGAPIN upang isara ang mga pagpapahusay."
+  ]
+]

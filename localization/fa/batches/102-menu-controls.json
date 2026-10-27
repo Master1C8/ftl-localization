@@ -1,0 +1,378 @@
+[
+  [
+    "button_close",
+    "بستن"
+  ],
+  [
+    "mainmenu_continue",
+    "ادامه"
+  ],
+  [
+    "mainmenu_newgame",
+    "بازی جدید"
+  ],
+  [
+    "mainmenu_tutorial",
+    "آموزش"
+  ],
+  [
+    "mainmenu_stats",
+    "آمار"
+  ],
+  [
+    "mainmenu_options",
+    "تنظیمات"
+  ],
+  [
+    "mainmenu_credits",
+    "سازندگان"
+  ],
+  [
+    "mainmenu_quit",
+    "خروج"
+  ],
+  [
+    "no_load",
+    "بازی قبلی وجود ندارد"
+  ],
+  [
+    "new_player",
+    "بازیکن جدیدی وارد Game Center شده است. بازگشت به صفحهٔ عنوان."
+  ],
+  [
+    "escape_continue",
+    "ادامه"
+  ],
+  [
+    "escape_mainmenu",
+    "منوی اصلی"
+  ],
+  [
+    "escape_hangar",
+    "آشیانه"
+  ],
+  [
+    "escape_reset",
+    "شروع دوباره"
+  ],
+  [
+    "escape_options",
+    "تنظیمات"
+  ],
+  [
+    "escape_controls",
+    "کنترل‌ها"
+  ],
+  [
+    "escape_save",
+    "ذخیره و خروج"
+  ],
+  [
+    "menu_status_difficulty",
+    "دشواری"
+  ],
+  [
+    "menu_status_ae_content",
+    "محتوای نسخهٔ پیشرفته"
+  ],
+  [
+    "menu_status_achievements",
+    "دستاوردهای کشتی فعلی"
+  ],
+  [
+    "help_crew_title",
+    "کنترل خدمه"
+  ],
+  [
+    "help_crew_text_top",
+    "روش دستور دادن:"
+  ],
+  [
+    "help_pause_title",
+    "مکث"
+  ],
+  [
+    "help_pause_text_pc_1",
+    "برای مکث، کلید فاصله را فشار دهید."
+  ],
+  [
+    "help_power_title",
+    "کنترل توان"
+  ],
+  [
+    "help_power_text_top",
+    "افزودن یا کاستن توان سامانه‌ها:"
+  ],
+  [
+    "help_weapons_title",
+    "سلاح‌ها/پهپادها"
+  ],
+  [
+    "help_weapons_text_top",
+    "روش شلیک:"
+  ],
+  [
+    "help_weapons_text_pc_bottom1",
+    "برای تغییر ترتیب سلاح‌ها/پهپادها، کلیک چپ کنید و بکشید."
+  ],
+  [
+    "help_tap_close",
+    "برای بازگشت به بازی، صفحه را لمس کنید."
+  ],
+  [
+    "help_customize",
+    "توجه: این فقط یک مرور کلی است. می‌توانید بسیاری از کلیدهای میان‌بر را در منوی تنظیمات تغییر دهید."
+  ],
+  [
+    "no_save_tutorial",
+    "هنگام آموزش نمی‌توان ذخیره کرد و خارج شد"
+  ],
+  [
+    "options_tab",
+    "تنظیمات"
+  ],
+  [
+    "options_frame_video",
+    "تصویر"
+  ],
+  [
+    "options_frame_gameplay",
+    "گیم‌پلی"
+  ],
+  [
+    "options_frame_audio",
+    "صدا"
+  ],
+  [
+    "on",
+    "روشن"
+  ],
+  [
+    "off",
+    "خاموش"
+  ],
+  [
+    "disabled",
+    "غیرفعال"
+  ],
+  [
+    "enabled",
+    "فعال"
+  ],
+  [
+    "manual_override",
+    "تنظیمات دستی بر آن اولویت دارند"
+  ],
+  [
+    "stretch_not_supported",
+    "در این سیستم پشتیبانی نمی‌شود"
+  ],
+  [
+    "restart_required",
+    "نیاز به راه‌اندازی دوباره"
+  ],
+  [
+    "restart_required_dialog",
+    "برای اعمال تنظیمات تصویری جدید باید FTL را دوباره اجرا کنید."
+  ],
+  [
+    "fullscreen_0",
+    "خاموش"
+  ],
+  [
+    "fullscreen_1",
+    "روشن (کشیده)"
+  ],
+  [
+    "fullscreen_2",
+    "روشن (با حاشیه)"
+  ],
+  [
+    "fullscreen_3",
+    "روشن (بومی)"
+  ],
+  [
+    "change_language",
+    "تغییر زبان"
+  ],
+  [
+    "choose_language",
+    "یک زبان انتخاب کنید:"
+  ],
+  [
+    "language_name",
+    "فارسی"
+  ],
+  [
+    "event_choice_disable_hotkeys",
+    "غیرفعال‌کردن کلیدهای میان‌بر"
+  ],
+  [
+    "event_choice_no_delay",
+    "بدون تأخیر"
+  ],
+  [
+    "event_choice_brief_delay",
+    "تأخیر کوتاه"
+  ],
+  [
+    "configure_controls",
+    "تنظیم کلیدهای میان‌بر صفحه‌کلید"
+  ],
+  [
+    "sound_volume",
+    "بلندی صدا"
+  ],
+  [
+    "music_volume",
+    "بلندی موسیقی"
+  ],
+  [
+    "configure_controls_tab",
+    "تنظیم کنترل‌ها"
+  ],
+  [
+    "power_note",
+    "توجه: Shift + کلید توان سامانه نیز توان آن سامانه را قطع می‌کند"
+  ],
+  [
+    "press_key",
+    "کلیدی را فشار دهید"
+  ],
+  [
+    "button_defaults",
+    "پیش‌فرض‌ها"
+  ],
+  [
+    "hotkey_crew1",
+    "انتخاب خدمهٔ ۱"
+  ],
+  [
+    "hotkey_crew2",
+    "انتخاب خدمهٔ ۲"
+  ],
+  [
+    "hotkey_crew3",
+    "انتخاب خدمهٔ ۳"
+  ],
+  [
+    "hotkey_crew4",
+    "انتخاب خدمهٔ ۴"
+  ],
+  [
+    "hotkey_crew5",
+    "انتخاب خدمهٔ ۵"
+  ],
+  [
+    "hotkey_crew6",
+    "انتخاب خدمهٔ ۶"
+  ],
+  [
+    "hotkey_crew7",
+    "انتخاب خدمهٔ ۷"
+  ],
+  [
+    "hotkey_crew8",
+    "انتخاب خدمهٔ ۸"
+  ],
+  [
+    "hotkey_crew_all",
+    "انتخاب تمام خدمه"
+  ],
+  [
+    "hotkey_loadPositions",
+    "بازگشت به جایگاه‌ها"
+  ],
+  [
+    "hotkey_savePositions",
+    "ذخیرهٔ جایگاه‌ها"
+  ],
+  [
+    "hotkey_lockdown",
+    "توانایی مخفی بیگانه"
+  ],
+  [
+    "hotkey_open",
+    "بازکردن تمام درها"
+  ],
+  [
+    "hotkey_close",
+    "بستن تمام درها"
+  ],
+  [
+    "hotkey_activate_cloak",
+    "فعال‌کردن استتار"
+  ],
+  [
+    "hotkey_send_tele",
+    "دورفرستی — ارسال"
+  ],
+  [
+    "hotkey_ret_tele",
+    "دورفرستی — بازگشت"
+  ],
+  [
+    "hotkey_start_hacking",
+    "آغاز هک"
+  ],
+  [
+    "hotkey_mindControl",
+    "کنترل ذهن"
+  ],
+  [
+    "hotkey_activate_battery",
+    "فعال‌کردن باتری"
+  ],
+  [
+    "hotkey_drone1",
+    "جایگاه پهپاد ۱"
+  ],
+  [
+    "hotkey_drone2",
+    "جایگاه پهپاد ۲"
+  ],
+  [
+    "hotkey_drone3",
+    "جایگاه پهپاد ۳"
+  ],
+  [
+    "hotkey_weapon1",
+    "جایگاه سلاح ۱"
+  ],
+  [
+    "hotkey_weapon2",
+    "جایگاه سلاح ۲"
+  ],
+  [
+    "hotkey_weapon3",
+    "جایگاه سلاح ۳"
+  ],
+  [
+    "hotkey_weapon4",
+    "جایگاه سلاح ۴"
+  ],
+  [
+    "hotkey_autofire",
+    "تغییر وضعیت شلیک خودکار"
+  ],
+  [
+    "hotkey_force_autofire",
+    "کلید ترکیبی شلیک خودکار (نگه‌داشتن + هدف‌گیری)"
+  ],
+  [
+    "hotkey_pause",
+    "مکث بازی"
+  ],
+  [
+    "hotkey_jump",
+    "پرش FTL"
+  ],
+  [
+    "hotkey_ship_info",
+    "بازکردن ارتقاها"
+  ],
+  [
+    "hotkey_ship_inv",
+    "بازکردن موجودی"
+  ]
+]

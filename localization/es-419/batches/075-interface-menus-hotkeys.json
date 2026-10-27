@@ -1,0 +1,562 @@
+[
+  [
+    "button_close",
+    "CERRAR"
+  ],
+  [
+    "mainmenu_continue",
+    "CONTINUAR"
+  ],
+  [
+    "mainmenu_newgame",
+    "NUEVA PARTIDA"
+  ],
+  [
+    "mainmenu_tutorial",
+    "TUTORIAL"
+  ],
+  [
+    "mainmenu_stats",
+    "ESTADÍSTICAS"
+  ],
+  [
+    "mainmenu_options",
+    "OPCIONES"
+  ],
+  [
+    "mainmenu_credits",
+    "CRÉDITOS"
+  ],
+  [
+    "mainmenu_quit",
+    "SALIR"
+  ],
+  [
+    "no_load",
+    "No hay ninguna partida anterior"
+  ],
+  [
+    "new_player",
+    "Una nueva persona ha iniciado sesión en Game Center. Se volverá a la pantalla de título."
+  ],
+  [
+    "escape_continue",
+    "CONTINUAR"
+  ],
+  [
+    "escape_mainmenu",
+    "MENÚ PRINCIPAL"
+  ],
+  [
+    "escape_hangar",
+    "HANGAR"
+  ],
+  [
+    "escape_reset",
+    "REINICIAR"
+  ],
+  [
+    "escape_options",
+    "OPCIONES"
+  ],
+  [
+    "escape_controls",
+    "CONTROLES"
+  ],
+  [
+    "escape_save",
+    "GUARDAR+SALIR"
+  ],
+  [
+    "menu_status_difficulty",
+    "Dificultad"
+  ],
+  [
+    "menu_status_ae_content",
+    "Contenido de AE"
+  ],
+  [
+    "menu_status_achievements",
+    "Logros de la nave actual"
+  ],
+  [
+    "help_crew_title",
+    "CONTROL DE TRIPULACIÓN"
+  ],
+  [
+    "help_crew_text_top",
+    "Cómo dar órdenes:"
+  ],
+  [
+    "help_pause_title",
+    "PAUSA"
+  ],
+  [
+    "help_pause_text_pc_1",
+    "Presiona la barra espaciadora para pausar."
+  ],
+  [
+    "help_power_title",
+    "CONTROLES DE ENERGÍA"
+  ],
+  [
+    "help_power_text_top",
+    "Dar o quitar energía a los sistemas:"
+  ],
+  [
+    "help_weapons_title",
+    "ARMAS/DRONES"
+  ],
+  [
+    "help_weapons_text_top",
+    "Cómo disparar:"
+  ],
+  [
+    "help_weapons_text_pc_bottom1",
+    "Haz clic izquierdo y arrastra para reordenar armas y drones."
+  ],
+  [
+    "help_tap_close",
+    "Toca la pantalla para volver al juego."
+  ],
+  [
+    "help_customize",
+    "Nota: este es un resumen. Puedes personalizar muchos atajos de teclado en el menú de opciones."
+  ],
+  [
+    "no_save_tutorial",
+    "No puedes guardar y salir durante el tutorial"
+  ],
+  [
+    "options_tab",
+    "OPCIONES"
+  ],
+  [
+    "options_frame_video",
+    "VIDEO"
+  ],
+  [
+    "options_frame_gameplay",
+    "JUGABILIDAD"
+  ],
+  [
+    "options_frame_audio",
+    "AUDIO"
+  ],
+  [
+    "on",
+    "Activado"
+  ],
+  [
+    "off",
+    "Desactivado"
+  ],
+  [
+    "disabled",
+    "Desactivado"
+  ],
+  [
+    "enabled",
+    "Activado"
+  ],
+  [
+    "manual_override",
+    "Anulado por ajustes manuales"
+  ],
+  [
+    "stretch_not_supported",
+    "No compatible con este sistema"
+  ],
+  [
+    "restart_required",
+    "Es necesario reiniciar"
+  ],
+  [
+    "restart_required_dialog",
+    "Debes reiniciar FTL para que se apliquen los nuevos ajustes de video."
+  ],
+  [
+    "fullscreen_0",
+    "Desactivado"
+  ],
+  [
+    "fullscreen_1",
+    "Activado (Estirado)"
+  ],
+  [
+    "fullscreen_2",
+    "Activado (Bordes)"
+  ],
+  [
+    "fullscreen_3",
+    "Activado (Nativo)"
+  ],
+  [
+    "change_language",
+    "Cambiar idioma"
+  ],
+  [
+    "choose_language",
+    "Elige un idioma:"
+  ],
+  [
+    "language_name",
+    "Español latinoamericano"
+  ],
+  [
+    "event_choice_disable_hotkeys",
+    "Desactivar atajos"
+  ],
+  [
+    "event_choice_no_delay",
+    "Sin demora"
+  ],
+  [
+    "event_choice_brief_delay",
+    "Demora breve"
+  ],
+  [
+    "configure_controls",
+    "Configurar atajos de teclado"
+  ],
+  [
+    "sound_volume",
+    "Volumen del sonido"
+  ],
+  [
+    "music_volume",
+    "Volumen de la música"
+  ],
+  [
+    "configure_controls_tab",
+    "CONFIGURAR CONTROLES"
+  ],
+  [
+    "power_note",
+    "Nota: Mayús + Dar energía al sistema también le quita energía"
+  ],
+  [
+    "press_key",
+    "PRESIONA UNA TECLA"
+  ],
+  [
+    "button_defaults",
+    "PREDETERMINADOS"
+  ],
+  [
+    "hotkey_crew1",
+    "Seleccionar tripulante 1"
+  ],
+  [
+    "hotkey_crew2",
+    "Seleccionar tripulante 2"
+  ],
+  [
+    "hotkey_crew3",
+    "Seleccionar tripulante 3"
+  ],
+  [
+    "hotkey_crew4",
+    "Seleccionar tripulante 4"
+  ],
+  [
+    "hotkey_crew5",
+    "Seleccionar tripulante 5"
+  ],
+  [
+    "hotkey_crew6",
+    "Seleccionar tripulante 6"
+  ],
+  [
+    "hotkey_crew7",
+    "Seleccionar tripulante 7"
+  ],
+  [
+    "hotkey_crew8",
+    "Seleccionar tripulante 8"
+  ],
+  [
+    "hotkey_crew_all",
+    "Seleccionar toda la tripulación"
+  ],
+  [
+    "hotkey_loadPositions",
+    "Volver a los puestos"
+  ],
+  [
+    "hotkey_savePositions",
+    "Guardar puestos"
+  ],
+  [
+    "hotkey_lockdown",
+    "Habilidad alienígena secreta"
+  ],
+  [
+    "hotkey_open",
+    "Abrir todas las puertas"
+  ],
+  [
+    "hotkey_close",
+    "Cerrar todas las puertas"
+  ],
+  [
+    "hotkey_activate_cloak",
+    "Activar camuflaje"
+  ],
+  [
+    "hotkey_send_tele",
+    "Teletransportar: enviar"
+  ],
+  [
+    "hotkey_ret_tele",
+    "Teletransportar: regresar"
+  ],
+  [
+    "hotkey_start_hacking",
+    "Iniciar hackeo"
+  ],
+  [
+    "hotkey_mindControl",
+    "Control mental"
+  ],
+  [
+    "hotkey_activate_battery",
+    "Activar batería"
+  ],
+  [
+    "hotkey_drone1",
+    "Ranura de dron 1"
+  ],
+  [
+    "hotkey_drone2",
+    "Ranura de dron 2"
+  ],
+  [
+    "hotkey_drone3",
+    "Ranura de dron 3"
+  ],
+  [
+    "hotkey_weapon1",
+    "Ranura de arma 1"
+  ],
+  [
+    "hotkey_weapon2",
+    "Ranura de arma 2"
+  ],
+  [
+    "hotkey_weapon3",
+    "Ranura de arma 3"
+  ],
+  [
+    "hotkey_weapon4",
+    "Ranura de arma 4"
+  ],
+  [
+    "hotkey_autofire",
+    "Alternar disparo automático"
+  ],
+  [
+    "hotkey_force_autofire",
+    "Modificador de disparo automático (mantener + apuntar)"
+  ],
+  [
+    "hotkey_pause",
+    "Pausar el juego"
+  ],
+  [
+    "hotkey_jump",
+    "Salto FTL"
+  ],
+  [
+    "hotkey_ship_info",
+    "Abrir mejoras"
+  ],
+  [
+    "hotkey_ship_inv",
+    "Abrir inventario"
+  ],
+  [
+    "hotkey_store",
+    "Abrir tienda"
+  ],
+  [
+    "hotkey_ship_crew",
+    "Abrir lista de tripulación"
+  ],
+  [
+    "hotkey_options",
+    "Abrir opciones"
+  ],
+  [
+    "hotkey_increase_font",
+    "Aumentar fuente de eventos"
+  ],
+  [
+    "hotkey_decrease_font",
+    "Reducir fuente de eventos"
+  ],
+  [
+    "hotkey_rightclick",
+    "Modificador de clic derecho"
+  ],
+  [
+    "hotkey_shields",
+    "Dar energía a escudos"
+  ],
+  [
+    "hotkey_engines",
+    "Dar energía a motores"
+  ],
+  [
+    "hotkey_oxygen",
+    "Dar energía a oxígeno"
+  ],
+  [
+    "hotkey_medbay",
+    "Dar energía a enfermería/clonación"
+  ],
+  [
+    "hotkey_teleporter",
+    "Dar energía a teletransportador"
+  ],
+  [
+    "hotkey_cloaking",
+    "Dar energía a camuflaje"
+  ],
+  [
+    "hotkey_mind",
+    "Dar energía a control mental"
+  ],
+  [
+    "hotkey_hacking",
+    "Dar energía a hackeo"
+  ],
+  [
+    "hotkey_artillery",
+    "Dar energía a artillería"
+  ],
+  [
+    "hotkey_weapons",
+    "Dar energía a armas"
+  ],
+  [
+    "hotkey_drones",
+    "Dar energía a drones"
+  ],
+  [
+    "hotkey_un_shields",
+    "Quitar energía a escudos"
+  ],
+  [
+    "hotkey_un_engines",
+    "Quitar energía a motores"
+  ],
+  [
+    "hotkey_un_oxygen",
+    "Quitar energía a oxígeno"
+  ],
+  [
+    "hotkey_un_medbay",
+    "Quitar energía a enfermería/clonación"
+  ],
+  [
+    "hotkey_un_teleporter",
+    "Quitar energía a teletransportador"
+  ],
+  [
+    "hotkey_un_cloaking",
+    "Quitar energía a camuflaje"
+  ],
+  [
+    "hotkey_un_mind",
+    "Quitar energía a control mental"
+  ],
+  [
+    "hotkey_un_hacking",
+    "Quitar energía a hackeo"
+  ],
+  [
+    "hotkey_un_artillery",
+    "Quitar energía a artillería"
+  ],
+  [
+    "hotkey_un_weapons",
+    "Quitar energía a armas"
+  ],
+  [
+    "hotkey_un_drones",
+    "Quitar energía a drones"
+  ],
+  [
+    "hotkey_power_1",
+    "Dar energía al sistema 1"
+  ],
+  [
+    "hotkey_power_2",
+    "Dar energía al sistema 2"
+  ],
+  [
+    "hotkey_power_3",
+    "Dar energía al sistema 3"
+  ],
+  [
+    "hotkey_power_4",
+    "Dar energía al sistema 4"
+  ],
+  [
+    "hotkey_power_5",
+    "Dar energía al sistema 5"
+  ],
+  [
+    "hotkey_power_6",
+    "Dar energía al sistema 6"
+  ],
+  [
+    "hotkey_power_7",
+    "Dar energía al sistema 7"
+  ],
+  [
+    "hotkey_power_8",
+    "Dar energía al sistema 8"
+  ],
+  [
+    "hotkey_un_power_1",
+    "Quitar energía al sistema 1"
+  ],
+  [
+    "hotkey_un_power_2",
+    "Quitar energía al sistema 2"
+  ],
+  [
+    "hotkey_un_power_3",
+    "Quitar energía al sistema 3"
+  ],
+  [
+    "hotkey_un_power_4",
+    "Quitar energía al sistema 4"
+  ],
+  [
+    "hotkey_un_power_5",
+    "Quitar energía al sistema 5"
+  ],
+  [
+    "hotkey_un_power_6",
+    "Quitar energía al sistema 6"
+  ],
+  [
+    "hotkey_un_power_7",
+    "Quitar energía al sistema 7"
+  ],
+  [
+    "hotkey_un_power_8",
+    "Quitar energía al sistema 8"
+  ],
+  [
+    "keycap_none",
+    "Ninguna"
+  ],
+  [
+    "keycap_altgr",
+    "ALT GR"
+  ]
+]

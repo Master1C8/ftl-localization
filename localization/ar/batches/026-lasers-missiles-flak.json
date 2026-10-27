@@ -1,0 +1,306 @@
+[
+  [
+    "weapon_LASER_CHARGEGUN_2_title",
+    "مكدّس طلقات ليزرية طراز II"
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_2_short",
+    "مكدّس II"
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_2_desc",
+    "يمكن شحن هذا السلاح الليزري عدة مرات لتزويده بمقذوفات إضافية."
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_2_tooltip",
+    "يطلق طلقات أكثر كلما زادت شحناته، بحد أقصى 4 طلقات."
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_PLAYER_title",
+    "مكدّس طلقات ليزرية"
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_PLAYER_short",
+    "مكدّس ليزر"
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_PLAYER_desc",
+    "يمكن شحن هذا السلاح الليزري مرتين لتزويده بمقذوف إضافي. لا تتطلب هذه النسخة المحسّنة سوى وحدة طاقة واحدة."
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_PLAYER_tooltip",
+    "يطلق طلقات أكثر كلما زادت شحناته، بحد أقصى طلقتين."
+  ],
+  [
+    "weapon_LASER_HEAVY_1_title",
+    "ليزر ثقيل طراز I"
+  ],
+  [
+    "weapon_LASER_HEAVY_1_short",
+    "ليزر ثقيل I"
+  ],
+  [
+    "weapon_LASER_HEAVY_1_desc",
+    "يمكن لأسلحة الليزر الثقيل إحداث دمار أكبر من نظيراتها الأصغر التي تطلق رشقات ليزرية."
+  ],
+  [
+    "weapon_LASER_HEAVY_1_tooltip",
+    "يطلق طلقة واحدة تُلحق ضررًا بمقدار 2، مع احتمال ضئيل لإشعال حريق وإحداث خرق."
+  ],
+  [
+    "weapon_LASER_HEAVY_1_SP_title",
+    "ليزر ثقيل خارق طراز I"
+  ],
+  [
+    "weapon_LASER_HEAVY_1_SP_short",
+    "ثقيل خارق I"
+  ],
+  [
+    "weapon_LASER_HEAVY_1_SP_desc",
+    "يمكن لأسلحة الليزر الثقيل إحداث دمار أكبر من نظيراتها الأصغر التي تطلق رشقات ليزرية. تخترق هذه النسخة المعدّلة طبقة درع واحدة."
+  ],
+  [
+    "weapon_LASER_HEAVY_1_SP_tooltip",
+    "يطلق طلقة واحدة تُلحق ضررًا بمقدار 2، مع احتمال ضئيل لإشعال حريق وإحداث خرق. يتجاوز طبقة درع واحدة."
+  ],
+  [
+    "weapon_LASER_HEAVY_2_title",
+    "ليزر ثقيل طراز II"
+  ],
+  [
+    "weapon_LASER_HEAVY_2_short",
+    "ليزر ثقيل II"
+  ],
+  [
+    "weapon_LASER_HEAVY_2_desc",
+    "يطلق هذا الليزر الثقيل طلقتين متتاليتين بسرعة، تُلحق كل منهما ضررًا بمقدار 2."
+  ],
+  [
+    "weapon_LASER_HEAVY_2_tooltip",
+    "يطلق طلقتي ليزر ثقيل، تُلحق كل منهما ضررًا بمقدار 2، مع احتمال ضئيل لإشعال حريق وإحداث خرق."
+  ],
+  [
+    "weapon_LASER_HULL_1_title",
+    "ليزر محطم الهيكل"
+  ],
+  [
+    "weapon_LASER_HULL_1_short",
+    "ليزر الهيكل I"
+  ],
+  [
+    "weapon_LASER_HULL_1_desc",
+    "ليزر قوي مصمّم لإلحاق أقصى ضرر بالهيكل."
+  ],
+  [
+    "weapon_LASER_HULL_1_tooltip",
+    "يطلق طلقتي ليزر، تُلحق كل منهما ضررًا بمقدار 1، ويُضاعَف الضرر في الغرف الخالية من الأنظمة."
+  ],
+  [
+    "weapon_LASER_HULL_2_title",
+    "ليزر محطم الهيكل طراز II"
+  ],
+  [
+    "weapon_LASER_HULL_2_short",
+    "ليزر الهيكل II"
+  ],
+  [
+    "weapon_LASER_HULL_2_desc",
+    "تطلق هذه النسخة القوية من محطم الهيكل طراز I مقذوفات أكثر في كل إطلاق."
+  ],
+  [
+    "weapon_LASER_HULL_2_tooltip",
+    "يطلق 3 طلقات ليزر، تُلحق كل منها ضررًا بمقدار 1، ويُضاعَف الضرر في الغرف الخالية من الأنظمة."
+  ],
+  [
+    "weapon_MISSILES_1_title",
+    "صواريخ ليتو"
+  ],
+  [
+    "weapon_MISSILES_1_short",
+    "ليتو"
+  ],
+  [
+    "weapon_MISSILES_1_desc",
+    "هذه القاذفة قديمة وضعيفة، لكنها قد تظل فعّالة."
+  ],
+  [
+    "weapon_MISSILES_1_tooltip",
+    "يطلق صاروخًا واحدًا؛ يُلحق ضررًا بمقدار 1؛ يخترق جميع الدروع."
+  ],
+  [
+    "weapon_MISSILES_2_title",
+    "صواريخ أرتميس"
+  ],
+  [
+    "weapon_MISSILES_2_short",
+    "أرتميس"
+  ],
+  [
+    "weapon_MISSILES_2_desc",
+    "قاذفة الصواريخ القياسية في معظم سفن الاتحاد."
+  ],
+  [
+    "weapon_MISSILES_2_tooltip",
+    "يطلق صاروخًا واحدًا؛ يُلحق ضررًا بمقدار 2؛ يخترق جميع الدروع."
+  ],
+  [
+    "weapon_MISSILES_2_PLAYER_title",
+    "صواريخ أرتميس"
+  ],
+  [
+    "weapon_MISSILES_2_PLAYER_short",
+    "أرتميس"
+  ],
+  [
+    "weapon_MISSILES_2_PLAYER_desc",
+    "قاذفة الصواريخ القياسية في معظم سفن الاتحاد."
+  ],
+  [
+    "weapon_MISSILES_2_PLAYER_tooltip",
+    "يطلق صاروخًا واحدًا؛ يُلحق ضررًا بمقدار 2؛ يخترق جميع الدروع."
+  ],
+  [
+    "weapon_MISSILES_3_title",
+    "صاروخ هيرميس"
+  ],
+  [
+    "weapon_MISSILES_3_short",
+    "هيرميس"
+  ],
+  [
+    "weapon_MISSILES_3_desc",
+    "صاروخ قياسي لكنه قوي."
+  ],
+  [
+    "weapon_MISSILES_3_tooltip",
+    "يطلق صاروخًا واحدًا؛ يُلحق ضررًا بمقدار 3؛ يخترق جميع الدروع."
+  ],
+  [
+    "weapon_MISSILES_BREACH_title",
+    "صواريخ خرق"
+  ],
+  [
+    "weapon_MISSILES_BREACH_short",
+    "خرق"
+  ],
+  [
+    "weapon_MISSILES_BREACH_desc",
+    "صُمّمت هذه الصواريخ لإلحاق أقصى دمار بتدريع هياكل السفن."
+  ],
+  [
+    "weapon_MISSILES_BREACH_tooltip",
+    "يطلق صاروخًا واحدًا؛ يُلحق ضررًا بمقدار 4؛ يخترق جميع الدروع؛ احتمال مرتفع لإحداث خرق."
+  ],
+  [
+    "weapon_MISSILES_BURST_title",
+    "صاروخ بيغاسوس"
+  ],
+  [
+    "weapon_MISSILES_BURST_short",
+    "بيغاسوس"
+  ],
+  [
+    "weapon_MISSILES_BURST_desc",
+    "يتيح التصميم المبتكر لهذا الصاروخ إطلاق مقذوفين بتكلفة واحد!"
+  ],
+  [
+    "weapon_MISSILES_BURST_tooltip",
+    "يطلق صاروخين؛ يُلحق كل منهما ضررًا بمقدار 2؛ يخترقان جميع الدروع."
+  ],
+  [
+    "weapon_MISSILES_HULL_title",
+    "صاروخ الهيكل"
+  ],
+  [
+    "weapon_MISSILES_HULL_short",
+    "صاروخ الهيكل"
+  ],
+  [
+    "weapon_MISSILES_HULL_desc",
+    "ضرر مرتفع للهيكل مع احتمال لا بأس به لإحداث خرق."
+  ],
+  [
+    "weapon_MISSILES_HULL_tooltip",
+    "يطلق صاروخًا واحدًا؛ يُلحق ضررًا بمقدار 2؛ يُضاعَف الضرر في الغرف الخالية من الأنظمة."
+  ],
+  [
+    "weapon_MISSILE_CHARGEGUN_title",
+    "صواريخ السرب"
+  ],
+  [
+    "weapon_MISSILE_CHARGEGUN_short",
+    "السرب"
+  ],
+  [
+    "weapon_MISSILE_CHARGEGUN_flavorType",
+    "صاروخ رشقة بتكديس الطلقات"
+  ],
+  [
+    "weapon_MISSILE_CHARGEGUN_desc",
+    "يمكن لقاذفة «السرب» استنساخ عدة رؤوس حربية إذا مُنحت وقتًا للاستعداد."
+  ],
+  [
+    "weapon_MISSILE_CHARGEGUN_tooltip",
+    "تكدّس حتى 3 صواريخ خارقة للدروع. لكنها تستهلك دائمًا صاروخًا واحدًا فقط من المخزون."
+  ],
+  [
+    "weapon_SHOTGUN_title",
+    "مدفع شظايا طراز I"
+  ],
+  [
+    "weapon_SHOTGUN_short",
+    "شظايا I"
+  ],
+  [
+    "weapon_SHOTGUN_flavorType",
+    "رشقة مقذوفات مادية"
+  ],
+  [
+    "weapon_SHOTGUN_desc",
+    "يطلق رشقة من الحطام على مساحة عشوائية، فتُلحق ضررًا يصل إلى 3. فعّال في إسقاط الدروع، لكن تصويبه صعب."
+  ],
+  [
+    "weapon_SHOTGUN_tooltip",
+    "يطلق رشقة من الحطام على مساحة عشوائية، فتُلحق ضررًا يصل إلى 3."
+  ],
+  [
+    "weapon_SHOTGUN_2_title",
+    "مدفع شظايا طراز II"
+  ],
+  [
+    "weapon_SHOTGUN_2_short",
+    "شظايا II"
+  ],
+  [
+    "weapon_SHOTGUN_2_flavorType",
+    "رشقة مقذوفات مادية"
+  ],
+  [
+    "weapon_SHOTGUN_2_desc",
+    "يطلق رشقة من الحطام على مساحة عشوائية، فتُلحق ضررًا يصل إلى 7. فعّال في إسقاط الدروع، لكن تصويبه صعب."
+  ],
+  [
+    "weapon_SHOTGUN_2_tooltip",
+    "يطلق رشقة من الحطام على مساحة عشوائية، فتُلحق ضررًا يصل إلى 7."
+  ],
+  [
+    "weapon_SHOTGUN_PLAYER_title",
+    "مدفع شظايا متقدم"
+  ],
+  [
+    "weapon_SHOTGUN_PLAYER_short",
+    "شظايا متقدم"
+  ],
+  [
+    "weapon_SHOTGUN_PLAYER_flavorType",
+    "رشقة مقذوفات مادية"
+  ],
+  [
+    "weapon_SHOTGUN_PLAYER_desc",
+    "يطلق رشقة من الحطام على مساحة عشوائية، فتُلحق ضررًا يصل إلى 3. فعّال في إسقاط الدروع، لكن تصويبه صعب."
+  ],
+  [
+    "weapon_SHOTGUN_PLAYER_tooltip",
+    "يطلق رشقة من الحطام على مساحة عشوائية، فتُلحق ضررًا يصل إلى 3."
+  ]
+]

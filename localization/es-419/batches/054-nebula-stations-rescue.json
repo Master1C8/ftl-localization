@@ -1,0 +1,242 @@
+[
+  [
+    "text_STORE_MANTIS_1",
+    "Al llegar a la baliza, te llama un mantis que habla con cortesía: \"Saludos, navegante. Son tiempos peligrosos. ¿Quizá necesites nuestros servicios?\" Parece ser un comerciante."
+  ],
+  [
+    "text_STORE_MANTIS_2",
+    "Sin saber qué encontrarás en esta baliza, escaneas los alrededores. Detectas varias advertencias en canales de banda ancha que disuaden de ejercer cualquier violencia en el espacio comercial protegido. Quizá encuentres mercancías cerca."
+  ],
+  [
+    "text_STORE_MANTIS_3",
+    "Los comerciantes no gozan de mucho respeto entre los mantis, así que pocos se dedican a esa profesión. Te sorprende un poco recibir un anuncio de un muelle espacial cercano. Decides ver qué ofrecen."
+  ],
+  [
+    "text_STORE_MANTIS_4",
+    "Al identificar un puesto comercial mantis frente a ti, les envías una señal para que no interpreten tu aproximación como una amenaza. Su líder te llama: \"¿Tienes chatarra? Rápido, ven a atracar antes de que te vean los guerreros\"."
+  ],
+  [
+    "text_STORE_MANTIS_5",
+    "Un carguero mantis en apuros que se dirige al nodo levanta lo que queda de sus escudos cuando llegas del salto. Activas tus armas como demostración de fuerza y aceptan a regañadientes entregarte parte de su carga... por un precio."
+  ],
+  [
+    "text_STORE_MANTIS_6",
+    "¡Los rebeldes ya están aquí! La tripulación se prepara para el impacto, pero no llega. Los sensores indican que la nave de suministros rebelde sin tripulación está averiada y atascada en modo de venta: por un poco de chatarra, puedes elegir lo que quieras."
+  ],
+  [
+    "event_FLEET_EASY_NEBULA_text",
+    "Una nave cazadora rebelde avanzada encontró la tuya con facilidad. No puedes verla a través de la nebulosa, pero puedes suponer que la flota te pisa los talones. Debes escapar rápidamente."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_CLOAK_1_text",
+    "Logras pasar junto a la nave y acceder a la estación sin que te detecten."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_CLOAK_2_text",
+    "Intentas pasar a escondidas junto a la nave automatizada, ¡pero gira rápidamente y ataca!"
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_HACK_1_text",
+    "Logras hackear la estación y cortar la conexión con la nave automatizada. Accedes a la estación sin que te detecten."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_HACK_2_text",
+    "Envías un dron para hackear la estación, ¡pero la nave automatizada lo detecta y gira para atacar!"
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c1_choice",
+    "Atacar a la nave automatizada para llegar a la estación."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c2_choice",
+    "Evitar provocar a la nave."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c3_choice",
+    "(Camuflaje) Intentar acceder a la estación espacial sin que te detecten."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c4_choice",
+    "(Camuflaje mejorado) Usar el camuflaje para acceder a la estación espacial."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c4_text",
+    "Logras pasar junto a la nave y acceder a la estación sin que te detecten."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c5_choice",
+    "(Hackeo) Intentar hackear la estación para impedir una alerta."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c6_choice",
+    "(Hackeo mejorado) Hackear la estación para impedir una alerta."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c6_text",
+    "Logras hackear la estación y cortar la conexión con la nave automatizada, y accedes a la estación sin que te detecten en absoluto."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_text",
+    "Una nave rebelde automatizada avanzada permanece apostada cerca de una pequeña estación espacial rebelde. Sin embargo, sin sensores operativos es imposible saber qué hay dentro."
+  ],
+  [
+    "event_NEBULA_AUTO_WARNING_text",
+    "Parece que colocaron una nave exploradora rebelde automatizada dentro de la nebulosa para advertir de tu paso."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_LIST2_1_text",
+    "Tu radar local parpadea y muestra de vez en cuando señales de un objeto grande en las nubes cercanas. Sin embargo, basta para obtener coordenadas y encuentras la nave... un casco vacío, despojado hace mucho de sus componentes útiles."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_LIST2_2_text",
+    "Sigues las débiles firmas y los encuentras flotando a poca distancia dentro de la nebulosa. Encantados de que los hayan encontrado aliados, suben a bordo y abandonan su nave destrozada."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_LIST_1_text",
+    "Tu búsqueda es inútil. Tus sensores no detectan nada en la nebulosa."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_LIST_2_text",
+    "Mientras buscas sin éxito por la nebulosa, te topas con la nave rebelde de la que probablemente se ocultaban los leales a la Federación. Te preparas para luchar."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_LIST_3_text",
+    "Tienes suerte y los encuentras flotando no muy adentro de la nebulosa. Encantados de que los hayan encontrado aliados, suben a bordo y abandonan su nave destrozada."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_c1_choice",
+    "Intentar seguirlos y ayudarlos."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_c2_choice",
+    "Mantener tu posición; pueden arreglárselas."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_c3_choice",
+    "(Teletransportador) Fijar sus señales de vida con el teletransportador."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_c3_text",
+    "Teletransportas a la tripulación de la Federación a bordo. Una de esas personas se une con gusto a tu tripulación; las demás esperan a que las dejes en la próxima estación."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_c4_choice",
+    "(Escáneres de largo alcance) Suministrar más energía a los sensores e intentar rastrearlos."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_text",
+    "Una nave de la Federación muy dañada se oculta en la nebulosa de esta baliza. Antes de que puedas contactar a su tripulación, se pierde en la nebulosa."
+  ],
+  [
+    "event_NEBULA_MANTIS_CHOICE_c1_choice",
+    "No habrá una próxima vez. ¡Abrir fuego!"
+  ],
+  [
+    "event_NEBULA_MANTIS_CHOICE_c2_choice",
+    "Este lugar ya es bastante peligroso. Seguir adelante."
+  ],
+  [
+    "event_NEBULA_MANTIS_CHOICE_text",
+    "Mientras navegas a ciegas entre la niebla, casi chocas casco con casco con una nave mantis. Te llaman: \"¡Bah! Esta transgresión se pasará por alto. Nebulosa, muy peligrosa. Próxima vez, humanos mueren todos\"."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c1_choice",
+    "Atacar al pirata."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c1_text",
+    "Activas tus armas y te acercas para combatir."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c2_choice",
+    "Ignorar la nave."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c2_text",
+    "Se marcha de un salto al cabo de un tiempo."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c3_c1_choice",
+    "Aceptar su soborno."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c3_c2_choice",
+    "Ignorar su soborno y atacar."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c3_choice",
+    "(Armas) Activar tus armas avanzadas en actitud amenazante."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c3_text",
+    "Te llaman: \"No hace falta ponerse agresivos... ¿Quizá esto te convenza de mirar hacia otro lado?\""
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_text",
+    "Una nave pirata llega poco después de ti. Como intenta evitar tu nave, supones que se dedica al contrabando y trata de mantenerse lejos de las balizas."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_LIST_1_text",
+    "Sigues sus estelas de vapor y te colocas justo detrás de ellos, con las armas listas."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_LIST_2_text",
+    "Sin sensores, no puedes mantener el blanco fijado por mucho tiempo. Los rebeldes se escapan."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_LIST_3_text",
+    "Te desorientas en la nebulosa y pierdes por completo el rumbo. Tardas un tiempo en volver a la baliza. Es probable que la flota haya tenido tiempo de acercarse más a tu posición."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c1_choice",
+    "Permanecer a cubierto."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c1_text",
+    "Intentas mantenerte fuera de la vista. Dudas que te hayan visto."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c2_choice",
+    "¡Prepararte para perseguirlos!"
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c3_choice",
+    "(Sensores avanzados) Intentar rastrearlos mientras te acercas para combatir."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c3_text",
+    "En cuanto te ven, intentan huir. Exprimes al máximo los sensores averiados y logras seguirles el rastro el tiempo suficiente para entrar en el alcance de tiro."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c4_choice",
+    "(Escáneres de largo alcance) Intentar rastrearlos mientras te acercas para combatir."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c5_choice",
+    "(Escáner de formas de vida) Usar sus firmas vitales para seguirlos."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c5_text",
+    "La capacidad de tu mejora auxiliar para rastrear sus firmas vitales dentro de la nebulosa resulta útil. Alcanzas a la nave y te preparas para luchar."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_text",
+    "Avistas una nave rebelde en la nebulosa que tienes delante y te mantienes fuera de su radar. ¿Intentar combatir?"
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_1_c1_choice",
+    "Prepararte para luchar."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_1_c2_choice",
+    "(Motores) Suministrar toda la energía a los motores para dejarlos atrás."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_1_c2_text",
+    "Tus potentes motores te permiten alejarte de la nave y finalmente perderla en la nebulosa."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_1_text",
+    "Te adentras de inmediato en las nubes, pero no lo bastante rápido. ¡La nave rebelde te avista y se acerca para combatir!"
+  ]
+]

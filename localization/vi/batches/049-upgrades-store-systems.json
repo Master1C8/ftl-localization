@@ -1,0 +1,402 @@
+[
+  [
+    "map_nebula_fleet_loc",
+    "Hạm Đội Nổi Dậy đã chuẩn bị đối phó với tinh vân trong khu vực này, nên đây sẽ không phải chỗ ẩn náu hiệu quả như thường lệ."
+  ],
+  [
+    "map_nebula_loc",
+    "Tinh vân ở đây sẽ làm chậm hạm đội truy đuổi nhưng gây nhiễu cảm biến của bạn."
+  ],
+  [
+    "map_asteroid_loc",
+    "Phát hiện bãi tiểu hành tinh tại đây."
+  ],
+  [
+    "map_sun_loc",
+    "Tọa độ điểm hiệu có vẻ nằm rất gần một mặt trời lân cận."
+  ],
+  [
+    "map_ion_loc",
+    "Vùng tinh vân này đang có bão ion."
+  ],
+  [
+    "map_pulsar_loc",
+    "Một sao xung đang trút những lực điện từ nguy hiểm vào khu vực này."
+  ],
+  [
+    "map_pds_fleet",
+    "Các khẩu đội Pháo Chống Tàu của hạm đội sẽ bắn vào bạn tại đây."
+  ],
+  [
+    "map_pds_loc",
+    "Phát hiện các khẩu đội Pháo Chống Tàu trên bề mặt hành tinh trong hệ sao này."
+  ],
+  [
+    "upgrade_frame_systems",
+    "HỆ THỐNG"
+  ],
+  [
+    "upgrade_frame_subsystems",
+    "HỆ THỐNG PHỤ"
+  ],
+  [
+    "upgrade_frame_reactor",
+    "LÒ PHẢN ỨNG"
+  ],
+  [
+    "button_accept",
+    "CHẤP NHẬN"
+  ],
+  [
+    "button_undo",
+    "HOÀN TÁC"
+  ],
+  [
+    "button_upgrade",
+    "NÂNG CẤP"
+  ],
+  [
+    "upgrade_max",
+    "TỐI ĐA"
+  ],
+  [
+    "crewbox_dismiss",
+    "CHO THÔI VIỆC"
+  ],
+  [
+    "rename_note",
+    "Lưu ý: Nhấp vào tên thủy thủ bất kỳ để đổi tên."
+  ],
+  [
+    "equipment_frame_weapons",
+    "VŨ KHÍ"
+  ],
+  [
+    "equipment_frame_drones",
+    "DRONE"
+  ],
+  [
+    "equipment_frame_cargo",
+    "KHO HÀNG"
+  ],
+  [
+    "equipment_frame_augments",
+    "THIẾT BỊ BỔ TRỢ"
+  ],
+  [
+    "equipment_no_system",
+    "CHƯA LẮP HỆ THỐNG"
+  ],
+  [
+    "dismiss_box_title",
+    "CHO THÔI VIỆC"
+  ],
+  [
+    "store_tab_buy",
+    "MUA"
+  ],
+  [
+    "store_tab_sell",
+    "BÁN"
+  ],
+  [
+    "store_tab_page1",
+    "TRANG 1"
+  ],
+  [
+    "store_tab_page2",
+    "TRANG 2"
+  ],
+  [
+    "store_title_items",
+    "VẬT PHẨM"
+  ],
+  [
+    "store_title_repair",
+    "SỬA CHỮA"
+  ],
+  [
+    "store_title_augments",
+    "THIẾT BỊ BỔ TRỢ"
+  ],
+  [
+    "store_title_crew",
+    "TUYỂN THỦY THỦ"
+  ],
+  [
+    "store_title_drones",
+    "DRONE"
+  ],
+  [
+    "store_title_systems",
+    "HỆ THỐNG"
+  ],
+  [
+    "store_title_weapons",
+    "VŨ KHÍ"
+  ],
+  [
+    "button_buy",
+    "MUA"
+  ],
+  [
+    "button_sell",
+    "BÁN"
+  ],
+  [
+    "repair_all_button",
+    "SỬA HẾT"
+  ],
+  [
+    "repair_all_title",
+    "Sửa toàn bộ thân tàu"
+  ],
+  [
+    "repair_all_desc",
+    "Mua dịch vụ sửa chữa để khôi phục độ bền thân tàu về mức tối đa."
+  ],
+  [
+    "repair_one_button",
+    "SỬA 1"
+  ],
+  [
+    "repair_one_title",
+    "Sửa một phần thân tàu"
+  ],
+  [
+    "repair_one_desc",
+    "Mua dịch vụ sửa chữa để khôi phục một điểm độ bền thân tàu."
+  ],
+  [
+    "repair_max",
+    "TỐI ĐA"
+  ],
+  [
+    "sell_box_title",
+    "BÁN VẬT PHẨM"
+  ],
+  [
+    "sell_value",
+    "GIÁ BÁN"
+  ],
+  [
+    "max_augments",
+    "Tàu bạn chỉ chứa được 3 thiết bị bổ trợ."
+  ],
+  [
+    "have_augment",
+    "Bạn đã có thiết bị bổ trợ này và hiệu ứng của nó không cộng dồn."
+  ],
+  [
+    "max_crew",
+    "Tàu đã đầy, không thể nhận thêm thủy thủ!"
+  ],
+  [
+    "max_drones",
+    "Kho hàng đã đầy, không thể chứa thêm drone!"
+  ],
+  [
+    "max_weapons",
+    "Kho hàng đã đầy, không thể chứa thêm vũ khí!"
+  ],
+  [
+    "system_drones",
+    "Cấp năng lượng cho drone của tàu."
+  ],
+  [
+    "sys_full",
+    "Bạn đã đạt giới hạn số hệ thống"
+  ],
+  [
+    "artillery_1",
+    "Hồi chiêu 50 giây"
+  ],
+  [
+    "artillery_2",
+    "Hồi chiêu 40 giây"
+  ],
+  [
+    "artillery_3",
+    "Hồi chiêu 30 giây"
+  ],
+  [
+    "artillery_4",
+    "Hồi chiêu 20 giây"
+  ],
+  [
+    "door_1",
+    "Cửa thường"
+  ],
+  [
+    "door_2",
+    "Cửa Chống Nổ"
+  ],
+  [
+    "door_3",
+    "Cửa Chống Nổ Cải Tiến"
+  ],
+  [
+    "door_4",
+    "Siêu Cửa Chống Nổ"
+  ],
+  [
+    "pilot_1",
+    "Cần người lái để hoạt động"
+  ],
+  [
+    "pilot_2",
+    "Tự động: 50 phần trăm né tránh"
+  ],
+  [
+    "pilot_3",
+    "Tự động: 80 phần trăm né tránh"
+  ],
+  [
+    "sensor_1",
+    "Thấy bên trong tàu"
+  ],
+  [
+    "sensor_2",
+    "Thấy bên trong tàu địch"
+  ],
+  [
+    "sensor_3",
+    "Thấy mức nạp vũ khí địch"
+  ],
+  [
+    "sensor_4",
+    "Thấy năng lượng địch sử dụng"
+  ],
+  [
+    "system_power",
+    "Thêm năng lượng hệ thống"
+  ],
+  [
+    "shields_0",
+    "Một lớp khiên"
+  ],
+  [
+    "shields_1",
+    "Hai lớp khiên"
+  ],
+  [
+    "shields_2",
+    "Ba lớp khiên"
+  ],
+  [
+    "shields_3",
+    "Bốn lớp khiên"
+  ],
+  [
+    "mind_1",
+    "Điều khiển tâm trí một người"
+  ],
+  [
+    "mind_2",
+    "Tăng máu và sát thương"
+  ],
+  [
+    "mind_3",
+    "Tăng mức cường hóa"
+  ],
+  [
+    "upgrade_reactor",
+    "Lò Phản Ứng"
+  ],
+  [
+    "reactor_desc",
+    "Cấp năng lượng cho mọi hệ thống trên tàu. Mỗi thanh năng lượng cho phép bạn cấp một đơn vị năng lượng cho một hệ thống. Hệ thống phụ không cần năng lượng từ lò phản ứng."
+  ],
+  [
+    "reactor_desc_short",
+    "Cấp năng lượng cho mọi hệ thống trên tàu."
+  ],
+  [
+    "weak_warning",
+    "Hệ thống yếu - Cần thêm phế liệu cho những nâng cấp đầu tiên"
+  ],
+  [
+    "nano_warning",
+    "Lưu ý: Cần Phòng Y Tế được cấp năng lượng để hoạt động."
+  ],
+  [
+    "status",
+    "Trạng thái:"
+  ],
+  [
+    "subsystem_manned",
+    "+1 cấp hệ thống"
+  ],
+  [
+    "full_powered",
+    "Được cấp đầy đủ năng lượng"
+  ],
+  [
+    "full_functional",
+    "Hoạt động đầy đủ"
+  ],
+  [
+    "partial_powered",
+    "Được cấp một phần năng lượng"
+  ],
+  [
+    "partial_functional",
+    "Hoạt động một phần"
+  ],
+  [
+    "unpowered",
+    "Không được cấp năng lượng"
+  ],
+  [
+    "unmanned",
+    "Không có người vận hành"
+  ],
+  [
+    "zoltan",
+    "Năng lượng bổ sung từ Zoltan"
+  ],
+  [
+    "zoltan_rearrange_weapon",
+    "Năng lượng bổ sung từ Zoltan: Luôn cấp cho vũ khí ở ô đầu tiên, nhấp và kéo để sắp xếp lại vũ khí"
+  ],
+  [
+    "zoltan_rearrange_drone",
+    "Năng lượng bổ sung từ Zoltan: Luôn cấp cho drone ở ô đầu tiên, nhấp và kéo để sắp xếp lại drone"
+  ],
+  [
+    "destroyed",
+    "Bị phá hủy"
+  ],
+  [
+    "damaged",
+    "Bị hư hại"
+  ],
+  [
+    "temp_disabled",
+    "Tạm bị vô hiệu hóa bởi địch hoặc địa điểm"
+  ],
+  [
+    "ioned",
+    "Bị khóa do hiệu ứng ion"
+  ],
+  [
+    "on_fire",
+    "Đang cháy"
+  ],
+  [
+    "sabotaged",
+    "Đang bị phá hoại"
+  ],
+  [
+    "hacked",
+    "Bị xâm nhập: Tạm thời bị gián đoạn và cửa bị khóa"
+  ],
+  [
+    "artillery_off",
+    "TẮT: Tia không nạp"
+  ],
+  [
+    "doors_off",
+    "TẮT: Không thể điều khiển cửa"
+  ]
+]

@@ -1,0 +1,262 @@
+[
+  [
+    "event_REFUGEE_TRADER_c1_choice",
+    "Comerciar con ellos."
+  ],
+  [
+    "event_REFUGEE_TRADER_c2_choice",
+    "Rechazar amablemente."
+  ],
+  [
+    "event_REFUGEE_TRADER_text",
+    "¡A la tripulación de la nave le alivia saber de ti! Les quedan pocos suministros. Proponen un intercambio."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_NEBULA_c1_choice",
+    "Acercarte."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_NEBULA_c2_choice",
+    "Ignorarlos."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_NEBULA_text",
+    "Detectas varias naves cercanas funcionando a máxima potencia, pero no puedes ver nada a través de esta nebulosa tan densa."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_c1_c1_choice",
+    "Ofrecer pagar la deuda de los roca."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_c1_c1_text",
+    "Pagas la deuda. La persona de la especie roca al mando de la nave aún parece molestarse por que las babosas reciban su chatarra 'inmerecida', pero al menos la situación seguirá siendo pacífica."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_c1_c2_choice",
+    "Exigir que la nave roca pague el precio acordado."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_c1_c3_choice",
+    "Tienes cosas más importantes que atender. Dejarlos."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_c1_choice",
+    "Llamarlos para saber qué ocurre."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_c1_text",
+    "La persona de la especie babosa al mando de la nave explica que mejoraron el reactor de la nave roca y ahora los 'cabezotas de piedra' se niegan a pagar el trabajo. La persona de la especie roca al mando de la otra nave dice que esas 'bolas de baba' hicieron un mal trabajo que no vale el precio acordado."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_c2_choice",
+    "Dejarlos en paz."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_text",
+    "Encuentras un crucero babosa y una nave roca en un punto muerto, ambos con las armas preparadas y listos para luchar. Podrías intervenir antes de que esto se salga de control."
+  ],
+  [
+    "event_ROCK_SLUG_COMMAND_1_text",
+    "Al parecer, la molestia de la persona de la especie roca al mando de la nave era mayor de lo que pensabas. Cortan toda comunicación y se vuelven contra ti por defender a las 'bolas de baba'."
+  ],
+  [
+    "event_ROCK_SLUG_COMMAND_2_text",
+    "Tras muchos refunfuños, la persona de la especie roca al mando de la nave acepta pagar el precio."
+  ],
+  [
+    "event_ROCK_SLUG_COMMAND_3_text",
+    "Una enorme explosión surge de la nave roca, destroza su casco y envía escombros en una trayectoria de colisión inevitable contra tu nave. Parece que, después de todo, la mejora del reactor estaba mal hecha, y las babosas aprovecharon para marcharse de un salto."
+  ],
+  [
+    "event_ROCK_SLUG_GRATEFUL_1_text",
+    "Las babosas te agradecen la ayuda y se marchan de un salto. Su verdadero agradecimiento es dudoso, pero al menos puedes retomar tu misión."
+  ],
+  [
+    "event_ROCK_SLUG_GRATEFUL_2_text",
+    "La persona de la especie babosa al mando de la nave ofrece una mejora gratuita del reactor por tu ayuda. ¡Nunca viene mal un poco más de energía!"
+  ],
+  [
+    "event_ROCK_SLUG_GRATEFUL_3_c1_choice",
+    "Aceptar el precio."
+  ],
+  [
+    "event_ROCK_SLUG_GRATEFUL_3_c1_text",
+    "Permites que su equipo suba a bordo y, tras un breve tiempo, terminan su trabajo."
+  ],
+  [
+    "event_ROCK_SLUG_GRATEFUL_3_c2_choice",
+    "Rechazar la oferta."
+  ],
+  [
+    "event_ROCK_SLUG_GRATEFUL_3_c2_text",
+    "Cortas las comunicaciones y te preparas para seguir adelante."
+  ],
+  [
+    "event_ROCK_SLUG_GRATEFUL_3_text",
+    "La persona de la especie babosa al mando de la nave, en agradecimiento por tu ayuda, ofrece una mejora del reactor de tu nave... por un precio 'justo'."
+  ],
+  [
+    "event_ROGUE_REBEL_SEARCH_1_text",
+    "Dedicas un tiempo a buscar, pero tus escáneres no detectan ningún rastro de la nave rebelde. Te preparas para seguir adelante."
+  ],
+  [
+    "event_ROGUE_REBEL_SEARCH_2_text",
+    "Tras una breve búsqueda, encuentras la nave rebelde. Esperemos que sea tan fácil derrotarla en combate como encontrarla."
+  ],
+  [
+    "event_ROGUE_REBEL_SEARCH_3_text",
+    "Logras localizar rápidamente al rebelde. Esperemos que sea tan fácil derrotarlo en combate como encontrarlo."
+  ],
+  [
+    "event_ROGUE_REBEL_SEARCH_4_text",
+    "Tras dedicar demasiado tiempo a buscar, por fin logras localizarlo. Entras en combate preguntándote cuánta ventaja le has perdido a la flota rebelde..."
+  ],
+  [
+    "event_ROGUE_REBEL_c1_choice",
+    "Ir en busca de la nave rebelde."
+  ],
+  [
+    "event_ROGUE_REBEL_c2_choice",
+    "No hay tiempo para buscar. Te preparas para marcharte de un salto."
+  ],
+  [
+    "event_ROGUE_REBEL_c3_choice",
+    "(Sensores mejorados) Realizar un escaneo de la zona."
+  ],
+  [
+    "event_ROGUE_REBEL_c3_text",
+    "Encuentras rápidamente la ubicación de la nave rebelde y te dispones a interceptarla."
+  ],
+  [
+    "event_ROGUE_REBEL_c4_choice",
+    "(Sensores avanzados) Determinar la ubicación exacta del rebelde."
+  ],
+  [
+    "event_ROGUE_REBEL_c4_text",
+    "Encuentras la nave rebelde oculta en un asteroide cercano. Logras disparar e inutilizar permanentemente sus motores antes de que te detecten."
+  ],
+  [
+    "event_STEALTH_1_text",
+    "Este es un prototipo de nave que utiliza tecnología avanzada de camuflaje. La contrapartida es la falta de escudos o armamento. Aprovecha la capacidad del dispositivo de camuflaje para hacer fallar los disparos enemigos."
+  ],
+  [
+    "event_STEALTH_2_text",
+    "Esta nave se basó en diseños de antes de que la tecnología de escudos fuera estándar en todas las naves. Su casco blindado y su mayor movilidad son sus principales ventajas."
+  ],
+  [
+    "event_STEALTH_3_text",
+    "Esta nave está diseñada para probar la nueva tecnología avanzada de recarga de escudos de la Federación. Por desgracia, te ves en la obligación de probarla por tu cuenta."
+  ],
+  [
+    "event_STEALTH_4_text",
+    "Esta nave fue diseñada para transportar tropas tras las líneas enemigas. Por ello, no está equipada con armas de forma predeterminada, pero su tripulación es de lo mejor de lo mejor."
+  ],
+  [
+    "event_STEALTH_5_text",
+    "Esta nave es una nave minera modificada que contenía una IA avanzada para gestionar drones. No está del todo lista para el combate, pero con suerte los drones compensarán sus carencias."
+  ],
+  [
+    "event_STEALTH_6_text",
+    "Tu nueva nave está equipada con androides de última generación y armas de rayos. Fue difícil reunir una tripulación completa, ya que trabajar con los androides resulta bastante aterrador."
+  ],
+  [
+    "event_STEALTH_7_text",
+    "Quien diseñó esta nave desde ingeniería claramente adoraba los misiles. Pocos oponentes podrán resistir su andanada de misiles, pero asegúrate de vigilar tus reservas de munición."
+  ],
+  [
+    "event_TAVERN_HIRE_c1_choice",
+    "Contratar a alguien para la tripulación."
+  ],
+  [
+    "event_TAVERN_HIRE_c3_choice",
+    "No contratar a nadie."
+  ],
+  [
+    "event_TERRAFORMING_SCAN_c1_c1_choice",
+    "Intentar escanear el planeta."
+  ],
+  [
+    "event_TERRAFORMING_SCAN_c1_c2_choice",
+    "(Sensores avanzados) Ajustar los sensores al máximo y escanear."
+  ],
+  [
+    "event_TERRAFORMING_SCAN_c1_c3_choice",
+    "(Zoltan) Enviar a tu tripulante para sobrecargar sus sistemas."
+  ],
+  [
+    "event_TERRAFORMING_SCAN_c1_choice",
+    "Ofrecer tu ayuda."
+  ],
+  [
+    "event_TERRAFORMING_SCAN_c1_text",
+    "\"¡Gracias! Tenemos que escanear este planeta en busca de vida antes de empezar a terraformarlo, pero nuestros sensores no reciben la energía necesaria para atravesar esta atmósfera. Tenemos un cronograma que cumplir. ¿Podrían ayudarnos?\""
+  ],
+  [
+    "event_TERRAFORMING_SCAN_c2_c1_choice",
+    "Prepararte para marcharte de un salto."
+  ],
+  [
+    "event_TERRAFORMING_SCAN_c2_choice",
+    "No tienes tiempo."
+  ],
+  [
+    "event_TERRAFORMING_SCAN_c2_text",
+    "\"Lo entendemos. ¡Le deseamos la mejor de las suertes en su misión!\""
+  ],
+  [
+    "event_TERRAFORMING_SCAN_text",
+    "Recibes una llamada de una estación que orbita un planeta cercano. \"A quien está al mando: somos el Equipo de Terraformación C12 de la Federación y necesitamos ayuda. ¿Tienen algo de tiempo?\""
+  ],
+  [
+    "event_TRADER_UPGRADES_EXCHANGE_LIST_1_text",
+    "Realizas el intercambio y su equipo sube a bordo para intentar mejorar tu reactor."
+  ],
+  [
+    "event_TRADER_UPGRADES_EXCHANGE_c1_choice",
+    "Aceptar el intercambio."
+  ],
+  [
+    "event_TRADER_UPGRADES_EXCHANGE_c2_choice",
+    "Rechazar la oferta con respeto."
+  ],
+  [
+    "event_TRADER_UPGRADES_EXCHANGE_c2_text",
+    "Decides que necesitas los suministros que tienes."
+  ],
+  [
+    "event_TRADER_UPGRADES_LIST_1_c1_choice",
+    "Aceptar el intercambio."
+  ],
+  [
+    "event_TRADER_UPGRADES_LIST_1_c1_text",
+    "Permites que su equipo suba a bordo y, tras un breve tiempo, terminan su trabajo."
+  ],
+  [
+    "event_TRADER_UPGRADES_LIST_1_c3_choice",
+    "Rechazar."
+  ],
+  [
+    "event_TRADER_UPGRADES_LIST_1_c3_text",
+    "Les das las gracias, pero te preparas para seguir adelante."
+  ],
+  [
+    "event_TRADER_UPGRADES_LIST_1_text",
+    "Ofrecen mejorar tu sistema de oxígeno a cambio de algo de chatarra."
+  ],
+  [
+    "event_TRADER_UPGRADES_LIST_2_text",
+    "Ofrecen mejorar tu subsistema de pilotaje a cambio de algo de chatarra."
+  ],
+  [
+    "event_TRADER_UPGRADES_LIST_3_text",
+    "Ofrecen mejorar tu subsistema de puertas a cambio de algo de chatarra."
+  ],
+  [
+    "event_TRADER_UPGRADES_LIST_4_text",
+    "Ofrecen mejorar tu subsistema de sensores a cambio de algo de chatarra."
+  ],
+  [
+    "event_TRADER_UPGRADES_LIST_5_text",
+    "Ofrecen mejorar tu reactor a cambio de algo de chatarra."
+  ]
+]

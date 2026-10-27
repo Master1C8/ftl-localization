@@ -1,0 +1,290 @@
+[
+  [
+    "weapon_CRYSTAL_HEAVY_1_title",
+    "Cristal greu Mk I"
+  ],
+  [
+    "weapon_CRYSTAL_HEAVY_1_short",
+    "Cristal greu I"
+  ],
+  [
+    "weapon_CRYSTAL_HEAVY_1_desc",
+    "Armă cu proiectile modificată, care trage un cristal mare ce străpunge scuturile."
+  ],
+  [
+    "weapon_CRYSTAL_HEAVY_1_tooltip",
+    "Străpunge 1 scut; trage 1 cristal care provoacă 2 unități de daune."
+  ],
+  [
+    "weapon_CRYSTAL_HEAVY_2_title",
+    "Cristal greu Mk II"
+  ],
+  [
+    "weapon_CRYSTAL_HEAVY_2_short",
+    "Cristal greu II"
+  ],
+  [
+    "weapon_CRYSTAL_HEAVY_2_desc",
+    "Armă cu proiectile modificată, care trage un cristal mare ce străpunge scuturile."
+  ],
+  [
+    "weapon_CRYSTAL_HEAVY_2_tooltip",
+    "Străpunge 1 scut; trage 1 cristal care provoacă 4 unități de daune și produce o breșă în cocă."
+  ],
+  [
+    "weapon_ION_1_title",
+    "Descărcare ionică"
+  ],
+  [
+    "weapon_ION_1_short",
+    "Descărcare ionică"
+  ],
+  [
+    "weapon_ION_1_desc",
+    "Armele ionice pot dezactiva sistemele fără să provoace daune cocii."
+  ],
+  [
+    "weapon_ION_1_tooltip",
+    "Trage un singur proiectil care provoacă 1 unitate de daune ionice. Poate lovi și dezactiva atât scuturile, cât și sistemele."
+  ],
+  [
+    "weapon_ION_2_title",
+    "Armă ionică grea"
+  ],
+  [
+    "weapon_ION_2_short",
+    "Armă ionică grea"
+  ],
+  [
+    "weapon_ION_2_desc",
+    "Armele ionice pot dezactiva sistemele fără să provoace daune cocii."
+  ],
+  [
+    "weapon_ION_2_tooltip",
+    "Trage un singur proiectil care provoacă 2 unități de daune ionice. Poate lovi și dezactiva atât scuturile, cât și sistemele."
+  ],
+  [
+    "weapon_ION_4_title",
+    "Descărcare ionică Mk II"
+  ],
+  [
+    "weapon_ION_4_short",
+    "Descărcare ionică II"
+  ],
+  [
+    "weapon_ION_4_desc",
+    "Armele ionice pot dezactiva sistemele fără să provoace daune cocii."
+  ],
+  [
+    "weapon_ION_4_tooltip",
+    "Trage un singur proiectil care provoacă 1 unitate de daune ionice. Se reîncarcă foarte repede. Poate lovi și dezactiva atât scuturile, cât și sistemele."
+  ],
+  [
+    "weapon_ION_CHAINGUN_title",
+    "Armă ionică în lanț"
+  ],
+  [
+    "weapon_ION_CHAINGUN_short",
+    "Ionică în lanț"
+  ],
+  [
+    "weapon_ION_CHAINGUN_desc",
+    "Daunele ionice ale acestei arme cresc de fiecare dată când trage, până la maximum 4."
+  ],
+  [
+    "weapon_ION_CHAINGUN_tooltip",
+    "Trage un singur proiectil care provoacă 1 unitate de daune ionice. Poate lovi și dezactiva atât scuturile, cât și sistemele."
+  ],
+  [
+    "weapon_ION_CHARGEGUN_title",
+    "Armă ionică cu acumulare"
+  ],
+  [
+    "weapon_ION_CHARGEGUN_short",
+    "Ionică cu acumulare"
+  ],
+  [
+    "weapon_ION_CHARGEGUN_desc",
+    "Această armă ionică se poate încărca de mai multe ori, acumulând proiectile suplimentare."
+  ],
+  [
+    "weapon_ION_CHARGEGUN_tooltip",
+    "Trage tot mai multe focuri pe măsură ce se încarcă, până la maximum 3."
+  ],
+  [
+    "weapon_ION_STUN_title",
+    "Armă ionică de asomare"
+  ],
+  [
+    "weapon_ION_STUN_short",
+    "Armă ionică de asomare"
+  ],
+  [
+    "weapon_ION_STUN_desc",
+    "Armele ionice pot dezactiva sistemele fără să provoace daune cocii. Această armă ionică asomează echipajul din încăpere timp de 5 secunde."
+  ],
+  [
+    "weapon_ION_STUN_tooltip",
+    "Trage un singur proiectil care provoacă 1 unitate de daune ionice. Poate lovi și dezactiva atât scuturile, cât și sistemele."
+  ],
+  [
+    "weapon_LASER_BURST_1_title",
+    "Laser defensiv Mk I"
+  ],
+  [
+    "weapon_LASER_BURST_1_short",
+    "Laser de bază"
+  ],
+  [
+    "weapon_LASER_BURST_1_desc",
+    "Laser foarte slab."
+  ],
+  [
+    "weapon_LASER_BURST_1_tooltip",
+    "Un singur foc, o unitate de daune pe foc."
+  ],
+  [
+    "weapon_LASER_BURST_2_title",
+    "Laser cu foc dublu"
+  ],
+  [
+    "weapon_LASER_BURST_2_short",
+    "Lasere duble"
+  ],
+  [
+    "weapon_LASER_BURST_2_desc",
+    "Lasere duble de bază, slabe. Folosite adesea de nave de transport care nu-și permit ceva mai bun."
+  ],
+  [
+    "weapon_LASER_BURST_2_tooltip",
+    "Trage 2 lasere care provoacă fiecare 1 unitate de daune."
+  ],
+  [
+    "weapon_LASER_BURST_2_A_title",
+    "Laser cu rafală Mk I"
+  ],
+  [
+    "weapon_LASER_BURST_2_A_short",
+    "Laser cu rafală I"
+  ],
+  [
+    "weapon_LASER_BURST_2_A_desc",
+    "Acest laser cu rafală simplu nu e spectaculos, dar își face treaba."
+  ],
+  [
+    "weapon_LASER_BURST_2_A_tooltip",
+    "Trage 2 lasere care provoacă fiecare 1 unitate de daune."
+  ],
+  [
+    "weapon_LASER_BURST_3_title",
+    "Laser cu rafală Mk II"
+  ],
+  [
+    "weapon_LASER_BURST_3_short",
+    "Laser cu rafală II"
+  ],
+  [
+    "weapon_LASER_BURST_3_desc",
+    "O versiune ușor îmbunătățită a laserului cu rafală, care trage mai multe focuri pe încărcare."
+  ],
+  [
+    "weapon_LASER_BURST_3_tooltip",
+    "Trage 3 lasere, fiecare cu 1 unitate de daune."
+  ],
+  [
+    "weapon_LASER_BURST_5_title",
+    "Laser cu rafală Mk III"
+  ],
+  [
+    "weapon_LASER_BURST_5_short",
+    "Laser rafală III"
+  ],
+  [
+    "weapon_LASER_BURST_5_desc",
+    "Laser cu rafală puternic, care dezlănțuie o canonadă impresionantă."
+  ],
+  [
+    "weapon_LASER_BURST_5_tooltip",
+    "Trage 5 lasere, cu 1 unitate de daune pe foc."
+  ],
+  [
+    "weapon_LASER_CHAINGUN_title",
+    "Laser cu rafală în lanț"
+  ],
+  [
+    "weapon_LASER_CHAINGUN_short",
+    "Laser în lanț"
+  ],
+  [
+    "weapon_LASER_CHAINGUN_desc",
+    "Timpul de reîncărcare al acestui laser cu foc dublu scade pe măsură ce trage. După 3 salve, încărcarea durează doar 7 secunde."
+  ],
+  [
+    "weapon_LASER_CHAINGUN_tooltip",
+    "Trage două lasere care provoacă fiecare 1 unitate de daune. Timpul de reîncărcare scade pe măsură ce trage."
+  ],
+  [
+    "weapon_LASER_CHAINGUN_2_title",
+    "Vulcan în lanț"
+  ],
+  [
+    "weapon_LASER_CHAINGUN_2_short",
+    "Vulcan"
+  ],
+  [
+    "weapon_LASER_CHAINGUN_2_desc",
+    "Această armă cu laser are nevoie de mult timp pentru a intra în ritm. Fiecare foc reduce timpul de reîncărcare, astfel încât, în cele din urmă, poate învinge oricâte scuturi."
+  ],
+  [
+    "weapon_LASER_CHAINGUN_2_tooltip",
+    "Timpul de reîncărcare scade pe măsură ce trage."
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_title",
+    "Laser cu acumulare"
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_short",
+    "Laser cu acumulare"
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_desc",
+    "Această armă cu laser se poate încărca de două ori, acumulând un proiectil suplimentar."
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_tooltip",
+    "Trage tot mai multe focuri pe măsură ce se încarcă, până la maximum 2."
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_2_title",
+    "Laser cu acumulare Mk II"
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_2_short",
+    "Acumulare II"
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_2_desc",
+    "Această armă cu laser se poate încărca de mai multe ori, acumulând proiectile suplimentare."
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_2_tooltip",
+    "Trage tot mai multe focuri pe măsură ce se încarcă, până la maximum 4."
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_PLAYER_title",
+    "Laser cu acumulare"
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_PLAYER_short",
+    "Laser cu acumulare"
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_PLAYER_desc",
+    "Această armă cu laser se poate încărca de două ori, acumulând un proiectil suplimentar. Această versiune îmbunătățită necesită doar 1 unitate de energie."
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_PLAYER_tooltip",
+    "Trage tot mai multe focuri pe măsură ce se încarcă, până la maximum 2."
+  ]
+]

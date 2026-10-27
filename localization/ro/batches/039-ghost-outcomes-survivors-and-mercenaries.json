@@ -1,0 +1,202 @@
+[
+  [
+    "event_GHOST_STAND_1_text",
+    "Lupta nu merge deloc bine. În cele din urmă, echipajul tău trebuie să abandoneze proviziile și să se retragă din proprie inițiativă."
+  ],
+  [
+    "event_GHOST_STAND_2_text",
+    "Fantomele se dovedesc chiar mai slabe decât te așteptai. Echipajul tău le elimină rapid și aduce înapoi o rezervă mare de provizii."
+  ],
+  [
+    "event_GHOST_STAND_3_c1_choice",
+    "Toată lumea să se retragă imediat."
+  ],
+  [
+    "event_GHOST_STAND_3_c2_c0_clone",
+    "La întoarcere, îți găsești membrul echipajului clonat, însă supărat din cauza deciziilor de comandă ce i-au provocat moartea."
+  ],
+  [
+    "event_GHOST_STAND_3_c2_choice",
+    "Retrageți-vă dacă este posibil, dar protejarea navei este obiectivul principal."
+  ],
+  [
+    "event_GHOST_STAND_3_c2_text",
+    "Pierzi pe cineva din echipaj în luptă, dar reușești să scapi de nava-fantomă și de locuitorii ei."
+  ],
+  [
+    "event_GHOST_STAND_3_text",
+    "Echipajul tău pierde lupta cu fantomele. Dacă lucrurile continuă așa, îi vei pierde pe toți."
+  ],
+  [
+    "event_HIDDEN_FEDERATION_BASE_LIST_1_text",
+    "Găsești planeta la coordonatele indicate. Scanările inițiale arată că planeta este aridă și lipsită de viață, dar primești imediat un răspuns când emiți pe frecvențele Federației. „Salut! Ce bine ne pare să vedem prieteni. Vă vom aduce sus niște provizii.”"
+  ],
+  [
+    "event_HIDDEN_FEDERATION_BASE_LIST_2_text",
+    "Urmând indicațiile primite, găsești un avanpost bine camuflat. Te întâmpină o persoană prietenoasă, care se oferă să te ajute în misiune intrând în echipajul tău."
+  ],
+  [
+    "event_HIDDEN_FEDERATION_BASE_LIST_3_text",
+    "După o scurtă căutare, descoperi docul spațial ascuns al Federației. Cei de acolo îți oferă provizii și îți repară complet nava."
+  ],
+  [
+    "event_HIDDEN_FEDERATION_BASE_LIST_4_c1_choice",
+    "Pleacă."
+  ],
+  [
+    "event_HIDDEN_FEDERATION_BASE_LIST_4_c2_choice",
+    "(Senzori îmbunătățiți) Efectuează o a doua scanare."
+  ],
+  [
+    "event_HIDDEN_FEDERATION_BASE_LIST_4_c2_text",
+    "Senzorii tăi avansați detectează semnale slabe provenind din ceea ce pare a fi un spațiu de depozitare ascuns sub stâncă. Găsești punctul de acces și descoperi o rezervă de provizii al cărei emițător de semnal al Federației s-a defectat."
+  ],
+  [
+    "event_HIDDEN_FEDERATION_BASE_LIST_4_c3_choice",
+    "(Senzori avansați) Efectuează o a doua scanare."
+  ],
+  [
+    "event_HIDDEN_FEDERATION_BASE_LIST_4_c3_text",
+    "Senzorii tăi avansați detectează semnale slabe provenind din ceea ce pare a fi un spațiu de depozitare ascuns sub stâncă. Găsești punctul de acces și descoperi o rezervă de arme al cărei emițător de semnal al Federației s-a defectat."
+  ],
+  [
+    "event_HIDDEN_FEDERATION_BASE_LIST_4_c4_choice",
+    "(Scanere cu rază lungă) Efectuează o a doua scanare."
+  ],
+  [
+    "event_HIDDEN_FEDERATION_BASE_LIST_4_c4_text",
+    "Scanerele tale îmbunătățite detectează semnale slabe provenind din ceea ce pare a fi un spațiu de depozitare ascuns sub stâncă. Găsești punctul de acces și descoperi o rezervă de arme al cărei emițător de semnal al Federației s-a defectat."
+  ],
+  [
+    "event_HIDDEN_FEDERATION_BASE_LIST_4_text",
+    "Cauți în apropierea coordonatelor primite, dar căutarea nu dă niciun rezultat. Poate că s-au înșelat."
+  ],
+  [
+    "event_MADMAN_1_c0_clone",
+    "Din fericire, Camera de clonare reușește să readucă la viață persoana pierdută din echipaj."
+  ],
+  [
+    "event_MADMAN_1_text",
+    "Odată ajuns înapoi pe orbită, bărbatul devine tot mai violent. În cele din urmă se năpustește asupra echipajului tău și reușește să ucidă pe cineva înainte să-l poți imobiliza."
+  ],
+  [
+    "event_MADMAN_2_text",
+    "Starea lui pare să se îmbunătățească enorm odată ajuns pe navă. S-ar putea să dureze până să fie cu adevărat bine din nou, dar până atunci pare bucuros să facă parte din echipajul tău."
+  ],
+  [
+    "event_MADMAN_3_text",
+    "Întoarcerea în spațiu îl îngrozește. Își pierde mințile și aproape că aruncă în aer o parte din bordajul navei cu un explozibil improvizat, în încercarea de a „scăpa din această închisoare de metal”. Moare în explozie."
+  ],
+  [
+    "event_MADMAN_4_c2_choice",
+    "(Infirmerie îmbunătățită) Du-l repede la Infirmerie."
+  ],
+  [
+    "event_MADMAN_4_c2_text",
+    "Infirmeria îmbunătățită a reușit să-l resusciteze. După puțin timp își revine considerabil și spune: „Chiar credeam că sunt terminat... N-am mâncat de zile întregi. V-ar deranja dacă aș rămâne pe nava voastră?”"
+  ],
+  [
+    "event_MADMAN_4_c3_choice",
+    "(Cameră de clonare îmbunătățită) Înregistrează-l repede în Camera de clonare."
+  ],
+  [
+    "event_MADMAN_4_c3_text",
+    "Reacția ta rapidă a permis Camerei de clonare să-l readucă la viață după moarte. După ce iese din aparat, spune: „Cum de sunt în viață? Nu eram pe moarte adineauri într-o navetă? Tare s-a mai schimbat tehnologia.”"
+  ],
+  [
+    "event_MADMAN_4_text",
+    "Se pare că sănătatea lui era mai șubredă decât am crezut la început. Se prăbușește pe drumul de întoarcere spre navă. Nu pare că va supraviețui..."
+  ],
+  [
+    "event_MADMAN_SLUG_1_text",
+    "Apropii nava. Limaxul intră într-o stare asemănătoare transei timp de 1 până la 2 secunde, apoi își revine brusc. El declară: „Persoana aceasta este clar instabilă. Cel mai bine ar fi sss-o lăsăm în pace.”"
+  ],
+  [
+    "event_MADMAN_SLUG_2_text",
+    "Apropii nava, iar ființa limax, după o pauză, spune că persoana este echilibrată și are intenții bune. Îi oferi un loc în echipaj, iar oferta este acceptată cu recunoștință."
+  ],
+  [
+    "event_MANTIS_LANDING_PARTY_LEAVE_1_text",
+    "În timp ce încerci să pleci, o patrulă te observă. Sirenele încep să urle în jurul taberei, iar nava se apropie pentru a ataca!"
+  ],
+  [
+    "event_MANTIS_LANDING_PARTY_LEAVE_2_text",
+    "Probabil erau concentrați asupra instalării taberei, fiindcă ai ajuns suficient de departe pentru a încerca un salt fără să te observe nimeni."
+  ],
+  [
+    "event_MERCENARY_WORK_LIST_1_c1_choice",
+    "Acceptă să salvezi magazinul."
+  ],
+  [
+    "event_MERCENARY_WORK_LIST_1_c1_text",
+    "Îți transmit coordonatele docului spațial."
+  ],
+  [
+    "event_MERCENARY_WORK_LIST_1_c2_choice",
+    "Refuză."
+  ],
+  [
+    "event_MERCENARY_WORK_LIST_1_c2_text",
+    "Îți acceptă cu regret decizia."
+  ],
+  [
+    "event_MERCENARY_WORK_LIST_1_text",
+    "„Un doc spațial este atacat de rebeli. Deși docul este... tehnic vorbind... ilegal potrivit legilor lor, este foarte important pentru comerțul nostru. Te vom plăti în combustibil și fier vechi dacă promiți să-i salvezi.”"
+  ],
+  [
+    "event_MERCENARY_WORK_LIST_2_c1_choice",
+    "Acceptă."
+  ],
+  [
+    "event_MERCENARY_WORK_LIST_2_c1_text",
+    "„Doar ai grijă să nu-i arunci în aer!” spun ei neliniștiți, îndrumându-te spre o lună din apropiere. Găsești nava de pirați andocată acolo. Îți răspund imediat la apariție cu: „Banii sau viața!” Probabil sunt începători."
+  ],
+  [
+    "event_MERCENARY_WORK_LIST_2_c2_text",
+    "„Bine. Dar nu știu ce vom face în privința lor...” Te pregătești să părăsești acest sector prin salt."
+  ],
+  [
+    "event_MERCENARY_WORK_LIST_2_text",
+    "„Câțiva dintre prietenii noștri s-au apucat de piraterie în haosul recent al războiului. Am vrea să-i «convingi» că au luat o decizie proastă, avariindu-le grav nava. Te vom plăti bine, atât timp cât nu-i ucizi pe toți.”"
+  ],
+  [
+    "event_MERCENARY_WORK_START_c1_choice",
+    "Ascultă-le oferta."
+  ],
+  [
+    "event_MERCENARY_WORK_START_c2_choice",
+    "Refuză."
+  ],
+  [
+    "event_MERCENARY_WORK_START_text",
+    "O așezare te contactează imediat: „Salut, ființe călătoare. Nava voastră pare echipată pentru luptă... V-ar interesa ceva muncă de mercenar?”"
+  ],
+  [
+    "event_MERCENARY_c1_choice",
+    "Angajează mercenarul să-i întârzie pe rebeli."
+  ],
+  [
+    "event_MERCENARY_c1_text",
+    "Nava mercenară își maschează semnătura de salt pentru a o imita pe a ta, apoi face un salt în direcția opusă. Asta ar trebui să-i deruteze pe rebeli."
+  ],
+  [
+    "event_MERCENARY_c2_choice",
+    "Angajează mercenarul să cerceteze sectorul."
+  ],
+  [
+    "event_MERCENARY_c2_text",
+    "Harta ta a fost actualizată."
+  ],
+  [
+    "event_MERCENARY_c3_choice",
+    "Luptă cu nava."
+  ],
+  [
+    "event_MERCENARY_c3_text",
+    "Mercenarii sunt mai răi decât rebelii. Singura cale onorabilă este să înfrunți mercenarul în luptă."
+  ],
+  [
+    "event_MERCENARY_c4_choice",
+    "Nu ai nevoie de serviciile lui."
+  ]
+]

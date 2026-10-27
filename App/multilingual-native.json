@@ -1,0 +1,1255 @@
+{
+  "schemaVersion": 1,
+  "platform": "macOS-x86_64",
+  "sourceExecutableSha256": "3bf3ea9dedc7a22b3ca3661cd7a6a2e4e218f5cadc96d23991517393f33b3003",
+  "officialRuntimeCodes": [
+    "",
+    "de",
+    "es",
+    "fr",
+    "it",
+    "pl",
+    "pt",
+    "ru",
+    "ja",
+    "zh-Hans"
+  ],
+  "existingRussianRuntimeCode": "ru-vnrevival",
+  "locales": {
+    "es-419": {
+      "siteLocale": "es-419",
+      "runtimeCode": "es-419-vnrevival",
+      "nativeDisplayName": "español latinoamericano VN",
+      "renderer": "CoreText; original native path preserved for all official locales and ru-vnrevival",
+      "status": "prepared-not-installed",
+      "fontFaces": {
+        "regular": "Helvetica",
+        "bold": "Helvetica-Bold"
+      },
+      "paragraphDirection": "ltr",
+      "smallTextRaster": "antialiased",
+      "smallTextWeight": "bold",
+      "smallTextMinimumCap": 9,
+      "smallTextMinimumBrightness": 0.55
+    },
+    "ko": {
+      "siteLocale": "ko",
+      "runtimeCode": "ko-vnrevival",
+      "nativeDisplayName": "한국어 VN",
+      "renderer": "CoreText; original native path preserved for all official locales and ru-vnrevival",
+      "status": "prepared-not-installed",
+      "fontFaces": {
+        "regular": "Helvetica",
+        "bold": "Helvetica-Bold"
+      },
+      "paragraphDirection": "ltr",
+      "smallTextRaster": "antialiased",
+      "smallTextWeight": "bold",
+      "smallTextMinimumCap": 10,
+      "smallTextMinimumBrightness": 0.55
+    },
+    "tr": {
+      "siteLocale": "tr",
+      "runtimeCode": "tr-vnrevival",
+      "nativeDisplayName": "Türkçe VN",
+      "renderer": "CoreText; original native path preserved for all official locales and ru-vnrevival",
+      "status": "prepared-not-installed",
+      "fontFaces": {
+        "regular": "Helvetica",
+        "bold": "Helvetica-Bold"
+      },
+      "paragraphDirection": "ltr",
+      "smallTextRaster": "antialiased",
+      "smallTextWeight": "bold",
+      "smallTextMinimumCap": 9,
+      "smallTextMinimumBrightness": 0.55
+    },
+    "zh-TW": {
+      "siteLocale": "zh-TW",
+      "runtimeCode": "zh-TW-vnrevival",
+      "nativeDisplayName": "中文（繁體） VN",
+      "renderer": "CoreText; original native path preserved for all official locales and ru-vnrevival",
+      "status": "prepared-not-installed",
+      "fontFaces": {
+        "regular": "PingFangTC-Regular",
+        "bold": "PingFangTC-Semibold"
+      },
+      "paragraphDirection": "ltr",
+      "smallTextRaster": "antialiased",
+      "smallTextWeight": "bold",
+      "smallTextMinimumCap": 10,
+      "smallTextMinimumBrightness": 0.55
+    },
+    "th": {
+      "siteLocale": "th",
+      "runtimeCode": "th-vnrevival",
+      "nativeDisplayName": "ไทย VN",
+      "renderer": "CoreText; original native path preserved for all official locales and ru-vnrevival",
+      "status": "prepared-not-installed",
+      "fontFaces": {
+        "regular": "Helvetica",
+        "bold": "Helvetica-Bold"
+      },
+      "paragraphDirection": "ltr",
+      "smallTextRaster": "antialiased",
+      "smallTextWeight": "bold",
+      "smallTextMinimumCap": 9,
+      "smallTextMinimumBrightness": 0.55
+    },
+    "vi": {
+      "siteLocale": "vi",
+      "runtimeCode": "vi-vnrevival",
+      "nativeDisplayName": "Tiếng Việt VN",
+      "renderer": "CoreText; original native path preserved for all official locales and ru-vnrevival",
+      "status": "prepared-not-installed",
+      "fontFaces": {
+        "regular": "Helvetica",
+        "bold": "Helvetica-Bold"
+      },
+      "paragraphDirection": "ltr",
+      "smallTextRaster": "antialiased",
+      "smallTextWeight": "bold",
+      "smallTextMinimumCap": 9,
+      "smallTextMinimumBrightness": 0.55
+    },
+    "id": {
+      "siteLocale": "id",
+      "runtimeCode": "id-vnrevival",
+      "nativeDisplayName": "Indonesia VN",
+      "renderer": "CoreText; original native path preserved for all official locales and ru-vnrevival",
+      "status": "prepared-not-installed",
+      "fontFaces": {
+        "regular": "Helvetica",
+        "bold": "Helvetica-Bold"
+      },
+      "paragraphDirection": "ltr",
+      "smallTextRaster": "antialiased",
+      "smallTextWeight": "bold",
+      "smallTextMinimumCap": 9,
+      "smallTextMinimumBrightness": 0.55
+    },
+    "uk": {
+      "siteLocale": "uk",
+      "runtimeCode": "uk-vnrevival",
+      "nativeDisplayName": "українська VN",
+      "renderer": "CoreText; original native path preserved for all official locales and ru-vnrevival",
+      "status": "prepared-not-installed",
+      "fontFaces": {
+        "regular": "Helvetica",
+        "bold": "Helvetica-Bold"
+      },
+      "paragraphDirection": "ltr",
+      "smallTextRaster": "antialiased",
+      "smallTextWeight": "bold",
+      "smallTextMinimumCap": 9,
+      "smallTextMinimumBrightness": 0.55
+    },
+    "ar": {
+      "siteLocale": "ar",
+      "runtimeCode": "ar-vnrevival",
+      "nativeDisplayName": "العربية VN",
+      "renderer": "CoreText; original native path preserved for all official locales and ru-vnrevival",
+      "status": "prepared-not-installed",
+      "fontFaces": {
+        "regular": "Helvetica",
+        "bold": "Helvetica-Bold"
+      },
+      "paragraphDirection": "rtl",
+      "smallTextRaster": "antialiased",
+      "smallTextWeight": "bold",
+      "smallTextMinimumCap": 9,
+      "smallTextMinimumBrightness": 0.55
+    },
+    "cs": {
+      "siteLocale": "cs",
+      "runtimeCode": "cs-vnrevival",
+      "nativeDisplayName": "čeština VN",
+      "renderer": "CoreText; original native path preserved for all official locales and ru-vnrevival",
+      "status": "prepared-not-installed",
+      "fontFaces": {
+        "regular": "Helvetica",
+        "bold": "Helvetica-Bold"
+      },
+      "paragraphDirection": "ltr",
+      "smallTextRaster": "antialiased",
+      "smallTextWeight": "bold",
+      "smallTextMinimumCap": 9,
+      "smallTextMinimumBrightness": 0.55
+    },
+    "hu": {
+      "siteLocale": "hu",
+      "runtimeCode": "hu-vnrevival",
+      "nativeDisplayName": "magyar VN",
+      "renderer": "CoreText; original native path preserved for all official locales and ru-vnrevival",
+      "status": "prepared-not-installed",
+      "fontFaces": {
+        "regular": "Helvetica",
+        "bold": "Helvetica-Bold"
+      },
+      "paragraphDirection": "ltr",
+      "smallTextRaster": "antialiased",
+      "smallTextWeight": "bold",
+      "smallTextMinimumCap": 9,
+      "smallTextMinimumBrightness": 0.55
+    },
+    "nl": {
+      "siteLocale": "nl",
+      "runtimeCode": "nl-vnrevival",
+      "nativeDisplayName": "Nederlands VN",
+      "renderer": "CoreText; original native path preserved for all official locales and ru-vnrevival",
+      "status": "prepared-not-installed",
+      "fontFaces": {
+        "regular": "Helvetica",
+        "bold": "Helvetica-Bold"
+      },
+      "paragraphDirection": "ltr",
+      "smallTextRaster": "antialiased",
+      "smallTextWeight": "bold",
+      "smallTextMinimumCap": 9,
+      "smallTextMinimumBrightness": 0.55
+    },
+    "fa": {
+      "siteLocale": "fa",
+      "runtimeCode": "fa-vnrevival",
+      "nativeDisplayName": "فارسی VN",
+      "renderer": "CoreText; original native path preserved for all official locales and ru-vnrevival",
+      "status": "prepared-not-installed",
+      "fontFaces": {
+        "regular": "Helvetica",
+        "bold": "Helvetica-Bold"
+      },
+      "paragraphDirection": "rtl",
+      "smallTextRaster": "antialiased",
+      "smallTextWeight": "bold",
+      "smallTextMinimumCap": 9,
+      "smallTextMinimumBrightness": 0.55
+    },
+    "ro": {
+      "siteLocale": "ro",
+      "runtimeCode": "ro-vnrevival",
+      "nativeDisplayName": "română VN",
+      "renderer": "CoreText; original native path preserved for all official locales and ru-vnrevival",
+      "status": "prepared-not-installed",
+      "fontFaces": {
+        "regular": "Helvetica",
+        "bold": "Helvetica-Bold"
+      },
+      "paragraphDirection": "ltr",
+      "smallTextRaster": "antialiased",
+      "smallTextWeight": "bold",
+      "smallTextMinimumCap": 9,
+      "smallTextMinimumBrightness": 0.55
+    },
+    "hi": {
+      "siteLocale": "hi",
+      "runtimeCode": "hi-vnrevival",
+      "nativeDisplayName": "हिन्दी VN",
+      "renderer": "CoreText; original native path preserved for all official locales and ru-vnrevival",
+      "status": "prepared-not-installed",
+      "fontFaces": {
+        "regular": "Helvetica",
+        "bold": "Helvetica-Bold"
+      },
+      "paragraphDirection": "ltr",
+      "smallTextRaster": "antialiased",
+      "smallTextWeight": "bold",
+      "smallTextMinimumCap": 9,
+      "smallTextMinimumBrightness": 0.55
+    },
+    "fil": {
+      "siteLocale": "fil",
+      "runtimeCode": "fil-vnrevival",
+      "nativeDisplayName": "Filipino VN",
+      "renderer": "CoreText; original native path preserved for all official locales and ru-vnrevival",
+      "status": "prepared-not-installed",
+      "fontFaces": {
+        "regular": "Helvetica",
+        "bold": "Helvetica-Bold"
+      },
+      "paragraphDirection": "ltr",
+      "smallTextRaster": "antialiased",
+      "smallTextWeight": "bold",
+      "smallTextMinimumCap": 9,
+      "smallTextMinimumBrightness": 0.55
+    },
+    "el": {
+      "siteLocale": "el",
+      "runtimeCode": "el-vnrevival",
+      "nativeDisplayName": "Ελληνικά VN",
+      "renderer": "CoreText; original native path preserved for all official locales and ru-vnrevival",
+      "status": "prepared-not-installed",
+      "fontFaces": {
+        "regular": "Helvetica",
+        "bold": "Helvetica-Bold"
+      },
+      "paragraphDirection": "ltr",
+      "smallTextRaster": "antialiased",
+      "smallTextWeight": "bold",
+      "smallTextMinimumCap": 9,
+      "smallTextMinimumBrightness": 0.55
+    },
+    "bg": {
+      "siteLocale": "bg",
+      "runtimeCode": "bg-vnrevival",
+      "nativeDisplayName": "български VN",
+      "renderer": "CoreText; original native path preserved for all official locales and ru-vnrevival",
+      "status": "prepared-not-installed",
+      "fontFaces": {
+        "regular": "Helvetica",
+        "bold": "Helvetica-Bold"
+      },
+      "paragraphDirection": "ltr",
+      "smallTextRaster": "antialiased",
+      "smallTextWeight": "bold",
+      "smallTextMinimumCap": 9,
+      "smallTextMinimumBrightness": 0.55,
+      "fitSingleWordCaptions": true
+    },
+    "sr": {
+      "siteLocale": "sr",
+      "runtimeCode": "sr-vnrevival",
+      "nativeDisplayName": "српски VN",
+      "renderer": "CoreText; original native path preserved for all official locales and ru-vnrevival",
+      "status": "prepared-not-installed",
+      "fontFaces": {
+        "regular": "Helvetica",
+        "bold": "Helvetica-Bold"
+      },
+      "paragraphDirection": "ltr",
+      "smallTextRaster": "antialiased",
+      "smallTextWeight": "bold",
+      "smallTextMinimumCap": 9,
+      "smallTextMinimumBrightness": 0.75,
+      "fitSingleWordCaptions": true
+    },
+    "sw": {
+      "siteLocale": "sw",
+      "runtimeCode": "sw-vnrevival",
+      "nativeDisplayName": "Kiswahili VN",
+      "renderer": "CoreText; original native path preserved for all official locales and ru-vnrevival",
+      "status": "prepared-not-installed",
+      "fontFaces": {
+        "regular": "Helvetica",
+        "bold": "Helvetica-Bold"
+      },
+      "paragraphDirection": "ltr",
+      "smallTextRaster": "antialiased",
+      "smallTextWeight": "bold",
+      "smallTextMinimumCap": 9,
+      "smallTextMinimumBrightness": 0.55
+    },
+    "he": {
+      "siteLocale": "he",
+      "runtimeCode": "he-vnrevival",
+      "nativeDisplayName": "עברית VN",
+      "renderer": "CoreText; original native path preserved for all official locales and ru-vnrevival",
+      "status": "prepared-not-installed",
+      "fontFaces": {
+        "regular": "Helvetica",
+        "bold": "Helvetica-Bold"
+      },
+      "paragraphDirection": "rtl",
+      "smallTextRaster": "antialiased",
+      "smallTextWeight": "bold",
+      "smallTextMinimumCap": 9,
+      "smallTextMinimumBrightness": 0.55
+    }
+  },
+  "textConfiguration": {
+    "path": "localization/multilingual.json",
+    "sha256": "7ec7754dacaac00a39c9df8a63fbda74ddb63e6e17a3cfd10b5e5b93b3d7cf34"
+  },
+  "scope": "Explicit native integration mapping. Static text export labels remain unchanged; no unverified native pass inferred.",
+  "settingsCaptionBudgets": {
+    "fullscreen": 360,
+    "v_sync": 360,
+    "frame_limit": 360,
+    "dynamic_back": 360,
+    "colorblind": 360,
+    "event_choice": 360,
+    "show_paths": 360,
+    "show_paths_ipad": 360,
+    "achievement_popup": 360,
+    "window_focus": 360,
+    "touch_autopause": 360,
+    "sound_volume": 138,
+    "music_volume": 138
+  },
+  "layoutBoundary": "Whole logical captions are shaped and fitted. Non-settings rules bind original native font-size roles to avoid shrinking identical full tooltip titles. Geometry comes from native captures and existing RU constraint recipes; per-script readability remains a separate native gate.",
+  "uiCaptionBudgets": {
+    "start_button": {
+      "width": 160,
+      "nativeSizes": [
+        48
+      ],
+      "evidence": "pilot-native-005 independent native button bounds x1066..1249, reserve23px"
+    },
+    "ship_rename_button": {
+      "width": 96,
+      "nativeSizes": [
+        24
+      ],
+      "evidence": "pilot-native-005 independent native button bounds x0..116, reserve20px"
+    },
+    "button_delete_profile": {
+      "width": 140,
+      "height": 64,
+      "splitLines": true,
+      "nativeSizes": [
+        36
+      ],
+      "evidence": "Exact supported archive img/optionsUI/button_deleteprofile_base.png is161x90, not211px wide. Renderer-020 Ukrainian final review confirmed155px text touches its border. Retain21px horizontal padding and fit full caption plus exact native split-line consumers; preserve all image bytes."
+    },
+    "options_tab": {
+      "width": 156,
+      "nativeSizes": [
+        24
+      ],
+      "evidence": "Renderer-020 Ukrainian settings title at x260..447 reaches sloping tab borders. Reserve padding at both ends of the centered native title; exclude larger escape-menu/title roles."
+    },
+    "button_close": {
+      "width": 360,
+      "height": 32,
+      "nativeSizes": [
+        36
+      ],
+      "evidence": "Hindi settings original and renderer022 independent recheck: lower glyph strokes touch the inner bottom outline of the native42px-high Close button (y438..480). Fit complete fallback-font line within32px, retaining10px vertical padding; keep native button geometry and caption meaning."
+    },
+    "equipment_no_system": {
+      "width": 536,
+      "nativeSizes": [
+        36
+      ],
+      "evidence": "renderer-020 Greek final native hangar/equipment review: complete status overflowed both drone fields. Narrower hangar field x383..943 is560px; retain24px total padding. Equipment field x211..798 is587px. Fit the complete caption at the shared native36 role, without changing translation or image assets."
+    },
+    "crewbox_customize": {
+      "width": 96,
+      "height": 24,
+      "alignmentBandHeight": 20,
+      "minimumCap": 10.25,
+      "minimumCapByRuntimeCode": {
+        "hi-vnrevival": 12,
+        "el-vnrevival": 12
+      },
+      "nativeSizes": [
+        11
+      ],
+      "minimumBrightness": 0.75,
+      "evidence": "Native100px control permits96px advance and24px height, aligned above20px band. Independent text-reviewed adaptations: shorter equivalent Hindi caption and complete Greek title-case noun with proper tonos permit12px preference within the same measured width/height bounds. Other locales retain10.25px. Preserve all logical characters, native geometry, hue/alpha and image bytes; no diacritic stripping. Actual native readability remains a separate gate."
+    },
+    "weapons_label": {
+      "width": 88,
+      "nativeSizes": [
+        24
+      ],
+      "runtimeCodes": [
+        "bg-vnrevival"
+      ],
+      "evidence": "Two native Bulgarian reviews confirm the104.986px weapons heading is clipped by the autofire-button border. Fit the complete heading to88px at its actual native24 role, preserving the control and every letter. This locale scope leaves other accepted headings unchanged."
+    },
+    "vnrevival_ftl_u00004": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "vnrevival_ftl_u00008": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "vnrevival_ftl_u00012": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "vnrevival_ftl_u00016": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "vnrevival_ftl_u00020": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "vnrevival_ftl_u00032": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "vnrevival_ftl_u00035": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "vnrevival_ftl_u00037": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "vnrevival_ftl_u00038": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "vnrevival_ftl_u00062": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "vnrevival_ftl_u00065": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "vnrevival_ftl_u00068": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_ARTILLERY_FED_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_ARTILLERY_FED_C_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_BEAM_1_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_BEAM_2_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_BEAM_3_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_BEAM_BIO_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_BEAM_FIRE_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_BEAM_HULL_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_BEAM_LONG_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_BOMB_1_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_BOMB_BREACH_1_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_BOMB_BREACH_2_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_BOMB_FIRE_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_BOMB_HEAL_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_BOMB_HEAL_SYSTEM_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_BOMB_ION_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_BOMB_LOCK_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_BOMB_STUN_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_CRYSTAL_BURST_1_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_CRYSTAL_BURST_2_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_CRYSTAL_HEAVY_1_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_CRYSTAL_HEAVY_2_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_ION_1_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_ION_2_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_ION_4_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_ION_CHAINGUN_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_ION_CHARGEGUN_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_ION_STUN_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_LASER_BURST_1_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_LASER_BURST_2_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_LASER_BURST_2_A_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_LASER_BURST_3_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_LASER_BURST_5_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_LASER_CHAINGUN_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_LASER_CHAINGUN_2_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_LASER_CHARGEGUN_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_LASER_CHARGEGUN_2_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_LASER_CHARGEGUN_PLAYER_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_LASER_HEAVY_1_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_LASER_HEAVY_1_SP_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_LASER_HEAVY_2_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_LASER_HULL_1_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_LASER_HULL_2_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_MISSILES_1_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_MISSILES_2_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_MISSILES_2_PLAYER_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_MISSILES_3_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_MISSILES_BREACH_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_MISSILES_BURST_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_MISSILES_HULL_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_MISSILE_CHARGEGUN_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_SHOTGUN_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_SHOTGUN_2_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "weapon_SHOTGUN_PLAYER_short": {
+      "width": 88,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px hangar/equipment weapon card; retain12px borders and padding; tooltip title size24 excluded; renderer023 Korean native55px-wrapped HUD regression crossed pictogram band. Retain at most30px for the complete caption; bounded font fit preserves all characters across wrap transitions.",
+      "height": 30
+    },
+    "aug_ADV_SCANNERS_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_AUTO_COOLDOWN_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_BACKUP_DNA_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_BATTERY_BOOSTER_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_CLOAK_FIRE_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_CREW_STIMS_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_CRYSTAL_SHARDS_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_DEFENSE_SCRAMBLER_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_DRONE_RECOVERY_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_DRONE_SPEED_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_ENERGY_SHIELD_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_EXPLOSIVE_REPLICATOR_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_FIRE_EXTINGUISHERS_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_FLEET_DISTRACTION_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_FTL_BOOSTER_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_FTL_JAMMER_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_FTL_JUMPER_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_HACKING_STUN_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_ION_ARMOR_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_LIFE_SCANNER_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_NANO_MEDBAY_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_O2_MASKS_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_REPAIR_ARM_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_ROCK_ARMOR_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_SCRAP_COLLECTOR_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_SHIELD_RECHARGE_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_SLUG_GEL_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_STASIS_POD_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_SYSTEM_CASING_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_TELEPORT_HEAL_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_WEAPON_PREIGNITE_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "aug_ZOLTAN_BYPASS_title": {
+      "width": 220,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified235px augmentation field,15px padding; larger tooltip title role excluded"
+    },
+    "repair_one_button": {
+      "width": 80,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px repair label cell,20px padding"
+    },
+    "repair_all_button": {
+      "width": 80,
+      "nativeSizes": [
+        12
+      ],
+      "evidence": "Verified100px repair label cell,20px padding"
+    },
+    "ftl_drive": {
+      "width": 80,
+      "nativeSizes": [
+        11,
+        12
+      ],
+      "evidence": "Existing native HUD width contract; excludes larger title/button font roles; renderer025 Korean dimmed equipment header/status remained uncertain after neutral-gray floor0.55. Use0.85 only for these small drive captions; preserve alpha and native colored states.; renderer025 height12 shrank Korean header to cap6.59744. Permit20px actual glyph height above the native12px alignment band, shifting only excess height upward so the jump control remains clear.",
+      "minimumBrightness": 0.85,
+      "alignmentBandHeight": 12,
+      "height": 20
+    },
+    "ftl_charging": {
+      "width": 80,
+      "nativeSizes": [
+        11,
+        12
+      ],
+      "evidence": "Existing native HUD width contract; excludes larger title/button font roles; renderer025 Korean dimmed equipment header/status remained uncertain after neutral-gray floor0.55. Use0.85 only for these small drive captions; preserve alpha and native colored states.",
+      "minimumBrightness": 0.85,
+      "alignmentBandHeight": 12
+    },
+    "ftl_ready": {
+      "width": 80,
+      "nativeSizes": [
+        11,
+        12
+      ],
+      "evidence": "Existing native HUD width contract; excludes larger title/button font roles; renderer025 Korean dimmed equipment header/status remained uncertain after neutral-gray floor0.55. Use0.85 only for these small drive captions; preserve alpha and native colored states.",
+      "minimumBrightness": 0.85,
+      "alignmentBandHeight": 12
+    },
+    "button_jump": {
+      "width": 80,
+      "nativeSizes": [
+        24
+      ],
+      "evidence": "Renderer-020 Dutch final review: SPRINGEN116.509px overflows native jump control x515..623. Exact renderer trace is font12/native24, not native11/12; target80px retains28px total padding. Indonesian LOMPAT88.4302px is a neighboring uncertain case. Preserve original control geometry and fit the complete label."
+    }
+  }
+}

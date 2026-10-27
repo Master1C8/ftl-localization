@@ -1,0 +1,194 @@
+[
+  [
+    "event_DISTRESS_STATION_FIRE_CREW_1_c0_clone",
+    "Z klonovací komory se vypotácí klon vašeho člena posádky, který má nyní k plamenům nový respekt."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_CREW_1_text",
+    "Vyšlete posádku na stanici. Bohužel sotva vstoupí dovnitř, oheň naruší ochranný obal palivových článků stanice. Rychle se pokusíte přistát a vyzvednout posádku, ale jednu nešťastnou duši už peklo pohltí."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_CREW_2_text",
+    "Vaše posádka statečně zadržuje oheň tak dlouho, aby část vědců mohla uniknout. Boj se však zdá marný. Brzy nařídíte ústup. Těch několik zachráněných vědců je zdrcených, ale vděčných. Vysadíte je na příští stanici."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_RESCUE_1_text",
+    "Najdete největší koncentraci známek života a přisunete loď ke stanici. Než začnete přeživší evakuovat, obrovský výbuch stanici roztrhne. Vaši loď odmrští a trosky prorazí trup. Bezmocně sledujete, jak se poslední přeživší ztrácejí v hroutící se stanici."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_RESCUE_2_text",
+    "Přisunete loď ke stanici a proříznete její plášť. Podaří se vám zachránit několik přeživších, ale mnohem víc jich zahyne. Někdo z přeživších nabídne, že se přidá k vaší posádce. Ostatní vysadíte na blízké stanici."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c1_choice",
+    "Poslat posádku raketoplánem pomoci s hašením."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c2_choice",
+    "Přistát a pokusit se zachránit přeživší."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c3_choice",
+    "Odletět."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c3_text",
+    "Chladně ukončíte spojení a připravíte se k odletu. Posádku to zřejmě rozrušilo, ale ujistíte ji, že se nedalo nic dělat."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c4_c1_choice",
+    "Spojit se s přeživšími."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c4_c1_text",
+    "Většinu ohně už máte pod kontrolou, a tak mohou vědci pomoci se zabezpečením stanice. Upřímně vám poděkují a nabídnou štědrou odměnu."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c4_choice",
+    "(Skalňák v posádce) Poslat dovnitř skalňáka."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c4_text",
+    "Váš skalňácký voják se prožene přechodovou komorou přímo do ohně. Nikdy jste neviděli někoho tak velkého pohybovat se tak rychle. Do samotného ohniska rozptýlí co nejvíce hasiva a požár nakonec začne slábnout."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c5_c1_text",
+    "Upřímně vám poděkují. Bez vaší pomoci by stanice určitě byla zničena. Předají vám malou odměnu a navíc schéma dronu."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c5_choice",
+    "(Dron pro opravy systémů) Poslat opravárenský dron do ohně."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c5_text",
+    "Vyšlete dovnitř opravárenský dron a ten metodicky hasí požáry. Jakmile trochu pokročí, zbytek vaší posádky pomůže stanici zabezpečit."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_text",
+    "Najdete zdroj tísňového volání: malou výzkumnou stanici. Zdá se, že se drobný požár v laboratoři vymkl kontrole a hrozí zničením stanice. Její hasicí systém nereaguje."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_LOOT_1_text",
+    "Rozhodnete se, že piráty nemá cenu zachraňovat, a vypálíte několik salv do jejich trupu. Loď ztratí tlak a rozpadne se. Přiblížíte se vyrabovat zbytky."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_LOOT_2_text",
+    "Rozhodnete se, že piráty nemá cenu zachraňovat, a vypálíte několik salv do jejich trupu. Než ze zbytků získáte šrot, na radaru se objeví další pirátská loď. Možná viděla váš čin, možná chce kořist pro sebe. Ať je důvod jakýkoli, nabíjí zbraně!"
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_SHOOT_1_text",
+    "Vypálíte několik opatrných ran, ale odkryjete v hornině ložisko nerostu, který prudce reaguje na vaši zbraň. Tlaková vlna vás odhodí a trosky buší do trupu. Když znovu získáte kontrolu, zjistíte, že z uvězněné lodi mnoho nezbylo."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_SHOOT_2_text",
+    "Vypálíte několik salv do balvanu a ten se začne otřásat a rozpadat. Pirátská loď bez štítů utrpí řadu zásahů, ale nakonec se vysvobodí. Posádka vám poděkuje za pomoc."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c1_choice",
+    "Pokusit se loď uvolnit střelbou do balvanů."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c2_choice",
+    "Zničit a vyrabovat loď. Jsou to jen piráti."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c3_choice",
+    "(Paprsková zbraň) Opatrně loď vyříznout."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c3_text",
+    "Paprskem provedete několik přesných řezů do asteroidu. Loď krátce zažehne motory a skála se rozpadne. Posádka vám poděkuje a nabídne část získaných surovin."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c4_choice",
+    "(Paprskový dron) Nechat dron vyříznout loď."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c4_text",
+    "Naprogramujete dron, aby opatrně pracoval kolem uvězněné lodi. Brzy jí umožní snadno vyklouznout z klece. Posádka vám poděkuje a nabídne část získaných surovin."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_text",
+    "U tísňového majáku poblíž malého pásu asteroidů najdete loď s pirátským označením, částečně rozdrcenou mezi dvěma velkými balvany. Zřejmě v pásu nelegálně těžila bez náležitého vybavení."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_SLUG_1_text",
+    "Oči vašeho slimáka se zakalí, zatímco se oba telepati soustředí. Můžete jen hádat, co se děje. Po chvíli váš společník bolestně zasténá a omráčený se zhroutí na podlahu. Nights odpoví: „Ha! Na mou porážku musssíte předvést víc! Ať začne ssskutečný boj!“"
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_SLUG_2_text",
+    "Oči vašeho slimáka se zakalí, zatímco se oba telepati soustředí. Nemůžete nijak pomoci, ale po chvíli se váš společník vzpamatuje z omámení a zdá se být vítězem."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_c1_choice",
+    "Přijmout jeho výzvu."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_c2_choice",
+    "Odmítnout."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_c3_choice",
+    "(Slimák v posádce) Pustit se do souboje myslí."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_choice",
+    "Ne."
+  ],
+  [
+    "event_DONOR_MANTIS_CHASE2_c1_text",
+    "„Zase VY?! Víte, kolik mě budou ty opravy stát? Je čas vytáhnout těžký kalibr.“"
+  ],
+  [
+    "event_DONOR_MANTIS_CHASE2_text",
+    "Dostihnete loď kudlanek, která vám předtím unikla, a spatříte, jak její posádka přestupuje na ještě větší loď!"
+  ],
+  [
+    "event_DONOR_MANTIS_CHASE_text",
+    "Okamžitě se vám ozve impozantní loď kudlanek: „Vaše loď by byla moc pěkná kořist. Připravte se k boji!“"
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_1_text",
+    "Všude kolem vás je cítit smrt a rozklad. Údaje o známkách života musely být chybné, protože silně pochybujete, že by tu mohlo něco přežít. Rychle se vrátíte na loď."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_2_text",
+    "Po celé stanici jsou roztroušené lidské mrtvoly. Najdete zdroj signálu: jedinou přeživší osobu, která se zamkla v komoře. Rychle ji odvedete zpět na loď a doufáte, že se zotaví natolik, aby mohla být nějak užitečná."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_c1_text",
+    "Nakažená osoba z vaší posádky trvá na tom, abyste ji nechali na místě. Nechce ohrozit ostatní. Víte, že má pravdu, a spěcháte zpět na loď."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_c1_c0_clone",
+    "Zastavíte vznik klonu nakaženého člena posádky. Víte, že by ho nemoc provázela i v dalším životě."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_c2_choice",
+    "(Vylepšená ošetřovna) Pokusit se nemoc vyléčit."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_c2_text",
+    "Vaše pokročilé lékařské vybavení dokáže izolovat příčinu potíží a podat protijed. To bylo o vlásek."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_text",
+    "Všude kolem vás je cítit smrt a rozklad. Náhle se někdo z vaší posádky předkloní a začne prudce zvracet. Stanici musela vyhladit nějaká nemoc. Stahujete se k lodi, ale zdá se, že nakažená osoba cestu nezvládne."
+  ],
+  [
+    "event_DONOR_PLAGUE_c1_choice",
+    "Vstoupit na stanici a hledat přeživší."
+  ],
+  [
+    "event_DONOR_PLAGUE_c2_choice",
+    "Získat z trosek trochu šrotu."
+  ],
+  [
+    "event_DONOR_PLAGUE_c2_text",
+    "Během čekání na nabití FTL pohonu obletíte okraj stanice a posbíráte trochu šrotu."
+  ],
+  [
+    "event_DONOR_PLAGUE_text",
+    "Přilétáte k poškozené a zchátralé vesmírné stanici. Zdá se opuštěná, ale zachytíte na ní slabé známky života."
+  ]
+]

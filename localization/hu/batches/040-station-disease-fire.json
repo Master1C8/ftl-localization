@@ -1,0 +1,134 @@
+[
+  [
+    "event_DISTRESS_STATION_DISEASE_LIST_1_text",
+    "Legénységed megpróbálja kordában tartani a tömeget, de a helyzet gyorsan elmérgesedik. A félelemtől félig eszüket vesztett fertőzöttek bányászszerszámokat ragadnak, és a legénységed ellen fordulnak, sietős visszavonulásra kényszerítve őket. Épphogy megússzák sérülés nélkül, de a kolónia vezetőiről ez már nem mondható el. Gyorsan távozol."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_LIST_2_c0_clone",
+    "Mivel legénységi tagod még él, és a gyógymódon dolgozik, a föderációs szabályzatba ütközne egy klónt létrehozni, hogy veled folytassa az utat."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_LIST_2_text",
+    "Fegyvereid látható fenyegetésétől a fertőzöttek eléggé meghunyászkodnak ahhoz, hogy kezdetleges karantént állíts fel. Távozás előtt azonban egyik legénységi tagodon fertőzés jelei mutatkoznak. Nincs más választásod, mint az állomáson hagyni, remélve, hogy gyorsan megtalálják a gyógymódot. Távozol, mielőtt a legénységből többen is megbetegednének."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_c1_choice",
+    "Beküldjük a legénységet, hogy segítsen kordában tartani a tömeget."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_c2_choice",
+    "Figyelmen kívül hagyjuk a kérésüket, és továbbállunk."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_c2_text",
+    "Sajnos a küldetésed túl fontos, és nem vagy hajlandó kockára tenni a legénységedet. Készülsz továbbindulni."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_c3_choice",
+    "(Kőlény legénység) Beküldjük kőlény legénységi tagunkat, hogy megakadályozza a zavargást."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_c3_text",
+    "A kőlény lenyűgöző immunrendszere valószínűleg ellenáll egy emberi vírusnak, ezért beküldöd. Elég sokáig tudja megfélemlíteni a munkásokat ahhoz, hogy a kolónia erői karantént állítsanak fel. Vezetőik jutalmat ajánlanak fel, és biztosítanak róla, hogy a lehető leghamarabb megpróbálnak gyógymódot találni."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_c4_choice",
+    "(Engi legénység) Beküldjük enginket, hogy megnyugtassa a fertőzötteket."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_c4_text",
+    "Engi legénységi tagodnak nem kell tartania a fertőzéstől, így segít megnyugtatni és megszervezni a fertőzött embereket. Az emberi élettanban való széles körű jártassága megnyugtatja a fertőzötteket, akik alávetik magukat a karanténnak, remélve, hogy hamarosan megtalálják a gyógymódot. A kolónia vezetői jutalmat ajánlanak fel, amiért segítettél megelőzni egy csúnya incidenst."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_c5_c1_text",
+    "„Nagyon köszönjük! Nincs pénzünk külső segítséget fogadni, és a munkatársainknak hetekbe telt volna rájönni erre. Tessék, ezt fogadd el fizetségül!”"
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_c5_c2_choice",
+    "(Engi gyógybot-szóró) A nanogyógybotokkal felgyorsítjuk a gyógymód szétosztását."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_c5_c2_text",
+    "Átállítod hajód nanoszóró rendszerét. Perceken belül minden munkás meggyógyul. A vezetők alig hiszik el, amit elértél. Fizetségül felajánlanak mindent, amit tudnak."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_c5_choice",
+    "(Fejlett gyengélkedő) Gyengélkedőnkkel segítünk gyógymódot előállítani."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_c5_text",
+    "Katonai színvonalú orvosi számítógépeid könnyedén elkülönítik a vírus okát: egy korábban ismeretlen spórát, amely az ásatások során került elő. Hamar értesíteni tudod a kolónia vezetőit, hogy a kórokozó elemzésével sikerült kifejlesztened a gyógymódot."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_text",
+    "Egy közeli ember bányászkolóniára bukkansz, ahol ismeretlen betegség terjedt el rohamosan. Karantént állítanak fel a megfékezésére, de zavargás tört ki."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_CREW_1_c0_clone",
+    "Legénységi tagod klónja a lángok iránti új keletű tisztelettel botorkál ki a klónozóból."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_CREW_1_text",
+    "Beküldöd a legénységedet az állomásra. Sajnos amint belépnek, a tűz áttöri az állomás üzemanyagcellájának védőburkát. Gyorsan megpróbálsz dokkolni és visszahozni a legénységedet, de egy szerencsétlen lélek addigra már odavész a pokoli tűzben."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_CREW_2_text",
+    "Legénységed elég sokáig tartja hősiesen féken a tüzet ahhoz, hogy néhány tudós elmenekülhessen, de úgy tűnik, a harc vesztésre áll. Hamarosan visszavonulást rendelsz el. A megmentett néhány tudós feldúlt, de hálás. A következő állomáson teszed majd ki őket."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_RESCUE_1_text",
+    "Megkeresed, hol van a legtöbb életforma, és a hajót az állomás mellé viszed. Mielőtt elkezdhetnéd átvenni a túlélőket, hatalmas robbanás szakítja szét az állomást. Hajód elsodródik, és némi törmelék átüti a hajótestet. Tehetetlenül nézed, ahogy az állomás összeomlása az utolsó túlélőket is elnyeli."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_RESCUE_2_text",
+    "Az állomás mellé állsz, és átvágod a burkolatát. Néhány túlélőt sikerül megmentened, de sokkal többen odavesznek. Egyikük felajánlja, hogy csatlakozik a legénységedhez, a többieket pedig kiteszed egy közeli állomáson."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c1_choice",
+    "Siklóval átküldjük a legénységet, hogy segítsen eloltani a tüzet."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c2_choice",
+    "Dokkolunk, és megpróbáljuk megmenteni a túlélőket."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c3_choice",
+    "Távozunk."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c3_text",
+    "Hidegen megszakítod a kapcsolatot, és távozáshoz készülsz. Legénységed feldúltnak tűnik, de biztosítod őket róla, hogy semmit sem lehetett volna tenni."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c4_c1_choice",
+    "Kapcsolatba lépünk a túlélőkkel."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c4_c1_text",
+    "Miután a tűz nagy részét sikerült megfékezni, a tudósok is segíthetnek biztonságossá tenni az állomást. Őszinte hálájukat fejezik ki, és bőkezű jutalmat ajánlanak fel."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c4_choice",
+    "(Kőlény legénység) Beküldjük kőlény legénységi tagunkat."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c4_text",
+    "Kőlény katonád áttör a légzsilipen, egyenesen a tűzbe. Még sosem láttál ekkora lényt ilyen gyorsan mozogni. Annyi oltóanyagot juttat a lángok középpontjába, amennyit csak tud, és végül a tüzek csillapodni kezdenek."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c5_c1_text",
+    "Őszinte hálájukat fejezik ki: segítséged nélkül az állomás biztosan elpusztult volna. Kis jutalmat és még egy dróntervet is átküldenek."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c5_choice",
+    "(Javítódrón) Beküldjük javítódrónunkat a tűzbe."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c5_text",
+    "Beküldöd a javítódrónt, amely módszeresen eloltja a tüzeket. Amikor már haladt valamennyit, legénységed többi tagja is segít biztonságossá tenni az állomást."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_text",
+    "Megtalálod a segélyhívás forrását, egy kis kutatóállomást. Úgy tűnik, egy kisebb laboratóriumi tűz elszabadult, és az állomás pusztulásával fenyeget. A tűzoltórendszerük nem reagál."
+  ]
+]

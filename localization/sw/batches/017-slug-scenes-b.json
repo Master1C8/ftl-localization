@@ -1,0 +1,242 @@
+[
+  [
+    "ship_JELLY_STATUS_WEAPONS_deadCrew_text",
+    "Wahudumu wao wakiwa wamekufa, unazima haraka moduli yao ya udukuzi, na mfumo wako wa silaha unarudi katika hali ya kawaida. Unaondoa vifaa vya meli."
+  ],
+  [
+    "ship_JELLY_STATUS_WEAPONS_destroyed_text",
+    "Meli ya Slug inavunjika vipande na mfumo wako wa silaha unarudi katika hali ya kawaida. Unakusanya unachoweza kupata."
+  ],
+  [
+    "ship_QUEST_SLUG_PIRATE_TRAP1_surrender_c2_text",
+    "Meli ya haramia imeharibika mno kukufuatilia, nawe unawafikia Slug kabla hawajaruka. \"Ah, bila shaka; sssisi hatungeondoka bila kutoa nyara tulizokubaliana.\" Wanahamisha sehemu nzuri ya faida kwako na kuondoka."
+  ],
+  [
+    "ship_SLUG_DISTRESS_MANTIS_deadCrew_text",
+    "Mantis wakiwa wameshindwa, unawasiliana na chombo dhaifu cha Slug. \"Unaona,\" wanaanza, \"tunashukuru sssana, lakini, yaani, kwa sasa hatuna mali inayoweza kutumika mara moja kukupa zawadi wakati huu.\""
+  ],
+  [
+    "ship_SLUG_DISTRESS_MANTIS_destroyed_text",
+    "Mantis wakiwa wameshindwa, unawasiliana na chombo dhaifu cha Slug. \"Unaonaa,\" wanaanza, \"tunashukuru sssana, lakini, yaani, kwa sasa hatuna mali inayoweza kutumika mara moja kukupa zawadi wakati huu.\""
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c1_choice",
+    "Ngao."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c1_text",
+    "\"Vizuri sana basi!\" Umeme wa ngao zako unashuka ghafla, nao wanashambulia."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c2_choice",
+    "Oksijeni."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c2_text",
+    "\"Kiumbe anayechagua kukosssa hewa? Mimi ni nani nihukumu...\" Mfumo wako wa kuendeleza uhai unahujumiwa, nao wanakuja kushambulia."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c3_choice",
+    "Silaha."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c3_text",
+    "\"Kukubali kwako kifo kunakaribia kusssifika... Kunakaribia tu.\" Mfumo wako wa silaha unagundua moduli ya udukuzi. Hupati hata muda wa kujibu kabla hawajashambulia."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c4_choice",
+    "Wape vyuma chakavu 35 ili wakuache."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c4_text",
+    "\"Kweli ninahisssi ukarimu...\" Wanachukua vyuma chakavu na kuondoka."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c5_choice",
+    "(Mfumo wa Udukuzi) Pinga jaribio lolote la udukuzi."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c5_text",
+    "\"Ukimya hautakulinda. Nitafanya uamuzi mwenyewe... Sssubiri. Kwa nini hiki hakifanyi kazi?\" Unakata mawasiliano na kusonga kushambulia."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_text",
+    "Mara moja, meli inayoonekana kuwa hatari inayolinda kituo inawasiliana nawe. \"Leo ninahisssi ukarimu. Nitakuruhusu uchague kifo chako mwenyewe. Ni kipi unachopenda kidogo zaidi: ngao, oksijeni au sssilaha?\""
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LEAVING_1_text",
+    "\"Sssawa basi... Wageni wa ulimwengu mwingine wasio na subira...\" Unajiandaa kuruka."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LEAVING_2_text",
+    "Unajiandaa kuondoka lakini unasikia kelele ndani ya meli yako. Inaonekana mfanyabiashara alikuwa akijaribu kukuchelewesha huku wakidukua mifumo yako. Hupati hata muda wa kuamuru tahadhari nyekundu kabla meli ya kijeshi haijapenya mawinguni ikiwa na nia ya kukuangamiza!"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LIST_1_text",
+    "\"Vizuri. Hebu nikuonyeshe bidhaa zetu. Sssi mara nyingi ninakutana na wageni wa ulimwengu mwingine wenye subira; chukua pia mafuta haya bila malipo.\""
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LIST_2_text",
+    "\"Wakati wa mazungumzo yetu, mhudumu wangu ameamua kuzima sssilaha zako ili kuzuia matatizo yoyote tunapokamilisha... mabadilishano yetu...\" Ghafla unagundua silaha kadhaa zimekulenga, lakini silaha zako mwenyewe hazijibu. Toka hapo!"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LIST_3_text",
+    "\"Asssante. Kama unaweza kunifanyia jambo jingine moja la hisani... tafadhali kufa kimya kimya.\" Ghafla unasikia milio ya risasi ndani ya meli. Lazima alikuwa akikupotezea muda huku wakiingia kwenye meli yako!"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c1_choice",
+    "Kataa."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c1_text",
+    "\"Sssawa basi... Tutasubiri hapa.\" Kwa tahadhari, unatenganisha meli zenu kwa umbali zaidi kabla ya kujiandaa kuruka."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c1_c1_choice",
+    "Hakuna tatizo."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c1_c2_choice",
+    "Achana na hili."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c1_choice",
+    "Nimeelewa."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c1_text",
+    "\"Sssisi hatuwajibiki kwa bidhaa zinazoharibika baada ya kuuzwa. Hatutoi bima wala huduma kwa wateja. Hakuna tatizo?\""
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c2_text",
+    "\"Sssawa... Si kila mtu anathamini bei nzuri...\""
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c3_choice",
+    "(Mhudumu wa Slug) Slug wetu anahisi mtu ndani ya meli. Chunguza hilo."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c3_text",
+    "Inaonekana mfanyabiashara alikuwa akijaribu kukuchelewesha huku mtu fulani akijisafirisha papo hapo kuingia melini. Unamkamata kabla hajamaliza, naye anajisafirisha papo hapo kuondoka. Unajiandaa kwa pambano mara moja."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_choice",
+    "Endelea."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_text",
+    "\"Kwanza... Sssisi hatukubali kubadilishana bidhaa, kuponi wala kurudisha pesa. Manunuzi hayawezi kutenguliwa. Umeelewa?\""
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_choice",
+    "Omba kuona bidhaa."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_text",
+    "\"Kabla hatujatangulia mno, nahitaji kueleza kanuni fulani za msingi za mabadilishano yetu. Hizi ni nyakati za hatari, sssivyo?\""
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_text",
+    "Meli ya usafiri ya Slug imesimama karibu na kinara pamoja na meli ya kijeshi ya kuisindikiza. Wanakutumia ujumbe, \"Tumesubiri mteja kwa muda mrefu sssana. Ungependa kuona bidhaa zetu?\""
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_REQUEST_1_text",
+    "\"Ahhh. Mfanyabiashara mwenzangu. Sssisi tunajitolea kurekebisha uharibifu wa vipimo 10 kwa vyuma chakavu 50.\""
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_REQUEST_2_text",
+    "Kabla tu mawasiliano hayajakatika, unasikia, \"Hawaangukii mtego. Waueni wahudumu tu, nasi tunaweza kusssomba vifaa...\" Inaonekana hutaondoka hapa bila pambano."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_1_c1_text",
+    "Unahamisha mafuta, nao wanaiachilia meli yako. \"Waambie rafiki zako kutuhusssu!\" Kituo chao kinachohamishika kinapotelea mawinguni."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_1_c2_text",
+    "\"Ninasikitika sssana kusikia hilo.\" Anabonyeza kitufe, na mlipuko unaitikisa meli. Lazima walitega bomu wakati wa 'ukarabati'! Jiandae kwa pambano!"
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_1_text",
+    "\"Tunafurahi umefurahia huduma zetu. Labda mafuta kiasi yanaweza kuwa malipo yafaayo, sssivyo?\""
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_2_c1_text",
+    "Unahamisha vyuma chakavu, nao wanaiachilia meli yako. \"Waambie rafiki zako kutuhusssu!\" Kituo chao kinachohamishika kinapotelea mawinguni."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_2_text",
+    "\"Tunafurahi umefurahia huduma zetu. Sssasa malipo. Ili kuhakikisha ushirikiano wako, tumeamua kuweka kidhibiti cha kikomo kwenye mfumo wako wa silaha.\""
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_c1_text",
+    "\"Bahati mbaya! Uaminifu ni bidhaa adimu sssiku hizi.\" Unajiandaa kuruka."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_text",
+    "Unafika na kukuta kituo kidogo cha ukarabati cha Slug. \"Sssalamu, msafiri! Ungependa ukarabati? Tunaweza kurekebisha baadhi ya uharibifu huo kwa urahisi.\""
+  ],
+  [
+    "event_QUEST_SLUG_PIRATE_TRAP2_c1_c2_text",
+    "Anapokuona ukielekea kwenye hifadhi iliyofichwa, kapteni wa Slug anawasiliana nawe: \"Wageni wapumbavu wa ulimwengu mwingine, hamjui kutambua faida. Kila la heri kwenu sssana.\" Wanaruka kuondoka na kukuacha ukikabiliana na haramia uso kwa uso!"
+  ],
+  [
+    "event_QUEST_SLUG_PIRATE_TRAP2_c1_text",
+    "Ghafla meli ya kwanza inawaka moto, na mwito wa haraka unafika kutoka kwa Slug waliobaki. \"Tunapendekeza uishughulishe meli ya haramia huku tukichukua vitu vya thamani. Nusssu kwa nusssu.\""
+  ],
+  [
+    "event_SLUG_DISTRESS_MANTIS_SURRENDER_2_text",
+    "Kapteni wa Slug anawasiliana nawe: \"Kosssa! Kosa dogo tu. Bila shaka tunaweza kukulipa! Unaona? Kiongezo tayari kimesafirishwa.\" Unawaruhusu waondoke wakiwa hai."
+  ],
+  [
+    "event_SLUG_DISTRESS_MANTIS_text",
+    "Mwito wa kuomba msaada unaonekana kutoka kwenye meli ya Slug iliyokamatwa angani wazi na mvamizi wa Mantis. Wanawasiliana nawe kwenye masafa ya dharura: \"Tafadhali, tutakupa kila tulicho nacho ukituokoa sssisi!\""
+  ],
+  [
+    "event_SLUG_DISTRESS_RESCUE_LIST_1_text",
+    "Unawasha FTL, na wakati huo Slug anatuma ombi la haraka. \"Tafadhali, naona wewe ni kapteni mjanja. Una faida. Sssawa basi. Nitajiunga na wahudumu wako, lakini tafadhali niondoe kwenye jiwe hili!\""
+  ],
+  [
+    "event_SLUG_DISTRESS_RESCUE_c1_text",
+    "\"Naona wewe ni kapteni mwenye busssara. Nitaifurahia safari hii ya kusisimua.\" Slocknog anaficha vyuma chakavu ndani kabisa ya mikunjo ya ngozi yake na kujiunga na wahudumu wako."
+  ],
+  [
+    "event_SLUG_DISTRESS_RESCUE_text",
+    "Unagundua ishara za uhai kwenye mwezi ulio karibu: Slug mmoja amekwama juu ya uso wake. \"Ah, jamii yenye akili, baada ya muda huu wote. Mimi ni Slocknog, shujaa msafiri anayetafuta safari za kusssisimua. Unaweza kuniajiri kwa kiasi kidogo.\""
+  ],
+  [
+    "event_SLUG_DISTRESS_TRICK_text",
+    "Unapata chombo cha Slug kinachotangaza ishara ya kuomba msaada na kuwasiliana nao. \"Ah, ndiyo, tunapata matatizo kwenye kitengo chetu cha kuzalisha oksijeni. Labda wahudumu wako wanaweza kusssaidia kukarabati?\""
+  ],
+  [
+    "event_SLUG_DRINK_text",
+    "Kapteni wa Slug anawasiliana nawe na kujialika ndani ya meli yako ili kuwasilisha chupa ya kitu chenye ute. \"Sssasa, kapteni mkarimu sana, tafadhali lazima unywe nami kuusherehekea ushirika wetu!\""
+  ],
+  [
+    "event_SLUG_SURRENDER_LIST_1_text",
+    "\"Haya! Tuna mafuta mengi sssana! Yachukue yote!\""
+  ],
+  [
+    "event_SLUG_SURRENDER_LIST_3_text",
+    "\"Chukua na utuache sssisi.\""
+  ],
+  [
+    "event_SLUG_SURRENDER_text",
+    "\"Umetushinda! Utakubali vilivyomo kwenye maghala yetu ili utusssamehe maisha?\""
+  ],
+  [
+    "event_SLUG_UNLOCK_SURRENDER_c1_c2_text",
+    "Unauliza walikuwa wakipeleka silaha wapi. \"Tukikuambia, huenda tukafa, inawezekana kabisssa... Sawa basi.\" Wanakupa viwianishi vya jukwaa linalohamishika la ujenzi wa meli ya mfano ya kivita."
+  ],
+  [
+    "event_SLUG_UNLOCK_SURRENDER_c1_text",
+    "\"Chukua silaha hii mpya iliyotengenezwa tunayoipeleka... Hawatafurahi tumeitoa, hilo ni hakika kabisssa...\""
+  ],
+  [
+    "event_SLUG_UNLOCK_SURRENDER_text",
+    "\"Umetushinda! Utakubali vilivyomo kwenye maghala yetu ili utusssamehe maisha?\""
+  ],
+  [
+    "text_NEBULA_SLUG_FIGHT_3",
+    "Meli ya abiria ya Slug inawasiliana nawe: \"Tafadhali, enyi waheshimiwa wa ulimwengu mwingine, sssisi hatuna silaha na tunatafuta hifadhi.\" Unakaribia kwa tahadhari, na mara moja silaha zinachomoza kutoka kwenye ganda lao!"
+  ]
+]

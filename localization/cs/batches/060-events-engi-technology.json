@@ -1,0 +1,214 @@
+[
+  [
+    "event_ENGI_FLEET_DELAY_c1_choice",
+    "Nastražit ve skrýši výbušniny."
+  ],
+  [
+    "event_ENGI_FLEET_DELAY_c1_text",
+    "Pošlete dolů několik raketových hlavic a engiové je nastraží k výbuchu. Pak spustí tísňový signál, aby upoutali pozornost flotily."
+  ],
+  [
+    "event_ENGI_FLEET_DELAY_c2_choice",
+    "Vyzvednout zásoby ze skrýše."
+  ],
+  [
+    "event_ENGI_FLEET_DELAY_c2_text",
+    "Necháte engie dokončit vykopávky a přinést zásoby na palubu."
+  ],
+  [
+    "event_ENGI_FLEET_DELAY_text",
+    "Všimnete si kolonie engiů ukryté na odvrácené straně nedalekého měsíce. Ukáže se, že vykopávají skrýš s vybavením z války Federace s kudlankami. Navrhnou, že by mohla posloužit jako návnada pro pronásledující povstaleckou flotilu."
+  ],
+  [
+    "event_ENGI_MONSTER_c1_choice",
+    "Co nejrychleji odskákat pryč."
+  ],
+  [
+    "event_ENGI_MONSTER_c2_choice",
+    "(Vylepšené senzory) Proskenovat tu obludu."
+  ],
+  [
+    "event_ENGI_MONSTER_c2_text",
+    "Zachytíte slabý, nepravidelný vzorec subvln. Mohlo by jít o komunikaci toho tvora? Předáte své poznatky plavidlu engiů a oni vám na oplátku poděkují."
+  ],
+  [
+    "event_ENGI_MONSTER_c3_choice",
+    "(Dálkové skenery) Proskenovat tu obludu."
+  ],
+  [
+    "event_ENGI_MONSTER_text",
+    "Hned po skoku se vám naléhavě ozve vzdálené vědecké plavidlo engiů. „Předpokládáme, že tvora nevidíte.“ Na skeneru nic není. Vtom vám dojde, že tvora nevidíte, protože jste uvnitř něj!"
+  ],
+  [
+    "event_ENGI_PIRATE_FIGHT_text",
+    "Dokud nevypukla válka, muselo tu být pro piráty bohaté loviště. Pirát, kterého potkáte, vypadá zbědovaně, ale hladově. Budete muset bojovat!"
+  ],
+  [
+    "event_ENGI_REBEL_FIGHT_text",
+    "Zdejší povstalecká stíhačka naznačuje, že části povstalecké flotily už podnikají vpády do prostoru engiů. Vyrazíte do boje."
+  ],
+  [
+    "event_ENGI_STATION_DISTRESS_LIST_1_text",
+    "Z lodi přijde další zpráva, tentokrát je u komunikátoru kudlanka. „Hloupé pytle masa,“ zařve. Senzory ukazují, že se loď blíží k útoku, a ze stanice se teleportují vetřelci."
+  ],
+  [
+    "event_ENGI_STATION_DISTRESS_LIST_2_text",
+    "Přiblížíte se a zjistíte, že loď kudlanek útočí na malou vesmírnou stanici engiů. Připravíte se na boj!"
+  ],
+  [
+    "event_ENGI_STATION_DISTRESS_c1_choice",
+    "Odpovědět na volání a vyrazit na pomoc."
+  ],
+  [
+    "event_ENGI_STATION_DISTRESS_c2_choice",
+    "Držet si odstup."
+  ],
+  [
+    "event_ENGI_STATION_DISTRESS_text",
+    "Zachytíte tísňové volání z nedaleké lodi engiů. „Pomoc požadována. Nebezpečí přítomno. Zkáza bezprostřední.“"
+  ],
+  [
+    "event_ENGI_SURRENDER_LIST_1_text",
+    "Engiům se zřejmě ulevilo a chtějí co nejdříve pokračovat v cestě. Odletí bez rozloučení."
+  ],
+  [
+    "event_ENGI_SURRENDER_LIST_2_text",
+    "Engie vaše vysvětlení uspokojí. „Přínosné. Cíl subjektu: dlouhá, dlouhá cesta. Nadále slučitelné s předáním zboží od engiů.“ Vybavení vám pošlou dobrovolně a vy z toho máte lepší pocit."
+  ],
+  [
+    "event_ENGI_SURRENDER_c1_choice",
+    "Vysvětlit, že přicházíte v míru."
+  ],
+  [
+    "event_ENGI_SURRENDER_c2_choice",
+    "Přijmout jejich nabídku kapitulace."
+  ],
+  [
+    "event_ENGI_SURRENDER_c2_text",
+    "Engiové poslušně předají zboží a pokračují v cestě. Peníze za nic."
+  ],
+  [
+    "event_ENGI_SURRENDER_text",
+    "Nedaleká loď engiů vidí, jak přiskočíte vyzbrojení po zuby, a okamžitě odvysílá svou kapitulaci: „Cíl subjektu: bohatství. Motivace engiů: přežití. Předání zboží přijatelné?“"
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c1_choice",
+    "Poslat jim zprávu a zeptat se, zda můžete pomoci."
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c1_text",
+    "Jejich vůdce, lehce zaskočený vaší otázkou, rychle odpoví: „Nabídka odmítnuta s omluvným vděkem. Předmět diskuse soukromá záležitost, Federace se netýká.“"
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c2_choice",
+    "Nevšímat si toho a pokračovat dál."
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c2_text",
+    "Při přípravě ke skoku vám to nedá a přemýšlíte, o čem mluvili."
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c3_c1_c1_c1_choice",
+    "Souhlasit."
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c3_c1_c1_text",
+    "„Nicméně druhá loď vysledována na jinou základnu. Výpočet pravděpodobnosti žádoucí, ale data nedostatečná. Nelze riskovat otevřený konflikt Povstalců a engiů. Také nutný čas na získání vojenských lodí. Pomůžete najít technologii?“"
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c3_c1_choice",
+    "Nabídnout svou pomoc."
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c3_c1_text",
+    "„Tajné technologie ukradeny kudlankami. Předpokládaná spojitost s Povstalci. Předpokládaná. Kudlanky vysledovány na skrytou povstaleckou základnu, nahrávám souřadnice.“"
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c3_choice",
+    "(Engi v posádce) Nechat svého engiho navázat spojení."
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c3_text",
+    "Váš engi se synchronizuje s komunikační jednotkou pro přímou komunikaci s nimi. Nabídnete pomoc a shrnete misi své lodi. Odpoví: „Naše cíle mají obdobné prvky. Ne vše však lze zveřejnit, diskrétnost nutná.“"
+  ],
+  [
+    "event_ENGI_UNLOCK_1_text",
+    "Dorazíte poblíž malé flotily civilních lodí engiů. Prosté dešifrování a překlad jejich komunikace odhalí, že horečně diskutují o něčem, co je zjevně znepokojuje."
+  ],
+  [
+    "event_ENGI_UNLOCK_2FAKE_SURRENDER_c1_c1_choice",
+    "Nechat je odletět."
+  ],
+  [
+    "event_ENGI_UNLOCK_2FAKE_SURRENDER_c1_c2_choice",
+    "Ignorovat ho a zaútočit."
+  ],
+  [
+    "event_ENGI_UNLOCK_2FAKE_SURRENDER_c1_c2_text",
+    "„Ne, počkejte...“ Přerušíte vysílání a pokračujete v útoku."
+  ],
+  [
+    "event_ENGI_UNLOCK_2FAKE_SURRENDER_c1_choice",
+    "Požadovat informace o ukradené technologii."
+  ],
+  [
+    "event_ENGI_UNLOCK_2FAKE_SURRENDER_c1_text",
+    "„Aha, tak o to vám jde. Smůla, sledovali jste špatnou loď. Vyslanec, který tudy proletěl, byl falešný, měl oklamat hlupáky jako vy. Teď nás nechte jít!“"
+  ],
+  [
+    "event_ENGI_UNLOCK_2FAKE_SURRENDER_text",
+    "„Přestaňte! Nechci tady umřít.“"
+  ],
+  [
+    "event_ENGI_UNLOCK_2FAKE_text",
+    "Dorazíte k jedné z povstaleckých základen, o kterých vám řekli engiové. Až na jednu průzkumnou loď vypadá opuštěně. Možná byste z nich mohli dostat informace."
+  ],
+  [
+    "event_ENGI_UNLOCK_2REAL_SURRENDER_c1_c1_choice",
+    "Nechat je odletět."
+  ],
+  [
+    "event_ENGI_UNLOCK_2REAL_SURRENDER_c1_c1_text",
+    "Připravíte zprávu FTL se souřadnicemi pro engie a nachystáte se ke skoku."
+  ],
+  [
+    "event_ENGI_UNLOCK_2REAL_SURRENDER_c1_choice",
+    "Požadovat informace o ukradené technologii."
+  ],
+  [
+    "event_ENGI_UNLOCK_2REAL_SURRENDER_c1_text",
+    "„Ovšem, proto jste tady. Ano, prolétli tudy, ale já s tím nemám nic společného, nevím, co převáželi. Pošlu vám souřadnice. Teď už nás nechte jít...“"
+  ],
+  [
+    "event_ENGI_UNLOCK_2REAL_SURRENDER_text",
+    "„Přestaňte! Kvůli tomuhle nestojí za to umírat...“"
+  ],
+  [
+    "event_ENGI_UNLOCK_2REAL_text",
+    "Dorazíte k jedné z povstaleckých základen, o kterých vám řekli engiové. Až na jednu průzkumnou loď vypadá opuštěně. Možná byste z nich mohli dostat informace."
+  ],
+  [
+    "event_ENGI_UNLOCK_3_text",
+    "Konečně jste dostihli hledané lodě. Nákladní loď velikosti hangáru doprovází několik lodí kudlanek. Zatímco zvažujete, zda vůbec útočit, přiskočí letka lodí engiů s pirátskými znaky a pomůže vám. Připravujete se na boj s kudlankami, ale skeny ukážou, že jejich posádky tvoří Povstalci!"
+  ],
+  [
+    "event_ENGI_UNLOCK_4_c1_c1_choice",
+    "Odeslat souřadnice federačního velení."
+  ],
+  [
+    "event_ENGI_UNLOCK_4_c1_c1_text",
+    "„Vyhovující. Dodání technologie pomůže věci Federace. Samotný vděk nedostatečný. Zahajujeme opravu lodi a odškodnění.“ Jejich posádky vám dodají pokročilé rozšíření k instalaci, ale větší radost vám udělá zpráva, že Federace bude mít lepší výzbroj."
+  ],
+  [
+    "event_ENGI_UNLOCK_4_c1_choice",
+    "Zeptat se na lodě kudlanek."
+  ],
+  [
+    "event_ENGI_UNLOCK_4_c1_text",
+    "„Pravděpodobně lest Povstalců k obejití paktu o neútočení s engii. Pravděpodobnost 97,56 procenta. Vaše mise: pomoc poslední federační flotile, správně? Souřadnice?“"
+  ],
+  [
+    "event_ENGI_UNLOCK_4_text",
+    "Engiové vyjdou ze svých bitev vítězně, jen s malými ztrátami. Pošlou vám zprávu: „Projekt X-ME56 zadán oddělením vojenského výzkumu Federace. Pokročilý maskovací křižník. Projekt dokončen během povstání. Nelze obnovit spojení s vojenským velením Federace.“"
+  ]
+]

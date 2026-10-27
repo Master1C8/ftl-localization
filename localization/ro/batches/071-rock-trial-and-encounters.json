@@ -1,0 +1,162 @@
+[
+  [
+    "event_ROCK_UNLOCK1_c1_choice",
+    "„Îi vom salva sau vom muri încercând.”"
+  ],
+  [
+    "event_ROCK_UNLOCK1_c1_text",
+    "„Mai degrabă a doua variantă. Totuși... am putea să vă ajutăm pe voi și pe prețioasa voastră flotă, dar mai întâi va trebui să vă dovediți valoarea. Întâlniți-vă cu noi la aceste coordonate.” Pleacă prin salt."
+  ],
+  [
+    "event_ROCK_UNLOCK1_c2_choice",
+    "„Suntem destul de puternici ca să vă distrugem!”"
+  ],
+  [
+    "event_ROCK_UNLOCK1_c2_text",
+    "„O navă nu-i totuna cu o flotă, dar măcar aveți ceva foc în voi. Veniți la aceste coordonate dacă vreți să ne dovediți că Federația merită salvată.” Pleacă prin salt."
+  ],
+  [
+    "event_ROCK_UNLOCK1_c3_choice",
+    "Ignoră-i."
+  ],
+  [
+    "event_ROCK_UNLOCK1_c3_text",
+    "„Heh. Exact cum mă așteptam. Dacă Federația e la fel de slabă ca voi, merită să cadă.” Pleacă prin salt fără alt cuvânt."
+  ],
+  [
+    "event_ROCK_UNLOCK1_text",
+    "Primești imediat un mesaj de la o navă de război impunătoare a stâncarilor: „Voi sunteți nava plecată să «salveze Federația», nu-i așa? Și vă așteptați să supraviețuiți cu rabla aia?”"
+  ],
+  [
+    "event_ROCK_UNLOCK2_text",
+    "Ajungi la coordonatele primite și te trezești periculos de aproape de o stea de clasă M! Cealaltă navă îți transmite: „Să vedem cât rezistă nava voastră prăpădită la căldura asta! Pregătiți-vă pentru o încercare!”"
+  ],
+  [
+    "event_ROCK_UNLOCK3_c1_c1_text",
+    "„Acum că am rezolvat asta, lăsați-ne să vă reparăm coca. Poate îi îmbunătățim și blindajul cu ocazia asta.”"
+  ],
+  [
+    "event_ROCK_UNLOCK3_c1_text",
+    "„M-am convins de puterea voastră și mă angajez să vă sprijin cauza. Vom trimite imediat un crucișător avansat la flota Federației și ne vom pregăti navele de război de plecare.”"
+  ],
+  [
+    "event_ROCK_UNLOCK3_text",
+    "Ajungi la un șantier naval uriaș al stâncarilor și observi că nava care tocmai încercase să te ucidă este andocată și deja în reparații. „Ați luptat bine! Trebuie să spun că nu mă așteptam să supraviețuiți.”"
+  ],
+  [
+    "event_ROCK_ZOLTAN_HELP_c1_choice",
+    "Rămâi și apără-i pe Zoltan."
+  ],
+  [
+    "event_ROCK_ZOLTAN_HELP_c1_text",
+    "Natura... extremă a credinței stâncarilor este bine cunoscută; cu greu îi poți învinui pe Zoltan că încearcă să le lărgească orizonturile. Nava urmăritoare a stâncarilor evaluează rapid situația și hotărăște că două nave extraterestre capturate sunt mai bune decât una."
+  ],
+  [
+    "event_ROCK_ZOLTAN_HELP_c2_choice",
+    "Rămâi și capturează-i pe Zoltan."
+  ],
+  [
+    "event_ROCK_ZOLTAN_HELP_c2_text",
+    "Acesta este teritoriul stâncarilor și, prin urmare, aici se aplică legea lor; cei din specia Zoltan ar fi trebuit să știe că nu e bine să se amestece. Va trebui să le dezactivezi motoarele și pilotajul pentru a-i captura în siguranță."
+  ],
+  [
+    "event_ROCK_ZOLTAN_HELP_c3_choice",
+    "Pleacă."
+  ],
+  [
+    "event_ROCK_ZOLTAN_HELP_c3_text",
+    "Nu e treaba ta; pornește propulsorul de salt!"
+  ],
+  [
+    "event_ROCK_ZOLTAN_HELP_text",
+    "Se pare că o navă Zoltan a venit aici să elibereze o așezare a stâncarilor de «sistemul lor de credințe opresiv», iar locuitorii nu au apreciat gestul; scanerele cu rază lungă indică faptul că nava Zoltan și urmăritorii ei vor ajunge aici dintr-o clipă în alta!"
+  ],
+  [
+    "ship_MANTIS_ROCK_MANTIS_FREIGHTER_destroyed_text",
+    "În timpul de care ai avut nevoie ca să elimini nava Mantis, stâncarii trebuie să-și fi reparat propulsorul FTL și să fi plecat prin salt. Recuperezi ce se mai poate din ambele nave Mantis."
+  ],
+  [
+    "ship_ROCK_QUEST_MARRIAGE_destroyed_text",
+    "Cu escorta eliminată, Marele Basilisc își trimite întreaga flotă. Ai timp doar să alegi ce iei din epavă înainte de a face un salt în afara razei lor de acțiune."
+  ],
+  [
+    "ship_ROCK_ZOLTAN_HELP_ROCK_deadCrew_text",
+    "Cu echipajul navei mort, recuperezi materialele de la bord înainte de a-i contacta pe Zoltan."
+  ],
+  [
+    "ship_ROCK_ZOLTAN_HELP_ROCK_destroyed_c1_text",
+    "Cei din specia Zoltan nu-și arată prea mult emoțiile, dar își exprimă recunoștința printr-o mică plată."
+  ],
+  [
+    "ship_ROCK_ZOLTAN_HELP_ROCK_destroyed_text",
+    "Coca navei stâncarilor se rupe în bucăți. Recuperezi materialele din epavă înainte de a contacta nava Zoltan."
+  ],
+  [
+    "ship_ROCK_ZOLTAN_HELP_ZOLTAN_deadCrew_text",
+    "Până sosește nava stâncarilor, nu-ți mai rămâne decât să le pui o fundă pe pradă. Cei din specia Zoltan, răniți sau pe moarte, sunt luați cu ușurință în custodie, iar nava stâncarilor îți transferă în silă ceea ce presupui că este recompensa."
+  ],
+  [
+    "ship_ROCK_ZOLTAN_HELP_ZOLTAN_destroyed_text",
+    "Nava stâncarilor sosește chiar când dai ultimele lovituri navei Zoltan. Nu par dispuși să-ți mulțumească și ai impresia că ar fi mai bine să pleci cât mai repede..."
+  ],
+  [
+    "text_NOTHING_ROCK_1",
+    "Primești un mesaj menit să vă înjosească pentru că sunteți extratereștri. Aproape că te aștepți la un atac, dar se pare că mesajul a venit de la o mică navetă civilă."
+  ],
+  [
+    "text_NOTHING_ROCK_2",
+    "Nimeni nu-ți deranjează nava în timp ce plutești printre numeroase stații spațiale și platforme miniere. Stâncarii cu siguranță lucrează eficient."
+  ],
+  [
+    "text_NOTHING_ROCK_3",
+    "Ajungi și detectezi urmele unei lupte. Câteva nave se atacă în treacăt lângă o stație mică. Nu știi dacă este o dispută teritorială, un concurs sau un rit de inițiere, dar hotărăști că e mai bine să nu te amesteci."
+  ],
+  [
+    "text_NOTHING_ROCK_4",
+    "Nu sunt multe la această baliză. Doar câteva depozite abandonate, golite complet."
+  ],
+  [
+    "text_NOTHING_ROCK_5",
+    "Trec câteva cargouri, dar refuză orice comunicație. Probabil nu vor să-și păteze reputația vorbind cu străini."
+  ],
+  [
+    "text_NOTHING_ROCK_6",
+    "Vezi un mic punct comercial și întrebi despre realimentare, dar îți răspund: „Plecați! Nu servim de-ai voștri aici.”"
+  ],
+  [
+    "text_NOTHING_ROCK_7",
+    "Vezi un negustor Zoltan și întrebi despre mărfurile lui. Răspunde: „Îmi pare rău, dar mi-au trebuit ani să le câștig încrederea. Nu pot risca să fiu văzut comunicând cu voi. Sper că înțelegeți.” Întrerupe comunicația."
+  ],
+  [
+    "text_ROCK_ATHIEST_BAD_1",
+    "Abia apuci să-ți expui argumentele, că începe să strige: „Tocmai de aceste minciuni încercam să scap!” Se pare că își încarcă armele!"
+  ],
+  [
+    "text_ROCK_ATHIEST_BAD_2",
+    "Îți ascultă argumentele și șoptește: „Trădători ai adevărului. Nu sunteți cu nimic mai buni decât ei!” Se dezlănțuie haosul."
+  ],
+  [
+    "text_ROCK_BOARDERS_ASTEROID_1",
+    "Ajungi într-un câmp de asteroizi și începi imediat manevre de evitare, când o bufnitură puternică răsună prin navă. La început crezi că a fost lovită coca, dar zgomotul provenea de la niște intruși stâncari care se teleportau la bord!"
+  ],
+  [
+    "text_ROCK_BOARDERS_ASTEROID_2",
+    "Scuturile sunt suprasolicitate în timp ce resping fragmentele dintr-un câmp de asteroizi. Strecurându-te printre stânci, dai peste o fortăreață a piraților stâncari. Detectezi semnături de teleportare și auzi strigăte la bord."
+  ],
+  [
+    "text_ROCK_BOARDERS_SHIP_1",
+    "Scanezi pasiv o mică stație a stâncarilor de lângă baliză. Însă curiozitatea ta se pare că nu le-a fost pe plac. O navă a stâncarilor se desprinde de stație și detectezi și un semnal de teleportare către tine!"
+  ],
+  [
+    "text_ROCK_BOARDERS_SHIP_2",
+    "Găsești o navă a stâncarilor andocată la o navă de luptă Mantis avariată. Înainte să apuci să-i apelezi, nava se apropie să te atace și detectezi semnale de teleportare de pe nava scoasă din funcțiune. Folosesc tehnologia Mantis ca să vă abordeze!"
+  ],
+  [
+    "text_ROCK_BOARDERS_SUN_1",
+    "De îndată ce ajungi, auzi sunetele inconfundabile ale unui teleportor și strigăte care răsună prin navă: „Pregătiți-vă să ardeți, extratereștri din carne, saci de măruntaie!”"
+  ],
+  [
+    "text_ROCK_BOARDERS_SUN_2",
+    "Datorită rezistenței lor mari la căldură, stâncarii certați cu legea se stabilesc adesea foarte aproape de stele. De aceea, nu e deloc surprinzător că intrușii pătrund la bord când treci din întâmplare pe lângă o așezare ascunsă."
+  ]
+]

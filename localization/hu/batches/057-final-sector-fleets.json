@@ -1,0 +1,150 @@
+[
+  [
+    "event_BOSS_TEXT_2_text",
+    "Utoléred a zászlóshajót, és látod, hogy az előző harcban súlyosan megsérült. A vizsgálatok szerint jelentős energiát irányított át a drónjaihoz. Készülj harcra."
+  ],
+  [
+    "event_BOSS_TEXT_3_text",
+    "Nem érted, hogyan képes még harcolni ennyi sérüléssel. Úgy tűnik, energiát irányított át a teleportálóhoz, valamint... valamilyen szuperfegyverhez. Készülj... eljött a pillanat!"
+  ],
+  [
+    "event_FEDERATION_BASE_text",
+    "A föderációs bázis közelébe érve azt látod, hogy flottájuk nagy része lázadó erőkkel csatározik. Hátramaradsz a hold túlsó oldalánál, hogy elkerüld az összecsapást. Nem sokat segíthetsz abban a csatában, és küldetésedben rejlik a háború megfordításának kulcsa. Felkészülsz a zászlóshajó elleni harcra."
+  ],
+  [
+    "event_LAST_STAND_START_c1_c1_choice",
+    "Ismertesd az ellenséges flotta gyenge pontját: a lázadó zászlóshajót."
+  ],
+  [
+    "event_LAST_STAND_START_c1_c1_text",
+    "Tully így felel: „Eldöntöttük. A lázadók pillanatokon belül itt lesznek. Mindent megteszünk, hogy feltartsuk a hadihajóikat, de neked el kell pusztítanod ezt a zászlóshajót. Az előőrs, ahol most vagy, némi javítással és üzemanyaggal szolgálhat, és a többi javítóállomás is segíthet. Sok szerencsét.”"
+  ],
+  [
+    "event_LAST_STAND_START_c1_choice",
+    "Ismertesd a küldetésedet."
+  ],
+  [
+    "event_LAST_STAND_START_c1_text",
+    "Magyarázatodat cinikus és hitetlenkedő moraj fogadja a tisztek körében. Turzil tábornok az Engi Dandárból megszólal: „Hírszerzés szerint lehetséges ellenszer a lázadó technológiára. Mindent kockáztatni, vagy senkit sem megmenteni.”"
+  ],
+  [
+    "event_LAST_STAND_START_text",
+    "Egy előőrshöz érkezel a föderációs bázis közelében. Hozzáférési kódjaiddal túljutsz az első biztonsági ellenőrzésen, majd egy tiszt közvetlen kapcsolatot létesít a föderációs bázis haditanácstermével. Először Tully admirális szólal meg: „Mit jelentsen ez?! Ki vagy?”"
+  ],
+  [
+    "ship_BOSS_FLEETS_REBEL_deadCrew_text",
+    "Nincs idő az ellenséges hajó kifosztására, de legénységed elhozott néhány közeli anyagot. Készülj ugrásra."
+  ],
+  [
+    "ship_BOSS_FLEETS_REBEL_destroyed_text",
+    "Nincs idő az egész roncs átkutatására, a flotta még a közelben van. Készülj ugrásra!"
+  ],
+  [
+    "ship_BOSS_SCOUT_RESCUE_deadCrew_text",
+    "A lázadó hajó legyőzése után gyorsan összeszeded, amit tudsz, majd megpróbálsz kapcsolatba lépni a prédájukkal."
+  ],
+  [
+    "ship_BOSS_SCOUT_RESCUE_destroyed_c1_choice",
+    "Lépj kapcsolatba a túlélőkkel."
+  ],
+  [
+    "ship_BOSS_SCOUT_RESCUE_destroyed_text",
+    "A lázadó hajó elpusztítása után szabadon kapcsolatba léphetsz kiszemelt áldozatukkal."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_1",
+    "Érzékelőid hatalmas csata nyomait jelzik a közelben, de a közvetlen környezet csendesnek tűnik. Megpróbálsz meghúzódni, és kimaradni a harcból."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_2",
+    "Két egymásnak feszülő flottához érkezel. Az érzékelők követik a mészárlás méreteit. Csendben várod, hogy feltöltsön az FTL-hajtómű, tudva, hogy csak küldetésed teljesítésével segíthetsz."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_3",
+    "A távolban csata dúl. Az érzékelők sok védtelen mentőkapszula jelenlétét jelzik, de tudod, hogy nem állhatsz meg segíteni. A küldetés mindennél fontosabb."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_4",
+    "A távolban tovább dúl a csata. Bármennyire szeretnél segíteni a harcban, tisztában vagy küldetésed fontosságával."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_5",
+    "Nincs szükséged fejlett érzékelőkre, hogy tudd: csata zajlik. Csendben nézel ki az ablakon, az ugrásra várva. Ebben a harcban sehogy sem tudsz segíteni."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_6",
+    "Két flotta sortüzeket vált egymással. Szerencsére senkit sem érdekel a hajód. Újabb ugrásra készülsz."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_FIGHT_1",
+    "Egy tomboló csata közepébe érkezel. Mindkét fél súlyos veszteségeket szenved. Egy kis kötelék repül el melletted, és egy harci hajó kiválik belőle, majd feléd indul."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_FIGHT_2",
+    "Két flotta harcol a közelben. Megpróbálod a csata szélét kerülve lőtávolságon kívül tartani magad, de egy lázadó felderítő észrevesz, és közelít."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_FIGHT_3",
+    "Nehéz megállapítani, ki áll nyerésre a közeli csatában. Mielőtt kideríthetnéd, egy harci hajó támadásba lendül."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_FIGHT_4",
+    "A távoli pusztítás mérete szinte lélegzetelállító. Sajnos nem maradsz sokáig független megfigyelő!"
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_FIGHT_5",
+    "A távoli pusztítás szinte döbbenetes. Az érzékelők azonban visszarántanak a valóságba: támadás ért."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_FIGHT_6",
+    "Nincs időd a távoli csatán aggódni. A harc vészesen gyorsan közelít hozzád!"
+  ],
+  [
+    "text_BOSS_FLEETS_FED_1",
+    "Érkezéskor több föderációs előretolt hordozót és csatahajót látsz. Bizonyára kiemelten fontos ez a rendszer, ha ekkora flotta védi."
+  ],
+  [
+    "text_BOSS_FLEETS_FED_2",
+    "Néhány föderációs flotta tartózkodik a közelben, és rengeteg a roncs. Bizonyára kisebb összecsapások zajlottak a térségben."
+  ],
+  [
+    "text_BOSS_FLEETS_FED_3",
+    "Néhány szétszórt nehézhajó maradt a közeli föderációs település védelmére. Úgy tűnik, épp evakuálnak."
+  ],
+  [
+    "text_BOSS_FLEETS_FED_4",
+    "Föderációs nehézhajók hatalmas serege áll kötelékben a jeladó körül. Az érzékelők ontják a rakétabefogási jelzéseket, de miután elküldöd a hajód azonosítójelét, békén hagynak."
+  ],
+  [
+    "text_BOSS_FLEETS_FED_5",
+    "Egy zászlóaljnyi föderációs harci hajó küzd egy közeli hold körül, miközben hordozóik a távolban várnak. Bizonyára egy lázadó felderítőkötelékkel találkoztak."
+  ],
+  [
+    "text_BOSS_FLEETS_REBEL_1",
+    "Bár számítottál a lázadókra, el sem képzelted, hogy a flottájuk ilyen gyorsan megnőhetett. A szkennereid alig tudják mindet rögzíteni, mielőtt egy közelben állomásozó harci hajó támadásba lendül."
+  ],
+  [
+    "text_BOSS_FLEETS_REBEL_2",
+    "Ezt a rendszert elárasztják a lázadó hadihajók. Szerencsére hajód azonosítójele civil szállítóhajónak van álcázva. A legtöbb nehézhajó figyelmen kívül hagy, de egy kis harci hajó élesített fegyverekkel közelít!"
+  ],
+  [
+    "text_BOSS_FLEETS_REBEL_3",
+    "Érkezéskor egy közeli bolygót körülzáró lázadó zászlóaljat látsz, amely partraszálló csapatokat indít. Egy kis felderítő feléd tart. Készülj harcra!"
+  ],
+  [
+    "text_BOSS_FLEETS_REBEL_4",
+    "Amint megérkezel, egy heves csata törmeléke vesz körül. Már csak lázadó hadihajók maradtak, és azonnal megtámadnak."
+  ],
+  [
+    "text_BOSS_FLEETS_REBEL_5",
+    "Lövések süvítenek el melletted, és számítógéped több fegyver célbefogását jelzi, amint megérkezel. Kitérő manőver!"
+  ],
+  [
+    "text_BOSS_FLEETS_REBEL_6",
+    "Az egykor nagyszerű űrállomás-együttesből mára csak kis törmelékgyűrű maradt a közeli hold körül. Nincs idő a halottak gyászolására; ellenség közelít!"
+  ],
+  [
+    "text_BOSS_FLEETS_REBEL_7",
+    "Úgy tűnik, a Föderáció derekasan helytállt. Több lázadó hajó hever összetörve vagy sérülten. Elsöprő létszámfölényük azonban visszavonulásra kényszeríti a megmaradt föderációs erőket. Remélhetőleg te is időben el tudsz menekülni."
+  ]
+]

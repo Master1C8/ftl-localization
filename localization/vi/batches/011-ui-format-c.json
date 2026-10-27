@@ -1,0 +1,282 @@
+[
+  [
+    "remove_power",
+    "Bớt điện: \\1"
+  ],
+  [
+    "remove_power_alt",
+    "Bớt điện: Shift + \\1"
+  ],
+  [
+    "clonebay_health",
+    "Hồi \\1 máu cho mọi thủy thủ mỗi lần nhảy."
+  ],
+  [
+    "pilot_skill",
+    "Né tránh +\\1"
+  ],
+  [
+    "engine_skill",
+    "Né tránh +\\1"
+  ],
+  [
+    "shield_skill",
+    "Nạp lại nhanh hơn \\1%"
+  ],
+  [
+    "weapon_skill",
+    "Nạp nhanh hơn \\1%"
+  ],
+  [
+    "combat_skilled",
+    "Tăng \\1% sát thương thủy thủ đoàn"
+  ],
+  [
+    "repair_skilled",
+    "Sửa chữa nhanh hơn \\1%"
+  ],
+  [
+    "health",
+    "Máu: \\1/\\2"
+  ],
+  [
+    "power_ready",
+    "Sẵn sàng: Nhấp để dùng năng lực đặc biệt phong tỏa phòng\\nPhím tắt: \\1"
+  ],
+  [
+    "pilot_skill_tooltip",
+    "Kỹ năng Điều Khiển Lái:\\n\\1"
+  ],
+  [
+    "engines_skill_tooltip",
+    "Kỹ năng Động Cơ:\\n\\1"
+  ],
+  [
+    "shields_skill_tooltip",
+    "Kỹ năng Khiên:\\n\\1"
+  ],
+  [
+    "weapons_skill_tooltip",
+    "Kỹ năng Vũ Khí:\\n\\1"
+  ],
+  [
+    "combat_skill_tooltip",
+    "Kỹ năng Chiến Đấu:\\n\\1"
+  ],
+  [
+    "repair_skill_tooltip",
+    "Kỹ năng Sửa Chữa:\\n\\1"
+  ],
+  [
+    "next_level",
+    "Cấp tiếp theo: \\1/\\2"
+  ],
+  [
+    "pilot_skill_infobox",
+    "\\1 khi trực Điều Khiển Lái."
+  ],
+  [
+    "engines_skill_infobox",
+    "\\1 khi trực Động Cơ."
+  ],
+  [
+    "shields_skill_infobox",
+    "\\1 khi trực Khiên."
+  ],
+  [
+    "weapons_skill_infobox",
+    "\\1 khi trực Vũ Khí."
+  ],
+  [
+    "combat_skill_infobox",
+    "\\1"
+  ],
+  [
+    "repair_skill_infobox",
+    "\\1"
+  ],
+  [
+    "required_power",
+    "Điện yêu cầu: \\1"
+  ],
+  [
+    "damage_cap",
+    "Giới hạn sát thương liên hoàn: \\1"
+  ],
+  [
+    "speed_cap",
+    "Giới hạn thời gian nạp liên hoàn: \\1 giây"
+  ],
+  [
+    "charge_time",
+    "Thời gian nạp: \\1 giây"
+  ],
+  [
+    "shots",
+    "Số phát mỗi lần nạp: \\1"
+  ],
+  [
+    "charge",
+    "Số phát tích tối đa: \\1"
+  ],
+  [
+    "damage_shot",
+    "Sát thương thường: \\1"
+  ],
+  [
+    "damage_room",
+    "Sát thương mỗi phòng trúng đòn: \\1"
+  ],
+  [
+    "shield_piercing",
+    "Xuyên khiên: \\1"
+  ],
+  [
+    "fire_chance",
+    "Xác suất gây cháy: \\1"
+  ],
+  [
+    "breach_chance",
+    "Xác suất tạo lỗ thủng: \\1"
+  ],
+  [
+    "stun_chance",
+    "Xác suất gây choáng: \\1"
+  ],
+  [
+    "ion_damage",
+    "Sát thương ion: \\1"
+  ],
+  [
+    "stun_damage",
+    "Choáng: \\1 giây"
+  ],
+  [
+    "personnel_damage",
+    "Sát thương thủy thủ đoàn: \\1"
+  ],
+  [
+    "system_damage",
+    "Sát thương hệ thống: \\1"
+  ],
+  [
+    "chance_of",
+    "Hiệu ứng có thể xảy ra: \\1"
+  ],
+  [
+    "type_desc",
+    "Loại: \\1\\n\\2"
+  ],
+  [
+    "type_missile_effect",
+    "Bỏ qua khiên\\nCần tên lửa"
+  ],
+  [
+    "hack_potential",
+    "Cho phép gây nhiễu loạn: \\1"
+  ],
+  [
+    "hack_activate",
+    "Bắt đầu gây nhiễu loạn: \\1"
+  ],
+  [
+    "upgrade_success",
+    "Đã nâng cấp \\1 thêm \\2"
+  ],
+  [
+    "upgrade_fail_max",
+    "Không thể nâng cấp \\1, đã đạt tối đa"
+  ],
+  [
+    "upgrade_fail_missing",
+    "Không thể nâng cấp \\1, không có hệ thống này"
+  ],
+  [
+    "new_system_update",
+    "Cảnh báo: Nếu thêm hệ thống mới, bạn sẽ còn \\1 ô hệ thống."
+  ],
+  [
+    "dead_crew",
+    "\\1 đã ra đi"
+  ],
+  [
+    "traitor_crew",
+    "\\1 giờ là kẻ địch"
+  ],
+  [
+    "item_removed",
+    "Đã mất vật phẩm: \\1"
+  ],
+  [
+    "damage_alert",
+    "Thân tàu chịu \\1 sát thương"
+  ],
+  [
+    "heal_alert",
+    "Đã sửa \\1 điểm thân tàu"
+  ],
+  [
+    "fleet_delayed",
+    "Hạm đội bị chậm \\1 lần nhảy"
+  ],
+  [
+    "fleet_speed",
+    "Hạm đội truy đuổi nhanh gấp đôi trong \\1 lần nhảy"
+  ],
+  [
+    "autofire_tooltip_on",
+    "Đã bật Tự Động Khai Hỏa. Theo mặc định, vũ khí sẽ liên tục bắn vào mục tiêu.\\n\\nChạm hai lần khi chọn vũ khí để bắn nhằm đổi chế độ riêng của nó."
+  ],
+  [
+    "autofire_tooltip_off",
+    "Đã tắt Tự Động Khai Hỏa. Vũ khí chỉ bắn mục tiêu một lần.\\n\\nChạm hai lần khi chọn vũ khí để bắn nhằm đổi chế độ riêng của nó."
+  ],
+  [
+    "health_tooltip",
+    "Máu: \\1/\\2"
+  ],
+  [
+    "save_stations_tooltip",
+    "Lưu vị trí hiện tại của thủy thủ đoàn\\nPhím tắt: \\1"
+  ],
+  [
+    "ret_stations_tooltip",
+    "Đưa thủy thủ đoàn về vị trí đã lưu\\nPhím tắt: \\1"
+  ],
+  [
+    "ship_info",
+    "Mở các màn hình thông tin tàu. Không dùng được khi tàu gặp nguy hiểm.\\nPhím tắt: \\1"
+  ],
+  [
+    "open_store",
+    "Mở lại cửa hàng tại vị trí của bạn.\\nPhím tắt: \\1"
+  ],
+  [
+    "hotkey",
+    "Phím tắt: \\1"
+  ],
+  [
+    "jump_button",
+    "Mở bản đồ sao để chọn điểm nhảy.\\nPhím tắt: \\1"
+  ],
+  [
+    "activate_battery",
+    "Kích hoạt Pin Dự Phòng, cung cấp thêm thanh điện cho Lò Phản Ứng\\nPhím tắt: \\1"
+  ],
+  [
+    "mind_button",
+    "Tạm thời biến kẻ địch thành đồng minh.\\nPhím tắt: \\1"
+  ],
+  [
+    "hack_button",
+    "Phóng drone xâm nhập; tốn 1 linh kiện drone.\\nPhím tắt: \\1"
+  ],
+  [
+    "open_doors",
+    "Mở mọi cửa trên tàu.\\nPhím tắt: \\1"
+  ],
+  [
+    "close_doors",
+    "Đóng mọi cửa trên tàu.\\nPhím tắt: \\1"
+  ]
+]

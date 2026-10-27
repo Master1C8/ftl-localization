@@ -1,0 +1,142 @@
+[
+  [
+    "event_NEBULA_MANTIS_CHOICE_c1_choice",
+    "Bir dahaki sefere fırsatınız olmayacak. Ateş açın!"
+  ],
+  [
+    "event_NEBULA_MANTIS_CHOICE_c2_choice",
+    "Burası zaten yeterince tehlikeli. Yolunuza devam edin."
+  ],
+  [
+    "event_NEBULA_MANTIS_CHOICE_text",
+    "Sisin içinde önünüzü göremeden ilerlerken bir Mantis gemisiyle neredeyse çarpışıyorsunuz. Size sesleniyorlar: \"Peh! Bu kabahati görmezden geleceğiz. Bulutsu, çok tehlikeli. Gelecek sefer, insanlar hep ölecek.\""
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c1_choice",
+    "Korsana saldırın."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c1_text",
+    "Silahlarınıza güç veriyor ve çatışmaya girmek üzere yaklaşıyorsunuz."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c2_choice",
+    "Gemiyi görmezden gelin."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c2_text",
+    "Bir süre sonra atlayıp uzaklaşıyor."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c3_c1_choice",
+    "Rüşvetlerini alın."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c3_c2_choice",
+    "Rüşvetlerini görmezden gelip saldırın."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c3_choice",
+    "(Silahlar) Gelişmiş silahlarınızı tehditkâr biçimde etkinleştirin."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c3_text",
+    "Size sesleniyorlar: \"Saldırganlığa gerek yok... Belki bu, olanları görmezden gelmenizi sağlar?\""
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_text",
+    "Sizden kısa süre sonra bir korsan gemisi geliyor. Geminizden kaçınmaya çalışmasına bakılırsa işaret noktalarından uzak durmaya çalışan bir kaçakçı olduğunu düşünüyorsunuz."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_LIST_1_text",
+    "Buhar izlerini takip edip silahlarınız ateşe hazır hâlde tam arkalarına sokuluyorsunuz."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_LIST_2_text",
+    "Sensörler olmadan hedef kilidini uzun süre koruyamıyorsunuz. Asiler kaçıp gidiyor."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_LIST_3_text",
+    "Bulutsunun içinde şaşkınlığa kapılıp yönünüzü tamamen kaybediyorsunuz. İşaret noktasına dönmeniz biraz zaman alıyor. Filo muhtemelen bu sürede konumunuza biraz daha yaklaşabildi."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c1_choice",
+    "Gizli kalın."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c1_text",
+    "Gözden uzak kalmaya çalışıyorsunuz. Sizi gördüklerini sanmıyorsunuz."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c2_choice",
+    "Onları kovalamaya hazırlanın!"
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c3_choice",
+    "(Gelişmiş Sensörler) Çatışmaya girmek üzere yaklaşırken izlerini sürmeye çalışın."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c3_text",
+    "Sizi görür görmez kaçmaya başlıyorlar. Düzgün çalışmayan sensörlerden alabildiğiniz kadar verim alarak atış menziline girene dek izlerini takip edebiliyorsunuz."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c4_choice",
+    "(Uzun Menzilli Tarayıcı) Çatışmaya girmek üzere yaklaşırken izlerini sürmeye çalışın."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c5_choice",
+    "(Yaşam Formu Tarayıcısı) Yaşam izlerinden yararlanarak onları takip edin."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c5_text",
+    "Eklentinizin bulutsu içindeki yaşam izlerini takip edebilmesi işe yarıyor. Gemiye yetişip çatışmaya hazırlanıyorsunuz."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_text",
+    "İlerideki bulutsunun içinde bir Asi gemisi görüyor ve radarlarına yakalanmıyorsunuz. Çatışmaya girmeyi deneyecek misiniz?"
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_1_c1_choice",
+    "Savaşmaya hazırlanın."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_1_c2_choice",
+    "(Motorlar) Onları geride bırakmak için motorlara tam güç verin."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_1_c2_text",
+    "Güçlü motorlarınız sayesinde gemiyle arayı açıyor ve sonunda bulutsunun içinde izinizi kaybettiriyorsunuz."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_1_text",
+    "Hemen bulutların daha derinine süzülüyorsunuz ama yeterince hızlı davranamıyorsunuz. Asi gemisi sizi fark edip çatışmaya girmek üzere yaklaşıyor!"
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_2_text",
+    "Zorunlu olmayan sistemleri kapatıp bulutun içine süzülüyorsunuz. Gemi sizi hiç fark etmedi."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_3_text",
+    "Gemi sizi fark edip peşinize düşüyor. Birkaç hızlı manevrayla takipçilerinizi bulutların içinde atlatmayı başarıyorsunuz. Ancak konumunuzu filoya bildirmiş olduklarını düşünüyorsunuz."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_c1_choice",
+    "Gemiye saldırın."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_c2_choice",
+    "Gizli kalmaya çalışın."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_c3_choice",
+    "(Gizlenme) Gizli kalmak için gizlenmeyi etkinleştirin."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_c3_text",
+    "Gizlenme sisteminizi kullanarak fark edilmeden bulutsunun daha derinlerine süzülüyorsunuz."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_text",
+    "Geminiz işaret noktasından epey uzakta beliriyor. Yakında bekleyen bir Asi gemisi görüyorsunuz; şüphesiz sizi aramak için oraya konuşlandırılmış."
+  ]
+]

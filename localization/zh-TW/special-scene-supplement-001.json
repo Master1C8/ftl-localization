@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh-TW",
+  "status": "reviewed",
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "high",
+  "supplement": "localization-assets/special-scenes-supplement-001.json",
+  "supplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "glossarySha256": "541df0680cb9078b1c017de700238732dca1a25f6c5a037ed97482d53f0a8150",
+  "primaryRegistrySha256": "2163322f4577aaafea43bf75f7c482a21c887cc6f5194ae1de985133c1da8779",
+  "cases": [
+    {
+      "id": "ftl-humanitis-cult-wordplay",
+      "reviewed": true,
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[350]/text()",
+          "alias": "text_NOTHING_LANIUS_6",
+          "target": "你遇到一艘正準備離開星區的人類民用船。他們傳訊給你：「我們要離開這裡！有個邪教一直胡扯什麼『人類炎』正在蔓延。他們強行登上我們的船，還試圖打開我們所有的氣閘，一邊大喊『接受淨化吧！』現在還有哪裡是安全的？」"
+        }
+      ],
+      "sourceSha256": "41e63ba201abf037150b315c397266f1c48298cc8da967732080455cbdc8ad15",
+      "contextRoots": [
+        "data/dlcEvents_anaerobic.xml#/FTL[1]/textList[3]"
+      ],
+      "understandingAndEffect": "人類炎 combines approved Human species 人類 with 炎, a familiar disease/inflammation suffix. The reported cult allegation remains quoted and discredited by 胡扯; no actual epidemic is asserted. The civilian Human ship is the victim, the cult the violent boarder. 嘗試 is represented by 試圖 and all airlocks by 所有的氣閘. Preserve the frightened last question.",
+      "identityAndAdapterContract": "Named display string text_NOTHING_LANIUS_6 is selected by NOTHING_LANIUS textList, preserving repeated entries/weights. Shared byte-span XML writer changes only displayed text. 人類炎 is not a lookup, password, input or comparison key. Static XML round-trip is available; native CJK rendering remains unverified by owner scope.",
+      "positiveAcceptance": [
+        "The coined insult visibly contains 人類 and a disease suffix, within the civilians’ report of cult rambling.",
+        "Cult members forcibly board the civilian ship and try, without confirmed success, to open every airlock."
+      ],
+      "negativeAcceptance": [
+        "Reject treating 人類炎 as an objectively diagnosed contagious illness.",
+        "Reject reversing boarders/victims, completed airlock opening or changing all airlocks to one."
+      ],
+      "runtimeStatus": "not-run"
+    }
+  ],
+  "knownSourceFindings": [
+    {
+      "id": "TH-SOURCE-001",
+      "status": "adjudicated-preserve-source-with-unverified-native-effect",
+      "decision": "Translate pinned English faithfully and preserve original XML controls, signs and branch identities. Do not reverse delay wording or infer an engine repair. Native engine meaning/reachability remain unverified."
+    }
+  ],
+  "mandatoryAdditionalIds": [
+    "data/text_events.xml#/FTL[1]/text[350]/text()",
+    "data/text_events.xml#/FTL[1]/text[1585]/text()",
+    "data/text_events.xml#/FTL[1]/text[1586]/text()",
+    "data/text_events.xml#/FTL[1]/text[1587]/text()",
+    "data/text_events.xml#/FTL[1]/text[1588]/text()",
+    "data/text_events.xml#/FTL[1]/text[1589]/text()",
+    "data/text_events.xml#/FTL[1]/text[1590]/text()",
+    "data/text_events.xml#/FTL[1]/text[1591]/text()"
+  ],
+  "reviewBoundary": "Actual complete source paragraph, target paragraph and referenced XML textList read and reviewed by current author. Bounded preparation only, not a full-corpus semantic audit or independent acceptance. Include this file and shared supplement with hashes in next immutable diff packet and eventual static ZIP."
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "kind": "independent-native-UI-caption-correction-delta",
+  "locale": "id",
+  "changedIds": [
+    "data/text_misc.xml#/FTL[1]/text[375]/text()"
+  ],
+  "closureIds": [
+    "data/text_misc.xml#/FTL[1]/text[134]/text()",
+    "data/text_misc.xml#/FTL[1]/text[274]/text()",
+    "data/text_misc.xml#/FTL[1]/text[279]/text()",
+    "data/text_misc.xml#/FTL[1]/text[375]/text()",
+    "data/text_misc.xml#/FTL[1]/text[376]/text()",
+    "data/text_misc.xml#/FTL[1]/text[377]/text()",
+    "data/text_misc.xml#/FTL[1]/text[378]/text()",
+    "data/text_misc.xml#/FTL[1]/text[446]/text()",
+    "data/text_misc.xml#/FTL[1]/text[496]/text()",
+    "data/text_misc.xml#/FTL[1]/text[933]/text()"
+  ],
+  "changedUnits": 1,
+  "closureUnits": 10,
+  "retainedExactUnchangedUnits": 5495,
+  "generatedSnapshot": "f51cf1e9b37636a94538cd5a554553b97468b7db4b9ddda51e5cedb14ecff654",
+  "generatedManifestSha256": "0e3f78f102b110d81128309fd75396bb241a33160b156552d0a15b44f5d4d1b8",
+  "components": {
+    "pairs": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/id/audit/native-caption-diff-001/pairs.json",
+      "sha256": "a376866f4410ceb05065a241d84823a126eeeb593babe31d27c9dcb4200390d8"
+    },
+    "glossaryContext": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/id/audit/native-caption-diff-001/glossary-context.json",
+      "sha256": "63341fa5ff0ee9eaa9d64b53dea34e6d8b29757f6ead553e2e1ff67d55b264da"
+    },
+    "priorReview": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/id/audit/native-caption-diff-001/prior-review-result.json",
+      "sha256": "1aaf49fe72c33b82b14a3bf5400fd98002d45ce1940df68f07fb05765266e00c"
+    },
+    "previousGeneratedManifest": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/id/generated-runs/7ad6e7016ca4c5cf8740fec00e1da26e33fa3516e8f491b6f3afed9f9bb577ff/manifest.json",
+      "sha256": "dcbaee6cdefa2ef30390a88ebc317f9278d19bbd35021bf7288acd5f70393963"
+    },
+    "currentGeneratedManifest": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/id/generated/manifest.json",
+      "sha256": "0e3f78f102b110d81128309fd75396bb241a33160b156552d0a15b44f5d4d1b8"
+    },
+    "sourceInventory": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization-assets/english.jsonl",
+      "sha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95"
+    },
+    "sourceGlossary": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/glossary/en.json",
+      "sha256": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7"
+    },
+    "targetGlossary": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/glossary/locales/id.json",
+      "sha256": "8b16372384671929a506db5dc621550e60e5816242dc022799a738001e2386d2"
+    },
+    "specialDecisions": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/id/special-scene-decisions.json",
+      "sha256": "7d9ed15358ae4e91bd1b7eeeb8f940e55829d9d8c7426c35629a8938faeaf610"
+    },
+    "preservation": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/id/audit/native-caption-diff-001/preservation-verification.json",
+      "sha256": "df15feeffb73fc4163f8ae1f8af5d0d40d62067b4d7d6b24d81d67b0929b895f"
+    }
+  },
+  "authorRationale": "Complete Indonesian imperative Lompat retains every source/target letter and jump action; title case replaces all capitals to permit a larger, more distinguishable native caption inside the existing80px fit budget. The uppercase label is present but its dark leading L remained unreadable on the modal-washed button. No omission, gameplay change, transliteration, placeholder or protected-value change. All10 source/previous/current closure pairs and5 relevant glossary concepts actually read by the author; all5495 other targets remain exact. Native readability is a separate pending gate.",
+  "runtime": "not-run",
+  "visual": "not-run"
+}

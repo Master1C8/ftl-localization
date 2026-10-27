@@ -1,0 +1,322 @@
+[
+  [
+    "intruder_alert",
+    "Нападники на борту"
+  ],
+  [
+    "heal_1_alert",
+    "Відремонтовано 1 одиницю корпусу"
+  ],
+  [
+    "fleet_delayed_1",
+    "Флот затримано на 1 стрибок"
+  ],
+  [
+    "fleet_speed_1",
+    "Швидкість переслідування флотом подвоєно на 1 стрибок"
+  ],
+  [
+    "gameover_title_gameover",
+    "КІНЕЦЬ ГРИ"
+  ],
+  [
+    "gameover_title_victory",
+    "ПЕРЕМОГА!"
+  ],
+  [
+    "gameover_button_stats",
+    "СТАТИСТИКА"
+  ],
+  [
+    "gameover_button_restart",
+    "ПОЧАТИ ЗНОВУ"
+  ],
+  [
+    "gameover_button_hangar",
+    "АНГАР"
+  ],
+  [
+    "gameover_button_mainmenu",
+    "ГОЛОВНЕ МЕНЮ"
+  ],
+  [
+    "gameover_button_quit",
+    "ВИЙТИ"
+  ],
+  [
+    "gameover_win",
+    "Вітаємо! Ви здолали Флагман повстанців і забезпечили перемогу Федерації!"
+  ],
+  [
+    "gameover_win_demo",
+    "Вітаємо! Ви здолали «Неможливого пірата» й завершили демоверсію!"
+  ],
+  [
+    "gameover_crew",
+    "Усі члени екіпажу загинули. Ваш корабель дрейфуватиме вічно. Або доки його не знищать мародери."
+  ],
+  [
+    "gameover_blowup",
+    "Останній вибух вирішує вашу долю: корабель розриває на шматки."
+  ],
+  [
+    "gameover_fedbase",
+    "Флагман повстанців знищив базу Федерації. Усе втрачено, вони перемогли."
+  ],
+  [
+    "gameover_tutorial",
+    "Ви якимось чином загинули під час вступного навчання. Можете спробувати знову, але для вашої місії це недобрий знак."
+  ],
+  [
+    "crewlist_comma",
+    ", "
+  ],
+  [
+    "crewlist_and",
+    " та "
+  ],
+  [
+    "thank_ship",
+    "Завдяки відважним зусиллям корабля:"
+  ],
+  [
+    "thank_crew",
+    "І його звитяжного екіпажу:"
+  ],
+  [
+    "credit_victory",
+    "Флагман повстанців було знищено, що занурило їхній флот у хаос і забезпечило перемогу Федерації"
+  ],
+  [
+    "game_from",
+    "Гра від:"
+  ],
+  [
+    "subset_games",
+    "subset games"
+  ],
+  [
+    "created_by",
+    "Творці:"
+  ],
+  [
+    "matthew_justin",
+    "Matthew Davis та Justin Ma"
+  ],
+  [
+    "addition_code",
+    "Додаткове програмування:"
+  ],
+  [
+    "andrew_church",
+    "Andrew Church"
+  ],
+  [
+    "music_by",
+    "Музика та звук:"
+  ],
+  [
+    "ben_prunty",
+    "Ben Prunty"
+  ],
+  [
+    "writing_by",
+    "Автор текстів:"
+  ],
+  [
+    "tom_jubert",
+    "Tom Jubert"
+  ],
+  [
+    "guest_writer",
+    "Спеціально запрошений автор Advanced Edition:"
+  ],
+  [
+    "chris_a",
+    "Chris Avellone"
+  ],
+  [
+    "additional_art",
+    "Додаткова графіка та дизайн:"
+  ],
+  [
+    "bryan_ma",
+    "Bryan Ma"
+  ],
+  [
+    "editing",
+    "Додаткове редагування та дизайн:"
+  ],
+  [
+    "alison_w",
+    "Alison Waller"
+  ],
+  [
+    "additional_testing",
+    "Додаткове тестування, поради й неоціненна підтримка:"
+  ],
+  [
+    "family_friends",
+    "Alison, Maria, Bryan, Matthieu, Collin, Anton, Ethan, Andy, Xia Tai Yi, наші батьки та багато інших"
+  ],
+  [
+    "credits_loc_riotloc",
+    "Локалізація від Riotloc"
+  ],
+  [
+    "credits_loc_project",
+    "Координація проєкту"
+  ],
+  [
+    "credits_loc_project_names",
+    "Vladimir Konoplitsky, Alexander Skakovsky"
+  ],
+  [
+    "credits_loc_fr",
+    "Французька версія"
+  ],
+  [
+    "credits_loc_fr_names",
+    "Eric Holweck, Bérangère Holweck, Guillaume Pelletier"
+  ],
+  [
+    "credits_loc_it",
+    "Італійська версія"
+  ],
+  [
+    "credits_loc_it_names",
+    "Alain Dellepiane, Fabio Bortolotti, Lorenzo Bertolucci, Matteo Scarabelli"
+  ],
+  [
+    "credits_loc_de",
+    "Німецька версія"
+  ],
+  [
+    "credits_loc_de_names",
+    "Ulrich Onken, Constanze Vogl, Roland Strube"
+  ],
+  [
+    "credits_loc_es",
+    "Іспанська версія"
+  ],
+  [
+    "credits_loc_es_names",
+    "Alba Calvo, Ramón Méndez, Juan Ramón Acedo, Fernando Moreiras"
+  ],
+  [
+    "credits_loc_pl",
+    "Польська версія"
+  ],
+  [
+    "credits_loc_pl_names",
+    "Andrzej Wróblewski, Marcin Serkies, Maciej Kowalik"
+  ],
+  [
+    "credits_loc_pt_BR",
+    "Бразильська португальська версія"
+  ],
+  [
+    "credits_loc_pt_BR_names",
+    "Bruno Dias, Caio Uliana, Diego Perez, Thierry Banhete"
+  ],
+  [
+    "credits_loc_ru",
+    "Російська версія"
+  ],
+  [
+    "credits_loc_ru_names",
+    "Alexander Skakovsky, Vladimir Emyshev, Mikhail Shvyryaev, Dmitry Usov, Irina Nechaeva"
+  ],
+  [
+    "credits_loc_ja",
+    "Японська локалізація:"
+  ],
+  [
+    "credits_loc_ja_84",
+    "8-4, Ltd."
+  ],
+  [
+    "credits_loc_ja_names",
+    "Kimitaka Ogawa, Hiroyuki Matsushita, Dermot Creegan, Graeme Howard, John Ricciardi"
+  ],
+  [
+    "kickstarter",
+    "Дякуємо всім нашим надзвичайно щедрим спонсорам на Kickstarter, а особливо:"
+  ],
+  [
+    "third_party",
+    "FTL використовує такі сторонні бібліотеки"
+  ],
+  [
+    "folder",
+    "(Докладніше див. у супровідній папці ліцензій або файлі readme)"
+  ],
+  [
+    "freetype",
+    "Проєкт FreeType (c) 1996-2002, 2006 — David Turner, Robert Wilhelm та Werner Lemberg"
+  ],
+  [
+    "bass",
+    "Аудіобібліотека BASS (c) 1999-2012 Un4seen Developments Ltd"
+  ],
+  [
+    "rapidxml",
+    "RapidXML (c) 2006, 2007 Marcin Kalicinski"
+  ],
+  [
+    "font_halflife",
+    "Шрифти «Half-Life 1 + 2» використано з дозволу freakyfonts.de"
+  ],
+  [
+    "font_dotgothic",
+    "Шрифт «DotGothic» використано за ліцензією Fontworks Inc."
+  ],
+  [
+    "touch_skip",
+    "Утримуйте палець на екрані, щоб пропустити титри."
+  ],
+  [
+    "death_tooltip",
+    "Помирає"
+  ],
+  [
+    "open_options",
+    "Відкрити меню налаштувань"
+  ],
+  [
+    "mind_controlled_tooltip",
+    "Під контролем розуму"
+  ],
+  [
+    "rearrange",
+    "Клацніть і перетягніть, щоб змінити порядок"
+  ],
+  [
+    "pulse_button_broken",
+    "Не можна порушити роботу знищеної системи"
+  ],
+  [
+    "powered_deployed",
+    "Запущено (з живленням): працює й виконує свою функцію."
+  ],
+  [
+    "unpowered_deployed",
+    "Запущено (без живлення): не працює, але живлення можна поновити без витрати деталі дрона."
+  ],
+  [
+    "undeployed",
+    "Не запущено: перше ввімкнення живлення витратить одну деталь дрона."
+  ],
+  [
+    "rebuilding",
+    "Дрон відновлюється після несподіваного знищення."
+  ],
+  [
+    "weapon_autofire_off",
+    "Торкніться один раз, щоб підготувати до пострілу. Торкніться двічі, щоб підготувати до пострілу й увімкнути автовогонь для безперервної стрільби."
+  ],
+  [
+    "weapon_autofire_on",
+    "Торкніться один раз, щоб підготувати до пострілу з автовогнем. Торкніться двічі, щоб підготувати до одиночного пострілу без автовогню."
+  ]
+]

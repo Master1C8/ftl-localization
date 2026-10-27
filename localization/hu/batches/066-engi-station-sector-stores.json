@@ -1,0 +1,158 @@
+[
+  [
+    "event_SAVE_ENGI_STATION_1_text",
+    "Az engi állomást teljesen kifosztották, és heves csata nyomai látszanak rajta. Az imádkozósáskák bizonyára bekapcsolva hagyták a segélykérést, hogy más hajókat csaljanak csapdába."
+  ],
+  [
+    "event_SAVE_ENGI_STATION_2_text",
+    "Az állomás kiürítése már folyamatban volt. Több engi civil is köszönetet mond, miközben befejezik az indulási előkészületeket. Jutalmul némi üzemanyagot ajánlanak fel."
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c1_choice",
+    "Kérj üzemanyagot."
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c1_text",
+    "„Kérés teljesítve. Üzemanyag átadása.”"
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c2_choice",
+    "Kérj fegyvert."
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c2_text",
+    "„Kérés teljesítve. Fegyver átadása.”"
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c3_choice",
+    "Kérj drónt."
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c3_text",
+    "„Kérés teljesítve. Dróntervrajz átadása.”"
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c4_choice",
+    "(Engi legénységi tag) Fenyegetés nem szűnt meg. Jelen küldetés parancsa: 52.34 protokoll."
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c4_text",
+    "Így válaszolnak: „Értettük. Föderáció helyreállítása legfontosabb. Rejtett bázis koordinátáinak továbbítása. Hajótest javítása és hajó elleni fegyverzet felszerelése.”"
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_text",
+    "Az állomás megszólít: „Hála. Vereség várható valószínűsége segítség nélkül... 86.2 százalék. Megfelelő jutalom kérendő.”"
+  ],
+  [
+    "event_SAVE_ENGI_STATION_4_text",
+    "Megköszönik a segítséget, és amikor mesélsz a küldetésedről, az egyik engi megkérdezi, segíthet-e a legénységednek. Örömmel fogadod a fedélzeten."
+  ],
+  [
+    "ship_ENGI_VIRUS_SHIP_ALT_deadCrew_text",
+    "Mivel az összes engi meghalt, összeszeded, amit tudsz, és az elugrásra készülsz."
+  ],
+  [
+    "ship_ENGI_VIRUS_SHIP_ALT_destroyed_text",
+    "A hajó megsemmisült. Begyűjtöd belőle az ócskavasat, és az elugrásra készülsz."
+  ],
+  [
+    "ship_ENGI_VIRUS_SHIP_deadCrew_text",
+    "Az engi legénység halála után észleled, hogy a vírus elhagyta a hajódat, és eltűnt valahol az engi hajó rendszereiben. Valószínűleg megfertőzi a következő erre járó engi hajót, de a küldetésed túl fontos ahhoz, hogy a megállításával újrafertőződést kockáztass."
+  ],
+  [
+    "ship_ENGI_VIRUS_SHIP_destroyed_text",
+    "A hajó pusztulása után észleled, hogy a vírus elhagyta a hajódat, és eltűnt valahol a roncs rendszereiben. Valószínűleg megfertőzi a következő erre járó engi hajót, de a küldetésed túl fontos ahhoz, hogy a megállításával újrafertőződést kockáztass."
+  ],
+  [
+    "text_ENGI_GIFT_1",
+    "Egy engi hajó megszólít. „Azonosság: Föderáció? Kiugró valószínűtlenség. Következmény... újjáéledés. Következmény... remény. Segítség javasolt.” Felajánlanak némi ellátmányt."
+  ],
+  [
+    "text_ENGI_GIFT_2",
+    "Egy engi teherhajóval találkozol, amely hazafelé siet, mielőtt az imádkozósáska-flották megpróbálnák elfoglalni ezt a szektort. Örömmel megszabadulnak rakományuk egy részétől, hogy hamarabb hazaérjenek."
+  ],
+  [
+    "text_ENGI_GIFT_3",
+    "Kapcsolatba lépsz egy elszigetelt engi tudományos állomással, amely az imádkozósáska-invázió valószínűsége ellenére is a helyén marad. Azt javasolják, próbálj ki némi kísérleti technológiát."
+  ],
+  [
+    "text_ENGI_GIFT_4",
+    "Nemrég csata zajlott itt. Vagy az imádkozósáskák tartottak erődemonstrációt, vagy az itteni engik nem akartak békésen távozni. Átkutatod a maradványokat."
+  ],
+  [
+    "text_ENGI_MANTIS_FIGHT_1",
+    "Egy összetett radarjelről kiderül, hogy egy imádkozósáska-rohamhajó, amely egy engi hordozóhajó maradványait fosztogatja. Feléd fordulnak és harcba szállnak."
+  ],
+  [
+    "text_ENGI_MANTIS_FIGHT_2",
+    "Egy imádkozósáska portyázóra bukkansz, amely egy védtelen engi ellátóállomást lövöldöz. Amikor rájön, hogy fegyverei nemigen bírnak az állomás páncélzatával, a hajód ellen fordul. Harcállásokba!"
+  ],
+  [
+    "text_ENGI_MANTIS_FIGHT_3",
+    "A térség tisztának tűnik, és épp az elugrásra készülsz, amikor egy imádkozósáska-felderítő ugrik be mögéd! Éppúgy meglepődnek, mint te, de a fegyvereik már be vannak kapcsolva."
+  ],
+  [
+    "text_ENGI_MANTIS_FIGHT_4",
+    "Egy imádkozósáska-hajót találsz, amely egy kis engi köteléket zaklat. Az engik elérik a csomópontot és elugranak, téged szemtől szemben hagyva az üldözőjükkel!"
+  ],
+  [
+    "text_NOTHING_ENGI_1",
+    "Az űrben elhagyatottan lebegő hajótestek és FTL-hajtómű-kondenzátorok összetett elrendezése arra utal, hogy nemrég még itt jártak az engik, de már nincsenek itt."
+  ],
+  [
+    "text_NOTHING_ENGI_10",
+    "Egy közeli bolygó körül keringő engi műholdcsoport az egyetlen nyom, hogy a gépi faj valaha itt járt. Neked máshol van dolgod."
+  ],
+  [
+    "text_NOTHING_ENGI_2",
+    "Egy zöld bolygóhoz érkezel, hatalmas síkságokkal és hömpölygő vízesésekkel. Ez aligha érdekelné a közeli engiket."
+  ],
+  [
+    "text_NOTHING_ENGI_3",
+    "Egy engi építőtelep közelébe érkeztél. A legtöbb engi megszokásból megtartja két lábon járó alakját, itt azonban több engi kaptárt látsz, amelyek együttműködve hatalmas, hajóépítésre alkalmas szerves gépeket hoznak létre. Igazán lenyűgöző látvány."
+  ],
+  [
+    "text_NOTHING_ENGI_4",
+    "Bár minden „egyéni” engi nanogépek billióiból áll, kultúrájuk továbbra is hagyományos társas érintkezések köré szerveződik. Egy közeli állomást mintha az átutazó engik szórakoztatására építettek volna."
+  ],
+  [
+    "text_NOTHING_ENGI_5",
+    "Több engi űrállomást és flottát látsz a közelben. Bár lazán összekötözött szemétkupacoknak tűnnek, valójában a hatékonyság mintapéldái. Csupán az esztétikára fordítanak kevés hangsúlyt az építményeiknél."
+  ],
+  [
+    "text_NOTHING_ENGI_6",
+    "Ez a rendszer meglehetősen békésnek látszik. Nem tudod, meddig marad így a lázadók és az imádkozósáskák együttes fenyegetése mellett."
+  ],
+  [
+    "text_NOTHING_ENGI_7",
+    "Az imádkozósáska-invázió fenyegetése ellenére több kereskedőhajó is áthalad a térségen. Kétségtelenül az engik hatékony technológiájából szeretnének vásárolni."
+  ],
+  [
+    "text_NOTHING_ENGI_8",
+    "Egy kis lázadó hordozóhajót látsz a távolban. Meghúzod magad, és megpróbálsz beleolvadni a többi hajó forgalmába. Mégis meglepő egy magányos lázadó hadihajót látni mélyen az engi űrben."
+  ],
+  [
+    "text_NOTHING_ENGI_9",
+    "Úgy tűnik, az engik minden más életformával együtt elkerülték ezt a csomópontot. Éberen figyeled, mi lehet az oka, de minden esemény nélkül felpörgeted az FTL-hajtóművet."
+  ],
+  [
+    "text_START_BEACON_ENGI_1",
+    "Megérkeztél az engi űrbe. Az imádkozósáskák az engik központi világait fenyegetik, de itt feltöltheted az úthoz szükséges készleteidet."
+  ],
+  [
+    "text_START_BEACON_ENGI_2",
+    "Megérkeztél az engi űrbe. A Föderáció bukása nehéz időket hozott e robotszerű életformákra, de általában hajlandók segíteni."
+  ],
+  [
+    "text_STORE_ENGI_1",
+    "Az engik már egy halom ócskavasból is figyelemre méltó dolgokat alkotnak. Az ennél a jeladónál lévő engi kaptár épp ócskavasért árul felszerelést."
+  ],
+  [
+    "text_STORE_ENGI_2",
+    "Üzenet érkezik: „Ócskavasatok miénk. Fegyvereink nektek.” Már épp felhúznád a pajzsokat, amikor rájössz, hogy csak egy üzletet kereső engi kereskedő az."
+  ],
+  [
+    "text_STORE_ENGI_3",
+    "Egy engi hajó megszólít: „Hajtóműfejlesztés szükséges hazautazáshoz. Felszerelés eladása szükséges hajtóműfejlesztéshez.”"
+  ]
+]

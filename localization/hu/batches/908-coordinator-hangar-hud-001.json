@@ -1,0 +1,482 @@
+[
+  [
+    "new_high",
+    "Új rekordpontszám!"
+  ],
+  [
+    "list_tutorial",
+    "Ez a hajólista. Itt áttekintheted az összes teljesítményedet, és nyomon követheted, hogyan haladsz a játszható hajók feloldásával."
+  ],
+  [
+    "list_tutorial_2_demo",
+    "Mivel ez csak az FTL demóváltozata, további hajókat nem oldhatsz fel. A teljes változatban azonban 10 játszható hajó van, mindegyik több egyedi elrendezéssel."
+  ],
+  [
+    "hangar_frame_ship",
+    "HAJÓ"
+  ],
+  [
+    "hangar_frame_layout",
+    "ELRENDEZÉS"
+  ],
+  [
+    "hangar_frame_crew",
+    "LEGÉNYSÉG"
+  ],
+  [
+    "hangar_achievements_title",
+    "Teljesíts 2-t a B elrendezéshez"
+  ],
+  [
+    "hangar_advanced_title",
+    "Advanced Edition-tartalom"
+  ],
+  [
+    "start_button",
+    "INDÍTÁS"
+  ],
+  [
+    "hangar_exit_button",
+    "FŐMENÜ"
+  ],
+  [
+    "easy_button",
+    "KÖNNYŰ"
+  ],
+  [
+    "easy_title",
+    "Könnyű mód"
+  ],
+  [
+    "easy_text",
+    "Több ócskavasjutalom és könnyebb ellenfelek."
+  ],
+  [
+    "normal_button",
+    "NORMÁL"
+  ],
+  [
+    "normal_title",
+    "Normál mód"
+  ],
+  [
+    "hard_button",
+    "NEHÉZ"
+  ],
+  [
+    "hard_title",
+    "Nehéz mód"
+  ],
+  [
+    "advanced_on_button",
+    "BEKAPCSOLVA"
+  ],
+  [
+    "advanced_on_title",
+    "Fejlett tartalom"
+  ],
+  [
+    "advanced_on_text",
+    "Új rendszerek, fegyverek, idegen faj és még sok más! Tapasztalt játékosoknak ajánlott."
+  ],
+  [
+    "advanced_on_demo_text",
+    "A DEMÓBAN NEM ÉRHETŐ EL"
+  ],
+  [
+    "advanced_off_button",
+    "KIKAPCSOLVA"
+  ],
+  [
+    "advanced_off_title",
+    "Alaptartalom"
+  ],
+  [
+    "advanced_off_text",
+    "Az alap Faster Than Light-élmény."
+  ],
+  [
+    "ship_rename_button",
+    "ÁTNEVEZÉS"
+  ],
+  [
+    "ship_list_button",
+    "LISTA"
+  ],
+  [
+    "ship_random_button",
+    "VÉLETLEN HAJÓ"
+  ],
+  [
+    "typebutton_a",
+    "A"
+  ],
+  [
+    "typebutton_b",
+    "B"
+  ],
+  [
+    "typebutton_c",
+    "C"
+  ],
+  [
+    "ship_showrooms_button",
+    "HELYISÉGEK MUTATÁSA"
+  ],
+  [
+    "ship_hiderooms_button",
+    "HELYISÉGEK ELREJTÉSE"
+  ],
+  [
+    "crewbox_customize",
+    "TESTRESZABÁS"
+  ],
+  [
+    "crewbox_rename",
+    "ÁTNEVEZÉS"
+  ],
+  [
+    "crewbox_accept",
+    "ELFOGADÁS"
+  ],
+  [
+    "shiplist_title",
+    "VÁLASSZ HAJÓT"
+  ],
+  [
+    "typebutton_type_a",
+    "A TÍPUS"
+  ],
+  [
+    "typebutton_type_b",
+    "B TÍPUS"
+  ],
+  [
+    "typebutton_type_c",
+    "C TÍPUS"
+  ],
+  [
+    "no_type_c",
+    "Nincs C típus"
+  ],
+  [
+    "shiplist_accept_button",
+    "ELFOGADÁS"
+  ],
+  [
+    "alt_unlock_crystal",
+    "Győzd le a zászlóshajót minden más hajó A és B típusával (a Lanius cirkáló kivételével)"
+  ],
+  [
+    "unidentified",
+    "Azonosítatlan cirkáló"
+  ],
+  [
+    "status_hull",
+    "HAJÓTEST"
+  ],
+  [
+    "status_shields",
+    "PAJZSOK"
+  ],
+  [
+    "button_jump",
+    "UGRÁS"
+  ],
+  [
+    "ftl_drive",
+    "FTL-hajtómű"
+  ],
+  [
+    "ftl_charging",
+    "TÖLTÉS"
+  ],
+  [
+    "ftl_ready",
+    "KÉSZ!"
+  ],
+  [
+    "button_store",
+    "BOLT"
+  ],
+  [
+    "button_options",
+    "BEÁLLÍTÁSOK"
+  ],
+  [
+    "button_pause",
+    "SZÜNET"
+  ],
+  [
+    "button_autofire",
+    "AUTOMATIKUS TŰZ"
+  ],
+  [
+    "button_lockdown",
+    "LEZÁRÁS"
+  ],
+  [
+    "weapons_label",
+    "FEGYVEREK"
+  ],
+  [
+    "drones_label",
+    "DRÓNOK"
+  ],
+  [
+    "subsystems_label",
+    "ALRENDSZEREK"
+  ],
+  [
+    "miss",
+    "MELLÉ"
+  ],
+  [
+    "resist",
+    "ELLENÁLLÁS"
+  ],
+  [
+    "paused",
+    "SZÜNET"
+  ],
+  [
+    "auto_paused",
+    "AUTOMATIKUS SZÜNET"
+  ],
+  [
+    "auto_paused_text",
+    "A játék a művelet befejezése után folytatódik"
+  ],
+  [
+    "paused_crew",
+    "LEGÉNYSÉG KIJELÖLÉSE"
+  ],
+  [
+    "paused_crew_text",
+    "Húzással több legénységi tagot is kijelölhetsz"
+  ],
+  [
+    "paused_door",
+    "AJTÓVEZÉRLÉS"
+  ],
+  [
+    "paused_door_text",
+    "Érintéssel vagy húzással nyithatod és zárhatod az ajtókat"
+  ],
+  [
+    "paused_hacking",
+    "RENDSZERFELTÖRÉS"
+  ],
+  [
+    "paused_hacking_text",
+    "Érints meg egy helyiséget a rendszerfeltörő drón küldéséhez"
+  ],
+  [
+    "paused_mind",
+    "ELMEIRÁNYÍTÁS"
+  ],
+  [
+    "paused_mind_text",
+    "Érints meg egy ellenfelet, hogy átmenetileg az oldaladra állítsd"
+  ],
+  [
+    "paused_room",
+    "HELYISÉG KIJELÖLÉSE"
+  ],
+  [
+    "paused_room_text",
+    "Érints meg egy helyiséget az úti cél kijelöléséhez"
+  ],
+  [
+    "paused_targeting",
+    "CÉLZÁS"
+  ],
+  [
+    "paused_targeting_text",
+    "Érints meg egy helyiséget a célpont kijelöléséhez"
+  ],
+  [
+    "paused_targeting_text_beam",
+    "Érintéssel és húzással jelöld ki a célterületet"
+  ],
+  [
+    "paused_teleport",
+    "TELEPORTÁLÁS"
+  ],
+  [
+    "paused_teleport_text_in",
+    "Érintsd meg az ellenséges hajó egy helyiségét az ott lévő legénységed visszahívásához"
+  ],
+  [
+    "paused_teleport_text_out",
+    "Érintsd meg az ellenséges hajó egy helyiségét az átszállócsapatod küldéséhez"
+  ],
+  [
+    "warning_warning",
+    "FIGYELEM!"
+  ],
+  [
+    "warning_in_danger",
+    "VESZÉLYBEN"
+  ],
+  [
+    "warning_environment_danger",
+    "VESZÉLY!"
+  ],
+  [
+    "warning_pds_allies",
+    "SZÖVETSÉGESEK!"
+  ],
+  [
+    "warning_oxygen",
+    "KEVÉS AZ O2!"
+  ],
+  [
+    "warning_clone_off_1",
+    "KLÓNOZÓ KIKAPCSOLVA"
+  ],
+  [
+    "warning_clone_off_2",
+    "HALDOKLIK A LEGÉNYSÉG!"
+  ],
+  [
+    "warning_engine",
+    "HAJTÓMŰVEK KRITIKUS ÁLLAPOTBAN"
+  ],
+  [
+    "warning_hull_75",
+    "HAJÓTEST: 75%"
+  ],
+  [
+    "warning_hull_50",
+    "HAJÓTEST: 50%"
+  ],
+  [
+    "warning_hull_25",
+    "HAJÓTEST KRITIKUS ÁLLAPOTBAN"
+  ],
+  [
+    "warning_shields",
+    "PAJZSOK KRITIKUS ÁLLAPOTBAN"
+  ],
+  [
+    "warning_no_missiles",
+    "NINCS RAKÉTA"
+  ],
+  [
+    "warning_no_drones",
+    "NINCS DRÓN"
+  ],
+  [
+    "warning_ftl_charging",
+    "ELLENSÉGES FTL TÖLTŐDIK"
+  ],
+  [
+    "warning_ftl_delayed",
+    "ELLENSÉGES FTL KÉSLELTETVE"
+  ],
+  [
+    "warning_ftl_imminent",
+    "KÜSZÖBÖN AZ UGRÁS"
+  ],
+  [
+    "target_window",
+    "CÉLPONT"
+  ],
+  [
+    "neutral",
+    "Semleges"
+  ],
+  [
+    "hostile",
+    "Ellenséges"
+  ],
+  [
+    "engines_hacked",
+    "Hajtóművek feltörve"
+  ],
+  [
+    "pilot_hacked",
+    "Kormányzás feltörve"
+  ],
+  [
+    "oxygen_hacked",
+    "Oxigén feltörve"
+  ],
+  [
+    "ion_intruder",
+    "Ionbehatoló"
+  ],
+  [
+    "crew_repair_drone",
+    "Javítódrón"
+  ],
+  [
+    "anti_person_drone",
+    "Legénységelhárító drón"
+  ],
+  [
+    "boarder_drone",
+    "Beszállódrón"
+  ],
+  [
+    "hacking_tooltip",
+    "Nem célozható. Rendszerfeltörő drón."
+  ],
+  [
+    "repair_tooltip",
+    "Nem célozható. Hajójavító drón."
+  ],
+  [
+    "boarding_tooltip",
+    "Nem célozható. Beszállódrón."
+  ],
+  [
+    "shield_tooltip",
+    "Nem célozható. Pajzstúltöltő."
+  ],
+  [
+    "map_title",
+    "JELADÓTÉRKÉP"
+  ],
+  [
+    "map_sector",
+    "SZEKTOR"
+  ],
+  [
+    "map_icon_base",
+    "BÁZIS"
+  ],
+  [
+    "map_icon_distress",
+    "VÉSZJELZÉS"
+  ],
+  [
+    "map_icon_exit",
+    "KIJÁRAT"
+  ],
+  [
+    "map_icon_quest",
+    "KÜLDETÉS"
+  ],
+  [
+    "map_icon_repair",
+    "JAVÍTÁS"
+  ],
+  [
+    "map_icon_store",
+    "BOLT"
+  ],
+  [
+    "button_nextsector",
+    "KÖVETKEZŐ SZEKTOR"
+  ],
+  [
+    "button_wait",
+    "VÁRAKOZÁS"
+  ],
+  [
+    "button_distress_off",
+    "KI"
+  ]
+]

@@ -1,0 +1,250 @@
+[
+  [
+    "event_ROCK_QUEST_MARRIAGE_START_c1_choice",
+    "Nhận hành khách."
+  ],
+  [
+    "event_ROCK_QUEST_MARRIAGE_START_c1_text",
+    "\"Người ngoài hành tinh, bạn khiến tôi bất ngờ đấy. Cảm ơn. Hành khách sẽ sang ngay.\" Cô từ chối vào khoang chính, muốn đợi trong khoang hàng hơn."
+  ],
+  [
+    "event_ROCK_QUEST_MARRIAGE_START_c2_choice",
+    "Từ chối."
+  ],
+  [
+    "event_ROCK_QUEST_MARRIAGE_START_c2_text",
+    "Hôn nhân sắp đặt không nằm trong danh sách những việc đáng làm của bạn. Bạn để Người Đá tự lo việc của họ."
+  ],
+  [
+    "event_ROCK_QUEST_MARRIAGE_START_text",
+    "Một thuyền trưởng Người Đá gọi cho bạn: \"Liên lạc với người ngoài hành tinh là không phải phép, nhưng đây là việc khẩn cấp. Chúng tôi đang đưa hành khách đến với người chồng mới của cô ấy — Đại Basilisk ở Numa V — thì động cơ hỏng. Bạn có thể tiếp nhận cô ấy và mau đến Numa V không?\""
+  ],
+  [
+    "event_ROCK_QUEST_MARRIAGE_c1_c1_choice",
+    "Giao cô ấy cho họ."
+  ],
+  [
+    "event_ROCK_QUEST_MARRIAGE_c1_c1_text",
+    "\"Cầu cho con cái ngươi mòn thành bụi!\" cô gào lên khi bị nhét vào tàu con thoi đang chờ. Các lính canh Người Đá trên tàu vội trao một món công nghệ lạ rồi quay về với Đại Basilisk."
+  ],
+  [
+    "event_ROCK_QUEST_MARRIAGE_c1_c2_choice",
+    "Không chịu tuân theo."
+  ],
+  [
+    "event_ROCK_QUEST_MARRIAGE_c1_c2_text",
+    "\"Tôi từng bị khiến cho tin rằng giống loài của bạn không biết lòng thương. Tôi sẽ gia nhập các bạn. Nhưng mau lên, ta phải nhảy đi — họ sẽ không dung thứ...\" Cô bị ngắt lời bởi hỏa lực từ tàu hộ tống của Basilisk!"
+  ],
+  [
+    "event_ROCK_QUEST_MARRIAGE_c1_text",
+    "Nhận ra sắp đến nơi, nữ hành khách — im lặng suốt từ đầu — cầu xin bạn đừng giao cô cho họ. Lời cô bị Phụ Tá Trưởng của Đại Basilisk cắt ngang: \"Gửi tàu ngoài hành tinh đang giữ vợ của Basilisk. Giao cô ấy cho chúng ta. Các ngươi sẽ được thưởng... hậu hĩnh.\""
+  ],
+  [
+    "event_ROCK_QUEST_MARRIAGE_text",
+    "Mạng lưới đường hầm rộng lớn gần bề mặt Numa V cho thấy một nền văn minh Người Đá tiên tiến. Đây hẳn là nơi bạn được nhờ đưa hành khách đến."
+  ],
+  [
+    "event_ROCK_SHIP_SURRENDER_c1_choice",
+    "Chấp nhận đề nghị của họ."
+  ],
+  [
+    "event_ROCK_SHIP_SURRENDER_c2_choice",
+    "Chúng ta không chấp nhận đầu hàng!"
+  ],
+  [
+    "event_ROCK_STARSHIP_MINE_DEFUSE2_1_text",
+    "Bạn mở mắt, mọi thứ vẫn ở nguyên chỗ như lúc nãy. Bạn làm được rồi!"
+  ],
+  [
+    "event_ROCK_STARSHIP_MINE_DEFUSE2_2_c0_clone",
+    "May thay, thủy thủ của bạn ở đủ gần tàu để Khoang Nhân Bản hồi sinh. Ngượng ngùng và đầy vẻ hối lỗi, thành viên ấy trở lại thủy thủ đoàn."
+  ],
+  [
+    "event_ROCK_STARSHIP_MINE_DEFUSE2_2_text",
+    "Vũ khí phát nổ. Mọi thứ tối sầm, buồng chỉ huy chỉ còn được soi sáng bởi lửa phun ra từ thân tàu, còn thủy thủ tình nguyện gỡ bom văng xoay tròn về phía một mặt trời gần đó. Bạn dập lửa và chuẩn bị đi tiếp."
+  ],
+  [
+    "event_ROCK_STARSHIP_MINE_DEFUSE_1_text",
+    "Thủy thủ của bạn mặc bộ đồ vũ trụ rồi ra cửa khoang khí. Thiết bị đơn giản được xử lý nhanh chóng, và khi thủy thủ trở vào, mọi người đều thở phào. Quả mìn cũng cho khá nhiều phế liệu."
+  ],
+  [
+    "event_ROCK_STARSHIP_MINE_DEFUSE_2_c1_choice",
+    "Đỏ!"
+  ],
+  [
+    "event_ROCK_STARSHIP_MINE_DEFUSE_2_c2_choice",
+    "Xanh dương!"
+  ],
+  [
+    "event_ROCK_STARSHIP_MINE_DEFUSE_2_text",
+    "Thủy thủ của bạn mặc bộ đồ vũ trụ rồi ra cửa khoang khí. Nhưng khi mở vỏ mìn, thành viên ấy hoảng hốt. Dây đỏ hay dây xanh dương?! 3... 2... 1..."
+  ],
+  [
+    "event_ROCK_STARSHIP_MINE_c1_c1_choice",
+    "Cử một người ra gỡ nó."
+  ],
+  [
+    "event_ROCK_STARSHIP_MINE_c1_c2_choice",
+    "(Vũ Khí Tên Lửa) Thử dùng tên lửa gây nổ có kiểm soát."
+  ],
+  [
+    "event_ROCK_STARSHIP_MINE_c1_c2_text",
+    "Sau khi rút thăm, một thủy thủ ra ngoài gắn đầu đạn đã chỉnh sửa vào quả mìn. Bạn kích nổ tên lửa sao cho quả mìn bật ra. Nó nổ ngay sau đó. Tàu chịu một ít thiệt hại từ các vụ nổ, nhưng vẫn đi được."
+  ],
+  [
+    "event_ROCK_STARSHIP_MINE_c1_c3_choice",
+    "(Drone Tia) Dùng drone cắt rời quả mìn bằng tia chính xác."
+  ],
+  [
+    "event_ROCK_STARSHIP_MINE_c1_c3_text",
+    "Được điều khiển cẩn thận từ buồng chỉ huy, drone tia cắt bỏ các càng bám của quả mìn, đẩy nó trôi ra không gian. Bạn bắn vào nó cho đến khi nó nổ ở khoảng cách an toàn."
+  ],
+  [
+    "event_ROCK_STARSHIP_MINE_c1_choice",
+    "Thử cơ động né tránh."
+  ],
+  [
+    "event_ROCK_STARSHIP_MINE_c1_text",
+    "Bán kính quay vòng của tàu quá lớn, và quả mìn ngoạm chặt vào thân tàu. Giờ bạn nghe được tiếng nó gặm xuyên lớp giáp."
+  ],
+  [
+    "event_ROCK_STARSHIP_MINE_c2_choice",
+    "(Động Cơ Cải Tiến) Đảo chiều lực đẩy!"
+  ],
+  [
+    "event_ROCK_STARSHIP_MINE_c2_text",
+    "Dù khiến bộ giảm quán tính chịu tải nặng, bạn vẫn đảo hướng và chạy thoát quả mìn. Bạn chuẩn bị nhảy đi."
+  ],
+  [
+    "event_ROCK_STARSHIP_MINE_text",
+    "Thân tàu rải mìn Người Đá cháy rụi trôi ngang qua. Phía sau xác tàu là một quả mìn còn hoạt động: một drone tự động khoan vào thân tàu trước khi nổ. Nó khóa vào tín hiệu nhận dạng của tàu bạn rồi lao tới!"
+  ],
+  [
+    "event_ROCK_UNLOCK1_c1_choice",
+    "\"Chúng tôi sẽ cứu họ, hoặc chết trong lúc cố làm vậy.\""
+  ],
+  [
+    "event_ROCK_UNLOCK1_c1_text",
+    "\"Khả năng sau cao hơn đấy. Dù vậy... chúng ta có thể giúp ngươi và hạm đội quý báu của ngươi, nhưng trước tiên ngươi phải chứng tỏ bản thân. Gặp chúng ta tại các tọa độ này.\" Họ nhảy đi."
+  ],
+  [
+    "event_ROCK_UNLOCK1_c2_choice",
+    "\"Chúng tôi đủ mạnh để tiêu diệt các người!\""
+  ],
+  [
+    "event_ROCK_UNLOCK1_c2_text",
+    "\"Một con tàu đâu giống cả hạm đội, nhưng ít ra ngươi cũng có chút máu lửa. Gặp chúng ta tại các tọa độ này nếu muốn chứng minh Liên Bang đáng được cứu.\" Họ nhảy đi."
+  ],
+  [
+    "event_ROCK_UNLOCK1_c3_choice",
+    "Bỏ qua họ."
+  ],
+  [
+    "event_ROCK_UNLOCK1_c3_text",
+    "\"Hừ. Đúng như ta nghĩ. Nếu Liên Bang yếu đuối như ngươi thì đáng sụp đổ thôi.\" Họ nhảy đi mà không nói thêm lời nào."
+  ],
+  [
+    "event_ROCK_UNLOCK1_text",
+    "Một chiến hạm Người Đá trông đầy uy lực lập tức nhắn cho bạn: \"Ngươi là con tàu đi 'cứu Liên Bang', đúng không? Và ngươi mong sống sót với đống sắt vụn đó à?\""
+  ],
+  [
+    "event_ROCK_UNLOCK2_text",
+    "Bạn đến tọa độ được chỉ định và thấy mình ở gần một ngôi sao loại M đến mức nguy hiểm! Tàu kia nhắn: \"Để xem con tàu bé mọn của ngươi chịu được sức nóng này bao lâu! Chuẩn bị đón thử thách!\""
+  ],
+  [
+    "event_ROCK_UNLOCK3_c1_c1_text",
+    "\"Giờ việc đó đã xong, để chúng ta vá thân tàu cho ngươi. Tiện thể có lẽ cũng cải thiện lớp giáp được.\""
+  ],
+  [
+    "event_ROCK_UNLOCK3_c1_text",
+    "\"Ta đã tin vào sức mạnh của ngươi và cam kết hỗ trợ sự nghiệp của ngươi. Chúng ta sẽ lập tức gửi một tuần dương hạm tiên tiến đến hạm đội Liên Bang và chuẩn bị các chiến hạm lên đường.\""
+  ],
+  [
+    "event_ROCK_UNLOCK3_text",
+    "Bạn đến một xưởng tàu Người Đá khổng lồ và thấy con tàu vừa cố giết bạn đã cập bến, đang được sửa chữa. \"Đánh hay lắm! Phải nói là ta không nghĩ ngươi sống sót được.\""
+  ],
+  [
+    "event_ROCK_ZOLTAN_HELP_c1_choice",
+    "Ở lại bảo vệ Zoltan."
+  ],
+  [
+    "event_ROCK_ZOLTAN_HELP_c1_text",
+    "Tính chất... cực đoan của đức tin Người Đá vốn ai cũng biết; khó mà trách Zoltan vì cố mở mang tầm mắt cho họ. Tàu Người Đá truy đuổi nhanh chóng đánh giá tình hình và quyết định bắt được hai tàu ngoài hành tinh thì tốt hơn một."
+  ],
+  [
+    "event_ROCK_ZOLTAN_HELP_c2_choice",
+    "Ở lại bắt giữ Zoltan."
+  ],
+  [
+    "event_ROCK_ZOLTAN_HELP_c2_text",
+    "Đây là lãnh thổ Người Đá, nên phải theo luật Người Đá — Zoltan lẽ ra phải biết đừng can thiệp. Bạn sẽ phải vô hiệu hóa động cơ và hệ thống điều khiển lái của họ để bảo đảm bắt giữ an toàn."
+  ],
+  [
+    "event_ROCK_ZOLTAN_HELP_c3_choice",
+    "Rời đi."
+  ],
+  [
+    "event_ROCK_ZOLTAN_HELP_c3_text",
+    "Chuyện này không liên quan đến bạn — cấp điện cho động cơ nhảy!"
+  ],
+  [
+    "event_ROCK_ZOLTAN_HELP_text",
+    "Có vẻ một tàu Zoltan đến đây để giải phóng một khu định cư Người Đá khỏi 'hệ thống tín ngưỡng áp bức', nhưng cư dân không đón nhận việc đó — máy quét tầm xa cho thấy tàu Zoltan và những kẻ truy đuổi sẽ tới đây bất cứ lúc nào!"
+  ],
+  [
+    "ship_MANTIS_ROCK_MANTIS_FREIGHTER_destroyed_text",
+    "Trong lúc bạn tiêu diệt tàu Bọ Ngựa, Người Đá hẳn đã sửa được Động Cơ FTL và nhảy đi. Bạn nhặt nhạnh đồ từ xác cả hai tàu Bọ Ngựa."
+  ],
+  [
+    "ship_ROCK_QUEST_MARRIAGE_destroyed_text",
+    "Tàu hộ tống bị loại bỏ, Đại Basilisk điều động toàn bộ hạm đội của hắn. Bạn chỉ kịp chọn lấy đồ từ xác tàu rồi nhảy khỏi tầm với của chúng."
+  ],
+  [
+    "ship_ROCK_ZOLTAN_HELP_ROCK_deadCrew_text",
+    "Thủy thủ đối phương đã chết, bạn trục vớt con tàu trước khi liên lạc với Zoltan."
+  ],
+  [
+    "ship_ROCK_ZOLTAN_HELP_ROCK_destroyed_c1_text",
+    "Zoltan ít biểu lộ cảm xúc, nhưng bày tỏ lòng biết ơn bằng một khoản trả công nhỏ."
+  ],
+  [
+    "ship_ROCK_ZOLTAN_HELP_ROCK_destroyed_text",
+    "Thân tàu Người Đá vỡ tan. Bạn trục vớt xác tàu trước khi liên lạc với tàu Zoltan."
+  ],
+  [
+    "ship_ROCK_ZOLTAN_HELP_ZOLTAN_deadCrew_text",
+    "Khi tàu Người Đá đến, bạn gần như đã gói sẵn con mồi cho họ. Những Zoltan bị thương và hấp hối dễ dàng bị bắt giữ, và tàu Người Đá miễn cưỡng chuyển cho bạn thứ mà bạn đoán hẳn là tiền thưởng."
+  ],
+  [
+    "ship_ROCK_ZOLTAN_HELP_ZOLTAN_destroyed_text",
+    "Tàu Người Đá đến đúng lúc bạn giáng những đòn cuối cùng vào tàu Zoltan. Họ chẳng có ý cảm ơn, và bạn cảm thấy tốt nhất nên rời đi thật nhanh..."
+  ],
+  [
+    "text_ROCK_SHIP_SURRENDER_1",
+    "Tàu Người Đá gọi: \"Đủ rồi! Chúng ta được dạy rằng người ngoài hành tinh đe dọa lối sống của chúng ta, và ngươi đã chứng minh điều đó. Cầm lấy thứ này và để chúng ta yên.\""
+  ],
+  [
+    "text_ROCK_SHIP_SURRENDER_2",
+    "Các hệ thống chịu thiệt hại, tàu Người Đá cố liên lạc: \"Tàu ngoài hành tinh. Ngừng tấn công. Chúng ta sẽ trả tiền.\""
+  ],
+  [
+    "text_ROCK_SHIP_SURRENDER_3",
+    "Tàu Người Đá chuyển sang thế phòng thủ và phát tín hiệu cờ trắng. Có vẻ họ sẵn lòng chuộc mạng."
+  ],
+  [
+    "ship_ROCK_UNLOCK2_deadCrew_text",
+    "Tàu họ im bặt, và bạn thoáng thấy cắn rứt. Có lẽ họ đã có thể giúp Liên Bang nếu chuyện này diễn ra khác đi. Bạn thu hồi phế liệu có thể lấy được và chuẩn bị nhảy khỏi sức nóng."
+  ],
+  [
+    "ship_ROCK_UNLOCK2_destroyed_text",
+    "Tàu họ vỡ tan, và bạn thoáng thấy cắn rứt. Có lẽ họ đã có thể giúp Liên Bang nếu chuyện này diễn ra khác đi. Bạn thu hồi phế liệu có thể lấy được và chuẩn bị nhảy khỏi sức nóng."
+  ],
+  [
+    "ship_ROCK_UNLOCK2_escape_text",
+    "Tàu Người Đá bắt đầu cấp điện cho Động Cơ FTL. Muốn giành được lòng tin của họ, ta phải chịu nóng được lâu bằng họ!"
+  ],
+  [
+    "ship_ROCK_UNLOCK2_gotaway_text",
+    "Khi nhảy đi, họ truyền tọa độ vào hệ thống dẫn đường của bạn. Hẳn họ muốn bạn đi theo!"
+  ]
+]

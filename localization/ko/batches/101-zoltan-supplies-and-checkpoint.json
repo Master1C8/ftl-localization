@@ -1,0 +1,106 @@
+[
+  [
+    "event_NEBULA_ZOLTAN_ROCK_text",
+    "이 성운은 졸탄 국경 경찰을 피해 겁에 질린 록 선원들이 숨은 곳이었습니다. 좌표를 알고 떠나게 둘 위험은 감수할 수 없는지 발포합니다!"
+  ],
+  [
+    "event_STORM_ZOLTAN_SUPPLY_CHOICE_c1_choice",
+    "연료 보급품을 확보한다."
+  ],
+  [
+    "event_STORM_ZOLTAN_SUPPLY_CHOICE_c1_text",
+    "연료 보급품을 실은 해적을 향해 돌진해 교전합니다. 함선을 온전히 남길 수 있기를 바랍니다!"
+  ],
+  [
+    "event_STORM_ZOLTAN_SUPPLY_CHOICE_c2_choice",
+    "탄약을 확보한다."
+  ],
+  [
+    "event_STORM_ZOLTAN_SUPPLY_CHOICE_c2_text",
+    "탄약을 실은 해적을 향해 돌진해 교전합니다. 함선을 온전히 남길 수 있기를 바랍니다!"
+  ],
+  [
+    "event_STORM_ZOLTAN_SUPPLY_CHOICE_c3_choice",
+    "떠나게 둔다."
+  ],
+  [
+    "event_STORM_ZOLTAN_SUPPLY_CHOICE_c3_text",
+    "때로는 신중함이야말로 진정한 용기입니다."
+  ],
+  [
+    "event_STORM_ZOLTAN_SUPPLY_CHOICE_text",
+    "성운에 숨어 있는 해적선 두 척을 발견합니다. 저들은 아직 이쪽의 존재를 모르며 탐지기로 적어도 화물은 식별할 수 있습니다. 한 척은 연료 보급품, 다른 한 척은 탄약을 실었습니다. 폭풍 속에서 두 척이 서로 멀어지기 시작합니다."
+  ],
+  [
+    "event_ZOLTAN_ASTEROID_text",
+    "소행성 지대에 도착하자 졸탄 경비대원이 맞이합니다. \"폐쇄된 채굴 지대에 접근하려 한 행위는 천연 광물 보호법 위반입니다. 처리를 위해 무기를 압수하겠습니다.\" 이런 일에 낭비할 시간은 없습니다."
+  ],
+  [
+    "event_ZOLTAN_BOARDERS_MANTIS_text",
+    "맨티스 추방자들은 가끔 졸탄을 만만한 사냥감으로 착각합니다. 정찰함이 공격하러 다가오는 동시에 근처 수송함에서 강습대가 함선으로 순간이동해 옵니다!"
+  ],
+  [
+    "event_ZOLTAN_BOARDERS_text",
+    "졸탄만큼 세관 검사에 열성적인 종족도 드뭅니다. 국경 경찰팀이 함선으로 순간이동해 옵니다. 무기 허가증에 관한 작은 혼선뿐이었지만 격론은 순식간에 총격전으로 번집니다!"
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_LIST_1_text",
+    "졸탄 보안 요원들이 함선에 올라타 선원들의 얼굴을 컴퓨터에 스캔합니다. 긴장 속에 불확실한 시간이 잠시 흐른 뒤 통과를 허락합니다."
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_LIST_2_c1_c0_clone",
+    "안타깝게도 선원은 다치지 않고 끌려갔기 때문에 복제실로 되찾을 수 없었습니다."
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_LIST_2_c1_choice",
+    "선원을 넘겨준다."
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_LIST_2_c1_text",
+    "어려운 결정이지만 이곳에는 졸탄의 법이 적용됩니다. 게다가 그 선원은 늘 조금 수상해 보이기도 했습니다."
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_LIST_2_c2_choice",
+    "거부하고 싸운다."
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_LIST_2_c2_text",
+    "누구도 버리고 갈 생각은 없습니다. 적 경비대원들이 탄 채 정거장에서 떨어져 나옵니다. 안타깝게도 혼란을 틈타 저들이 무기 시스템을 손상시킵니다. 떠날 때입니다!"
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_LIST_2_text",
+    "졸탄 보안 요원들이 함선에 올라타 선원들의 얼굴을 컴퓨터에 스캔하기 시작합니다. 갑자기 경보가 울리고 졸탄이 선원 한 명에게 달려듭니다! \"이 자는 극악무도죄 다섯 건으로 수배 중이다! 우리에게 넘겨라!\""
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_c1_choice",
+    "이런 헛소리에 낭비할 시간은 없다. 공격한다!"
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_c1_text",
+    "저들은 저항을 예상하고 에너지 보호막을 올려 전투 준비를 마쳤습니다."
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_c2_choice",
+    "신원 조사에 응한다."
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_c3_choice",
+    "(슬러그 선원) 슬러그에게 보내 주도록 설득하게 한다."
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_c3_text",
+    "경비대원들의 접안을 허락하지만 그들이 올라타기 전에 선원이 천천히 다가가 맞이합니다. 보기에는 아무 말도 오가지 않았지만 경비대원들은 보급품을 주며 함선에 이상이 없다고 말합니다. 묻지 않는 편이 낫겠습니다."
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_c4_choice",
+    "(정신 지배) 경비대원들에게 오늘 이미 선원들을 검사했다고 믿게 한다."
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_c4_text",
+    "영상 화면에 경비대장이 나타납니다. \"벌써 돌아왔군, 친구! 더 시간을 낭비하게 할 필요는 없겠지. 여기 여분의 연료통을 받고 임무를 계속하게.\" 함선의 통과가 허가됩니다."
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_text",
+    "신호소 둘레에 설치된 졸탄 보안 검문소에 도착합니다. \"항행 중인 함선, 제국의 도망자를 식별하기 위해 선원 신원 조사에 응하라.\""
+  ]
+]

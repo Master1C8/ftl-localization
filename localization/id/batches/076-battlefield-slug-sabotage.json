@@ -1,0 +1,178 @@
+[
+  [
+    "event_BATTLEFIELD_INVESTIGAGE_1_text",
+    "Saat Anda menyelidiki medan pertempuran, kapal Anda dihantam puing-puing yang melayang. Karena tidak mendeteksi apa pun yang menarik, Anda memutuskan untuk tidak mempertaruhkan kerusakan lambung lebih lanjut dan bersiap melompat."
+  ],
+  [
+    "event_BATTLEFIELD_INVESTIGAGE_2_text",
+    "Puing-puing itu melayang lebih cepat daripada yang semula terlihat. Anda nyaris dihantam puing-puing tersebut. Karena tidak mendeteksi apa pun yang menarik, Anda memutuskan untuk tidak mempertaruhkan kapal dan bersiap melompat."
+  ],
+  [
+    "event_BATTLEFIELD_INVESTIGAGE_5_c1_choice",
+    "Bantu penyintas itu."
+  ],
+  [
+    "event_BATTLEFIELD_INVESTIGAGE_5_c2_choice",
+    "Tinggalkan medan pertempuran sebelum kapal lain tiba."
+  ],
+  [
+    "event_BATTLEFIELD_INVESTIGAGE_5_text",
+    "Anda melihat sesosok makhluk hidup melayang di antara puing-puing."
+  ],
+  [
+    "event_NEBULA_BATTLEFIELD_c1_c1_choice",
+    "Bantu penyintas itu."
+  ],
+  [
+    "event_NEBULA_BATTLEFIELD_c1_c2_choice",
+    "Tinggalkan medan pertempuran sebelum kapal lain tiba."
+  ],
+  [
+    "event_NEBULA_BATTLEFIELD_c1_choice",
+    "(Awak Slug) Minta awak Slug Anda mendeteksi penyintas."
+  ],
+  [
+    "event_NEBULA_BATTLEFIELD_c1_text",
+    "Meski sistem ini dipenuhi kehancuran, awak Anda mampu menangkap pikiran samar sesosok makhluk hidup di antara puing-puing. Tampaknya makhluk itu tidak akan bertahan lebih lama lagi tanpa bantuan."
+  ],
+  [
+    "event_NEBULA_BATTLEFIELD_c2_choice",
+    "Selidiki medan pertempuran."
+  ],
+  [
+    "event_NEBULA_BATTLEFIELD_text",
+    "Tampaknya baru saja ada dua kapal yang saling menembak di nebula ini... hingga keduanya sama-sama hancur. Puing-puing melintas di layar Anda lalu berputar masuk ke kedalaman nebula hingga hilang dari pandangan. Sulit menentukan siapa yang bertempur tanpa menyelidiki lebih dekat."
+  ],
+  [
+    "event_NEBULA_SLUG_DOORS_c2_choice",
+    "(Sistem Peretasan) Tangkal peretasan jarak jauh itu."
+  ],
+  [
+    "event_NEBULA_SLUG_DOORS_c2_text",
+    "Sistem peretasan Anda secara otomatis menangkal serangan digital itu, dan Anda mendekat untuk melawan kapal tersebut."
+  ],
+  [
+    "event_NEBULA_SLUG_DOORS_text",
+    "Hanya sedikit makhluk di galaksi yang lebih ganas daripada Slug yang terpojok. Kapal yang mulai goyah itu dipersenjatai senjata pembakar dan menggunakan alat peretasan jarak jauh untuk mencoba menonaktifkan sistem pintu Anda. Mereka hendak memaksa Anda keluar dengan api!"
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_REQUEST_1_c1_choice",
+    "Terima."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_REQUEST_1_c1_text",
+    "Anda menyelesaikan transaksi dan mengawasi dengan saksama saat mesin-mesin mereka menambal lambung. Namun, semuanya tampak baik-baik saja. Setelah selesai, Anda bersiap melompat."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_REQUEST_1_c2_choice",
+    "Tolak."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_REQUEST_1_c2_text",
+    "\"Sayang sekali. Selamat jalan, pengelana.\" Stasiun bergerak mereka menyelinap ke dalam awan."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT1_1_c1_choice",
+    "Tuntut penjelasan."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT1_1_text",
+    "Anda mendekati stasiun otomatis itu dan tak lama kemudian mereka memperbaiki 10 poin kerusakan lambung. Anda mulai mengucapkan terima kasih, tetapi mendapati bahwa kapal Anda tidak bisa melepaskan diri dari stasiun."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT1_2_text",
+    "Anda merapat ke stasiun dengan harapan urusan cepat selesai, tetapi mesin-mesin otomatisnya bekerja dengan santai. Saat proses itu akhirnya selesai, Anda menyadari bahwa hanya satu poin kerusakan yang diperbaiki."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT1_3_text",
+    "Saat Anda merapat ke stasiun, pembacaan instrumen menjadi kacau. Ledakan pulsa elektromagnetik merambat ke seluruh kapal dan mesin Anda mati. Anda menjadi sasaran empuk saat sebuah kapal menampakkan diri dan diam-diam mendekat untuk menyerang!"
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_1_c1_choice",
+    "Berikan 15 unit bahan bakar yang mereka tuntut."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_1_c2_choice",
+    "Itu tidak masuk akal!"
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_2_c1_choice",
+    "Berikan 50 rongsokan yang mereka tuntut."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_2_c2_choice",
+    "Ayo keluar dari sini!"
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_2_c2_text",
+    "Anda mengaktifkan pendorong dan memaksa kapal menjauh dari stasiun. Sebuah kapal segera mendekat untuk menyerang. Anda harus cepat keluar dari sini; mungkin tidak ada cukup waktu untuk membuat senjata berfungsi sepenuhnya!"
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_c1_choice",
+    "Tidak, terima kasih."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_c2_choice",
+    "Tentu."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_c3_choice",
+    "Tanyakan apakah mereka menginginkan bayaran."
+  ],
+  [
+    "event_NEBULA_SLUG_MANTIS_text",
+    "Kapal serbu Mantis di sini tampaknya memburu Slug di wilayah asal mereka sendiri. Ini ujian kehormatan langka bagi awak Mantis yang paling perkasa. Siapkan senjata!"
+  ],
+  [
+    "event_NEBULA_SLUG_MEDBAY_c2_choice",
+    "(Ruang Medis Ditingkatkan) Coba alirkan sedikit daya tambahan ke sistem."
+  ],
+  [
+    "event_NEBULA_SLUG_MEDBAY_c2_text",
+    "Khawatir akan pertempuran yang segera terjadi, Anda berusaha mati-matian mengaktifkan kembali ruang medis. Lampunya berkedip lalu menyala kembali, dan Anda berbalik menghadapi para penyusup."
+  ],
+  [
+    "event_NEBULA_SLUG_MEDBAY_c3_choice",
+    "(Sistem Peretasan) Tangkal peretasan jarak jauh itu."
+  ],
+  [
+    "event_NEBULA_SLUG_MEDBAY_c3_text",
+    "Anda mampu memulihkan kerusakan akibat satelit peretasan jarak jauh mereka, tetapi upaya itu mengerahkan seluruh kemampuan sistem peretasan Anda. Saatnya menghabisi musuh dengan cara lama."
+  ],
+  [
+    "event_NEBULA_SLUG_MEDBAY_text",
+    "Sebuah kapal Slug menghubungi Anda: \"Kami mendeteksi radiasi yang mengkhawatirkan dari unit medis Anda. Mungkin sebaiknya diperiksa?\" Saat ia mengakhiri komunikasi, sistem Anda mati dan awak mereka berteleportasi ke kapal Anda dari stasiun terdekat. Mereka tidak tampak seperti teknisi."
+  ],
+  [
+    "event_NEBULA_SLUG_OXYGEN_c2_choice",
+    "(Oksigen Ditingkatkan) Coba alirkan sedikit daya tambahan ke sistem."
+  ],
+  [
+    "event_NEBULA_SLUG_OXYGEN_c2_text",
+    "Untungnya, subsistem Anda yang telah ditingkatkan mampu menangkis peretasan mereka secukupnya sehingga penunjang kehidupan masih bisa berfungsi meski hanya pas-pasan. Setidaknya itu seharusnya membuat Anda tetap hidup..."
+  ],
+  [
+    "event_NEBULA_SLUG_OXYGEN_c3_choice",
+    "(Sistem Peretasan) Tangkal peretasan jarak jauh itu."
+  ],
+  [
+    "event_NEBULA_SLUG_OXYGEN_c3_text",
+    "Sistem peretasan Anda secara otomatis menangkal serangan digital itu, dan Anda mendekat untuk melawan kapal tersebut."
+  ],
+  [
+    "event_NEBULA_SLUG_OXYGEN_text",
+    "Slug di sini menggunakan taktik yang Anda harap tak akan pernah Anda jumpai: mereka memakai satelit peretasan jarak jauh untuk menyabotase sistem produksi oksigen Anda, lalu mengisi daya senjata pembakar. Anda akan kehabisan napas!"
+  ],
+  [
+    "event_NEBULA_SLUG_PIRATE_c1_choice",
+    "Serang!"
+  ],
+  [
+    "event_NEBULA_SLUG_PIRATE_c2_choice",
+    "Jaga jarak dan berharap mereka belum melihat Anda."
+  ],
+  [
+    "event_NEBULA_SLUG_PIRATE_text",
+    "Anda terkejut menemukan kapal tanpa lambang Slug terdampar sejauh ini, lalu mendekat untuk memberikan bantuan. Saat melihat lambang perompak pada lambungnya, Anda segera mempertimbangkan kembali niat itu."
+  ]
+]

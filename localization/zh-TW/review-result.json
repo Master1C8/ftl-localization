@@ -1,0 +1,191 @@
+{
+  "job": "review-zh-TW-006",
+  "session": "01a1753c-dbe2-7912-9a4e-3b272500b9ae",
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "high",
+  "status": "clean",
+  "assignedClosureUnits": 2534,
+  "actualReviewedUnits": 2534,
+  "unreadUnits": 0,
+  "firstUnreadClosurePosition": null,
+  "firstUnreadId": null,
+  "firstUnreadAlias": null,
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "glossarySha256": "541df0680cb9078b1c017de700238732dca1a25f6c5a037ed97482d53f0a8150",
+  "packetManifestSha256": "dbe42d721dfdf8c300329f1a422fc6395580a0a4111a0395917a272dc76dd1b1",
+  "reviewRowsSha256": "67c7b427bc72899d4feb7ef7a6926853f254c29c4725262322ec193f22700367",
+  "closureIdsSha256": "a88e6f3352fa2c41190ac52645b93b23a349dc7c88b4909162b345d485c11bfa",
+  "reviewedIds": "localization/zh-TW/audit/independent-001/reviewed-ids.txt",
+  "reviewedIdsSha256": "a88e6f3352fa2c41190ac52645b93b23a349dc7c88b4909162b345d485c11bfa",
+  "mandatoryPrimary": {
+    "total": 1997,
+    "read": 1997,
+    "pending": 0
+  },
+  "mandatorySupplement": {
+    "total": 8,
+    "read": 8,
+    "pending": 0
+  },
+  "objectiveFindings": 0,
+  "scope": "First independent closure source-to-target review, not a new full corpus audit. No author text or decisions changed.",
+  "runtime": "not-run",
+  "fonts": "not-run",
+  "visual": "not-run",
+  "nextAction": "Coordinator verification and canonical Git integration",
+  "updatedAt": "2026-10-25T22:49:52.004587+00:00",
+  "proposalsExhaustive": true,
+  "newActualReviewedUnits": 744,
+  "priorVerifiedReviewedUnits": 1790,
+  "finalGate": "localization/zh-TW/audit/independent-001/final-gate-006.json",
+  "finalGateSha256": "3613042b10564264853697262f8410fe6089956dcecd916671080fb9ebdee782",
+  "locale": "zh-TW",
+  "game": "FTL 1.6.13 / Steam build4710954",
+  "sourceUnits": 5496,
+  "authorSemanticCoverage": 5496,
+  "authorResult": "localization/zh-TW/author-result.json",
+  "authorResultSha256": "d691bda8dfc89fcb7c5c5c8593efd16a0c7b711dddd6d904efe920f6fac960fd",
+  "independentCoverageBoundary": "Complete unchanged first independent closure:1790 verified prior actual reads plus744 new actual reads; no full-corpus independent reread claim. Full author semantic5496 coverage remains verified.",
+  "reviewerIdentity": "01a1753c-dbe2-7912-9a4e-3b272500b9ae",
+  "reviewerJobs": [
+    "review-zh-TW-005",
+    "review-zh-TW-006"
+  ],
+  "evidenceDirectory": "localization/zh-TW/audit/independent-001",
+  "generatedManifest": "localization/zh-TW/generated-runs/b4ebc8b77700abaec8f6d3d06f4571d5530688f04acc7b50138409daa3330c44/manifest.json",
+  "generatedManifestSha256": "5c71fb66d4c9b5a8a772fb93d36c5c24ebc06ee25535590143da675c598a39e4",
+  "artifactHashes": {
+    "corpus.jsonl": {
+      "sha256": "dca9ccb4ceaa4f39fdab298ea8f1cd3299e28c47c36be54d49e61acaebb06738",
+      "bytes": 1764200
+    },
+    "platform-macos-zh-TW.json": {
+      "sha256": "d9ed01ee2e490340de06da41ebeb0086732d98086c52cd6c68fb19c0d25e0dba",
+      "bytes": 136
+    },
+    "source-field-replacements/data/blueprints.xml": {
+      "sha256": "7d27ae9699727a3c409ad9059bbb337dd67edfabd4d365ae57f7584b56ae8cd9",
+      "bytes": 134191
+    },
+    "source-field-replacements/data/dlcBlueprints.xml": {
+      "sha256": "d98954c1cf8e745b870cf4fd1fc5fdb638c3be560e998d6e0a99af315e398eaa",
+      "bytes": 40530
+    },
+    "source-field-replacements/data/dlcEvents.xml": {
+      "sha256": "42e4f11e5b4c64b4a28508d473aa58735108a7d7ddf4128a61ca06f85afcdfba",
+      "bytes": 6658
+    },
+    "source-field-replacements/data/events.xml": {
+      "sha256": "9d5e6ee2e9338f05a9c85400fc364a87ee31622a3a32b0dee483b6db04994be4",
+      "bytes": 99166
+    },
+    "source-field-replacements/data/events_pirate.xml": {
+      "sha256": "8f84918abe925476dfc736c1ab3e0d1b55842ff783c16d212f4d6d761df2a8cb",
+      "bytes": 14521
+    },
+    "source-field-replacements/data/events_ships.xml": {
+      "sha256": "b1d07499e0778bb0895858ba98cac593f57112b0c514a328b8a1c42764368b29",
+      "bytes": 51063
+    },
+    "source-field-replacements/data/nameEvents.xml": {
+      "sha256": "bc05c9ea1a7752fedb79828dcc9b4c57d8f9c1ca252857d5da4d0a2cd1cc9d5e",
+      "bytes": 7763
+    },
+    "source-field-replacements/data/names.xml": {
+      "sha256": "e037863d0d0723288dd1082d46661233ebf7d45141dce961fb5780a9ba0b5fee",
+      "bytes": 46097
+    },
+    "source-field-replacements/data/newEvents.xml": {
+      "sha256": "31d1412474257cd2cc828cf03982188a95827d684be5f5198ef796d953e783c0",
+      "bytes": 61433
+    },
+    "source-field-replacements/data/text_achievements.xml": {
+      "sha256": "1743a3dec063cd4c509157c51265af0b5f87d24960278ec4bfd524da5449d186",
+      "bytes": 9099
+    },
+    "source-field-replacements/data/text_blueprints.xml": {
+      "sha256": "ddd9ac0d443e8edf1566548bbce31ef80002730e435e64639179ad01dd958920",
+      "bytes": 53777
+    },
+    "source-field-replacements/data/text_events.xml": {
+      "sha256": "487f57128ec3e0087608ce47038f40ef19ad23ccfed2d51471b71d247c5f73a7",
+      "bytes": 521204
+    },
+    "source-field-replacements/data/text_misc.xml": {
+      "sha256": "6dda9dbdd76a49c94182d19c27b9288b0ca3112b697de7e864662f6dfdffa888",
+      "bytes": 89503
+    },
+    "source-field-replacements/data/text_sectorname.xml": {
+      "sha256": "743f2d2d1dd215d81a1260b48395af3aa46152af85b2b26b4e32f9e02a940333",
+      "bytes": 2565
+    },
+    "source-field-replacements/data/text_tooltips.xml": {
+      "sha256": "a5b9e03ed267548110c6bd0a8c145256935af64db345d5580ed849fb03e2e551",
+      "bytes": 7053
+    },
+    "source-field-replacements/data/text_tutorial.xml": {
+      "sha256": "e56d28d8dd41ab5927d3d5ccfdc2bccc5eba0b60a84cad5bed209a2c06c18f03",
+      "bytes": 10917
+    },
+    "text-zh-TW.vnrevival.xml": {
+      "sha256": "81ac844521c54de70cccb45e7afb5e09270d9f6d6e3923ac354c06035c0e7cf4",
+      "bytes": 747920
+    }
+  },
+  "reviewedIdsPath": "localization/zh-TW/audit/independent-001/reviewed-ids.txt",
+  "proposals": "localization/zh-TW/audit/independent-001/proposals.json",
+  "proposalsSha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "reviewNotes": "localization/zh-TW/audit/independent-001/review-notes-006.json",
+  "reviewNotesSha256": "3adcb553a2b7454b5971bd77f5ecc28cf3660bf5b8bfa46cdc3f50d60811388a",
+  "interruptedPassContinuation": "localization/zh-TW/audit/independent-001/continuation-verification-006.json",
+  "interruptedPassContinuationSha256": "232609a0f366ed96daba6b446fed9b6f2a8b0bef9ffabf24499fda69e79d86ae",
+  "reviewedChangedUnits": 46,
+  "changedUnits": 46,
+  "remainingChangedIds": [],
+  "sourcePlatformInventorySha256": "076f1a1f933a915078313ccdaa75e11b2252660b4d025c3ce28b0caf9a5e7918",
+  "glossaryEnglishSha256": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7",
+  "sourceTopologySha256": "dbc138ff287a228a8a96376b73d02527b4be19a5ccc8c2040821f5a6fcd6a4a1",
+  "specialSupplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+  "localeSupplementDecisionsSha256": "294cf8bde8be23cb4b498e23138682b23050eaac07708991bf29fd4a9ba02f11",
+  "authorReceiptVerification": "localization/zh-TW/audit/independent-001/author-receipt-binding-verification.json",
+  "authorReceiptVerificationSha256": "6c8564af3874fc5642e17ecfd53cde8e13ce2075b4230b3435f263124c3385ed",
+  "staticFinalGate": "pass; full validate/decisions-check/build/verify-export; unchanged text and artifact fingerprints",
+  "trancheManifest": "localization/zh-TW/audit/independent-001/tranche-002/manifest.json",
+  "knownSourceFindings": [
+    {
+      "id": "TH-SOURCE-001",
+      "status": "adjudicated-preserve-source-with-unverified-native-effect",
+      "decision": "Keep pinned English and original controls/signs. No reversal or gameplay repair; actual engine meaning/reachability not-run."
+    }
+  ],
+  "unresolvedObjectiveFindings": [],
+  "release": "not-run",
+  "installation": "not-run",
+  "publication": "not-run",
+  "gitIntegration": "pending coordinator",
+  "staticPackaging": "Not performed by reviewer; eventual ZIP must include hashed shared supplement and locale decisions. Static resource data is not an installer or proof of native rendering.",
+  "usageCutoff": "localization/zh-TW/audit/independent-001/usage-cutoff-006.json",
+  "usage": {
+    "job": "review-zh-TW-006",
+    "session": "01a1753c-dbe2-7912-9a4e-3b272500b9ae",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "high",
+    "cutoff": "2026-10-25T22:49:52.082Z",
+    "measurement": "Latest exposed nonoverlapping cumulative session total at cutoff; fresh explicitly assigned session with no inherited history. Current report and later verification tail are not measured. No subagents or additional model jobs.",
+    "input": 5354453,
+    "cachedInput": 5171200,
+    "output": 13971,
+    "reasoning": 2895,
+    "total": 5368424,
+    "rawCumulative": {
+      "input_tokens": 5354453,
+      "cached_input_tokens": 5171200,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 13971,
+      "reasoning_output_tokens": 2895,
+      "total_tokens": 5368424
+    },
+    "scope": "All worker work in this fresh session, including instruction/intake verification,744 semantic reads, final validation and evidence preparation. Parent coordinator usage not exposed here.",
+    "priorReviewerUsage": "Preserved separately in tranche-001/usage-cutoff.json; do not add snapshots or infer a full-review total from this job alone."
+  }
+}

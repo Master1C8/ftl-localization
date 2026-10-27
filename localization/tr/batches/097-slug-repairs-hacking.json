@@ -1,0 +1,134 @@
+[
+  [
+    "event_NEBULA_SLUG_DOORS_c2_choice",
+    "(Sistem Korsanlığı Sistemi) Uzaktan yapılan sistem saldırısını etkisizleştirin."
+  ],
+  [
+    "event_NEBULA_SLUG_DOORS_c2_text",
+    "Sistem korsanlığı sisteminiz dijital saldırıyı otomatik olarak etkisizleştiriyor ve gemiyle savaşmak üzere yaklaşıyorsunuz."
+  ],
+  [
+    "event_NEBULA_SLUG_DOORS_text",
+    "Galakside köşeye sıkışmış bir Sümüklüböcekten daha vahşi pek az yaratık vardır. Yangın silahlarıyla donanmış, zor durumdaki gemi, kapı sisteminizi devre dışı bırakmak için uzaktan bir sistem korsanlığı aracı kullanıyor; sizi yakarak saf dışı bırakacaklar!"
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_REQUEST_1_c1_choice",
+    "Kabul edin."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_REQUEST_1_c1_text",
+    "İşlemi gerçekleştiriyor ve makineleri gövdeyi onarırken dikkatle izliyorsunuz. Ancak her şey yolunda gibi görünüyor. İşleri bitince atlamaya hazırlanıyorsunuz."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_REQUEST_1_c2_choice",
+    "Reddedin."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_REQUEST_1_c2_text",
+    "\"Yazık. Elveda, yolcu.\" Seyyar istasyonları bulutların içine süzülüyor."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT1_1_c1_choice",
+    "Açıklama isteyin."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT1_1_text",
+    "Otomatik istasyona yanaşıyorsunuz ve kısa süre sonra 10 gövde hasarını onarıyorlar. Teşekkür etmeye başlıyorsunuz ama istasyondan ayrılamadığınızı fark ediyorsunuz."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT1_2_text",
+    "İşin çabucak bitmesini umarak istasyona yanaşıyorsunuz ama otomatik makineler hiç acele etmiyor. İşlem sonunda bittiğinde yalnızca bir hasarın onarıldığını fark ediyorsunuz."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT1_3_text",
+    "İstasyona yanaşırken ölçümleriniz çılgına dönüyor. Bir elektromanyetik darbe gemi boyunca yayılıyor ve motorlarınız kapanıyor. Bir gemi kendini gösterip sessizce saldırmak üzere yaklaşırken siz savunmasız bir hedefsiniz!"
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_1_c1_choice",
+    "İstedikleri 15 yakıtı verin."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_1_c2_choice",
+    "Bu çok saçma!"
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_2_c1_choice",
+    "İstedikleri 50 hurdayı verin."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_2_c2_choice",
+    "Buradan çıkalım!"
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_2_c2_text",
+    "İticilerinizi çalıştırıp istasyondan zorla ayrılıyorsunuz. Bir gemi hızla çatışmaya girmek üzere yaklaşıyor. Buradan çabuk çıkmanız gerekecek; silahları tam çalışır hâle getirmeye zaman kalmayabilir!"
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_c1_choice",
+    "Hayır, teşekkürler."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_c2_choice",
+    "Olur."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_c3_choice",
+    "Ödeme isteyip istemediklerini sorun."
+  ],
+  [
+    "event_NEBULA_SLUG_MANTIS_text",
+    "Buradaki Mantis saldırı gemisi, Sümüklüböcekleri kendi yurtlarında avlıyor gibi görünüyor; en güçlü Mantis mürettebatları için ender bir onur sınavı. Silahları hazırlayın!"
+  ],
+  [
+    "event_NEBULA_SLUG_MEDBAY_c2_choice",
+    "(Geliştirilmiş Revir) Sisteme biraz ek güç aktarmaya çalışın."
+  ],
+  [
+    "event_NEBULA_SLUG_MEDBAY_c2_text",
+    "Yaklaşan savaştan korkarak reviri yeniden çalıştırmaya çaresizce uğraşıyorsunuz. Işıkları yeniden yanıp sönmeye başlıyor ve davetsiz misafirlerle yüzleşmek üzere dönüyorsunuz."
+  ],
+  [
+    "event_NEBULA_SLUG_MEDBAY_c3_choice",
+    "(Sistem Korsanlığı Sistemi) Uzaktan yapılan sistem saldırısını etkisizleştirin."
+  ],
+  [
+    "event_NEBULA_SLUG_MEDBAY_c3_text",
+    "Uzaktaki sistem korsanlığı uydularının verdiği zararı giderebiliyorsunuz ama bunun için sistem korsanlığı sisteminizin bütün kapasitesi gerekiyor. Düşmanı eski usulde saf dışı bırakma zamanı."
+  ],
+  [
+    "event_NEBULA_SLUG_MEDBAY_text",
+    "Bir Sümüklüböcek gemisi size sesleniyor: \"Tıbbi ünitenizden gelen endişe verici bir radyasyon tespit ettik, belki bir baksanız iyi olur?\" Konuşan kişi bağlantıyı keserken sisteminiz kapanıyor ve mürettebatları yakındaki bir istasyondan geminize ışınlanıyor. Mühendise benzemiyorlar."
+  ],
+  [
+    "event_NEBULA_SLUG_OXYGEN_c2_choice",
+    "(Geliştirilmiş Oksijen) Sisteme biraz ek güç aktarmaya çalışın."
+  ],
+  [
+    "event_NEBULA_SLUG_OXYGEN_c2_text",
+    "Neyse ki geliştirilmiş alt sisteminiz, sistem korsanlıklarını yaşam desteğini zar zor çalışır tutacak kadar etkisizleştirebiliyor. En azından bu sizi hayatta tutmalı..."
+  ],
+  [
+    "event_NEBULA_SLUG_OXYGEN_c3_choice",
+    "(Sistem Korsanlığı Sistemi) Uzaktan yapılan sistem saldırısını etkisizleştirin."
+  ],
+  [
+    "event_NEBULA_SLUG_OXYGEN_c3_text",
+    "Sistem korsanlığı sisteminiz dijital saldırıyı otomatik olarak etkisizleştiriyor ve gemiyle savaşmak üzere yaklaşıyorsunuz."
+  ],
+  [
+    "event_NEBULA_SLUG_OXYGEN_text",
+    "Buradaki Sümüklüböcekler, hiç görmemeyi umduğunuz bir taktik kullanıyor: uzaktaki bir sistem korsanlığı uydusuyla oksijen üretim sisteminizi sabote ediyor, ardından yangın silahlarını şarj ediyorlar; nefessiz kalacaksınız!"
+  ],
+  [
+    "event_NEBULA_SLUG_PIRATE_c1_choice",
+    "Saldırın!"
+  ],
+  [
+    "event_NEBULA_SLUG_PIRATE_c2_choice",
+    "Mesafenizi koruyun ve sizi henüz görmemiş olmalarını umun."
+  ],
+  [
+    "event_NEBULA_SLUG_PIRATE_text",
+    "Bu kadar uzaklarda Sümüklüböcek işaretleri taşımayan, mahsur kalmış bir gemi bulunca şaşırıyor ve yardım etmek için yaklaşıyorsunuz. Gövdedeki korsan armasını görünce hemen fikrinizi yeniden değerlendiriyorsunuz."
+  ]
+]

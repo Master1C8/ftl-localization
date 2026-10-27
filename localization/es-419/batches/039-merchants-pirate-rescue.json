@@ -1,0 +1,270 @@
+[
+  [
+    "event_MERCHANT_DELIVER_BLUFF_LIST_1_c1_choice",
+    "Aceptar la nueva oferta."
+  ],
+  [
+    "event_MERCHANT_DELIVER_BLUFF_LIST_1_c2_choice",
+    "Irse."
+  ],
+  [
+    "event_MERCHANT_DELIVER_BLUFF_LIST_1_text",
+    "\"Está bien, era un farol. Pagaré el precio completo\"."
+  ],
+  [
+    "event_MERCHANT_DELIVER_BLUFF_LIST_2_text",
+    "El comerciante corta la comunicación, ofendido."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_1_c1_choice",
+    "Acoplarse a la estación e investigar."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_1_c2_choice",
+    "Dejarla en paz."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_1_c3_choice",
+    "(Dron antipersonal) Usar un dron antipersonal para investigar."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_1_text",
+    "Encuentras la pequeña estación de investigación y descubres que emite una señal de socorro. Extrañamente, nadie responde a tus llamadas."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c1_choice",
+    "Aceptar el pago miserable."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c1_text",
+    "Entregas las piezas y recibes el pago."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c2_choice",
+    "Negarse y quedarse con las piezas de dron."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c3_c1_choice",
+    "Aceptar la nueva oferta."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c3_c2_choice",
+    "Irse."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c3_choice",
+    "(Control mental) Convencerlo de que está siendo 'injusto'."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c3_text",
+    "\"Estoy siendo injusto. Hiciste el trabajo y las piezas llegaron en perfecto estado. Aquí está la cantidad acordada\"."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c4_choice",
+    "(Armas) Guardar silencio, pero activar tus armas."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c4_text",
+    "\"Tienes razón. Viniste hasta aquí para cumplir nuestro encargo, a pesar de lo que debió de ser... una situación difícil para causar semejante retraso. Toma, incluso te daremos una propina por las molestias que debiste pasar...\"."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_text",
+    "Encuentras la estación y responden de inmediato a tus llamadas: \"¡Ya era hora! Ahora prácticamente no necesitamos esto... Me niego a pagar el precio completo. Toma esto y deja la carga en nuestras bodegas\"."
+  ],
+  [
+    "event_MERCHANT_DELIVER_text",
+    "Llegas al lugar indicado por el comerciante. Debes entregar piezas de dron a una estación de aquí."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_CARGO_LIST_1_text",
+    "La carga contenía alimentos y suministros médicos, nada que necesites ahora. Anotas el destino de la entrega por si quieres llevar la carga para cobrar."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_CARGO_LIST_2_text",
+    "Encuentras un prototipo de arma en el interior. Lo instalas rápidamente en la nave."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_CARGO_LIST_3_text",
+    "Las cajas de carga contenían suministros militares de uso general. Tomas lo que puedes aprovechar."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_DELIVER_text",
+    "Encuentras la estación que había pedido la carga. La entregas y responden: \"Dejando de lado que llega con días de retraso, agradecemos mucho que hayas traído nuestros materiales. Sabemos lo peligroso que está este sector últimamente. Toma esto como pago\"."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_1_c1_choice",
+    "Tomar la carga y llevarla a su destino original en busca de una recompensa."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_1_c2_choice",
+    "Quedarte con la carga."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_1_text",
+    "Encuentras los restos de la nave. Parece tener graves daños externos, pero no puedes determinar su causa. La mayor parte de la carga parece intacta. Logras averiguar el destino previsto de la nave."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_2_c1_choice",
+    "Prometer que entregarás la carga y preguntar si alguien quiere unirse a tu tripulación."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_2_c1_text",
+    "Una vez a bordo, cargan los datos del destino de la entrega. Alguien acepta tu oferta; dejas al resto en una estación cercana."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_2_c2_choice",
+    "Tomar la carga, pero dejarlos en una estación cercana."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_2_c3_choice",
+    "(Teletransportador) Teletransportar la carga a bordo y abandonarlos a su suerte."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_2_text",
+    "Encuentras una nave muy dañada que flota entre los escombros. La tripulación te contacta: \"¡No puedo creer que ese miserable tacaño haya enviado a alguien a buscarnos! Pensé que moriríamos congelados. Si nos ayudas a completar la entrega, compartiremos la recompensa y nos uniremos a tu tripulación\"."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_3_text",
+    "Tras un escaneo rápido, encuentras una nave perseguida por una nave pirata. ¡Debe de ser el transporte desaparecido! Te acercas para rescatarlo."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_text",
+    "Llegas a la última ubicación conocida del transporte del comerciante. Comienzas a escanear la zona en busca de la nave perdida."
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_1_c1_choice",
+    "Aceptar."
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_1_c1_text",
+    "\"¡Excelente! Cargué su ubicación en tu mapa estelar. Me estoy quedando sin opciones, así que no tengo más remedio que confiar en que cumplirás lo acordado\"."
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_1_c2_choice",
+    "Rechazar."
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_1_c2_text",
+    "\"Está bien, seguiré buscando a alguien que quiera ganar dinero fácil...\"."
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_1_text",
+    "\"Excelente, me preocupaba que nadie respondiera. Mi transportista habitual lleva días de retraso. Necesito que entregues esta carga de piezas de dron a una pequeña estación a unos saltos de aquí. No podemos pagar a otro transportista, pero seguro que allí te darán una propina generosa\"."
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_2_c1_text",
+    "\"Al menos tienes confianza, por poco que eso valga. Esta es su última ubicación conocida\"."
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_2_c2_text",
+    "\"Al menos TÚ admites tu incompetencia. Gracias por ahorrarme el gasto de pagarles a más idiotas para que vayan a morir\"."
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_2_text",
+    "\"Tu nave parece razonablemente equipada... Un carguero que transporta mis mercancías lleva una semana de retraso. Los idiotas atravesaron un sector lleno de piratas por ir con prisa, y temo por la seguridad de la carga. Busco a alguien menos incompetente al mando para que investigue\"."
+  ],
+  [
+    "event_MERCHANT_REQUEST_c1_choice",
+    "Sí."
+  ],
+  [
+    "event_MERCHANT_REQUEST_c2_choice",
+    "No."
+  ],
+  [
+    "event_MERCHANT_REQUEST_text",
+    "Llegas a un sector poblado. Un comerciante parece estar transmitiendo una petición general de ayuda dirigida a naves mercenarias. ¿Respondemos?"
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_BEAM_1_text",
+    "Al detectar una amenaza mayor —y una posible recompensa—, se vuelven contra tu nave y atacan."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_BEAM_2_text",
+    "Parece que los piratas no querían enfrentarse a alguien capaz de defenderse. Se marchan y te acercas para contactar a la nave civil."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_c1_choice",
+    "Ayudar a la nave civil."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_c1_text",
+    "Activas las armas y entablas combate con la nave pirata."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_c2_choice",
+    "No intervenir."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_c2_text",
+    "El combate los lleva fuera del alcance inmediato de tus escáneres; sin embargo, al cabo de un rato las llamadas de socorro cesan."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_c3_choice",
+    "(Armas mejoradas) Hacer un disparo de advertencia con tu arma más potente."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_text",
+    "La señal de la baliza de auxilio proviene de una nave civil. Parece que la persigue una nave pirata."
+  ],
+  [
+    "event_PIRATE_ESCAPE_text",
+    "La nave enemiga parece estar cargando su motor FTL. ¡Intenta escapar!"
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_RESULT_text",
+    "Con los piratas fuera, contactas a la estación. \"Agradecemos lo que hiciste, pero pronto llegará otra nave que quiera aprovecharse de nuestro aislamiento. Lamentamos no poder darte más\"."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c1_choice",
+    "Atacar a la nave pirata."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c1_text",
+    "\"¡Tú te lo buscaste!\". Se alejan del planeta y se acercan para atacar."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c2_choice",
+    "Ignorarlos."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c2_text",
+    "Simplemente no es posible salvar a todos los civiles afectados por esta guerra. Te preparas para saltar."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c3_choice",
+    "(Rayo incendiario) Mostrar a los piratas cómo intimidar a los colonos: ¡quemar sus cultivos!"
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c3_text",
+    "Los piratas observan mientras empiezas a incendiar los escasos cultivos. En unos instantes, el asentamiento se rinde y ofrece un tributo para que lo dejen en paz. Los piratas parecen impresionados."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c4_choice",
+    "(Bomba incendiaria) Mostrar a los piratas cómo intimidar a los colonos: incendiar sus precarias viviendas."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c4_text",
+    "Los piratas observan cómo teletransportas un explosivo incendiario al asentamiento. Mientras los colonos corren a apagar los incendios, sus rudimentarias defensas planetarias se apagan. Forzar su rendición fue ridículamente fácil, pero los piratas parecen impresionados con tus tácticas y aceptan compartir el 'tributo' del asentamiento."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_text",
+    "Los escáneres muestran un asentamiento remoto bloqueado por una nave pirata. La nave te envía un mensaje apresurado: \"¡No te metas, o después iremos por ti!... Concentren el fuego en...\"."
+  ],
+  [
+    "event_PIRATE_SURRENDER_CIVILAN_c1_choice",
+    "Contactar a la nave civil."
+  ],
+  [
+    "event_PIRATE_SURRENDER_CIVILAN_text",
+    "Los piratas no debían de estar totalmente decididos a continuar el ataque: han estado cargando su motor FTL. Saltan para alejarse, presumiblemente para reparar su nave."
+  ],
+  [
+    "event_PIRATE_SURRENDER_c1_choice",
+    "Aceptar su oferta."
+  ],
+  [
+    "event_PIRATE_SURRENDER_c2_choice",
+    "¡No aceptaremos su rendición!"
+  ]
+]

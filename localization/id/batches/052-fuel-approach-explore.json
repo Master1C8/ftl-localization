@@ -1,0 +1,198 @@
+[
+  [
+    "event_FUEL_APPROACH_ACCEPT_LIST_1_text",
+    "Mereka mendekati kapal Anda dan menurunkan sejumlah bahan bakar sambil berkata, \"Usahakan jangan kehabisan bahan bakar lagi. Zaman sekarang berbahaya; siapa tahu siapa yang bisa saja datang.\""
+  ],
+  [
+    "event_FUEL_APPROACH_ACCEPT_LIST_2_c1_choice",
+    "Berdagang dengan senang hati."
+  ],
+  [
+    "event_FUEL_APPROACH_ACCEPT_LIST_2_c2_choice",
+    "Tolak dengan sopan."
+  ],
+  [
+    "event_FUEL_APPROACH_ACCEPT_LIST_2_text",
+    "Mereka mendekat dan merapat ke kapal Anda. Di kapal, mereka mengajukan tawaran."
+  ],
+  [
+    "event_FUEL_APPROACH_ACCEPT_LIST_3_text",
+    "Saat kapal mereka tiba di sebelah kapal Anda, kaptennya melanjutkan, \"Ya, tentu kami akan membantu... Membantu membebaskan kalian dari kapal bagus itu!\" Sensor mendeteksi teleporter tersembunyi telah diaktifkan. Kapal kita diserbu!"
+  ],
+  [
+    "event_FUEL_APPROACH_ACCEPT_LIST_4_text",
+    "Saat mereka mendekat, Anda mendeteksi senjata mereka mulai mendapat daya. Tampaknya mereka berniat menyerang!"
+  ],
+  [
+    "event_FUEL_APPROACH_DECLINE_LIST_1_text",
+    "\"Kujamin kami tidak berniat buruk. Lihat, kami akan mengirim bahan bakar dengan kapal angkut.\" Sebuah kapal kecil merapat dan menurunkan sejumlah bahan bakar seperti yang mereka katakan. Mereka pergi sambil berkata, \"Tetap waspada, kawan.\""
+  ],
+  [
+    "event_FUEL_APPROACH_DECLINE_LIST_2_text",
+    "\"Sekarang tak ada yang percaya kepada siapa pun...\" Kapal itu melompat pergi."
+  ],
+  [
+    "event_FUEL_APPROACH_DECLINE_LIST_3_text",
+    "Mereka menjawab, \"Jaga jarak? Coba saja hentikan kami!\" Mereka menyalakan senjata dan bergerak maju."
+  ],
+  [
+    "event_FUEL_APPROACH_SCAN_LIST_1_text",
+    "Sensor menunjukkan kapal mereka tidak memiliki persenjataan kelas militer, bahkan senjata ringan sekalipun. Anda mengizinkan mereka merapat, dan mereka memberikan sejumlah bahan bakar sambil berkata, \"Aku ingat masa ketika kita tidak perlu begitu paranoid soal niat satu sama lain... Jaga diri.\""
+  ],
+  [
+    "event_FUEL_APPROACH_SCAN_LIST_2_c1_choice",
+    "Nyalakan senjata dan bersiap bertarung."
+  ],
+  [
+    "event_FUEL_APPROACH_SCAN_LIST_2_c2_choice",
+    "(Penyamaran) Aktifkan penyamaran dan keluar dari jangkauan pemindaian sebelum mereka sempat mengunci sasaran."
+  ],
+  [
+    "event_FUEL_APPROACH_SCAN_LIST_2_c2_text",
+    "Sistem penyamaran Anda yang sangat canggih memungkinkan Anda keluar dari jangkauan dengan mudah karena mereka masih berada di luar jangkauan tembak. Akhirnya kapal itu melompat pergi."
+  ],
+  [
+    "event_FUEL_APPROACH_SCAN_LIST_2_text",
+    "Sensor mendeteksi awak bersenjata dan persenjataan yang jauh melebihi batas legal untuk kapal sebesar itu. Ini pasti perangkap."
+  ],
+  [
+    "event_FUEL_APPROACH_c1_choice",
+    "Terima tawaran mereka dengan ramah."
+  ],
+  [
+    "event_FUEL_APPROACH_c2_choice",
+    "Minta mereka menjaga jarak."
+  ],
+  [
+    "event_FUEL_APPROACH_c3_choice",
+    "(Sensor Lanjutan) Lakukan pemindaian terperinci dengan sensor Anda sebelum menjawab."
+  ],
+  [
+    "event_FUEL_APPROACH_c4_choice",
+    "(Pemindai Jarak Jauh) Lakukan pemindaian terperinci sebelum menjawab."
+  ],
+  [
+    "event_FUEL_APPROACH_text",
+    "Sebuah kapal mendekat. Mereka menghubungi Anda dan berkata, \"Perlu bahan bakar? Kami akan bersiap merapat untuk membantu.\""
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_1_c1_choice",
+    "Dekati medan asteroid untuk memindainya."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_1_c2_choice",
+    "Hindari risikonya."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_1_text",
+    "Anda menemukan medan asteroid kecil di dekat suar."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_2_c1_choice",
+    "Tukar 20 rongsokan dengan 5 bahan bakar."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_2_c1_text",
+    "Anda melakukan pertukaran itu dengan senang hati."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_2_c2_choice",
+    "Tukar 10 rongsokan dengan 2 bahan bakar."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_2_c2_text",
+    "Bahan bakar ini tidak akan bertahan lama, tetapi Anda melakukan pertukaran itu dengan senang hati."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_2_c3_choice",
+    "Tukar 5 rongsokan dengan 1 bahan bakar."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_2_c3_text",
+    "Bahan bakar ini tidak akan bertahan lama, tetapi setidaknya Anda bisa melompat ke suar lain."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_2_c4_choice",
+    "Jangan berdagang."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_2_text",
+    "Anda menemukan pos kecil untuk pelancong setempat, tetapi tampaknya hanya sedikit kapal di daerah ini yang memakai penggerak FTL. Stok sel bahan bakar mereka sedikit dan harganya tinggi, tetapi orang yang membutuhkan tidak bisa pilih-pilih..."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_3_text",
+    "Tak ada kapal yang menjawab panggilan Anda, dan Anda tidak menemukan apa pun yang menarik."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_4_text",
+    "Anda tanpa sengaja masuk ke jangkauan pemindaian sebuah kapal pengintai otomatis kecil milik Pemberontak!"
+  ],
+  [
+    "event_FUEL_EXPLORE_c1_choice",
+    "Jelajahi daerah sekitar."
+  ],
+  [
+    "event_FUEL_EXPLORE_c2_choice",
+    "Tetap di dekat suar."
+  ],
+  [
+    "event_FUEL_EXPLORE_text",
+    "Meski kehabisan sel bahan bakar membuat kapal Anda tidak bisa melompat, mesin impuls masih bisa digunakan. Maukah Anda meluangkan waktu untuk menjelajahi sistem bintang terdekat?"
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_LIST_1_text",
+    "Para Engi menanggapi sinyal Anda. \"Identitas: Federasi. Galat I/O: Federasi = [void].\" Semua panggilan selanjutnya tidak dijawab."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_LIST_2_text",
+    "Para Engi tidak menjawab, tetapi bergerak untuk mencegat. Anda mendeteksi sinyal elektromagnetik abnormal di kapal mereka—seseorang telah memprogram ulang mereka untuk bertarung!"
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_LIST_3_c1_choice",
+    "Lakukan pertukaran."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_LIST_3_c1_text",
+    "Anda melakukan pertukaran, dan para Engi pergi tanpa berkata apa-apa lagi."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_LIST_3_c2_choice",
+    "Tolak."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_LIST_3_c2_text",
+    "Para Engi dengan dingin memutus komunikasi dan melanjutkan perjalanan."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_LIST_3_text",
+    "Para Engi menanggapi sinyal Anda. \"Kebutuhan Anda: bahan bakar. Kebutuhan unit ini: rongsokan. Pertukaran menguntungkan. Pertukaran diizinkan?\""
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_LIST_4_text",
+    "Setelah mengetahui kebutuhan Anda, para Engi dengan senang hati menawarkan sebagian cadangan bahan bakar mereka yang berlebih. Menakjubkan betapa tidak egoisnya makhluk robotik ini."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_c1_choice",
+    "Hubungi mereka."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_c2_choice",
+    "Abaikan mereka."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_c2_text",
+    "Mereka jelas sedang sibuk karena sama sekali tidak menyadari keberadaan kapal Anda."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_c3_choice",
+    "(Drone Perbaikan Lambung) Tawarkan bantuan memperbaiki lambung mereka."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_c3_text",
+    "Mereka menerima tawaran bantuan Anda dengan senang hati. Setelah drone selesai bekerja, mereka menyerahkan sejumlah bahan bakar sebagai balas jasa."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_text",
+    "Saat Anda melayang di antariksa, sebuah kapal Engi lewat. Dari saluran komunikasi mereka, terdengar seolah mereka sedang membahas perbaikan kapal."
+  ]
+]

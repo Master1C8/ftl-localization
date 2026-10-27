@@ -1,0 +1,190 @@
+[
+  [
+    "text_TRADER_CIV_1",
+    "Ajungi într-un port spațial liniștit și o altă navă din port te contactează imediat cu o „ofertă unică în viață!”"
+  ],
+  [
+    "text_TRADER_CIV_2",
+    "Faci saltul într-un sector plin de activitate civilă. În timp ce aștepți să se încarce propulsia FTL, cercetezi diferitele canale de reclame și îți atrage atenția un constructor de nave de pe piața gri."
+  ],
+  [
+    "text_TRADER_CIV_3",
+    "Imediat ce ajungi la această baliză, nava ta este inundată de transmisii publicitare de la negustorii din apropiere. Alegi una la întâmplare ca s-o examinezi în detaliu."
+  ],
+  [
+    "text_TRADER_CIV_4",
+    "În ciuda zonei pustii, un negustor și-a deschis un magazin la această baliză. Își prezintă oferta."
+  ],
+  [
+    "text_TRADER_CIV_5",
+    "La prima vedere, baliza pare să găzduiască o groapă de fiare vechi. O inspecție mai atentă dezvăluie însă o piață improvizată și dărăpănată. Un negustor are o ofertă care îți atrage atenția."
+  ],
+  [
+    "text_TRADER_CIV_6",
+    "Un comerciant și-a deschis o casă de amanet la această baliză obscură. S-ar putea să ofere ceva ce merită văzut."
+  ],
+  [
+    "text_TRAP_BEACON_TEXT_1",
+    "Ajungi la baliză și detectezi imediat o navă de pirați. Se pare că această baliză de ajutor era o capcană!"
+  ],
+  [
+    "text_TRAP_BEACON_TEXT_2",
+    "„Haha! Știam eu că va cădea cineva în capcana noastră mârșavă!” Se pare că această baliză de ajutor era doar o momeală pentru o ambuscadă a piraților."
+  ],
+  [
+    "text_TRAP_BEACON_TEXT_3",
+    "Cabina de pilotaj se luminează de semnale de avertizare. O navă din apropiere te țintește. Apelul de ajutor era o momeală pentru a atrage navele nebănuitoare în raza armelor. Te pregătești de luptă."
+  ],
+  [
+    "text_TRAP_BEACON_TEXT_4",
+    "Imediat ce ajungi la semnalul de ajutor, se trage spre nava ta. O capcană!"
+  ],
+  [
+    "event_BOSS_AUTOMATED_text",
+    "Se pare că această navă este echipată și cu un sistem avansat de inteligență artificială. Acum că echipajul a murit, acesta a preluat controlul!"
+  ],
+  [
+    "event_BOSS_DESTROYED_c1_text",
+    "Mulțumim că ai jucat! Ține minte că jocul este încă în versiune beta și nu am creat un deznodământ satisfăcător. Intră pe forumurile noastre ca să ne trimiți impresiile tale și să ne spui că l-ai terminat. Mulțumim!"
+  ],
+  [
+    "event_BOSS_DESTROYED_text",
+    "Explozia ei îți zguduie nava și te cutremuri de ușurare. Ai reușit. Federația este salvată...."
+  ],
+  [
+    "event_BOSS_ESCAPED_text",
+    "Tocmai când reușești în sfârșit să obții avantajul, găsește o cale să facă un salt FTL. Trebuie să continui asaltul!"
+  ],
+  [
+    "event_BOSS_SCOUT_RESCUE_LIST_1_text",
+    "Cei pe care i-ai salvat erau în principal refugiați care fugeau de conflict. Îți oferă mulțumiri sincere."
+  ],
+  [
+    "event_BOSS_SCOUT_RESCUE_LIST_2_text",
+    "Primești un apel: „Mulțumim! Nu e mult, dar putem repara câteva avarii înainte să faceți saltul în război. Mult noroc!”"
+  ],
+  [
+    "event_BOSS_SCOUT_RESCUE_LIST_3_text",
+    "Supraviețuitorii trimit un mesaj: „Mulțumim pentru sprijin, nu știu cât am mai fi putut rezista. Luați niște provizii, probabil că în acest punct nu vom mai avea nevoie de ele.”"
+  ],
+  [
+    "event_BOSS_SCOUT_RESCUE_c1_choice",
+    "Pregătește-te să lupți cu nava rebelă!"
+  ],
+  [
+    "event_BOSS_SCOUT_RESCUE_c1_text",
+    "Te apropii pentru a o intercepta."
+  ],
+  [
+    "event_BOSS_SCOUT_RESCUE_c2_choice",
+    "Nu este timp, pregătește-te de salt."
+  ],
+  [
+    "event_BOSS_SCOUT_RESCUE_c2_text",
+    "Încerci să nu te mai gândești la ororile războiului și să te concentrezi asupra misiunii."
+  ],
+  [
+    "event_BOSS_TEXT_1_text",
+    "A venit momentul... Nava-amiral rebelă. Dacă reușești să distrugi monstruozitatea asta, flota Federației va avea o șansă să supraviețuiască. Nu mai există cale de întoarcere!"
+  ],
+  [
+    "event_BOSS_TEXT_2_text",
+    "Urmărești nava-amiral și descoperi că este grav avariată din lupta precedentă. Scanările indică faptul că a redirecționat o cantitate considerabilă de energie către drone. Pregătește-te de luptă."
+  ],
+  [
+    "event_BOSS_TEXT_3_text",
+    "Nu știi sigur cum mai reușește să lupte după atâtea avarii. Se pare că a transferat energie către teleportor, dar și către... un fel de superarmă. Pregătește-te... acesta este momentul!"
+  ],
+  [
+    "event_FEDERATION_BASE_text",
+    "Ajungi lângă Baza Federației și găsești grosul flotei lor în confruntări cu forțele rebele. Rămâi în urmă, lângă partea îndepărtată a lunii, ca să eviți conflictul. Nu prea ai cum să ajuți în acea bătălie, iar misiunea ta deține cheia schimbării cursului războiului. Te pregătești să înfrunți Nava-amiral."
+  ],
+  [
+    "event_LAST_STAND_START_c1_c1_choice",
+    "Explică punctul slab al flotei inamice: Nava-amiral rebelă."
+  ],
+  [
+    "event_LAST_STAND_START_c1_c1_text",
+    "Tully răspunde: „S-a stabilit. Rebelii vor fi aici în câteva clipe. Vom face tot ce putem ca să le ținem navele de război la distanță, dar trebuie să reușiți să distrugeți această navă-amiral. Avanpostul la care vă aflați vă poate oferi reparații și combustibil, iar celelalte stații de reparații vă pot ajuta și ele. Mult noroc.”"
+  ],
+  [
+    "event_LAST_STAND_START_c1_choice",
+    "Explică-ți misiunea."
+  ],
+  [
+    "event_LAST_STAND_START_c1_text",
+    "Explicația ta este întâmpinată cu murmure de cinism și neîncredere printre ofițeri. Generalul Turzil al Brigăzii Engi ia cuvântul: „Informațiile sugerează o posibilă contramăsură pentru tehnologia rebelă. Riscăm totul sau nu salvăm pe nimeni.”"
+  ],
+  [
+    "event_LAST_STAND_START_text",
+    "Ajungi la un avanpost din apropierea Bazei Federației. Codurile tale de acces te trec de verificările inițiale de securitate, iar cineva din corpul ofițerilor stabilește o legătură directă cu sala de comandă a Bazei Federației. Amiralul Tully vorbește mai întâi: „Ce înseamnă asta?! Cine sunteți?”"
+  ],
+  [
+    "ship_BOSS_FLEETS_REBEL_deadCrew_text",
+    "Nu este timp să recuperezi materiale de pe nava inamică, dar echipajul tău a luat câteva materiale din apropiere. Pregătește-te de salt."
+  ],
+  [
+    "ship_BOSS_FLEETS_REBEL_destroyed_text",
+    "Nu este timp să recuperezi tot ce se poate din epavă, flota este încă în apropiere. Pregătește-te de salt!"
+  ],
+  [
+    "ship_BOSS_SCOUT_RESCUE_deadCrew_text",
+    "După înfrângerea navei rebele, recuperezi rapid ce poți și te apropii pentru a-i contacta prada."
+  ],
+  [
+    "ship_BOSS_SCOUT_RESCUE_destroyed_c1_choice",
+    "Contactează supraviețuitorii."
+  ],
+  [
+    "ship_BOSS_SCOUT_RESCUE_destroyed_text",
+    "După distrugerea navei rebele, poți contacta în voie potențiala sa victimă."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_1",
+    "Senzorii indică semnele unei bătălii uriașe în apropiere, dar împrejurimile imediate par liniștite. Încerci să nu atragi atenția și să te ții departe de lupte."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_2",
+    "La sosire, găsești două flote încleștate în luptă. Senzorii urmăresc amploarea carnagiului. Aștepți în tăcere să se încarce Propulsorul FTL, știind că singurul mod de a ajuta este să-ți îndeplinești misiunea."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_3",
+    "O bătălie face ravagii în depărtare. Senzorii sugerează prezența multor capsule de salvare vulnerabile, dar știi că nu te poți opri să ajuți. Misiunea este mai presus de orice."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_4",
+    "O bătălie continuă să facă ravagii în depărtare. Oricât ai vrea să ajuți în luptă, știi cât de importantă este misiunea ta."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_5",
+    "Nu ai nevoie de Senzori avansați ca să-ți dai seama că se desfășoară o bătălie. Privești în tăcere pe fereastră, așteptând saltul. Nu ai cum să ajuți în această luptă."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_6",
+    "Două flote trag salve una asupra celeilalte. Din fericire, nimeni nu pare interesat de nava ta. Te pregătești să faci încă un salt."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_FIGHT_1",
+    "Ajungi în mijlocul unei bătălii furibunde. Ambele tabere suferă pierderi grele. O mică escadrilă trece pe lângă tine, iar o navă de luptă se desprinde și se îndreaptă spre poziția ta."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_FIGHT_2",
+    "Două flote se luptă în apropiere. Încerci să ocolești marginile bătăliei și să rămâi în afara razei armelor, dar o navă rebelă de recunoaștere te observă și se apropie."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_FIGHT_3",
+    "Este greu de spus cine câștigă bătălia din apropiere. Înainte să ai ocazia să-ți dai seama, o navă de luptă se apropie să atace."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_FIGHT_4",
+    "Amploarea distrugerilor din depărtare aproape că îți taie răsuflarea. Din păcate, rolul tău de observator independent nu durează prea mult!"
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_FIGHT_5",
+    "Distrugerile din depărtare aproape că inspiră venerație. Totuși, revii brusc la realitate când Senzorii indică faptul că ești sub atac."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_FIGHT_6",
+    "Nu ai deloc timp să te preocupe bătălia din depărtare. Lupta vine spre tine foarte repede!"
+  ]
+]

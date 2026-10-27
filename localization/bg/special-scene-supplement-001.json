@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "locale": "bg",
+  "status": "reviewed",
+  "supplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "glossarySha256": "bc18f1a445430db0abbaa799f595eceb141ed83c89c95540b4f532e9146897b7",
+  "sourceInventoryChanged": false,
+  "cases": [
+    {
+      "id": "ftl-humanitis-cult-wordplay",
+      "reviewed": true,
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[350]/text()",
+          "target": "Попадате на цивилен кораб с човешки екипаж, който се готви да напусне сектора. Получавате съобщение: „Махаме се оттук! Някаква секта бръщолевеше за разпространението на болестта човекит. Нахлуха със сила на кораба ни и се опитаха да отворят всичките ни въздушни шлюзове с викове: „Пречистете се!“ Нима вече никъде не е безопасно?“"
+        }
+      ],
+      "understandingAndEffect": "The invented lowercase disease name човекит combines човек (Human species) with the Bulgarian disease suffix -ит. It remains the violent cult's reported accusation, never a confirmed diagnosis. All airlocks and the unsuccessful/attempted opening remain explicit.",
+      "identityAndAdapterContract": "Display-only text_NOTHING_LANIUS_6 in NOTHING_LANIUS textList[3]; retain its stable text ID, weighted references and every XML control. The scalar byte-span text writer can carry this wording without lookup/input adaptation.",
+      "positiveAcceptance": [
+        "The civilian Human ship is the victim; the cult boards by force.",
+        "The cult attempts to open ALL airlocks while shouting a purge command.",
+        "The report includes the sector departure and the final question about safety."
+      ],
+      "negativeAcceptance": [
+        "Reject a narrator-confirmed epidemic or loss of the Human pun.",
+        "Reject reversed agency, completed opening, a single airlock or a softened nonviolent visit."
+      ],
+      "runtimeStatus": "not-run"
+    }
+  ],
+  "knownSourceFindings": [
+    {
+      "id": "TH-SOURCE-001",
+      "status": "adjudicated-preserve-source-with-unverified-native-effect",
+      "sourceEvidence": "The pinned XML uses modifyPursuit +1 for FUEL_FLEET_DISTRESS and -1 for FUEL_FLEET_DELAY; source text variants describe tracking difficulty/delay. Native engine interpretation and reachability were not run.",
+      "decision": "Keep the canonical English meaning and all original XML controls, signs and branch identities. This is a recorded source/engine uncertainty, not permission to reverse target wording or repair the game. Faithful text is not blocked solely by this known source uncertainty.",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[1585]/text()",
+        "data/text_events.xml#/FTL[1]/text[1586]/text()",
+        "data/text_events.xml#/FTL[1]/text[1587]/text()",
+        "data/text_events.xml#/FTL[1]/text[1588]/text()",
+        "data/text_events.xml#/FTL[1]/text[1589]/text()",
+        "data/text_events.xml#/FTL[1]/text[1590]/text()",
+        "data/text_events.xml#/FTL[1]/text[1591]/text()"
+      ]
+    }
+  ],
+  "mandatoryAdditionalIds": [
+    "data/text_events.xml#/FTL[1]/text[350]/text()",
+    "data/text_events.xml#/FTL[1]/text[1585]/text()",
+    "data/text_events.xml#/FTL[1]/text[1586]/text()",
+    "data/text_events.xml#/FTL[1]/text[1587]/text()",
+    "data/text_events.xml#/FTL[1]/text[1588]/text()",
+    "data/text_events.xml#/FTL[1]/text[1589]/text()",
+    "data/text_events.xml#/FTL[1]/text[1590]/text()",
+    "data/text_events.xml#/FTL[1]/text[1591]/text()"
+  ],
+  "authorModel": "gpt-6.1-sol",
+  "reasoningEffort": "high",
+  "reviewScope": "Actual complete English paragraph, target wording and textList[3] XML read by the author; preparatory review, not full semantic audit or independent acceptance."
+}

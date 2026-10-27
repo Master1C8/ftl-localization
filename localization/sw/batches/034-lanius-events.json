@@ -1,0 +1,162 @@
+[
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_2_text",
+    "Inaonekana meli iliyokuwa ikishambuliwa ilikuwa meli ya sayansi. Wanakushukuru kwa kuwaokoa na kutoa zawadi ndogo."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_3_text",
+    "Inaonekana wahudumu hawakuokoka shambulio. Unachukua unachoweza kutoka kwenye mabaki ya meli."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_4_c1_choice",
+    "Kapteni anajitolea kuweka kifaa kwenye meli yako."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_4_text",
+    "Wanajibu, \"Ni vizuri mlifika wakati huo; la sivyo tungekuwa tumekufa sasa. Mimi ni fundi wa meli na ningependa kuwasaidia kama mlivyonisaidia.\""
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_5_text",
+    "\"Sekta hii imekuwa hatari zaidi na zaidi kwa marafiki wa Shirikisho. Nafikiri wahudumu wangu wanaweza kukarabati sehemu ya uharibifu wa ganda lenu kama shukrani.\""
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_6_text",
+    "Meli ya raia ilifanya uamuzi wa busara wa kurudi nyuma haraka ulipokuwa ukiishughulisha meli adui."
+  ],
+  [
+    "ship_LANIUS_AUTO_REBEL_deadCrew_text",
+    "Hakuna ishara nyingine za uhai zinazogunduliwa kwenye meli ya Lanius. Unaelekea kuichunguza meli otomatiki ya Waasi iliyokuwa ikifyonzwa."
+  ],
+  [
+    "ship_LANIUS_AUTO_REBEL_destroyed_text",
+    "Meli ya Lanius inavunjika vipande. Unaelekea kuichunguza meli otomatiki ya Waasi iliyokuwa ikifyonzwa."
+  ],
+  [
+    "ship_LANIUS_AUTO_REBEL_gotaway_text",
+    "Meli ya Lanius imetoroka. Unaelekea kuichunguza meli otomatiki ya Waasi iliyokuwa ikifyonzwa."
+  ],
+  [
+    "ship_LANIUS_BOARDERS_PDS_deadCrew_text",
+    "Hakuna ishara nyingine za uhai zinazogunduliwa kwenye meli ya Lanius. Unaamua kukusanya vifaa vyake nafasi itakapopatikana."
+  ],
+  [
+    "ship_LANIUS_BOARDERS_PDS_destroyed_text",
+    "Meli inavunjika vipande. Unaamua kukusanya vifaa vyake nafasi itakapopatikana."
+  ],
+  [
+    "ship_LANIUS_FUELING_STATION_SHIP_deadCrew_text",
+    "Hakuna ishara zozote za uhai zilizobaki melini. Unaondoa vifaa vyenye manufaa."
+  ],
+  [
+    "ship_LANIUS_FUELING_STATION_SHIP_destroyed_c1_choice",
+    "Chunguza jukwaa la kujazia mafuta."
+  ],
+  [
+    "ship_LANIUS_FUELING_STATION_SHIP_destroyed_text",
+    "Meli inalipuka na kuacha mkusanyiko wa vyuma chakavu vyenye manufaa."
+  ],
+  [
+    "ship_LANIUS_HARVESTER_SHIP_deadCrew_text",
+    "Hakuna ishara zozote za uhai zilizobaki melini. Unaondoa vifaa vyenye manufaa."
+  ],
+  [
+    "ship_LANIUS_HARVESTER_SHIP_destroyed_c1_choice",
+    "Chunguza mabaki."
+  ],
+  [
+    "ship_LANIUS_HARVESTER_SHIP_destroyed_text",
+    "Meli inalipuka na kuacha mkusanyiko wa vyuma chakavu vyenye manufaa."
+  ],
+  [
+    "ship_LANIUS_MANTIS_DISTRESS_SHIP_deadCrew_text",
+    "Hakuna ishara zozote za uhai zilizobaki melini. Unaondoa vifaa vyenye manufaa."
+  ],
+  [
+    "ship_LANIUS_MANTIS_DISTRESS_SHIP_destroyed_c1_choice",
+    "Wasiliana na Mantis."
+  ],
+  [
+    "ship_LANIUS_MANTIS_DISTRESS_SHIP_destroyed_text",
+    "Meli inalipuka na kuacha mkusanyiko wa vyuma chakavu vyenye manufaa."
+  ],
+  [
+    "ship_LANIUS_SLUG_DISTRESS_SHIP_deadCrew_text",
+    "Hakuna ishara zozote za uhai zilizobaki melini. Unaondoa vifaa vyenye manufaa."
+  ],
+  [
+    "ship_LANIUS_SLUG_DISTRESS_SHIP_destroyed_c1_choice",
+    "Wasiliana na Slug."
+  ],
+  [
+    "ship_LANIUS_SLUG_DISTRESS_SHIP_destroyed_text",
+    "Meli inalipuka na kuacha mkusanyiko wa vyuma chakavu vyenye manufaa."
+  ],
+  [
+    "ship_PIRATE_CIVILIAN_LANIUS_deadCrew_text",
+    "Hakuna ishara nyingine za uhai zinazogunduliwa kwenye meli ya maharamia. Unaharakisha kuwasiliana na meli ya raia."
+  ],
+  [
+    "ship_PIRATE_CIVILIAN_LANIUS_destroyed_c1_choice",
+    "Wasiliana na meli ya raia."
+  ],
+  [
+    "ship_PIRATE_CIVILIAN_LANIUS_destroyed_text",
+    "Meli ya maharamia inavunjika vipande. Unaharakisha kuwasiliana na meli ya raia."
+  ],
+  [
+    "text_LANIUS_PIRATE_CIVILIAN_TEXT_1",
+    "Unagundua kiwanda kilichotelekezwa cha uchimbaji madini ambacho Lanius wanaendelea 'kujitwalia'. Hata hivyo, unapokea mwito mara moja kutoka kwenye meli ya usafiri ya raia, \"Msaada! Tulikuwa tukijaribu kutoroka kabla Lanius hawajafika, tukakamatwa na maharamia!\" Unaona meli moja pekee ya maharamia ikivamia meli ya raia."
+  ],
+  [
+    "text_LANIUS_PIRATE_CIVILIAN_TEXT_2",
+    "Meli ya maharamia inaibuka kutoka mafichoni baada ya wewe na meli nyingine kufika kwa mruko katika eneo hilo. Vihisi vinaonyesha kwamba maharamia walichanganua haraka mfumo wa silaha wa meli yako kabla ya kwenda kuifuatilia meli ya raia isiyo na silaha."
+  ],
+  [
+    "text_LANIUS_PIRATE_CIVILIAN_TEXT_3",
+    "Meli ya maharamia inazifyatulia meli ndogo zilizotia nanga kwenye kituo cha kujazia mafuta. Wanatangaza kwenye njia ya mawasiliano ya bendi pana. Unasikia sehemu ya maneno ya kapteni anayefoka kwa kasi, \"...niliwaona mkifanya biashara na wakusanyaji wale walaaniwa wa mabaki. Nitawaonyesha kinachotokea mnapojaribu kuuza kwa bei nafuu kuliko genge la Jitu Jekundu!\""
+  ],
+  [
+    "text_LANIUS_PIRATE_FIGHT_TEXT_1",
+    "Meli ya maharamia inaonekana kutishia meli ndogo ya wakimbizi karibu na kinara. Inapokuona ukifika kwa mruko, inageuka kukukaribia. Meli ya raia haipotezi muda na inaondoka kwa mruko, lakini hilo linaonekana kuimarisha tu azma ya haramia."
+  ],
+  [
+    "text_LANIUS_PIRATE_FIGHT_TEXT_2",
+    "Meli iliyoboreshwa ya maharamia imesimama miongoni mwa mabaki ya meli kadhaa za Lanius. Inakuita, \"Wahuni hawa wanadhani wanaweza kuingia tu hapa katika sekta yetu wanavyotaka? Wanakera, si ndiyo? Basi, nina hakika unajua utaratibu, tuanze.\""
+  ],
+  [
+    "text_LANIUS_PIRATE_FIGHT_TEXT_3",
+    "Mabaki ya meli kadhaa za kivita yametapakaa kuzunguka kinara. Unapokaribia eneo hilo, meli ya maharamia inajisukuma katikati ya magofu ya meli ili kushambulia. Bila shaka inatumia metali kuwavuta Lanius kwenye mtego."
+  ],
+  [
+    "text_LANIUS_PIRATE_FIGHT_TEXT_4",
+    "Meli ya maharamia inayofanya doria katika sekta hii imekuwa na shughuli nyingi. Mabaki ya meli kadhaa za upelelezi za Waasi na angalau meli moja ya raia yametapakaa eneo hilo. \"Karibu, karibu, kuna nafasi ya mwingine mmoja!\" Haramia mwenye kujiamini kupita kiasi anakuita huku akichaji silaha zake na kuja kushambulia."
+  ],
+  [
+    "text_LANIUS_PIRATE_FIGHT_TEXT_5",
+    "Haramia anakuona kabla hujamwona... jiandae kwa pambano!"
+  ],
+  [
+    "text_LANIUS_REBEL_FIGHT_TEXT_1",
+    "Unafika na kuona meli kadhaa za Waasi zikijaribu kuzishawishi meli za wakusanyaji wa mabaki wa Lanius ziache \"kujitwalia\" kituo chao cha mbele. Meli ya doria ya Waasi inayopita inakuona na kuja kukuzuia."
+  ],
+  [
+    "text_LANIUS_REBEL_FIGHT_TEXT_2",
+    "Meli ya upelelezi ya Waasi inafanya doria karibu na kinara. \"Hah! Nilijua utajaribu kujipenyeza kupitia sekta hii mara tu niliposikia imekuwa hatari. Jisalimishe!\""
+  ],
+  [
+    "text_LANIUS_REBEL_FIGHT_TEXT_3",
+    "Unanasa mazungumzo kati ya doria ya Waasi na koloni la binadamu la uchimbaji madini, \"... tunaelewa mna hofu lakini ripoti zote zinaonyesha kwamba washenzi hao wa metali hulenga makazi yaliyotelekezwa pekee. Kama tungehamisha makundi yetu ya meli kwa kufuata kila ombi kutoka maeneo ya mbali... subiri, kile ni nini...\" Kabla hujaitikia, njia ya mawasiliano inakatika na meli ya Waasi inakuja kushambulia."
+  ],
+  [
+    "text_LANIUS_REBEL_FIGHT_TEXT_4",
+    "Unafika kwenye kinara na kuona meli ndogo ya Waasi ikiwafukuza wakusanyaji wa mabaki wa Lanius kutoka kwenye meli ya kivita ya Waasi iliyoharibika. Mara tu Waasi wanapokuona na kuja kushambulia, meli za Lanius zinarudi kwenye windo lao kama nzi kwenye takataka."
+  ],
+  [
+    "text_LANIUS_REBEL_FIGHT_TEXT_5",
+    "Mtu wa Waasi anakutumia ujumbe. \"Nani angedhani kwamba meli inayotafutwa zaidi katika roboduara hii ingepita tu karibu na kituo changu? Jiandae kukutana na muumba wako.\""
+  ],
+  [
+    "text_LANIUS_REBEL_FIGHT_TEXT_6",
+    "Unafika karibu wakati uleule kabisa na meli ya Waasi. Ni vigumu kujua nani ameshangaa zaidi, lakini hakuna chaguo ila kupigana."
+  ]
+]

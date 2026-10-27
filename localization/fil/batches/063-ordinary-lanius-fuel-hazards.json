@@ -1,0 +1,94 @@
+[
+  [
+    "event_LANIUS_ESCAPE_1_text",
+    "Sinimulan ng barkong Lanius na ihanda ang Makina ng FTL nito para sa pagtalon. Mukhang ayaw na nilang lumaban."
+  ],
+  [
+    "event_LANIUS_ESCAPE_2_text",
+    "Ipinapakita ng mga scanner na naghahanda nang tumalon ang barkong Lanius. Huwag silang hayaang makatakas!"
+  ],
+  [
+    "event_LANIUS_FIGHT_ASTEROID_text",
+    "Mukhang inilagay ang beacon na ito sa loob ng kumpol ng mga asteroid upang marating ang isang pamayanan ng pagmimina. Ngunit nabaklas na ng ilang Lanius na nangunguha ng mga tira-tirang materyales ang kalahati ng pamayanan. Lumapit ang kanilang kasamang barkong militar upang takutin ka at paalisin."
+  ],
+  [
+    "event_LANIUS_FIGHT_PULSAR_text",
+    "Mukhang may isang uri ng istasyon ng pananaliksik malapit sa pulsar, bagaman mahirap matiyak dahil natunaw na ang isang bahagi nito. Lumapit upang harangin ka ang barkong Lanius na nagtatrabaho rito, na lubos na walang kamalay-malay sa banta ng mga pulsong elektromagnetiko."
+  ],
+  [
+    "event_LANIUS_FREE_STUFF_text",
+    "May nadatnan kang lubhang napinsalang barkong Lanius. Tumalon ito palayo pagkakita sa iyo. Sa pagtingin mo sa paligid, natuklasan mo ang ilang nawasak na awtomatikong barko ng mga Rebelde. Marahil ay matindi ang naging labanan. Kumuha ka ng iskrap mula sa mga natira."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_END_text",
+    "Mukhang hindi interesado ang mga Lanius sa mga reserbang gatong ng istasyon, at marami pang natitirang gatong. Kinuha mo ang kayang dalhin ng iyong barko at naghanda kang tumalon sa susunod na beacon."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_1_text",
+    "Biglang umilaw ang mga babala sa panel ng iyong barko - may butas sa kaha! Nasa plataporma ang mga Lanius at ngayon ay nasa loob na sila ng iyong barko. Lumitaw ang isang nakatagong kruser!"
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_2_text",
+    "Ang inakala mong sandaling pahinga ay naging bitag ng mga Lanius... ang unang babala ay pagsabog mula sa iyong silid ng mga makina, at ilang sandali pa ay may natukoy na barkong Lanius sa saklaw ng mga sensor!"
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_c2_choice",
+    "(Pinahusay na mga Sensor) Muling mag-scan sa pinakamataas na sensitibidad."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_c2_text",
+    "Nagsagawa ka ng dagdag at mas nakatutok na pag-scan at natuklasang may hindi pa nakukuhang gatong sa isa sa mga karagdagang plataporma ng pagkarga ng gatong."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_c3_choice",
+    "(Mas Mahusay na mga Sensor) Muling mag-scan sa pinakamataas na sensitibidad."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_c3_text",
+    "Nagsagawa ka ng dagdag at mas nakatutok na pag-scan at natuklasang may hindi pa nakukuhang gatong at mga piyesa ng drone sa isa sa mga karagdagang plataporma ng pagkarga ng gatong."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_text",
+    "Walang sumasagot sa iyong pagtawag. Nagsagawa ka ng ilang pag-scan at natuklasang kamakailan ay inabandona ang istasyon, walang dudang dahil sa banta ng mga Lanius. Inubos mo ang kanilang mga reserbang gatong bago umalis."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c1_choice",
+    "Tawagan ang plataporma at subukang makipag-usap."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c1_text",
+    "May matinis na ingay mula sa iyong sistema ng komunikasyon, at biglang naputol ang pagsasahimpapawid. Biglang nagsimulang gumalaw ang plataporma, at nabunyag na isa pala itong barkong Lanius!"
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_c1_choice",
+    "Magpadala ng senyas para magpakarga ng gatong."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_c2_choice",
+    "(Mga Pintong Panangga) Siguruhing nakasara ang iyong mga pintong panangga - mas mabuting maging ligtas habang nakadaong."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_c2_text",
+    "Iniligtas ka ng iyong pinatibay na mga pinto mula sa tangkang pananambang ng mga Lanius, na nagkumpol sa paligid ng mga pinto at kaha at sinubukang kainin ang iyong barko. Walang awa mo silang nilipol nang paisa-isa gamit ang iyong mga sandata, pagkatapos ay kinontrol ang istasyon at kinuha ang mga reserbang gatong nito."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_choice",
+    "Dumaong sa plataporma."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_text",
+    "Pumasok ang iyong barko sa isa sa mga daungan ng istasyon ng gatong, na ikinagalak mo dahil makapagpapahinga na."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c3_choice",
+    "Huwag pansinin ang plataporma."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c3_text",
+    "Pinabayaan mo ang plataporma at naghanda kang tumalon."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_text",
+    "May natukoy kang plataporma ng pagkarga ng gatong malapit sa beacon, bagaman magulo ang senyas ng pagsasahimpapawid nito at hindi mo maunawaan ang mensahe."
+  ]
+]

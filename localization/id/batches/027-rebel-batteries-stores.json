@@ -1,0 +1,186 @@
+[
+  [
+    "event_REBEL_AUTO_PDS_c1_choice",
+    "Bersiap bertarung."
+  ],
+  [
+    "event_REBEL_AUTO_PDS_c2_choice",
+    "(Peretasan Sederhana) Kacaukan sasaran Baterai Antikapal."
+  ],
+  [
+    "event_REBEL_AUTO_PDS_c2_text",
+    "Anda menemukan kelemahan pada satelit pembidik. Awak Anda berhasil meluncurkan drone peretasan untuk mengacaukan sinyal penguncian ASB secara berkala. Kini baterai itu seharusnya sesekali menembaki kapal Pemberontak."
+  ],
+  [
+    "event_REBEL_AUTO_PDS_c3_choice",
+    "(Peretasan Lanjutan) Ambil alih sasaran ASB."
+  ],
+  [
+    "event_REBEL_AUTO_PDS_c3_text",
+    "Anda menemukan kelemahan pada satelit pembidik. Awak Anda berhasil meluncurkan drone peretasan yang ditingkatkan untuk mengganti penguncian sasaran ASB. Baterai itu akan beralih menembaki kapal Pemberontak!"
+  ],
+  [
+    "event_REBEL_PDS_c1_choice",
+    "Bersiap bertarung."
+  ],
+  [
+    "event_REBEL_PDS_c2_choice",
+    "(Peretasan Sederhana) Kacaukan sasaran Baterai Antikapal."
+  ],
+  [
+    "event_REBEL_PDS_c2_text",
+    "Anda menemukan kelemahan pada satelit pembidik. Awak Anda berhasil meluncurkan drone peretasan untuk mengacaukan matriks pembidik Baterai Antikapal. Kini baterai itu seharusnya juga menembaki kapal Pemberontak."
+  ],
+  [
+    "event_REBEL_PDS_c3_choice",
+    "(Peretasan Lanjutan) Ganti sasaran Baterai Antikapal."
+  ],
+  [
+    "event_REBEL_PDS_c3_text",
+    "Anda menemukan kelemahan pada satelit pembidik. Awak Anda berhasil meluncurkan drone peretasan yang ditingkatkan untuk mengganti matriks pembidik Baterai Antikapal. Baterai itu akan beralih menembaki kapal Pemberontak!"
+  ],
+  [
+    "event_STORE_REBELSIDE_SEARCH_1_text",
+    "Anda menemukan satu toko yang menanggapi panggilan Anda: \"Jangan buka saluran pita lebar apa pun. Kami mau menjual kepada Anda, tetapi kami tidak ingin menarik perhatian.\""
+  ],
+  [
+    "event_STORE_REBELSIDE_SEARCH_2_text",
+    "Pencarian pasar yang bersahabat tidak membuahkan hasil, tetapi setelah beberapa saat sebuah pesawat ulang-alik kecil mendekat. Mereka melepaskan sejumlah perbekalan ke arah Anda dengan pesan, \"Tidak semua dari kami bersahabat dengan armada Pemberontak. Tetaplah tegar.\""
+  ],
+  [
+    "event_STORE_REBELSIDE_SEARCH_3_text",
+    "Tampaknya Anda berbicara dengan pihak yang salah saat mencari toko. Alarm berbunyi dan Anda mendeteksi kapal otomatis Pemberontak bergerak untuk menyerang."
+  ],
+  [
+    "event_STORE_REBELSIDE_c1_choice",
+    "Cari toko yang bersedia menjual kepada Anda."
+  ],
+  [
+    "event_STORE_REBELSIDE_c2_choice",
+    "Pergi."
+  ],
+  [
+    "event_STORE_REBELSIDE_c2_text",
+    "Anda memutuskan untuk tidak menguji keberuntungan dan melanjutkan perjalanan."
+  ],
+  [
+    "event_STORE_REBELSIDE_c3_choice",
+    "(Kendali Pikiran) Ubah pendapat si pembuat pengumuman."
+  ],
+  [
+    "event_STORE_REBELSIDE_c3_text",
+    "Anda menemukan sumber pengumuman itu dan 'meyakinkan' pembicaranya untuk menarik pernyataan sebelumnya. Semoga Anda punya cukup waktu untuk berbelanja sebelum dia menyadari apa yang baru saja terjadi."
+  ],
+  [
+    "event_STORE_REBELSIDE_c4_choice",
+    "(Kendali Pikiran Ditingkatkan) Ubah pendapat si pembuat pengumuman."
+  ],
+  [
+    "event_STORE_REBELSIDE_c4_text",
+    "Anda menemukan sumber pengumuman itu dan 'meyakinkan' pembicaranya untuk menarik pernyataan sebelumnya. Dia juga meminta maaf dengan menawarkan perbekalan gratis. Semoga Anda punya cukup waktu untuk berbelanja sebelum dia menyadari apa yang baru saja terjadi."
+  ],
+  [
+    "event_STORE_REBELSIDE_c5_choice",
+    "(Kendali Pikiran Lanjutan) Ubah pendapat si pembuat pengumuman."
+  ],
+  [
+    "event_STORE_REBELSIDE_c5_text",
+    "Anda menemukan sumber pengumuman itu dan 'meyakinkan' pembicaranya untuk menarik pernyataan sebelumnya. Dia juga meminta maaf dengan menawarkan banyak perbekalan gratis. Semoga Anda punya cukup waktu untuk berbelanja sebelum dia menyadari apa yang baru saja terjadi."
+  ],
+  [
+    "event_STORE_REBELSIDE_text",
+    "Anda menemukan stasiun perdagangan besar. Namun, begitu Anda mendekat, peringatan disiarkan kepada semua kapal di wilayah itu: \"Jangan berhubungan dengan simpatisan Federasi itu. Semua yang menentang Pemberontak akan dihukum.\""
+  ],
+  [
+    "text_PIRATE_PULSAR_TEXT_1",
+    "Sensor mendadak kacau saat mendeteksi pulsar di dekat Anda. Ketika Anda mencoba mengalibrasi ulang penggerak FTL, kapal bajak laut diam-diam mendekati kapal Anda sambil mengisi daya senjata. Bersiaplah bertarung!"
+  ],
+  [
+    "text_PIRATE_PULSAR_TEXT_2",
+    "Saat tiba, Anda melihat pulsar memenuhi layar pandang. Sebuah siluet kecil melintas di depan bintang itu. Sebelum Anda sempat memikirkan apa itu, sinyal peringatan berbunyi. Tampaknya sebuah kapal berada di jalur untuk menembak!"
+  ],
+  [
+    "text_PIRATE_PULSAR_TEXT_3",
+    "Sebuah stasiun penelitian kecil mengorbit pulsar di dekat Anda. Sebagian besar stasiun itu tampak terbengkalai, tetapi Anda mendeteksi lonjakan energi begitu masuk jangkauan pemindaian. Sebuah kapal tempur kecil meluncur dari stasiun itu. Bajak laut!"
+  ],
+  [
+    "text_REBEL_AUTO_PDS_TEXT_1",
+    "Begitu Anda tiba, berbagai alarm berbunyi. Sebuah kapal otomatis yang bermusuhan terdeteksi dan Baterai Antikapal mulai menembak. Ini pertanda buruk!"
+  ],
+  [
+    "text_REBEL_PDS_TEXT_1",
+    "Anda terkejut menemukan pangkalan garis depan Pemberontak di planet ini. Kapal patroli bergerak untuk mencegat dan sensor menunjukkan Baterai Antikapal akan segera menembak. Kita harus keluar dari sini!"
+  ],
+  [
+    "text_REBEL_PULSAR_TEXT_1",
+    "Seorang kapten Pemberontak muncul di layar. \"Kukira kami ditakdirkan bertugas di pelosok selamanya. Inilah kesempatanku merebut kembali kepercayaan Komando! Isi daya senjata!\""
+  ],
+  [
+    "text_REBEL_PULSAR_TEXT_2",
+    "Sebuah stasiun penelitian kecil Pemberontak menghadap bintang yang berdenyut. Sebelum Anda sempat bereaksi, kapal Pemberontak melihat Anda dan bergerak menyerang."
+  ],
+  [
+    "text_REBEL_PULSAR_TEXT_3",
+    "Anda tiba di suar yang jarang digunakan di dekat pulsar. Tak lama kemudian, sebuah kapal Pemberontak kebetulan melompat ke dekat Anda. Tampaknya Anda harus bertarung."
+  ],
+  [
+    "event_OVERRIDE_FEDERATION_BASE_ASSIST_1_text",
+    "Saat tiba di sektor ini, Anda melihat sebuah pos kecil dihujani tembakan oleh drone otomatis. Pasti inilah pangkalan Federasi yang pernah diberitahukan kepada Anda!"
+  ],
+  [
+    "event_OVERRIDE_FEDERATION_BASE_ASSIST_3_text",
+    "Saat tiba di sektor ini, Anda melihat pos Federasi ditembaki beberapa kapal Pemberontak. Namun, ketika Anda mendekat, pihak pos itu mengaktifkan Baterai Antikapal mereka dan melumpuhkan dua kapal yang lebih kecil. Anda melesat untuk membantu, menumbangkan pemimpin skuadron itu."
+  ],
+  [
+    "event_OVERRIDE_FEDERATION_BASE_ASSIST_4_text",
+    "Saat tiba di sektor ini, Anda melihat pos kecil Federasi menggunakan Baterai Antikapal untuk menembaki drone otomatis. Puing-puing kapal lain berserakan di sekitar. Tampaknya bagian terberat pertempuran sudah berlalu. Anda mendekat untuk membantu."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_deadCrew_text",
+    "Setelah awaknya mati, Anda membongkar kapal itu menjadi rongsokan."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_destroyed_text",
+    "Anda mengambil rongsokan dari puing-puing itu."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_escape_text",
+    "Setelah melihat skuadronnya dihancurkan, tampaknya pemimpin mereka bersiap berbalik dan melarikan diri."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_gotaway_c1_text",
+    "Setelah ancaman berlalu, Anda menghubungi pos Federasi. Mereka menjawab, \"Lokasi kami sudah terbongkar! Ambil semua yang bisa dibawa dan tolong turunkan para penyintas kami di stasiun berikutnya.\" Seorang prajurit menawarkan diri untuk tetap tinggal dan bertempur."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_gotaway_text",
+    "Kapal Pemberontak itu melompat pergi."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_LIST_1_text",
+    "Anda berhasil mengambil banyak data tentang suar di sekitar dari kapal pengintai itu sebelum membongkarnya menjadi rongsokan."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_LIST_2_text",
+    "Anda menemukan bahwa kapal itu memiliki cara bawaan untuk memperingatkan armada Pemberontak saat berpapasan dengan kapal Anda. Anda memasukkan data palsu tentang keberadaan kapal Anda yang seharusnya membuat armada itu kehilangan jejak untuk sementara."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_c1_choice",
+    "Lawan kapal itu."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_c1_text",
+    "Anda menyalakan senjata, yang segera menarik perhatian kapal itu."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_c2_choice",
+    "Biarkan mereka."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_c2_text",
+    "Bantuan apa pun yang bisa diberikan kapal pengintai yang lumpuh itu tidak sepadan dengan risiko melawan Lanius lagi. Anda bersiap melanjutkan perjalanan."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_text",
+    "Anda menemukan kapal Lanius yang sedang menyerap kapal pengintai otomatis Pemberontak. Jika Anda mengusir Lanius itu, mungkin kapal pengintainya masih bisa dimanfaatkan."
+  ]
+]

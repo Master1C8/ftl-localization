@@ -1,0 +1,170 @@
+[
+  [
+    "event_BROKEN_REBEL_DRONE_SENSORS_1_text",
+    "Geliştirilmiş Sensörleriniz dronun sistemine sızmanın güvenli olduğunu gösteriyor. Harita verilerini navigasyon sisteminize yüklüyor ve gemideki işe yarar malzemeleri söküp alıyorsunuz."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_SENSORS_2_c1_choice",
+    "Evet."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_SENSORS_2_c2_choice",
+    "Hayır."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_SENSORS_2_c2_text",
+    "Gemiyi kendi hâline bırakıp atlamaya hazırlanıyorsunuz."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_SENSORS_2_text",
+    "Geliştirilmiş Sensörleriniz, geminin her an etkinleşmeye hazır biçimde beklemede olduğunu gösteriyor. Yine de geminin verilerine erişmeyi deneyecek misiniz?"
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_c1_choice",
+    "Geminin veri depolarını indirmeye çalışın."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_c2_choice",
+    "Etkinleşme riskine girmeyin, yalnızca gemideki işe yarar hurdaları söküp alın."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_c3_choice",
+    "(Sensörler) Gemiyi uzaktan tarayın."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_text",
+    "Bu işaret noktasının yakınında sürüklenen otomatik bir Asi keşif gemisi buluyorsunuz. Kusursuz durumuna rağmen devre dışı gibi görünüyor."
+  ],
+  [
+    "event_DEFENSE_ITEM_LIST_1_text",
+    "İstasyon ya terk edilmiş ya da tamamen talan edilmiş. Epeydir kullanılmamış gibi görünüyor. İşe yarar bir şey bulamıyorsunuz."
+  ],
+  [
+    "event_DEFENSE_ITEM_LIST_2_text",
+    "Görünüşe göre istasyon, Asi gemilerini Dron Sistemleriyle donatmak için tasarlanmış. İşlevsel bir Şema buluyorsunuz."
+  ],
+  [
+    "event_DEFENSE_ITEM_LIST_3_text",
+    "İstasyon, askerî sınıf silahlar için bir depolama alanı. Gemiye kolayca takılabilecek bir silah buluyorsunuz."
+  ],
+  [
+    "event_DEFENSE_ITEM_LIST_4_text",
+    "İstasyon, çeşitli kaynaklar için bir depolama alanı. Mümkün olan her şeyi topluyorsunuz."
+  ],
+  [
+    "event_DEFENSE_RADAR_LIST_1_text",
+    "Sistemlerine sızıp konumunuz hakkında yanlış bilgi iletmeyi başarıyorsunuz. Bu, filoyu en azından bir süreliğine oyalamalı."
+  ],
+  [
+    "event_DEFENSE_RADAR_LIST_2_text",
+    "Güvenlik duvarlarını aşmak fazla zor geliyor. Bağlantıyı kesmek üzereyken çevredeki işaret noktaları hakkında korunmasız bilgilere rastlıyorsunuz. Haritanız güncelleniyor."
+  ],
+  [
+    "event_DEFENSE_RADAR_LIST_3_text",
+    "Bilgisayarın savunmalarını aşamıyorsunuz. Vazgeçip gemiye dönüyorsunuz."
+  ],
+  [
+    "event_DEFENSE_RADAR_LIST_4_text",
+    "Sisteme sızmaya çalışırken gizli bir alarm sistemini tetikliyorsunuz. Görünüşe göre artık Asiler konumunuzu kesinlikle biliyor olmalı! Atlayıp uzaklaşmak için aceleyle gemiye dönüyorsunuz."
+  ],
+  [
+    "event_DOWNLOAD_DRONE_DATA_1_text",
+    "Geminin bu sektörle ilgili tüm verilerini alabiliyorsunuz. Haritanız güncellendi."
+  ],
+  [
+    "event_DOWNLOAD_DRONE_DATA_2_text",
+    "Geminin yapay zekâsını yanlışlıkla yeniden etkinleştiriyorsunuz. Silahları hemen devreye giriyor; savaşmaya hazırlanın!"
+  ],
+  [
+    "event_FLAGSHIP_CONSTRUCTION_DONE_c1_text",
+    "Ayrılırken ilginç bir Federasyon gemisi sinyali tespit ediyorsunuz. Görünüşe göre Asiler, bir prototip Federasyon kruvazöründeki gelişmiş silahları tersine mühendislikle çözüyormuş. Gemiyi nasıl sağlam ele geçirdiklerini bilmiyorsunuz ama FTL motorunu, gemiyi en yakın Federasyon üssüne geri götürecek şekilde programlıyorsunuz. Tek umudunuz oraya sağ salim varması."
+  ],
+  [
+    "event_FLAGSHIP_CONSTRUCTION_DONE_text",
+    "İkinci amiral gemisi henüz tamamlanmamış olsa da bu, savaşı daha az değerli bir zafer yapmıyor... ve Asi filosunun gücünü önemli ölçüde kırdınız! Burada fazla oyalanmadan enkazdan seçme metal parçalarını, dronları, hatta bir iki sıra dışı nesneyi hızla toplayıp atlamaya hazırlanıyorsunuz!"
+  ],
+  [
+    "event_FLAGSHIP_CONSTRUCTION_c1_choice",
+    "Etrafa bakın."
+  ],
+  [
+    "event_FLAGSHIP_CONSTRUCTION_c1_text",
+    "Taramalar, yapım aşamasındaki devasa gemiyi tanımladığında uyarı ışıkları yanıp sönüyor: Bu, ikinci bir Asi Amiral Gemisi! Burası ilk geminin inşa edildiği gizli tersaneler olmalı ve siz buraya tesadüfen rastladınız! Zayıflamış hâline rağmen Asi gemisi devreye giriyor... Hazırlanın, çok çetin bir savaş sizi bekliyor."
+  ],
+  [
+    "event_FLAGSHIP_CONSTRUCTION_c2_choice",
+    "Hemen ayrılın."
+  ],
+  [
+    "event_FLAGSHIP_CONSTRUCTION_c2_text",
+    "Görevin her şeyden önemli olduğunu ve böylesine tehlikeli bir yerde kalmanın fazla riskli olduğunu düşünüyorsunuz."
+  ],
+  [
+    "event_FLAGSHIP_CONSTRUCTION_text",
+    "İşaret noktasına vardığınızda kendinizi devasa bir Asi tersanesinde buluyorsunuz; iskeleler ve inşaat dronları sektörü doldurmuş! Bütün sistem gemi yapımına ayrılmış gibi görünüyor; yakındaki gezegenler ve uydular, muazzam büyüklükte bir gemiye kaynak sağlamak için acımasızca kazılıp sömürülmüş..."
+  ],
+  [
+    "event_NEBULA_REBEL_BOARDING_text",
+    "Yakında birkaç küçük istasyon var gibi görünüyor. Onları taramaya fırsat bulamadan uyarılar çalıyor. İstasyonlardan birinde bir Asi ışınlayıcısı kullanılmış. Geminize baskın yapıldı!"
+  ],
+  [
+    "event_REBEL_TRANSPORT_CAPTURED_1_text",
+    "Mürettebat ölmüş olduğundan gemiyi arıyorsunuz. Askerî sınıf silahlar buluyor ve en işe yarar görüneni alıyorsunuz."
+  ],
+  [
+    "event_REBEL_TRANSPORT_CAPTURED_2_text",
+    "Gemi savaşmayı reddediyor ama hâlâ yaşam izleri tespit ediyorsunuz. Görünüşe göre bu bir esir nakliye gemisiymiş. Hayatta kalan tek kişi, özgürlüğü karşılığında mürettebatınıza katılmayı teklif ediyor."
+  ],
+  [
+    "event_REBEL_TRANSPORT_CAPTURED_3_text",
+    "Görünüşe göre bu gemi çevredeki işaret noktaları hakkında bilgi taşıyormuş. Alabildiğiniz verileri geminin haritasına indiriyor ve geminin geri kalanını hurdaya ayırıyorsunuz."
+  ],
+  [
+    "event_REBEL_TRANSPORT_CAPTURED_4_text",
+    "Kalıntıları ararken kargonun askerî sınıf Dron Şemaları olduğunu görüyorsunuz! Geminize kurmak için onları gemiye alıyorsunuz."
+  ],
+  [
+    "event_REBEL_TRANSPORT_DESTROYED_10_text",
+    "Gemi esir taşıyormuş gibi görünüyor. Ne yazık ki hepsi savaşta öldü. Toplayabildiğiniz enkazı topluyorsunuz."
+  ],
+  [
+    "event_REBEL_TRANSPORT_DESTROYED_11_text",
+    "Gemi askerî malzeme taşıyormuş. Enkazdan kurtarılabilir görünen her şeyi topluyorsunuz."
+  ],
+  [
+    "event_REBEL_TRANSPORT_DESTROYED_1_text",
+    "Gemiyi ararken kargosunun yeni askerî sınıf silahlar olduğunu keşfediyorsunuz! Silah, çatışmada nasıl olduysa hasar almamış ve gemiye kolayca takılabilir."
+  ],
+  [
+    "event_REBEL_TRANSPORT_DESTROYED_2_text",
+    "Geminin kalıntılarını arıyorsunuz ama yalnızca planlara ve bozuk makinelerden kalan parçalara rastlıyorsunuz. Yazık oldu ama kurtarabildiğiniz hurdayı alıyorsunuz."
+  ],
+  [
+    "event_REBEL_TRANSPORT_DESTROYED_3_text",
+    "Gemi silah taşıyormuş. Savaşa rağmen sağlam kalmış bir silah buluyorsunuz."
+  ],
+  [
+    "event_REBEL_TRANSPORT_DESTROYED_4_text",
+    "Görünüşe göre gemi silah taşıyormuş; ancak hiçbiri savaştan sağlam çıkamamış gibi görünüyor."
+  ],
+  [
+    "event_REBEL_TRANSPORT_DESTROYED_5_text",
+    "Kalıntıları ararken kargonun askerî sınıf Dron Şemaları olduğunu görüyorsunuz! Geminize kurmak için onları gemiye alıyorsunuz."
+  ],
+  [
+    "event_REBEL_TRANSPORT_DESTROYED_6_text",
+    "Enkaz parçaları, geminin Dron Şemaları taşıdığını düşündürüyor ama ne yazık ki hiçbir şey kalmamış. Yine de işe yarar Dron Parçaları buluyorsunuz."
+  ],
+  [
+    "event_REBEL_TRANSPORT_DESTROYED_7_text",
+    "Bu geminin kargosu kurtarılabilir durumda değil. Ancak bölgeyi araştırıyorlarmış gibi görünüyor; ayrıntılı harita ve verilere sahipler. Alabildiğiniz verileri geminin haritasına indiriyorsunuz."
+  ],
+  [
+    "event_REBEL_TRANSPORT_DESTROYED_8_text",
+    "Bulduğunuz parçalardan bu geminin bilgi topladığı sonucuna varıyorsunuz. İşe yarar bir şey görünmüyor."
+  ],
+  [
+    "event_REBEL_TRANSPORT_DESTROYED_9_text",
+    "Gövdenin sağlam bir parçasından gelen zayıf yaşam izleri tespit ediyorsunuz. Esir taşıyorlarmış ve hayatta kalan tek kişi, intikam yolundaki ilk adımı olarak mürettebatınıza katılmayı teklif ediyor."
+  ]
+]

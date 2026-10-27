@@ -1,0 +1,202 @@
+[
+  [
+    "event_SLUG_UNLOCK_2_c3_c1_text",
+    "Singura navă rămasă lângă crucișător este un interceptor. Ar trebui să fie ușor!"
+  ],
+  [
+    "event_SLUG_UNLOCK_2_c3_choice",
+    "(Echipaj limax) Cere persoanei din echipaj să le urmărească semnăturile vitale."
+  ],
+  [
+    "event_SLUG_UNLOCK_2_c3_text",
+    "Încerci să păstrezi o distanță suficientă ca să nu vă detecteze semnăturile vitale fără să vă caute în mod activ. După o vreme, limaxul din echipaj îți spune că nava cu echipajul mai numeros a plecat prin salt. El ghidează nava spre platformă..."
+  ],
+  [
+    "event_SLUG_UNLOCK_2_c4_choice",
+    "(Senzori îmbunătățiți) Încearcă să le urmărești navele de la distanță."
+  ],
+  [
+    "event_SLUG_UNLOCK_2_c4_text",
+    "Îți supratactezi senzorii, încercând să-i faci să funcționeze în nori. Funcționează suficient ca să poți urmări poziția lor aproximativă. După o vreme, nava de asalt și cea mai mare parte a escortei pleacă prin salt de lângă platformă. Profiți de ocazie și te apropii să ataci."
+  ],
+  [
+    "event_SLUG_UNLOCK_2_text",
+    "Te strecori în nebuloasă fără să te detecteze, dar în ritmul acesta probabil te vei rătăci și le vei pierde urma."
+  ],
+  [
+    "event_SLUG_UNLOCK_SURRENDER_c1_c1_choice",
+    "Acceptă prototipul de armă."
+  ],
+  [
+    "event_SLUG_UNLOCK_SURRENDER_c1_c1_text",
+    "Această armă ciudată cu rază nu provoacă daune navelor, dar în schimb rănește grav echipajul! Diabolic!"
+  ],
+  [
+    "event_SLUG_UNLOCK_SURRENDER_c1_c2_choice",
+    "Nu vrem arma, vrem informații."
+  ],
+  [
+    "event_SLUG_UNLOCK_SURRENDER_c1_choice",
+    "Cruță-i."
+  ],
+  [
+    "event_SLUG_UNLOCK_SURRENDER_c2_choice",
+    "Nu vom accepta capitularea!"
+  ],
+  [
+    "text_NEBULA_NOTHING_SLUG_1",
+    "Când vine vorba de limacși, lipsa veștilor nu înseamnă neapărat vești bune. Totuși, dacă vă urmăresc, nu par să dorească o confruntare."
+  ],
+  [
+    "text_NEBULA_NOTHING_SLUG_2",
+    "Nu e neobișnuit să simți paranoia într-o nebuloasă controlată de limacși, dar, de data aceasta, este neîntemeiată."
+  ],
+  [
+    "text_NEBULA_NOTHING_SLUG_3",
+    "Ori această parte a spațiului limacșilor este pustie, ori norii sunt prea denși chiar și pentru ca limacșii să vă detecteze prezența. E timpul să pleci."
+  ],
+  [
+    "text_NEBULA_NOTHING_SLUG_4",
+    "Această zonă a nebuloasei pare complet goală, până când un mic transport al limacșilor și escortele sale ies brusc dintre nori, doar ca să dispară din nou în câteva secunde."
+  ],
+  [
+    "text_NEBULA_NOTHING_SLUG_5",
+    "Explorezi în jurul balizei și tresari când o stâncă de mărimea unei luni mici se ivește brusc în fața ta. Scanările arată că stânca aparent solidă este doar o coajă, aproape complet golită de mineralele utile prin exploatare."
+  ],
+  [
+    "text_NEBULA_NOTHING_SLUG_6",
+    "În zonă se află mai multe stații mici pentru călători, iluminate de lumini de ghidare și reclame. Sunt andocate doar nave ale limacșilor, așa că hotărăști că e mai bine să eviți o confruntare și să păstrezi distanța."
+  ],
+  [
+    "text_NEBULA_SLUG_FIGHT_1",
+    "Senzorii tăi nu se pot măsura cu abilitățile telepatice ale limacșilor; o navă pe care nici măcar nu ai văzut-o deschide focul dinspre pupa!"
+  ],
+  [
+    "text_NEBULA_SLUG_FIGHT_2",
+    "Nava limacșilor pe care o întâlnești aici a dat în mod evident o lovitură importantă și vrea să-și testeze noile arme. Au ales greșit nava pe care s-o atace."
+  ],
+  [
+    "text_NEBULA_SLUG_FIGHT_4",
+    "O navă a limacșilor se apropie, bănuiești că este a unui răufăcător, dar când acesta vede că ești de la Federație, renunță la atacul pe furiș și trage cu tot ce are."
+  ],
+  [
+    "text_NEBULA_SLUG_FIGHT_5",
+    "Limacșii nu preferă atacurile directe, dar dintre cei trei pe care îi vezi la această baliză, unul are tupeul să se îndrepte spre poziția ta!"
+  ],
+  [
+    "text_NEBULA_STORE_SLUG_1",
+    "Un limax uriaș se teleportează de nicăieri pe punte! Înainte să poți deschide focul, și-a întins mărfurile pe pupitrul de pilotaj și îți flutură obiecte prin față."
+  ],
+  [
+    "text_NEBULA_STORE_SLUG_2",
+    "Te apropii cu prudență de o colonie a limacșilor pe un asteroid uriaș. Îți trebuie curaj să pui piciorul pe o planetă a limacșilor; poate dura săptămâni să scoți mucusul din haine, dar sunt afaceri de făcut."
+  ],
+  [
+    "text_NOTHING_SLUG_1",
+    "Ajungi la baliză și vederea spațiului deschis îți aduce ușurare. Nebuloasele dau o senzație îngrozitoare de claustrofobie."
+  ],
+  [
+    "text_NOTHING_SLUG_2",
+    "Această baliză marchează un gol «mic» în nebuloasă. Nicio colonie sau navă în raza de scanare."
+  ],
+  [
+    "text_NOTHING_SLUG_3",
+    "Răsufli cu ușurare când vezi senzorii reaprinzându-se după salt. Nicio navă detectată."
+  ],
+  [
+    "text_NOTHING_SLUG_4",
+    "Limacșii se bazează mult pe puterile lor telepatice și nu vor să renunțe la acest avantaj extinzându-se dincolo de nebuloase. E puțin probabil să întâlnești vreunul atât de departe de nori."
+  ],
+  [
+    "text_NOTHING_SLUG_5",
+    "Ajungi într-o zonă fără nebuloasă și verifici rapid dacă senzorii funcționează. Totul este în regulă și nu se detectează nave în apropiere."
+  ],
+  [
+    "text_SLUG_PIRATE_1",
+    "Pare să fie o navă de pirați în apropiere. Fii cu băgare de seamă; cine încearcă să vâneze pe teritoriul limacșilor are fie o forță de temut, fie o prostie cruntă, iar în spațiu ambele pot fi periculoase."
+  ],
+  [
+    "text_SLUG_PIRATE_2",
+    "„Știam că oricine are nesăbuința să încerce să se strecoare printr-o nebuloasă a limacșilor va rămâne în spațiul deschis. Predați mărfurile și poate vă lăsăm în viață.” Întrerupi transmisia în loc de răspuns."
+  ],
+  [
+    "text_SLUG_PIRATE_3",
+    "Înainte să apuci să iei o clipă de răgaz de la nebuloasele omniprezente din acest sector, o navă de pirați apare în spatele tău și deschide focul."
+  ],
+  [
+    "text_SLUG_REBEL_1",
+    "Când ajungi la baliză, o navă ostilă apare imediat pe scanere. Nu te așteptai ca rebelii să-și extindă influența pe teritoriul limacșilor. Încărcați armele!"
+  ],
+  [
+    "text_SLUG_REBEL_2",
+    "Sosești prin salt în spațiul gol și răsufli cu ușurare văzând senzorii revenind la viață. Însă te încântă mai puțin când detectează imediat o navă rebelă pe o traiectorie de apropiere!"
+  ],
+  [
+    "text_SLUG_REBEL_3",
+    "Primești un mesaj de la o navă din apropiere: „Se pare că informațiile noastre erau corecte! Vă strecurați printre nori cu limacșii... Nimeni nu se poate ascunde de rebeliune!”"
+  ],
+  [
+    "text_START_BEACON_SLUG_1",
+    "Singurul lucru care poate face o nebuloasă și mai periculoasă este să fie și căminul limacșilor. Această nebuloasă este tocmai așa."
+  ],
+  [
+    "text_START_BEACON_SLUG_2",
+    "Această nebuloasă este căminul limacșilor telepați. Și-ar vinde propriul mucus pentru o ladă de fier vechi, dar preferă cu mult să o ia pur și simplu."
+  ],
+  [
+    "text_START_BEACON_SLUG_3",
+    "Ți s-a spus că lumea natală a limacșilor este undeva în această nebuloasă. Nu-i poți vedea, dar știi că te urmăresc."
+  ],
+  [
+    "text_START_BEACON_SLUG_4",
+    "Limacșii care trăiesc în această regiune de nebuloasă formează o civilizație axată pe plăceri. Totul în viața lor se face pentru a obține mai mulți bani și mai mult timp în care să-i cheltuiască pe îndeletniciri extravagante. Asta duce inevitabil la multe trădări în spațiul deschis."
+  ],
+  [
+    "text_START_BEACON_SLUG_5",
+    "Limacșii au evoluat pe o planetă oceanică, unde capacitatea de a simți telepatic alt organism era mai importantă decât vederea. Astăzi folosesc această abilitate ca să navigheze fără piedici prin adâncurile nebuloaselor în care locuiesc."
+  ],
+  [
+    "text_STORM_SLUG_FIGHT_1",
+    "Furtuna ionică de aici amenință să-ți dezactiveze sistemele principale, situație agravată de navele limacșilor, în mare parte neafectate, care dau târcoale ca niște vulturi spațiali."
+  ],
+  [
+    "text_STORM_SLUG_FIGHT_2",
+    "Nava limacșilor care coboară în câmpul vizual când intri în furtuna ionică trebuie să-ți fi simțit necazul; treci la apărare!"
+  ],
+  [
+    "text_STORM_SLUG_FIGHT_3",
+    "Ajungi în mijlocul unei furtuni ionice. Limacșii evită de obicei aceste furtuni, dar găsești unul care stă la pândă. Pregătește-te de luptă!"
+  ],
+  [
+    "text_STORM_SLUG_FIGHT_4",
+    "Te trezești în mijlocul unei furtuni ionice, cu o navă a limacșilor la mică distanță, care refuză toate apelurile. Încerci cu prudență să te strecori mai adânc printre nori, dar ei se întorc brusc să atace!"
+  ],
+  [
+    "event_NEBULA_ZOLTAN_ROCK_text",
+    "Această nebuloasă se dovedește a fi ascunzătoarea unui echipaj de stâncari îngroziți, care se adăpostesc de poliția de frontieră Zoltan. Nu par dispuși să riște să pleci cu coordonatele lor și deschid focul!"
+  ],
+  [
+    "event_STORM_ZOLTAN_SUPPLY_CHOICE_c1_choice",
+    "Pune mâna pe rezervele de combustibil."
+  ],
+  [
+    "event_STORM_ZOLTAN_SUPPLY_CHOICE_c1_text",
+    "Te avânți spre nava piraților cu rezervele de combustibil și intri în luptă; cu puțin noroc, poți lăsa nava întreagă!"
+  ],
+  [
+    "event_STORM_ZOLTAN_SUPPLY_CHOICE_c2_choice",
+    "Pune mâna pe muniție."
+  ],
+  [
+    "event_STORM_ZOLTAN_SUPPLY_CHOICE_c2_text",
+    "Te avânți spre nava piraților cu muniția și intri în luptă; cu puțin noroc, poți lăsa nava întreagă!"
+  ],
+  [
+    "event_STORM_ZOLTAN_SUPPLY_CHOICE_c3_choice",
+    "Lasă-i să plece."
+  ],
+  [
+    "event_STORM_ZOLTAN_SUPPLY_CHOICE_c3_text",
+    "Uneori, prudența este partea cea mai bună a vitejiei."
+  ]
+]

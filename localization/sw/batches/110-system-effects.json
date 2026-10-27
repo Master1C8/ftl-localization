@@ -1,0 +1,262 @@
+[
+  [
+    "mind_1",
+    "Dhibiti akili ya mtu mmoja"
+  ],
+  [
+    "mind_2",
+    "Huongeza afya na madhara ya mashambulizi"
+  ],
+  [
+    "mind_3",
+    "Huongeza nguvu ya ongezeko"
+  ],
+  [
+    "upgrade_reactor",
+    "Reakta"
+  ],
+  [
+    "reactor_desc",
+    "Hutoa umeme kwa mifumo yote ya meli. Kila kipimo cha umeme hukuruhusu kutuma kipimo kimoja cha umeme kwenye mfumo. Mifumo saidizi haihitaji umeme kutoka kwenye reakta."
+  ],
+  [
+    "reactor_desc_short",
+    "Hutoa umeme kwa mifumo yote ya meli."
+  ],
+  [
+    "weak_warning",
+    "Mfumo Dhaifu - Vyuma chakavu vya ziada vinahitajika kwa maboresho ya awali"
+  ],
+  [
+    "nano_warning",
+    "Kumbuka: Unahitaji Chumba cha Matibabu chenye umeme ili kufanya kazi."
+  ],
+  [
+    "status",
+    "Hali:"
+  ],
+  [
+    "subsystem_manned",
+    "+1 Kiwango cha Mfumo"
+  ],
+  [
+    "full_powered",
+    "Una Umeme Kamili"
+  ],
+  [
+    "full_functional",
+    "Unafanya Kazi Kikamilifu"
+  ],
+  [
+    "partial_powered",
+    "Una Umeme Kiasi"
+  ],
+  [
+    "partial_functional",
+    "Unafanya Kazi kwa Sehemu"
+  ],
+  [
+    "unpowered",
+    "Hauna Umeme"
+  ],
+  [
+    "unmanned",
+    "Hauendeshwi na Mhudumu"
+  ],
+  [
+    "zoltan",
+    "Umeme wa Ziada wa Zoltan"
+  ],
+  [
+    "zoltan_rearrange_weapon",
+    "Umeme wa Ziada wa Zoltan: Daima huipa umeme silaha iliyo kwenye nafasi ya kwanza; bofya na uburute kupanga upya silaha"
+  ],
+  [
+    "zoltan_rearrange_drone",
+    "Umeme wa Ziada wa Zoltan: Daima huipa umeme droni iliyo kwenye nafasi ya kwanza; bofya na uburute kupanga upya droni"
+  ],
+  [
+    "destroyed",
+    "Umeangamizwa"
+  ],
+  [
+    "damaged",
+    "Umeharibika"
+  ],
+  [
+    "temp_disabled",
+    "Umezimwa kwa muda na adui au mahali ulipo"
+  ],
+  [
+    "ioned",
+    "Umefungwa na Athari ya Ioni"
+  ],
+  [
+    "on_fire",
+    "Unawaka Moto"
+  ],
+  [
+    "sabotaged",
+    "Unahujumiwa"
+  ],
+  [
+    "hacked",
+    "Umedukuliwa: Utendaji unavurugwa kwa muda na milango imefungwa"
+  ],
+  [
+    "artillery_off",
+    "UMEZIMWA: Mwale hauchaji"
+  ],
+  [
+    "doors_off",
+    "UMEZIMWA: Huwezi kudhibiti milango"
+  ],
+  [
+    "pilot_off",
+    "UMEZIMWA: HAKUNA UKWEPAJI!"
+  ],
+  [
+    "sensors_off",
+    "UMEZIMWA: Uwezo mdogo wa kuona"
+  ],
+  [
+    "engine_off",
+    "UMEZIMWA: HAKUNA UKWEPAJI!"
+  ],
+  [
+    "medbay_off",
+    "KIMEZIMWA: Hakiwezi kuponya wahudumu"
+  ],
+  [
+    "weapons_off",
+    "UMEZIMWA: Silaha hazipatikani"
+  ],
+  [
+    "drones_off",
+    "UMEZIMWA: Droni hazifanyi kazi"
+  ],
+  [
+    "oxygen_off",
+    "UMEZIMWA: OKSIJENI INAPUNGUA!"
+  ],
+  [
+    "clone_off",
+    "KIMEZIMWA: Wahudumu waliokufa hawatafufuka tena"
+  ],
+  [
+    "shields_off",
+    "UMEZIMWA: NGAO ZIMEZIMIKA!"
+  ],
+  [
+    "clonebay_damaged",
+    " (Kikikarabatiwa, kitaponya zaidi)"
+  ],
+  [
+    "combat_0",
+    "Huongeza madhara yanayosababishwa na wahudumu"
+  ],
+  [
+    "repair_0",
+    "Huongeza kasi ya ukarabati"
+  ],
+  [
+    "cloning",
+    "Inaunda nakala hai..."
+  ],
+  [
+    "power_not_ready",
+    "Hauko Tayari: Uwezo wa Kufungia Chumba unachaji (ona chaji kushoto mwa picha)"
+  ],
+  [
+    "crew_skills",
+    "Ujuzi wa Wahudumu"
+  ],
+  [
+    "boost_power_speed",
+    "Nguvu ya Mfululizo: Chaji ya Haraka Zaidi"
+  ],
+  [
+    "boost_power_damage",
+    "Nguvu ya Mfululizo: Uharibifu Zaidi"
+  ],
+  [
+    "requires_missiles",
+    "Inahitaji Kombora"
+  ],
+  [
+    "double_damage",
+    "Uharibifu 2x katika vyumba visivyo na mifumo."
+  ],
+  [
+    "chance_of_separator",
+    ", "
+  ],
+  [
+    "chance_of_fire",
+    "Moto"
+  ],
+  [
+    "chance_of_breach",
+    "Tundu la Ganda"
+  ],
+  [
+    "chance_of_stun",
+    "Kuduwazwa"
+  ],
+  [
+    "chance_low",
+    "Mdogo"
+  ],
+  [
+    "chance_medium",
+    "Wastani"
+  ],
+  [
+    "chance_high",
+    "Mkubwa"
+  ],
+  [
+    "type_beam",
+    "Mwale"
+  ],
+  [
+    "type_bomb",
+    "Bomu la Kusafirishwa Papo Hapo"
+  ],
+  [
+    "type_laser",
+    "Leza"
+  ],
+  [
+    "type_laser_chain",
+    "Leza ya Mfululizo"
+  ],
+  [
+    "type_laser_charge",
+    "Leza ya Ukusanyaji"
+  ],
+  [
+    "type_missile",
+    "Kombora"
+  ],
+  [
+    "type_crystal",
+    "Risasi ya Kimwili"
+  ],
+  [
+    "type_burst",
+    "Mlipuko"
+  ],
+  [
+    "type_burst_chain",
+    "Mlipuko wa Mfululizo"
+  ],
+  [
+    "type_burst_charge",
+    "Mlipuko wa Ukusanyaji"
+  ],
+  [
+    "type_ion",
+    "Ioni"
+  ]
+]

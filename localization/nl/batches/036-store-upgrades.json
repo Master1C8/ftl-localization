@@ -1,0 +1,402 @@
+[
+  [
+    "map_quest_loc",
+    "Onbezocht. Missiebestemming."
+  ],
+  [
+    "map_merchant_loc",
+    "Onbezocht. Gemelde locatie van een handelaar."
+  ],
+  [
+    "map_unvisited_loc",
+    "Een onbezochte locatie."
+  ],
+  [
+    "map_nebula_fleet_loc",
+    "De Rebellenvloot was voorbereid op de nevel in deze sector, dus die biedt minder goede dekking."
+  ],
+  [
+    "map_nebula_loc",
+    "De nevel hier vertraagt de achtervolgende vloot, maar verstoort je sensoren."
+  ],
+  [
+    "map_asteroid_loc",
+    "Asteroïdenveld gedetecteerd op deze locatie."
+  ],
+  [
+    "map_sun_loc",
+    "De coördinaten van het baken lijken erg dicht bij een nabije zon te liggen."
+  ],
+  [
+    "map_ion_loc",
+    "In dit deel van de nevel woedt een ionenstorm."
+  ],
+  [
+    "map_pulsar_loc",
+    "Een pulsar overspoelt dit gebied met gevaarlijke elektromagnetische krachten."
+  ],
+  [
+    "map_pds_fleet",
+    "De antischeepsbatterijen van de vloot zullen je op deze locatie beschieten."
+  ],
+  [
+    "map_pds_loc",
+    "In dit stelsel zijn antischeepsbatterijen op een planeet gedetecteerd."
+  ],
+  [
+    "upgrade_frame_systems",
+    "SYSTEMEN"
+  ],
+  [
+    "upgrade_frame_subsystems",
+    "SUBSYSTEMEN"
+  ],
+  [
+    "upgrade_frame_reactor",
+    "REACTOR"
+  ],
+  [
+    "button_accept",
+    "BEVESTIGEN"
+  ],
+  [
+    "button_undo",
+    "ONGEDAAN MAKEN"
+  ],
+  [
+    "button_upgrade",
+    "VERBETEREN"
+  ],
+  [
+    "upgrade_max",
+    "MAX"
+  ],
+  [
+    "crewbox_dismiss",
+    "ONTSLAAN"
+  ],
+  [
+    "rename_note",
+    "Let op: klik op de naam van een bemanningslid om die te wijzigen."
+  ],
+  [
+    "equipment_frame_weapons",
+    "WAPENS"
+  ],
+  [
+    "equipment_frame_drones",
+    "DRONES"
+  ],
+  [
+    "equipment_frame_cargo",
+    "VRACHT"
+  ],
+  [
+    "equipment_frame_augments",
+    "UITBREIDINGEN"
+  ],
+  [
+    "equipment_no_system",
+    "SYSTEEM NIET GEÏNSTALLEERD"
+  ],
+  [
+    "dismiss_box_title",
+    "ONTSLAG"
+  ],
+  [
+    "store_tab_buy",
+    "KOPEN"
+  ],
+  [
+    "store_tab_sell",
+    "VERKOPEN"
+  ],
+  [
+    "store_tab_page1",
+    "PAGINA 1"
+  ],
+  [
+    "store_tab_page2",
+    "PAGINA 2"
+  ],
+  [
+    "store_title_items",
+    "VOORWERPEN"
+  ],
+  [
+    "store_title_repair",
+    "REPARATIE"
+  ],
+  [
+    "store_title_augments",
+    "UITBREIDINGEN"
+  ],
+  [
+    "store_title_crew",
+    "BEMANNING INHUREN"
+  ],
+  [
+    "store_title_drones",
+    "DRONES"
+  ],
+  [
+    "store_title_systems",
+    "SYSTEMEN"
+  ],
+  [
+    "store_title_weapons",
+    "WAPENS"
+  ],
+  [
+    "button_buy",
+    "KOPEN"
+  ],
+  [
+    "button_sell",
+    "VERKOPEN"
+  ],
+  [
+    "repair_all_button",
+    "ALLES REPAREREN"
+  ],
+  [
+    "repair_all_title",
+    "Hele romp repareren"
+  ],
+  [
+    "repair_all_desc",
+    "Betaal voor een reparatie om je rompgezondheid tot het maximum te herstellen."
+  ],
+  [
+    "repair_one_button",
+    "REPAREER 1"
+  ],
+  [
+    "repair_one_title",
+    "Romp gedeeltelijk repareren"
+  ],
+  [
+    "repair_one_desc",
+    "Betaal voor een reparatie om één punt rompgezondheid te herstellen."
+  ],
+  [
+    "repair_max",
+    "MAX"
+  ],
+  [
+    "sell_box_title",
+    "VOORWERP VERKOPEN"
+  ],
+  [
+    "sell_value",
+    "VERKOOPWAARDE"
+  ],
+  [
+    "max_augments",
+    "Je schip kan maar 3 uitbreidingen hebben."
+  ],
+  [
+    "have_augment",
+    "Je hebt deze uitbreiding al en het effect ervan kan niet worden gestapeld."
+  ],
+  [
+    "max_crew",
+    "Je schip is vol en heeft geen ruimte voor meer bemanningsleden!"
+  ],
+  [
+    "max_drones",
+    "Het vrachtruim van je schip is vol en heeft geen ruimte voor meer drones!"
+  ],
+  [
+    "max_weapons",
+    "Het vrachtruim van je schip is vol en heeft geen ruimte voor meer wapens!"
+  ],
+  [
+    "system_drones",
+    "Voorziet de drones van het schip van stroom."
+  ],
+  [
+    "sys_full",
+    "Je hebt het maximumaantal systemen bereikt"
+  ],
+  [
+    "artillery_1",
+    "50 seconden afkoeltijd"
+  ],
+  [
+    "artillery_2",
+    "40 seconden afkoeltijd"
+  ],
+  [
+    "artillery_3",
+    "30 seconden afkoeltijd"
+  ],
+  [
+    "artillery_4",
+    "20 seconden afkoeltijd"
+  ],
+  [
+    "door_1",
+    "Normale deuren"
+  ],
+  [
+    "door_2",
+    "Pantserdeuren"
+  ],
+  [
+    "door_3",
+    "Verbeterde pantserdeuren"
+  ],
+  [
+    "door_4",
+    "Superpantserdeuren"
+  ],
+  [
+    "pilot_1",
+    "Vereist een piloot om te werken"
+  ],
+  [
+    "pilot_2",
+    "Automatisch: 50 procent ontwijkingskans"
+  ],
+  [
+    "pilot_3",
+    "Automatisch: 80 procent ontwijkingskans"
+  ],
+  [
+    "sensor_1",
+    "Zie het scheepsinterieur"
+  ],
+  [
+    "sensor_2",
+    "Zie het vijandelijke interieur"
+  ],
+  [
+    "sensor_3",
+    "Zie de lading van vijandelijke wapens"
+  ],
+  [
+    "sensor_4",
+    "Zie het stroomverbruik van de vijand"
+  ],
+  [
+    "system_power",
+    "Meer systeemstroom"
+  ],
+  [
+    "shields_0",
+    "Eén schildbarrière"
+  ],
+  [
+    "shields_1",
+    "Twee schildbarrières"
+  ],
+  [
+    "shields_2",
+    "Drie schildbarrières"
+  ],
+  [
+    "shields_3",
+    "Vier schildbarrières"
+  ],
+  [
+    "mind_1",
+    "Beheers de gedachten van één persoon"
+  ],
+  [
+    "mind_2",
+    "Verhoogt gezondheid en schade"
+  ],
+  [
+    "mind_3",
+    "Versterkt de verhoging"
+  ],
+  [
+    "upgrade_reactor",
+    "Reactor"
+  ],
+  [
+    "reactor_desc",
+    "Levert stroom aan alle scheepssystemen. Elke stroombalk laat je één eenheid stroom aan een systeem toewijzen. Subsystemen hebben geen stroom uit de reactor nodig."
+  ],
+  [
+    "reactor_desc_short",
+    "Levert stroom aan alle scheepssystemen."
+  ],
+  [
+    "weak_warning",
+    "Zwak systeem - extra schroot vereist voor de eerste verbeteringen"
+  ],
+  [
+    "nano_warning",
+    "Let op: vereist een ziekenboeg met stroom om te werken."
+  ],
+  [
+    "status",
+    "Status:"
+  ],
+  [
+    "subsystem_manned",
+    "+1 systeemniveau"
+  ],
+  [
+    "full_powered",
+    "Volledig van stroom voorzien"
+  ],
+  [
+    "full_functional",
+    "Volledig functioneel"
+  ],
+  [
+    "partial_powered",
+    "Gedeeltelijk van stroom voorzien"
+  ],
+  [
+    "partial_functional",
+    "Gedeeltelijk functioneel"
+  ],
+  [
+    "unpowered",
+    "Zonder stroom"
+  ],
+  [
+    "unmanned",
+    "Onbemand"
+  ],
+  [
+    "zoltan",
+    "Extra Zoltan-stroom"
+  ],
+  [
+    "zoltan_rearrange_weapon",
+    "Extra Zoltan-stroom: voedt altijd het wapen in het eerste vak. Klik en sleep om wapens te herschikken"
+  ],
+  [
+    "zoltan_rearrange_drone",
+    "Extra Zoltan-stroom: voedt altijd de drone in het eerste vak. Klik en sleep om drones te herschikken"
+  ],
+  [
+    "destroyed",
+    "Vernietigd"
+  ],
+  [
+    "damaged",
+    "Beschadigd"
+  ],
+  [
+    "temp_disabled",
+    "Tijdelijk uitgeschakeld door vijand of locatie"
+  ],
+  [
+    "ioned",
+    "Geblokkeerd door ioneneffect"
+  ],
+  [
+    "on_fire",
+    "In brand"
+  ],
+  [
+    "sabotaged",
+    "Wordt gesaboteerd"
+  ]
+]

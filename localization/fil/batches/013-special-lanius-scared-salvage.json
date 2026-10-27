@@ -1,0 +1,102 @@
+[
+  [
+    "event_LANIUS_SCARED_CIVILIAN_LIST_1_text",
+    "Itinanong mo kung ano ang gusto nila at inihuni ng tagasalin ang kanilang sagot, \"Galugarin. Tasahin ang potensiyal sa kalakalan.\" Mukhang barkong pangkalakalan ito na nagsisikap makipag-ugnayan sa ibang mga lahi. Marahil ay masyado lamang natakot ang sibilyan upang magtanong. Tiningnan mo kung ano ang ibinebenta nila sa ngayon."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_LIST_2_text",
+    "Itinanong mo kung ano ang ginagawa nila rito ngunit malinaw na nahirapan ang tagasalin sa tanong. Humuni ito ng kanilang sagot, \"Pawiin... Mabulaklak... Panukala...\" Sinubukan mong linawin ang kanilang sagot ngunit walang nangyari. Kapwa malungkot na tinapos ninyo ng kapitan ng Lanius ang transmisyon."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_LIST_3_text",
+    "Itinanong mo kung ano ang ginagawa nila rito ngunit malinaw na nahirapan ang tagasalin sa tanong. Mukhang nagalit nang husto ang mga Lanius sa hindi malamang dahilan. Pinutol nila ang transmisyon at pinagana ang kanilang mga sandata. Mukhang kailangan mo pa ring lumaban!"
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_c1_choice",
+    "Atakihin ang barko ng Lanius."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_c1_text",
+    "Nagmamadaling umatras ang barkong sibilyan habang hinarangan mo ang daan ng barko at itinutok ang mga sandata rito. Humarap ito at naghanda sa labanan."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_c2_choice",
+    "Huwag makialam."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_c2_text",
+    "Binale-wala mo ang mga pakiusap ng barko at pinanood itong nagmamadaling tumakas. Kakatwa, walang ginawa ang barko ng Lanius upang habulin ito. Napaisip ka kung naging banta nga ba sila sa simula pa lamang."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_c3_c1_choice",
+    "Huwag silang pansinin at magpatuloy."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_c3_choice",
+    "Subukang makipag-ugnayan sa barko ng Lanius."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_c3_text",
+    "Lumapit ka sa barko nang hindi pinapagana ang mga sandata at sinabi ng barkong sibilyan, \"Huwag ka nang lumapit! Patayin mo na lang sila!\" bago nagmamadaling umatras."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_c4_choice",
+    "(Tripulanteng Lanius) Subukang makipag-ugnayan sa barko."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_c4_text",
+    "Nagbukas ng channel sa kanila ang iyong tripulante. Mukhang nagsisiyasat sila para sa isang samahan ng mga mangangalakal na naglalayong makipag-ugnayan sa ibang mga lahing may kamalayan. Iminungkahi mong maglaan sila ng panahon sa pananaliksik upang gumawa ng mas mahuhusay na tagasalin at itinanong kung mayroon silang ibinebenta ngayon."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_text",
+    "Dumating ka sa beacon at may natuklasang barkong sibilyan na tumatakas sa nag-iisang barko ng Lanius. Nagpadala ng mensahe ang sibilyan, \"Saklolo! Papalapit ang mga halimaw na metal para tunawin ang barko namin!\" Kakatwa, walang natukoy na mga bakas ng aktibong sandata."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_LIST_1_text",
+    "Tinawagan ng iyong tripulante ang kanilang barko upang malaman kung may sobra silang nasagip na materyales. Mukhang masayang magbabahagi ang kanilang mga tripulante."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_LIST_2_text",
+    "Tinawagan sila ng iyong tripulante upang itanong kung may sobra silang iskrap. Sinabi nilang kapos na kapos sila at walang maibibigay."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_LIST_3_c1_choice",
+    "Atakihin ang barko."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_LIST_3_c1_text",
+    "Lumapit ka at pinagana ang iyong mga sandata. Nang matukoy ang banta, itinigil nila ang kanilang ginagawa at naghanda sa labanan."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_LIST_3_c2_choice",
+    "Umalis."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_LIST_3_c2_text",
+    "Hindi mo pinansin ang kanilang mapanuyang tono at naghanda kang tumalon."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_LIST_3_text",
+    "Kinukutya nila ang kahilingan ng iyong tripulante at may binigkas na naisalin bilang, \"Kumuha ka ng sarili mong iskrap, tamad na metal na panghinang.\""
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_c1_choice",
+    "Atakihin ang barko."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_c1_text",
+    "Lumapit ka at pinagana ang iyong mga sandata. Nang matukoy ang banta, itinigil nila ang kanilang ginagawa at naghanda sa labanan."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_c2_choice",
+    "Hayaan sila."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_c2_text",
+    "Hindi mo pinansin ang barko at naghanda kang tumalon."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_c3_choice",
+    "(Tripulanteng Lanius) Humingi ng kaunting iskrap."
+  ]
+]

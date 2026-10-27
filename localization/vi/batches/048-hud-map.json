@@ -1,0 +1,402 @@
+[
+  [
+    "button_store",
+    "CỬA HÀNG"
+  ],
+  [
+    "button_options",
+    "TÙY CHỌN"
+  ],
+  [
+    "button_pause",
+    "TẠM DỪNG"
+  ],
+  [
+    "button_autofire",
+    "TỰ ĐỘNG KHAI HỎA"
+  ],
+  [
+    "button_lockdown",
+    "PHONG TỎA"
+  ],
+  [
+    "weapons_label",
+    "VŨ KHÍ"
+  ],
+  [
+    "drones_label",
+    "DRONE"
+  ],
+  [
+    "subsystems_label",
+    "HỆ THỐNG PHỤ"
+  ],
+  [
+    "miss",
+    "TRƯỢT"
+  ],
+  [
+    "resist",
+    "CHỐNG CHỊU"
+  ],
+  [
+    "paused",
+    "ĐÃ TẠM DỪNG"
+  ],
+  [
+    "auto_paused",
+    "TỰ ĐỘNG TẠM DỪNG"
+  ],
+  [
+    "auto_paused_text",
+    "Trò chơi sẽ tiếp tục sau khi hoàn tất thao tác"
+  ],
+  [
+    "paused_crew",
+    "CHỌN THỦY THỦ"
+  ],
+  [
+    "paused_crew_text",
+    "Kéo để chọn nhiều thủy thủ"
+  ],
+  [
+    "paused_door",
+    "ĐIỀU KHIỂN CỬA"
+  ],
+  [
+    "paused_door_text",
+    "Chạm hoặc kéo để mở và đóng cửa"
+  ],
+  [
+    "paused_hacking",
+    "XÂM NHẬP"
+  ],
+  [
+    "paused_hacking_text",
+    "Chạm vào phòng để gửi drone xâm nhập"
+  ],
+  [
+    "paused_mind",
+    "ĐIỀU KHIỂN TÂM TRÍ"
+  ],
+  [
+    "paused_mind_text",
+    "Chạm vào kẻ địch để tạm thời đổi phe của chúng"
+  ],
+  [
+    "paused_room",
+    "CHỌN PHÒNG"
+  ],
+  [
+    "paused_room_text",
+    "Chạm vào phòng để chọn đích đến"
+  ],
+  [
+    "paused_targeting",
+    "NHẮM MỤC TIÊU"
+  ],
+  [
+    "paused_targeting_text",
+    "Chạm vào phòng để chọn mục tiêu"
+  ],
+  [
+    "paused_targeting_text_beam",
+    "Chạm và kéo để chọn vùng mục tiêu"
+  ],
+  [
+    "paused_teleport",
+    "DỊCH CHUYỂN"
+  ],
+  [
+    "paused_teleport_text_in",
+    "Chạm vào phòng trên tàu địch để đưa thủy thủ bên trong về"
+  ],
+  [
+    "paused_teleport_text_out",
+    "Chạm vào phòng trên tàu địch để đưa đội đổ bộ sang"
+  ],
+  [
+    "warning_warning",
+    "CẢNH BÁO!"
+  ],
+  [
+    "warning_in_danger",
+    "ĐANG GẶP NGUY HIỂM"
+  ],
+  [
+    "warning_environment_danger",
+    "NGUY HIỂM!"
+  ],
+  [
+    "warning_pds_allies",
+    "ĐỒNG MINH!"
+  ],
+  [
+    "warning_oxygen",
+    "ÔXY THẤP!"
+  ],
+  [
+    "warning_clone_off_1",
+    "KHOANG NHÂN BẢN TẮT"
+  ],
+  [
+    "warning_clone_off_2",
+    "THỦY THỦ ĐANG CHẾT!"
+  ],
+  [
+    "warning_engine",
+    "ĐỘNG CƠ NGUY KỊCH"
+  ],
+  [
+    "warning_hull_75",
+    "THÂN TÀU CÒN 75%"
+  ],
+  [
+    "warning_hull_50",
+    "THÂN TÀU CÒN 50%"
+  ],
+  [
+    "warning_hull_25",
+    "THÂN TÀU NGUY KỊCH"
+  ],
+  [
+    "warning_shields",
+    "KHIÊN NGUY KỊCH"
+  ],
+  [
+    "warning_no_missiles",
+    "HẾT TÊN LỬA"
+  ],
+  [
+    "warning_no_drones",
+    "HẾT LINH KIỆN DRONE"
+  ],
+  [
+    "warning_ftl_charging",
+    "FTL ĐỊCH ĐANG NẠP"
+  ],
+  [
+    "warning_ftl_delayed",
+    "FTL ĐỊCH BỊ TRÌ HOÃN"
+  ],
+  [
+    "warning_ftl_imminent",
+    "SẮP NHẢY"
+  ],
+  [
+    "target_window",
+    "MỤC TIÊU"
+  ],
+  [
+    "neutral",
+    "Trung lập"
+  ],
+  [
+    "hostile",
+    "Thù địch"
+  ],
+  [
+    "engines_hacked",
+    "Động Cơ bị xâm nhập"
+  ],
+  [
+    "pilot_hacked",
+    "Điều Khiển Lái bị xâm nhập"
+  ],
+  [
+    "oxygen_hacked",
+    "Ôxy bị xâm nhập"
+  ],
+  [
+    "ion_intruder",
+    "Drone Xâm Nhập Ion"
+  ],
+  [
+    "crew_repair_drone",
+    "Drone Sửa Hệ Thống"
+  ],
+  [
+    "anti_person_drone",
+    "Drone Chống Người"
+  ],
+  [
+    "boarder_drone",
+    "Drone Đổ Bộ"
+  ],
+  [
+    "hacking_tooltip",
+    "Không thể chọn làm mục tiêu. Drone xâm nhập."
+  ],
+  [
+    "repair_tooltip",
+    "Không thể chọn làm mục tiêu. Drone sửa tàu."
+  ],
+  [
+    "boarding_tooltip",
+    "Không thể chọn làm mục tiêu. Drone đổ bộ."
+  ],
+  [
+    "shield_tooltip",
+    "Không thể chọn làm mục tiêu. Bộ Siêu Nạp Khiên."
+  ],
+  [
+    "map_title",
+    "BẢN ĐỒ ĐIỂM HIỆU"
+  ],
+  [
+    "map_sector",
+    "KHU VỰC"
+  ],
+  [
+    "map_icon_base",
+    "CĂN CỨ"
+  ],
+  [
+    "map_icon_distress",
+    "CẦU CỨU"
+  ],
+  [
+    "map_icon_exit",
+    "LỐI RA"
+  ],
+  [
+    "map_icon_quest",
+    "NHIỆM VỤ"
+  ],
+  [
+    "map_icon_repair",
+    "SỬA CHỮA"
+  ],
+  [
+    "map_icon_store",
+    "CỬA HÀNG"
+  ],
+  [
+    "button_nextsector",
+    "KHU VỰC TIẾP"
+  ],
+  [
+    "button_wait",
+    "CHỜ"
+  ],
+  [
+    "button_distress_off",
+    "TẮT"
+  ],
+  [
+    "button_distress_on",
+    "BẬT"
+  ],
+  [
+    "map_nofuel",
+    "HẾT NHIÊN LIỆU"
+  ],
+  [
+    "map_waiting",
+    "Đang chờ..."
+  ],
+  [
+    "sector_title",
+    "BẢN ĐỒ KHU VỰC"
+  ],
+  [
+    "sector_legend_civilian",
+    "Dân sự"
+  ],
+  [
+    "sector_legend_hostile",
+    "Thù địch"
+  ],
+  [
+    "sector_legend_nebula",
+    "Tinh vân"
+  ],
+  [
+    "sector_civilian",
+    "Khu Vực Dân Sự Chưa Xác Định"
+  ],
+  [
+    "sector_hostile",
+    "Khu Vực Thù Địch Chưa Xác Định"
+  ],
+  [
+    "sector_nebula",
+    "Khu Vực Tinh Vân Chưa Xác Định"
+  ],
+  [
+    "sector_unknown",
+    "Khu Vực Chưa Xác Định"
+  ],
+  [
+    "boss_jumps",
+    "Số lượt đến khi căn cứ bị phá hủy"
+  ],
+  [
+    "ipad_boss",
+    "Soái Hạm sẽ phá hủy Căn Cứ Liên Bang nếu ở đó ba lượt liên tiếp. Biểu tượng Soái Hạm xoay màu đỏ cho biết vị trí của nó. Khi đường nhảy từ tàu là nét liền, nó sẽ nhảy đến điểm hiệu được chỉ trong lượt đó. Trạm sửa chữa sẽ sửa một phần hư hại miễn phí."
+  ],
+  [
+    "final_sector_wait",
+    "Chờ tại vị trí hiện tại."
+  ],
+  [
+    "map_current_loc",
+    "Vị trí hiện tại của bạn."
+  ],
+  [
+    "map_boss_loc",
+    "Soái Hạm Nổi Dậy"
+  ],
+  [
+    "map_base_loc",
+    "Đây là Căn Cứ Liên Bang."
+  ],
+  [
+    "map_exit_loc",
+    "Đây là điểm hiệu lối ra. Đến đây để sang khu vực tiếp theo."
+  ],
+  [
+    "map_rebels_loc",
+    "Quân Nổi Dậy sắp kiểm soát điểm hiệu này!"
+  ],
+  [
+    "map_store_loc",
+    "Bạn từng tìm thấy cửa hàng ở đây."
+  ],
+  [
+    "map_repair_loc",
+    "Trạm Sửa Chữa Liên Bang. Sửa thân tàu và cung cấp vật tư."
+  ],
+  [
+    "map_fleet_loc",
+    "Quân Nổi Dậy kiểm soát nơi này. Rất nguy hiểm."
+  ],
+  [
+    "map_hostile_loc",
+    "Một kẻ địch vẫn còn ở đây."
+  ],
+  [
+    "map_nothing_loc",
+    "Đã khám phá. Không còn gì đáng chú ý."
+  ],
+  [
+    "map_distress_loc",
+    "Tín hiệu cầu cứu. Có lẽ ai đó cần giúp đỡ."
+  ],
+  [
+    "map_ship_loc",
+    "Chưa đến. Có dấu hiệu có thể là một con tàu."
+  ],
+  [
+    "map_quest_loc",
+    "Chưa đến. Điểm đến nhiệm vụ."
+  ],
+  [
+    "map_merchant_loc",
+    "Chưa đến. Có tin thương nhân ở đây."
+  ],
+  [
+    "map_unvisited_loc",
+    "Một địa điểm chưa đến."
+  ]
+]

@@ -1,0 +1,214 @@
+[
+  [
+    "event_ENGI_VIRUS_REBORN_text",
+    "K vašemu překvapení se engi z vaší posádky znovu zformuje. Zdá se, že virus svého hostitele z řad engiů znovu složil, přizpůsobil novému účelu a přeprogramoval a chce cestovat s vámi... a během pobytu na vaší lodi se zřejmě hodně naučil."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c1_choice",
+    "Počkejte! Zkusíme pročistit systémový kód!"
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c1_text",
+    "Vymazání jádra motorů a štítů se ukáže jako zbytečné... nakonec virus uvězníte ve zbraňových systémech, abyste ho odstranili, ale než to provedete, engiové ztratí trpělivost a zaútočí!"
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c2_choice",
+    "Zaútočit na plavidlo engiů!"
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c2_text",
+    "K čertu s engii, vaší lodi nebude nikdo vyhrožovat. Připravíte se na boj!"
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c3_c1_text",
+    "Engiové vám poděkují za smazání viru a odskáčou pryč. Jako odměnu nabídnou jedinečné lodní rozšíření."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c3_choice",
+    "(Hackování) Izolovat virus a umístit ho do karantény."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c3_text",
+    "Chvíli to trvá a virus se stále vykrucuje, ale nakonec ho uzavřete do vězení v nepotřebném subsystému, kde začne horečně vypočítávat urážky na vaši adresu. Vyhodíte systém z lodi a pak toho malého binárního zločince umlčíte zbraněmi."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c4_c1_text",
+    "Po několika minutách virus „prozře“ a kladně se začlení do počítačové společnosti na vaší lodi. Opraví vám trup a pokusí se optimalizovat reaktor."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c4_choice",
+    "(Vylepšené hackování) Přeprogramovat virus."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c4_text",
+    "Připojíte se k viru a optimalizujete jeho opravné a dobročinné rutiny."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c5_choice",
+    "(Pokročilé hackování) Přeprogramovat virus."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c6_choice",
+    "(Lanius v posádce) Váš lanius zběsile gestikuluje."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c6_text",
+    "Kupodivu se zdá, že lanius ví, v kterém počítači je virus, a začne... trávit terminál. Vytryskne O2 a loď engiů vypne zbraně, protože už na palubě virus nezachytává. Engiové vám pošlou díly na opravu poškozeného počítače a jedinečné lodní rozšíření jako odměnu za zlikvidování viru."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c7_c0_clone",
+    "Zdá se, že virus narušil schopnost klonovací komory oživit ztraceného člena posádky!"
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c7_choice",
+    "(Engi v posádce) Nechat svého engiho vyjednávat s lodí engiů."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c7_text",
+    "Když se váš engi pokusí spojit s plavidlem a vyjednávat, náhle se rozpadne na nanity. Virus znovu vraždil! Plavidlo engiů zachytí aktivitu na vaší lodi a zahájí palbu!"
+  ],
+  [
+    "event_ENGI_VIRUS_c1_text",
+    "Trvají na tom, že vaši loď musí zničit, aby zabránili úniku viru!"
+  ],
+  [
+    "event_ENGI_VIRUS_text",
+    "U majáku na vás čekají engiové se zapnutými zbraněmi! Vysvětlí, že na palubě vašeho plavidla je počítačový virus hledaný za nepřátelské činy proti engiům: opakované binární promíchávání, nanorozklad a narušování proměnných."
+  ],
+  [
+    "event_SAVE_ENGI_STATION_1_text",
+    "Stanice engiů je vybrakovaná a nese známky urputného boje. Kudlanky zřejmě nechaly tísňové volání zapnuté, aby nalákaly další lodě do pasti."
+  ],
+  [
+    "event_SAVE_ENGI_STATION_2_text",
+    "Na stanici právě probíhala evakuace. Několik civilních engiů vám děkuje, zatímco dokončují přípravy k odletu. Jako odměnu nabídnou trochu paliva."
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c1_choice",
+    "Požádat o palivo."
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c1_text",
+    "„Žádosti vyhověno. Palivo předáváno.“"
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c2_choice",
+    "Požádat o zbraň."
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c2_text",
+    "„Žádosti vyhověno. Zbraň předávána.“"
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c3_choice",
+    "Požádat o dron."
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c3_text",
+    "„Žádosti vyhověno. Schéma dronu předáváno.“"
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c4_choice",
+    "(Engi v posádce) Hrozba nevyřešena. Imperativ současné mise: Protokol 52.34."
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c4_text",
+    "Odpoví: „Rozumíme. Obnova Federace nejvyšší důležitosti. Odesíláme souřadnice skryté základny. Opravujeme trup a připojujeme protilodní výzbroj.“"
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_text",
+    "Stanice se vám ozve: „Vděčnost. Očekávaná pravděpodobnost porážky bez pomoci... 86,2 procenta. Požádejte o vhodnou odměnu.“"
+  ],
+  [
+    "event_SAVE_ENGI_STATION_4_text",
+    "Poděkují vám za pomoc, a když jim řeknete o své misi, jeden z engiů se zeptá, zda by mohl pomáhat vaší posádce. Přivítáte ho na palubě."
+  ],
+  [
+    "ship_ENGI_VIRUS_SHIP_ALT_deadCrew_text",
+    "Když jsou všichni engiové mrtví, vezmete, co se dá, a připravíte se odskákat pryč."
+  ],
+  [
+    "ship_ENGI_VIRUS_SHIP_ALT_destroyed_text",
+    "Po zničení lodi z ní posbíráte šrot a připravíte se odskákat pryč."
+  ],
+  [
+    "ship_ENGI_VIRUS_SHIP_deadCrew_text",
+    "Po smrti posádky engiů zjistíte, že virus opustil vaši loď a zmizel kdesi v systémech jejich plavidla. Nejspíš nakazí příští loď engiů, která tudy poletí, ale vaše mise je příliš důležitá, abyste při snaze ho zastavit riskovali opětovnou nákazu."
+  ],
+  [
+    "ship_ENGI_VIRUS_SHIP_destroyed_text",
+    "Po zničení lodi zjistíte, že virus opustil vaši loď a zmizel kdesi v systémech vraku. Nejspíš nakazí příští loď engiů, která tudy poletí, ale vaše mise je příliš důležitá, abyste při snaze ho zastavit riskovali opětovnou nákazu."
+  ],
+  [
+    "text_ENGI_GIFT_1",
+    "Ozve se vám plavidlo engiů. „Identita: Federace? Odlehlá pravděpodobnost. Naznačuje... obrodu. Naznačuje... naději. Pomoc navržena.“ Nabídnou nějaké zásoby."
+  ],
+  [
+    "text_ENGI_GIFT_2",
+    "Zkřížíte cestu nákladnímu plavidlu engiů, které spěchá domů, než se flotily kudlanek pokusí ovládnout tento sektor. Rádi se zbaví části nákladu, aby se domů dostali rychleji."
+  ],
+  [
+    "text_ENGI_GIFT_3",
+    "Navážete spojení s osamělou vědeckou stanicí engiů, kteří zůstávají na místě navzdory pravděpodobné invazi kudlanek. Navrhnou, abyste vyzkoušeli experimentální technologii."
+  ],
+  [
+    "text_ENGI_GIFT_4",
+    "Nedávno tu proběhla bitva. Buď ukázka síly kudlanek, nebo se zdejším engiům nechtělo odejít po dobrém. Proberete se troskami."
+  ],
+  [
+    "text_ENGI_MANTIS_FIGHT_1",
+    "Ze smíšeného radarového signálu se vyklube útočná loď kudlanek, která vybírá zbytky letadlové lodi engiů. Otočí se a pustí se do boje."
+  ],
+  [
+    "text_ENGI_MANTIS_FIGHT_2",
+    "Narazíte na nájezdnickou loď kudlanek, která si jen tak střílí na bezbrannou zásobovací stanici engiů. Když zjistí, že její zbraně na pancíř stanice nestačí, obrátí se proti vaší lodi. Na bojová stanoviště!"
+  ],
+  [
+    "text_ENGI_MANTIS_FIGHT_3",
+    "Oblast vypadá prázdně a připravujete se k odskoku, ale za vámi přiskočí průzkumník kudlanek! Jsou stejně překvapení jako vy, ale zbraně už mají zapnuté."
+  ],
+  [
+    "text_ENGI_MANTIS_FIGHT_4",
+    "Najdete loď kudlanek, která napadá malý oddíl engiů. Ti dosáhnou uzlu a odskáčou pryč. Vy zůstanete tváří v tvář jejich pronásledovateli!"
+  ],
+  [
+    "text_NOTHING_ENGI_1",
+    "Složitá uspořádání lodních trupů a kondenzátorů pohonů FTL, opuštěná ve vesmíru, naznačují, že tu engiové ještě nedávno byli. Teď už tu však nejsou."
+  ],
+  [
+    "text_NOTHING_ENGI_10",
+    "Shluk družic engiů na oběžné dráze nedaleké planety je jedinou známkou toho, že tu kdy tento mechanický druh pobýval. Vy máte namířeno jinam."
+  ],
+  [
+    "text_NOTHING_ENGI_2",
+    "Dorazíte k zelené planetě s rozlehlými pláněmi a mohutnými vodopády. Nedaleké engie by příliš nezajímala."
+  ],
+  [
+    "text_NOTHING_ENGI_3",
+    "Dorazíte poblíž staveniště engiů. Většina engiů si ze zvyku udržuje dvounohou podobu, ale tady vidíte několik jejich rojů spolupracovat na vzniku mohutných organických strojů zdatných ve stavbě lodí. Opravdu úchvatný pohled."
+  ],
+  [
+    "text_NOTHING_ENGI_4",
+    "Přestože každého „jednotlivého“ engiho tvoří biliony nanostrojů, jejich kultura se stále točí kolem tradičních společenských vztahů. Nedaleká stanice zřejmě slouží k zábavě projíždějících engijských cestovatelů."
+  ],
+  [
+    "text_NOTHING_ENGI_5",
+    "Nedaleko vidíte několik vesmírných stanic a flotil engiů. Přestože vypadají jako hromady harampádí ledabyle svázané dohromady, ve skutečnosti jsou vzorem efektivity. Jejich stavbám jen chybí jistý důraz na vzhled."
+  ],
+  [
+    "text_NOTHING_ENGI_6",
+    "Tato soustava vypadá docela klidně. Nejste si jisti, jak dlouho to při souběžné hrozbě Povstalců a kudlanek vydrží."
+  ],
+  [
+    "text_NOTHING_ENGI_7",
+    "Oblastí prolétá několik obchodních lodí navzdory hrozbě invaze kudlanek. Nepochybně je zajímá nákup účinných technologií engiů."
+  ],
+  [
+    "text_NOTHING_ENGI_8",
+    "V dálce spatříte malou povstaleckou letadlovou loď. Držíte se při zemi a snažíte se splynout s ostatním provozem. Je však překvapivé vidět povstaleckou vojenskou loď samotnou hluboko v prostoru engiů."
+  ],
+  [
+    "text_NOTHING_ENGI_9",
+    "Zdá se, že engiové se tomuto uzlu vyhnuli, stejně jako všechny ostatní formy života. Pozorně pátráte po příčině, ale pohon FTL naběhne bez jakékoli příhody."
+  ]
+]

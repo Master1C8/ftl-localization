@@ -1,0 +1,126 @@
+[
+  [
+    "event_DISTRESS_INFESTATION_LIST_1_c0_clone",
+    "Reménykedve indulsz a klónozóhoz, és megkönnyebbülésedre az elveszített legénységi tag klónja már készen is áll."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_LIST_1_text",
+    "Legénységed az állomás fedélzetére lép, és óvatosan halad a folyosókon. Hirtelen embernagyságú pókszabású lény tör elő a mennyezet egyik szellőzőjéből, számtalan társával a nyomában. Visszaverekeditek magatokat a légzsiliphez, és kénytelenek vagytok távozni, mielőtt minden legénységi tagot számba vehetnétek. Nem mindenki ért vissza."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_LIST_2_c1_choice",
+    "Kapcsolatba lépünk az állomás tulajdonosaival."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_LIST_2_c1_text",
+    "El vannak ragadtatva a sikeredtől, és jutalmat ajánlanak fel."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_LIST_2_text",
+    "Legénységed lassan, hátulról lopakodik a lények egy csoportjához. Az óriási pókszabásúak minden figyelmeztetés nélkül megfordulnak és rohamra indulnak. Csapatod azonban ura marad a helyzetnek, és hamarosan visszaveritek őket."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_c1_choice",
+    "Segíteni küldjük a legénységet! Az óriási idegen pókokkal nem lehet tréfálni."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_c2_choice",
+    "Békén hagyjuk őket."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_c2_text",
+    "Nem kockáztathatod meg, hogy minden eldugott állomáson ismeretlen idegenekkel harcolj. Ugráshoz készülsz."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_c3_choice",
+    "(Legénységelhárító drón) Beküldjük a harci drónunkat segíteni."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_c3_text",
+    "Az állomás mellé állsz, és kiengeded a drónt a légzsilipen át. Rövid időn belül a lények többsége halott, és csak kevés járulékos kár keletkezett. Legőszintébb hálájukat fejezik ki."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_c4_choice",
+    "(Beszállódrón) Beszállódrónt lövünk az állomásra."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_c4_text",
+    "Kilövöd a drónt, amely hatalmas léket ütve töri át a burkolatukat. Nézed, ahogy a drón széttépi a lényeket, miközben törmelék és holttestek repülnek ki a léken. Az állomás tulajdonosai nem túl lelkesen mondanak köszönetet, és csak szerény fizetséget ajánlanak fel. Talán ideje távozni..."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_c5_choice",
+    "(Életforma-irtó sugár) A sugárral egyenként kilőjük a pókokat."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_c5_text",
+    "Utasítod őket, hogy kapcsolják ki a pajzsaikat, így az állomás megrongálása nélkül tudod megölni a lényeket. „A szörnyek egyszer csak lángra lobbantak a szemünk láttára. Micsoda rettenetes fegyver... Tessék, barátom, ezt fogadd el a segítségedért.”"
+  ],
+  [
+    "event_DISTRESS_INFESTATION_text",
+    "Több hajót találsz, amelyek egy kis űrállomásról menekülnek. Hívod őket, hogy megtudd, mi a baj: „Segítség! Valamiféle óriási idegen pókok leptek el minket!”"
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c1_choice",
+    "Egyszerűen távolról tüzet nyitunk a védelmi rendszerre."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c2_choice",
+    "(Ionfegyver) Kiiktatjuk a védelmi rendszert."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c2_text",
+    "Ionfegyvereddel elég időre kiiktatod az ágyút ahhoz, hogy a javítócsapataik megjavítsák. Üzenetet küldenek: „Még sosem láttam ilyen fegyvert! Köszönjük a segítséget. Kérlek, fogadd el ezt a jutalmat.”"
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c3_choice",
+    "(Álcázás) Az álcázásunkat használva kiiktatjuk a rendszert."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c3_text",
+    "Hajód álcázásával megpróbálod megakadályozni, hogy a védelmi rendszer célba vegyen. Mielőtt azonban biztonságosan kiiktathatnád a rendszert, az álcázásod megszűnik, és kénytelen vagy elpusztítani a műholdat. Senkinek sem esett baja, de láthatóan nem örülnek a megoldásodnak."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c4_choice",
+    "(Továbbfejlesztett álcázás) Az álcázásunkat használva kiiktatjuk a rendszert."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c4_text",
+    "Hajód álcázásával megakadályozod, hogy a védelmi rendszer célba vegyen. Közelebb érve sietve kiiktatod a rendszert, anélkül, hogy kárt tennél benne. Nem volt szép munka, de értékelik, és jutalmat ajánlanak fel."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c5_choice",
+    "(Fejlett álcázás) Az álcázásunkat használva kiiktatjuk a rendszert."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c5_text",
+    "Hajód fejlett álcázásával gond nélkül megközelíted a védelmi rendszert. Közelebb érve biztonságosan ki tudod iktatni. Megköszönik a segítséget, és jutalmat ajánlanak fel."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c6_choice",
+    "(Engi legénység) Távolról megjavítjuk a célzórendszerét."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c6_text",
+    "Legénységi tagod távolról kijavítja a védelmi MI hibáját, így a javítócsapat közelebb mehet, és befejezheti a munkát. Az állomás köszönetet mond, és jutalmat is ad."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_choice",
+    "Megígérjük, hogy segítünk."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_text",
+    "Mérlegeled a lehetőségeidet."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c2_choice",
+    "Békén hagyjuk őket."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c2_text",
+    "Nem tudsz segíteni nekik, így készülsz továbbindulni."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_text",
+    "A vészjelzést egy lakatlan bolygó körül keringő kis űrállomás küldi. Műholdas védelmi rendszerük megvadult, és a javítócsapatuk nem tud közelebb menni anélkül, hogy tűz alá ne kerülne. Segítséget keresnek a megjavításához vagy kiiktatásához."
+  ]
+]

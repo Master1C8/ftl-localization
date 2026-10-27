@@ -1,0 +1,160 @@
+{
+  "status": "clean",
+  "locale": "th",
+  "job": "review-th-008",
+  "reviewerIdentity": "01a17513-8fcf-7d73-a5f7-1d7976fb86d5",
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "high",
+  "role": "distinct independent correction-delta reviewer; author repair job repair-th-007 separate",
+  "sourceUnits": 5496,
+  "coverage": {
+    "assigned": 2045,
+    "actualReviewed": 2045,
+    "pending": 0,
+    "actualReceipts": 60,
+    "protocolDeltaReviewed": 41,
+    "protocolDeltaTotal": 41,
+    "correctedReviewed": 5,
+    "correctedTotal": 5,
+    "mandatoryReviewed": 2005,
+    "mandatoryTotal": 2005,
+    "contextRootsActuallyRead": 444,
+    "retainedPriorIndependentClosure": 3264,
+    "retainedPriorIndependentReceipts": 92,
+    "retainedAuthorFullSemantic": 5496,
+    "newFullSemanticPassClaimed": false,
+    "newObjectiveProposals": 0
+  },
+  "sourceSha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "platformSourceSha256": "076f1a1f933a915078313ccdaa75e11b2252660b4d025c3ce28b0caf9a5e7918",
+  "glossaryEnglishSha256": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7",
+  "glossarySha256": "0b57ffee9d7ca7901c0f2a110b318ed281d30f6a44d18329ff6409bddbdf6c4e",
+  "artifactManifestSha256": "875d1c84486ba9810eb635acc0255b1e197a6ff29defe051e5fb743aecfff386",
+  "artifactSnapshot": "localization/th/generated-runs/2a770a85ff0c60a097d9235862f63d78cd0eddd128977d10595b8742c53e0812",
+  "targetMapSha256": "5001cab6158c1c32fa260ee3ea4a5d1adc5b6f1a2421f78f517fca2f920fd900",
+  "closureSha256": "8c84c1df74494abc718f9823fd567023830786dd20e02bedbde8d2668a9adc7e",
+  "previousClosureSha256": "9f5cc755ea115b7ced3f6ca3d1cb788cb572cd73d968a75aa811ca84a2589e17",
+  "diffManifestSha256": "edd3a5ecb882524d8b410b8f0e87e4d6412345593a1ff6fda177cfb0ca4da59e",
+  "protocolDeltaIdsSha256": "1a88210df371a8e66f085afbded4232e6c8e22f5e7e04bc0b816613754f0ed76",
+  "sourceSupplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+  "localeSupplementDecisionSha256": "dcc077ab7246b7846603acdb0b71bf4c7d76d9127fa962cca3398be1469e1c8c",
+  "reviewedIds": "localization/th/audit/independent-001/delta-002/final-review-th-008/reviewed-ids.json",
+  "reviewedIdsSha256": "7e99c4a97f3378d42db3359b93f4af5c3ab964504d804046ad038dde0339a5c4",
+  "pendingIds": "localization/th/audit/independent-001/delta-002/final-review-th-008/pending-ids.json",
+  "pendingIdsSha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "receiptIndex": "localization/th/audit/independent-001/delta-002/final-review-th-008/receipt-index.json",
+  "receiptIndexSha256": "95482e54d27f3632180b4edb7ba7d7a8ca791214489fb99a792877b64b9cb5a9",
+  "evidenceDirectory": "localization/th/audit/independent-001/delta-002",
+  "proposals": "localization/th/audit/independent-001/delta-002/final-review-th-008/proposals.json",
+  "proposalsSha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "resumePoint": null,
+  "nextAction": "Coordinator verification and canonical Git integration",
+  "runtime": "not-run",
+  "visual": "not-run",
+  "fonts": "not-run",
+  "textures": "excluded/not-run",
+  "release": "not-run",
+  "sourceFinding": "TH-SOURCE-001 adjudicated preserve pinned English and XML controls; native effect/reachability unverified, no gameplay repair or pending owner decision.",
+  "finalCleanStaticGate": "localization/th/audit/independent-001/delta-002/final-static/result.json",
+  "authoredTargetsChangedByReviewer": 0,
+  "usage": {
+    "input": 22493562,
+    "cachedInput": 22103936,
+    "output": 32165,
+    "reasoning": 11198,
+    "total": 22525727,
+    "cutoff": "2026-10-25T22:15:45.934Z",
+    "note": "Finalization and user-facing reporting after this cutoff remain unmeasured. Dispatcher owns complete run accounting. Cached input is a subset of input and reasoning is a subset of output; neither added twice."
+  },
+  "finalCleanStaticGateSha256": "ba20cc1aca4a7a0b836b6fdda83c85a8fc3be64797eba3ba260baf874575a7fd",
+  "mandatoryRegressions": "localization/th/audit/independent-001/delta-002/final-review-th-008/mandatory-regressions.json",
+  "mandatoryRegressionsSha256": "ee4bc9dff1ed6ed7a334c2ab7fd8c6ca6911af8fed46eacbebf6d0d468d96293",
+  "independentReview": "clean independent exact diff-002 delta plus mandatory regressions; prior first-closure evidence retained",
+  "currentClosureAcceptedUnits": 3300,
+  "newFullCorpusPassClaimed": false,
+  "acceptance": "All2045 assigned unique source/target fields actually read in60 receipts on unchanged diff-002 hashes. Five repairs and36 new dependencies accepted; all2005 mandatory regressions clean. No new objective findings. Prior full5496 author semantic pass and3264 first independent closure verified intact; this job does not claim another full-corpus read.",
+  "usageEvidence": "localization/th/audit/independent-001/delta-002/usage-review-th-008.json",
+  "artifactFingerprints": {
+    "corpus.jsonl": {
+      "sha256": "3a5c2188c292b6306b50de928e6e0aeaed5bf0aa957916702a6f16033c44c988",
+      "bytes": 2453103
+    },
+    "platform-macos-th.json": {
+      "sha256": "5e33e2d830c46ee87d40c96646308401b9f9584aa8e340eb9e1f56cf2a32b50b",
+      "bytes": 204
+    },
+    "source-field-replacements/data/blueprints.xml": {
+      "sha256": "4dafcb5ad0634b584e3a92f7b4279d997b8b1030ddcde5f1f61d899e231ca35e",
+      "bytes": 136381
+    },
+    "source-field-replacements/data/dlcBlueprints.xml": {
+      "sha256": "4ea1ca770602fd4d4fb38b6caa25ac3d6440e9e452301d48b4c47341f8772090",
+      "bytes": 40962
+    },
+    "source-field-replacements/data/dlcEvents.xml": {
+      "sha256": "916d4cfa43676992573d4bfd56dffcd41a638b6dbfd1d46fa3b4a754f43e687b",
+      "bytes": 7488
+    },
+    "source-field-replacements/data/events.xml": {
+      "sha256": "e94f8dab9c5008f31b2e6dbfb4cd0745bfa1ef0c56ab7d3aff1872583a321645",
+      "bytes": 99488
+    },
+    "source-field-replacements/data/events_pirate.xml": {
+      "sha256": "cf13a085bae05b0733efa6c12a57a4b03ddb02ed346be2c1b61091186f0876d3",
+      "bytes": 14521
+    },
+    "source-field-replacements/data/events_ships.xml": {
+      "sha256": "04aa56ec1daf353794a9ade1d3f0d0b34b044c65893e4126789cff74b906493a",
+      "bytes": 51111
+    },
+    "source-field-replacements/data/nameEvents.xml": {
+      "sha256": "ea89ad3f86041e11d6e2128adfee9cc73419e007e77385a22955c424331db00c",
+      "bytes": 14296
+    },
+    "source-field-replacements/data/names.xml": {
+      "sha256": "1bb8bad1b9789abf44ec1906754178581e03deb5ff6979110d63925b53ada75e",
+      "bytes": 46715
+    },
+    "source-field-replacements/data/newEvents.xml": {
+      "sha256": "299937a39efee6016bd53c6d39f31de1f6cd1700e8d0a5453d29a2db62569578",
+      "bytes": 62054
+    },
+    "source-field-replacements/data/text_achievements.xml": {
+      "sha256": "352294888015822aa8ea88634774afa7b48300bba8ada656ffa6d931c3e710df",
+      "bytes": 16234
+    },
+    "source-field-replacements/data/text_blueprints.xml": {
+      "sha256": "eb35ba489e08a2f1f91f5174c2d00781fcde251d314b244c9fdfbaa361ee2036",
+      "bytes": 95887
+    },
+    "source-field-replacements/data/text_events.xml": {
+      "sha256": "d18e04f40ac948b8887f0d7d1ee80de004baf87a1561f97127e572a4a327548e",
+      "bytes": 1077567
+    },
+    "source-field-replacements/data/text_misc.xml": {
+      "sha256": "fa13bbf39168102583e3b81a4049934a720e303abe1f54a89dad3432fd62a7f0",
+      "bytes": 138417
+    },
+    "source-field-replacements/data/text_sectorname.xml": {
+      "sha256": "490b7b562ef5db8588700b1f1e876d57071071149443acad3667970facb909cf",
+      "bytes": 3741
+    },
+    "source-field-replacements/data/text_tooltips.xml": {
+      "sha256": "140f7818cbb968a5fe3acaa4ac46b8d96f4ee3abfea81d7ea49f4990f0589a24",
+      "bytes": 14017
+    },
+    "source-field-replacements/data/text_tutorial.xml": {
+      "sha256": "4f31d395713b6c39a8f1660a0de1696ba9b643bd542020addf7f8bca7cbd4cee",
+      "bytes": 24354
+    },
+    "text-th.vnrevival.xml": {
+      "sha256": "3b5b7856d2d9354754338b7fd6b9651437962481b49a9665a79aed982dc8a037",
+      "bytes": 1408491
+    }
+  },
+  "textOnlyAcceptance": true,
+  "canonicalIntegration": "pending coordinator",
+  "staticZip": "pending coordinator packaging; eventual ZIP must include both hashed supplement components, no installer/native-support claim",
+  "evidenceManifest": "localization/th/audit/independent-001/delta-002/final-review-th-008/manifest.json",
+  "evidenceManifestSha256": "3f0bbd82a83199783fabb63874ef719c6058d0bc36a52940894e13b65807db52"
+}

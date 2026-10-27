@@ -1,0 +1,402 @@
+[
+  [
+    "crew_anaerobic_title",
+    "Lanius"
+  ],
+  [
+    "crew_anaerobic_short",
+    "Lanius"
+  ],
+  [
+    "crew_anaerobic_desc",
+    "Makhluk anaerob ini tampaknya cukup bersahabat."
+  ],
+  [
+    "crew_anaerobic_power_1",
+    "Menguras oksigen dari ruangan."
+  ],
+  [
+    "crew_anaerobic_power_2",
+    "Bergerak lambat, tetapi tidak menerima kerusakan akibat kekurangan oksigen."
+  ],
+  [
+    "crew_crystal_title",
+    "Crystal"
+  ],
+  [
+    "crew_crystal_short",
+    "Crystal"
+  ],
+  [
+    "crew_crystal_desc",
+    "Leluhur purba Rockmen."
+  ],
+  [
+    "crew_crystal_power_1",
+    "Kemampuan Penguncian (aktifkan di kotak awak)"
+  ],
+  [
+    "crew_crystal_power_4",
+    "Kesehatan maksimum meningkat menjadi 125"
+  ],
+  [
+    "crew_crystal_power_3",
+    "Kecepatan gerak berkurang 20 persen"
+  ],
+  [
+    "crew_crystal_power_2",
+    "Kerusakan akibat kehabisan napas berkurang"
+  ],
+  [
+    "crew_energy_title",
+    "Zoltan"
+  ],
+  [
+    "crew_energy_short",
+    "Zoltan"
+  ],
+  [
+    "crew_energy_desc",
+    "'Zoltan' adalah sekutu 'Engi'. Energi bawaan mereka dapat memasok daya ke sistem kapal."
+  ],
+  [
+    "crew_energy_power_3",
+    "Memberikan 15 kerusakan pada awak musuh saat mati"
+  ],
+  [
+    "crew_energy_power_1",
+    "Memasok daya ke sistem yang ditempati"
+  ],
+  [
+    "crew_energy_power_2",
+    "Kesehatan maksimum berkurang menjadi 70"
+  ],
+  [
+    "crew_engi_title",
+    "Engi"
+  ],
+  [
+    "crew_engi_short",
+    "Engi"
+  ],
+  [
+    "crew_engi_desc",
+    "Tidak jelas apakah 'Engi' sebagian organik atau sepenuhnya mekanis, tetapi mereka terkenal sebagai teknisi yang luar biasa."
+  ],
+  [
+    "crew_engi_power_1",
+    "Kecepatan perbaikan menjadi dua kali lipat"
+  ],
+  [
+    "crew_engi_power_2",
+    "Kerusakan yang diberikan dalam pertempuran berkurang setengahnya"
+  ],
+  [
+    "crew_human_title",
+    "Manusia"
+  ],
+  [
+    "crew_human_short",
+    "Manusia"
+  ],
+  [
+    "crew_human_desc",
+    "Manusia mudah dijumpai dan tidak menarik."
+  ],
+  [
+    "crew_human_power_1",
+    "Keterampilan meningkat sedikit lebih cepat"
+  ],
+  [
+    "crew_mantis_title",
+    "Mantis"
+  ],
+  [
+    "crew_mantis_short",
+    "Mantis"
+  ],
+  [
+    "crew_mantis_desc",
+    "Ketidakpedulian Mantis terhadap nyawa individu membuat mereka berevolusi menjadi ras pejuang yang kejam."
+  ],
+  [
+    "crew_mantis_power_1",
+    "Memberikan 1,5x kerusakan dalam pertempuran"
+  ],
+  [
+    "crew_mantis_power_3",
+    "Kecepatan perbaikan berkurang setengahnya"
+  ],
+  [
+    "crew_mantis_power_2",
+    "Kecepatan gerak 1,2x"
+  ],
+  [
+    "crew_rock_title",
+    "Rockman"
+  ],
+  [
+    "crew_rock_short",
+    "Rockman"
+  ],
+  [
+    "crew_rock_desc",
+    "'Rockmen' dari Vrachos IV jarang terlihat dan dikenal karena ketangguhan mereka."
+  ],
+  [
+    "crew_rock_power_3",
+    "Kesehatan maksimum meningkat menjadi 150"
+  ],
+  [
+    "crew_rock_power_1",
+    "Kebal terhadap api"
+  ],
+  [
+    "crew_rock_power_2",
+    "Kecepatan gerak berkurang setengahnya"
+  ],
+  [
+    "crew_slug_title",
+    "Slug"
+  ],
+  [
+    "crew_slug_short",
+    "Slug"
+  ],
+  [
+    "crew_slug_desc",
+    "Slug yang memiliki kemampuan telepati ini dijauhi di Federasi Galaksi karena terus-menerus mencuri dan berusaha memanipulasi pihak lain."
+  ],
+  [
+    "crew_slug_power_2",
+    "Kebal terhadap kendali pikiran."
+  ],
+  [
+    "crew_slug_power_1",
+    "Kemampuan telepati menyingkap ruangan dan makhluk hidup meskipun sensor mati."
+  ],
+  [
+    "drone_ANTI_DRONE_title",
+    "Drone Antitempur"
+  ],
+  [
+    "drone_ANTI_DRONE_short",
+    "Antidrone"
+  ],
+  [
+    "drone_ANTI_DRONE_desc",
+    "Melumpuhkan drone tempur yang menyerang kapal Anda."
+  ],
+  [
+    "drone_BATTLE_title",
+    "Drone Antipersonel"
+  ],
+  [
+    "drone_BATTLE_short",
+    "Antipers."
+  ],
+  [
+    "drone_BATTLE_desc",
+    "Akan mencari dan berusaha menghancurkan semua penyusup di dalam kapal Anda."
+  ],
+  [
+    "drone_BOARDER_title",
+    "Drone Penyerbu"
+  ],
+  [
+    "drone_BOARDER_short",
+    "Penyerbu"
+  ],
+  [
+    "drone_BOARDER_desc",
+    "Menembus lambung musuh dan mengacaukan isinya. Keren."
+  ],
+  [
+    "drone_BOARDER_ION_title",
+    "Drone Penyusup Ion"
+  ],
+  [
+    "drone_BOARDER_ION_short",
+    "Penyusup I."
+  ],
+  [
+    "drone_BOARDER_ION_desc",
+    "Menembus lambung musuh dan mengionisasi sistem secara acak."
+  ],
+  [
+    "drone_COMBAT_1_title",
+    "Drone Tempur Mark I"
+  ],
+  [
+    "drone_COMBAT_1_short",
+    "Tempur I"
+  ],
+  [
+    "drone_COMBAT_1_desc",
+    "Drone kuat yang terus menyerang kapal musuh."
+  ],
+  [
+    "drone_COMBAT_2_title",
+    "Drone Tempur Mark II"
+  ],
+  [
+    "drone_COMBAT_2_short",
+    "Tempur II"
+  ],
+  [
+    "drone_COMBAT_2_desc",
+    "Drone kuat yang terus menyerang kapal musuh. Bergerak dan menembak lebih cepat daripada Mark I."
+  ],
+  [
+    "drone_COMBAT_BEAM_title",
+    "Drone Berkas Antikapal I"
+  ],
+  [
+    "drone_COMBAT_BEAM_short",
+    "Berkas I"
+  ],
+  [
+    "drone_COMBAT_BEAM_desc",
+    "Drone tempur yang berulang kali menyerang dengan senjata berkas kecil."
+  ],
+  [
+    "drone_COMBAT_BEAM_2_title",
+    "Drone Berkas Antikapal II"
+  ],
+  [
+    "drone_COMBAT_BEAM_2_short",
+    "Berkas II"
+  ],
+  [
+    "drone_COMBAT_BEAM_2_desc",
+    "Drone tempur yang berulang kali menyerang dengan senjata berkas yang lebih besar."
+  ],
+  [
+    "drone_COMBAT_FIRE_title",
+    "Drone Api Antikapal"
+  ],
+  [
+    "drone_COMBAT_FIRE_short",
+    "Api"
+  ],
+  [
+    "drone_COMBAT_FIRE_desc",
+    "Drone tempur yang berulang kali menyerang dengan senjata berkas kecil yang membakar ruangan."
+  ],
+  [
+    "drone_DEFENSE_1_title",
+    "Drone Pertahanan Mark I"
+  ],
+  [
+    "drone_DEFENSE_1_short",
+    "Pertahanan I"
+  ],
+  [
+    "drone_DEFENSE_1_desc",
+    "Menembak jatuh rudal, asteroid, dan serpihan flak yang datang."
+  ],
+  [
+    "drone_DEFENSE_2_title",
+    "Drone Pertahanan Mark II"
+  ],
+  [
+    "drone_DEFENSE_2_short",
+    "Pertahanan II"
+  ],
+  [
+    "drone_DEFENSE_2_desc",
+    "Menembak lebih cepat daripada Mark I dan juga dapat menembak jatuh laser yang datang."
+  ],
+  [
+    "drone_DRONE_SHIELD_title",
+    "Pengisi Ekstra Perisai"
+  ],
+  [
+    "drone_DRONE_SHIELD_short",
+    "Perisai"
+  ],
+  [
+    "drone_DRONE_SHIELD_desc",
+    "Menciptakan satu lapisan Perisai Super secara berkala."
+  ],
+  [
+    "drone_DRONE_SHIELD_PLAYER_title",
+    "Pengisi Ekstra Perisai"
+  ],
+  [
+    "drone_DRONE_SHIELD_PLAYER_short",
+    "Perisai+"
+  ],
+  [
+    "drone_DRONE_SHIELD_PLAYER_desc",
+    "Menciptakan satu lapisan Perisai Super secara berkala. Skema hasil modifikasi ini membutuhkan 1 daya lebih sedikit."
+  ],
+  [
+    "drone_REPAIR_title",
+    "Drone Perbaikan Sistem"
+  ],
+  [
+    "drone_REPAIR_short",
+    "Perb. Sist."
+  ],
+  [
+    "drone_REPAIR_desc",
+    "Akan mencari sistem yang rusak dan memperbaikinya secara otomatis."
+  ],
+  [
+    "drone_SHIP_REPAIR_title",
+    "Perbaikan Lambung"
+  ],
+  [
+    "drone_SHIP_REPAIR_short",
+    "Perbaikan Lambung"
+  ],
+  [
+    "drone_SHIP_REPAIR_desc",
+    "Secara otomatis memperbaiki 3-5 kerusakan lambung kapal Anda per komponen drone."
+  ],
+  [
+    "item_drones_title",
+    "Komponen Drone"
+  ],
+  [
+    "item_drones_desc",
+    "Memungkinkan Anda mengerahkan drone berdasarkan skema yang telah ditemukan. Setiap pengerahan menghabiskan satu komponen drone."
+  ],
+  [
+    "item_fuel_title",
+    "Bahan Bakar FTL"
+  ],
+  [
+    "item_fuel_desc",
+    "Memasok daya ke penggerak FTL Anda. Satu lompatan per bahan bakar."
+  ],
+  [
+    "item_missiles_title",
+    "Rudal"
+  ],
+  [
+    "item_missiles_desc",
+    "Amunisi serbaguna untuk semua senjata berbasis rudal."
+  ],
+  [
+    "ship_ANAEROBIC_BOMBER_class",
+    "Pengebom Lanius"
+  ],
+  [
+    "ship_ANAEROBIC_SCOUT_class",
+    "Pengintai Lanius"
+  ],
+  [
+    "ship_AUTO_ASSAULT_class",
+    "Penyerang Otomatis"
+  ],
+  [
+    "ship_AUTO_ASSAULT_DLC_class",
+    "Peretas Otomatis"
+  ],
+  [
+    "ship_AUTO_BASIC_class",
+    "Pengintai Otomatis"
+  ]
+]

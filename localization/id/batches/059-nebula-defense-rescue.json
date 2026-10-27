@@ -1,0 +1,202 @@
+[
+  [
+    "event_FLEET_EASY_NEBULA_text",
+    "Sebuah kapal pemburu canggih Pemberontak menemukan kapal Anda dengan mudah. Anda tidak bisa melihatnya menembus nebula, tetapi bisa menduga armada sudah sangat dekat. Anda harus segera melarikan diri."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_CLOAK_1_text",
+    "Anda berhasil menyelinap melewati kapal itu dan mengakses stasiun tanpa terdeteksi."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_CLOAK_2_text",
+    "Anda mencoba menyelinap melewati kapal otomatis itu, tetapi kapal tersebut segera berbalik dan menyerang!"
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_HACK_1_text",
+    "Anda berhasil meretas stasiun dan memutus koneksinya dengan kapal otomatis. Anda mengakses stasiun tanpa terdeteksi."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_HACK_2_text",
+    "Anda mengirim drone untuk meretas stasiun, tetapi kapal otomatis itu menyadarinya dan berbalik menyerang!"
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c1_choice",
+    "Serang kapal otomatis untuk mencapai stasiun."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c2_choice",
+    "Jangan memprovokasi kapal itu."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c3_choice",
+    "(Penyamaran) Coba akses stasiun antariksa secara diam-diam."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c4_choice",
+    "(Penyamaran Ditingkatkan) Gunakan penyamaran untuk mengakses stasiun antariksa."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c4_text",
+    "Anda berhasil menyelinap melewati kapal itu dan mengakses stasiun tanpa terdeteksi."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c5_choice",
+    "(Peretasan) Coba retas stasiun untuk mencegah alarm."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c6_choice",
+    "(Peretasan Ditingkatkan) Retas stasiun untuk mencegah alarm."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c6_text",
+    "Anda berhasil meretas stasiun dan memutus koneksinya dengan kapal otomatis, sehingga bisa mengakses stasiun sepenuhnya tanpa terdeteksi."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_text",
+    "Sebuah kapal otomatis canggih Pemberontak tetap berjaga di dekat stasiun antariksa kecil Pemberontak. Namun, tanpa sensor yang berfungsi, mustahil mengetahui isi stasiun itu."
+  ],
+  [
+    "event_NEBULA_AUTO_WARNING_text",
+    "Tampaknya sebuah kapal pengintai otomatis Pemberontak ditempatkan dalam nebula untuk memperingatkan mereka saat Anda lewat."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_LIST2_1_text",
+    "Radar setempat Anda berkedip-kedip, sesekali menunjukkan tanda benda besar dalam awan di dekat sini. Namun, itu cukup untuk memperoleh koordinat, dan Anda menemukan kapalnya... lambung kosong yang komponen berfungsinya sudah lama diambil."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_LIST2_2_text",
+    "Anda mengikuti jejak samar dan menemukan mereka melayang tak terlalu jauh ke dalam nebula. Gembira ditemukan oleh pihak kawan, mereka naik ke kapal Anda dan meninggalkan kapal mereka yang rusak."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_LIST_1_text",
+    "Pencarian Anda sia-sia. Sensor tidak bisa mendeteksi apa pun dalam nebula."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_LIST_2_text",
+    "Saat mencari tanpa hasil di dalam nebula, Anda tanpa sengaja menemukan kapal Pemberontak yang kemungkinan sedang dihindari para pendukung Federasi itu. Anda bersiap bertarung."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_LIST_3_text",
+    "Anda beruntung dan menemukan mereka melayang tak terlalu jauh ke dalam nebula. Gembira ditemukan oleh pihak kawan, mereka naik ke kapal Anda dan meninggalkan kapal mereka yang rusak."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_c1_choice",
+    "Coba ikuti dan bantu mereka."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_c2_choice",
+    "Pertahankan posisi, mereka bisa mengurus diri sendiri."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_c3_choice",
+    "(Teleporter) Kunci tanda kehidupan mereka dengan teleporter Anda."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_c3_text",
+    "Anda menteleportasikan awak Federasi ke kapal. Satu orang dengan senang hati bergabung dengan awak Anda, sementara yang lain menunggu diturunkan di stasiun berikutnya."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_c4_choice",
+    "(Pemindai Jarak Jauh) Alirkan daya tambahan ke sensor dan coba lacak mereka."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_text",
+    "Sebuah kapal Federasi yang rusak parah bersembunyi dalam nebula di suar ini. Sebelum Anda sempat menghubungi mereka, kapal itu menghilang ke dalam nebula."
+  ],
+  [
+    "event_NEBULA_MANTIS_CHOICE_c1_choice",
+    "Tidak akan ada lain kali. Tembak!"
+  ],
+  [
+    "event_NEBULA_MANTIS_CHOICE_c2_choice",
+    "Tempat ini sudah cukup berbahaya. Lanjutkan perjalanan."
+  ],
+  [
+    "event_NEBULA_MANTIS_CHOICE_text",
+    "Saat menavigasi kabut tanpa bisa melihat, lambung kapal Anda nyaris bertabrakan dengan kapal Mantis. Mereka menghubungi Anda: \"Pah! Pelanggaran ini akan dimaafkan. Nebula, sangat berbahaya. Lain kali, manusia semua mati.\""
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c1_choice",
+    "Serang perompak itu."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c1_text",
+    "Anda menyalakan senjata dan bergerak untuk menyerang."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c2_choice",
+    "Abaikan kapal itu."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c2_text",
+    "Setelah beberapa waktu, kapal itu melompat pergi."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c3_c1_choice",
+    "Terima suap mereka."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c3_c2_choice",
+    "Abaikan suap mereka dan serang."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c3_choice",
+    "(Senjata) Aktifkan senjata canggih Anda untuk mengancam."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c3_text",
+    "Mereka menghubungi Anda, \"Tidak perlu bermusuhan... Mungkin ini bisa meyakinkan kalian untuk pura-pura tidak melihat?\""
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_text",
+    "Sebuah kapal perompak tiba tak lama setelah Anda. Karena kapal itu berusaha menghindari Anda, Anda menduga mereka penyelundup yang mencoba menjauhi suar."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_LIST_1_text",
+    "Anda mengikuti jejak uap mereka dan meluncur tepat ke belakang kapal itu dengan senjata siap tembak."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_LIST_2_text",
+    "Tanpa sensor, Anda tidak bisa mempertahankan penguncian sasaran cukup lama. Para Pemberontak lolos."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_LIST_3_text",
+    "Anda kehilangan orientasi dalam nebula dan sama sekali tidak tahu arah. Butuh waktu untuk kembali ke suar. Kemungkinan armada sempat bergerak lebih dekat ke posisi Anda."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c1_choice",
+    "Tetap bersembunyi."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c1_text",
+    "Anda mencoba tetap tak terlihat. Anda ragu mereka melihat Anda."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c2_choice",
+    "Bersiap mengejar mereka!"
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c3_choice",
+    "(Sensor Lanjutan) Coba lacak mereka sambil bergerak untuk menyerang."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c3_text",
+    "Begitu melihat Anda, mereka mencoba melarikan diri. Anda memaksimalkan sensor yang tidak berfungsi dengan baik dan mampu melacak mereka cukup lama untuk masuk ke jangkauan tembak."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c4_choice",
+    "(Pemindai Jarak Jauh) Coba lacak mereka sambil bergerak untuk menyerang."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c5_choice",
+    "(Pemindai Makhluk Hidup) Gunakan tanda kehidupan mereka untuk mengikuti."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c5_text",
+    "Kemampuan augmentasi Anda melacak tanda kehidupan mereka dalam nebula terbukti berguna. Anda menyusul kapal itu dan bersiap bertarung."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_text",
+    "Anda melihat kapal Pemberontak dalam nebula di depan dan menghindari radar mereka. Coba serang?"
+  ]
+]

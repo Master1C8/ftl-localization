@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "locale": "vi",
+  "status": "reviewed",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "supplement": "localization-assets/special-scenes-supplement-001.json",
+  "supplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "glossarySha256": "c07044a75c1192d0875d2b80ae0ee751e2c19b84d641841ce4a13ced02c7685a",
+  "cases": [
+    {
+      "id": "ftl-humanitis-cult-wordplay",
+      "reviewed": true,
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[350]/text()",
+          "target": "Bạn gặp một tàu dân sự của loài Người đang chuẩn bị rời khu vực. Họ nhắn: \"Chúng tôi phải ra khỏi đây! Có một giáo phái cứ lảm nhảm về sự lây lan của căn bệnh Viêm Loài Người. Họ cưỡng ép lên tàu chúng tôi và cố mở tất cả khoang khóa khí, miệng hét: 'Hãy được thanh tẩy!' Chẳng lẽ không còn nơi nào an toàn nữa sao?\""
+        }
+      ],
+      "sourceSha256": "41e63ba201abf037150b315c397266f1c48298cc8da967732080455cbdc8ad15",
+      "understandingAndEffect": "Viêm Loài Người combines a disease-like inflammation label with the capitalized Human species. This is the cult’s invented accusation, reported inside civilian dialogue, not a factual diagnosis. Existing full target accepted without change after actual source/target/context read.",
+      "identityAndAdapterContract": "Display text text_NOTHING_LANIUS_6 referenced by NOTHING_LANIUS textList in data/dlcEvents_anaerobic.xml#/FTL[1]/textList[3]. No input/comparison/resource lookup depends on its spelling. Existing scalar XML byte-span adapter; no branch, controls or repetition changes.",
+      "positiveAcceptance": [
+        "Human civilian ship is leaving; quoted cult accusation retains species/disease pun.",
+        "Cult forcibly boarded the victims and TRIED to open ALL their airlocks; purge is shouted, not completed."
+      ],
+      "negativeAcceptance": [
+        "Reject confirmed epidemic or real diagnosis.",
+        "Reject reversed boarder/victim agency, successful opening, omitted all/plural, or generic illness without Human reference."
+      ],
+      "runtimeStatus": "not-run",
+      "contextRead": [
+        "data/dlcEvents_anaerobic.xml#/FTL[1]/textList[3]"
+      ]
+    }
+  ],
+  "knownSourceFindings": [
+    {
+      "id": "TH-SOURCE-001",
+      "status": "adjudicated-preserve-source-with-unverified-native-effect",
+      "decision": "Preserve pinned English and original XML modifyPursuit controls/signs/branches; native effect and reachability remain unverified. No gameplay repair or reversed wording."
+    }
+  ],
+  "mandatoryAdditionalIds": [
+    "data/text_events.xml#/FTL[1]/text[350]/text()",
+    "data/text_events.xml#/FTL[1]/text[1585]/text()",
+    "data/text_events.xml#/FTL[1]/text[1586]/text()",
+    "data/text_events.xml#/FTL[1]/text[1587]/text()",
+    "data/text_events.xml#/FTL[1]/text[1588]/text()",
+    "data/text_events.xml#/FTL[1]/text[1589]/text()",
+    "data/text_events.xml#/FTL[1]/text[1590]/text()",
+    "data/text_events.xml#/FTL[1]/text[1591]/text()"
+  ],
+  "ordinarySemanticCoverageEffect": "No target change; existing semantic receipts preserved. Added case read is a preparatory gate and does not increment duplicate corpus coverage.",
+  "runtime": "not-run"
+}

@@ -1,0 +1,146 @@
+[
+  [
+    "event_FUELING_STATION_BLOW_1_text",
+    "İstasyon patlamadan önce güvenle yakıt ikmali yapıp uzaklaşabiliyorsunuz."
+  ],
+  [
+    "event_FUELING_STATION_BLOW_2_text",
+    "Tam yakıt ikmali için bağlantı kurduğunuzda istasyon alev alıp patlıyor. Kendi yakıt deponuz da tutuşarak değerli yakıtınızı kaybetmenize ve geminizin hasar almasına yol açıyor."
+  ],
+  [
+    "event_FUELING_STATION_IGNORE_1_text",
+    "Sistemden ayrılmaya hazırlanırken tarayıcılarda aniden bir Korsan gemisi beliriyor. Görünüşe göre platformu yem olarak kullanmaya çalışıyormuş!"
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_1_c1_choice",
+    "Kabul edin."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_1_c2_choice",
+    "Reddedin."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_1_text",
+    "Platform bir teklifte bulunuyor."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_2_c1_choice",
+    "Çalın."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_2_c1_text",
+    "Yakıtı siz alırsanız en azından Asilerin eline geçmez. Muhafazayı açıp yakıt rezervlerinden kalana erişiyorsunuz."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_2_c2_choice",
+    "Savaş, değerlerden vazgeçmeyi haklı çıkarmaz. Kendi hâline bırakıyorsunuz."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_2_text",
+    "Otomatik platform hasarlı gibi görünüyor. Muhtemelen kalan bütün yakıtı çalabilirsiniz."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_3_c1_choice",
+    "Hızla kenetlenip yakıt ikmali yapın."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_3_c2_choice",
+    "İstasyondan iyice uzak durup devam edin."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_3_c2_text",
+    "İstasyondan uzaklaşıyorsunuz. Kısa süre sonra birkaç sessiz patlama, basıncı düşmüş tankların içe çökmesine yol açıyor."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_3_text",
+    "Platform arızalı gibi görünüyor ve her an alev alabilir."
+  ],
+  [
+    "event_FUELING_STATION_PIRATE_LIST_1_c1_choice",
+    "Bitirmelerini bekleyin."
+  ],
+  [
+    "event_FUELING_STATION_PIRATE_LIST_1_c1_text",
+    "Yakıt ikmal platformuna kenetlenirken makine dairenizde bir patlama oluyor! İstasyondaki korsanlar geminize doluşurken geminizde uyarı ışıkları yanıp sönüyor!"
+  ],
+  [
+    "event_FUELING_STATION_PIRATE_LIST_1_c2_choice",
+    "(Zırhlı Kapılar) Zırhlı kapılarınızı kapatıp kilitleyin; kenetlenmişken tedbiri elden bırakmamak gerekir."
+  ],
+  [
+    "event_FUELING_STATION_PIRATE_LIST_1_c2_text",
+    "İstasyonda gizlenen korsanlar güvenlik kilitlerinize takılıp kalıyor ve pusu girişimleri, onları kolayca vurduğunuz bir çatışmaya dönüşüyor. İstasyonun kontrolünü ele geçirip yakıt rezervlerini alıyorsunuz."
+  ],
+  [
+    "event_FUELING_STATION_PIRATE_LIST_1_text",
+    "Kenetlenip yakıt istasyonunun personeline ikmale başlamaları için işaret veriyorsunuz."
+  ],
+  [
+    "event_FUELING_STATION_PIRATE_LIST_2_text",
+    "Yakıt ikmal istasyonu sizi yanaşma yerlerinden birine kabul ediyor; onlara seslendiğiniz sırada makine dairenizde bir patlama oluyor! Hasarı değerlendirirken hızla yaklaşan bir Korsan Gemisi tespit ediyorsunuz!"
+  ],
+  [
+    "event_FUELING_STATION_c1_choice",
+    "Yakıt ikmal platformuyla kenetlenin."
+  ],
+  [
+    "event_FUELING_STATION_c2_choice",
+    "Yakıt ikmal platformunu görmezden gelin."
+  ],
+  [
+    "event_FUELING_STATION_text",
+    "Bu işaret noktasının yakınında küçük bir platform yörüngede dönüyor. Bir tür yakıt ikmal istasyonuna benziyor ve çeşitli frekanslar ile dillerde neşeyle makul fiyatlar duyuruyor."
+  ],
+  [
+    "event_HELP_MINERS_1_1_text",
+    "Cömertliğiniz için teşekkür edip karşılığında biraz hurda teklif ediyorlar."
+  ],
+  [
+    "event_HELP_MINERS_1_2_text",
+    "Teşekkür edip mühendislerine geminizin gövdesinin bir kısmını onartmayı teklif ediyorlar."
+  ],
+  [
+    "event_HELP_MINERS_1_3_text",
+    "Teşekkür edip mühendislerinin reaktörünüzü geliştirmeyi denemesini teklif ediyorlar."
+  ],
+  [
+    "event_HELP_MINERS_2_1_text",
+    "\"Vay canına. Bu, çalışmalarımıza büyük katkı sağlayacak. Bakalım karşılığında size ne bulabilirim.\" Biraz hurda getiriyor ve ekiplerinin gövdenizin bir kısmını onarmaya çalışmasını sağlıyorlar."
+  ],
+  [
+    "event_HELP_MINERS_2_2_text",
+    "\"Vay canına. Bu, çalışmalarımıza büyük katkı sağlayacak.\" Mühendislerine geminizi onartıp reaktörünüzü geliştirtmeyi teklif ediyorlar."
+  ],
+  [
+    "event_HELP_MINERS_2_3_text",
+    "\"Vay canına. Bu, çalışmalarımıza büyük katkı sağlayacak. Zahmetiniz karşılığında ne sunabilirim...\" Bir süre sonra geminize takılması için bir gemi Eklentisi getiriyorlar."
+  ],
+  [
+    "event_HELP_MINERS_c1_c1_choice",
+    "İstedikleri 5 füzeyi verin."
+  ],
+  [
+    "event_HELP_MINERS_c1_c2_choice",
+    "Onlara 15 füze verin."
+  ],
+  [
+    "event_HELP_MINERS_c1_c3_choice",
+    "Reddedin."
+  ],
+  [
+    "event_HELP_MINERS_c1_c3_text",
+    "\"Anlıyorum. Dışarıda bol şans. Elimizdekilerle idare etmeye çalışacağız.\""
+  ],
+  [
+    "event_HELP_MINERS_c1_choice",
+    "(Füze Silahı) Bir füze fırlatarak sorunlarını çözmeyi teklif edin."
+  ],
+  [
+    "event_HELP_MINERS_c1_text",
+    "\"Hevesinizi takdir etsem de iş yerinde patlayıcı kullanımı konusunda belirli kurallarımız var. Madenlerimize askerî sınıf bir silah fırlatmak pek 'sendika dostu' diyebileceğim bir şey değil.\""
+  ],
+  [
+    "event_HELP_MINERS_text",
+    "Bir asteroit madencilik kolonisine rastlıyorsunuz. Hemen mesaj gönderiyorlar: \"Selamlar. Asiler bu sistemi ablukaya aldığından beri madencilik patlayıcısı stoklarımız tükendi. Fazladan patlayıcınız var mı?\""
+  ]
+]

@@ -1,0 +1,202 @@
+[
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_KILL_1_text",
+    "Příslušník komanda kudlanek nejeví strach, když se vnitřní dveře přechodové komory zavřou a vesmír se ho chystá pohltit. Stisknete spínač a on zmizí, smetený do veliké temnoty."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_KILL_2_text",
+    "Vybrakujete loď engiů a pak se připravíte vypořádat s kudlankou. Příslušník komanda však okamžitě pochopí vaše úmysly a zaútočí!"
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_RELEASE_1_text",
+    "Pomůžete zprovoznit loď engiů, ale vezmete si část jejích zásob. Voják beze slova odletí."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_RELEASE_2_text",
+    "Vaši milost považuje za známku slabosti a před odletem v plavidle engiů nastraží malou časovanou výbušninu."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_TALK_1_text",
+    "Není jasné, co se mezi oběma kudlankami za zavřenými dveřmi odehraje, ale když vyjdou ven, příslušník komanda je ochoten poskytnout telemetrii místního sektoru. Pak odletí na lodi engiů. Vaše mapa byla aktualizována."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_TALK_2_text",
+    "Po krátkém rozhovoru s příslušníkem komanda o samotě vám vaše kudlanka oznámí, že se zajatec chce přidat k posádce. Jeho ochota změnit stranu vás sice překvapí, ale úsudku své kudlanky věříte."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c1_choice",
+    "Propustit ho."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c2_choice",
+    "Zabít ho."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c3_choice",
+    "(Kudlanka v posádce) Vyslechnout ho."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c4_c1_text",
+    "Zbraň najdete ve skrytém skladišti a rozhodnete se loď opravit natolik, aby voják kudlanek mohl odletět."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c4_choice",
+    "(Ovládání mysli) Vyslechnout ho."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c4_text",
+    "Zařízení pro ovládání mysli vám umožní rychle a bez odporu zjistit jeho příběh. Zdá se, že výsadek chtěl ukrást zbraň, kterou loď engiů převážela. Jejich tým však zlikvidovaly drony."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_text",
+    "Narazíte na vrak engiů s jedinou známkou života na palubě. Ukáže se, že jde o jediného přeživšího z výsadku kudlanek, který vyvraždil lodní posádku. Není ve stavu, kdy by mohl bojovat, a přinesou ho na palubu."
+  ],
+  [
+    "event_MANTIS_CIVILIAN_c1_choice",
+    "Pomoci civilní lodi."
+  ],
+  [
+    "event_MANTIS_CIVILIAN_c1_text",
+    "Zamračíte se, zapnete zbraně a připravíte se k boji s lodí kudlanek. Dnes ne."
+  ],
+  [
+    "event_MANTIS_CIVILIAN_c2_choice",
+    "Neplést se do toho."
+  ],
+  [
+    "event_MANTIS_CREW_LIST_1_c0_clone",
+    "Kudlanka v úžasu sleduje, jak z klonovací komory vychází člen posádky, kterého právě zmasakrovala."
+  ],
+  [
+    "event_MANTIS_CREW_LIST_1_text",
+    "Kudlanka uvnitř ZUŘÍ. Jediným máchnutím rozpůlí nejbližší osobu. Zabijte ji, než ublíží někomu dalšímu."
+  ],
+  [
+    "event_MANTIS_CREW_LIST_2_text",
+    "Kudlanka uvnitř vás považuje za posla boha milosrdenství a dožaduje se přijetí do vaší posádky."
+  ],
+  [
+    "event_MANTIS_CREW_LIST_3_text",
+    "Ze záchranného modulu vyrazí křičící muž a vydrápe se do kouta. Jeden z mála, kteří přežili zajetí kudlanek. Jakmile se uklidní, nabídne, že se na čas přidá k vaší posádce."
+  ],
+  [
+    "event_MANTIS_CREW_c1_choice",
+    "Vyhodit modul ven."
+  ],
+  [
+    "event_MANTIS_CREW_c1_text",
+    "Pošlete modul zpět ven přechodovou komorou. Nejste hloupí."
+  ],
+  [
+    "event_MANTIS_CREW_c2_choice",
+    "Vypáčit ho."
+  ],
+  [
+    "event_MANTIS_CREW_text",
+    "Zachytíte a vyzvednete záchranný modul, který se vznáší poblíž. Když zjistíte, že patří kudlankám, zvažujete jeho vrácení do vesmíru."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_AVOID_1_text",
+    "Vypnete nepotřebné systémy a čekáte na nabití pohonu FTL. Buď nechtějí bojovat, nebo si vaší lodi nevšimli. Druhá možnost je pravděpodobnější."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_AVOID_2_text",
+    "Než stačíte nepozorovaně zmizet, loď kudlanek si vás všimne a zapne zbraně."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_AVOID_3_text",
+    "Ve snaze zůstat nepozorovaní vypnete nepotřebné systémy. Už to vypadá, že odletí, když se náhle otočí a se zapnutými zbraněmi zamíří k vám."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_CLOAK_1_text",
+    "Rychle zamaskujete loď a vzdálíte se z bezprostředního dosahu skenerů. Zdá se, že jste unikli nepozorovaně."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_CLOAK_2_text",
+    "Zamaskujete se a vypnete nepotřebné systémy. Za chvíli loď kudlanek odskáče pryč, nepochybně hledat kořist."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_CLOAK_3_text",
+    "Rychle zamaskujete loď, ale ne dost rychle. Všimnou si vás a vyrazí do boje."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_c1_choice",
+    "Zaútočit na loď."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_c2_choice",
+    "Pokusit se zůstat v úkrytu."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_c3_choice",
+    "(Maskování) Zamaskovat se a zůstat skrytí."
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_1_text",
+    "Bojovník v modrém je zatlačen do kouta, ale v poslední chvíli se ožene a setne soupeři hlavu. Vyzvednete si výhru!"
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_2_c1_choice",
+    "Zaplatit dluh."
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_2_c1_text",
+    "Předáte vsazený šrot a skončíte, dokud ještě máte loď, v níž můžete odletět."
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_2_c2_choice",
+    "(Pokr. motory) Vyhnout se dluhu a zapnout motory."
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_2_c2_text",
+    "Podaří se vám uniknout z dostřelu křižníku, než stihne zareagovat. Od hlídky se však oddělí menší loď a vyrazí s vámi bojovat."
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_2_text",
+    "Zdá se, že modrý bojovník kudlanek má vítězství jisté, když zasazuje nepříteli četné rány. Bojovník v červeném však ukončí souboj jediným rozhodujícím máchnutím."
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_1_text",
+    "Zdá se, že modrý bojovník kudlanek má vítězství jisté, když zasazuje nepříteli četné rány. Bojovník v červeném však ukončí souboj jediným rozhodujícím máchnutím. Vyzvednete si výhru!"
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_2_c1_choice",
+    "Zaplatit dluh."
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_2_c1_text",
+    "Předáte vsazený šrot a skončíte, dokud ještě máte loď, v níž můžete odletět."
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_2_c2_choice",
+    "(Pokr. motory) Vyhnout se dluhu a zapnout motory."
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_2_c2_text",
+    "Stáhnete zpět šrot připravený k odeslání a uniknete z dostřelu křižníku, než stihne zareagovat. Od hlídky se však oddělí menší loď a vyrazí s vámi bojovat."
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_2_text",
+    "Bojovník v modrém je zatlačen do kouta, ale v poslední chvíli se ožene a setne soupeři hlavu."
+  ],
+  [
+    "event_MANTIS_GAMBLE_c1_choice",
+    "S podvodníky nehrajete. Připravit se ke skoku."
+  ],
+  [
+    "event_MANTIS_GAMBLE_c2_choice",
+    "Vsadit 50 šrotu na bojovníka s modrým nátěrem."
+  ],
+  [
+    "event_MANTIS_GAMBLE_c2_text",
+    "Na obrazovce sledujete, jak proti sobě do boje postaví dvě mladé kudlanky."
+  ],
+  [
+    "event_MANTIS_GAMBLE_c3_choice",
+    "Vsadit 50 šrotu na bojovníka s červeným nátěrem."
+  ],
+  [
+    "event_MANTIS_GAMBLE_text",
+    "U tohoto uzlu právě kotví zábavní loď kudlanek: místo nevěstinců a bojových arén, kde si válečníci mohou vybít napětí. Když proskenují vaše zásoby, sdělí vám, že se můžete zúčastnit velkolepé hazardní hry."
+  ]
+]

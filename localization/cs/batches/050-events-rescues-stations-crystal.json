@@ -1,0 +1,210 @@
+[
+  [
+    "event_REBEL_VS_FEDERATION_SAVED_LIST_1_text",
+    "„Děkujeme za záchranu. Tato loď přepravuje federační civilisty prchající před povstáním a nemáme vybavení, abychom se sami bránili. Nemám moc co nabídnout, ale mohu vám říct o skryté federační základně poblíž. Možná vám pomohou víc.“"
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_SAVED_LIST_2_c1_choice",
+    "Rychle se pokusit zachránit posádku."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_SAVED_LIST_2_c1_text",
+    "Přes vaši snahu většina nepřežije. Jediná přeživší osoba nabídne, že se přidá k vaší posádce, a pomůže vám z nyní opuštěné lodi odnést využitelné součástky."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_SAVED_LIST_2_c2_choice",
+    "(Rozptyl léčebných robotů engi) Naplnit jejich loď léčebnými nanoroboty a pomoci se záchranou."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_SAVED_LIST_2_c2_text",
+    "Přetáhnete zraněnou a umírající posádku na svou loď. Léčební roboti pomohou stabilizovat její stav, ale většina zemře. Přeživší obsluhující štíty nabídne, že se přidá k vaší posádce, a pomůže vám získat šrot z rozbité lodi."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_SAVED_LIST_2_c3_choice",
+    "(Teleportér) Zaměřit všechny zbývající známky života a přenést je na svou loď."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_SAVED_LIST_2_c3_text",
+    "Díky rychlé reakci dokážete stabilizovat několik těžce zraněných členů posádky. Někdo z pěchoty nabídne, že se přidá k vaší posádce, a ostatní vám poví o skryté federační základně pár skoků odsud."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_SAVED_LIST_2_c4_c1_text",
+    "Teď, když jsou v bezpečí, se někdo z technické obsluhy nabídne přidat k vaší posádce a ostatní vám poví o skryté federační základně pár skoků odsud."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_SAVED_LIST_2_c4_choice",
+    "(Léčebná dávka) Použít léčebnou bombu a udržet je naživu."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_SAVED_LIST_2_c4_text",
+    "Vypustíte do jejich lodi léčebnou bombu a nanoroboti dokážou stabilizovat stav posádky. Jakmile se probere, pošlete jí zásoby, aby zůstala dost zdravá na cestu do přátelského území."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_SAVED_LIST_2_text",
+    "Jejich loď vypadá těsně před zničením a známky života rychle slábnou."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_SAVED_LIST_3_text",
+    "„Děkujeme, nečekali jsme povstalecké lodě až tak daleko. Zdá se, že něco hledají. Vezměte si za pomoc nějaké zásoby navíc.“"
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_c1_choice",
+    "Pomoci federační lodi."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_c1_text",
+    "Zapnete zbraně a pustíte se do boje s povstaleckou lodí."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_c2_choice",
+    "Využít příležitost k útěku."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_c2_text",
+    "Povstalci se soustředí na federační loď, a tak můžete nepozorovaně uniknout. Přesto se nemůžete zbavit pocitu, že jste jí měli pomoci."
+  ],
+  [
+    "event_REFUEL_STATION_c1_choice",
+    "Koupit 6 paliva za 12 šrotu."
+  ],
+  [
+    "event_REFUEL_STATION_c1_text",
+    "„Děkujeme za obchod.“"
+  ],
+  [
+    "event_REFUEL_STATION_c2_choice",
+    "Koupit 3 paliva za 6 šrotu."
+  ],
+  [
+    "event_REFUEL_STATION_c3_choice",
+    "Koupit 1 palivo za 2 šrotu."
+  ],
+  [
+    "event_REFUEL_STATION_c4_choice",
+    "Nevšímat si stanice."
+  ],
+  [
+    "event_REFUEL_STATION_text",
+    "U tohoto majáku je tankovací stanice. Můžeme zde koupit palivo."
+  ],
+  [
+    "event_REPAIR_STATION_c1_choice",
+    "Opravit 20 bodů poškození."
+  ],
+  [
+    "event_REPAIR_STATION_c1_text",
+    "„Děkujeme za obchod, peníze nevracíme!“"
+  ],
+  [
+    "event_REPAIR_STATION_c2_choice",
+    "Opravit 10 bodů poškození."
+  ],
+  [
+    "event_REPAIR_STATION_c3_choice",
+    "Opravit 5 bodů poškození."
+  ],
+  [
+    "event_REPAIR_STATION_c4_choice",
+    "Nevšímat si stanice."
+  ],
+  [
+    "event_REPAIR_STATION_text",
+    "Spatříte malou stanici vybavenou stovkami opravárenských dronů. Přijde automatická zpráva: „Nevíme, kdo jste, a je nám to jedno, ale na opravu lodi jste tu správně!“"
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_LIST_1_text",
+    "Rozbijete zařízení a odvezete ho jako šrot. Nikomu chybět nebude."
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_LIST_2_text",
+    "Sotva začnete zařízení rozebírat, poblíž se skokem objeví skalňácká vojenská loď: „Myslíte si, že můžete přiletět do našeho sektoru a krást si, co se vám zlíbí?! Připravte se na smrt, vandalové!“"
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_c1_choice",
+    "Rozebrat ho na šrot."
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_c2_choice",
+    "Nechat ho být."
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_c2_text",
+    "Raději to nebudete riskovat. Skalňáci by vandalství nejspíš nepřijali dobře."
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_c3_c1_choice",
+    "Pokračovat."
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_c3_c1_text",
+    "Než stihnete zareagovat, prostor kolem vás se pokřiví a vznikne červí díra. Začnete vyhlašovat poplach, ale váš společník vás uklidní a naznačí, že máte vletět přímo do červí díry. Neochotně ho poslechnete."
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_c3_choice",
+    "(Krystalín v posádce) Znovu ho aktivovat."
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_c3_text",
+    "Váš krystalínský společník řekne: „Zdá se, že jsme našli opuštěné spojení s domovskými světy krystalínů. Dokážu ho znovu aktivovat.“ Vyšle k zařízení několik kódů a to se okamžitě zapne."
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_text",
+    "Mezi krystalickými prstenci nedalekého plynného obra obíhá prastaré zařízení. Nedokážete určit jeho povahu ani funkci, ale zdá se, že je už velmi dlouho vypnuté. Možná z něj získáte trochu šrotu."
+  ],
+  [
+    "event_SATELLITE_DEFENSE_BORING_1_text",
+    "Z dálky vypálíte několik salv a je jasné, že obranný systém se vašim zbraním nemůže rovnat. Stanice však s vaším „řešením“ zřejmě není spokojená. Posbíráte, co můžete, a skočíte pryč dřív, než nastanou potíže."
+  ],
+  [
+    "event_SATELLITE_DEFENSE_BORING_2_text",
+    "Vypálíte několik salv, ale nedokážete proniknout štíty obranného systému. Jeho zbraně však vaše štíty prorazí snadno a před útěkem utrpíte drobné poškození. Stanice bude muset hledat pomoc jinde."
+  ],
+  [
+    "event_SELL_DRONES_STATION_c1_choice",
+    "Prodat 3 součástky dronů za 12 šrotu."
+  ],
+  [
+    "event_SELL_DRONES_STATION_c1_text",
+    "„Děkujeme za obchod.“"
+  ],
+  [
+    "event_SELL_DRONES_STATION_c2_choice",
+    "Prodat 6 součástek dronů za 24 šrotu."
+  ],
+  [
+    "event_SELL_DRONES_STATION_c3_choice",
+    "Prodat 12 součástek dronů za 48 šrotu."
+  ],
+  [
+    "event_SELL_DRONES_STATION_c4_choice",
+    "Nevšímat si stanice."
+  ],
+  [
+    "event_SELL_DRONES_STATION_text",
+    "Spatříte těžce poškozenou civilní vesmírnou stanici. Dostanete zprávu: „Válka nás tvrdě zasáhla. Potřebujeme víc součástek dronů, abychom urychlili opravy. Jestli máte nějaké navíc, koupíme je od vás.“"
+  ],
+  [
+    "event_SELL_MISSILES_STATION_c1_choice",
+    "Prodat 5 raket za 15 šrotu."
+  ],
+  [
+    "event_SELL_MISSILES_STATION_c1_text",
+    "„Děkujeme, to nám velmi pomůže.“"
+  ],
+  [
+    "event_SELL_MISSILES_STATION_c2_choice",
+    "Prodat 10 raket za 30 šrotu."
+  ],
+  [
+    "event_SELL_MISSILES_STATION_c3_choice",
+    "Prodat 15 raket za 45 šrotu."
+  ],
+  [
+    "event_SELL_MISSILES_STATION_c4_choice",
+    "Nevšímat si stanice."
+  ],
+  [
+    "event_SELL_MISSILES_STATION_text",
+    "Je tu centrum černého trhu. Dostanete zprávu: „Časy jsou nebezpečné. Jestli máte přebytečné výbušniny vojenské třídy, rádi vám za ně zaplatíme.“"
+  ]
+]

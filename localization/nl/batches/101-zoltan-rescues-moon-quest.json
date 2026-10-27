@@ -1,0 +1,134 @@
+[
+  [
+    "event_ZOLTAN_FREE_AUGMENT_text",
+    "Net buiten de bakenperimeter ligt een Zoltan-academie aangemeerd. Ze laten je graag de vruchten van hun arbeid zien en bieden je iets aan om mee naar huis te nemen."
+  ],
+  [
+    "event_ZOLTAN_FREE_MAP_text",
+    "De Zoltan die bij dit baken zijn gestationeerd, ontvangen je graag. Tijdens de officiële rondleiding door hun schip zie je lokale sterrenkaarten en prent je de details in je geheugen."
+  ],
+  [
+    "event_ZOLTAN_LIFERAFT_HIRE_1_text",
+    "Hij antwoordt hooghartig: \"Je denkt toch niet dat ik onder jouw bevel zou werken na zo'n vertoon van... bekwaamheid? Nee, ik moet weigeren.\""
+  ],
+  [
+    "event_ZOLTAN_LIFERAFT_HIRE_2_text",
+    "Hij antwoordt verslagen: \"Zonder schip kan ik nergens anders heen, denk ik. Ik neem je aanbod aan.\""
+  ],
+  [
+    "event_ZOLTAN_LIFERAFT_c1_choice",
+    "Ga het gevecht met de piraten aan."
+  ],
+  [
+    "event_ZOLTAN_LIFERAFT_c2_choice",
+    "Vertrek."
+  ],
+  [
+    "event_ZOLTAN_LIFERAFT_c2_text",
+    "Je weigert zijn schip terug te halen, maar biedt nog steeds aan hem bij het volgende station af te zetten. De Zoltan is ontevreden, maar wijst je toch de weg naar een nabijgelegen sterrenbasis."
+  ],
+  [
+    "event_ZOLTAN_LIFERAFT_text",
+    "Je pikt een Zoltan-reddingsvlot op dat door de ruimte drijft. De inzittende vraagt je zijn schip terug te veroveren op de piraten die het onlangs in beslag namen. \"Het lijkt me duidelijk\", besluit hij, \"dat je mijn schip daarbij niet mag vernietigen.\""
+  ],
+  [
+    "event_ZOLTAN_MANTIS_text",
+    "Je vangt de laatste uitzending op van een Zoltan-vrachtschip dat openbarst: \"De Mantis, ze zijn hier, alsjeblieft-\" Je wordt onderbroken door vuur van schuin linksvoor!"
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_CHECK_1_text",
+    "Nader onderzoek toont tekenen van bewoning op het oppervlak, maar verder niets bijzonder interessants."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_CHECK_2_text",
+    "Je stuurt een shuttle om een veelbelovend grottenstelsel te verkennen en ontdekt sporen van een gevecht, en een wapen dat nog werkt!"
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_CHECK_3_text",
+    "Een diepgaande scan van het oppervlak toont een kilometerslang grottenstelsel en wat lijkt op een schroothoop die is overgebleven van zware bouwwerkzaamheden."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_CHECK_4_c1_choice",
+    "Probeer met explosieven door het oppervlak heen te breken. [ Raketten: -1 ]"
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_CHECK_4_c2_choice",
+    "Explosieven zijn te waardevol om aan graafwerk te verspillen. Laten we hier weggaan."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_CHECK_4_text",
+    "Het lijkt erop dat een team door de broze oppervlaktelaag van de maan heen zou kunnen breken naar een verborgen grot."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_EXPLOSION_1_text",
+    "Een deel van de oppervlaktelaag wordt met veel vertoon vernietigd en legt kilometers aan grotten bloot. Je hebt geen tijd om ze volledig te verkennen, maar vindt resten van een oude ondergrondse basis die bruikbaar zouden kunnen zijn."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_EXPLOSION_2_text",
+    "De explosieven worden op afstand aangebracht, maar de ontploffing haalt niets uit. Wat een verspilling."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_EXPLOSION_3_text",
+    "Je explosieven onthullen dat de 'grot' eigenlijk een geheime basis is, in een netwerk van bunkers vlak onder het oppervlak. Iedereen binnen is dood; er zijn hier duidelijk onlangs Mantis geweest. Blijkbaar onderzochten de Zoltan geavanceerde scheepswapens. Je neemt een van hun betere exemplaren mee terug naar je schip."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_c1_choice",
+    "Onderzoek het."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_c2_choice",
+    "Laat het met rust."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_c2_text",
+    "Je probeert je niet op de maan op de achterste scanner te fixeren terwijl je de coördinaten voor de volgende sprong instelt."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_c3_c1_text",
+    "Je drone ontdekt een uitgestrekt grottennetwerk en sporen van opgravingen. Diep onder de grond vind je een Zoltan-wetenschapper die nog altijd hard aan het werk is. Hij vertelt je dat al zijn collega's al lang dood zijn. Je besluit geen vragen te stellen en biedt aan hem bij je bemanning te laten komen."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_c3_choice",
+    "(Enterdrone) Stuur een drone om het oppervlak te onderzoeken."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_c3_text",
+    "De eerste scans wijzen op een grottennetwerk niet ver onder de grond. Je lanceert een enterdrone, die door het oppervlak heen de grot eronder binnendringt."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_text",
+    "Er is iets vreemds aan een maan in de verte."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c1_choice",
+    "Grijp in: leg het eerste contact met de primitieve buitenaardse wezens."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c1_text",
+    "De plaatselijke bevolking, harige, eenogige boomhagedisachtige wezens, begint te zingen wanneer ze je zien. Plotseling licht de hemel op door laservuur: de Zoltan hebben het vuur op je schip geopend! Je rent terug naar de shuttle en mengt je in het gevecht."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c2_choice",
+    "Bescherm de levenswijze van de buitenaardse wezens: val het Rebellenschip aan."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c2_text",
+    "Deze wezens moeten zich in hun eigen tempo kunnen ontwikkelen. Je richt alle wapens op het Rebellenschip en begint de vuursequentie."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c3_choice",
+    "Vertrek."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c3_text",
+    "Je wilt de Rebellen niet op je aanwezigheid wijzen en de Zoltan niet boos maken in hun eigen gebied. Vertrekken is de beste oplossing."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_text",
+    "Je tapt hun frequentie af en hoort de Rebellenkapitein schreeuwen: \"We bevrijden deze planeet in naam van de nieuwe galactische regering! Deze buitenaardse wezens blijven niet in onwetendheid steken waar ze van geen nut kunnen zijn!\""
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_text",
+    "Je komt aan bij de primitieve planeet waarover je in de kantine hebt gehoord en ziet tot je verrassing een Zoltan-schip tegenover een Rebellenaanvalsvaartuig liggen."
+  ]
+]

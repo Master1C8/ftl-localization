@@ -1,0 +1,178 @@
+[
+  [
+    "name_Translator",
+    "Traductor"
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_ASK_1_c1_choice",
+    "Darles 30 de chatarra."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_ASK_1_c1_text",
+    "Expulsas el material por la esclusa y los lanius lo recogen rápidamente y comienzan a fundirlo. Agradecen tu ayuda y te envían una mejora auxiliar para la nave."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_ASK_1_c2_choice",
+    "Marcharte."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_ASK_1_text",
+    "Tras un largo mensaje, el traductor apenas logra soltar «crítico... deber... metal...». Solo puedes suponer que necesitan chatarra desesperadamente."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_ASK_2_text",
+    "Comienzas a enviar un mensaje a la nave, pero esta activa rápidamente sus armas para defenderse. ¡Parece estar en pleno funcionamiento y buscando pelea!"
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_LEAVE_1_text",
+    "Te preparas para saltar cuanto antes. No quieres estar aquí si inutilizan esta baliza."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_LEAVE_4_text",
+    "Te preparas para saltar, pero te sorprende que la nave lanius se aparte de la baliza y se dirija hacia ti. ¡Parece estar en pleno funcionamiento!"
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_SCRAP_1_text",
+    "Expulsas el material por la esclusa y los lanius lo recogen rápidamente y comienzan a fundirlo. Agradecen tu ayuda y te envían una mejora auxiliar para la nave."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_SCRAP_2_text",
+    "Expulsas la chatarra por la esclusa y ellos la recogen con avidez. Poco después, sus motores de impulso se encienden con un destello y activan sus armas. ¡Parece que no saciaste su ansia de metal!"
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c1_choice",
+    "Preguntar si necesitan ayuda."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c2_choice",
+    "Enviarles 30 de chatarra."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c3_choice",
+    "Marcharte."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c4_c1_choice",
+    "Darles 30 de chatarra."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c4_c1_text",
+    "Expulsas el material por la esclusa y los lanius lo recogen rápidamente y comienzan a fundirlo. Agradecen tu ayuda y te envían una mejora auxiliar para la nave."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c4_c2_choice",
+    "Darles 6 misiles."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c4_c3_choice",
+    "Darles 6 piezas de dron."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c4_c4_choice",
+    "Rechazar la oferta."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c4_choice",
+    "(Tripulante lanius) Preguntar si necesitan ayuda."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c4_text",
+    "Al cabo de un rato, te informan que sufrieron daños y no podían reparar su nave por falta de metal. Ofrecen intercambiar parte del equipo de su nave por chatarra u otros materiales útiles."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c5_choice",
+    "(Dron de reparación del casco) Enviar un dron para ayudar."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c5_text",
+    "En cuanto se acerca el dron, una persona lanius con una especie de unidad de maniobra para paseos espaciales lo atrapa y empieza a desarmarlo de inmediato para obtener metal. Te preparas para luchar, pero parecen muy agradecidos por el gesto. Empiezan a usar el metal para reparar partes esenciales de su nave. Por lo que logras entender del traductor, parece que alguien de su tripulación quiere unirse a ti."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_text",
+    "Detectas una nave dañada atracada en la baliza de salto. Parece que los lanius están absorbiendo el metal de la baliza y se arriesgan a destruirla y quedar varados."
+  ],
+  [
+    "event_LANIUS_CIVILIAN_c1_choice",
+    "Atacar la nave lanius."
+  ],
+  [
+    "event_LANIUS_CIVILIAN_c1_text",
+    "Cargas tus armas y enseguida llamas la atención de la nave lanius."
+  ],
+  [
+    "event_LANIUS_CIVILIAN_c2_choice",
+    "Evitar el conflicto."
+  ],
+  [
+    "event_LANIUS_CIVILIAN_c2_text",
+    "Por desgracia, tu misión no es salvar a todas las personas afectadas por esta guerra o por la invasión lanius."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_LANIUS_1_text",
+    "Tras una conversación que tu traductor no logra comprender, la nave enemiga desactiva sus armas. Te enteras de que tu tripulante logró recordarles el tratado en el que prometen respetar las propiedades de los alienígenas inteligentes. Si esta es una norma generalizada entre los de su especie, parece que muchos no están de acuerdo con ella. Ahora que no hay peligro, intentas contactar a la nave civil."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_LANIUS_2_text",
+    "La nave rechaza todas las llamadas, incluso la de alguien de su propia especie. Parece que se ha vuelto totalmente incontrolable. Antes de que puedas reaccionar, empieza a apuntar a tu nave. Prepárate para luchar."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_c1_choice",
+    "Combatir contra la nave lanius."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_c1_text",
+    "Te acercas para interceptar la nave. Al detectar una amenaza mayor, los lanius se preparan para luchar."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_c2_choice",
+    "Evitar el conflicto."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_c2_text",
+    "A tu tripulación no parece gustarle abandonar a los civiles a su suerte, pero intentas convencerla de que es por un bien mayor. Sin embargo, no mencionas tus propias dudas."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_c3_choice",
+    "(Tripulante lanius) Pedirle a tu tripulante que reprenda a quien comanda la nave."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_text",
+    "En cuanto llegas a la baliza, realizas un escaneo de corto alcance. La señal parece provenir de una pequeña nave civil bajo el fuego de una nave lanius. No todos los lanius se conforman con recoger los restos de batallas pasadas."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_LIST_1_text",
+    "Intentas explicar lo mejor posible que la flota rebelde que se aproxima tiene innumerables naves automatizadas que exploran para ella. Sin embargo, o el dispositivo de traducción falló o simplemente no les interesa. Cortan la comunicación y siguen absorbiendo las naves."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_LIST_2_text",
+    "Intentas explicar lo mejor posible que la flota rebelde que se aproxima tiene innumerables naves automatizadas que exploran para ella. No sabes si te entendieron mal, pero parecen burlarse de tu sugerencia. La mayoría de las naves siguen con lo suyo, pero una se acerca para luchar contigo."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_LIST_3_text",
+    "Intentas explicar lo mejor posible que la flota rebelde que se aproxima tiene innumerables naves automatizadas que exploran para ella. Agradecen la información y se preparan para saltar en la dirección de donde viniste. Con suerte, eso retrasará a la flota. Recuperas chatarra de lo que queda de la estación rebelde."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_c1_choice",
+    "Intentar aprovechar su presencia para retrasar a los rebeldes."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_c2_choice",
+    "Dejarlos en paz."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_c2_text",
+    "Decides que sería mejor dejarlos tranquilos."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_c3_choice",
+    "(Tripulante lanius) Intentar aprovechar su presencia para retrasar a los rebeldes."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_c3_text",
+    "Tu tripulante les habla de la flota que se aproxima y de la cantidad de naves automatizadas que utiliza para explorar por delante. Agradecen la información y se preparan para saltar en la dirección de donde viniste. Con suerte, eso retrasará a la flota. Recuperas chatarra de lo que queda de la estación rebelde."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_text",
+    "Ves varias naves lanius absorbiendo una base de avanzada rebelde y sus exploradores automatizados. No parecen agresivas. ¿Quizá su deseo de metal pueda resultar útil?"
+  ]
+]

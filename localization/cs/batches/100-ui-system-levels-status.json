@@ -1,0 +1,302 @@
+[
+  [
+    "repair_one_desc",
+    "Zaplaťte za opravu, která obnoví jeden bod zdraví trupu."
+  ],
+  [
+    "repair_max",
+    "MAX"
+  ],
+  [
+    "sell_box_title",
+    "PRODAT PŘEDMĚT"
+  ],
+  [
+    "sell_value",
+    "PRODEJNÍ CENA"
+  ],
+  [
+    "max_augments",
+    "Vaše loď může mít jen 3 rozšíření."
+  ],
+  [
+    "have_augment",
+    "Toto rozšíření už máte a jeho účinek nelze sčítat."
+  ],
+  [
+    "max_crew",
+    "Vaše loď je plná a další členové posádky se na ni nevejdou!"
+  ],
+  [
+    "max_drones",
+    "Nákladový prostor vaší lodi je plný a další drony se do něj nevejdou!"
+  ],
+  [
+    "max_weapons",
+    "Nákladový prostor vaší lodi je plný a další zbraně se do něj nevejdou!"
+  ],
+  [
+    "system_drones",
+    "Napájí lodní drony."
+  ],
+  [
+    "sys_full",
+    "Dosáhli jste limitu systémů"
+  ],
+  [
+    "artillery_1",
+    "50 sekund mezi výstřely"
+  ],
+  [
+    "artillery_2",
+    "40 sekund mezi výstřely"
+  ],
+  [
+    "artillery_3",
+    "30 sekund mezi výstřely"
+  ],
+  [
+    "artillery_4",
+    "20 sekund mezi výstřely"
+  ],
+  [
+    "door_1",
+    "Běžné dveře"
+  ],
+  [
+    "door_2",
+    "Pancéřové dveře"
+  ],
+  [
+    "door_3",
+    "Vylepšené pancéřové dveře"
+  ],
+  [
+    "door_4",
+    "Superpancéřové dveře"
+  ],
+  [
+    "pilot_1",
+    "K funkci potřebuje pilota"
+  ],
+  [
+    "pilot_2",
+    "Autopilot: 50 procent šance na úhyb"
+  ],
+  [
+    "pilot_3",
+    "Autopilot: 80 procent šance na úhyb"
+  ],
+  [
+    "sensor_1",
+    "Zobrazí vnitřek lodi"
+  ],
+  [
+    "sensor_2",
+    "Zobrazí vnitřek nepřátelské lodi"
+  ],
+  [
+    "sensor_3",
+    "Zobrazí nabití nepřátelských zbraní"
+  ],
+  [
+    "sensor_4",
+    "Zobrazí využití energie nepřítelem"
+  ],
+  [
+    "system_power",
+    "Více energie pro systém"
+  ],
+  [
+    "shields_0",
+    "Jedna štítová bariéra"
+  ],
+  [
+    "shields_1",
+    "Dvě štítové bariéry"
+  ],
+  [
+    "shields_2",
+    "Tři štítové bariéry"
+  ],
+  [
+    "shields_3",
+    "Čtyři štítové bariéry"
+  ],
+  [
+    "mind_1",
+    "Ovládne mysl jedné osoby"
+  ],
+  [
+    "mind_2",
+    "Posílí zdraví a poškození"
+  ],
+  [
+    "mind_3",
+    "Zvýší posílení"
+  ],
+  [
+    "upgrade_reactor",
+    "Reaktor"
+  ],
+  [
+    "reactor_desc",
+    "Poskytuje energii všem lodním systémům. Každý díl energie umožňuje poslat jednu jednotku energie do systému. Subsystémy energii z reaktoru nepotřebují."
+  ],
+  [
+    "reactor_desc_short",
+    "Poskytuje energii všem lodním systémům."
+  ],
+  [
+    "weak_warning",
+    "Slabý systém – počáteční vylepšení vyžadují šrot navíc"
+  ],
+  [
+    "nano_warning",
+    "Poznámka: K funkci vyžaduje napájenou ošetřovnu."
+  ],
+  [
+    "status",
+    "Stav:"
+  ],
+  [
+    "subsystem_manned",
+    "+1 úroveň systému"
+  ],
+  [
+    "full_powered",
+    "Plně napájeno"
+  ],
+  [
+    "full_functional",
+    "Plně funkční"
+  ],
+  [
+    "partial_powered",
+    "Částečně napájeno"
+  ],
+  [
+    "partial_functional",
+    "Částečně funkční"
+  ],
+  [
+    "unpowered",
+    "Bez napájení"
+  ],
+  [
+    "unmanned",
+    "Bez obsluhy"
+  ],
+  [
+    "zoltan",
+    "Dodatečná energie od zoltana"
+  ],
+  [
+    "zoltan_rearrange_weapon",
+    "Dodatečná energie od zoltana: vždy napájí zbraň v prvním slotu. Kliknutím a přetažením změníte pořadí zbraní"
+  ],
+  [
+    "zoltan_rearrange_drone",
+    "Dodatečná energie od zoltana: vždy napájí drona v prvním slotu. Kliknutím a přetažením změníte pořadí dronů"
+  ],
+  [
+    "destroyed",
+    "Zničeno"
+  ],
+  [
+    "damaged",
+    "Poškozeno"
+  ],
+  [
+    "temp_disabled",
+    "Dočasně vyřazeno nepřítelem nebo prostředím"
+  ],
+  [
+    "ioned",
+    "Zablokováno iontovým účinkem"
+  ],
+  [
+    "on_fire",
+    "V plamenech"
+  ],
+  [
+    "sabotaged",
+    "Probíhá sabotáž"
+  ],
+  [
+    "hacked",
+    "Napadeno hackováním: dočasné narušení funkce a uzamčené dveře"
+  ],
+  [
+    "artillery_off",
+    "VYP: Paprsek se nenabíjí"
+  ],
+  [
+    "doors_off",
+    "VYP: Dveře nelze ovládat"
+  ],
+  [
+    "pilot_off",
+    "VYP: ŽÁDNÉ ÚHYBY!"
+  ],
+  [
+    "sensors_off",
+    "VYP: Omezený výhled"
+  ],
+  [
+    "engine_off",
+    "VYP: ŽÁDNÉ ÚHYBY!"
+  ],
+  [
+    "medbay_off",
+    "VYP: Posádku nelze léčit"
+  ],
+  [
+    "weapons_off",
+    "VYP: Zbraně nejsou dostupné"
+  ],
+  [
+    "drones_off",
+    "VYP: Drony nefungují"
+  ],
+  [
+    "oxygen_off",
+    "VYP: KYSLÍK UBÝVÁ!"
+  ],
+  [
+    "clone_off",
+    "VYP: Mrtvá posádka zemře navždy"
+  ],
+  [
+    "shields_off",
+    "VYP: ŠTÍTY VYŘAZENY!"
+  ],
+  [
+    "clonebay_damaged",
+    " (Po opravě bude léčit více)"
+  ],
+  [
+    "combat_0",
+    "Zvyšuje poškození způsobované posádkou"
+  ],
+  [
+    "repair_0",
+    "Zvyšuje rychlost oprav"
+  ],
+  [
+    "cloning",
+    "Klonování…"
+  ],
+  [
+    "power_not_ready",
+    "Nepřipraveno: schopnost Uzamčení se nabíjí (viz ukazatel vlevo od portrétu)"
+  ],
+  [
+    "boost_power_speed",
+    "Řetězení: rychlejší nabíjení"
+  ],
+  [
+    "boost_power_damage",
+    "Řetězení: vyšší poškození"
+  ]
+]

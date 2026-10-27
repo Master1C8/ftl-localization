@@ -1,0 +1,322 @@
+[
+  [
+    "tom_jubert",
+    "Tom Jubert"
+  ],
+  [
+    "guest_writer",
+    "Con una colaboración especial en el guion de Advanced Edition:"
+  ],
+  [
+    "chris_a",
+    "Chris Avellone"
+  ],
+  [
+    "additional_art",
+    "Arte y diseño adicionales:"
+  ],
+  [
+    "bryan_ma",
+    "Bryan Ma"
+  ],
+  [
+    "editing",
+    "Edición y diseño adicionales:"
+  ],
+  [
+    "alison_w",
+    "Alison Waller"
+  ],
+  [
+    "additional_testing",
+    "Pruebas adicionales, consejos y apoyo invaluable:"
+  ],
+  [
+    "family_friends",
+    "Alison, Maria, Bryan, Matthieu, Collin, Anton, Ethan, Andy, Xia Tai Yi, nuestros padres y muchas personas más"
+  ],
+  [
+    "credits_loc_riotloc",
+    "Localización de Riotloc"
+  ],
+  [
+    "credits_loc_project",
+    "Coordinación del proyecto"
+  ],
+  [
+    "credits_loc_project_names",
+    "Vladimir Konoplitsky, Alexander Skakovsky"
+  ],
+  [
+    "credits_loc_fr",
+    "Versión francesa"
+  ],
+  [
+    "credits_loc_fr_names",
+    "Eric Holweck, Bérangère Holweck, Guillaume Pelletier"
+  ],
+  [
+    "credits_loc_it",
+    "Versión italiana"
+  ],
+  [
+    "credits_loc_it_names",
+    "Alain Dellepiane, Fabio Bortolotti, Lorenzo Bertolucci, Matteo Scarabelli"
+  ],
+  [
+    "credits_loc_de",
+    "Versión alemana"
+  ],
+  [
+    "credits_loc_de_names",
+    "Ulrich Onken, Constanze Vogl, Roland Strube"
+  ],
+  [
+    "credits_loc_es",
+    "Versión española"
+  ],
+  [
+    "credits_loc_es_names",
+    "Alba Calvo, Ramón Méndez, Juan Ramón Acedo, Fernando Moreiras"
+  ],
+  [
+    "credits_loc_pl",
+    "Versión polaca"
+  ],
+  [
+    "credits_loc_pl_names",
+    "Andrzej Wróblewski, Marcin Serkies, Maciej Kowalik"
+  ],
+  [
+    "credits_loc_pt_BR",
+    "Versión en portugués de Brasil"
+  ],
+  [
+    "credits_loc_pt_BR_names",
+    "Bruno Dias, Caio Uliana, Diego Perez, Thierry Banhete"
+  ],
+  [
+    "credits_loc_ru",
+    "Versión rusa"
+  ],
+  [
+    "credits_loc_ru_names",
+    "Alexander Skakovsky, Vladimir Emyshev, Mikhail Shvyryaev, Dmitry Usov, Irina Nechaeva"
+  ],
+  [
+    "credits_loc_ja",
+    "Localización japonesa:"
+  ],
+  [
+    "credits_loc_ja_84",
+    "8-4, Ltd."
+  ],
+  [
+    "credits_loc_ja_names",
+    "Kimitaka Ogawa, Hiroyuki Matsushita, Dermot Creegan, Graeme Howard, John Ricciardi"
+  ],
+  [
+    "kickstarter",
+    "Gracias a todos nuestros sumamente generosos patrocinadores de Kickstarter, con un agradecimiento muy especial a:"
+  ],
+  [
+    "third_party",
+    "FTL usa las siguientes bibliotecas de terceros"
+  ],
+  [
+    "folder",
+    "(Consulta la carpeta de licencias adjunta o el archivo readme para más detalles)"
+  ],
+  [
+    "freetype",
+    "The FreeType Project (c) 1996-2002, 2006 de David Turner, Robert Wilhelm y Werner Lemberg"
+  ],
+  [
+    "bass",
+    "Biblioteca de audio BASS (c) 1999-2012 Un4seen Developments Ltd"
+  ],
+  [
+    "rapidxml",
+    "RapidXML (c) 2006, 2007 Marcin Kalicinski"
+  ],
+  [
+    "font_halflife",
+    "Fuentes 'Half-Life 1 + 2' usadas con permiso de freakyfonts.de"
+  ],
+  [
+    "font_dotgothic",
+    "Fuente 'DotGothic' usada bajo licencia de Fontworks Inc."
+  ],
+  [
+    "touch_skip",
+    "Mantén el dedo presionado para omitir los créditos."
+  ],
+  [
+    "death_tooltip",
+    "Muriendo"
+  ],
+  [
+    "open_options",
+    "Abrir el menú de ajustes"
+  ],
+  [
+    "mind_controlled_tooltip",
+    "Bajo control mental"
+  ],
+  [
+    "rearrange",
+    "Haz clic y arrastra para reordenar"
+  ],
+  [
+    "pulse_button_broken",
+    "No se puede interferir con el sistema cuando está destruido"
+  ],
+  [
+    "powered_deployed",
+    "Desplegado (Con energía): activo y cumpliendo su función."
+  ],
+  [
+    "unpowered_deployed",
+    "Desplegado (Sin energía): inactivo, pero puede recibir energía de nuevo sin gastar una pieza de dron."
+  ],
+  [
+    "undeployed",
+    "Sin desplegar: costará una pieza de dron cuando reciba energía por primera vez."
+  ],
+  [
+    "rebuilding",
+    "Dron reconstruyéndose tras una destrucción inesperada."
+  ],
+  [
+    "weapon_autofire_off",
+    "Toca una vez para preparar. Toca dos veces para preparar y activar el disparo automático continuo."
+  ],
+  [
+    "weapon_autofire_on",
+    "Toca una vez para preparar con disparo automático. Toca dos veces para preparar un único disparo sin activar el disparo automático."
+  ],
+  [
+    "confirm_yes",
+    "SÍ"
+  ],
+  [
+    "confirm_no",
+    "NO"
+  ],
+  [
+    "button_cancel",
+    "CANCELAR"
+  ],
+  [
+    "button_confirm",
+    "CONFIRMAR"
+  ],
+  [
+    "tutorial_continue",
+    "CONTINUAR"
+  ],
+  [
+    "window_title",
+    "FTL: Faster Than Light"
+  ],
+  [
+    "error_resolution",
+    "Nota: FTL requiere una resolución mínima de 1280x720 y parece que tu computadora no la admite. Contacta a Subset Games en devteam@ftlgame.com si crees que este mensaje apareció por error."
+  ],
+  [
+    "error_native_fullscreen",
+    "FTL no pudo iniciarse en modo de pantalla completa nativa. Tu monitor no admite la resolución requerida (1280 x 720). Los ajustes de video se han restablecido automáticamente a pantalla completa estirada."
+  ],
+  [
+    "error_framebuffer_stretch",
+    "Tu sistema no admite búferes de imagen, así que el modo de pantalla completa estirada no está disponible y no podrás cambiar el tamaño de la ventana de FTL. Los ajustes de video se han restablecido automáticamente al modo de ventana."
+  ],
+  [
+    "error_framebuffer",
+    "Tu sistema no admite búferes de imagen, así que el modo de pantalla completa estirada no estará disponible y no podrás cambiar el tamaño de la ventana de FTL."
+  ],
+  [
+    "screen_changed_1_second",
+    "1 segundo"
+  ],
+  [
+    "keep_screen",
+    "Conservar ajustes de pantalla"
+  ],
+  [
+    "revert_screen",
+    "Restablecer ajustes de pantalla y salir"
+  ],
+  [
+    "mind_blocked_shield",
+    "No se puede usar el control mental a través de superescudos."
+  ],
+  [
+    "mind_blocked_blackout",
+    "No se puede usar el control mental en salas donde no puedes detectar vida."
+  ],
+  [
+    "rename",
+    "Presiona INTRO o ESC para confirmar el nombre."
+  ],
+  [
+    "stations_saved",
+    "¡Puestos guardados!"
+  ],
+  [
+    "no_stations",
+    "¡No hay puestos guardados!"
+  ],
+  [
+    "return_stations",
+    "¡Volver a los puestos!"
+  ],
+  [
+    "nameless_one",
+    "Sin nombre"
+  ],
+  [
+    "game_center",
+    "Esperando a Game Center"
+  ],
+  [
+    "game_center_slow",
+    "Si Game Center no responde, puedes desactivarlo en la página de FTL de la aplicación Ajustes."
+  ],
+  [
+    "game_center_disabled",
+    "Nota: la compatibilidad con Game Center está desactivada."
+  ],
+  [
+    "default_dead_crew",
+    "Se echará de menos a tu tripulante."
+  ],
+  [
+    "first_run_tip_pc",
+    "CONSEJO: abre el menú del juego presionando ESC. Desde allí puedes reiniciar o cambiar las opciones."
+  ],
+  [
+    "first_run_tip_ipad",
+    "CONSEJO: abre el menú del juego tocando el botón OPCIONES en la esquina superior derecha de la pantalla. Desde allí puedes reiniciar o cambiar las opciones."
+  ],
+  [
+    "demo_locked",
+    "No disponible en la demo de FTL"
+  ],
+  [
+    "tutorial_extra_crew_1",
+    "Tom"
+  ],
+  [
+    "tutorial_extra_crew_2",
+    "Mona"
+  ],
+  [
+    "loading",
+    "CARGANDO"
+  ],
+  [
+    "sectorname_STANDARD_SPACE",
+    "Espacio de la Federación"
+  ]
+]

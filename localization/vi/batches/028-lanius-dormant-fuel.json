@@ -1,0 +1,274 @@
+[
+  [
+    "event_LANIUS_AUTO_REBEL_LIST_1_text",
+    "Bạn lấy được một lượng dữ liệu đáng kể về các điểm hiệu xung quanh từ tàu trinh sát trước khi tháo dỡ nó lấy phế liệu."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_LIST_2_text",
+    "Bạn phát hiện con tàu có sẵn phương thức báo cho Hạm Đội Nổi Dậy khi chạm trán tàu của bạn. Bạn đưa vào đó dữ liệu giả về vị trí tàu mình, hy vọng sẽ khiến hạm đội mất dấu bạn một thời gian."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_c1_choice",
+    "Chiến đấu với con tàu."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_c1_text",
+    "Bạn cấp năng lượng cho vũ khí, nhanh chóng thu hút sự chú ý của con tàu."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_c2_choice",
+    "Để mặc họ."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_c2_text",
+    "Dù tàu trinh sát bị vô hiệu hóa kia có thể giúp được gì, cũng không đáng để mạo hiểm đánh một tàu Lanius nữa. Bạn chuẩn bị tiếp tục hành trình."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_text",
+    "Bạn gặp một tàu Lanius đang hấp thụ một tàu trinh sát tự động của Quân Nổi Dậy. Nếu đuổi được Lanius đi, có lẽ bạn sẽ tận dụng được tàu trinh sát."
+  ],
+  [
+    "event_LANIUS_BOARDERS_PDS_LIST_1_text",
+    "Sau cuộc giao tranh của bạn, tiếng súng lắng xuống và đội phòng thủ hành tinh liên lạc với bạn. \"Xin lỗi vì đã để các bạn bị cuốn vào trận chiến, những vị khách lạ. Dù chúng tôi có bắn hạ bao nhiêu con quái vật này đi nữa, chúng vẫn cứ kéo đến. Chúng tôi có thể vá lại tàu cho các bạn.\""
+  ],
+  [
+    "event_LANIUS_BOARDERS_PDS_LIST_2_text",
+    "Bạn kết liễu kẻ tấn công nhờ sự hỗ trợ của Pháo Chống Tàu, nhưng trận chiến vẫn dữ dội ở phía xa. Tốt hơn hết nên rời đi trước khi lại bị cuốn vào."
+  ],
+  [
+    "event_LANIUS_DEAD_CREW_1_text",
+    "Không còn dấu hiệu sự sống nào trên tàu. Bạn tháo lấy những vật liệu hữu ích."
+  ],
+  [
+    "event_LANIUS_DEAD_CREW_6_text",
+    "Lanius đã bị tiêu diệt, bạn có thể lấy nhiên liệu trong kho. Bạn cũng lấy hết số phế liệu có thể mang theo."
+  ],
+  [
+    "event_LANIUS_DEAD_CREW_7_text",
+    "Giờ tàu Lanius đã không còn kẻ địch, bạn lục soát nó. Cuối cùng, bạn tìm thấy một tù nhân đề nghị gia nhập thủy thủ đoàn."
+  ],
+  [
+    "event_LANIUS_DEAD_CREW_8_text",
+    "Bạn tìm thấy một bản thiết kế drone trên tàu họ. Không còn thủy thủ ngăn cản, bạn có thể lắp nó lên tàu mình."
+  ],
+  [
+    "event_LANIUS_DESTROYED_1_text",
+    "Con tàu phát nổ, để lại một đống phế liệu hữu ích."
+  ],
+  [
+    "event_LANIUS_DESTROYED_4_text",
+    "Con tàu phát nổ, để lộ hàng hóa là kim loại chưa qua xử lý. Bạn thu được một lượng phế liệu đáng kể."
+  ],
+  [
+    "event_LANIUS_DISTRESS_EMPTY_text",
+    "Bạn đến nơi phát tín hiệu cầu cứu, sẵn sàng chiến đấu, nhưng thoạt nhìn nơi này hoàn toàn trống rỗng. Tín hiệu phát từ một vệ tinh nhỏ bằng nhựa quay quanh một mặt trăng. Thông điệp lặp lại kể rằng những người định cư gần đây đã bỏ vùng này vì mối đe dọa từ Lanius. Bạn không tìm thấy dấu vết nào khác của khu định cư gần đó."
+  ],
+  [
+    "event_LANIUS_DISTRESS_TOOLATE_text",
+    "Đến điểm hiệu, bạn nhanh chóng tìm nguồn phát tín hiệu cầu cứu. Trong lúc bạn tìm kiếm, tín hiệu vụt tắt. Khi ấy, bạn mới nhận ra một hạm đội nhỏ gồm các tàu thu gom đang hấp thụ mảnh vỡ của một trận đánh lớn gần đó. Bạn không khỏi tự hỏi tín hiệu cầu cứu phát ra từ đâu, nhưng quyết định không mạo hiểm gây sức ép với hạm đội ấy."
+  ],
+  [
+    "event_LANIUS_DISTRESS_TRAP_text",
+    "Bạn đã quá muộn — thứ từng phát tín hiệu cầu cứu trong hệ sao này đã thu hút cả một tàu Lanius lẫn tàu bạn. Sau khi tiêu thụ mục tiêu ban đầu, Lanius chuyển sự chú ý sang tàu của bạn."
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_c1_choice",
+    "Quét con tàu để tìm dạng sống."
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_c1_text",
+    "Khi bạn quét con tàu, tần số quét đánh thức thủy thủ đoàn Lanius khỏi giấc ngủ đông — và họ đang đói nguyên liệu thô!"
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_c2_choice",
+    "Cấp năng lượng cho vũ khí để tấn công."
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_c3_choice",
+    "Khảo sát con tàu."
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_text",
+    "Bạn phát hiện một tàu Lanius trôi dạt trong khu vực này. Thân tàu không bị hư hại và có vẻ nó đã tắt nguồn."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c1_choice",
+    "Bỏ qua con tàu."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c2_choice",
+    "(Thủy Thủ Lanius) Cử một thủy thủ Lanius sang lấy tài nguyên trên tàu."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c2_text",
+    "Thủy thủ của bạn thu được một ít tài nguyên mà không đánh thức thủy thủ đoàn đang ngủ đông."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c3_choice",
+    "Cẩn thận lái vòng quanh con tàu và tháo lấy vật liệu từ thân tàu trong khả năng của bạn."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c4_choice",
+    "(Điều Khiển Lái Nâng Cao) Bật lái tự động để tháo lấy vật liệu từ tàu một cách an toàn."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c4_text",
+    "Máy tính đồng bộ tốc độ xoay và di chuyển với tàu mục tiêu, còn bạn tận dụng cơ hội để thu gom phế liệu còn sót lại mà không đánh thức thủy thủ đoàn Lanius. Bạn thu được một mẻ tuyệt vời!"
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_text",
+    "Con tàu có vẻ đang ngủ yên. Rất có thể có Lanius trên tàu, nhưng họ có lẽ đang ngủ đông cho đến khi tàu đến đủ gần nguồn vật liệu mới."
+  ],
+  [
+    "event_LANIUS_DORMANT_PILOT_1_text",
+    "Khi bạn trôi đến gần con tàu, kỹ năng lái không theo kịp ý định của bạn — tàu Lanius bật nguồn, đói khát nguyên liệu thô!"
+  ],
+  [
+    "event_LANIUS_DORMANT_PILOT_2_text",
+    "Bạn vụng về tháo được vài tấm vỏ tàu trước khi buộc phải rút lui để tránh nguy cơ va chạm."
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_1_text",
+    "Bạn cấp năng lượng cho vũ khí, và tàu Lanius lập tức làm điều tương tự để đáp lại! Chuẩn bị chiến đấu."
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_2_c1_choice",
+    "Khảo sát con tàu."
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_2_c2_choice",
+    "Phá hủy và thu gom phế liệu."
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_2_c2_text",
+    "Ngay khi bạn khóa vũ khí vào con tàu, nó thức dậy... hẳn họ đã ngủ đông và bị mối nguy hiểm đánh thức!"
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_2_text",
+    "Bạn cấp năng lượng cho vũ khí, nhưng không nhận được phản ứng nào."
+  ],
+  [
+    "event_LANIUS_ESCAPE_1_text",
+    "Tàu Lanius bắt đầu chuẩn bị Động Cơ FTL để nhảy. Có vẻ họ không còn muốn chiến đấu nữa."
+  ],
+  [
+    "event_LANIUS_ESCAPE_2_text",
+    "Máy quét cho thấy tàu Lanius đang chuẩn bị nhảy. Đừng để họ thoát!"
+  ],
+  [
+    "event_LANIUS_FIGHT_ASTEROID_text",
+    "Điểm hiệu này có vẻ được đặt trong một bãi tiểu hành tinh để tiếp cận một khu khai mỏ. Tuy nhiên, một nửa khu định cư đã bị những tàu thu gom Lanius tháo dỡ. Lực lượng hộ tống quân sự của họ tiến đến để xua đuổi bạn."
+  ],
+  [
+    "event_LANIUS_FIGHT_PULSAR_text",
+    "Có vẻ có một trạm nghiên cứu nào đó gần sao xung, dù khó xác định vì một phần trạm đã bị nung chảy. Tàu Lanius đang xử lý nó tiến đến chặn bạn, hoàn toàn không để ý đến mối đe dọa từ các xung điện từ."
+  ],
+  [
+    "event_LANIUS_FREE_STUFF_text",
+    "Bạn tình cờ gặp một tàu Lanius hư hại nặng. Nó nhảy đi ngay khi thấy bạn. Quan sát xung quanh, bạn phát hiện nhiều tàu tự động của Quân Nổi Dậy đã bị phá hủy. Hẳn đã có một trận chiến dữ dội. Bạn thu gom phế liệu còn lại."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_END_text",
+    "Có vẻ Lanius không quan tâm đến kho nhiên liệu của trạm, và vẫn còn khá nhiều nhiên liệu. Bạn lấy lượng tàu mình có thể chứa rồi chuẩn bị nhảy đến điểm hiệu tiếp theo."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_1_text",
+    "Bảng điều khiển tàu bạn bỗng sáng rực cảnh báo — thân tàu bị thủng! Lanius vốn ở trên giàn giờ đã lên tàu của bạn. Một tuần dương hạm đang ẩn nấp xuất hiện!"
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_2_text",
+    "Khoảng nghỉ ngơi ngắn ngủi tưởng chừng đã đến hóa ra lại là bẫy của Lanius... dấu hiệu đầu tiên là một vụ nổ trong phòng động cơ, rồi chỉ ít lâu sau, một tàu Lanius xuất hiện trong tầm cảm biến!"
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_c2_choice",
+    "(Cảm Biến Cải Tiến) Quét lại ở độ nhạy tối đa."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_c2_text",
+    "Bạn thực hiện thêm một lượt quét tập trung hơn và phát hiện một giàn tiếp nhiên liệu phụ vẫn còn ít nhiên liệu chưa ai lấy."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_c3_choice",
+    "(Cảm Biến Nâng Cao) Quét lại ở độ nhạy tối đa."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_c3_text",
+    "Bạn thực hiện thêm một lượt quét tập trung hơn và phát hiện một giàn tiếp nhiên liệu phụ vẫn còn ít nhiên liệu cùng linh kiện drone chưa ai lấy."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_text",
+    "Không ai đáp lại liên lạc. Bạn thực hiện vài lượt quét và phát hiện trạm mới bị bỏ hoang gần đây, chắc chắn là do mối đe dọa từ Lanius. Bạn lấy hết nhiên liệu dự trữ của họ trước khi rời đi."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c1_choice",
+    "Gọi giàn tiếp nhiên liệu và thử liên lạc."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c1_text",
+    "Hệ thống liên lạc phát ra một tiếng rít, rồi tín hiệu đột ngột bị ngắt. Giàn bỗng bắt đầu di chuyển, để lộ rằng nó là một tàu Lanius!"
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_c1_choice",
+    "Phát tín hiệu xin tiếp nhiên liệu."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_c2_choice",
+    "(Cửa Chống Nổ) Khóa chặt cửa chống nổ — cẩn thận khi cập bến vẫn hơn."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_c2_text",
+    "Những cánh cửa gia cố cứu bạn khỏi cuộc phục kích của Lanius, những kẻ tụ quanh cửa và thân tàu, cố tiêu thụ tàu bạn. Bạn lạnh lùng dùng dàn vũ khí tiêu diệt từng kẻ một, rồi chiếm trạm và lấy nhiên liệu dự trữ của nó."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_choice",
+    "Cập vào giàn tiếp nhiên liệu."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_text",
+    "Tàu bạn tiến vào một chỗ đỗ của trạm tiếp nhiên liệu, mừng vì được nghỉ ngơi."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c3_choice",
+    "Bỏ qua giàn tiếp nhiên liệu."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c3_text",
+    "Bạn để mặc giàn tiếp nhiên liệu và chuẩn bị nhảy."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_text",
+    "Bạn phát hiện một giàn tiếp nhiên liệu gần điểm hiệu, nhưng tín hiệu phát đi bị nhiễu khiến bạn không hiểu được thông điệp."
+  ],
+  [
+    "ship_LANIUS_AUTO_REBEL_deadCrew_text",
+    "Không còn phát hiện dấu hiệu sự sống trên tàu Lanius. Bạn tiến đến kiểm tra tàu tự động của Quân Nổi Dậy mà trước đó nó đang hấp thụ."
+  ],
+  [
+    "ship_LANIUS_AUTO_REBEL_destroyed_text",
+    "Tàu Lanius vỡ tan. Bạn tiến đến kiểm tra tàu tự động của Quân Nổi Dậy mà trước đó nó đang hấp thụ."
+  ],
+  [
+    "ship_LANIUS_AUTO_REBEL_gotaway_text",
+    "Tàu Lanius đã trốn thoát. Bạn tiến đến kiểm tra tàu tự động của Quân Nổi Dậy mà trước đó nó đang hấp thụ."
+  ],
+  [
+    "ship_LANIUS_BOARDERS_PDS_deadCrew_text",
+    "Không còn phát hiện dấu hiệu sự sống trên tàu Lanius. Bạn quyết định sẽ thu gom vật liệu từ nó khi có cơ hội."
+  ],
+  [
+    "ship_LANIUS_BOARDERS_PDS_destroyed_text",
+    "Con tàu vỡ tan. Bạn quyết định sẽ thu gom vật liệu từ nó khi có cơ hội."
+  ],
+  [
+    "ship_LANIUS_FUELING_STATION_SHIP_deadCrew_text",
+    "Không còn dấu hiệu sự sống nào trên tàu. Bạn tháo lấy những vật liệu hữu ích."
+  ],
+  [
+    "ship_LANIUS_FUELING_STATION_SHIP_destroyed_c1_choice",
+    "Khảo sát giàn tiếp nhiên liệu."
+  ],
+  [
+    "ship_LANIUS_FUELING_STATION_SHIP_destroyed_text",
+    "Con tàu phát nổ, để lại một đống phế liệu hữu ích."
+  ]
+]

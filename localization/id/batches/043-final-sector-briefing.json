@@ -1,0 +1,186 @@
+[
+  [
+    "text_TRAP_BEACON_TEXT_1",
+    "Anda tiba di suar dan langsung mendeteksi kapal perompak. Tampaknya suar darurat ini adalah jebakan!"
+  ],
+  [
+    "text_TRAP_BEACON_TEXT_2",
+    "\"Haha! Sudah kuduga ada yang akan masuk ke jebakan licik kami!\" Tampaknya suar darurat ini hanyalah umpan untuk penyergapan perompak."
+  ],
+  [
+    "text_TRAP_BEACON_TEXT_3",
+    "Kokpit Anda dipenuhi sinyal peringatan. Kapal terdekat sedang membidik Anda. Panggilan darurat itu adalah umpan untuk memancing kapal yang lengah ke dalam jangkauan senjata. Anda bersiap bertempur."
+  ],
+  [
+    "text_TRAP_BEACON_TEXT_4",
+    "Begitu Anda tiba di sumber sinyal darurat, tembakan meluncur ke arah kapal Anda. Jebakan!"
+  ],
+  [
+    "event_BOSS_AUTOMATED_text",
+    "Tampaknya kapal ini juga dilengkapi sistem AI canggih. Setelah awaknya mati, sistem itu mengambil alih kendali!"
+  ],
+  [
+    "event_BOSS_DESTROYED_c1_text",
+    "Terima kasih sudah bermain! Ingatlah bahwa gim ini masih dalam tahap beta dan kami belum membuat penutup yang memuaskan. Kunjungi forum kami untuk memberi masukan dan memberi tahu bahwa Anda berhasil menamatkannya. Terima kasih!"
+  ],
+  [
+    "event_BOSS_DESTROYED_text",
+    "Ledakannya mengguncang kapal Anda, dan Anda gemetar karena lega. Anda berhasil. Federasi terselamatkan...."
+  ],
+  [
+    "event_BOSS_ESCAPED_text",
+    "Tepat saat Anda akhirnya unggul, kapal itu menemukan cara untuk melakukan lompatan FTL. Anda harus terus menyerang!"
+  ],
+  [
+    "event_BOSS_SCOUT_RESCUE_LIST_1_text",
+    "Orang-orang yang Anda selamatkan kebanyakan adalah pengungsi yang melarikan diri dari konflik. Mereka mengucapkan terima kasih dengan tulus."
+  ],
+  [
+    "event_BOSS_SCOUT_RESCUE_LIST_2_text",
+    "Anda dihubungi, \"Terima kasih! Tidak banyak, tetapi kami bisa memperbaiki sedikit kerusakan sebelum Anda melompat ke medan perang. Semoga beruntung!\""
+  ],
+  [
+    "event_BOSS_SCOUT_RESCUE_LIST_3_text",
+    "Para penyintas mengirim pesan, \"Terima kasih atas dukungannya, saya tidak tahu berapa lama lagi kami bisa bertahan. Ambillah persediaan, mungkin kami tidak membutuhkannya lagi sekarang.\""
+  ],
+  [
+    "event_BOSS_SCOUT_RESCUE_c1_choice",
+    "Bersiap melawan kapal Pemberontak!"
+  ],
+  [
+    "event_BOSS_SCOUT_RESCUE_c1_text",
+    "Anda mendekat untuk mencegat."
+  ],
+  [
+    "event_BOSS_SCOUT_RESCUE_c2_choice",
+    "Tidak ada waktu, bersiap melompat."
+  ],
+  [
+    "event_BOSS_SCOUT_RESCUE_c2_text",
+    "Anda mencoba mengabaikan kengerian perang dan berfokus pada misi."
+  ],
+  [
+    "event_BOSS_TEXT_1_text",
+    "Inilah dia... Kapal Bendera Pemberontak. Jika Anda bisa menghancurkan monster ini, armada Federasi akan memiliki peluang untuk bertahan. Tidak ada jalan kembali!"
+  ],
+  [
+    "event_BOSS_TEXT_2_text",
+    "Anda mengejar Kapal Bendera dan mendapati kapal itu rusak parah akibat pertempuran sebelumnya. Pemindaian menunjukkan bahwa kapal itu mengalihkan banyak daya ke drone. Bersiaplah bertempur."
+  ],
+  [
+    "event_BOSS_TEXT_3_text",
+    "Anda tidak yakin bagaimana kapal itu masih bisa bertempur dengan kerusakan sebesar ini. Tampaknya kapal itu telah mengalihkan daya ke teleporter serta... semacam senjata super. Bersiaplah... inilah saatnya!"
+  ],
+  [
+    "event_FEDERATION_BASE_text",
+    "Anda tiba di dekat Pangkalan Federasi dan mendapati sebagian besar armadanya sedang bertempur melawan pasukan Pemberontak. Anda menahan diri di dekat sisi jauh bulan untuk menghindari konflik. Tidak banyak yang bisa Anda lakukan untuk membantu pertempuran itu, dan misi Anda memegang kunci untuk membalikkan keadaan perang. Anda bersiap menghadapi Kapal Bendera."
+  ],
+  [
+    "event_LAST_STAND_START_c1_c1_choice",
+    "Jelaskan titik lemah armada musuh: Kapal Bendera Pemberontak."
+  ],
+  [
+    "event_LAST_STAND_START_c1_c1_text",
+    "Tully menanggapi, \"Sudah diputuskan. Pemberontak akan tiba sebentar lagi. Kami akan berusaha menahan kapal perang mereka, tetapi Anda harus berhasil menghancurkan Kapal Bendera ini. Pos tempat Anda berada bisa menyediakan perbaikan dan bahan bakar, dan stasiun perbaikan lain juga bisa membantu. Semoga beruntung.\""
+  ],
+  [
+    "event_LAST_STAND_START_c1_choice",
+    "Jelaskan misi Anda."
+  ],
+  [
+    "event_LAST_STAND_START_c1_text",
+    "Penjelasan Anda disambut gumaman sinis dan tidak percaya dari para perwira. Jenderal Turzil dari Brigade Engi angkat bicara, \"Intelijen mengindikasikan potensi penangkal teknologi Pemberontak. Pertaruhkan semua atau tak selamatkan siapa pun.\""
+  ],
+  [
+    "event_LAST_STAND_START_text",
+    "Anda tiba di pos dekat Pangkalan Federasi. Kode akses Anda melewati pemeriksaan keamanan awal, lalu seorang perwira menyiapkan sambungan langsung ke ruang perang Pangkalan Federasi. Laksamana Tully berbicara lebih dahulu, \"Apa maksud semua ini?! Siapa Anda?\""
+  ],
+  [
+    "ship_BOSS_FLEETS_REBEL_deadCrew_text",
+    "Tidak ada waktu untuk memulung kapal musuh, tetapi awak Anda sempat membawa beberapa material di dekat sini. Bersiaplah melompat."
+  ],
+  [
+    "ship_BOSS_FLEETS_REBEL_destroyed_text",
+    "Tidak ada waktu untuk memulung seluruh bangkai kapal; armada masih di dekat sini. Bersiaplah melompat!"
+  ],
+  [
+    "ship_BOSS_SCOUT_RESCUE_deadCrew_text",
+    "Setelah kapal Pemberontak dikalahkan, Anda segera memulung apa pun yang bisa diambil dan mendekat untuk menghubungi mangsanya."
+  ],
+  [
+    "ship_BOSS_SCOUT_RESCUE_destroyed_c1_choice",
+    "Hubungi para penyintas."
+  ],
+  [
+    "ship_BOSS_SCOUT_RESCUE_destroyed_text",
+    "Setelah kapal Pemberontak dihancurkan, Anda bebas menghubungi calon korbannya."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_1",
+    "Sensor menunjukkan bukti pertempuran besar di dekat sini, tetapi sekitar Anda tampak tenang. Anda mencoba tidak menarik perhatian dan menjauhi pertempuran."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_2",
+    "Anda tiba dan mendapati dua armada saling bertabrakan dalam pertempuran. Sensor melacak luasnya pembantaian. Anda diam-diam menunggu Penggerak FTL terisi, karena tahu satu-satunya cara membantu adalah menyelesaikan misi."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_3",
+    "Pertempuran berkecamuk di kejauhan. Sensor menunjukkan banyak kapsul penyelamat yang rentan, tetapi Anda tahu tidak bisa berhenti untuk membantu. Misi adalah yang utama."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_4",
+    "Pertempuran terus berkecamuk di kejauhan. Meski sangat ingin ikut membantu, Anda tahu betapa pentingnya misi Anda."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_5",
+    "Anda tidak perlu Sensor canggih untuk mengetahui ada pertempuran. Anda memandang keluar jendela dalam diam sambil menunggu untuk melompat. Tidak mungkin Anda membantu pertempuran ini."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_6",
+    "Dua armada saling melepaskan rentetan tembakan. Untungnya, tampaknya tidak ada yang tertarik pada kapal Anda. Anda bersiap melakukan lompatan lagi."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_FIGHT_1",
+    "Anda tiba di tengah pertempuran sengit. Kedua pihak mengalami kerugian besar. Skuadron kecil terbang melintas, dan satu kapal tempur memisahkan diri menuju posisi Anda."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_FIGHT_2",
+    "Dua armada bertempur di dekat sini. Anda mencoba menyusuri tepi pertempuran dan tetap di luar jangkauan senjata, tetapi pengintai Pemberontak memergoki Anda dan mendekat."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_FIGHT_3",
+    "Sulit mengetahui siapa yang unggul dalam pertempuran di dekat sini. Sebelum sempat mengetahuinya, sebuah kapal tempur mendekat untuk menyerang."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_FIGHT_4",
+    "Besarnya kehancuran di kejauhan nyaris membuat Anda ternganga. Sayangnya, posisi Anda sebagai pengamat independen tidak bertahan lama!"
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_FIGHT_5",
+    "Kehancuran di kejauhan nyaris mengundang rasa takjub. Namun, Anda tersadar kembali saat Sensor menunjukkan bahwa Anda sedang diserang."
+  ],
+  [
+    "text_BOSS_FLEETS_BOTH_FIGHT_6",
+    "Anda tidak punya waktu memikirkan pertempuran di kejauhan. Pertempuran segera mendatangi Anda!"
+  ],
+  [
+    "text_BOSS_FLEETS_FED_1",
+    "Anda tiba dan melihat sejumlah kapal induk garis depan serta kapal perang berat Federasi. Sistem ini pasti sangat penting hingga membutuhkan armada sebesar itu."
+  ],
+  [
+    "text_BOSS_FLEETS_FED_2",
+    "Ada beberapa armada Federasi di sekitar sini, serta banyak bangkai kapal. Pasti telah terjadi bentrokan kecil di wilayah ini."
+  ],
+  [
+    "text_BOSS_FLEETS_FED_3",
+    "Beberapa kapal berat yang terpencar masih bertahan untuk melindungi permukiman Federasi terdekat. Tampaknya mereka sedang melakukan evakuasi."
+  ],
+  [
+    "text_BOSS_FLEETS_FED_4",
+    "Sejumlah besar kapal berat Federasi membentuk formasi di sekitar suar. Sensor dibanjiri peringatan penguncian rudal, tetapi setelah Anda mengirimkan identitas kapal, mereka membiarkan Anda."
+  ],
+  [
+    "text_BOSS_FLEETS_FED_5",
+    "Satu batalion kapal tempur Federasi bertempur di sekitar bulan terdekat, sementara kapal induk mereka menunggu di kejauhan. Mereka pasti bertemu skuadron pengintai Pemberontak."
+  ]
+]

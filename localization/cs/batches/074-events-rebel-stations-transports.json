@@ -1,0 +1,190 @@
+[
+  [
+    "event_AUTO_REFUEL_STATION_c1_choice",
+    "Zasáhnout na obranu stanice."
+  ],
+  [
+    "event_AUTO_REFUEL_STATION_c1_text",
+    "Automatická loď ve vás rozpozná větší hrozbu a vyrazí proti vaší lodi."
+  ],
+  [
+    "event_AUTO_REFUEL_STATION_c2_choice",
+    "Vyhnout se konfliktu."
+  ],
+  [
+    "event_AUTO_REFUEL_STATION_c2_text",
+    "Konfliktu se vyhnete. Stanice dostane pořádně zabrat, ale loď přestane útočit dřív, než ji zničí."
+  ],
+  [
+    "event_AUTO_REFUEL_STATION_text",
+    "Zaznamenáte povstaleckého automatického průzkumníka útočícího na malou tankovací stanici."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_SENSORS_1_text",
+    "Vaše vylepšené senzory ukazují, že je bezpečné nabourat se do dronu. Nahrajete jeho mapové údaje do svého navigačního systému a oberete loď o užitečný materiál."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_SENSORS_2_c1_choice",
+    "Ano."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_SENSORS_2_c2_choice",
+    "Ne."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_SENSORS_2_c2_text",
+    "Necháte loď na pokoji a připravujete se ke skoku."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_SENSORS_2_text",
+    "Vaše vylepšené senzory ukazují, že loď je v pohotovostním režimu a může se kdykoli aktivovat. Přesto se pokusíte získat přístup k jejím datům?"
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_c1_choice",
+    "Pokusit se stáhnout obsah lodních datových úložišť."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_c2_choice",
+    "Neriskovat její aktivaci a jen loď obrat o využitelný šrot."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_c3_choice",
+    "(Senzory) Skenovat loď na dálku."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_text",
+    "U tohoto majáku naleznete volně plujícího povstaleckého automatického průzkumníka. Přestože je v bezvadném stavu, zdá se být deaktivovaný."
+  ],
+  [
+    "event_DEFENSE_ITEM_LIST_1_text",
+    "Stanice byla buď opuštěna, nebo zcela vypleněna. Zdá se, že ji už poměrně dlouho nikdo nepoužívá. Nenajdete nic užitečného."
+  ],
+  [
+    "event_DEFENSE_ITEM_LIST_2_text",
+    "Stanice byla zřejmě určena k vybavování povstaleckých lodí dronovými systémy. Najdete funkční schéma."
+  ],
+  [
+    "event_DEFENSE_ITEM_LIST_3_text",
+    "Stanice slouží jako sklad vojenských zbraní. Najdete jednu, kterou lze snadno namontovat na loď."
+  ],
+  [
+    "event_DEFENSE_ITEM_LIST_4_text",
+    "Stanice slouží jako sklad různých zdrojů. Odvezete vše, co se dá."
+  ],
+  [
+    "event_DEFENSE_RADAR_LIST_1_text",
+    "Podaří se vám nabourat do jejich systému a odeslat falešné informace o vaší poloze. To by mělo flotilu alespoň na chvíli zdržet."
+  ],
+  [
+    "event_DEFENSE_RADAR_LIST_2_text",
+    "Obejít firewally se ukáže jako příliš obtížné. Když už se chystáte odpojit, narazíte na nechráněné informace o okolních majácích. Vaše mapa je aktualizována."
+  ],
+  [
+    "event_DEFENSE_RADAR_LIST_3_text",
+    "Nedokážete proniknout obranou počítače. Vzdáte to a vrátíte se na loď."
+  ],
+  [
+    "event_DEFENSE_RADAR_LIST_4_text",
+    "Při pokusu o nabourání spustíte skrytý poplašný systém. Zdá se, že teď už Povstalci o vaší poloze určitě vědí! Spěcháte zpátky na loď, abyste odskákali pryč."
+  ],
+  [
+    "event_DOWNLOAD_DRONE_DATA_1_text",
+    "Podaří se vám získat z lodi veškeré údaje o tomto sektoru. Vaše mapa byla aktualizována."
+  ],
+  [
+    "event_DOWNLOAD_DRONE_DATA_2_text",
+    "Omylem znovu aktivujete lodní umělou inteligenci. Její zbraně se okamžitě zapnou; připravte se k boji!"
+  ],
+  [
+    "event_FLAGSHIP_CONSTRUCTION_DONE_c1_text",
+    "Při odletu zachytíte zajímavý signál federační lodi. Povstalci zřejmě zkoumali pokročilé zbraně prototypu federačního křižníku, aby je napodobili. Nevíte, jak se jim podařilo loď zajmout nepoškozenou, ale naprogramujete její FTL pohon k návratu na nejbližší federační základnu. Jen doufáte, že tam dorazí bez úhony."
+  ],
+  [
+    "event_FLAGSHIP_CONSTRUCTION_DONE_text",
+    "Druhá vlajková loď sice ještě nebyla dokončená, ale to nijak nesnižuje hodnotu vítězství... a značně jste oslabili sílu povstalecké flotily! Nezdržujete se příliš dlouho, ale rychle z trosek vyberete cenné kusy kovu, drony a dokonce i jeden či dva neobvyklé předměty a připravíte se ke skoku!"
+  ],
+  [
+    "event_FLAGSHIP_CONSTRUCTION_c1_choice",
+    "Rozhlédnout se."
+  ],
+  [
+    "event_FLAGSHIP_CONSTRUCTION_c1_text",
+    "Varovná světla blikají, když skeny identifikují obří rozestavěnou loď – je to druhá Povstalecká vlajková loď! Tohle musí být tajná loděnice, kde postavili tu první, a vy jste na ni náhodou narazili! I v oslabeném stavu se povstalecká loď aktivuje... připravte se, čeká vás pekelná bitva."
+  ],
+  [
+    "event_FLAGSHIP_CONSTRUCTION_c2_choice",
+    "Okamžitě odletět."
+  ],
+  [
+    "event_FLAGSHIP_CONSTRUCTION_c2_text",
+    "Mise je podle vás nejvyšší prioritou a zůstávat na tak nebezpečném místě je příliš riskantní."
+  ],
+  [
+    "event_FLAGSHIP_CONSTRUCTION_text",
+    "Po příletu k majáku se ocitnete v obrovské povstalecké loděnici, sektor zaplňují lešení a stavební drony! Celá soustava jako by byla zasvěcena stavbě lodí; na nedalekých planetách a měsících probíhá bezohledná těžba surovin pro loď nesmírných rozměrů..."
+  ],
+  [
+    "event_NEBULA_REBEL_BOARDING_text",
+    "Nedaleko zřejmě stojí několik malých stanic. Než je stihnete proskenovat, spustí se varování. Na jedné ze stanic byl použit povstalecký teleportér. Na palubě máte vetřelce!"
+  ],
+  [
+    "event_REBEL_TRANSPORT_CAPTURED_1_text",
+    "Posádka je mrtvá, a tak prohledáte loď. Najdete vojenské zbraně a vezmete ty, které vypadají nejužitečněji."
+  ],
+  [
+    "event_REBEL_TRANSPORT_CAPTURED_2_text",
+    "Loď se odmítá bránit, ale stále zachytáváte známky života. Zřejmě šlo o vězeňský transport. Jediný přeživší nabízí, že se výměnou za svobodu přidá k vaší posádce."
+  ],
+  [
+    "event_REBEL_TRANSPORT_CAPTURED_3_text",
+    "Tato loď zřejmě převážela informace o okolních majácích. Stáhnete do lodní mapy vše, co můžete, a zbytek plavidla rozeberete na šrot."
+  ],
+  [
+    "event_REBEL_TRANSPORT_CAPTURED_4_text",
+    "Při prohledávání pozůstatků zjistíte, že nákladem byla schémata vojenských dronů! Přenesete je na palubu, abyste je nainstalovali na svou loď."
+  ],
+  [
+    "event_REBEL_TRANSPORT_DESTROYED_10_text",
+    "Zdá se, že loď převážela vězně. Bohužel všichni v bitvě zahynuli. Zachráníte, co se dá."
+  ],
+  [
+    "event_REBEL_TRANSPORT_DESTROYED_11_text",
+    "Loď převážela vojenské zásoby. Z trosek seberete vše, co vypadá použitelně."
+  ],
+  [
+    "event_REBEL_TRANSPORT_DESTROYED_1_text",
+    "Prohledáte loď a zjistíte, že jejím nákladem byly nové vojenské zbraně! V boji se jim nějakým způsobem nic nestalo a lze je snadno namontovat na loď."
+  ],
+  [
+    "event_REBEL_TRANSPORT_DESTROYED_2_text",
+    "Prohledáte zbytky lodi, ale najdete jen plány a trosky rozbitých strojů. Škoda, ale vezmete alespoň šrot, který lze zachránit."
+  ],
+  [
+    "event_REBEL_TRANSPORT_DESTROYED_3_text",
+    "Loď převážela zbraně. Najdete jeden kus, který navzdory bitvě zůstal nepoškozený."
+  ],
+  [
+    "event_REBEL_TRANSPORT_DESTROYED_4_text",
+    "Loď zřejmě převážela zbraně; zdá se však, že bitvu žádná nepřečkala."
+  ],
+  [
+    "event_REBEL_TRANSPORT_DESTROYED_5_text",
+    "Při prohledávání pozůstatků zjistíte, že nákladem byla schémata vojenských dronů! Přenesete je na palubu, abyste je nainstalovali na svou loď."
+  ],
+  [
+    "event_REBEL_TRANSPORT_DESTROYED_6_text",
+    "Trosky naznačují, že loď převážela schémata dronů, ale bohužel se žádná nedochovala. Najdete však funkční součástky dronů."
+  ],
+  [
+    "event_REBEL_TRANSPORT_DESTROYED_7_text",
+    "Náklad této lodi nebylo možné zachránit. Zřejmě však prováděla průzkum oblasti; má podrobné mapy a údaje. Stáhnete do lodní mapy vše, co můžete."
+  ],
+  [
+    "event_REBEL_TRANSPORT_DESTROYED_8_text",
+    "Z nalezených úlomků a pozůstatků usoudíte, že tato loď sbírala informace. Nic nevypadá užitečně."
+  ],
+  [
+    "event_REBEL_TRANSPORT_DESTROYED_9_text",
+    "V neporušené části trupu zachytíte slabé známky života. Převáželi vězně a jediný přeživší nabízí, že se přidá k vaší posádce jako první krok na cestě za pomstou."
+  ]
+]

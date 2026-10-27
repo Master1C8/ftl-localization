@@ -1,0 +1,222 @@
+[
+  [
+    "event_NO_FUEL_REFUGEE_REFUSE_1_text",
+    "La nave de refugiados corta las comunicaciones y sale del sistema de un salto sin decir nada más: el equivalente galáctico de hacerte el vacío."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_REFUSE_2_c1_choice",
+    "Aceptar."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_REFUSE_2_c2_choice",
+    "Volver a rechazar su oferta."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_REFUSE_2_text",
+    "Los refugiados se desesperan ante tu negativa: al parecer, su casco está aún más dañado de lo que parecía. Casi suplicando, ofrecen un intercambio mejor que el anterior."
+  ],
+  [
+    "ship_FUEL_OFF_ROCK_CURIOUS_destroyed_text",
+    "Te aseguras de recuperar todo el combustible posible de los restos."
+  ],
+  [
+    "ship_FUEL_OFF_ROCK_CURIOUS_gotaway_text",
+    "La nave se marcha de un salto sin decir nada. Esperas que no se hayan ido a buscar refuerzos."
+  ],
+  [
+    "text_FUEL_FLEET_DELAY_LIST_1",
+    "Como mantienes un perfil bajo, tienes la certeza de que a la flota rebelde le cuesta rastrear tu nave."
+  ],
+  [
+    "text_FUEL_FLEET_DELAY_LIST_2",
+    "Como tu baliza de auxilio no se ha activado, confías en que a la flota rebelde le cuesta rastrearte. Eso debería darte algo de tiempo."
+  ],
+  [
+    "text_FUEL_FLEET_DELAY_LIST_3",
+    "Los escáneres de largo alcance indican que la flota rebelde ha detenido temporalmente su avance hacia tu posición. Dejar la baliza de auxilio desactivada fue una decisión previsora."
+  ],
+  [
+    "text_FUEL_FLEET_DELAY_LIST_4",
+    "Los escáneres muestran que la flota rebelde ha suspendido su persecución por un breve tiempo."
+  ],
+  [
+    "text_FUEL_FLEET_DELAY_LIST_5",
+    "Tu intuición al mando te dice que a los rebeldes les cuesta encontrar tu nave."
+  ],
+  [
+    "text_FUEL_FLEET_DELAY_LIST_6",
+    "Sin una baliza de auxilio ni firmas FTL que rastrear, tienes la certeza de que a los rebeldes les cuesta encontrarte. Solo puedes esperar que su confusión dure hasta que logres conseguir más combustible."
+  ],
+  [
+    "text_FUEL_FLEET_DELAY_LIST_7",
+    "La flota rebelde parece incapaz de localizar la firma de tu nave. Si consiguieras algo de combustible, quizá aún pudieras poner distancia entre ellos y tú..."
+  ],
+  [
+    "text_FUEL_FLEET_DISTRESS_LIST_1",
+    "Como mantienes un perfil bajo, tienes la certeza de que a la flota rebelde le cuesta rastrear tu nave."
+  ],
+  [
+    "text_FUEL_FLEET_DISTRESS_LIST_2",
+    "Como tu baliza de auxilio no se ha activado, confías en que a la flota rebelde le cuesta rastrearte. Eso debería darte algo de tiempo."
+  ],
+  [
+    "text_FUEL_FLEET_DISTRESS_LIST_3",
+    "Los escáneres de largo alcance indican que la flota rebelde ha detenido temporalmente su avance hacia tu posición. Dejar la baliza de auxilio desactivada fue una decisión previsora."
+  ],
+  [
+    "text_FUEL_FLEET_DISTRESS_LIST_4",
+    "Los escáneres muestran que la flota rebelde ha suspendido su persecución por un breve tiempo."
+  ],
+  [
+    "text_FUEL_FLEET_DISTRESS_LIST_5",
+    "Tu intuición al mando te dice que a los rebeldes les cuesta encontrar tu nave."
+  ],
+  [
+    "text_FUEL_FLEET_DISTRESS_LIST_6",
+    "Sin una baliza de auxilio ni firmas FTL que rastrear, tienes la certeza de que a los rebeldes les cuesta encontrarte. Solo puedes esperar que su confusión dure hasta que logres conseguir más combustible."
+  ],
+  [
+    "text_FUEL_FLEET_DISTRESS_LIST_7",
+    "La flota rebelde parece incapaz de localizar la firma de tu nave. Si consiguieras algo de combustible, quizá aún pudieras poner distancia entre los rebeldes y tú..."
+  ],
+  [
+    "text_FUEL_NOTHING_DISTRESS_LIST_1",
+    "Piensas en la suerte de que el sistema de soporte vital de la nave no dependa de las celdas de combustible FTL."
+  ],
+  [
+    "text_FUEL_NOTHING_DISTRESS_LIST_2",
+    "No pasa nada. Tus llamadas no reciben respuesta."
+  ],
+  [
+    "text_FUEL_NOTHING_DISTRESS_LIST_3",
+    "La luz de la baliza de auxilio es el único movimiento visible fuera de la nave."
+  ],
+  [
+    "text_FUEL_NOTHING_DISTRESS_LIST_4",
+    "Ninguna nave llega al sector de un salto..."
+  ],
+  [
+    "text_FUEL_NOTHING_DISTRESS_LIST_5",
+    "Unas pocas naves de paso parecen no advertir tu llamada de auxilio e ignoran todas las comunicaciones."
+  ],
+  [
+    "text_FUEL_NOTHING_DISTRESS_LIST_6",
+    "Hay algunas naves civiles dentro del alcance de escaneo, pero ninguna responde a tus llamadas."
+  ],
+  [
+    "text_FUEL_NOTHING_DISTRESS_LIST_7",
+    "Ninguna nave pasa por la zona."
+  ],
+  [
+    "text_FUEL_NOTHING_LIST_1",
+    "No hay naves dentro del alcance de escaneo y nadie llega a la baliza."
+  ],
+  [
+    "text_FUEL_NOTHING_LIST_10",
+    "El agobio del encierro empieza a extenderse entre tu tripulación."
+  ],
+  [
+    "text_FUEL_NOTHING_LIST_11",
+    "Los escáneres de largo alcance detectan un pequeño asentamiento, pero rechazan todo contacto."
+  ],
+  [
+    "text_FUEL_NOTHING_LIST_2",
+    "Tu espera no da frutos mientras la flota seguramente se acerca..."
+  ],
+  [
+    "text_FUEL_NOTHING_LIST_3",
+    "De repente aparece un carguero cerca. Están tan cerca que casi podrías saludarlos con la mano, pero ignoran tus llamadas y la nave se marcha rápidamente de un salto."
+  ],
+  [
+    "text_FUEL_NOTHING_LIST_4",
+    "Algunas naves pequeñas pasan a poca distancia de ti, pero nadie responde a tus llamadas."
+  ],
+  [
+    "text_FUEL_NOTHING_LIST_5",
+    "La única nave dentro del alcance de comunicaciones parece ser civil. Sin embargo, se marcha rápidamente en cuanto capta tu señal."
+  ],
+  [
+    "text_FUEL_NOTHING_LIST_6",
+    "Mientras esperas, una pequeña lluvia de asteroides golpea suavemente tus escudos y tu casco."
+  ],
+  [
+    "text_FUEL_NOTHING_LIST_7",
+    "Empiezas a preguntarte si encender la baliza valdría el riesgo de que te detectaran. La flota se acerca lentamente."
+  ],
+  [
+    "text_FUEL_NOTHING_LIST_8",
+    "Contemplas la inmensidad del espacio."
+  ],
+  [
+    "text_FUEL_NOTHING_LIST_9",
+    "La larga espera en el vacío del espacio provoca tensión entre la tripulación. Sigue sin haber contacto."
+  ],
+  [
+    "text_FUEL_ON_MANTIS_ATTACK_1",
+    "Una nave mantis te llama: \"Parece que encontramos a los pobres idiotas que necesitan ayuda. ¡Vamos, hermanos, 'ayudémoslos'!\" Se acercan para atacar."
+  ],
+  [
+    "text_FUEL_ON_MANTIS_ATTACK_2",
+    "Al poco tiempo, una nave llega de un salto cerca de ti, sin duda en respuesta a tu baliza. Sin embargo, cualquier alivio desaparece en cuanto reconoces que la nave es de diseño mantis. Prepárate para luchar."
+  ],
+  [
+    "text_FUEL_ON_MANTIS_ATTACK_3",
+    "Detectas una nave mantis que se acerca, interceptas su canal de comunicaciones y escuchas: \"...espero que den más pelea que la última nave de la Federación. Ha sido un día decepcionante hasta ahora\". Parece que no vienen a ayudar."
+  ],
+  [
+    "text_FUEL_ON_MANTIS_ATTACK_4",
+    "Una nave mantis llega de un salto cerca. Los sensores detectan que sus armas han fijado un blanco y se desvanece toda esperanza de evitar el combate."
+  ],
+  [
+    "text_FUEL_ON_REBEL_ATTACK_1",
+    "Una nave rebelde te llama: \"Hola, integrante de la ciudadanía. Respondemos a su llamada de auxilio y podemos ayudar... Un momento... ¡Es esa nave! ¡Prepárate para morir!\""
+  ],
+  [
+    "text_FUEL_ON_REBEL_ATTACK_2",
+    "Una nave rebelde llega de un salto cerca: \"No me entusiasmaba patrullar este sector tan aburrido, pero aquí estás, la nave más buscada de la zona, pidiendo a gritos que te encuentre. ¡Parece que es mi día de suerte!\" Activan sus armas."
+  ],
+  [
+    "text_FUEL_ON_REBEL_ATTACK_3",
+    "Tu baliza de auxilio debe de funcionar, porque una nave acaba de llegar de un salto cerca. La escaneas y activas una alerta roja. ¡Es un caza rebelde!"
+  ],
+  [
+    "text_FUEL_ON_REBEL_ATTACK_4",
+    "Una nave rebelde llega de un salto y te llama: \"Sabía que algún día cometerías un error. ¡Ríndete sin oponer resistencia!\""
+  ],
+  [
+    "text_FUEL_TRADER_DISTRESS_TEXT_LIST_1",
+    "Una nave mercante entra en el sector de un salto, claramente en respuesta a la baliza de auxilio de tu nave. Te llaman y ofrecen un intercambio por combustible."
+  ],
+  [
+    "text_FUEL_TRADER_DISTRESS_TEXT_LIST_2",
+    "Una nave llega a la baliza. \"Vimos su señal de auxilio. ¿Supongo que se quedaron sin combustible? A nosotros también nos queda poco, pero quizá podamos hacer un intercambio.\""
+  ],
+  [
+    "text_FUEL_TRADER_DISTRESS_TEXT_LIST_3",
+    "Una nave que viaja cerca de la baliza se acerca a la tuya y te llama. \"¿Sin combustible? Esta es una buena oportunidad para las dos partes... ¿Les interesa un intercambio?\""
+  ],
+  [
+    "text_FUEL_TRADER_DISTRESS_TEXT_LIST_4",
+    "Una nave mercenaria llega a la baliza. \"Tenemos algo de combustible extra que podemos darles... por un precio.\""
+  ],
+  [
+    "text_FUEL_TRADER_TEXT_LIST_1",
+    "Una nave mercante entra en el sector de un salto y la llamas rápidamente para pedir ayuda. Responden: \"Quizá podamos acordar un intercambio...\""
+  ],
+  [
+    "text_FUEL_TRADER_TEXT_LIST_2",
+    "Varias naves pasan por el sector. Transmites tu mensaje a cada una, hasta que por fin una responde. \"No puedo ayudar mucho ahora, pero quizá podamos comerciar.\""
+  ],
+  [
+    "text_FUEL_TRADER_TEXT_LIST_3",
+    "Un asentamiento cercano envía una pequeña nave hacia ti. Mantiene la distancia y te llama: \"Podemos darles combustible por un precio. Ni se les ocurra hacer una locura. Tenemos un teletransportador en nuestra base y una escuadra lista para defendernos."
+  ],
+  [
+    "text_FUEL_TRADER_TEXT_LIST_4",
+    "Una gran caravana de naves mercantes llega de un salto a un lugar cercano a tu posición. Al ver una oportunidad, una nave se separa de la flota para ofrecerte un intercambio."
+  ],
+  [
+    "text_FUEL_TRADER_TEXT_LIST_5",
+    "Un carguero YT-1300 modificado llega de un salto a una zona cercana a tu sector. La intuición te dice que estas personas se dedican al contrabando, pero parecen sentirse altruistas y presentan una oferta de ayuda."
+  ]
+]

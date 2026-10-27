@@ -1,0 +1,222 @@
+[
+  [
+    "text_STORE_CRYSTAL_1",
+    "Kristal gemileri ve istasyonlarıyla dolup taşan bir bölgeye varıyorsunuz. Bir tüccar hemen mesaj gönderiyor: \"Dışarıdan geldiniz, değil mi? Bu ikimiz için de büyük bir fırsat! Satmak veya takas etmek istediğiniz bir şey var mı?\""
+  ],
+  [
+    "text_STORE_CRYSTAL_2",
+    "Görüntülü iletişim ekranındaki tombul bir Kristal Varlık, \"Ah! Merhaba uzaylılar,\" diyor. \"Sizden biriyle karşılaşmayı umuyordum. Uzaylı eserleri topluyorum; umarım takas edebileceğiniz ekipmanınız vardır!\""
+  ],
+  [
+    "text_STORE_CRYSTAL_3",
+    "Bir ticaret deposuna varıyor ve sizinle iletişim kurmaya istekli bir dükkân buluyorsunuz. \"Daha önce sizin türünüzle ticaret yaptığımı söyleyemem, ama belki bir takas yolu bulabiliriz.\""
+  ],
+  [
+    "text_STORE_CRYSTAL_4",
+    "Bir ileti alıyorsunuz, ancak epey bozuk görünüyor. Sonunda bunun bir ekipman dükkânının reklamı olduğunu anlıyorsunuz. Satıcıyı nihayet görüntülü iletişim ekranına çıkardığınızda, \"Özürler,\" diyor. \"Uzun zaman beri evrensel çevirici kullanmak yok gerekli. Lütfen, al, al!\""
+  ],
+  [
+    "text_STORE_CRYSTAL_5",
+    "Bir ticaret deposuna varıyor ve sizinle iletişim kurmaya istekli bir dükkân buluyorsunuz. \"Daha önce sizin türünüzle ticaret yaptığımı söyleyemem, ama belki şöyle tür takas bulabiliriz?\""
+  ],
+  [
+    "text_STORE_CRYSTAL_6",
+    "Bir ileti alıyorsunuz, ancak epey bozuk görünüyor. Sonunda bunun bir ekipman dükkânının reklamı olduğunu anlıyorsunuz. Satıcıyı nihayet görüntülü iletişim ekranına çıkardığınızda, \"Özürler,\" diyor. \"Uzun zaman beri evrensel çevirici kullanmak gerekli. Lütfen, al, al!\""
+  ],
+  [
+    "event_ENGI_SEX_SHIP_DONE_text",
+    "Anlaşılan, birbirlerinin parçalarını kullanarak yeni bir araç inşa eden iki geminin bir tür \"birleşmesini\" yarıda kestiniz. Engiler aslında düşman değildi; hedefleme bilgisayarları henüz ayarlarını tamamlamamıştı. Artık yapılabilecek bir şey yok. Kalıntıları sağ kalan gemiye bırakıyorsunuz."
+  ],
+  [
+    "event_ENGI_SEX_c1_choice",
+    "Gemileri birbirinden ayırarak yardım etmeye çalışın."
+  ],
+  [
+    "event_ENGI_SEX_c1_text",
+    "Şaşkınlığınıza, Engi gemilerinden biri saldırıyor! Bir gemi, şaşırtıcı derecede sağlam kalmış hâliyle diğerinden ayrılıp ateş açıyor. Görünüşe göre sizi bir şekilde düşman olarak tanımlamış!"
+  ],
+  [
+    "event_ENGI_SEX_c2_choice",
+    "Hasarlı gemileri görmezden gelin."
+  ],
+  [
+    "event_ENGI_SEX_c3_c1_text",
+    "İki Engi gemisini... \"işleriyle\" baş başa bırakmaya karar veriyorsunuz. Yine de Engi mürettebat üyenize danıştıktan sonra çevreden toplayabildiğiniz hurda parçalarını alıyorsunuz; gerçi bu, kendinizi biraz kirlenmiş hissetmenize yol açıyor."
+  ],
+  [
+    "event_ENGI_SEX_c3_choice",
+    "(Engi Mürettebat) Engi mürettebat üyenize gemiyle iletişim kurup hasarı değerlendirmesini söyleyin."
+  ],
+  [
+    "event_ENGI_SEX_c3_text",
+    "Engi mürettebat üyeniz bunu reddediyor. Kesik kesik sıfat ve isimlerin ardından hareketli hologramlarla, gemilerin birbirlerini... kabaca çevirmek gerekirse, \"birlikteliğe erişmek\" için kullandığını açıklıyor. Nedense gemi maddelerinin bu birleşmesi mahrem ve utandırıcı geliyor."
+  ],
+  [
+    "event_ENGI_SEX_text",
+    "Tek bir hasarlı gemi gibi görünen şey, aslında birbirine çarpmış iki gemi... Ortalık iletişim sinyalleri ve hasarla dolu; ne olduğunu anlamak zor. Gemiler... Engi gemisine mi benziyor? Çarpışmayla birbirlerine kenetlenmiş ve kurtulamıyor gibiler."
+  ],
+  [
+    "ship_ENGI_SEX_SHIP_deadCrew_text",
+    "Gemi etkisiz hâle gelince, geriye kalan Engi gemisi telaşla sizinle iletişime geçip durumu açıklıyor."
+  ],
+  [
+    "ship_ENGI_SEX_SHIP_destroyed_text",
+    "Gemi yok edilince, geriye kalan Engi gemisi telaşla sizinle iletişime geçip durumu açıklıyor."
+  ],
+  [
+    "name_RobertSmith",
+    "Robert Smith"
+  ],
+  [
+    "event_CONFUSED_MANTIS_DEFAULT_1_text",
+    "Bir saat süren ikna çabalarından sonra Mantis sonunda sakinleşiyor ve kendini Robert Smith olarak tanıtıyor. Yakınlardaki bir İnsan kolonisinden geldiğini, oraya geri götürülürse minnettar olacağını söylüyor."
+  ],
+  [
+    "event_CONFUSED_MANTIS_DEFAULT_2_c0_clone",
+    "Gemiye döndüğünüzde mürettebat üyenizin klonu sizi bekliyor."
+  ],
+  [
+    "event_CONFUSED_MANTIS_DEFAULT_2_text",
+    "Köşeye sıkışmış, korkmuş Mantis siz yaklaşır yaklaşmaz saldırıyor. Diğerleri onu durduramadan mürettebatınızdan birinin karnını deşiyor. Engiler kaybınız için üzüntülerini bildiriyor."
+  ],
+  [
+    "event_CONFUSED_MANTIS_DEFAULT_3_text",
+    "Köşeye sıkışmış, korkmuş Mantis siz yaklaşır yaklaşmaz saldırıyor. Onu etkisiz hâle getirip komşu bir sistemdeki Mantis kolonisine bırakabiliyorsunuz. Kolonidekiler onun dönüşünden pek memnun ya da minnettar görünmüyor."
+  ],
+  [
+    "event_CONFUSED_MANTIS_HOME_c1_choice",
+    "Ona geminizde bir görev teklif edin."
+  ],
+  [
+    "event_CONFUSED_MANTIS_HOME_c1_text",
+    "Her zaman Federasyon'a hizmet etmek istediği için teklifinizi memnuniyetle kabul ediyor."
+  ],
+  [
+    "event_CONFUSED_MANTIS_HOME_c2_choice",
+    "Motorlarınıza bir göz atıp atamayacaklarını sorun."
+  ],
+  [
+    "event_CONFUSED_MANTIS_HOME_c2_text",
+    "Memnuniyetle bir göz atıyor ve geliştirmeler için bazı öneriler sunabiliyorlar."
+  ],
+  [
+    "event_CONFUSED_MANTIS_HOME_text",
+    "Koloni, FTL yakıtında uzmanlaşmış bir maden işletmesi. Başmühendislik görevini yürüten Robert'ın ailesi onu görünce çok seviniyor ve geri getirdiğiniz için size minnet duyuyor. Görünüşe göre ağabeyi gibi 'Federasyon'a katılmak' için evden kaçmış, ama hiçbir gemiye kabul edilmemiş."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_c1_choice",
+    "Yardım için bir ekiple birlikte mekik gönderin."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_c2_choice",
+    "Onları bırakın; köşeye sıkışmış bir Mantis çok tehlikelidir."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_c3_c1_choice",
+    "Onu evine geri götürün."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_c3_choice",
+    "(İnsan Mürettebat) Mantis ile iletişim kurması için İnsan mürettebat üyenizi gönderin."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_c3_text",
+    "Mantis, 'başka bir insan' gördüğüne seviniyor ve kendini Robert Smith olarak tanıtıyor. Yakınlardaki bir İnsan kolonisinden geldiğini, oraya geri götürülürse minnettar olacağını söylüyor."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_c4_choice",
+    "(Mantis Mürettebat) Mantis ile iletişim kurması için Mantis mürettebat üyenizi gönderin."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_c4_text",
+    "Mantis, mürettebat üyenizi görünce dehşete kapılıyor. Hemen kendisini kurtaran Engilere saldırıyor ve mürettebat üyeniz onu öldürmek zorunda kalıyor. Engiler yardımınız için minnettar; küçük bir ödül sunuyorlar."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_c5_choice",
+    "(Zihin Kontrolü) Onu sakinleştirmek için Zihin Kontrolü Sisteminizi kullanın."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_c5_text",
+    "Mantis sakinleşiyor ve yardımları için Engilere ve size teşekkür ediyor. Yakınlardaki bir gezegene, büyüdüğü İnsan kolonisine bırakılmayı istiyor. Kolonidekiler onu geri getirdiğiniz için minnettar; bir ödül sunuyorlar."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_choice",
+    "Sorunlarını dinleyin."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_text",
+    "\"Arızalı Mantis bulundu. İnsan olduğuna inanıyor. Yalnızca insandan girdi kabul ediyor. Tehlike Değerlendirmesi: Son Derece Yüksek. Yardım sağlayın.\""
+  ],
+  [
+    "event_CONFUSED_MANTIS_c2_choice",
+    "Programlama bilmediğinizi açıklayıp ayrılın."
+  ],
+  [
+    "event_CONFUSED_MANTIS_text",
+    "Sisteme atlar atlamaz yakınlardaki sivil bir Engi gemisinden çağrı alıyorsunuz. Kaptanları ekranınızda beliriyor: \"Tuhaf bir hata. Hata ayıklamaya yardım edebilir misiniz?\""
+  ],
+  [
+    "text_ZOLTAN_FIGHT_1",
+    "Bir Zoltan gemisi iletişim kuruyor. \"Günün doğası dönel. Ateş bir deri bir kemik. Sebep ise-\" Kötü bir derin uzay bunamasına yakalanmışlar. Onlara yardım bulmayı düşünemeden ateş açıyorlar."
+  ],
+  [
+    "text_ZOLTAN_FIGHT_2",
+    "Hareketsiz duran bir Zoltan gemisi ateş açınca şaşırıyorsunuz. Görünüşe göre 'aydınlanmışlar' arasında bile saldırgan kavgacılar var."
+  ],
+  [
+    "text_ZOLTAN_FIGHT_3",
+    "Bir mesaj alıyorsunuz: \"Bu bölgeye giriş yasaktır. İşlemler için geminizi teslim edin.\" Issız bir işaret noktasında yalnızca tek bir muhafız gemisi var. Savaşarak çıkmaya karar veriyorsunuz."
+  ],
+  [
+    "text_ZOLTAN_FIGHT_4",
+    "Korsanlara karşı savaşan birkaç sivil Zoltan gemisi buluyorsunuz. Ne yazık ki gemilerden biri amacınızı yanlış anlayıp saldırıya geçiyor! Her türlü iletişimi reddediyorlar; savaşmaktan başka seçeneğiniz yok."
+  ],
+  [
+    "text_ZOLTAN_FIGHT_5",
+    "Zoltan uzayının pek çok yerinde olduğu gibi, bu sektörün sakinleri de galaktik savaşa iyi hazırlanmış. Buradaki ordu yabancılarla mantıklı konuşmaktan vazgeçmiş, bunun yerine görür görmez saldırmayı tercih ediyor gibi!"
+  ],
+  [
+    "text_ZOLTAN_FIGHT_6",
+    "Bu işaret noktasında bir Zoltan gemisi bekliyor. Kimliğinizi soruyorlar, ancak sistemdeki yıldızın yaydığı radyasyon iletişiminizi bozuyor. Sessizliğinizi saldırganlık olarak yorumlayıp saldırıya geçiyorlar."
+  ],
+  [
+    "text_ZOLTAN_FIGHT_7",
+    "Bölgede devriye gezen Zoltan gemisi sizi çağırıyor: \"Bu bölgeye giriş yasaktır. Gizlilik hayati önem taşıyor.\" Silahlarına güç veriyorlar."
+  ],
+  [
+    "event_NEBULA_ZOLTAN_EYE_LIST_1_text",
+    "Yaklaşırken kadim bir uzaylı sesi sizinle konuşuyor: \"Görevin sana büyük savaşlar ve büyük kayıplar getirdi. Bu, acını hafifletmeye yardımcı olacak.\" Birkaç dakika sonra biri, gemide tıbbi ekipman belirdiğini bildiriyor!"
+  ],
+  [
+    "event_NEBULA_ZOLTAN_EYE_LIST_2_text",
+    "Gezegene yaklaşıp bekliyorsunuz, ama hiçbir şey olmuyor. Zoltanlar sesleniyor: \"Ve gelecek zamanlarda, monolit kiminle konuşmazsa onun geleceği yoktur; o kişi mahrum bırakılmalıdır.\""
+  ],
+  [
+    "event_NEBULA_ZOLTAN_EYE_LIST_3_text",
+    "Geminizin yörüngede parçalanmasını önlemeye çalışarak gezegene dikkatle yaklaşıyorsunuz. Monolit, her neyse, bunu seziyor olmalı; çünkü bir bakıyorsunuz ki elinizde hasarınızı onarmaya yetecek kadar, hatta daha da fazla hurda var!"
+  ],
+  [
+    "event_NEBULA_ZOLTAN_EYE_LIST_4_c0_clone",
+    "Klonlama Bölmenizi kontrol ediyorsunuz, ama etkin değil. Mürettebat üyenize her ne olduysa geri döndürülemez olmalı."
+  ],
+  [
+    "event_NEBULA_ZOLTAN_EYE_LIST_4_text",
+    "Yaklaşırken görüntü ekranını rengârenk bir kaleydoskop dolduruyor. Mürettebatınızdan biri hızla gençleşmeye başlıyor ve sonunda tamamen yok oluyor. Umarız fiziksel varoluşun ötesine geçmiştir de yalnızca ondan zorla koparılmamıştır."
+  ],
+  [
+    "event_NEBULA_ZOLTAN_EYE_c1_choice",
+    "Gemiyi daha yakına götürün."
+  ],
+  [
+    "event_NEBULA_ZOLTAN_EYE_c2_choice",
+    "Ayrılın."
+  ],
+  [
+    "event_NEBULA_ZOLTAN_EYE_c2_text",
+    "Göreviniz galaksinin yeni harikalarını keşfetmek değil, Federasyon'u kurtarmak. Atlamaya hazırlanıyorsunuz."
+  ],
+  [
+    "event_NEBULA_ZOLTAN_EYE_text",
+    "Bu bulutsuda uzayda sürüklenen başıboş bir gezegen tespit ediyorsunuz. Yüzeyindeki devasa monolit, bu uzaklıktan çıplak gözle bile görülebiliyor. Yaşlı bir Zoltan gezegenden sizi çağırıyor. \"İster şans eseri ister bilerek gelmiş olun, Büyük Göz'ü keşfettiniz. Derinliklerine bakın ve hak ettiğiniz karşılığı alın.\""
+  ]
+]

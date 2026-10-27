@@ -1,0 +1,182 @@
+[
+  [
+    "event_STORM_ZOLTAN_SUPPLY_CHOICE_text",
+    "Zărești două nave de pirați pândind în nebuloasa de aici. Nu ți-au observat prezența; reușești să faci scanerele să le identifice măcar încărcătura: una transportă rezerve de combustibil, cealaltă muniție. Încep să se îndepărteze una de alta prin furtună."
+  ],
+  [
+    "event_ZOLTAN_ASTEROID_text",
+    "Ajungi într-un câmp de asteroizi și te întâmpină o gardă Zoltan: „Încercând să accesați aceste zone miniere închise, încălcați Legea protecției mineralelor naturale. Armamentul vostru va fi confiscat pentru procesare.” Nu ai timp de așa ceva."
+  ],
+  [
+    "event_ZOLTAN_BOARDERS_MANTIS_text",
+    "Proscrișii Mantis fac uneori greșeala de a-i considera pe Zoltan o pradă ușoară. O navă de recunoaștere se apropie să atace, în timp ce o echipă de abordaj se teleportează la bord de pe un transport din apropiere!"
+  ],
+  [
+    "event_ZOLTAN_BOARDERS_text",
+    "Puțini sunt mai zeloși la controalele vamale decât cei din specia Zoltan. O echipă a poliției de frontieră se teleportează la bord. Există doar o mică neînțelegere legată de permisele tale pentru arme, dar lucrurile escaladează rapid de la discuții aprinse la focuri de armă!"
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_LIST_1_text",
+    "Personalul de securitate Zoltan urcă la bordul navei și scanează chipurile echipajului într-un computer. După câteva clipe tensionate de incertitudine, îi permit navei tale să treacă."
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_LIST_2_c1_c0_clone",
+    "Din păcate, persoana din echipajul tău a fost luată nevătămată, așa că nu a putut fi recuperată de Camera de clonare."
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_LIST_2_c1_choice",
+    "Predă persoana din echipaj."
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_LIST_2_c1_text",
+    "Este o decizie grea, dar aici domnește legea Zoltan. În plus, acea persoană a părut mereu cam dubioasă."
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_LIST_2_c2_choice",
+    "Refuză și luptă."
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_LIST_2_c2_text",
+    "Nu vei lăsa pe nimeni în urmă. Te desprinzi de stație cu gărzile inamice la bord. Din păcate, în haosul creat reușesc să-ți saboteze sistemul de arme. E timpul să pleci!"
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_LIST_2_text",
+    "Personalul de securitate Zoltan urcă la bordul navei și începe să scaneze chipurile echipajului într-un computer. Deodată se declanșează alarmele, iar cei din specia Zoltan se năpustesc asupra unei persoane din echipaj! „Această persoană este căutată pentru cinci capete de acuzare de Ticăloșie Absolută! Predați-ne-o!”"
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_c1_choice",
+    "Nu ai timp pentru prostiile astea. Atacă!"
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_c1_text",
+    "Așteptându-se la rezistență, au scutul energetic ridicat și pregătit pentru luptă."
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_c2_choice",
+    "Acceptă verificarea identității echipajului."
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_c3_choice",
+    "(Echipaj limax) Cere persoanei limax din echipaj să-i convingă să vă lase să plecați."
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_c3_text",
+    "Le permiți gărzilor să andocheze la navă, dar înainte să urce la bord, persoana din echipajul tău înaintează încet în întâmpinarea lor. Din câte îți dai seama, nu s-a schimbat niciun cuvânt, dar gărzile îți oferă provizii și spun că nava este în regulă. Mai bine nu pui întrebări."
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_c4_choice",
+    "(Control mental) Fă gărzile să creadă că ți-au verificat deja echipajul astăzi."
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_c4_text",
+    "Pe ecran apare căpitanul gărzilor: „V-ați întors deja! Vă întâmpin cu prietenie. Ei bine, nu are rost să vă mai pierdem timpul. Poftim, luați canistrele astea de combustibil în plus și continuați-vă misiunea.” Nava ta primește permisiunea de trecere."
+  ],
+  [
+    "event_ZOLTAN_CREW_SCAN_text",
+    "Ajungi la un punct de control Zoltan amenajat într-un perimetru în jurul balizei. „Navă aflată în tranzit, vă veți supune verificării identității echipajului pentru identificarea fugarilor imperiului.”"
+  ],
+  [
+    "event_ZOLTAN_DISTRESS_MANTIS_c1_choice",
+    "Intervino și salvează nava Mantis."
+  ],
+  [
+    "event_ZOLTAN_DISTRESS_MANTIS_c1_text",
+    "Uneori trebuie să pariezi pe partea mai slabă, chiar și în rarele ocazii când aceasta este o navă de război Mantis. Pornești spre inima câmpului de asteroizi și intri în luptă cu nava Zoltan de acolo."
+  ],
+  [
+    "event_ZOLTAN_DISTRESS_MANTIS_c2_choice",
+    "Intervino și ajută nava Zoltan."
+  ],
+  [
+    "event_ZOLTAN_DISTRESS_MANTIS_c2_text",
+    "Depășești nava Zoltan și ajungi din urmă nava Mantis în centura de asteroizi. E timpul să-ți faci prieteni."
+  ],
+  [
+    "event_ZOLTAN_DISTRESS_MANTIS_c3_choice",
+    "Nu interveni."
+  ],
+  [
+    "event_ZOLTAN_DISTRESS_MANTIS_c3_text",
+    "Cei din specia Zoltan își cunosc treaba mai bine decât majoritatea; mai bine îi lași să și-o facă. Te pregătești de salt."
+  ],
+  [
+    "event_ZOLTAN_DISTRESS_MANTIS_text",
+    "Saltul tău întrerupe o navă de securitate Zoltan în timp ce urmărește o navă de pirați Mantis într-un câmp de asteroizi. Îți transmit: „Prezența voastră aici va continua să fie tolerată, dar vă rugăm să nu interveniți.”"
+  ],
+  [
+    "event_ZOLTAN_DISTRESS_SHELL_text",
+    "La sosire, găsești un cargou Zoltan greoi, fără nimeni la cârmă. Ce s-a întâmplat cu echipajul rămâne un mister, dar ar fi păcat să irosești ocazia."
+  ],
+  [
+    "event_ZOLTAN_ENGI_text",
+    "Sosești prin salt într-un câmp de resturi care a fost cândva un crucișător Zoltan. Din păcate, escorta sa Engi te confundă cu atacatorul și ripostează! Refuză toate apelurile."
+  ],
+  [
+    "event_ZOLTAN_FREE_AUGMENT_text",
+    "O academie Zoltan este andocată chiar în afara perimetrului balizei. Îți arată cu plăcere roadele muncii lor și îți oferă ceva de luat acasă."
+  ],
+  [
+    "event_ZOLTAN_FREE_MAP_text",
+    "Cei din specia Zoltan staționați lângă această baliză te primesc cu bucurie. În timp ce îți prezintă oficial nava lor, zărești niște hărți stelare locale și reții detaliile."
+  ],
+  [
+    "event_ZOLTAN_LIFERAFT_HIRE_1_text",
+    "Răspunde cu trufie: „Presupuneți că aș lucra sub comanda voastră după o asemenea demonstrație de... măiestrie? Nu, trebuie să refuz.”"
+  ],
+  [
+    "event_ZOLTAN_LIFERAFT_HIRE_2_text",
+    "Răspunde resemnat: „Presupun că, fără navă, nu am unde altundeva să merg. Vă accept oferta.”"
+  ],
+  [
+    "event_ZOLTAN_LIFERAFT_c1_choice",
+    "Intră în luptă cu pirații."
+  ],
+  [
+    "event_ZOLTAN_LIFERAFT_c2_choice",
+    "Pleacă."
+  ],
+  [
+    "event_ZOLTAN_LIFERAFT_c2_text",
+    "Refuzi să-i recuperezi nava, dar tot te oferi să-l lași la următoarea stație. Zoltanul este nemulțumit, dar te îndrumă totuși spre o bază stelară din apropiere."
+  ],
+  [
+    "event_ZOLTAN_LIFERAFT_text",
+    "Recuperezi o plută de salvare Zoltan care plutește în spațiu. Ocupantul ei îți cere să-i recucerești nava de la pirații care au pus recent stăpânire pe ea. „Sunt sigur că este limpede”, încheie el, „că nu trebuie să-mi distrugeți nava în timpul operațiunii.”"
+  ],
+  [
+    "event_ZOLTAN_MANTIS_text",
+    "Recepționezi ultima transmisie a unui cargou Zoltan care se dezintegrează: „Cei din specia Mantis, sunt aici, vă rugăm...” Focurile dinspre babordul provei te întrerup!"
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_CHECK_1_text",
+    "O inspecție mai atentă dezvăluie semne de locuire la suprafață, dar nimic altceva deosebit de interesant."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_CHECK_2_text",
+    "Trimițând o navetă să exploreze un sistem promițător de peșteri, descoperi urmele unei lupte și o armă încă funcțională!"
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_CHECK_3_text",
+    "O scanare în profunzime a suprafeței dezvăluie un sistem de peșteri care se întinde pe kilometri și ceea ce pare o grămadă de fier vechi rămasă de la niște lucrări grele de construcție."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_CHECK_4_c1_choice",
+    "Încearcă să detonezi explozibili pentru a străpunge suprafața. [ Rachete: -1 ]"
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_CHECK_4_c2_choice",
+    "Explozibilii sunt prea valoroși ca să-i irosim pe săpături. Să plecăm de aici."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_CHECK_4_text",
+    "Se pare că o echipă ar putea străpunge stratul fragil al suprafeței lunii pentru a pătrunde într-o cavernă ascunsă."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_EXPLOSION_1_text",
+    "O parte a stratului de la suprafață este distrusă într-un spectacol impresionant, dezvăluind kilometri de peșteri. Nu ai timp să le explorezi complet, dar găsești niște rămășițe ale unei vechi baze subterane care ar putea fi utile."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_EXPLOSION_2_text",
+    "Explozibilii sunt amplasați de la distanță, dar detonarea nu realizează nimic. Ce risipă."
+  ]
+]

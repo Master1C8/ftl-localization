@@ -1,0 +1,122 @@
+[
+  [
+    "event_PIRATE_NO_ESCAPE_c2_choice",
+    "(Sistem Korsanlığı Sistemi) Uzaktan yapılan sistem saldırısını etkisizleştirin."
+  ],
+  [
+    "event_PIRATE_NO_ESCAPE_c2_text",
+    "Sistem Korsanlığı Sisteminiz dijital saldırıyı otomatik olarak etkisizleştiriyor ve gemiyle savaşmak üzere yaklaşıyorsunuz."
+  ],
+  [
+    "event_PIRATE_NO_ESCAPE_text",
+    "Varır varmaz ekranınız uyarılarla doluyor. Yakındaki bir korsanın gelişmiş sistem korsanlığı araçları var gibi görünüyor ve motorlarınızı kapatmaya çalışmışlar. Mürettebatınız onları zar zor çalışır durumda tutmayı başarıyor ve saldırıya geçiyorsunuz."
+  ],
+  [
+    "event_PIRATE_SLAVER_RUN_1_text",
+    "Motorlarınızı hızla çalıştırıp kaçmaya koyuluyorsunuz. Ancak çabanız boşa gitmiş gibi görünüyor. Size hiç zorlanmadan yetişip silahlarına güç veriyorlar."
+  ],
+  [
+    "event_PIRATE_SLAVER_RUN_2_text",
+    "Mevcut tüm gücü motorlara aktarıp kaçıyorsunuz. Onları hazırlıksız yakaladınız ama arayı kapatıyor gibi görünüyorlar. Neyse ki FTL motorunu şarj edecek kadar uzun süre menzil dışında kalabiliyorsunuz."
+  ],
+  [
+    "event_PIRATE_SLAVER_RUN_3_text",
+    "Motorları çalıştırıp kaçmaya çalışıyorsunuz. Daha yavaş olan gemileri size yetişemiyor; sonunda vazgeçip daha kolay bir hedef beklemek üzere işaret noktasına dönüyor."
+  ],
+  [
+    "event_PIRATE_SLAVER_c1_c0_clone",
+    "Kısa bir an yerine bir klon üretmeyi düşünüyorsunuz ama aynı anda birden fazla kopya bulunmasına ilişkin Federasyon yasalarına uymaya karar veriyorsunuz."
+  ],
+  [
+    "event_PIRATE_SLAVER_c1_choice",
+    "Kura çekip bir mürettebat üyesini köle tacirlerine gönderin."
+  ],
+  [
+    "event_PIRATE_SLAVER_c1_text",
+    "Seçilen mürettebat üyesi, başka çareniz olmadığını bilerek şikâyet etmeden ayrılıyor."
+  ],
+  [
+    "event_PIRATE_SLAVER_c2_choice",
+    "Mürettebatımızdan birini asla köle tacirlerine teslim etmeyeceğiz!"
+  ],
+  [
+    "event_PIRATE_SLAVER_c3_choice",
+    "(Motorlar) Köle tacirlerinin gemisini geride bırakmaya çalışın."
+  ],
+  [
+    "event_PIRATE_SLAVER_text",
+    "Özellikle iyi silahlanmış bir korsan gemisi size yaklaşıyor. \"Mürettebatınızdan birini teslim edin, geri kalanınız zarar görmeden gidebilir.\""
+  ],
+  [
+    "event_PIRATE_SUN_text",
+    "Bu işaret noktası M sınıfı bir süperdev yıldıza fazla yakın yerleştirilmiş! Buradan çıkana... ya da ölene kadar gemi giderek aşırı ısınacak. Görünüşe göre yıldızın tehlikesinden habersiz bir korsan, çatışmaya girmek üzere yaklaşıyor."
+  ],
+  [
+    "text_NOTHING_PIRATE_1",
+    "Varır varmaz küçük bir gemi arkanızda gizlenmeden çıkıyor. Hemen kalkanlara ve silahlara güç veriyorsunuz ama onlar etkilenmeden rotalarında ilerlemeye devam ediyor. Sinirlerinizi yatıştırmaya çalışıyorsunuz."
+  ],
+  [
+    "text_NOTHING_PIRATE_2",
+    "Küçük bir korsan gemisi size mesaj gönderiyor: \"Ne de parlak bir geminiz var öyle.\" Pruvalarının önüne bir uyarı atışı yapıyorsunuz; yanıtları şöyle: \"Hey! Şiddete gerek yok! Sadece bir yorumdu...\""
+  ],
+  [
+    "text_NOTHING_PIRATE_3",
+    "Tarama menzilindeki tek şey eski, terk edilmiş bir madencilik yapısı ve bir ikmal istasyonu. Yağmacılar tarafından tamamen talan edilmiş gibi görünüyorlar."
+  ],
+  [
+    "text_NOTHING_PIRATE_4",
+    "Vardığınızda küçük bir Engi filosu sizi hedef alıp mesaj gönderiyor: \"Korsanlık, toplum üzerinde olumsuz etki yaratır. İzin verilmez.\" Onları dürüst niyetlerinize ikna ediyorsunuz ve geçmenize izin veriyorlar."
+  ],
+  [
+    "text_PIRATE_BRIBER_1",
+    "Kimliği belirsiz bir geminin peşindeki bir korsana rastlıyorsunuz. Çok geçmeden korsandan bir mesaj alıyorsunuz: \"Bu çatışmaya karışmayın, sizi memnun edelim.\""
+  ],
+  [
+    "text_PIRATE_BRIBER_2",
+    "Kimliği belirsiz bir gemi ağır hasarlı ve hâlâ bir uzay korsanının saldırısı altında. Kurban bir yardım mesajı göndermeye başlıyor ama korsan araya girip yerinizde durursanız ganimeti paylaşmayı teklif ediyor."
+  ],
+  [
+    "text_PIRATE_BRIBER_3",
+    "Atlama tamamlandığında pruvanızın önünden bir füze geçiyor. Taramalarınız, korsan işaretleri taşıyan bir geminin bilinmeyen bir gemiyi kovaladığını hızla ortaya çıkarıyor. Korsan size sesleniyor: \"Lanet olsun, misafir beklemiyorduk. Bu işe karışmazsanız kârlı çıkabilirsiniz.\""
+  ],
+  [
+    "text_PIRATE_CIVILIAN_1",
+    "Sisteme vardığınızda bir korsan gemisinin sivil bir gemiyi kovaladığını görüyorsunuz. Yardım frekansında sivil gemiden gelen mesajlar tespit ediyorsunuz."
+  ],
+  [
+    "text_PIRATE_CIVILIAN_2",
+    "Tarayıcılar yakınlarda bir çatışma olduğunu gösteriyor. Birileri uzay korsanlarının saldırısı altında gibi görünüyor."
+  ],
+  [
+    "text_PIRATE_CIVILIAN_3",
+    "Biri diğerini kovalayan iki gemi tespit ediyorsunuz... Tarayıcılar kovalayanın korsan olduğunu gösteriyor!"
+  ],
+  [
+    "text_PIRATE_CIVILIAN_4",
+    "Menzilde yalnızca iki gemi var ve savaşıyor gibi görünüyorlar. Birinde uzay korsanı işaretleri var."
+  ],
+  [
+    "text_PIRATE_CIVILIAN_5",
+    "Bir sonraki işaret noktasına varır varmaz küçük bir mekik size sesleniyor. \"Yardım edin! Korsanlar saldırıyor!\""
+  ],
+  [
+    "text_PIRATE_CIVILIAN_6",
+    "Atlamadan çıktığınızda işaret noktasının diğer tarafından gelen lazer atışları görüyorsunuz. Birileri korsanların saldırısı altında gibi görünüyor."
+  ],
+  [
+    "text_START_BEACON_PIRATE_1",
+    "Birkaç yıl önce bu bölgede ticaret canlıydı. Şimdi ise her yeri haydutlar ve yağmacılar sarmış. Burada dikkatli ilerlemelisiniz."
+  ],
+  [
+    "text_START_BEACON_PIRATE_2",
+    "Biraz yalıtılmış olan bu bölge, isyanın başında kaosa sürüklendi. Barış zamanında bile korsanların saldırılarından kurtulamazdı ama artık sayısız korsan filosunun operasyon merkezini barındırıyor."
+  ],
+  [
+    "text_START_BEACON_PIRATE_3",
+    "Raporlar doğruysa bu bölge epeydir korsanların kontrolünde. Bazı tüccarlar kalan birkaç yerleşimle hâlâ ticaret yapmaya çalışıyor ama bunu büyük risk alarak yapıyorlar."
+  ],
+  [
+    "text_START_BEACON_PIRATE_4",
+    "Bu sektörde hâlâ Federasyon dostu birkaç gezegen var ama sürekli korsan baskınlarına uğruyorlar. Tehlikeli bir sektördesiniz, dikkatli olun."
+  ]
+]

@@ -1,0 +1,226 @@
+[
+  [
+    "event_LANIUS_TRADER_LIST_1_text",
+    "Trao đổi xong, họ rời đi không một lời."
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c1_choice",
+    "Đồng ý trao đổi."
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c2_choice",
+    "Từ chối."
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c2_text",
+    "Họ rời đi không một lời."
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c3_c1_choice",
+    "Mua máy dịch với giá 40 phế liệu."
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c3_c1_text",
+    "Hai tàu ghép vào nhau, và bạn vô cùng sửng sốt khi cá thể Lanius vừa trò chuyện với bạn bước lên tàu. Hóa ra 'thiết bị' bạn mua là một sinh vật đã học ngôn ngữ của bạn."
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c3_c2_choice",
+    "Từ chối lần nữa."
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c3_c2_text",
+    "\"Không sao. Cái này không ngại tàu này.\" Họ rời đi, để bạn thắc mắc câu đó có nghĩa gì. Có lẽ thiết bị dịch vẫn chưa hoàn thiện?"
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c3_choice",
+    "Từ chối nhưng hỏi về thiết bị dịch của họ."
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c3_text",
+    "\"Đúng. Nó chất lượng. Tàu chúng tôi chứa dư. Có muốn mua?\""
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_text",
+    "Một thương nhân Lanius dường như có máy dịch đã cải tiến đáng kể, vì bạn hiểu rõ thông điệp: \"Lượng kim loại hơn mức đủ. Tàu bạn có muốn đổi tài nguyên lấy kim loại dư của chúng tôi?\""
+  ],
+  [
+    "ship_LANIUS_CIVILIAN_deadCrew_text",
+    "Không còn phát hiện dấu hiệu sự sống trên tàu Lanius. Bạn vội liên lạc với tàu dân sự."
+  ],
+  [
+    "ship_LANIUS_CIVILIAN_destroyed_c1_choice",
+    "Liên lạc với tàu dân sự."
+  ],
+  [
+    "ship_LANIUS_CIVILIAN_destroyed_text",
+    "Tàu Lanius vỡ tan. Bạn vội liên lạc với tàu dân sự."
+  ],
+  [
+    "ship_LANIUS_ROCK_DISTRESS_SHIP_deadCrew_text",
+    "Không còn dấu hiệu sự sống trên tàu. Bạn tháo lấy những vật liệu hữu ích."
+  ],
+  [
+    "ship_LANIUS_ROCK_DISTRESS_SHIP_destroyed_c1_choice",
+    "Liên lạc với những Người Đá."
+  ],
+  [
+    "ship_LANIUS_ROCK_DISTRESS_SHIP_destroyed_text",
+    "Con tàu phát nổ, để lại một đống phế liệu hữu ích."
+  ],
+  [
+    "ship_LANIUS_SHIP_gotaway_text",
+    "Tàu Lanius đã trốn thoát."
+  ],
+  [
+    "text_LANIUS_CIVILIAN_TEXT_1",
+    "Ngay khi đến, bạn nhận được thông điệp: \"Cứu với! Lũ khốn kim loại này phát điên rồi!\" Liên lạc phát ra từ thân một con tàu bị tháo dỡ một phần, nằm giữa nhiều xác tàu khác. Con tàu Lanius hung bạo gây ra cảnh tàn sát này đang tiến về phía những người sống sót."
+  ],
+  [
+    "text_LANIUS_CIVILIAN_TEXT_2",
+    "Bạn quét khu vực sau khi đến hệ sao này. Một tàu Lanius đang ráo riết đuổi theo một tàu dân sự không vũ trang. Khó nói nó có thật sự là mối đe dọa không, vì vũ khí của nó chưa nạp."
+  ],
+  [
+    "text_LANIUS_CIVILIAN_TEXT_3",
+    "Bạn đến địa điểm vừa xảy ra giao chiến. Nhìn những mảnh vỡ, có vẻ một số người định cư đã cố chống lại vài tàu Lanius nhỏ, dù không thể biết ai khơi mào cuộc xung đột. Xa xa vẫn thấy vài cuộc đụng độ, nhưng đáng chú ý hơn là một tàu Lanius đơn độc đang bắn vào một tàu dân sự hư hại nặng."
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_1",
+    "Cảm biến cho thấy một tuần dương hạm Lanius nhỏ đang thu hồi phế liệu từ một tàu Lanius nhỏ khác. Bạn chưa kịp tự hỏi điều gì khiến họ quay sang đánh nhau thì kẻ sống sót đã phát hiện bạn và tiến tới tấn công."
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_10",
+    "Bạn tình cờ gặp một đoàn khai mỏ — không may, thợ mỏ là các Lanius, và họ đã chọn tàu bạn làm mục tiêu!"
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_2",
+    "Ít lâu sau khi bạn đến, một tàu Lanius nhảy tới gần điểm hiệu. Nó bắt đầu chậm rãi tiến về phía bạn. Bạn mở các kênh liên lạc băng rộng, cố tiếp xúc. Tuy nhiên, nó hoặc phớt lờ bạn, hoặc không nhận được thông điệp. Khi họ đến gần hơn, bạn ra lệnh nạp vũ khí và thấy họ cũng làm vậy."
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_3",
+    "Bạn nhận được thông điệp trên tần số băng rộng từ một tàu Lanius đang đến gần. Có vẻ nó không dành cho bạn, nhưng máy dịch vẫn cố hết sức: \"... cơ hội kim loại... thu nhận... bằng vũ lực...\" Xem ra bạn sắp phải chiến đấu."
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_4",
+    "Một tàu quân sự Lanius ngừng tái chế vệ tinh bỏ hoang ngay khi bạn nhảy tới. Nó chặn mọi cuộc gọi và cấp điện cho vũ khí."
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_5",
+    "Quanh điểm hiệu có rất nhiều tàu Lanius tí hon, chắc mỗi chiếc chỉ chứa được một cá thể. Có lẽ chúng là loại trinh sát tiền phương đang tìm 'cơ hội kim loại'? Trong lúc bạn suy nghĩ, một tàu Lanius lớn hơn nhiều tiến tới giao chiến, còn các tàu trinh sát tản ra mọi hướng."
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_6",
+    "Bạn đến và thấy một tàu Lanius được trang bị vũ khí đầy đủ đang chuẩn bị thu hồi phế liệu từ một tàu tuần tra Nổi Dậy hư hại nặng. Phát hiện bạn, tàu Lanius tham lam tiến tới đánh chặn mục tiêu thứ hai trong ngày."
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_7",
+    "Ngay khi bạn đến hệ sao, còi báo động tiếp cận réo vang: một tàu Lanius ở sát ngay tàu bạn! Bạn chưa kịp gọi thì họ đã khai hỏa!"
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_8",
+    "Trong lúc bạn xác định phương hướng, một con tàu khác đột nhiên đến điểm hiệu — là Lanius, và họ đã chọn tàu bạn để tháo lấy phế liệu!"
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_9",
+    "Thoạt đầu mọi thứ có vẻ yên tĩnh, rồi máy quét phát hiện một con tàu đang lao đến rất nhanh — các Lanius đã nhận ra bạn đến và đang cấp điện cho vũ khí!"
+  ],
+  [
+    "text_LANIUS_SOLO_SALVAGE_TEXT_1",
+    "Bạn gặp một tàu Lanius đơn độc đang thu hồi phế liệu từ một tàu dân sự nhỏ. Bạn không biết họ đã tấn công con tàu đó hay chỉ tình cờ tìm thấy nó."
+  ],
+  [
+    "text_LANIUS_SOLO_SALVAGE_TEXT_2",
+    "Nơi đây còn lại tàn tích của một trận chiến dữ dội. Rải rác giữa các xác tàu là những tàu Lanius nhỏ, đang từ từ tháo dỡ chúng. Một chiếc ở đủ gần để có lẽ bạn tấn công được mà chưa lập tức đánh động những chiếc khác."
+  ],
+  [
+    "text_LANIUS_SOLO_SALVAGE_TEXT_3",
+    "Khi đến điểm hiệu, bạn phát hiện thứ hẳn là tàn tích của một trận chiến lớn. Tuy nhiên, phần lớn kim loại đã bị lấy hết khỏi các con tàu; chỉ còn nhựa và nhiều vật liệu khác trôi thành một vành đai quanh hành tinh. Một tàu Lanius đơn độc luồn qua đống đổ nát để tìm thêm vật liệu thu hồi."
+  ],
+  [
+    "text_LANIUS_SOLO_SALVAGE_TEXT_4",
+    "Gần điểm hiệu nhảy này có một vành đai tiểu hành tinh nhỏ. Hẳn nơi đây giàu khoáng sản, vì một tàu Lanius đang bám vào một khối đá lớn và từ từ hấp thụ từng phần của nó. Có lẽ bạn có thể dễ dàng thu hút sự chú ý của họ."
+  ],
+  [
+    "text_LANIUS_SOLO_SALVAGE_TEXT_5",
+    "Một tàu Lanius đang chậm rãi thu hồi những gì còn lại của một trạm nghiên cứu nhỏ. Khó biết trạm đã bị bỏ hoang hay bị Lanius tấn công."
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_1",
+    "Hình ảnh một thuyền trưởng Lanius im lặng hiện lên màn hình, tiếp theo là hình ảnh khoang hàng chất đầy của họ. Bạn kết luận rằng họ đang cố trao đổi để được ngừng bắn."
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_2",
+    "Tàu Lanius gọi bạn. Máy dịch chật vật bật ra: \"Ngăn chết... Nhân từ... Ăn năn...\" Bạn nghĩ họ đang đầu hàng."
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_3",
+    "Bạn nhận được cuộc gọi từ con tàu, rồi một thiết bị dịch thô sơ bật ra: \"Dừng. Dừng. Dừng.\""
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_4",
+    "Bạn nhận được hình ảnh thuyền trưởng của họ in bóng trên cảnh tan hoang trong tàu. Vị thuyền trưởng cúi về trước, các phần phụ kim loại quanh cơ thể cũng làm theo. Có vẻ đó là lời cầu xin khoan dung."
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_5",
+    "Hệ thống liên lạc nhận được video thủy thủ đoàn tàu địch vẫy những lá cờ trắng nhỏ làm tạm. Có vẻ họ đã hiểu những nghiên cứu về phong tục văn hóa của bạn hoàn toàn theo nghĩa đen."
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_6",
+    "Bạn nhận được thông điệp từ tàu địch mà máy dịch chật vật diễn giải: \"Ăn năn vì kim loại. Dâng tặng ý định.\""
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_7",
+    "Tàu địch gửi cho bạn thông điệp chỉ có một từ: \"Đầu hàng.\" Bạn cho rằng họ xin đầu hàng chứ không phải yêu cầu bạn đầu hàng."
+  ],
+  [
+    "text_LANIUS_TRADER_TEXT_1",
+    "Nhờ máy dịch đã cải biến, một tàu thu gom Lanius gần đó nhắn cho bạn: \"Kim loại đủ. Yêu cầu trao đổi.\" Có vẻ một số Lanius muốn giao tiếp thân thiện với các loài khác."
+  ],
+  [
+    "text_LANIUS_TRADER_TEXT_2",
+    "Một tàu Lanius nhỏ đến gần. Bạn chuẩn bị chiến đấu, nhưng họ dường như không mang vũ khí. Sau một thoáng, họ nhắn cho bạn, dù máy dịch chật vật với phương ngữ xa lạ. Có vẻ họ muốn giao thương."
+  ],
+  [
+    "text_LANIUS_TRADER_TEXT_3",
+    "Bạn đến và thấy một tàu Lanius lớn chất đầy kim loại mới thu gom. Dường như họ đang đề nghị đổi lấy những vật tư còn thiếu."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_1_c1_choice",
+    "Chào mừng lên tàu!"
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_1_c1_text",
+    "Người sống sót bước lên tàu."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_1_c2_choice",
+    "Từ chối lời đề nghị."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_1_text",
+    "Con tàu bạn cứu đã hư hại nặng trong trận chiến. Phần lớn thủy thủ đoàn nhận lời để bạn đưa xuống một trạm gần đây. Một người xin gia nhập thủy thủ đoàn của bạn."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_2_text",
+    "Hóa ra con tàu bị tấn công là tàu khoa học. Họ cảm ơn vì được bạn cứu và tặng một phần thưởng nhỏ."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_3_text",
+    "Có vẻ thủy thủ đoàn không sống sót sau cuộc tấn công. Bạn lấy những gì có thể từ xác tàu."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_4_c1_choice",
+    "Thuyền trưởng đề nghị lắp một món trang bị lên tàu bạn."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_4_text",
+    "Họ đáp: \"May mà các bạn đến đúng lúc; không thì giờ chúng tôi đã chết rồi. Tôi là thợ đóng tàu và muốn giúp các bạn như các bạn đã giúp tôi.\""
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_5_text",
+    "\"Khu vực này ngày càng nguy hiểm với bạn bè của Liên Bang. Tôi nghĩ thủy thủ đoàn của mình có thể vá một phần thân tàu hư hại của các bạn để cảm ơn.\""
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_6_text",
+    "Tàu dân sự đã khôn ngoan rút lui thật nhanh trong lúc bạn thu hút sự chú ý của tàu địch."
+  ]
+]

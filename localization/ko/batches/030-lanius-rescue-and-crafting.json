@@ -1,0 +1,202 @@
+[
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c5_c1_choice",
+    "스크랩 35를 주고 보조 장비를 제작한다."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c5_c2_choice",
+    "스크랩 40을 주고 무기를 제작한다."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c5_c3_choice",
+    "스크랩 30을 주고 드론 설계도를 제작한다."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c5_choice",
+    "(라니우스 선원) 작업을 돕겠다고 제안한다."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c5_text",
+    "당신의 선원이 작업을 도와 속도를 높이겠다고 제안합니다. 그들은 일손이 늘면 작업 효율도 조금 높아질 것이라며 요구하는 스크랩의 양을 줄입니다."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_choice",
+    "작업 과정에 대해 묻는다."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_text",
+    "그들이 답합니다. \"어떤 원리인지는 저희도 전혀 모릅니다. 몸의 일부를 금속과 융합해 형태를 바꾸는 것 같아요. 다른 물건으로 바꾸고 싶은 여분의 금속이 있으면 기꺼이 솜씨를 보여주겠다고 하더군요.\""
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c2_choice",
+    "연구를 계속하도록 내버려 둔다."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c2_text",
+    "타고난 저 능력을 재현한다면 상업적 제조업에 헤아릴 수 없는 영향을 미치겠지만, 지금은 당신의 임무가 훨씬 더 급합니다."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_text",
+    "상선 한 척이 라니우스 수송함과 접안해 있습니다. 도움이 필요한지 통신을 보내보니, 그들은 라니우스의 금속 변형 능력을 연구하고 있었습니다."
+  ],
+  [
+    "event_LANIUS_SLUG_DISTRESS_END_1_text",
+    "슬러그는 교전을 틈타 항성계를 떠나버렸습니다. 고마워하기는커녕 도망부터 가는군요."
+  ],
+  [
+    "event_LANIUS_SLUG_DISTRESS_END_2_text",
+    "슬러그는 마지못해 도움에 감사하더니 상황은 자기들이 완전히 통제하고 있었다고 우기고, 오히려 당신을 도와줬으니 대가를 내라고 합니다. 한 시간이 지나서야 마침내 고집을 꺾고 보급품을 조금 내줍니다."
+  ],
+  [
+    "event_LANIUS_SLUG_DISTRESS_c1_choice",
+    "라니우스 함선을 공격한다."
+  ],
+  [
+    "event_LANIUS_SLUG_DISTRESS_c2_choice",
+    "슬러그를 운명에 맡긴다."
+  ],
+  [
+    "event_LANIUS_SLUG_DISTRESS_c2_text",
+    "라니우스 함선을 내버려 두고 다음 신호소로 도약할 준비를 합니다."
+  ],
+  [
+    "event_LANIUS_SLUG_DISTRESS_text",
+    "이 항성계의 조난 신호는 라니우스에게 공격받는 슬러그 함선에서 나오고 있습니다! 라니우스가 선체 장갑을 뜯어내는 동안 슬러그는 도움을 간청합니다."
+  ],
+  [
+    "event_LANIUS_SURRENDER_c1_choice",
+    "제안을 받아들인다."
+  ],
+  [
+    "event_LANIUS_SURRENDER_c2_choice",
+    "항복은 받아주지 않겠다!"
+  ],
+  [
+    "event_LANIUS_TRADER_LIST2_1_text",
+    "거래가 끝나자 그들은 말없이 떠납니다."
+  ],
+  [
+    "event_LANIUS_TRADER_c1_choice",
+    "거래에 동의한다."
+  ],
+  [
+    "event_LANIUS_TRADER_c2_choice",
+    "거절한다."
+  ],
+  [
+    "event_LANIUS_TRADER_c2_text",
+    "그들은 말없이 떠납니다."
+  ],
+  [
+    "event_LANIUS_TRADER_c3_choice",
+    "(라니우스 선원) 다른 거래를 요청한다."
+  ],
+  [
+    "event_LANIUS_TRADER_c3_text",
+    "당신이 알아들을 수 없는 짧은 대화가 오간 뒤, 상인이 두 번째 제안을 내놓습니다."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_1_c1_choice",
+    "승선을 환영한다!"
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_1_c1_text",
+    "생존자가 함선에 올라탑니다."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_1_c2_choice",
+    "요청을 거절한다."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_1_text",
+    "당신이 구한 함선은 전투에서 심하게 손상되었습니다. 선원 대부분은 근처 정거장에 내려주겠다는 제안을 받아들입니다. 한 명은 당신의 선원이 되겠다고 합니다."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_2_text",
+    "공격받던 함선은 과학선이었던 모양입니다. 그들은 구조에 감사를 표하며 작은 보상을 줍니다."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_3_text",
+    "선원들은 공격에서 살아남지 못한 듯합니다. 함선의 잔해에서 챙길 수 있는 것을 가져갑니다."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_4_c1_choice",
+    "상대 함장이 당신의 함선에 장비 하나를 설치해주겠다고 한다."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_4_text",
+    "그들이 답합니다. \"때맞춰 와주셔서 다행입니다. 아니었으면 저흰 지금쯤 죽었겠죠. 저는 조선공입니다. 도움을 받은 만큼 저도 도와드리고 싶습니다.\""
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_5_text",
+    "\"연방의 우군이 이 구역에서 지내기는 갈수록 위험해지는군요. 감사의 뜻으로 저희 선원들이 선체 손상을 조금 수리해드릴 수 있을 것 같습니다.\""
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_6_text",
+    "당신이 적 함선의 주의를 끄는 동안 민간 함선은 현명하게도 재빨리 물러났습니다."
+  ],
+  [
+    "ship_LANIUS_AUTO_REBEL_deadCrew_text",
+    "라니우스 함선에서 더 이상 생명 신호가 감지되지 않습니다. 그들이 흡수하던 반군 자동 함선을 조사하러 갑니다."
+  ],
+  [
+    "ship_LANIUS_AUTO_REBEL_destroyed_text",
+    "라니우스 함선이 산산조각 납니다. 그들이 흡수하던 반군 자동 함선을 조사하러 갑니다."
+  ],
+  [
+    "ship_LANIUS_AUTO_REBEL_gotaway_text",
+    "라니우스 함선이 달아났습니다. 그들이 흡수하던 반군 자동 함선을 조사하러 갑니다."
+  ],
+  [
+    "ship_LANIUS_BOARDERS_PDS_deadCrew_text",
+    "라니우스 함선에서 더 이상 생명 신호가 감지되지 않습니다. 기회가 나면 함선에서 쓸 만한 것을 회수하기로 합니다."
+  ],
+  [
+    "ship_LANIUS_BOARDERS_PDS_destroyed_text",
+    "함선이 산산조각 납니다. 기회가 나면 잔해를 회수하기로 합니다."
+  ],
+  [
+    "ship_LANIUS_FUELING_STATION_SHIP_deadCrew_text",
+    "함선에서 더 이상 생명 신호가 감지되지 않습니다. 쓸 만한 자재를 뜯어냅니다."
+  ],
+  [
+    "ship_LANIUS_FUELING_STATION_SHIP_destroyed_c1_choice",
+    "급유 플랫폼을 조사한다."
+  ],
+  [
+    "ship_LANIUS_FUELING_STATION_SHIP_destroyed_text",
+    "함선이 폭발하고 쓸 만한 스크랩 자재가 남습니다."
+  ],
+  [
+    "ship_LANIUS_HARVESTER_SHIP_deadCrew_text",
+    "함선에서 더 이상 생명 신호가 감지되지 않습니다. 쓸 만한 자재를 뜯어냅니다."
+  ],
+  [
+    "ship_LANIUS_HARVESTER_SHIP_destroyed_c1_choice",
+    "잔해를 조사한다."
+  ],
+  [
+    "ship_LANIUS_HARVESTER_SHIP_destroyed_text",
+    "함선이 폭발하고 쓸 만한 스크랩 자재가 남습니다."
+  ],
+  [
+    "ship_LANIUS_MANTIS_DISTRESS_SHIP_deadCrew_text",
+    "함선에서 더 이상 생명 신호가 감지되지 않습니다. 쓸 만한 자재를 뜯어냅니다."
+  ],
+  [
+    "ship_LANIUS_MANTIS_DISTRESS_SHIP_destroyed_c1_choice",
+    "맨티스와 교신한다."
+  ],
+  [
+    "ship_LANIUS_MANTIS_DISTRESS_SHIP_destroyed_text",
+    "함선이 폭발하고 쓸 만한 스크랩 자재가 남습니다."
+  ],
+  [
+    "ship_LANIUS_SLUG_DISTRESS_SHIP_deadCrew_text",
+    "함선에서 더 이상 생명 신호가 감지되지 않습니다. 쓸 만한 자재를 뜯어냅니다."
+  ],
+  [
+    "ship_LANIUS_SLUG_DISTRESS_SHIP_destroyed_c1_choice",
+    "슬러그와 교신한다."
+  ]
+]

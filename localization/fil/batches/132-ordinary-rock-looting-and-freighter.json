@@ -1,0 +1,122 @@
+[
+  [
+    "text_START_BEACON_REBEL_5",
+    "Kailangan mong maging napakaingat sa sektor na ito. Ganap itong kontrolado ng mga Rebelde at tiyak na hinahanap ka nila."
+  ],
+  [
+    "text_STORE_REBEL_1",
+    "May natuklasan kang istasyon ng suplay na ginagamit kapwa ng mga Rebelde at sibilyan. Ipinadala mo ang pekeng pagkakakilanlan ng barko mo at, sa wakas, mukhang hindi nila nakilala ang barko mo. Sinubukan mong umastang tagarito habang naghahandang dumaong."
+  ],
+  [
+    "text_STORE_REBEL_2",
+    "Dumating ka sa isang maliit na istasyon sa kalawakan na nagpapalabas ng malawakang brodkast sa mga channel ng itim na merkado. Sa palagay mo, wala silang tatanggihang kostumer, anuman ang kinikilingan nito."
+  ],
+  [
+    "text_STORE_REBEL_3",
+    "Nakatanggap ka ng mga karaniwang patalastas mula sa kalapit na pampublikong pagawaan ng barko. Mukhang handa silang magtrabaho sa anumang barko, hindi lang sa mga kulay-Rebelde."
+  ],
+  [
+    "event_ROCK_ATHIEST_GOOD_1_text",
+    "Nakuha ng mga pangako mo ang pansin niya at pumayag siyang maglingkod sa barko mo, kahit pansamantala."
+  ],
+  [
+    "event_ROCK_ATHIEST_GOOD_2_text",
+    "Mukhang natutukso siya sa alok mo, ngunit nagpasiya siyang hindi niya kayang isugal na maloko muli. Pinutol niya ang komunikasyon at tumalon palayo."
+  ],
+  [
+    "event_ROCK_ATHIEST_c1_choice",
+    "Sabihin sa kanya na ipinadala siya rito ng diyos niya upang sumali sa mga tripulante mo."
+  ],
+  [
+    "event_ROCK_ATHIEST_c2_choice",
+    "Ipangakong ibabahagi sa kanya ang mga katotohanang ipinagkait sa kanya."
+  ],
+  [
+    "event_ROCK_ATHIEST_c3_choice",
+    "(Pinahusay na mga Sensor) Ipakita sa kanya ang pasilidad mo para sa datos."
+  ],
+  [
+    "event_ROCK_ATHIEST_c3_text",
+    "Humanga ang kapitang Rock sa nakalap mong datos at pumayag na manatili sa iyo hanggang sa masanay siya sa buhay sa galaksiya."
+  ],
+  [
+    "event_ROCK_ATHIEST_text",
+    "Nakasalubong mo ang isang maliit na sasakyang napakahina ng sistema ng pagpapaandar; ipinaliwanag ng tripulanteng Rock nito na pinatatakbo ang inang daigdig ng mga Rock sa pamamagitan ng kasinungalingan at propagandang sumusupil sa mga mamamayan, at ayaw niyang makibahagi roon."
+  ],
+  [
+    "event_ROCK_LOOTING_LEAVE_1_text",
+    "Hindi kilala ang mga Rock sa paglalagay ng patibong, ngunit nagmadali ka pa ring umalis."
+  ],
+  [
+    "event_ROCK_LOOTING_LEAVE_3_text",
+    "Bago ka pa makaalis, dumating ang isang barkong panronda ng mga Rock at nasagap mo ang usapan nila, \"...mukhang natagpuan na rin natin sila sa wakas. Dito na magtatapos ang pagpatay nila!\" Bago mo pa maipagtanggol ang kawalang-sala mo, lumapit na sila upang sumalakay."
+  ],
+  [
+    "event_ROCK_LOOTING_SLUG_1_text",
+    "Kinuha mo ang anumang mapapakinabangan sa barko. Walang natukoy na nilalang na may buhay o barko sa malapit."
+  ],
+  [
+    "event_ROCK_LOOTING_SLUG_2_text",
+    "Sinimulan mong kunin ang mga mapapakinabangan, ngunit di-nagtagal ay nagbabala ang mga tripulante mo tungkol sa isang papalapit na barko. Nagmadali kang umalis bago ka nila maabot ng putok."
+  ],
+  [
+    "event_ROCK_LOOTING_STRIP_1_text",
+    "Kinuha mo ang anumang mapapakinabangan sa barko. Walang nang-abala sa iyo habang ginagawa iyon."
+  ],
+  [
+    "event_ROCK_LOOTING_STRIP_2_text",
+    "May barkong panronda ng mga Rock na tumalon papasok habang kinukuha mo ang mga mapapakinabangan sa barko. Nagpadala sila ng mensahe, \"Mga maruruming pirata! Maghanda nang mamatay!\" Sa palagay mo, hindi sila makukumbinsi sa pangangailangan mo kahit ipaliwanag mo ang misyon mo."
+  ],
+  [
+    "event_ROCK_LOOTING_c1_choice",
+    "Baklasin ang mga mapapakinabangan sa barko."
+  ],
+  [
+    "event_ROCK_LOOTING_c2_choice",
+    "Huwag itong galawin."
+  ],
+  [
+    "event_ROCK_LOOTING_c3_choice",
+    "(Tripulanteng Slug) Maghanap ng mga nilalang na may buhay at magbantay sa mga barko habang sinasamsam ang wasak na barko."
+  ],
+  [
+    "event_ROCK_LOOTING_text",
+    "May nakita kang hindi gumaganang barkong pangtransportasyon ng mga Rock na lumulutang malapit sa beacon. Naisip mong baklasin ang mga piyesang mapapakinabangan ngunit hindi mo alam kung bakit nga ba ito naroon."
+  ],
+  [
+    "event_ROCK_MANTIS_FREIGHTER_LIST_1_text",
+    "Masyadong abala ang dalawang barko ng mga Mantis sa pagpapatayan para mapansin ka. Kalaunan ay nanaig ang mas maliit na barko, ngunit malamang ay may pumutok na fuse sa pagsalakay at hindi gumagana ang sistema ng mga sandata nito. Ito na ang oras para umatake!"
+  ],
+  [
+    "event_ROCK_MANTIS_FREIGHTER_LIST_2_text",
+    "Maaaring may alitan ang mga barko ng mga Mantis, ngunit nagkakaisa sila pagdating sa iyo. Nawalan ng kuryente ang mas maliit na barko habang papalapit upang makipaglaban, ngunit nagpakawala ng sunod-sunod na putok ang mas malaki at lumapit upang sumalakay!"
+  ],
+  [
+    "event_ROCK_MANTIS_FREIGHTER_c1_choice",
+    "Maghintay, saka salakayin ang mga Mantis na makaliligtas."
+  ],
+  [
+    "event_ROCK_MANTIS_FREIGHTER_c2_choice",
+    "Huwag silang pansinin."
+  ],
+  [
+    "event_ROCK_MANTIS_FREIGHTER_c2_text",
+    "Sapat na ang kaguluhan dito — maghanda para sa bilis ng liwanag."
+  ],
+  [
+    "event_ROCK_MANTIS_FREIGHTER_c3_choice",
+    "(Drone na Pangkumpuni) Kumpunihin ang barko ng mga Rock."
+  ],
+  [
+    "event_ROCK_MANTIS_FREIGHTER_c3_text",
+    "Habang naglalaban ang dalawang barko ng mga Mantis, nilapitan mo ang barko ng mga Rock at nagpadala ng drone na pangkumpuni sa isa sa maraming butas sa kaha. Naayos nito ang barko nang sapat para sa kahit isang pagtalon. Nagulat ka nang sa halip ay sumugod ito sa dalawang barko ng mga Mantis sa isang pagpapatiwakal na pagsalakay, na nagresulta sa ganap na pagkawasak ng tatlo!"
+  ],
+  [
+    "event_ROCK_MANTIS_FREIGHTER_c4_choice",
+    "(Drone ng Pagkumpuni ng Kaha) Kumpunihin ang kaha nila."
+  ],
+  [
+    "event_ROCK_MANTIS_FREIGHTER_c4_text",
+    "Habang naglalaban ang dalawang barko ng mga Mantis, nilapitan mo ang barko ng mga Rock at gumamit ng drone upang kumpunihin ito. Nang maayos ang mga butas sa kaha, kumurap at gumana muli ang sistema ng suporta sa buhay. Ilang sandali lang ay hinahabol na nila ang isa sa mga barko ng mga Mantis. Samantala, bumaling sa iyo ang ikalawang barko ng mga Mantis."
+  ]
+]

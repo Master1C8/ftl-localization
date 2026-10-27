@@ -1,0 +1,182 @@
+[
+  [
+    "bullet",
+    "-\\1"
+  ],
+  [
+    "welcome",
+    "Vítejte ve FTL: Faster Than Light!\\n\\nVřele doporučujeme věnovat chvilku výukové misi. Snažili jsme se ji udělat co nejkratší a nejvýstižnější!\\n\\nDoufáme, že si hru užijete.\\n\\n-- Subset Games"
+  ],
+  [
+    "welcome_demo",
+    "Vítejte v demoverzi FTL!\\n\\nVřele doporučujeme věnovat chvilku výukové misi. Snažili jsme se ji udělat co nejkratší a nejvýstižnější!\\n\\nDoufáme, že si hru užijete.\\n\\n-- Subset Games"
+  ],
+  [
+    "version",
+    "Verze \\1"
+  ],
+  [
+    "demo_version",
+    "DEMO verze \\1"
+  ],
+  [
+    "help_crew_text_pc_select",
+    "Levým kliknutím nebo tažením\\nvyberete posádku."
+  ],
+  [
+    "help_crew_text_pc_move",
+    "Pravým kliknutím přesunete\\nvybranou posádku."
+  ],
+  [
+    "help_crew_text_pc_bottom",
+    "Posádka automaticky opravuje systémy nebo\\nbojuje s vetřelci ve své místnosti."
+  ],
+  [
+    "help_crew_text_ipad_select",
+    "Klepnutím vyberete osobu,\\nklepnutím a tažením vyberete\\nvíce členů posádky."
+  ],
+  [
+    "help_crew_text_ipad_move",
+    "Klepnutím na místnost nařídíte\\nvybrané posádce, aby tam přešla."
+  ],
+  [
+    "help_crew_text_ipad_bottom",
+    "Posádka automaticky opravuje nebo\\nbojuje ve své místnosti."
+  ],
+  [
+    "help_pause_text_pc_2",
+    "Příkazy a rozkazy můžete\\nvydávat i během pauzy."
+  ],
+  [
+    "help_pause_text_ipad_1",
+    "Tlačítkem Pauza vpravo dole\\nhru pozastavíte."
+  ],
+  [
+    "help_pause_text_ipad_2",
+    "Příkazy a rozkazy můžete\\nvydávat i během pauzy."
+  ],
+  [
+    "help_pause_text_ipad_auto",
+    "V určitých situacích se hra\\npozastaví automaticky (lze\\nvypnout v nabídce nastavení)."
+  ],
+  [
+    "help_power_text_pc_add",
+    "Levým kliknutím\\npřidáte energii."
+  ],
+  [
+    "help_power_text_pc_remove",
+    "Pravým kliknutím\\nuberete energii."
+  ],
+  [
+    "help_power_text_ipad_1",
+    "Tažením prstu nahoru/dolů\\nzvýšíte/snížíte energii systému."
+  ],
+  [
+    "help_power_text_ipad_2",
+    "K napájení systému musí mít\\nreaktor dostatek energie."
+  ],
+  [
+    "help_weapons_text_pc_power",
+    "Levým kliknutím\\nzbraň napájíte."
+  ],
+  [
+    "help_weapons_text_pc_activate",
+    "Dalším levým kliknutím\\nji aktivujete."
+  ],
+  [
+    "help_weapons_text_pc_target",
+    "Levým kliknutím\\nna nepřátelskou loď\\nji zaměříte."
+  ],
+  [
+    "help_weapons_text_pc_bottom2",
+    "Při poškození systému přijde o napájení\\nnejprve položka nejvíc vpravo."
+  ],
+  [
+    "help_weapons_text_ipad_power",
+    "Klepněte\\nna systém\\nzbraní."
+  ],
+  [
+    "help_weapons_text_ipad_activate",
+    "Klepnutím zbraň\\nnapájíte a dalším\\nklepnutím aktivujete."
+  ],
+  [
+    "help_weapons_text_ipad_target",
+    "Klepněte na\\ncílovou místnost."
+  ],
+  [
+    "help_weapons_text_ipad_autofire",
+    "Dvojím klepnutím na zbraň\\nzapnete její\\nautomatickou střelbu."
+  ],
+  [
+    "help_weapons_text_ipad_bottom1",
+    "Klepnutím a tažením změníte\\npořadí zbraní/dronů."
+  ],
+  [
+    "help_weapons_text_ipad_bottom2",
+    "Při poškození systému\\npřijde o napájení nejprve\\nnejvýše umístěná položka."
+  ],
+  [
+    "fullscreen",
+    "Celá obrazovka: \\1"
+  ],
+  [
+    "v_sync",
+    "Vertikální synchronizace: \\1"
+  ],
+  [
+    "frame_limit",
+    "Limit snímkové frekvence: \\1"
+  ],
+  [
+    "dynamic_back",
+    "Dynamická pozadí: \\1"
+  ],
+  [
+    "colorblind",
+    "Režim pro barvoslepé: \\1"
+  ],
+  [
+    "event_choice",
+    "Výběr možností v událostech: \\1"
+  ],
+  [
+    "show_paths",
+    "Cesty mezi majáky při najetí myší: \\1"
+  ],
+  [
+    "show_paths_ipad",
+    "Cesty mezi majáky při dotyku: \\1"
+  ],
+  [
+    "achievement_popup",
+    "Oznámení úspěchů: \\1"
+  ],
+  [
+    "window_focus",
+    "Automatická pauza při ztrátě zaměření okna: \\1"
+  ],
+  [
+    "touch_autopause",
+    "Automatická pauza při dotykových příkazech: \\1"
+  ],
+  [
+    "button_delete_profile",
+    "SMAZAT\\nPROFIL"
+  ],
+  [
+    "stats_ranking",
+    "#\\1"
+  ],
+  [
+    "shipselect_type_suffix",
+    " \\1"
+  ],
+  [
+    "victory_ach_title",
+    "\\1: Vítězství"
+  ],
+  [
+    "victory_ach",
+    "Porazit vlajkovou loď v libovolném uspořádání lodi „\\1“"
+  ]
+]

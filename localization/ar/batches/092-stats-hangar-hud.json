@@ -1,0 +1,362 @@
+[
+  [
+    "total_beacons_stat",
+    "إجمالي المنارات المستكشفة"
+  ],
+  [
+    "total_scrap_stat",
+    "إجمالي الخردة المجموعة"
+  ],
+  [
+    "total_crew_stat",
+    "إجمالي أفراد الطاقم المعيّنين"
+  ],
+  [
+    "crew_evasions",
+    "المراوغات أثناء القيادة"
+  ],
+  [
+    "crew_repairs",
+    "الإصلاحات"
+  ],
+  [
+    "crew_kills",
+    "القتلى في القتال"
+  ],
+  [
+    "crew_jumps",
+    "القفزات مع البقاء حيًا"
+  ],
+  [
+    "crew_masteries",
+    "مرات إتقان المهارات"
+  ],
+  [
+    "most_crew_evasions",
+    "أكبر عدد من المراوغات أثناء القيادة"
+  ],
+  [
+    "most_crew_repairs",
+    "أكبر عدد من الإصلاحات"
+  ],
+  [
+    "most_crew_kills",
+    "أكبر عدد من القتلى في القتال"
+  ],
+  [
+    "most_crew_jumps",
+    "أكبر عدد من القفزات مع البقاء حيًا"
+  ],
+  [
+    "most_crew_masteries",
+    "أكبر عدد من مرات إتقان المهارات"
+  ],
+  [
+    "records_heading",
+    "الأرقام القياسية للجولات:"
+  ],
+  [
+    "crew_heading",
+    "الأرقام القياسية للطاقم:"
+  ],
+  [
+    "stats_heading",
+    "إحصاءات الجولة:"
+  ],
+  [
+    "total_heading",
+    "الإجماليات:"
+  ],
+  [
+    "final_score",
+    "النتيجة النهائية"
+  ],
+  [
+    "total_games",
+    "إجمالي الألعاب الملعوبة"
+  ],
+  [
+    "total_victories",
+    "إجمالي الانتصارات"
+  ],
+  [
+    "progression_heading",
+    "التقدم العام:"
+  ],
+  [
+    "distance_heading",
+    "قطع المسافات:"
+  ],
+  [
+    "skill_heading",
+    "إنجازات المهارات والمعدات:"
+  ],
+  [
+    "new_crew",
+    "انضمام حديث!"
+  ],
+  [
+    "new_achievement",
+    "جديد!"
+  ],
+  [
+    "new_score",
+    "جديد!"
+  ],
+  [
+    "type_a",
+    "النوع A"
+  ],
+  [
+    "type_b",
+    "النوع B"
+  ],
+  [
+    "type_c",
+    "النوع C"
+  ],
+  [
+    "ach_unlocked",
+    "تم فتح إنجاز!"
+  ],
+  [
+    "layout_unlocked",
+    "تم فتح تصميم!"
+  ],
+  [
+    "ship_unlocked",
+    "تم فتح سفينة!"
+  ],
+  [
+    "ach_easy",
+    "فُتح على المستوى السهل"
+  ],
+  [
+    "ach_normal",
+    "فُتح على المستوى العادي"
+  ],
+  [
+    "ach_hard",
+    "فُتح على المستوى الصعب"
+  ],
+  [
+    "victory",
+    "انتصار"
+  ],
+  [
+    "advanced",
+    "المتقدم"
+  ],
+  [
+    "easy",
+    "سهل"
+  ],
+  [
+    "normal",
+    "عادي"
+  ],
+  [
+    "hard",
+    "صعب"
+  ],
+  [
+    "new_high",
+    "نتيجة قياسية جديدة!"
+  ],
+  [
+    "list_tutorial",
+    "هذه قائمة السفن. يمكنكم هنا الاطلاع على ملخص لجميع إنجازاتكم ورؤية تقدمكم نحو فتح كل السفن القابلة للعب."
+  ],
+  [
+    "list_tutorial_2_demo",
+    "بما أن هذه مجرد النسخة التجريبية من FTL، فلا يمكنكم فتح سفن إضافية. لكن النسخة الكاملة تضم 10 سفن قابلة للعب، ولكل منها عدة تصاميم فريدة."
+  ],
+  [
+    "hangar_frame_ship",
+    "السفينة"
+  ],
+  [
+    "hangar_frame_layout",
+    "التصميم"
+  ],
+  [
+    "hangar_frame_crew",
+    "الطاقم"
+  ],
+  [
+    "hangar_achievements_title",
+    "أكملوا إنجازين لفتح التصميم B"
+  ],
+  [
+    "hangar_advanced_title",
+    "محتوى الإصدار المتقدم"
+  ],
+  [
+    "start_button",
+    "بدء"
+  ],
+  [
+    "hangar_exit_button",
+    "القائمة الرئيسية"
+  ],
+  [
+    "easy_button",
+    "سهل"
+  ],
+  [
+    "easy_title",
+    "المستوى السهل"
+  ],
+  [
+    "easy_text",
+    "مكافآت خردة أكبر وتوليد أعداء أسهل."
+  ],
+  [
+    "normal_button",
+    "عادي"
+  ],
+  [
+    "normal_title",
+    "المستوى العادي"
+  ],
+  [
+    "hard_button",
+    "صعب"
+  ],
+  [
+    "hard_title",
+    "المستوى الصعب"
+  ],
+  [
+    "advanced_on_button",
+    "مفعّل"
+  ],
+  [
+    "advanced_on_title",
+    "المحتوى المتقدم"
+  ],
+  [
+    "advanced_on_text",
+    "أنظمة وأسلحة ونوع فضائي جديد، والمزيد! يُنصح به للاعبين ذوي الخبرة."
+  ],
+  [
+    "advanced_on_demo_text",
+    "غير متاح في النسخة التجريبية"
+  ],
+  [
+    "advanced_off_button",
+    "معطّل"
+  ],
+  [
+    "advanced_off_title",
+    "المحتوى الافتراضي"
+  ],
+  [
+    "advanced_off_text",
+    "تجربة Faster Than Light الافتراضية."
+  ],
+  [
+    "ship_rename_button",
+    "تغيير الاسم"
+  ],
+  [
+    "ship_list_button",
+    "قائمة"
+  ],
+  [
+    "ship_random_button",
+    "سفينة عشوائية"
+  ],
+  [
+    "typebutton_a",
+    "A"
+  ],
+  [
+    "typebutton_b",
+    "B"
+  ],
+  [
+    "typebutton_c",
+    "C"
+  ],
+  [
+    "ship_showrooms_button",
+    "إظهار الغرف"
+  ],
+  [
+    "ship_hiderooms_button",
+    "إخفاء الغرف"
+  ],
+  [
+    "crewbox_customize",
+    "تخصيص"
+  ],
+  [
+    "crewbox_rename",
+    "تغيير الاسم"
+  ],
+  [
+    "crewbox_accept",
+    "قبول"
+  ],
+  [
+    "shiplist_title",
+    "اختاروا سفينتكم"
+  ],
+  [
+    "typebutton_type_a",
+    "النوع A"
+  ],
+  [
+    "typebutton_type_b",
+    "النوع B"
+  ],
+  [
+    "typebutton_type_c",
+    "النوع C"
+  ],
+  [
+    "no_type_c",
+    "لا يوجد نوع C"
+  ],
+  [
+    "shiplist_accept_button",
+    "قبول"
+  ],
+  [
+    "alt_unlock_crystal",
+    "اهزموا سفينة القيادة بالنوع A والنوع B من كل سفينة أخرى (باستثناء طرّاد اللانيوس)"
+  ],
+  [
+    "unidentified",
+    "طرّاد مجهول الهوية"
+  ],
+  [
+    "status_hull",
+    "الهيكل"
+  ],
+  [
+    "status_shields",
+    "الدروع"
+  ],
+  [
+    "button_jump",
+    "قفز"
+  ],
+  [
+    "ftl_drive",
+    "محرك القفز فائق الضوء"
+  ],
+  [
+    "ftl_charging",
+    "جارٍ الشحن"
+  ],
+  [
+    "ftl_ready",
+    "جاهز!"
+  ],
+  [
+    "button_store",
+    "المتجر"
+  ]
+]

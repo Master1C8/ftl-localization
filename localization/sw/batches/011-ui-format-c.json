@@ -1,0 +1,330 @@
+[
+  [
+    "fleet_speed",
+    "Kasi ya ufuatiliaji wa kundi la meli imeongezwa maradufu kwa miruko \\1"
+  ],
+  [
+    "autofire_tooltip_on",
+    "Ufyatuaji Otomatiki Umewashwa. Kwa chaguomsingi, silaha zitaendelea kufyatulia shabaha zao.\\n\\nGusa mara mbili unapotayarisha silaha ili kubadili hali yake binafsi."
+  ],
+  [
+    "autofire_tooltip_off",
+    "Ufyatuaji Otomatiki Umezimwa. Silaha zitafyatulia shabaha zao mara moja tu.\\n\\nGusa mara mbili unapotayarisha silaha ili kubadili hali yake binafsi."
+  ],
+  [
+    "health_tooltip",
+    "Afya: \\1/\\2"
+  ],
+  [
+    "save_stations_tooltip",
+    "Hifadhi nafasi za sasa za wahudumu wako\\nKitufe cha Mkato: \\1"
+  ],
+  [
+    "ret_stations_tooltip",
+    "Rudisha wahudumu kwenye nafasi zilizohifadhiwa\\nKitufe cha Mkato: \\1"
+  ],
+  [
+    "ship_info",
+    "Fungua skrini za taarifa za meli. Hazipatikani meli ikiwa hatarini.\\nKitufe cha Mkato: \\1"
+  ],
+  [
+    "open_store",
+    "Fungua tena duka lililo mahali ulipo.\\nKitufe cha Mkato: \\1"
+  ],
+  [
+    "hotkey",
+    "Kitufe cha Mkato: \\1"
+  ],
+  [
+    "jump_button",
+    "Hufungua ramani ya nyota ili kuchagua mahali pa kurukia.\\nKitufe cha Mkato: \\1"
+  ],
+  [
+    "activate_battery",
+    "Washa Betri ya Akiba ili kutoa vipimo vya ziada vya umeme wa Reakta\\nKitufe cha Mkato: \\1"
+  ],
+  [
+    "mind_button",
+    "Geuza maadui kuwa washirika kwa muda.\\nKitufe cha Mkato: \\1"
+  ],
+  [
+    "hack_button",
+    "Tuma droni ya udukuzi; hutumia kipuri 1 cha droni.\\nKitufe cha Mkato: \\1"
+  ],
+  [
+    "open_doors",
+    "Fungua milango yote ya meli.\\nKitufe cha Mkato: \\1"
+  ],
+  [
+    "close_doors",
+    "Funga milango yote ya meli.\\nKitufe cha Mkato: \\1"
+  ],
+  [
+    "tele_ret",
+    "Rudisha wahudumu kutoka chumba cha adui kinacholengwa hadi chumba cha kisafirishaji cha papo hapo cha mchezaji.\\nKitufe cha Mkato: \\1"
+  ],
+  [
+    "tele_send",
+    "Tuma wahudumu waliomo katika chumba cha kisafirishaji cha papo hapo cha mchezaji hadi chumba cha adui kinacholengwa.\\nKitufe cha Mkato: \\1"
+  ],
+  [
+    "cloak_button",
+    "Ficha meli kwa muda, ukisimamisha kuchaji kwa silaha za adui na kuongeza ukwepaji kwa 60\\nKitufe cha Mkato: \\1"
+  ],
+  [
+    "confirm_buy_clonebay",
+    "Una hakika?\\nChumba cha Kuunda Nakala Hai kitachukua nafasi ya Chumba chako cha Matibabu."
+  ],
+  [
+    "confirm_buy_last_system",
+    "Hii ndiyo nafasi ya mwisho ya mfumo kwenye meli yako.\\nUna hakika?"
+  ],
+  [
+    "confirm_buy_medbay",
+    "Una hakika?\\nChumba cha Matibabu kitachukua nafasi ya Chumba chako cha Kuunda Nakala Hai."
+  ],
+  [
+    "confirm_dismiss",
+    "Mhudumu\\nataondoka\\nmilele.\\nUna hakika?"
+  ],
+  [
+    "confirm_end_game",
+    "Una hakika?\\nMaendeleo yote yatapotea."
+  ],
+  [
+    "confirm_leave_crew",
+    "Una hakika?\\nWahudumu wako\\nbado wamo\\nkwenye meli ya adui."
+  ],
+  [
+    "confirm_new_game",
+    "ONYO:\\nUna hakika unataka kuanza mchezo mpya? Maendeleo yako ya awali yatapotea."
+  ],
+  [
+    "confirm_reset_keys",
+    "Rudisha mipangilio yote\\nya vitufe kama ilivyokuwa awali?"
+  ],
+  [
+    "confirm_wipe_profile",
+    "Una hakika?\\nUtapoteza\\nmeli zote ulizofungua,\\nmafanikio\\nna takwimu."
+  ],
+  [
+    "error_manual_resolution",
+    "Samahani, FTL imeshindwa kuanza kwa mwonekano uliochaguliwa mwenyewe (\\1 x \\2). Mipangilio ya video imerudishwa kiotomatiki kwenye Hali ya Dirisha badala yake."
+  ],
+  [
+    "screen_changed",
+    "Umebadilisha mipangilio ya skrini hivi karibuni. Je, mipangilio hii inakufaa?\\n\\nMchezo utafungwa na kurudisha mipangilio ya awali kiotomatiki baada ya \\1"
+  ],
+  [
+    "screen_changed_seconds",
+    "sekunde \\1"
+  ],
+  [
+    "beam_tutorial",
+    "Silaha za miale zinaweza kupiga vyumba kadhaa. Unapolenga moja, BURUTA kidole chako kuchora njia yake ya awali.\\n\\nBaada ya kuichora, ukiendelea kuburuta kwa kidole KIMOJA pembe itabadilika, au unaweza kutumia vidole VIWILI kubadilisha mahali ilipo. Jaribu kupata njia bora ya kulenga!"
+  ],
+  [
+    "save_error",
+    "\"FTL: Faster Than Light\" imeshindwa kuhifadhi maendeleo.\\n\\nTafadhali funga mchezo na uangalie kama programu yako ya kuzuia virusi inauzuia.\\n\\nTatizo likiendelea, tutumie barua pepe kupitia contact@subsetgames.com"
+  ],
+  [
+    "tooltip_autofire",
+    "Badili ili kuwasha/kuzima ufyatuaji otomatiki wa silaha. \\nKitufe cha Mkato: \\1\\n\\n\\2 + LENGA inaweza kulazimisha silaha ifanye kinyume na mpangilio wa sasa"
+  ],
+  [
+    "tutorial_SHIP_INTRO_2",
+    "Aikoni za duara zilizo chini ya skrini ni mifumo mikuu ya meli yako. \\n\\nMifumo hutumia umeme kutoka kwenye reakta (inayoonyeshwa kwa mshale)."
+  ],
+  [
+    "tutorial_SHIP_INTRO_3",
+    "Hii ni mifumo saidizi ya meli yako. \\n\\nTofauti na mifumo mikuu, haihitaji umeme kutoka kwenye reakta."
+  ],
+  [
+    "tutorial_SHIP_INTRO_4_PC",
+    "Elea kwa kielekezi cha kipanya juu ya aikoni yoyote ya mfumo ili kupata taarifa zaidi kuuhusu. \\n\\nChumba kinachohusiana na kila mfumo kitaangazwa."
+  ],
+  [
+    "tutorial_SHIP_INTRO_5",
+    "Kipimio cha Ganda, Kiwango cha Ngao na rasilimali za sasa ziko juu kushoto. \\n\\nKipimio chako cha Ganda kikishuka hadi sifuri, meli yako italipuka."
+  ],
+  [
+    "tutorial_POWER_SYSTEM_1",
+    "Tunapaswa kuondoka, lakini inaonekana injini zako kwa sasa hazina umeme. \\n\\nVisanduku vya mifumo vya KIJANI vina umeme. Visanduku vya mifumo VYEUPE havina umeme na havileti faida yoyote kwa Kestrel!"
+  ],
+  [
+    "tutorial_POWER_SYSTEM_2_PC",
+    "BOFYA KUSHOTO kwenye aikoni ya mfumo wa injini, na umeme utahamishwa kutoka kwenye REAKTA yako hadi kwenye INJINI zako. \\n\\nJaribu kuweka mifumo yako muhimu ikiwa na umeme kamili. BOFYA KULIA kuondoa umeme kwenye mfumo ukitaka kuuelekeza kwingine!"
+  ],
+  [
+    "tutorial_POWER_SYSTEM_2_IPAD",
+    "BURUTA JUU kwenye mfumo wa injini, na umeme utahamishwa kutoka kwenye REAKTA yako hadi kwenye INJINI zako. \\n\\nJaribu kuweka mifumo yako muhimu ikiwa na umeme kamili. BURUTA CHINI kuondoa umeme kwenye mfumo ukitaka kuuelekeza kwingine!"
+  ],
+  [
+    "tutorial_IPAD_TOOLTIPS_IPAD",
+    "BURUTA KULIA kwenye mfumo ili kufungua kidirisha chake cha taarifa (kama inavyoonyeshwa kwa mshale wa taarifa). \\n\\nHili litakupa maelezo ya kina zaidi kuhusu kazi na hali yake."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_1",
+    "La hasha! Chumba chako cha injini kimepata uharibifu wa vipimo 2! Aikoni ya mfumo wake imekuwa nyekundu kuonyesha kwamba umeharibika. \\n\\nKipimio chako cha Ganda pia kimepata uharibifu wa vipimo 2."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_2_PC",
+    "Wahudumu wako hawawezi kukarabati ganda la meli, lakini wanaweza kutengeneza injini! \\n\\nChagua wahudumu wako kwa KUBOFYA KUSHOTO. Chagua wahudumu kadhaa kwa kubofya kushoto na kuburuta. \\n\\nChagua wahudumu fulani ili kuendelea."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_2_IPAD",
+    "Wahudumu wako hawawezi kukarabati ganda la meli, lakini wanaweza kutengeneza injini! \\n\\nChagua mhudumu kwa KUMGUSA, au chagua wahudumu kadhaa kwa KUBURUTA juu yao. \\n\\nChagua wahudumu fulani ili kuendelea."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_3_PC",
+    "Baada ya kuchagua wahudumu, BOFYA KULIA kwenye chumba ili kuwatuma humo. \\n\\nJaribu kuwatuma wahudumu wako kwenye chumba cha injini."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_3_IPAD",
+    "Baada ya kuchagua wahudumu, GUSA chumba ili kuwatuma humo. \\n\\nJaribu kuwatuma wahudumu wako kwenye chumba cha injini."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_4",
+    "Wahudumu watakarabati mifumo, kuzima moto, kuziba matundu ya ganda na kupigana na wavamizi kiotomatiki katika chumba walichomo. \\n\\nMapigano, oksijeni kidogo na moto vitawadhuru wahudumu."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_5",
+    "Vizuri sana, injini zako sasa zimekarabatiwa! \\n\\nTambua kwamba mifumo iliyokarabatiwa itajaribu kiotomatiki kurudisha umeme katika hali yake ya mwisho."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_5_5",
+    "Baadhi ya mifumo inaweza kuendeshwa na wahudumu ili kuipa faida ndogo ya ziada. Wahudumu wataendesha kiotomatiki mfumo wowote unaofanya kazi katika chumba walichomo. \\n\\nUmbo la kivuli lililo juu ya vipimo vya umeme linaonyesha kama mfumo unaendeshwa na mhudumu."
+  ],
+  [
+    "tutorial_FIRE_IPAD_1_IPAD",
+    "La hasha! Moto umezuka katika chumba chako cha kuzuia hewa cha upande wa kulia wa meli! Unaweza kuwatuma wahudumu wako kuuzima, lakini hebu tutumie chumba hicho. \\n\\nGUSA mfumo wako wa milango ulio chini kulia ili kudhibiti milango ya meli."
+  ],
+  [
+    "tutorial_FIRE_IPAD_2_IPAD",
+    "GUSA mlango kuufungua au kuufunga. BURUTA juu ya milango ili kufungua (au kufunga) milango kadhaa haraka. \\n\\nJaribu kufungua MILANGO ya chumba cha kuzuia hewa sasa."
+  ],
+  [
+    "tutorial_FIRE_PC_1_PC",
+    "La hasha! Moto umezuka katika chumba chako cha kuzuia hewa cha upande wa kulia wa meli! Unaweza kuwatuma wahudumu wako kuuzima, lakini hebu tutumie chumba hicho. \\n\\nFungua mmoja wa MILANGO ya chumba cha kuzuia hewa kwa KUUBOFYA KUSHOTO."
+  ],
+  [
+    "tutorial_FIRE_END",
+    "Kufungua milango hukuwezesha kuondoa oksijeni katika sehemu za meli yako na kuzima moto. \\n\\nVyumba hubadilika kuwa vya waridi oksijeni inapoisha. Mfumo wako wa oksijeni utajaza meli upya polepole uvujaji utakapoisha."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_7_PC",
+    "Kila mruko hutumia kipimo 1 cha mafuta. Bila mafuta utakwama na kushindwa kuruka. Kuruka pia kunahitaji mhudumu katika mfumo wa uendeshaji na mfumo wa injini wenye umeme. \\n\\nBofya kitufe cha RUKA ili kuendelea."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_7_IPAD",
+    "Kila mruko hutumia kipimo 1 cha mafuta. Bila mafuta utakwama na kushindwa kuruka. Kuruka pia kunahitaji mhudumu katika mfumo wa uendeshaji na mfumo wa injini wenye umeme. \\n\\nGusa kitufe cha RUKA ili kuendelea."
+  ],
+  [
+    "tutorial_STAR_MAP_1_PC",
+    "Hii ni ramani ya vinara. Meli inaonyesha mahali ulipo sasa. \\n\\nElea kwa kielekezi cha kipanya juu ya mahali fulani ili kupata taarifa zaidi kuhusu mahali hapo. \\n\\nBOFYA KUSHOTO kwenye kinara kilichounganishwa ili usafiri kwenda huko sasa."
+  ],
+  [
+    "tutorial_STAR_MAP_1_IPAD",
+    "Hii ni ramani ya vinara. Meli inaonyesha mahali ulipo sasa. \\n\\nGUSA mahali fulani ili kupata taarifa zaidi kuhusu mahali hapo. \\n\\nChagua mahali palipo jirani na uguse RUKA ili usafiri kwenda huko sasa."
+  ],
+  [
+    "tutorial_COMBAT_0_PC",
+    "Karibu vitani! Unaweza kutumia KITUFE CHA NAFASI au KITUFE CHA KATI CHA KIPANYA kusitisha mchezo wakati wowote ili kupanga mikakati, kutoa amri au kugawa upya umeme wako. \\n\\nJaribu kusitisha mchezo sasa."
+  ],
+  [
+    "tutorial_COMBAT_0_IPAD",
+    "Karibu vitani! Gusa KITUFE CHA KUSITISHA kusitisha mchezo wakati wowote ili kupanga mikakati, kutoa amri au kugawa upya umeme wako. \\n\\nJaribu kusitisha mchezo sasa."
+  ],
+  [
+    "tutorial_COMBAT_IPAD_0_IPAD",
+    "Utagundua kwamba unatazama meli moja kwa wakati mmoja. GUSA meli yoyote kati ya hizo mbili ili kuhamishia uangalifu wako kwake na kuikuza. \\n\\nUkiwa tayari, GUSA mfumo wako wa silaha kujiandaa kufyatua!"
+  ],
+  [
+    "tutorial_COMBAT_1_PC",
+    "Unahitaji kuipatia silaha yako umeme ili kupigana. Kiasi cha umeme kinachohitajika kinaonyeshwa kwenye kisanduku cha silaha (kilichowekwa alama hapa chini). \\n\\nKIBOFYE KUSHOTO ili kuipatia umeme (silaha yenye umeme huwa NYEUPE). KUBOFYA KULIA huiondolea silaha umeme."
+  ],
+  [
+    "tutorial_COMBAT_1_IPAD",
+    "Unahitaji kuipatia silaha yako umeme ili kupigana. Kiasi cha umeme kinachohitajika kinaonyeshwa kwenye kisanduku cha silaha. \\n\\nKIGUSE ili kuipatia umeme (silaha yenye umeme huwa NYEUPE). Kugusa ZIMA huiondolea silaha umeme."
+  ],
+  [
+    "tutorial_COMBAT_2_PC",
+    "BOFYA KUSHOTO silaha yenye umeme ili kuitayarisha, kisha lenga chumba kwenye meli ya adui kwa KUKIBOFYA KUSHOTO. Unaweza pia kutumia vitufe vya mkato 1-4 kufikia silaha zako. \\n\\nSilaha itafyatua ikiwa tayari. Hakikisha mchezo unaendelea (KITUFE CHA NAFASI au KITUFE CHA KATI CHA KIPANYA)."
+  ],
+  [
+    "tutorial_COMBAT_2_IPAD",
+    "Silaha sasa ina umeme. GUSA silaha tena ili kuitayarisha, kisha lenga chumba kwenye meli ya adui kwa KUKIGUSA. \\n\\nSilaha itafyatua ikiwa tayari. Hakikisha mchezo unaendelea (hubadilishwa kwa kitufe cha chini kulia)."
+  ],
+  [
+    "tutorial_COMBAT_3",
+    "La hasha! Leza yako ya risasi 2 haiwezi kupenya ngao za kiwango cha 2 za haramia, lakini kwa bahati nzuri naye hawezi kupenya ngao zako. \\n\\n(Kumbuka: Kila vipimo 2 vyenye umeme katika mfumo wako wa ngao hukupa ngao 1 zaidi.)"
+  ],
+  [
+    "tutorial_COMBAT_4",
+    "Artemis imewekwa kiotomatiki katika nafasi ya silaha iliyo wazi. Kuifyatua hutumia akiba yako ya makombora, lakini makombora hupenya ngao zote za adui. \\n\\nTumia kombora kuharibu mfumo wa NGAO wa adui, kisha leza zako zitaweza kupenya pia."
+  ],
+  [
+    "tutorial_COMBAT_4_5",
+    "Utaona kwamba mifumo ya adui inapopata UHARIBIFU au KUANGAMIZWA, aikoni zake huwa za MACHUNGWA au NYEKUNDU, kwa mpangilio huo. \\n\\nKushambulia mfumo MWEKUNDU mara kwa mara hakutaongeza uharibifu wa mfumo huo, lakini bado kutaharibu GANDA la adui. Punguza ganda lao hadi sifuri, nao watalipuka."
+  ],
+  [
+    "tutorial_COMBAT_4_6_PC",
+    "Ukitaka kukumbushwa maana ya kila aikoni ya mfumo wa adui, unaweza kuelea kwa kielekezi juu ya alama za kijani zilizo chini ya kisanduku cha shabaha. \\n\\nChagua shabaha zako kwa busara, ingawa mara nyingi silaha na ngao ni machaguo mazuri. Sasa mshinde Haramia!"
+  ],
+  [
+    "tutorial_COMBAT_4_6_IPAD",
+    "Ukitaka kukumbushwa maana ya kila aikoni ya mfumo wa adui, unaweza KUGUSA na KUSHIKILIA kidole kwenye alama za kijani zilizo chini ya kisanduku cha shabaha. \\n\\nChagua shabaha zako kwa busara, ingawa mara nyingi silaha na ngao ni machaguo mazuri."
+  ],
+  [
+    "tutorial_INVENTORY_1_PC",
+    "Silaha au droni huongezwa kwenye mizigo yako ikiwa hakuna nafasi zaidi katika mfumo wake husika. \\n\\nBOFYA KUSHOTO kitufe cha taarifa za meli ili tuweze kuweka silaha yako mpya."
+  ],
+  [
+    "tutorial_INVENTORY_1_IPAD",
+    "Silaha au droni huongezwa kwenye mizigo yako ikiwa hakuna nafasi zaidi katika mfumo wake husika. \\n\\nGUSA kitufe cha taarifa za meli ili tuweze kuweka silaha yako mpya."
+  ],
+  [
+    "tutorial_INVENTORY_2_PC",
+    "Hii ni skrini yako ya vifaa. Unaweza kuona taarifa za kina zaidi kuhusu silaha, droni au viongezo vyako kwa kuelea juu yake kwa kielekezi. \\n\\nBofya na uburute Mwale wako mpya wa Shoka la Mkuki juu ya Artemis ili kuzibadilishana. Kisha bonyeza KUBALI."
+  ],
+  [
+    "tutorial_INVENTORY_2_IPAD",
+    "Hii ni skrini yako ya vifaa. Unaweza kuona taarifa za kina zaidi kuhusu silaha, droni au viongezo vyako kwa kuvigusa. \\n\\nGusa na uburute Mwale wako mpya wa Shoka la Mkuki juu ya Artemis ili kuzibadilishana. Kisha gusa KUBALI."
+  ],
+  [
+    "tutorial_COMBAT_5",
+    "Lo, mfumo wako wa Silaha (umeme wa juu zaidi 2) haujaboreshwa vya kutosha kuendesha silaha yako mpya (inayohitaji umeme 3). \\n\\nFungua tena skrini ya meli yako ili tuweze kurekebisha hili."
+  ],
+  [
+    "tutorial_UPGRADES_1",
+    "Hii ni skrini ya maboresho. Unaweza kuona taarifa za kina kuhusu mifumo yako na kuiboresha kwa kutumia VYUMA CHAKAVU. \\n\\nUnaweza pia kuboresha REAKTA yako iliyo chini ya menyu, jambo muhimu ili kila kitu kiwe na umeme kamili."
+  ],
+  [
+    "tutorial_UPGRADES_1_2_IPAD",
+    "GUSA mfumo wako wa Silaha ili kuuchagua, kisha gusa kitufe cha BORESHA kilicho kulia ili kutumia vyuma chakavu na kuboresha mfumo. \\n\\nUkimaliza, gusa KUBALI kufunga skrini ya maboresho."
+  ],
+  [
+    "tutorial_UPGRADES_2_PC",
+    "Sasa ipatie silaha yako mpya umeme. \\n\\nHuenda ukahitaji kuondolea silaha yako nyingine umeme ili upate umeme wa kutosha (KUBOFYA KULIA huondolea silaha umeme)."
+  ],
+  [
+    "tutorial_UPGRADES_2_IPAD",
+    "Sasa ipatie silaha yako mpya umeme. \\n\\nHuenda ukahitaji kuondolea silaha yako nyingine umeme ili upate umeme wa kutosha (gusa ZIMA kuondolea silaha umeme)."
+  ],
+  [
+    "tutorial_UPGRADES_3_PC",
+    "Dokezo la mwisho: Unaweza kupanga upya silaha zako kwenye upau wa zana wa mfumo wa silaha kwa kubofya na kuburuta. \\n\\nMfumo wako wa silaha ukiharibika, mpangilio huu ndio unaoamua mpangilio wa kuondolewa kwa umeme (kutoka kulia kwenda kushoto)."
+  ],
+  [
+    "tutorial_UPGRADES_3_IPAD",
+    "Dokezo la mwisho: Unaweza kupanga upya silaha zako kwenye upau wa zana wa mfumo wa silaha kwa kugusa na kuburuta. \\n\\nMfumo wako wa silaha ukiharibika, mpangilio huu ndio unaoamua mpangilio wa kuondolewa kwa umeme (kutoka juu kwenda chini)."
+  ],
+  [
+    "tutorial_DONE_1_PC",
+    "Hayo ndiyo ya msingi. Kila la heri huko nje. \\n\\nBonyeza ENDELEA kutoka kwenye mafunzo haya."
+  ],
+  [
+    "tutorial_DONE_1_IPAD",
+    "Hayo ndiyo ya msingi. Kila la heri huko nje. \\n\\nGusa ENDELEA kutoka kwenye mafunzo haya."
+  ]
+]

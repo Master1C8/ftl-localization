@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "locale": "he",
+  "status": "reviewed",
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "high",
+  "supplement": "localization-assets/special-scenes-supplement-001.json",
+  "supplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "glossarySha256": "831a40719c23f161c6266ea46d037ecd3479272c9bd1e6f5141c6fb58b7eafd8",
+  "cases": [
+    {
+      "id": "ftl-humanitis-cult-wordplay",
+      "reviewed": true,
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[350]/text()",
+          "target": "נתקלים בספינה אזרחית של בני אדם שמתכוננת לעזוב את המגזר. מתקבלת ממנה הודעה: \"אנחנו מסתלקים מכאן! איזו כת קשקשה על התפשטותה של מחלה בשם אדמיטיס. חברי הכת עלו בכוח על הספינה שלנו וניסו לפתוח את כל תאי מעבר האוויר שלנו, תוך צעקות: 'היטהרו!' כבר אין שום מקום בטוח?\""
+        }
+      ],
+      "sourceSha256": "41e63ba201abf037150b315c397266f1c48298cc8da967732080455cbdc8ad15",
+      "understandingAndEffect": "אדמיטיס joins אדם (Human) to the fictional disease suffix יטיס. Human civilian vessel and cult accusation are explicit. No narrative diagnosis of an epidemic. Cult boards forcibly and attempts to open every airlock.",
+      "identityAndAdapterContract": "Full display-only text_NOTHING_LANIUS_6 field. NOTHING_LANIUS textList selects the complete paragraph. Same stable ID, no comparison/input/lookup operand. Exact accepted pair is now in batches/019-humanitis-supplement.json, after all 13 primary decisions passed. Original XML controls remain unchanged.",
+      "positiveAcceptance": "Read full source and target plus actual NOTHING_LANIUS textList: בני אדם, אדמיטיס, cult speech attribution, עלו בכוח, ניסו לפתוח and כל תאי מעבר האוויר preserve the required effects.",
+      "negativeAcceptance": "Reject real diagnosis, generic illness losing Human wordplay, reversed boarder/victim, completed opening, or fewer than all airlocks. These failures are absent from this target.",
+      "runtimeStatus": "not-run"
+    }
+  ],
+  "preparedPairs": "localization/he/preparation/supplement-pairs.json",
+  "preparedPairsSha256": "cd9dc75053573283afb3556f4b21ccbb69d3b4e1979d299db9e8d6d0d5eb0988",
+  "authoredBatchBinding": {
+    "path": "localization/he/batches/019-humanitis-supplement.json",
+    "sha256": "cd9dc75053573283afb3556f4b21ccbb69d3b4e1979d299db9e8d6d0d5eb0988",
+    "units": 1
+  },
+  "mandatoryAdditionalIds": [
+    "data/text_events.xml#/FTL[1]/text[350]/text()",
+    "data/text_events.xml#/FTL[1]/text[1585]/text()",
+    "data/text_events.xml#/FTL[1]/text[1586]/text()",
+    "data/text_events.xml#/FTL[1]/text[1587]/text()",
+    "data/text_events.xml#/FTL[1]/text[1588]/text()",
+    "data/text_events.xml#/FTL[1]/text[1589]/text()",
+    "data/text_events.xml#/FTL[1]/text[1590]/text()",
+    "data/text_events.xml#/FTL[1]/text[1591]/text()"
+  ],
+  "knownSourceFinding": "TH-SOURCE-001 adjudicated: preserve English delay wording and XML signs; native effect unverified."
+}

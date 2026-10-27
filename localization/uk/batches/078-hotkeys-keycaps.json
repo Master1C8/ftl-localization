@@ -1,0 +1,562 @@
+[
+  [
+    "choose_language",
+    "Виберіть мову:"
+  ],
+  [
+    "language_name",
+    "Українська"
+  ],
+  [
+    "event_choice_disable_hotkeys",
+    "Вимкнути гарячі клавіші"
+  ],
+  [
+    "event_choice_no_delay",
+    "Без затримки"
+  ],
+  [
+    "event_choice_brief_delay",
+    "Коротка затримка"
+  ],
+  [
+    "configure_controls",
+    "Налаштувати гарячі клавіші"
+  ],
+  [
+    "sound_volume",
+    "Гучність звуків"
+  ],
+  [
+    "music_volume",
+    "Гучність музики"
+  ],
+  [
+    "configure_controls_tab",
+    "НАЛАШТУВАННЯ КЕРУВАННЯ"
+  ],
+  [
+    "power_note",
+    "Примітка: Shift + клавіша живлення системи також забирає з неї живлення"
+  ],
+  [
+    "press_key",
+    "НАТИСНІТЬ КЛАВІШУ"
+  ],
+  [
+    "button_defaults",
+    "ТИПОВІ"
+  ],
+  [
+    "hotkey_crew1",
+    "Вибрати члена екіпажу 1"
+  ],
+  [
+    "hotkey_crew2",
+    "Вибрати члена екіпажу 2"
+  ],
+  [
+    "hotkey_crew3",
+    "Вибрати члена екіпажу 3"
+  ],
+  [
+    "hotkey_crew4",
+    "Вибрати члена екіпажу 4"
+  ],
+  [
+    "hotkey_crew5",
+    "Вибрати члена екіпажу 5"
+  ],
+  [
+    "hotkey_crew6",
+    "Вибрати члена екіпажу 6"
+  ],
+  [
+    "hotkey_crew7",
+    "Вибрати члена екіпажу 7"
+  ],
+  [
+    "hotkey_crew8",
+    "Вибрати члена екіпажу 8"
+  ],
+  [
+    "hotkey_crew_all",
+    "Вибрати весь екіпаж"
+  ],
+  [
+    "hotkey_loadPositions",
+    "Повернутися на пости"
+  ],
+  [
+    "hotkey_savePositions",
+    "Зберегти пости"
+  ],
+  [
+    "hotkey_lockdown",
+    "Таємна здібність прибульців"
+  ],
+  [
+    "hotkey_open",
+    "Відкрити всі двері"
+  ],
+  [
+    "hotkey_close",
+    "Закрити всі двері"
+  ],
+  [
+    "hotkey_activate_cloak",
+    "Увімкнути маскування"
+  ],
+  [
+    "hotkey_send_tele",
+    "Телепорт — відправити"
+  ],
+  [
+    "hotkey_ret_tele",
+    "Телепорт — повернути"
+  ],
+  [
+    "hotkey_start_hacking",
+    "Почати злом"
+  ],
+  [
+    "hotkey_mindControl",
+    "Контроль розуму"
+  ],
+  [
+    "hotkey_activate_battery",
+    "Увімкнути батарею"
+  ],
+  [
+    "hotkey_drone1",
+    "Комірка дрона 1"
+  ],
+  [
+    "hotkey_drone2",
+    "Комірка дрона 2"
+  ],
+  [
+    "hotkey_drone3",
+    "Комірка дрона 3"
+  ],
+  [
+    "hotkey_weapon1",
+    "Комірка зброї 1"
+  ],
+  [
+    "hotkey_weapon2",
+    "Комірка зброї 2"
+  ],
+  [
+    "hotkey_weapon3",
+    "Комірка зброї 3"
+  ],
+  [
+    "hotkey_weapon4",
+    "Комірка зброї 4"
+  ],
+  [
+    "hotkey_autofire",
+    "Перемкнути автовогонь"
+  ],
+  [
+    "hotkey_force_autofire",
+    "Модифікатор автовогню (утримувати й цілитися)"
+  ],
+  [
+    "hotkey_pause",
+    "Призупинити гру"
+  ],
+  [
+    "hotkey_jump",
+    "Надсвітловий стрибок"
+  ],
+  [
+    "hotkey_ship_info",
+    "Відкрити поліпшення"
+  ],
+  [
+    "hotkey_ship_inv",
+    "Відкрити інвентар"
+  ],
+  [
+    "hotkey_store",
+    "Відкрити крамницю"
+  ],
+  [
+    "hotkey_ship_crew",
+    "Відкрити список екіпажу"
+  ],
+  [
+    "hotkey_options",
+    "Відкрити налаштування"
+  ],
+  [
+    "hotkey_increase_font",
+    "Збільшити шрифт подій"
+  ],
+  [
+    "hotkey_decrease_font",
+    "Зменшити шрифт подій"
+  ],
+  [
+    "hotkey_rightclick",
+    "Модифікатор правого клацання"
+  ],
+  [
+    "hotkey_shields",
+    "Додати живлення щитам"
+  ],
+  [
+    "hotkey_engines",
+    "Додати живлення двигунам"
+  ],
+  [
+    "hotkey_oxygen",
+    "Додати живлення кисню"
+  ],
+  [
+    "hotkey_medbay",
+    "Додати живлення медвідсіку / клонуванню"
+  ],
+  [
+    "hotkey_teleporter",
+    "Додати живлення телепорту"
+  ],
+  [
+    "hotkey_cloaking",
+    "Додати живлення маскуванню"
+  ],
+  [
+    "hotkey_mind",
+    "Додати живлення контролю розуму"
+  ],
+  [
+    "hotkey_hacking",
+    "Додати живлення злому"
+  ],
+  [
+    "hotkey_artillery",
+    "Додати живлення артилерії"
+  ],
+  [
+    "hotkey_weapons",
+    "Додати живлення зброї"
+  ],
+  [
+    "hotkey_drones",
+    "Додати живлення дронам"
+  ],
+  [
+    "hotkey_un_shields",
+    "Забрати живлення щитів"
+  ],
+  [
+    "hotkey_un_engines",
+    "Забрати живлення двигунів"
+  ],
+  [
+    "hotkey_un_oxygen",
+    "Забрати живлення кисню"
+  ],
+  [
+    "hotkey_un_medbay",
+    "Забрати живлення медвідсіку / клонування"
+  ],
+  [
+    "hotkey_un_teleporter",
+    "Забрати живлення телепорту"
+  ],
+  [
+    "hotkey_un_cloaking",
+    "Забрати живлення маскування"
+  ],
+  [
+    "hotkey_un_mind",
+    "Забрати живлення контролю розуму"
+  ],
+  [
+    "hotkey_un_hacking",
+    "Забрати живлення злому"
+  ],
+  [
+    "hotkey_un_artillery",
+    "Забрати живлення артилерії"
+  ],
+  [
+    "hotkey_un_weapons",
+    "Забрати живлення зброї"
+  ],
+  [
+    "hotkey_un_drones",
+    "Забрати живлення дронів"
+  ],
+  [
+    "hotkey_power_1",
+    "Додати живлення системі 1"
+  ],
+  [
+    "hotkey_power_2",
+    "Додати живлення системі 2"
+  ],
+  [
+    "hotkey_power_3",
+    "Додати живлення системі 3"
+  ],
+  [
+    "hotkey_power_4",
+    "Додати живлення системі 4"
+  ],
+  [
+    "hotkey_power_5",
+    "Додати живлення системі 5"
+  ],
+  [
+    "hotkey_power_6",
+    "Додати живлення системі 6"
+  ],
+  [
+    "hotkey_power_7",
+    "Додати живлення системі 7"
+  ],
+  [
+    "hotkey_power_8",
+    "Додати живлення системі 8"
+  ],
+  [
+    "hotkey_un_power_1",
+    "Забрати живлення системи 1"
+  ],
+  [
+    "hotkey_un_power_2",
+    "Забрати живлення системи 2"
+  ],
+  [
+    "hotkey_un_power_3",
+    "Забрати живлення системи 3"
+  ],
+  [
+    "hotkey_un_power_4",
+    "Забрати живлення системи 4"
+  ],
+  [
+    "hotkey_un_power_5",
+    "Забрати живлення системи 5"
+  ],
+  [
+    "hotkey_un_power_6",
+    "Забрати живлення системи 6"
+  ],
+  [
+    "hotkey_un_power_7",
+    "Забрати живлення системи 7"
+  ],
+  [
+    "hotkey_un_power_8",
+    "Забрати живлення системи 8"
+  ],
+  [
+    "keycap_none",
+    "Немає"
+  ],
+  [
+    "keycap_altgr",
+    "ALT GR"
+  ],
+  [
+    "keycap_backspace",
+    "BACKSPACE"
+  ],
+  [
+    "keycap_break",
+    "BREAK"
+  ],
+  [
+    "keycap_capslock",
+    "CAPS LOCK"
+  ],
+  [
+    "keycap_clear",
+    "CLEAR"
+  ],
+  [
+    "keycap_compose",
+    "COMPOSE"
+  ],
+  [
+    "keycap_delete",
+    "DELETE"
+  ],
+  [
+    "keycap_down",
+    "ВНИЗ"
+  ],
+  [
+    "keycap_end",
+    "END"
+  ],
+  [
+    "keycap_enter",
+    "ENTER"
+  ],
+  [
+    "keycap_escape",
+    "ESCAPE"
+  ],
+  [
+    "keycap_euro",
+    "ЄВРО"
+  ],
+  [
+    "keycap_f1",
+    "F1"
+  ],
+  [
+    "keycap_f2",
+    "F2"
+  ],
+  [
+    "keycap_f3",
+    "F3"
+  ],
+  [
+    "keycap_f4",
+    "F4"
+  ],
+  [
+    "keycap_f5",
+    "F5"
+  ],
+  [
+    "keycap_f6",
+    "F6"
+  ],
+  [
+    "keycap_f7",
+    "F7"
+  ],
+  [
+    "keycap_f8",
+    "F8"
+  ],
+  [
+    "keycap_f9",
+    "F9"
+  ],
+  [
+    "keycap_f10",
+    "F10"
+  ],
+  [
+    "keycap_f11",
+    "F11"
+  ],
+  [
+    "keycap_f12",
+    "F12"
+  ],
+  [
+    "keycap_f13",
+    "F13"
+  ],
+  [
+    "keycap_f14",
+    "F14"
+  ],
+  [
+    "keycap_f15",
+    "F15"
+  ],
+  [
+    "keycap_help",
+    "HELP"
+  ],
+  [
+    "keycap_home",
+    "HOME"
+  ],
+  [
+    "keycap_insert",
+    "INSERT"
+  ],
+  [
+    "keycap_kp0",
+    "ЦИФР. 0"
+  ],
+  [
+    "keycap_kp1",
+    "ЦИФР. 1"
+  ],
+  [
+    "keycap_kp2",
+    "ЦИФР. 2"
+  ],
+  [
+    "keycap_kp3",
+    "ЦИФР. 3"
+  ],
+  [
+    "keycap_kp4",
+    "ЦИФР. 4"
+  ],
+  [
+    "keycap_kp5",
+    "ЦИФР. 5"
+  ],
+  [
+    "keycap_kp6",
+    "ЦИФР. 6"
+  ],
+  [
+    "keycap_kp7",
+    "ЦИФР. 7"
+  ],
+  [
+    "keycap_kp8",
+    "ЦИФР. 8"
+  ],
+  [
+    "keycap_kp9",
+    "ЦИФР. 9"
+  ],
+  [
+    "keycap_kp_add",
+    "ЦИФР. +"
+  ],
+  [
+    "keycap_kp_decimal",
+    "ЦИФР. ."
+  ],
+  [
+    "keycap_kp_divide",
+    "ЦИФР. /"
+  ],
+  [
+    "keycap_kp_enter",
+    "ЦИФР. ENTER"
+  ],
+  [
+    "keycap_kp_equals",
+    "ЦИФР. ="
+  ],
+  [
+    "keycap_kp_multiply",
+    "ЦИФР. *"
+  ],
+  [
+    "keycap_kp_subtract",
+    "ЦИФР. -"
+  ],
+  [
+    "keycap_left",
+    "ЛІВОРУЧ"
+  ],
+  [
+    "keycap_leftalt",
+    "ЛІВИЙ ALT"
+  ],
+  [
+    "keycap_leftcontrol",
+    "ЛІВИЙ CTRL"
+  ]
+]

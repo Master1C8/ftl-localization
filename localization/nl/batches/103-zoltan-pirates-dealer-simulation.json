@@ -1,0 +1,146 @@
+[
+  [
+    "text_STORE_ZOLTAN_1",
+    "De Zoltan zijn gefascineerd door andere soorten en hebben hier een soort winkel in buitenaardse snuisterijen opgezet. Waarom neem je geen kijkje?"
+  ],
+  [
+    "text_STORE_ZOLTAN_2",
+    "Een mensenschip roept je op: \"Mijn vrienden! Alsjeblieft, er is niets wat ik niet heb, en niets wat het wensen waard is dat ik niet kan krijgen. Waarom kijk je niet eens rond in mijn winkel?\""
+  ],
+  [
+    "text_STORE_ZOLTAN_3",
+    "Een Mantis-bemanning heeft zich hier in de buik van een allang dode ruimtewalvis verschanst, vermoedelijk de enige manier om hun zwarte handel onopgemerkt te bedrijven. Een kijkje waard?"
+  ],
+  [
+    "text_ZOLTAN_PIRATE_1",
+    "\"Noodgeval, alle schepen binnen bereik, we worden aangevallen!\" De frequentie hoort bij een Zoltan-schip vlakbij. Je nadert hun achtervolger. Ze vatten je ingrijpen op als een teken om weg te springen. Lafaards."
+  ],
+  [
+    "text_ZOLTAN_PIRATE_2",
+    "Je springt net op tijd om de FTL-aandrijving van een Zoltan-schip overbelast te zien raken. In zijn laatste ogenblikken smeekt hun kapitein je om je er niet mee te bemoeien, maar het is te laat: hun aanvaller zit al bovenop je!"
+  ],
+  [
+    "text_ZOLTAN_PIRATE_3",
+    "Ondanks hun voorzorgsmaatregelen zijn piraten begonnen de plaatselijke Zoltan-nederzettingen in deze sector lastig te vallen. Een van die piraten ziet je schip en gaat tot de aanval over."
+  ],
+  [
+    "text_ZOLTAN_PIRATE_4",
+    "Een schip met piratenkentekens eist je overgave. Het zijn treurige tijden als zelfs de Zoltan-ruimte door piraten wordt geteisterd. Je betwijfelt of iemand deze dwazen zal missen."
+  ],
+  [
+    "text_ZOLTAN_PIRATE_5",
+    "Je ziet een piratenschip dat een kleine Zoltan-kruiser plundert. Ze zien jou en zetten de aanval in voordat je FTL-aandrijving zich kan opladen."
+  ],
+  [
+    "text_ZOLTAN_PIRATE_6",
+    "Je springt net op tijd om de FTL-aandrijving van een Zoltan-schip overbelast te zien raken. In hun laatste ogenblikken smeken ze je om je er niet mee te bemoeien, maar het is te laat: hun aanvaller zit al bovenop je!"
+  ],
+  [
+    "text_ZOLTAN_PIRATE_7",
+    "Een schip met piratenkentekens eist dat je je overgeeft. Het zijn treurige tijden als zelfs de Zoltan-ruimte door piraten wordt geteisterd. Je betwijfelt of iemand deze dwazen zal missen."
+  ],
+  [
+    "text_ZOLTAN_SURRENDER_1",
+    "\"Ja, ja, je hebt het vermogen van je soort tot geweld heel uitvoerig aangetoond. Goed gedaan. Als we je inspanningen belonen, ga je dan iemand anders lastigvallen?\""
+  ],
+  [
+    "text_ZOLTAN_SURRENDER_2",
+    "Het vijandelijke schip roept je op. Op het beeldscherm zie je hun brug, overspoeld met vonken uit defecte apparatuur. Je kunt gerust aannemen dat ze zich proberen over te geven. Neem je hun aanbod aan?"
+  ],
+  [
+    "text_ZOLTAN_SURRENDER_3",
+    "De communicatiepost meldt dat de Zoltan op alle frequenties uitzenden. De kapitein verschijnt op het scherm en zegt: \"Ja, het verbaast me niet, je soort ziet er nauwelijks verlicht uit. Goed dan. Neem wat je wilt.\""
+  ],
+  [
+    "text_ZOLTAN_SURRENDER_4",
+    "De Zoltan-kapitein roept je op en mompelt iets over de grenspatrouille die je ooit zal inhalen. Je hebt meer belangstelling voor zijn aanbod tot overgave."
+  ],
+  [
+    "text_ZOLTAN_SURRENDER_5",
+    "\"We namen aan dat de intelligentie van je soort recht evenredig was met je brute kracht. We geven ons over.\""
+  ],
+  [
+    "text_ZOLTAN_SURRENDER_6",
+    "\"Je hebt ons verslagen. Stak je soort haar inspanningen maar in het verbeteren van het sterrenstelsel in plaats van haar militaire macht.\""
+  ],
+  [
+    "event_CONTACT_PIRATE_SALESMAN_c1_choice",
+    "Koppel aan het schip."
+  ],
+  [
+    "event_CONTACT_PIRATE_SALESMAN_c2_choice",
+    "Dit lijkt gevaarlijk. Vertrek."
+  ],
+  [
+    "event_CONTACT_PIRATE_SALESMAN_c2_text",
+    "Zodra je je schip achteruit begint te sturen, onthult de piraat verborgen wapens en zet hij de achtervolging in. Je zult tegen hem moeten vechten om te ontsnappen!"
+  ],
+  [
+    "event_CONTACT_PIRATE_SALESMAN_c3_choice",
+    "(Slug) \"Kapitein: we kunnen aankoppelen, maar ik voel dat we er maar beter op kunnen rekenen ietsss te kopen...\""
+  ],
+  [
+    "event_CONTACT_PIRATE_SALESMAN_c4_choice",
+    "(Hacken) Schakel hun wapensysteem uit voordat je aankoppelt."
+  ],
+  [
+    "event_CONTACT_PIRATE_SALESMAN_c4_text",
+    "Zodra je hacksysteem klaar is, ontvang je een oproep: \"Wat heb je gedaan!? Je kunt een Federatieschip nooit vertrouwen! Hier, neem je 'gebruikelijke tol'. Ik zou echt ergens anders zaken moeten doen, tuig.\""
+  ],
+  [
+    "event_CONTACT_PIRATE_SALESMAN_text",
+    "Het schip antwoordt: \"Ja, we hebben een uitgebreide voorraad! Kom aan boord en bekijk onze waar!\""
+  ],
+  [
+    "event_DEMO_END_text",
+    "Gefeliciteerd, dat is het einde van de trainingssimulatie! Als laatste les zul je ervaren hoe het is om door een sterkere vijand te worden vernietigd. Dit is een onvoltooide versie van het krachtigste schip van de Rebellenvloot, maar het zou nog steeds voldoende moeten zijn om jouw nietige schip te vernietigen. En we hebben ook je motoren uitgeschakeld, dus proberen weg te vluchten heeft geen zin."
+  ],
+  [
+    "event_DOCK_BOMB_SALESMAN_c1_choice",
+    "Koop wat raketten."
+  ],
+  [
+    "event_DOCK_BOMB_SALESMAN_c2_choice",
+    "Koop een bomlanceerder."
+  ],
+  [
+    "event_DOCK_BOMB_SALESMAN_c3_choice",
+    "Koop een raketwapen."
+  ],
+  [
+    "event_DOCK_BOMB_SALESMAN_c4_choice",
+    "Koop niets."
+  ],
+  [
+    "event_DOCK_BOMB_SALESMAN_c4_text",
+    "\"Ah, jammer om te horen! Goede reis.\" Zodra je weer aan het roer staat, wordt je schip door een reeks explosies opgeschud. Het piratenschip heeft zijn wapens ingeschakeld!"
+  ],
+  [
+    "event_DOCK_BOMB_SALESMAN_text",
+    "Aan boord word je ontvangen door een mens in een voortreffelijk pak. \"Welkom op mijn schip! We zijn gespecialiseerd in allerlei soorten explosieven. Kan ik je ergens voor interesseren?\""
+  ],
+  [
+    "event_DOCK_DRONE_SALESMAN_c1_choice",
+    "Koop wat droneonderdelen."
+  ],
+  [
+    "event_DOCK_DRONE_SALESMAN_c2_choice",
+    "Koop een droneontwerp."
+  ],
+  [
+    "event_DOCK_DRONE_SALESMAN_c3_choice",
+    "Koop een verbetering voor het dronesysteem."
+  ],
+  [
+    "event_DOCK_DRONE_SALESMAN_c6_choice",
+    "Koop niets."
+  ],
+  [
+    "event_DOCK_DRONE_SALESMAN_c6_text",
+    "\"Ah, jammer om te horen! Goede reis.\" Zodra je weer aan het roer staat, wordt je schip door een reeks explosies opgeschud. Het piratenschip heeft zijn wapens ingeschakeld! Je ontvangt een bericht: \"Je moet de tijd van anderen niet verspillen, kapitein!\""
+  ],
+  [
+    "event_DOCK_DRONE_SALESMAN_text",
+    "Aan boord word je ontvangen door een mens in een voortreffelijk pak. \"Welkom op mijn schip! We zijn gespecialiseerd in allerlei soorten drones. Kan ik je ergens voor interesseren?\""
+  ]
+]

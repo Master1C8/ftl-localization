@@ -1,0 +1,242 @@
+[
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c1_choice",
+    "Simplemente disparar contra el sistema de defensa desde lejos."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c2_choice",
+    "(Arma iónica) Desactivar el sistema de defensa."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c2_text",
+    "Usas tus armas iónicas para desactivar el cañón el tiempo suficiente para que sus equipos de reparación lo arreglen. Te envían un mensaje: \"¡Nunca había visto un arma así! Gracias por tu ayuda. Por favor, acepta esta recompensa\"."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c3_choice",
+    "(Camuflaje) Usar el camuflaje para desactivar el sistema."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c3_text",
+    "Usas el camuflaje de tu nave para intentar que el sistema de defensa no pueda fijar el blanco. Sin embargo, antes de que logres desactivarlo sin peligro, el camuflaje se agota y no te queda más opción que destruir el satélite. Nadie resulta herido, pero no parecen satisfechos con tu solución."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c4_choice",
+    "(Camuflaje mejorado) Usar el camuflaje para desactivar el sistema."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c4_text",
+    "Usas el camuflaje de tu nave para impedir que el sistema de defensa fije el blanco. Una vez cerca, te apresuras a desactivarlo sin dañarlo. El trabajo fue algo descuidado, pero lo agradecen y ofrecen una recompensa."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c5_choice",
+    "(Camuflaje avanzado) Usar el camuflaje para desactivar el sistema."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c5_text",
+    "El camuflaje avanzado de tu nave te permite acercarte al sistema de defensa sin problemas. Una vez cerca, logras desactivarlo sin peligro. Te agradecen la ayuda y ofrecen una recompensa."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c6_choice",
+    "(Tripulante engi) Reparar su sistema de puntería a distancia."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c6_text",
+    "Tu tripulante logra corregir a distancia el fallo de la IA defensiva, lo que permite al equipo de reparación acercarse y terminar el trabajo. La estación te da las gracias y una recompensa."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_choice",
+    "Prometer ayuda."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_text",
+    "Consideras tus opciones."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c2_choice",
+    "Dejarlos a su suerte."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c2_text",
+    "No puedes ayudarlos, así que te preparas para seguir adelante."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_text",
+    "La señal de socorro proviene de una pequeña estación espacial que orbita un planeta deshabitado. Su sistema de defensa por satélite se descontroló y el equipo de reparación no puede acercarse sin recibir disparos. Buscan ayuda para arreglarlo o desactivarlo."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_LIST_1_text",
+    "Tu tripulación intenta mantener el orden entre la multitud, pero la situación empeora rápidamente. Casi enloquecidos de miedo, los infectados toman herramientas mineras y se enfrentan a tu tripulación, obligándola a retirarse a toda prisa. Apenas logran escapar ilesos, pero no se puede decir lo mismo de los dirigentes de la colonia. Te marchas enseguida."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_LIST_2_c0_clone",
+    "Como tu tripulante sigue con vida y trabajando para encontrar una cura, crear un clon que continúe contigo en el viaje infringiría las normas de la Federación."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_LIST_2_text",
+    "Ante la amenaza visible de tus armas, los infectados se calman lo suficiente para que establezcas una cuarentena rudimentaria. Sin embargo, antes de irte, alguien de tu tripulación presenta síntomas de infección. No tienes más opción que dejar a tu tripulante en la estación, con la esperanza de que pronto encuentren una cura. Te marchas antes de que se enfermen más tripulantes."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_c1_choice",
+    "Enviar a tu tripulación a ayudar a controlar a la multitud."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_c2_choice",
+    "Ignorar su petición y seguir adelante."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_c2_text",
+    "Por desgracia, tu misión es demasiado importante y no quieres arriesgar a tu tripulación. Te preparas para seguir adelante."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_c3_choice",
+    "(Tripulante roca) Enviar a tu tripulante roca a impedir un motín."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_c3_text",
+    "Es poco probable que el impresionante sistema inmunitario de tu tripulante roca sea vulnerable a un virus humano, así que le ordenas ir. Logra intimidar a los trabajadores el tiempo suficiente para que las fuerzas de la colonia establezcan una cuarentena. Sus dirigentes ofrecen una recompensa y aseguran que intentarán encontrar una cura cuanto antes."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_c4_choice",
+    "(Tripulante engi) Enviar a tu engi a calmar a los infectados."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_c4_text",
+    "Sin temor a contraer la enfermedad, tu tripulante engi ayuda a tranquilizar y organizar a los humanos infectados. Sus amplios conocimientos de fisiología humana los calman y aceptan la cuarentena con la esperanza de que pronto se encuentre una cura. Los dirigentes de la colonia ofrecen una recompensa por ayudar a evitar un incidente desagradable."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_c5_c1_text",
+    "\"¡Muchísimas gracias! No tenemos fondos para contratar ayuda externa, y a nuestro personal le habría tomado semanas descubrirlo. ¡Toma esto como pago!\"."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_c5_c2_choice",
+    "(Dispersión de robots médicos engi) Usar los nanorrobots médicos para acelerar la distribución de la cura."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_c5_c2_text",
+    "Reconfiguras el sistema de dispersión de nanorrobots de tu nave. En cuestión de minutos, todos los trabajadores están curados. Sus dirigentes apenas pueden creer lo que lograste. Te ofrecen lo que pueden como pago."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_c5_choice",
+    "(Enfermería avanzada) Usar tu enfermería para ayudar a sintetizar una cura."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_c5_text",
+    "Tus computadoras médicas de grado militar aíslan fácilmente la causa del virus: una espora desconocida hasta ahora que salió a la luz durante las excavaciones. Pronto puedes informar a los dirigentes de la colonia que lograste desarrollar una cura mediante ingeniería inversa."
+  ],
+  [
+    "event_DISTRESS_STATION_DISEASE_text",
+    "Localizas una colonia minera humana cercana en la que una enfermedad desconocida se ha propagado con virulencia. Están estableciendo una cuarentena para contenerla, pero estalló un motín."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_CREW_1_c0_clone",
+    "El clon de tu tripulante sale tambaleándose de la sala de clonación, con un nuevo respeto por las llamas."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_CREW_1_text",
+    "Envías a tu tripulación a la estación. Por desgracia, apenas entran, el fuego rompe la contención de las celdas de combustible de la estación. Intentas acoplarte enseguida y recuperar a tu tripulación, pero alguien pierde la vida en el infierno antes de que lo consigas."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_CREW_2_text",
+    "Tu tripulación contiene valientemente el fuego el tiempo suficiente para que parte del personal científico escape, pero parece una batalla perdida. Pronto ordenas la retirada. Las pocas personas que lograron salvar están consternadas, pero agradecidas. Las dejarás en la próxima estación."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_RESCUE_1_text",
+    "Localizas la mayor concentración de formas de vida y colocas la nave junto a la estación. Antes de que puedas empezar a evacuar a los sobrevivientes, una enorme explosión parte la estación. Tu nave sale despedida y algunos escombros atraviesan el casco. Observas sin poder hacer nada cómo los últimos sobrevivientes perecen al derrumbarse la estación."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_RESCUE_2_text",
+    "Te colocas junto a la estación y abres un corte en su casco. Logras rescatar a unos pocos sobrevivientes, pero muchos más mueren. Una de las personas rescatadas ofrece unirse a tu tripulación y dejas al resto en una estación cercana."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c1_choice",
+    "Enviar a tu tripulación en una lanzadera para ayudar a apagar el incendio."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c2_choice",
+    "Acoplarse e intentar rescatar a los sobrevivientes."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c3_choice",
+    "Irse."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c3_text",
+    "Cortas las comunicaciones con frialdad y te preparas para partir. Tu tripulación parece molesta, pero le aseguras que no se podía hacer nada."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c4_c1_choice",
+    "Contactar a los sobrevivientes."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c4_c1_text",
+    "Con la mayor parte del incendio bajo control, el personal científico puede ayudar a asegurar la estación. Te ofrece su más sincero agradecimiento y una generosa recompensa."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c4_choice",
+    "(Tripulante roca) Enviar a tu tripulante roca."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c4_text",
+    "Tu soldado roca atraviesa la esclusa y se lanza directamente al fuego. Nunca habías visto a alguien tan grande moverse tan rápido. Dispersa todo el agente extintor que puede en el corazón del incendio y, al final, las llamas empiezan a apagarse."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c5_c1_text",
+    "Te expresan su más sincero agradecimiento; sin tu ayuda, la estación sin duda habría quedado destruida. Te transfieren una pequeña recompensa y, además, un esquema de dron."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c5_choice",
+    "(Dron de reparación) Enviar tu dron de reparación al incendio."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c5_text",
+    "Envías el dron de reparación y este apaga los incendios metódicamente. Una vez que ha avanzado un poco, el resto de tu tripulación ayuda a asegurar la estación."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_text",
+    "Encuentras el origen de la llamada de socorro: una pequeña estación de investigación. Parece que un pequeño incendio de laboratorio se descontroló y amenaza con destruir la estación. Su sistema contra incendios no responde."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_LOOT_1_text",
+    "Decides que no vale la pena salvar a la nave pirata y disparas varias salvas contra su casco, provocando que la nave se despresurice y se desintegre. Te acercas para saquear los restos."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_LOOT_2_text",
+    "Decides que no vale la pena salvar a la nave pirata y disparas varias salvas contra su casco. Antes de que puedas recuperar chatarra de los restos, otra nave pirata aparece en el radar. Quizá vieron lo que hiciste o quizá quieran quedarse con el botín, pero, sea cual sea la razón, ¡están cargando sus armas!"
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_SHOOT_1_text",
+    "Haces unos disparos cuidadosos, pero dejas al descubierto una veta mineral que reacciona violentamente con tu arma. Una onda expansiva te empuja hacia atrás mientras los escombros golpean tu casco. Cuando recuperas el control, descubres que queda muy poco de la nave."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_SHOOT_2_text",
+    "Disparas varias salvas contra la roca, que empieza a temblar y desmoronarse. Sin escudos, la nave pirata recibe bastantes golpes, pero al final logra liberarse. Te agradecen la ayuda."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c1_choice",
+    "Intentar liberar la nave disparando contra las rocas."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c2_choice",
+    "Destruir y saquear la nave. Solo son piratas."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c3_choice",
+    "(Arma de rayo) Cortar con cuidado para liberar la nave."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c3_text",
+    "Usas tu rayo para hacer unos cortes precisos en el asteroide. La nave da un breve impulso y la roca se desmorona. Te agradecen y ofrecen parte de los recursos que han recolectado."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c4_choice",
+    "(Dron de rayo) Hacer que tu dron corte para liberar la nave."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c4_text",
+    "Programas el dron para que trabaje con cuidado alrededor de la nave atrapada. En poco tiempo, la nave logra salir fácilmente de su prisión. Te agradecen y ofrecen parte de los recursos que han recolectado."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_text",
+    "Llegas a la baliza de auxilio cerca de un pequeño cinturón de asteroides y encuentras una nave con insignias piratas parcialmente aplastada entre dos rocas grandes. Debía de estar explotando el cinturón de forma ilegal sin el equipo adecuado."
+  ]
+]

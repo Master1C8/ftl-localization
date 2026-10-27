@@ -1,0 +1,418 @@
+[
+  [
+    "ACH_SECTOR_5_name",
+    "Baru Pemanasan"
+  ],
+  [
+    "ACH_SECTOR_5_desc",
+    "Capai sektor 5."
+  ],
+  [
+    "ACH_SECTOR_8_name",
+    "Pangkalan Federasi dalam Jangkauan"
+  ],
+  [
+    "ACH_SECTOR_8_desc",
+    "Capai sektor 8."
+  ],
+  [
+    "ACH_WIN_EASY_name",
+    "Kemenangan Federasi (Mudah)"
+  ],
+  [
+    "ACH_WIN_EASY_desc",
+    "Kalahkan bos pada tingkat Mudah."
+  ],
+  [
+    "ACH_WIN_NORMAL_name",
+    "Kemenangan Federasi (Normal)"
+  ],
+  [
+    "ACH_WIN_NORMAL_desc",
+    "Kalahkan bos pada tingkat Normal."
+  ],
+  [
+    "ACH_UNLOCK_ALL_name",
+    "Armada Milik Sendiri"
+  ],
+  [
+    "ACH_UNLOCK_ALL_desc",
+    "Buka tata letak Tipe A untuk setiap kapal yang dapat dimainkan."
+  ],
+  [
+    "ACH_SCRAP_name",
+    "Aturan Kesepuluh: Keserakahan Itu Abadi"
+  ],
+  [
+    "ACH_SCRAP_desc",
+    "Kumpulkan 10.000 rongsokan secara total dari semua permainan."
+  ],
+  [
+    "ACH_SHIPS_name",
+    "Panglima Perang"
+  ],
+  [
+    "ACH_SHIPS_desc",
+    "Kalahkan 1000 kapal secara total dari semua permainan."
+  ],
+  [
+    "ACH_NO_UPGRADES_name",
+    "Tak butuh peningkatan sialan!"
+  ],
+  [
+    "ACH_NO_UPGRADES_desc",
+    "Capai sektor 5 tanpa peningkatan sistem/reaktor."
+  ],
+  [
+    "ACH_PACIFIST_name",
+    "Saatnya bermain cinta damai!"
+  ],
+  [
+    "ACH_PACIFIST_desc",
+    "Capai sektor 5 tanpa melepaskan tembakan, menggunakan drone penyerang, atau berteleportasi."
+  ],
+  [
+    "ACH_NO_REPAIR_name",
+    "Bermodal Nekat dan Doa"
+  ],
+  [
+    "ACH_NO_REPAIR_desc",
+    "Capai sektor 5 tanpa melakukan perbaikan di toko."
+  ],
+  [
+    "ACH_NO_MISSILES_name",
+    "Balistofobia"
+  ],
+  [
+    "ACH_NO_MISSILES_desc",
+    "Capai sektor 8 tanpa menggunakan rudal/bom."
+  ],
+  [
+    "ACH_NO_DRONES_name",
+    "Teknofobia"
+  ],
+  [
+    "ACH_NO_DRONES_desc",
+    "Capai sektor 8 tanpa menggunakan drone."
+  ],
+  [
+    "ACH_NO_BUYING_name",
+    "Hidup dari Hasil Alam"
+  ],
+  [
+    "ACH_NO_BUYING_desc",
+    "Capai sektor 8 tanpa membeli di toko (Perbaikan diperbolehkan)."
+  ],
+  [
+    "ACH_NO_DEATH_name",
+    "Tak Ada Awak Tumbal di Sini"
+  ],
+  [
+    "ACH_NO_DEATH_desc",
+    "Capai sektor 8 tanpa kehilangan awak."
+  ],
+  [
+    "ACH_BURNING_name",
+    "Ada yang hanya ingin melihat kapal terbakar"
+  ],
+  [
+    "ACH_BURNING_shortname",
+    "Bakar Mereka Habis"
+  ],
+  [
+    "ACH_BURNING_desc",
+    "Buat setiap petak kapal musuh terbakar secara bersamaan."
+  ],
+  [
+    "ACH_BAD_DODGING_name",
+    "Peluang Sekecil Debu Antariksa"
+  ],
+  [
+    "ACH_BAD_DODGING_desc",
+    "Gagal mengelak dari 5 tembakan berturut-turut dengan mesin yang mendapat daya penuh dan telah ditingkatkan maksimal."
+  ],
+  [
+    "ACH_ONE_VOLLEY_name",
+    "Mereka tak sempat menyadarinya"
+  ],
+  [
+    "ACH_ONE_VOLLEY_desc",
+    "Gunakan augmentasi Pemantik Awal Senjata untuk menghancurkan kapal musuh dalam satu rentetan sebelum musuh sempat menembak sekali pun."
+  ],
+  [
+    "ACH_BOARDING_DRONE_name",
+    "TUJUAN PENYERBUAN TERCAPAI"
+  ],
+  [
+    "ACH_BOARDING_DRONE_desc",
+    "Buat satu drone penyerbu membunuh 4 awak di satu kapal."
+  ],
+  [
+    "ACH_INVADE_SHIP_name",
+    "Autopilot Tepercaya"
+  ],
+  [
+    "ACH_INVADE_SHIP_desc",
+    "Kalahkan kapal musuh saat seluruh awak Anda berada di dalamnya."
+  ],
+  [
+    "ACH_SLICE_DICE_name",
+    "Iris dan Cincang"
+  ],
+  [
+    "ACH_SLICE_DICE_desc",
+    "Kenai setiap ruangan kapal dengan setidaknya satu berkas dalam waktu kurang dari 5 detik."
+  ],
+  [
+    "ACH_SUFFOCATE_name",
+    "Menang dengan Membuat Sesak"
+  ],
+  [
+    "ACH_SUFFOCATE_desc",
+    "Kuras oksigen (tingkat keseluruhan kurang dari 5 persen) dari kapal musuh yang bermusuhan dan bukan kapal otomatis."
+  ],
+  [
+    "ACH_UNITED_FEDERATION_name",
+    "Federasi Bersatu"
+  ],
+  [
+    "ACH_UNITED_FEDERATION_desc",
+    "Miliki enam jenis alien berbeda secara bersamaan di Kapal Penjelajah Kestrel."
+  ],
+  [
+    "ACH_FULL_ARSENAL_name",
+    "Persenjataan Lengkap"
+  ],
+  [
+    "ACH_FULL_ARSENAL_desc",
+    "Pasang 11 sistem di Kapal Penjelajah Kestrel secara bersamaan."
+  ],
+  [
+    "ACH_TOUGH_SHIP_name",
+    "Kapal Kecil yang Tangguh"
+  ],
+  [
+    "ACH_TOUGH_SHIP_desc",
+    "Dengan Kapal Penjelajah Kestrel, perbaiki kapal hingga pulih sepenuhnya saat HP-nya hanya tersisa 1."
+  ],
+  [
+    "ACH_ENERGY_SHIELDS_name",
+    "Perisai Bertahan"
+  ],
+  [
+    "ACH_ENERGY_SHIELDS_desc",
+    "Hancurkan sebuah kapal sebelum kapal itu berhasil menembus Perisai Zoltan."
+  ],
+  [
+    "ACH_ENERGY_POWER_name",
+    "Sudah kukerahkan seluruh dayanya, Kapten!"
+  ],
+  [
+    "ACH_ENERGY_POWER_desc",
+    "Dengan Kapal Penjelajah Zoltan, miliki 29 daya pada sistem secara bersamaan."
+  ],
+  [
+    "ACH_ENERGY_MANPOWER_name",
+    "Tenaga Awak"
+  ],
+  [
+    "ACH_ENERGY_MANPOWER_desc",
+    "Capai sektor 5 tanpa meningkatkan reaktor Kapal Penjelajah Zoltan."
+  ],
+  [
+    "ACH_STEALTH_DESTROY_name",
+    "Burung Pemangsa"
+  ],
+  [
+    "ACH_STEALTH_DESTROY_desc",
+    "Hancurkan kapal berkondisi penuh dalam satu kali penyamaran dengan Kapal Penjelajah Siluman."
+  ],
+  [
+    "ACH_STEALTH_AVOID_name",
+    "Pergeseran Fase"
+  ],
+  [
+    "ACH_STEALTH_AVOID_desc",
+    "Dengan Kapal Penjelajah Siluman, hindari 9 poin kerusakan dalam satu kali penyamaran."
+  ],
+  [
+    "ACH_STEALTH_TACTICAL_name",
+    "Pendekatan Taktis"
+  ],
+  [
+    "ACH_STEALTH_TACTICAL_desc",
+    "Dengan Kapal Penjelajah Siluman, capai sektor 8 tanpa melompat ke suar yang memiliki bahaya lingkungan."
+  ],
+  [
+    "ACH_ROBOTIC_name",
+    "Peperangan Robotik"
+  ],
+  [
+    "ACH_ROBOTIC_desc",
+    "Dengan Kapal Penjelajah Engi, operasikan 3 drone secara bersamaan."
+  ],
+  [
+    "ACH_ONLY_DRONES_name",
+    "Nyaris tak perlu menggerakkan jari"
+  ],
+  [
+    "ACH_ONLY_DRONES_desc",
+    "Dengan Kapal Penjelajah Engi, hancurkan kapal musuh hanya menggunakan drone (tanpa senjata)."
+  ],
+  [
+    "ACH_IONED_name",
+    "Senjatanya... Sudah berhenti"
+  ],
+  [
+    "ACH_IONED_desc",
+    "Buat 4 sistem atau subsistem musuh terkena ion secara bersamaan saat menggunakan Kapal Penjelajah Engi."
+  ],
+  [
+    "ACH_ROCK_FIRE_name",
+    "Di sini terasa panas, ya?"
+  ],
+  [
+    "ACH_ROCK_FIRE_desc",
+    "Buat awak Anda membunuh musuh yang terbakar di kapal musuh tersebut saat menggunakan Kapal Penjelajah Rock."
+  ],
+  [
+    "ACH_ROCK_MISSILES_name",
+    "Drone Pertahanan Tak Dapat Berbuat Apa-apa!"
+  ],
+  [
+    "ACH_ROCK_MISSILES_shortname",
+    "Hujan Rudal"
+  ],
+  [
+    "ACH_ROCK_MISSILES_desc",
+    "Saat menggunakan Kapal Penjelajah Rock, hancurkan kapal musuh yang mengerahkan drone pertahanan hanya dengan rudal."
+  ],
+  [
+    "ACH_ROCK_CRYSTAL_name",
+    "Leluhur"
+  ],
+  [
+    "ACH_ROCK_CRYSTAL_desc",
+    "Temukan sektor rahasia dengan Kapal Penjelajah Rock."
+  ],
+  [
+    "ACH_MANTIS_CREW_DEAD_name",
+    "Jangan sisakan tawanan!"
+  ],
+  [
+    "ACH_MANTIS_CREW_DEAD_desc",
+    "Bunuh awak 20 kapal paling lambat di sektor 6 dengan Kapal Penjelajah Mantis."
+  ],
+  [
+    "ACH_MANTIS_SLAUGHTER_name",
+    "Hei, kalian anjing kudisan!"
+  ],
+  [
+    "ACH_MANTIS_SLAUGHTER_desc",
+    "Bunuh 5 awak musuh dalam satu pertempuran tanpa mengalami kerusakan lambung atau kehilangan awak saat menggunakan Kapal Penjelajah Mantis."
+  ],
+  [
+    "ACH_MANTIS_SURVIVOR_name",
+    "Pertarungan Hidup Mati"
+  ],
+  [
+    "ACH_MANTIS_SURVIVOR_desc",
+    "Saat menggunakan Kapal Penjelajah Mantis, bunuh musuh terakhir dengan awak terakhir Anda di kapal musuh."
+  ],
+  [
+    "ACH_SLUG_VISION_name",
+    "Kami Sudah di Posisi!"
+  ],
+  [
+    "ACH_SLUG_VISION_desc",
+    "Saat menggunakan Kapal Penjelajah Slug, lihat setiap ruangan kapal musuh tanpa sensor yang berfungsi."
+  ],
+  [
+    "ACH_SLUG_NEBULA_name",
+    "Rumahku Istanaku"
+  ],
+  [
+    "ACH_SLUG_NEBULA_desc",
+    "Lompat ke 30 lokasi nebula sebelum sektor 8."
+  ],
+  [
+    "ACH_SLUG_BIO_name",
+    "Sinar Disintegrasi"
+  ],
+  [
+    "ACH_SLUG_BIO_desc",
+    "Saat menggunakan Kapal Penjelajah Slug, bunuh 3 awak musuh dengan satu tembakan Berkas Antibio."
+  ],
+  [
+    "ACH_FED_PATIENCE_name",
+    "Ahli Kesabaran"
+  ],
+  [
+    "ACH_FED_PATIENCE_desc",
+    "Gunakan hanya Berkas Artileri untuk menghancurkan kapal musuh tanpa mengalami kerusakan lambung."
+  ],
+  [
+    "ACH_FED_DIPLOMACY_name",
+    "Kekebalan Diplomatik"
+  ],
+  [
+    "ACH_FED_DIPLOMACY_desc",
+    "Saat menggunakan Kapal Penjelajah Federasi, gunakan awak Anda dalam 4 pilihan peristiwa khusus berwarna biru paling lambat di sektor 5."
+  ],
+  [
+    "ACH_FED_UPGRADE_name",
+    "Penguasaan Artileri"
+  ],
+  [
+    "ACH_FED_UPGRADE_desc",
+    "Capai sektor 5 dengan Kapal Penjelajah Federasi tanpa meningkatkan sistem Senjata."
+  ],
+  [
+    "ACH_CRYSTAL_SHARD_name",
+    "Manisnya Balas Dendam"
+  ],
+  [
+    "ACH_CRYSTAL_SHARD_desc",
+    "Hancurkan kapal musuh dengan pecahan dari augmentasi Pembalasan Kristal (khusus Kapal Penjelajah Crystal)."
+  ],
+  [
+    "ACH_CRYSTAL_LOCKDOWN_name",
+    "Tak Bisa Lolos"
+  ],
+  [
+    "ACH_CRYSTAL_LOCKDOWN_desc",
+    "Saat menggunakan Kapal Penjelajah Crystal, jebak 4 awak musuh dalam satu ruangan dengan kemampuan Makhluk Kristalin atau Bom Penguncian."
+  ],
+  [
+    "ACH_CRYSTAL_CLASH_name",
+    "Benturan Para Raksasa"
+  ],
+  [
+    "ACH_CRYSTAL_CLASH_desc",
+    "Hancurkan 10 kapal Rock (perompak juga dihitung) dengan Kapal Penjelajah Crystal."
+  ],
+  [
+    "ACH_LANIUS_ADVANCED_name",
+    "Penguasaan Lanjutan"
+  ],
+  [
+    "ACH_LANIUS_ADVANCED_desc",
+    "Aktifkan Peretasan, Kendali Pikiran, dan Baterai secara bersamaan."
+  ],
+  [
+    "ACH_LANIUS_SCRAP_name",
+    "Penimbun Rongsokan"
+  ],
+  [
+    "ACH_LANIUS_SCRAP_desc",
+    "Miliki setidaknya 600 rongsokan di penyimpanan kapal."
+  ],
+  [
+    "ACH_LANIUS_OXYGEN_name",
+    "Tekanan Kabin Hilang"
+  ],
+  [
+    "ACH_LANIUS_OXYGEN_desc",
+    "Capai sektor 8 tanpa tingkat oksigen keseluruhan kapal melebihi 20 persen (dimulai setelah lompatan pertama)."
+  ]
+]

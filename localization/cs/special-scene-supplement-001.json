@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "locale": "cs",
+  "status": "reviewed",
+  "supplement": "localization-assets/special-scenes-supplement-001.json",
+  "supplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "glossarySha256": "713acbb77327d80b4ceace6f2b29b38fbe5ebc1a3064a735c37ba524545304d0",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "cases": [
+    {
+      "id": "ftl-humanitis-cult-wordplay",
+      "reviewed": true,
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[350]/text()",
+          "target": "Narazíte na lidskou civilní loď, která se chystá opustit sektor. Ozve se vám: „Mizíme odsud! Nějaký kult tu blábolil o šíření nemoci zvané humanitida. Násilím se dostali na naši palubu a snažili se otevřít všechny přechodové komory. Řvali při tom: ‚Buďte očištěni!‘ To už nikde není bezpečno?“"
+        }
+      ],
+      "understandingAndEffect": "Accepted existing humanitida: the fictional disease name combines the recognizable human- stem for Human with the Czech disease suffix -itida. This is a cult accusation inside civilian quoted speech, not an established diagnosis. Lidskou identifies the Human victims; cult members are the forcible boarders and attempt, rather than complete, opening all airlocks. The plural narrative quotation preserves the source collective agency.",
+      "identityAndAdapterContract": "Display-only scalar text. Keep text_NOTHING_LANIUS_6 and its stable ID, the NOTHING_LANIUS textList references and repeated list weights exactly. No comparison/input/lookup key or XML/control change. Existing static adapter replaces only the display field.",
+      "positiveAcceptance": [
+        "Humanitida reads as a coined Human-related illness in the cult report.",
+        "Násilím se dostali na naši palubu assigns the boarding to the cult; snažili se otevřít všechny retains attempt and all airlocks.",
+        "The civilian question and shouted purification quotation remain complete."
+      ],
+      "negativeAcceptance": [
+        "Do not describe a proven epidemic or a real medical diagnosis.",
+        "Do not reverse civilian/cult agency, claim completed opening or omit all airlocks.",
+        "Do not replace the wordplay with an unqualified generic disease."
+      ],
+      "contextRoots": [
+        "data/dlcEvents_anaerobic.xml#/FTL[1]/textList[3]"
+      ],
+      "runtimeStatus": "not-run"
+    }
+  ],
+  "knownSourceFindingDisposition": {
+    "TH-SOURCE-001": "Adjudicated by shared supplement: Czech source-faithful wording and original controls retained; native-engine effect unverified. No owner decision pending."
+  },
+  "reviewBoundary": "Actual author read of complete English paragraph, existing Czech field and actual XML root. No changed target; no independent review or full semantic coverage claimed.",
+  "pending": [
+    "Include supplement and this decision as hashed components in the next immutable independent packet and any final static ZIP.",
+    "Add all eight mandatoryAdditionalIds from supplement to the next regression/closure selector.",
+    "Runtime/visual/fonts not-run."
+  ]
+}

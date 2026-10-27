@@ -1,0 +1,214 @@
+[
+  [
+    "event_LANIUS_BOARDERS_PDS_LIST_1_text",
+    "Setelah pertempuran kecil Anda berakhir, pertempuran di sekitar mereda dan tim pertahanan planet menghubungi Anda. \"Maaf Anda terseret dalam pertempuran itu, pendatang. Berapa pun monster yang kami ledakkan di angkasa, mereka terus berdatangan. Kami bisa memperbaiki kapal Anda.\""
+  ],
+  [
+    "event_LANIUS_BOARDERS_PDS_LIST_2_text",
+    "Anda menghabisi penyerang dengan bantuan Baterai Antikapal, tetapi pertempuran masih berkecamuk di kejauhan. Sebaiknya Anda pergi sebelum terseret lagi."
+  ],
+  [
+    "event_LANIUS_DEAD_CREW_1_text",
+    "Tidak ada lagi tanda kehidupan di kapal itu. Anda mengambil bahan-bahan yang berguna darinya."
+  ],
+  [
+    "event_LANIUS_DEAD_CREW_6_text",
+    "Setelah Lanius dibereskan, Anda dapat mengambil bahan bakar dari penyimpanan. Anda juga mengambil rongsokan sebanyak mungkin."
+  ],
+  [
+    "event_LANIUS_DEAD_CREW_7_text",
+    "Kini kapal Lanius sudah bebas dari musuh, dan Anda menggeledahnya. Akhirnya Anda menemukan tawanan yang menawarkan diri untuk bergabung dengan awak Anda."
+  ],
+  [
+    "event_LANIUS_DEAD_CREW_8_text",
+    "Anda menemukan skema drone di kapal mereka. Tanpa awak yang menghalangi, Anda bisa memasangnya di kapal sendiri."
+  ],
+  [
+    "event_LANIUS_DESTROYED_1_text",
+    "Kapal itu meledak, meninggalkan sejumlah rongsokan yang berguna."
+  ],
+  [
+    "event_LANIUS_DESTROYED_4_text",
+    "Kapal itu meledak, menyingkap muatan logam yang belum diolah. Anda mengumpulkan banyak rongsokan."
+  ],
+  [
+    "event_LANIUS_DISTRESS_EMPTY_text",
+    "Anda tiba di lokasi sinyal darurat dengan siap bertarung, tetapi sekilas tempat itu sama sekali kosong. Sinyalnya berasal dari satelit plastik kecil yang mengorbit sebuah bulan. Pesan yang diputar berulang-ulang menjelaskan bahwa para pemukim baru-baru ini meninggalkan wilayah itu akibat ancaman Lanius. Anda tidak menemukan tanda permukiman lain di sekitar."
+  ],
+  [
+    "event_LANIUS_DISTRESS_TOOLATE_text",
+    "Saat tiba di suar, Anda segera mencari sumber panggilan darurat. Di tengah pencarian, sinyal itu padam. Saat itulah Anda melihat armada kecil kapal pemulung yang menyerap puing-puing dari pertempuran besar di dekat sana. Anda bertanya-tanya dari mana sinyal darurat itu berasal, tetapi memutuskan untuk tidak mengambil risiko dengan mendesak armada tersebut."
+  ],
+  [
+    "event_LANIUS_DISTRESS_TRAP_text",
+    "Anda terlambat — apa pun yang tadinya memancarkan sinyal darurat dari sistem ini juga menarik kapal Lanius, selain kapal Anda. Setelah melahap sasaran semula, Lanius mengalihkan perhatian ke kapal Anda."
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_c1_choice",
+    "Pindai kapal untuk mencari makhluk hidup."
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_c1_text",
+    "Saat Anda memindai kapal itu, frekuensi pemindaian membangunkan awak Lanius dari hibernasi — dan mereka kelaparan akan bahan mentah!"
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_c2_choice",
+    "Nyalakan senjata untuk menyerang."
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_c3_choice",
+    "Selidiki kapal itu."
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_text",
+    "Anda mendeteksi kapal Lanius yang melayang di sektor ini. Lambungnya tidak rusak, dan tampaknya kapal itu dimatikan."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c1_choice",
+    "Abaikan kapal itu."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c2_choice",
+    "(Awak Lanius) Kirim seorang awak Lanius untuk menjarah sumber daya dari kapal itu."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c2_text",
+    "Awak Anda berhasil mengambil sejumlah sumber daya tanpa membangunkan awak yang sedang berhibernasi."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c3_choice",
+    "Bergeraklah hati-hati mengitari kapal itu dan ambil bahan dari lambungnya sebisa mungkin."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c4_choice",
+    "(Kemudi Lanjutan) Aktifkan pilot otomatis untuk mengupas kapal itu dengan aman."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c4_text",
+    "Komputer menyamakan rotasi dan kecepatan dengan kapal sasaran, dan Anda memanfaatkan kesempatan itu untuk mengumpulkan sisa rongsokan sebisa mungkin tanpa membangunkan awak Lanius. Hasilnya melimpah!"
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_text",
+    "Kapal itu tampaknya dorman. Kemungkinan ada Lanius di dalamnya, tetapi mereka mungkin sedang berhibernasi hingga kapal mendekati bahan-bahan baru."
+  ],
+  [
+    "event_LANIUS_DORMANT_PILOT_1_text",
+    "Saat Anda melayang mendekati kapal itu, kemampuan mengemudi Anda tidak sesuai dengan niat Anda — kapal Lanius menyala, kelaparan akan bahan mentah!"
+  ],
+  [
+    "event_LANIUS_DORMANT_PILOT_2_text",
+    "Dengan kikuk Anda berhasil melepaskan beberapa pelat lambung sebelum terpaksa mundur agar tidak bertabrakan."
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_1_text",
+    "Anda menyalakan senjata, dan kapal Lanius pun merespons dengan melakukan hal yang sama! Bersiaplah bertarung."
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_2_c1_choice",
+    "Selidiki kapal itu."
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_2_c2_choice",
+    "Hancurkan dan ambil rongsokannya."
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_2_c2_text",
+    "Begitu senjata Anda mengunci kapal mereka, kapal itu terbangun... mereka pasti sedang berhibernasi lalu terbangun oleh ancaman bahaya!"
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_2_text",
+    "Anda menyalakan senjata, tetapi tidak mendapat respons."
+  ],
+  [
+    "event_LANIUS_ESCAPE_1_text",
+    "Kapal Lanius mulai menyiapkan penggerak FTL untuk melompat. Tampaknya mereka tidak ingin bertarung lagi."
+  ],
+  [
+    "event_LANIUS_ESCAPE_2_text",
+    "Pemindai menunjukkan kapal Lanius sedang bersiap melompat. Jangan biarkan mereka lolos!"
+  ],
+  [
+    "event_LANIUS_FIGHT_ASTEROID_text",
+    "Suar ini tampaknya dipasang di dalam medan asteroid untuk mengakses permukiman tambang. Namun, separuh permukiman itu telah dibongkar oleh sejumlah pemulung Lanius. Pengawal militer mereka mendekat untuk mengusir Anda."
+  ],
+  [
+    "event_LANIUS_FIGHT_PULSAR_text",
+    "Tampaknya ada semacam stasiun penelitian di dekat pulsar, meski sulit dipastikan karena sebagian stasiun itu sudah meleleh. Kapal Lanius yang sedang menggerogotinya bergerak untuk mencegat Anda, sama sekali tidak menyadari ancaman denyut elektromagnetik."
+  ],
+  [
+    "event_LANIUS_FREE_STUFF_text",
+    "Anda menemukan kapal Lanius yang rusak parah. Kapal itu langsung melompat pergi begitu melihat Anda. Saat memeriksa sekitar, Anda menemukan sejumlah kapal otomatis Pemberontak yang hancur. Pertempurannya pasti dahsyat. Anda mengambil rongsokan yang tersisa."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_END_text",
+    "Tampaknya Lanius tidak tertarik pada cadangan bahan bakar stasiun, dan masih banyak bahan bakar tersisa. Anda mengambil sebanyak yang dapat ditampung kapal lalu bersiap melompat ke suar berikutnya."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_1_text",
+    "Panel kapal Anda tiba-tiba dipenuhi peringatan — lambung bocor! Lanius tadi berada di platform, dan kini sudah masuk ke kapal Anda. Sebuah kapal penjelajah yang bersembunyi muncul!"
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_2_text",
+    "Jeda singkat yang tampak menjanjikan ternyata menjadi jebakan Lanius... peringatan pertama berupa ledakan di ruang mesin, disusul deteksi kapal Lanius dalam jangkauan sensor sesaat kemudian!"
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_c2_choice",
+    "(Sensor Ditingkatkan) Pindai lagi dengan sensitivitas maksimum."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_c2_text",
+    "Anda melakukan pemindaian tambahan yang lebih terfokus dan menemukan bahan bakar tak bertuan di salah satu platform pengisian tambahan."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_c3_choice",
+    "(Sensor Lanjutan) Pindai lagi dengan sensitivitas maksimum."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_c3_text",
+    "Anda melakukan pemindaian tambahan yang lebih terfokus dan menemukan bahan bakar serta komponen drone tak bertuan di salah satu platform pengisian tambahan."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_text",
+    "Tidak ada yang menjawab panggilan Anda. Anda melakukan pemindaian dan mendapati stasiun ini baru-baru ini ditinggalkan, tak diragukan lagi akibat ancaman Lanius. Anda menguras cadangan bahan bakarnya sebelum pergi."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c1_choice",
+    "Panggil platform itu dan coba berkomunikasi."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c1_text",
+    "Sistem komunikasi Anda mengeluarkan bunyi melengking, lalu siaran tiba-tiba terputus. Platform itu mendadak bergerak, dan ternyata merupakan kapal Lanius!"
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_c1_choice",
+    "Kirim sinyal untuk mengisi bahan bakar."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_c2_choice",
+    "(Pintu Tahan Ledakan) Amankan pintu tahan ledakan — lebih baik berjaga-jaga saat merapat."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_c2_text",
+    "Pintu yang diperkuat menyelamatkan Anda dari upaya penyergapan Lanius. Mereka berkerumun di sekitar pintu dan lambung, mencoba melahap kapal Anda. Dengan dingin, Anda membasmi mereka satu per satu menggunakan jajaran senjata, lalu menguasai stasiun dan mengambil cadangan bahan bakarnya."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_choice",
+    "Merapat ke platform."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_text",
+    "Kapal Anda memasuki salah satu tempat berlabuh di stasiun pengisian bahan bakar, lega bisa beristirahat."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c3_choice",
+    "Abaikan platform itu."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c3_text",
+    "Anda membiarkan platform itu dan bersiap melompat."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_text",
+    "Anda mendeteksi platform pengisian bahan bakar di dekat suar, tetapi sinyal siarannya kacau dan pesannya tidak dapat dipahami."
+  ]
+]

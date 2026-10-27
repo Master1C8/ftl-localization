@@ -1,0 +1,214 @@
+[
+  [
+    "event_LANIUS_BOARDERS_PDS_LIST_1_text",
+    "Az összecsapásod után elcsitul a harc, és a bolygó védelmi csapata jelentkezik. „Sajnáljuk, hogy belekeveredtél ebbe a harcba, idegen. Akárhány ilyen szörnyeteget lövünk le, csak jönnek tovább. Rendbe tudjuk hozni a hajódat.”"
+  ],
+  [
+    "event_LANIUS_BOARDERS_PDS_LIST_2_text",
+    "A hajóelhárító üteg segítségével végzel támadóddal, de a távolban tovább dúl a csata. Jobb távozni, mielőtt újra belerángatnak."
+  ],
+  [
+    "event_LANIUS_DEAD_CREW_1_text",
+    "A hajón már nincsenek életjelek. Kiszeded belőle a hasznos anyagokat."
+  ],
+  [
+    "event_LANIUS_DEAD_CREW_6_text",
+    "A laniusokkal végezve ki tudod venni az üzemanyagot a raktárból. Annyi ócskavasat is elviszel, amennyit csak bírsz."
+  ],
+  [
+    "event_LANIUS_DEAD_CREW_7_text",
+    "Most, hogy a lanius hajón már nincsenek ellenségek, átkutatod. Végül egy foglyot találsz, aki felajánlja, hogy csatlakozik a legénységedhez."
+  ],
+  [
+    "event_LANIUS_DEAD_CREW_8_text",
+    "Dróntervet találsz a hajójukon. Mivel nincs legénység, amely megállítana, telepítheted a sajátodra."
+  ],
+  [
+    "event_LANIUS_DESTROYED_1_text",
+    "A hajó felrobban, és hasznos ócskavas marad utána."
+  ],
+  [
+    "event_LANIUS_DESTROYED_4_text",
+    "A hajó felrobban, feltárva feldolgozatlan fémrakományát. Jelentős mennyiségű ócskavasat gyűjtesz be."
+  ],
+  [
+    "event_LANIUS_DISTRESS_EMPTY_text",
+    "Harcra készen érkezel a vészjelzés helyére, de első pillantásra teljesen üresnek tűnik. A jel egy hold körül keringő kis műanyag műholdból érkezik. Egy ismétlődő üzenet szerint a telepesek a lanius fenyegetés miatt nemrég elhagyták a térséget. A közelben semmi más nem utal településre."
+  ],
+  [
+    "event_LANIUS_DISTRESS_TOOLATE_text",
+    "A jeladóhoz érve gyorsan megpróbálod megkeresni a segélyhívás forrását. Keresés közben a jel kialszik. Ekkor veszed észre a gyűjtögető hajók kis flottáját, amely a közelben egy nagy csata törmelékét nyeli el. Óhatatlanul eltűnődsz, honnan jöhetett a vészjelzés, de úgy döntesz, nem kockáztatod meg, hogy nyomást gyakorolj a flottára."
+  ],
+  [
+    "event_LANIUS_DISTRESS_TRAP_text",
+    "Elkéstél: bármi küldte is egykor a vészjelzést ebből a rendszerből, rajtatok kívül egy lanius hajót is idevonzott. Miután elfogyasztották eredeti célpontjukat, a laniusok a ti hajótokra fordítják a figyelmüket."
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_c1_choice",
+    "Életformák után szkenneljük a hajót."
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_c1_text",
+    "Miközben a hajót szkenneled, a szkennelés frekvenciái felébresztik a lanius legénységet a hibernációból, ők pedig nyersanyagra éhesek!"
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_c2_choice",
+    "Bekapcsoljuk a fegyvereket a támadáshoz."
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_c3_choice",
+    "Megvizsgáljuk a hajót."
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_text",
+    "Egy ebben a szektorban sodródó lanius hajót észleltél. A hajótest sértetlen, és úgy tűnik, a hajó ki van kapcsolva."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c1_choice",
+    "Nem foglalkozunk a hajóval."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c2_choice",
+    "(Lanius legénység) Átküldünk egy lanius legénységi tagot, hogy kifossza a hajó erőforrásait."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c2_text",
+    "Legénységi tagodnak sikerül némi erőforrást begyűjtenie anélkül, hogy felébresztené a hibernáló legénységet."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c3_choice",
+    "Óvatosan a hajó körül manőverezünk, és leszedünk annyi anyagot a hajótestéről, amennyit tudunk."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c4_choice",
+    "(Fejlett kormányzás) Bekapcsoljuk a robotpilótát, hogy biztonságosan kifosszuk a hajót."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c4_text",
+    "A számítógép a célhajó forgásához és sebességéhez igazodik, te pedig kihasználod az alkalmat, és begyűjtöd a maradék ócskavasat anélkül, hogy felébresztenéd a lanius legénységet. Kiváló a zsákmány!"
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_text",
+    "Úgy tűnik, a hajó nyugalmi állapotban van. Valószínűleg vannak laniusok a fedélzeten, de talán hibernálnak, amíg a hajó új anyagok közelébe nem kerül."
+  ],
+  [
+    "event_LANIUS_DORMANT_PILOT_1_text",
+    "Ahogy a hajó felé sodródsz, kormányosi tudásod nem ér fel a szándékaidhoz: a lanius hajó bekapcsol, nyersanyagra éhesen!"
+  ],
+  [
+    "event_LANIUS_DORMANT_PILOT_2_text",
+    "Ügyetlenül ugyan, de sikerül leszedned néhány hajótestlemezt, mielőtt kénytelen lennél visszavonulni, hogy ne kockáztass ütközést."
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_1_text",
+    "Bekapcsolod a fegyvereidet, mire a lanius hajó is így tesz! Készülj a harcra."
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_2_c1_choice",
+    "Megvizsgáljuk a hajót."
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_2_c2_choice",
+    "Elpusztítjuk, és ócskavasat gyűjtünk belőle."
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_2_c2_text",
+    "Amint a hajójukra állítod a fegyvereid célzását, felébred... Biztosan hibernáltak, és a veszély ébresztette fel őket!"
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_2_text",
+    "Bekapcsolod a fegyvereidet, de nem kapsz választ."
+  ],
+  [
+    "event_LANIUS_ESCAPE_1_text",
+    "A lanius hajó elkezdi előkészíteni FTL-hajtóművét az ugrásra. Úgy tűnik, már nem akarnak harcolni."
+  ],
+  [
+    "event_LANIUS_ESCAPE_2_text",
+    "A szkennerek szerint a lanius hajó ugrásra készül. Ne hagyd elmenekülni őket!"
+  ],
+  [
+    "event_LANIUS_FIGHT_ASTEROID_text",
+    "Úgy tűnik, ezt a jeladót azért helyezték az aszteroidamezőbe, hogy elérhető legyen egy bányásztelep. A telep felét azonban már szétszedte egy csapat lanius gyűjtögető. Katonai kíséretük közelebb jön, hogy elijesszen."
+  ],
+  [
+    "event_LANIUS_FIGHT_PULSAR_text",
+    "Valamiféle kutatóállomás lehet a pulzár közelében, bár nehéz megállapítani, mert egy része megolvadt. A rajta dolgozó lanius hajó elindul az elfogásodra, mit sem sejtve az elektromágneses impulzusok veszélyéről."
+  ],
+  [
+    "event_LANIUS_FREE_STUFF_text",
+    "Egy súlyosan sérült lanius hajóra bukkansz. Amint meglát, elugrik. Körülnézve több elpusztított lázadó automata hajót fedezel fel. Nagy csata lehetett. Ócskavasat gyűjtesz a maradványokból."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_END_text",
+    "Úgy tűnik, a laniusokat nem érdekelték az állomás üzemanyag-tartalékai, és még jócskán maradt üzemanyag. Elveszel annyit, amennyi a hajódra fér, és készülsz a következő jeladóhoz ugrani."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_1_text",
+    "A hajód műszerfala hirtelen tele lesz figyelmeztetésekkel: lék a hajótesten! Laniusok voltak a platformon, most pedig már a te hajódon vannak. Egy rejtőző cirkáló bukkan elő!"
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_2_text",
+    "Ami rövid pihenőnek indult, lanius csapdának bizonyul... Az első figyelmeztetés egy robbanás a gépházadban, majd pillanatokkal később egy lanius hajó kerül az érzékelők hatósugarába!"
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_c2_choice",
+    "(Továbbfejlesztett érzékelők) Újra szkennelünk, maximális érzékenységgel."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_c2_text",
+    "Újabb, célzottabb szkennelést végzel, és az egyik kiegészítő töltőplatformon gazdátlan üzemanyagot találsz."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_c3_choice",
+    "(Fejlett érzékelők) Újra szkennelünk, maximális érzékenységgel."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_c3_text",
+    "Újabb, célzottabb szkennelést végzel, és az egyik kiegészítő töltőplatformon gazdátlan üzemanyagot és drónalkatrészeket találsz."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_text",
+    "Senki sem válaszol a hívásaidra. Szkenneléssel kideríted, hogy az állomást nemrég hagyták el, kétségkívül a lanius fenyegetés miatt. Távozás előtt kiüríted az üzemanyag-tartalékaikat."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c1_choice",
+    "Hívjuk a platformot, és megpróbálunk kommunikálni."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c1_text",
+    "Sivítás hallatszik a kommunikációs rendszeredből, majd az adás hirtelen megszakad. A platform váratlanul megmozdul: valójában egy lanius hajó!"
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_c1_choice",
+    "Jelezzük, hogy tankolni szeretnénk."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_c2_choice",
+    "(Páncélajtók) Biztosítjuk a páncélajtókat: dokkoláskor jobb az óvatosság."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_c2_text",
+    "Megerősített ajtóid megmentenek a laniusok rajtaütési kísérletétől. Az ajtók és a hajótest köré gyűlnek, és megpróbálják elfogyasztani a hajódat. Hidegvérrel, egyenként végzel velük a fegyverzeteddel, majd átveszed az állomás irányítását, és elviszed az üzemanyag-tartalékait."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_choice",
+    "Dokkolunk a platformnál."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_text",
+    "Hajód beáll a töltőállomás egyik dokkjába; jólesik a pihenő."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c3_choice",
+    "Nem foglalkozunk a platformmal."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c3_text",
+    "Békén hagyod a platformot, és ugráshoz készülsz."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_text",
+    "Töltőplatformot észlelsz a jeladó közelében, de a sugárzott jele torz, és nem tudod kivenni az üzenetet."
+  ]
+]

@@ -1,0 +1,402 @@
+[
+  [
+    "keycap_leftmeta",
+    "ЛІВИЙ META"
+  ],
+  [
+    "keycap_leftshift",
+    "ЛІВИЙ SHIFT"
+  ],
+  [
+    "keycap_leftsuper",
+    "ЛІВИЙ SUPER"
+  ],
+  [
+    "keycap_menu",
+    "МЕНЮ"
+  ],
+  [
+    "keycap_numlock",
+    "NUM LOCK"
+  ],
+  [
+    "keycap_pagedown",
+    "PAGE DOWN"
+  ],
+  [
+    "keycap_pageup",
+    "PAGE UP"
+  ],
+  [
+    "keycap_pause",
+    "PAUSE"
+  ],
+  [
+    "keycap_power",
+    "ЖИВЛЕННЯ"
+  ],
+  [
+    "keycap_printscreen",
+    "PRNT SCRN"
+  ],
+  [
+    "keycap_right",
+    "ПРАВОРУЧ"
+  ],
+  [
+    "keycap_rightalt",
+    "ПРАВИЙ ALT"
+  ],
+  [
+    "keycap_rightcontrol",
+    "ПРАВИЙ CTRL"
+  ],
+  [
+    "keycap_rightmeta",
+    "ПРАВИЙ META"
+  ],
+  [
+    "keycap_rightshift",
+    "ПРАВИЙ SHIFT"
+  ],
+  [
+    "keycap_rightsuper",
+    "ПРАВИЙ SUPER"
+  ],
+  [
+    "keycap_scrolllock",
+    "SCROLL LOCK"
+  ],
+  [
+    "keycap_space",
+    "ПРОБІЛ"
+  ],
+  [
+    "keycap_sysrq",
+    "SYS RQ"
+  ],
+  [
+    "keycap_tab",
+    "TAB"
+  ],
+  [
+    "keycap_undo",
+    "UNDO"
+  ],
+  [
+    "keycap_up",
+    "УГОРУ"
+  ],
+  [
+    "stats_shipbest",
+    "РЕКОРДИ КОРАБЛІВ"
+  ],
+  [
+    "stats_topscores",
+    "НАЙКРАЩІ РЕЗУЛЬТАТИ"
+  ],
+  [
+    "stats_achievements",
+    "ДОСЯГНЕННЯ"
+  ],
+  [
+    "stats_stats",
+    "СТАТИСТИКА"
+  ],
+  [
+    "defeated_stat",
+    "Переможено кораблів"
+  ],
+  [
+    "beacons_stat",
+    "Досліджено маяків"
+  ],
+  [
+    "scrap_stat",
+    "Зібрано брухту"
+  ],
+  [
+    "crew_stat",
+    "Найнято членів екіпажу"
+  ],
+  [
+    "most_defeated_stat",
+    "Найбільше переможених кораблів"
+  ],
+  [
+    "most_beacons_stat",
+    "Найбільше досліджених маяків"
+  ],
+  [
+    "most_scrap_stat",
+    "Найбільше зібраного брухту"
+  ],
+  [
+    "most_crew_stat",
+    "Найбільше найнятих членів екіпажу"
+  ],
+  [
+    "total_defeated_stat",
+    "Усього переможено кораблів"
+  ],
+  [
+    "total_beacons_stat",
+    "Усього досліджено маяків"
+  ],
+  [
+    "total_scrap_stat",
+    "Усього зібрано брухту"
+  ],
+  [
+    "total_crew_stat",
+    "Усього найнято членів екіпажу"
+  ],
+  [
+    "crew_evasions",
+    "Ухилень за штурвалом"
+  ],
+  [
+    "crew_repairs",
+    "Ремонтів"
+  ],
+  [
+    "crew_kills",
+    "Убивств у бою"
+  ],
+  [
+    "crew_jumps",
+    "Пережито стрибків"
+  ],
+  [
+    "crew_masteries",
+    "Опановано навичок"
+  ],
+  [
+    "most_crew_evasions",
+    "Найбільше ухилень за штурвалом"
+  ],
+  [
+    "most_crew_repairs",
+    "Найбільше ремонтів"
+  ],
+  [
+    "most_crew_kills",
+    "Найбільше вбивств у бою"
+  ],
+  [
+    "most_crew_jumps",
+    "Найбільше пережитих стрибків"
+  ],
+  [
+    "most_crew_masteries",
+    "Найбільше опанованих навичок"
+  ],
+  [
+    "records_heading",
+    "Рекорди за гру:"
+  ],
+  [
+    "crew_heading",
+    "Рекорди екіпажу:"
+  ],
+  [
+    "stats_heading",
+    "Статистика гри:"
+  ],
+  [
+    "total_heading",
+    "Загалом:"
+  ],
+  [
+    "final_score",
+    "Підсумковий рахунок"
+  ],
+  [
+    "total_games",
+    "Усього зіграно ігор"
+  ],
+  [
+    "total_victories",
+    "Усього перемог"
+  ],
+  [
+    "progression_heading",
+    "Загальний поступ:"
+  ],
+  [
+    "distance_heading",
+    "Подолання відстаней:"
+  ],
+  [
+    "skill_heading",
+    "Майстерність і спорядження:"
+  ],
+  [
+    "new_crew",
+    "Нове!"
+  ],
+  [
+    "new_achievement",
+    "Нове!"
+  ],
+  [
+    "new_score",
+    "Новий!"
+  ],
+  [
+    "type_a",
+    "Тип A"
+  ],
+  [
+    "type_b",
+    "Тип B"
+  ],
+  [
+    "type_c",
+    "Тип C"
+  ],
+  [
+    "ach_unlocked",
+    "Досягнення здобуто!"
+  ],
+  [
+    "layout_unlocked",
+    "Компонування розблоковано!"
+  ],
+  [
+    "ship_unlocked",
+    "Корабель розблоковано!"
+  ],
+  [
+    "ach_easy",
+    "Здобуто на ЛЕГКІЙ складності"
+  ],
+  [
+    "ach_normal",
+    "Здобуто на ЗВИЧАЙНІЙ складності"
+  ],
+  [
+    "ach_hard",
+    "Здобуто на ВИСОКІЙ складності"
+  ],
+  [
+    "victory",
+    "Перемога"
+  ],
+  [
+    "advanced",
+    "Розширена"
+  ],
+  [
+    "easy",
+    "Легка"
+  ],
+  [
+    "normal",
+    "Звичайна"
+  ],
+  [
+    "hard",
+    "Висока"
+  ],
+  [
+    "new_high",
+    "Новий рекорд!"
+  ],
+  [
+    "list_tutorial",
+    "Це список кораблів. Тут можна переглянути всі свої досягнення та поступ у розблокуванні всіх ігрових кораблів."
+  ],
+  [
+    "list_tutorial_2_demo",
+    "Оскільки це лише демоверсія FTL, додаткові кораблі розблокувати не можна. Але в повній версії є 10 ігрових кораблів, кожен із кількома унікальними компонуваннями."
+  ],
+  [
+    "hangar_frame_ship",
+    "КОРАБЕЛЬ"
+  ],
+  [
+    "hangar_frame_layout",
+    "КОМПОНУВАННЯ"
+  ],
+  [
+    "hangar_frame_crew",
+    "ЕКІПАЖ"
+  ],
+  [
+    "hangar_achievements_title",
+    "Виконайте 2 для компонування B"
+  ],
+  [
+    "hangar_advanced_title",
+    "Вміст Advanced Edition"
+  ],
+  [
+    "start_button",
+    "ПОЧАТИ"
+  ],
+  [
+    "hangar_exit_button",
+    "ГОЛОВНЕ МЕНЮ"
+  ],
+  [
+    "easy_button",
+    "ЛЕГКА"
+  ],
+  [
+    "easy_title",
+    "Легка складність"
+  ],
+  [
+    "easy_text",
+    "Більші нагороди брухтом і слабші згенеровані вороги."
+  ],
+  [
+    "normal_button",
+    "ЗВИЧАЙНА"
+  ],
+  [
+    "normal_title",
+    "Звичайна складність"
+  ],
+  [
+    "hard_button",
+    "ВИСОКА"
+  ],
+  [
+    "hard_title",
+    "Висока складність"
+  ],
+  [
+    "advanced_on_button",
+    "УВІМКНЕНО"
+  ],
+  [
+    "advanced_on_title",
+    "Розширений вміст"
+  ],
+  [
+    "advanced_on_text",
+    "Нові системи, зброя, іншопланетний вид та багато іншого! Рекомендовано досвідченим гравцям."
+  ],
+  [
+    "advanced_on_demo_text",
+    "НЕДОСТУПНО В ДЕМОВЕРСІЇ"
+  ],
+  [
+    "advanced_off_button",
+    "ВИМКНЕНО"
+  ],
+  [
+    "advanced_off_title",
+    "Базовий вміст"
+  ],
+  [
+    "advanced_off_text",
+    "Базова версія ігрового досвіду Faster Than Light."
+  ],
+  [
+    "ship_rename_button",
+    "ПЕРЕЙМЕНУВАТИ"
+  ]
+]

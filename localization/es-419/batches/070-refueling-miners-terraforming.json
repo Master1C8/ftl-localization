@@ -1,0 +1,262 @@
+[
+  [
+    "event_FUELING_STATION_NORMAL_LIST_2_c1_choice",
+    "Robarlo."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_2_c1_text",
+    "Si tomas el combustible, al menos no caerá en manos rebeldes. Rompes el contenedor y accedes a lo que queda de las reservas de combustible."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_2_c2_choice",
+    "La guerra no justifica abandonar los valores. Lo dejas en paz."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_2_text",
+    "La plataforma automatizada parece dañada. Probablemente puedas robar todo el combustible que quede."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_3_c1_choice",
+    "Atracar y reabastecerte rápidamente."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_3_c2_choice",
+    "Mantenerte bien lejos de la estación y seguir adelante."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_3_c2_text",
+    "Te alejas de la estación. Al poco tiempo, unas explosiones silenciosas provocan la implosión de los tanques despresurizados."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_3_text",
+    "La plataforma parece estar averiada y podría incendiarse en cualquier momento."
+  ],
+  [
+    "event_FUELING_STATION_PIRATE_LIST_1_c1_choice",
+    "Esperar a que terminen."
+  ],
+  [
+    "event_FUELING_STATION_PIRATE_LIST_1_c1_text",
+    "¡Al atracar con la plataforma de reabastecimiento, se produce una explosión en tu sala de motores! ¡Las luces de advertencia parpadean en tu nave mientras los piratas de la estación invaden tu nave!"
+  ],
+  [
+    "event_FUELING_STATION_PIRATE_LIST_1_c2_choice",
+    "(Puertas blindadas) Sellar las puertas blindadas; nunca se es demasiado precavido al estar atracado."
+  ],
+  [
+    "event_FUELING_STATION_PIRATE_LIST_1_c2_text",
+    "Tus cierres de seguridad frustran a los piratas ocultos en la estación, y el intento de emboscada se convierte en un tiroteo contra blancos fáciles. Tomas el control de la estación y sus reservas de combustible."
+  ],
+  [
+    "event_FUELING_STATION_PIRATE_LIST_1_text",
+    "Atracas e indicas al personal de la estación de combustible que empiece el reabastecimiento."
+  ],
+  [
+    "event_FUELING_STATION_PIRATE_LIST_2_text",
+    "La estación de reabastecimiento te recibe en uno de sus muelles, ¡y cuando los llamas se produce una explosión en tu sala de motores! ¡Mientras evalúas los daños, detectas una nave pirata que se aproxima rápidamente!"
+  ],
+  [
+    "event_FUELING_STATION_c1_choice",
+    "Atracar con la plataforma de reabastecimiento."
+  ],
+  [
+    "event_FUELING_STATION_c2_choice",
+    "Ignorar la plataforma de reabastecimiento."
+  ],
+  [
+    "event_FUELING_STATION_text",
+    "Una pequeña plataforma orbita cerca de esta baliza. Parece una especie de estación de combustible y transmite alegremente precios razonables en todo un espectro de frecuencias e idiomas."
+  ],
+  [
+    "event_HELP_MINERS_1_1_text",
+    "Agradecen tu generosidad y ofrecen algo de chatarra a cambio."
+  ],
+  [
+    "event_HELP_MINERS_1_2_text",
+    "Te agradecen y ofrecen que su personal de ingeniería repare parte del casco de tu nave."
+  ],
+  [
+    "event_HELP_MINERS_1_3_text",
+    "Te agradecen y ofrecen que su personal de ingeniería intente mejorar tu reactor."
+  ],
+  [
+    "event_HELP_MINERS_2_1_text",
+    "\"Vaya. Esto ayudará mucho a nuestros esfuerzos. Déjame ver qué puedo reunir para ofrecerte.\" Entregan algo de chatarra y hacen que su equipo intente reparar parte de tu casco."
+  ],
+  [
+    "event_HELP_MINERS_2_2_text",
+    "\"Vaya. Esto ayudará mucho a nuestros esfuerzos.\" Ofrecen que su personal de ingeniería repare tu nave y mejore tu reactor."
+  ],
+  [
+    "event_HELP_MINERS_2_3_text",
+    "\"Vaya. Esto ayudará mucho a nuestros esfuerzos. Qué podría ofrecerte por las molestias...\" Al cabo de un tiempo, entregan una mejora auxiliar para que la instales en tu nave."
+  ],
+  [
+    "event_HELP_MINERS_c1_c1_choice",
+    "Darles los 5 misiles solicitados."
+  ],
+  [
+    "event_HELP_MINERS_c1_c2_choice",
+    "Darles 15 misiles."
+  ],
+  [
+    "event_HELP_MINERS_c1_c3_choice",
+    "Rechazar."
+  ],
+  [
+    "event_HELP_MINERS_c1_c3_text",
+    "\"Lo entiendo. Buena suerte ahí afuera. Intentaremos arreglárnoslas con lo que tenemos.\""
+  ],
+  [
+    "event_HELP_MINERS_c1_choice",
+    "(Arma de misiles) Ofrecer resolver su problema lanzando un misil."
+  ],
+  [
+    "event_HELP_MINERS_c1_text",
+    "\"Aunque agradezco tu entusiasmo, tenemos ciertos protocolos para usar explosivos en el lugar de trabajo. Lanzar un arma de grado militar a nuestras minas no es exactamente lo que llamaría 'bien visto por el sindicato'.\""
+  ],
+  [
+    "event_HELP_MINERS_text",
+    "Encuentras una colonia minera en un asteroide. Te envían un mensaje de inmediato: \"Saludos. Nos hemos quedado sin explosivos para minería desde que los rebeldes bloquearon este sistema. ¿Tienen explosivos de sobra?\""
+  ],
+  [
+    "event_HIGH_SCAN_TERRAFORMING_1_text",
+    "Tras un escaneo completo del planeta, no encuentras vida. El equipo agradece la ayuda y está listo para trabajar. El personal científico de la estación tiene un talento especial para las unidades de soporte vital y ofrece mejorar tu sistema de oxígeno en agradecimiento."
+  ],
+  [
+    "event_HIGH_SCAN_TERRAFORMING_2_text",
+    "Un escaneo completo del planeta no revela señales de vida salvo una sola nave en la superficie. El equipo de terraformación te agradece la ayuda e intenta contactar a la nave. Justo cuando vas a marcharte de un salto, la nave despega y ataca. ¡Es pirata!"
+  ],
+  [
+    "event_HIGH_SCAN_TERRAFORMING_3_c1_c1_choice",
+    "Aceptar el soborno y marcharte."
+  ],
+  [
+    "event_HIGH_SCAN_TERRAFORMING_3_c1_c2_choice",
+    "Ofrecer pagarles para que al menos esperen hasta que se pueda estudiar el moho."
+  ],
+  [
+    "event_HIGH_SCAN_TERRAFORMING_3_c1_c2_text",
+    "Entran en razón y aceptan la oferta. El personal científico de la estación tiene un talento especial para las unidades de soporte vital y ofrece mejorar tu sistema de oxígeno como disculpa por su comportamiento."
+  ],
+  [
+    "event_HIGH_SCAN_TERRAFORMING_3_c1_c3_choice",
+    "Activar tus armas y exigir que se marchen de inmediato."
+  ],
+  [
+    "event_HIGH_SCAN_TERRAFORMING_3_c1_c3_text",
+    "Cortan las comunicaciones, pero puedes ver que han iniciado un procedimiento de evacuación."
+  ],
+  [
+    "event_HIGH_SCAN_TERRAFORMING_3_c1_choice",
+    "Decirles que se detengan. Toda vida es valiosa."
+  ],
+  [
+    "event_HIGH_SCAN_TERRAFORMING_3_c1_text",
+    "\"¡Pero nuestro sustento depende de este trabajo! ¿A quién le importa un moho insignificante? ¡Te pagaremos para que mires hacia otro lado!\""
+  ],
+  [
+    "event_HIGH_SCAN_TERRAFORMING_3_c2_choice",
+    "Dejarlos trabajar."
+  ],
+  [
+    "event_HIGH_SCAN_TERRAFORMING_3_text",
+    "Un escaneo completo del planeta revela un moho sencillo como única forma de vida presente. El equipo de terraformación afirma que solo la vida inteligente impediría sus planes, así que pueden comenzar el trabajo."
+  ],
+  [
+    "event_NORMAL_SCAN_TERRAFORMING_1_text",
+    "Parece que tus sensores no son más potentes que los del equipo de terraformación. Te disculpas y sigues tu camino."
+  ],
+  [
+    "event_NORMAL_SCAN_TERRAFORMING_2_text",
+    "¡Descubres que, al modular la señal de retroalimentación de tus sensores a la frecuencia exacta, puedes atravesar la atmósfera y realizar un escaneo completo!"
+  ],
+  [
+    "event_PIRATE_SALESMAN_c1_choice",
+    "Llamar a la nave."
+  ],
+  [
+    "event_PIRATE_SALESMAN_c2_choice",
+    "¡Atacarlo antes de que él ataque!"
+  ],
+  [
+    "event_PIRATE_SALESMAN_c3_choice",
+    "Prepararte rápidamente para marcharte de un salto."
+  ],
+  [
+    "event_PIRATE_SALESMAN_text",
+    "Una nave con emblemas piratas muy visibles orbita una luna cercana y transmite un mensaje sencillo que afirma tener equipo a la venta."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_1_c1_choice",
+    "Atacar a los rebeldes para ayudarlos a escapar."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_1_c1_text",
+    "Te acercas para atacar a la nave rebelde que los amenaza y los escáneres detectan que una batería antinave cercana ha fijado tu nave como blanco. ¡Esto está por ponerse intenso!"
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_1_c2_choice",
+    "Marcharte."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_1_c2_text",
+    "Te disculpas, pero no vale la pena correr el riesgo de atacar una estación rebelde."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_1_text",
+    "Encuentras el carguero desaparecido atracado en una estación rebelde. Les envías un mensaje de banda corta y descubres que los retienen contra su voluntad y los obligan a 'donar sus suministros al esfuerzo bélico'."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_2_c1_choice",
+    "Acercarte para examinar la estación."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_2_c2_choice",
+    "Permanecer cerca de la baliza."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_2_c2_text",
+    "Decides que no vale la pena dedicar tiempo a examinarla."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_2_text",
+    "Encuentras el carguero desaparecido atracado en una estación espacial vacía. Sin embargo, su bodega parece vacía y no hay señales evidentes de nadie en la nave ni en la estación. Todo parece abandonado."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_3_c1_choice",
+    "Darles las 4 unidades de combustible solicitadas."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_3_c1_text",
+    "\"Genial, gracias. Aquí tienen algo de chatarra por las molestias. Tengan cuidado ahí afuera.\""
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_3_c2_choice",
+    "Darles 1 de combustible."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_3_c2_text",
+    "\"Bueno, supongo que es mejor que nada. Gracias. Con suerte encontraremos una estación en la próxima baliza.\""
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_3_c3_choice",
+    "No darles nada."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_3_c3_text",
+    "\"Ya veo...\""
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_3_text",
+    "Encuentras el carguero desaparecido flotando cerca de la baliza. \"¡Gracias al cielo! Llevamos a la deriva aquí desde que usamos lo último de nuestro combustible para escapar de una incursión pirata.\""
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c1_choice",
+    "Ofrecer tu ayuda."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c1_text",
+    "\"Genial. Gracias por la ayuda. He marcado sus últimas coordenadas conocidas y enviado algunos suministros para ayudarles a llegar.\""
+  ]
+]

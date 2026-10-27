@@ -1,0 +1,210 @@
+[
+  [
+    "event_PIRATE_SUN_text",
+    "Tento maják byl umístěn příliš blízko veleobra třídy M! Loď se bude postupně přehřívat, dokud odsud neodletíte... nebo nezemřete. Pirát, který si nebezpečí slunce zřejmě nevšímá, vyráží do boje."
+  ],
+  [
+    "text_NOTHING_PIRATE_1",
+    "Hned po vašem příletu se za vámi odmaskuje malá loď. Okamžitě zapínáte štíty a zbraně, ale ona bez zájmu pokračuje po své dráze. Snažíte se uklidnit nervy."
+  ],
+  [
+    "text_NOTHING_PIRATE_2",
+    "Malá pirátská loď vám posílá zprávu: „To máte ale naleštěnou loď.“ Vypálíte varovný výstřel před její příď a ona odpoví: „Hej! Není třeba násilí! To byla jen poznámka...“"
+  ],
+  [
+    "text_NOTHING_PIRATE_3",
+    "Jediné, co je v dosahu skenerů, jsou staré opuštěné těžební zařízení a zásobovací stanice. Zdá se, že je nájezdníci důkladně vybrali."
+  ],
+  [
+    "text_NOTHING_PIRATE_4",
+    "Po příletu vás zaměří malá flotila lodí engiů a pošle zprávu: „Pirátství má negativní společenský dopad. Nepovoleno.“ Ujistíte je o svých poctivých úmyslech a nechají vás proletět."
+  ],
+  [
+    "text_PIRATE_BRIBER_1",
+    "Narazíte na piráta těsně pronásledujícího neidentifikovanou loď. Rychle od něj přijde zpráva: „Nepleťte se do tohohle boje a my se vám odměníme.“"
+  ],
+  [
+    "text_PIRATE_BRIBER_2",
+    "Neidentifikovaná loď je těžce poškozená a vesmírný pirát na ni stále útočí. Oběť začne vysílat nouzovou zprávu, ale pirát ji přeruší a nabídne vám podíl na kořisti, když zůstanete stranou."
+  ],
+  [
+    "text_PIRATE_BRIBER_3",
+    "Po dokončení skoku vám před přídí proletí raketa. Skeny rychle odhalí loď s pirátským označením pronásledující neznámé plavidlo. Pirát vás volá: „Sakra, společnost jsme nečekali. Nepleťte se do toho a můžete na tom vydělat.“"
+  ],
+  [
+    "text_PIRATE_CIVILIAN_1",
+    "Po příletu do soustavy spatříte pirátskou loď pronásledující civilní plavidlo. Na nouzové frekvenci zachytíte zprávy z civilní lodi."
+  ],
+  [
+    "text_PIRATE_CIVILIAN_2",
+    "Skenery ukazují, že nedaleko probíhá bitva. Zdá se, že někoho napadli vesmírní piráti."
+  ],
+  [
+    "text_PIRATE_CIVILIAN_3",
+    "Zaznamenáte dvě lodě, jedna pronásleduje druhou... Skenery ukazují, že pronásledovatel je pirát!"
+  ],
+  [
+    "text_PIRATE_CIVILIAN_4",
+    "V dosahu jsou jen dvě lodě a zdá se, že spolu bojují. Jedna z nich nese označení vesmírných pirátů."
+  ],
+  [
+    "text_PIRATE_CIVILIAN_5",
+    "Po příletu k dalšímu majáku vás ihned volá malý raketoplán. „Pomozte nám! Útočí na nás piráti!“"
+  ],
+  [
+    "text_PIRATE_CIVILIAN_6",
+    "Po výstupu ze skoku spatříte laserové výboje přicházející z druhé strany majáku. Vypadá to, že na někoho útočí piráti."
+  ],
+  [
+    "text_START_BEACON_PIRATE_1",
+    "Ještě před několika lety tato oblast kypěla obchodním ruchem. Nyní se hemží bandity a nájezdníky. Měli byste tu postupovat opatrně."
+  ],
+  [
+    "text_START_BEACON_PIRATE_2",
+    "Tuto poněkud odlehlou oblast uvrhl začátek povstání do chaosu. I v dobách míru ji stále sužovali piráti, ale nyní je operačním centrem bezpočtu pirátských flotil."
+  ],
+  [
+    "text_START_BEACON_PIRATE_3",
+    "Pokud jsou zprávy pravdivé, tuto oblast ovládají piráti už poměrně dlouho. Někteří obchodníci se stále pokoušejí obchodovat s několika zbývajícími osadami, ale podstupují při tom velké riziko."
+  ],
+  [
+    "text_START_BEACON_PIRATE_4",
+    "V tomto sektoru stále existuje několik planet přátelských k Federaci, ale neustále na ně útočí pirátské nájezdy. Je to nebezpečný sektor, takže buďte opatrní."
+  ],
+  [
+    "text_STORE_PIRATE_1",
+    "Na obrazovce je vidět několik malých lodí a málem zapnete zaměřování zbraní. Senzory však ukazují, že jsou to jen poctiví obchodníci. Piráti vás zřejmě pěkně znervóznili. Pošlete jim zprávu s dotazem na jejich zboží."
+  ],
+  [
+    "text_STORE_PIRATE_2",
+    "Nedaleko zaznamenáte centrum čilého ruchu. Velká korporace tu zřídila obchodní stanici, kterou hlídá několik dobře vyzbrojených lodí. Zdá se to být poměrně bezpečné místo pro opravy."
+  ],
+  [
+    "text_STORE_PIRATE_3",
+    "Přijímáte automatickou zprávu vysílanou v širokém pásmu: „Vítejte v naší skromné obchodní stanici a loděnici! Vítán je každý, ale zkuste nějakou neplechu a našich 152 satelitů s automatickými věžemi roztrhá vaši loď na kusy!“"
+  ],
+  [
+    "text_STORE_PIRATE_4",
+    "Nedaleko jsou na oběžné dráze dobře vyzbrojená transportní loď a letka stíhaček. Jejich důvěryhodností si nejste jistí, ale nemůžete si vybírat."
+  ],
+  [
+    "event_AUTO_CIVILIAN_c1_choice",
+    "Pomoci civilní lodi."
+  ],
+  [
+    "event_AUTO_CIVILIAN_c1_text",
+    "Zapínáte zbraně a pouštíte se do boje s automatickou lodí."
+  ],
+  [
+    "event_AUTO_CIVILIAN_c2_choice",
+    "Neplést se do toho."
+  ],
+  [
+    "event_AUTO_CIVILIAN_c2_text",
+    "Boj je zanese mimo bezprostřední dosah vašich skenerů."
+  ],
+  [
+    "event_AUTO_CIVILIAN_text",
+    "Narazíte na povstaleckou automatickou průzkumnou loď, která pronásleduje civilní plavidlo a střílí na něj."
+  ],
+  [
+    "event_AUTO_DEFENSE_ITEM_CLOAK_1_text",
+    "Loď hlídkuje po širokém obvodu oblasti, a tak se vám daří nepozorovaně přiblížit ke stanici."
+  ],
+  [
+    "event_AUTO_DEFENSE_ITEM_CLOAK_2_text",
+    "Než se přiblížíte dost na skenování stanice, automatická loď vás odhalí a vyrazí do útoku!"
+  ],
+  [
+    "event_AUTO_DEFENSE_ITEM_c1_choice",
+    "Zaútočit na automatickou loď a získat přístup ke skladu."
+  ],
+  [
+    "event_AUTO_DEFENSE_ITEM_c2_choice",
+    "Neprovokovat loď."
+  ],
+  [
+    "event_AUTO_DEFENSE_ITEM_c3_choice",
+    "(Maskování) Pokusit se zamaskovat a dostat se ke skladu."
+  ],
+  [
+    "event_AUTO_DEFENSE_ITEM_text",
+    "U malé povstalecké vesmírné stanice stojí na stráži pokročilá povstalecká automatická loď. Podle senzorů jde o skladovací plavidlo s vojenským materiálem."
+  ],
+  [
+    "event_AUTO_DEFENSE_MAP_SENSORS_1_text",
+    "Vaše vylepšené senzory dokážou na dálku získat přístup k veřejné radarové stanici a stáhnout z ní místní mapové údaje."
+  ],
+  [
+    "event_AUTO_DEFENSE_MAP_SENSORS_2_text",
+    "Automatická loď musí být na dálku propojena se stanicí; jakmile se pokusíte přihlásit, aktivuje se a vyrazí proti vám."
+  ],
+  [
+    "event_AUTO_DEFENSE_MAP_c1_choice",
+    "Zaútočit na automatickou loď a získat přístup k senzorové stanici."
+  ],
+  [
+    "event_AUTO_DEFENSE_MAP_c2_choice",
+    "Neprovokovat loď."
+  ],
+  [
+    "event_AUTO_DEFENSE_MAP_c3_choice",
+    "(Senzory) Pokusit se pomocí senzorů získat přístup k datům."
+  ],
+  [
+    "event_AUTO_DEFENSE_MAP_c4_choice",
+    "(Teleportér) Teleportovat se přímo na stanici a pokusit se tak vyhnout odhalení."
+  ],
+  [
+    "event_AUTO_DEFENSE_MAP_c4_text",
+    "Na palubě se posádce podaří získat přístup k archivovaným údajům dálkového skeneru a stáhnout je. Vaše mapa byla aktualizována."
+  ],
+  [
+    "event_AUTO_DEFENSE_MAP_text",
+    "Nedaleko zaznamenáte povstaleckou automatickou loď. Neútočí a zdá se, že hlídkuje kolem stanice dálkových senzorů."
+  ],
+  [
+    "event_AUTO_DEFENSE_RADAR_COMBAT_1_text",
+    "Váš bojový dron zaútočí na automatickou loď a pak ustoupí, čímž ji odláká. Rychle se přesunete k radarové stanici, abyste do ní získali přístup."
+  ],
+  [
+    "event_AUTO_DEFENSE_RADAR_COMBAT_2_text",
+    "Váš bojový dron opakovaně střílí na automatickou loď. Nedokáže prorazit její štíty, ale alespoň ji rozptýlí natolik, abyste získali přístup k radarové stanici."
+  ],
+  [
+    "event_AUTO_DEFENSE_RADAR_COMBAT_3_text",
+    "Než váš dron stačí zaútočit, automatická loď se aktivuje a sestřelí ho. Potom odhalí vaši loď a zamíří k vaší pozici."
+  ],
+  [
+    "event_AUTO_DEFENSE_RADAR_c1_choice",
+    "Přiblížit se ke stanici."
+  ],
+  [
+    "event_AUTO_DEFENSE_RADAR_c1_text",
+    "Loď se aktivuje a zaměří vás."
+  ],
+  [
+    "event_AUTO_DEFENSE_RADAR_c2_choice",
+    "Držet si odstup a počkat na nabití FTL pohonu."
+  ],
+  [
+    "event_AUTO_DEFENSE_RADAR_c3_choice",
+    "(Bojový dron) Vyslat dron, aby odlákal automatickou loď."
+  ],
+  [
+    "event_AUTO_DEFENSE_RADAR_text",
+    "Povstalecká automatická loď nečinně stojí u předsunuté povstalecké radarové stanice."
+  ],
+  [
+    "event_AUTO_HACKER_c2_choice",
+    "(Hackování) Odrazit vzdálený hackerský útok."
+  ],
+  [
+    "event_AUTO_HACKER_c2_text",
+    "Váš systém hackování automaticky odrazí digitální útok a vyrážíte do boje proti nepřátelské lodi."
+  ],
+  [
+    "event_AUTO_HACKER_text",
+    "Váš přílet vítá řada počítačových varování. Nedaleký povstalecký automatický průzkumník pomocí místního satelitu nasadil virus, který narušil váš systém štítů. Snad nezpůsobí další potíže, než průzkumníka zničíte."
+  ]
+]

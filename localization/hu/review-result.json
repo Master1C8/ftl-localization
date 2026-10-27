@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "kind": "independent-dependency-aware-correction-delta-review",
+  "locale": "hu",
+  "cycle": "diff-002",
+  "status": "clean",
+  "clean": true,
+  "reviewer": "hu_independent_diff_001",
+  "independentOfAuthor": true,
+  "reviewedAt": "2026-10-26T12:37:31.028449+00:00",
+  "manifestSha256": "fa7cbe45c73bc173fcde036218fde89921118fe4034803f6b0c7d63de61ccf44",
+  "unchangedManifest": true,
+  "componentsVerified": 147,
+  "reproduction": {
+    "command": "python3 -B localization/hu/generate-diff-002.py --verify",
+    "exitCode": 0,
+    "result": "verified;2 changed,2486 closure,10 new dependencies,12 exact delta,2005 mandatory,2003 retained mandatory"
+  },
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "glossarySha256": "83acdefc2d5d10b4ef6c05b0308f88258fcd6eeb9932a0d2b3d8bddaff06ba84",
+  "generatedSnapshot": "6c4d0640b351bb9f1ddabec90197b297ef1c30563f928405bb852d0ce89c8c8e",
+  "generatedManifestSha256": "bb94c330a8abed862d1b4399a5f40a1a0a128fb9ead4041e9e9965da7bf764b1",
+  "currentCanonicalInputBinding": {
+    "generatedManifestExact": true,
+    "authoredBatchFilesExact": 107,
+    "noExtraOrMissingBatches": true,
+    "glossarySnapshotsExact": true,
+    "specialSceneFilesExact": true
+  },
+  "coverage": {
+    "newCompleteSourceTargetPairsActuallyRead": 12,
+    "correctedPairsActuallyRead": 2,
+    "newDependencyPairsActuallyRead": 10,
+    "deltaAssignmentPairs": 12,
+    "priorCompletePairsActuallyRead": 2476,
+    "unchangedPriorPairsRetained": 2474,
+    "currentClosureWithActualOrVerifiedRetainedReadEvidence": 2486,
+    "currentClosurePairs": 2486,
+    "sourceTargetPairsRereadAutomatically": false,
+    "newXmlRootsActuallyRead": 8,
+    "priorGlossaryTermMeaningPairsRetained": 279,
+    "newGlossaryFullReread": false,
+    "receiptFile": "reviewer-read-receipt.json",
+    "receiptSha256": "043b55928b07c78b66f182a7f7abb466d610be8e0254c43986e98bc3d068543e"
+  },
+  "mandatoryRegression": {
+    "status": "clean",
+    "totalIds": 2005,
+    "unchangedCompletePairsVerifiedAgainstOwnPriorReceipts": 2003,
+    "correctedMandatoryPairsActuallyRead": 2,
+    "unreviewedIds": 0,
+    "explicitlyInvalidatedIds": [],
+    "retainedEvidenceBoundary": "Every retained source and target hash matches this reviewer’s actual diff-001 receipt; source topology, full non-target row fields, glossaries, scene decisions and regression inputs match the pinned prior evidence."
+  },
+  "closureRecipeReview": {
+    "status": "complete-for-current-bounded-corrections",
+    "previousRecipeRetained": true,
+    "exactDeltaVerified": true,
+    "newAntiPersonnelMatches": 9,
+    "newCrewSkillMatches": 24,
+    "allPriorFindingComparisonIdsIncluded": true,
+    "battleBlueprintAndTipCrewBindingVerified": true,
+    "retiredIds": [],
+    "explicitInvalidationIds": [],
+    "reasonNoBroaderInvalidation": "Only two fixed labels changed to approved terms. No character, source meaning, gameplay controls, placeholders, extraction, mapping or binding changed. Generic mercenary ability wording and unrelated készségesen matches remain valid; unchanged scene and concept evidence remains applicable."
+  },
+  "findingsFile": "findings.json",
+  "findingsSha256": "96d5135049fb193bc7630e603bd209228916a54ef71fa583d71d0ff32321aef2",
+  "findingCount": 0,
+  "resolvedFindingIds": [
+    "HU-DIFF-001",
+    "HU-DIFF-002"
+  ],
+  "knownSourceFindings": {
+    "count": 10,
+    "file": "inputs/known-source-findings.json",
+    "unchanged": true,
+    "disposition": "Retain faithful pinned meanings and exact controls; source/native questions remain visible and nonblocking only for this static text scope."
+  },
+  "runtime": "not-run",
+  "nativePronounExpansion": "future binding specified; not implemented or tested by this review",
+  "fonts": "not-run",
+  "visual": "not-run",
+  "textures": "not-produced; retained source-image mapping evidence does not establish target texture acceptance",
+  "releaseReadiness": "not-established",
+  "technicalBoundary": "Reviewer reproduced immutable packet and verified current authored/generated manifest binding. Parent reports repeated identical full build and verify-export; this static independent text review does not establish native/runtime correctness.",
+  "modelVerification": {
+    "threadId": "01a17820-74fd-73d2-86a2-9e578c51f475",
+    "parentThreadId": "01a1774b-264a-7962-afad-c0f7bbf3225b",
+    "agentPath": "/root/hu_independent_diff_001",
+    "model": "gpt-6.1-sol",
+    "reasoning": "high",
+    "provider": "openai",
+    "verificationTurnId": "01a17833-ed96-7601-a862-1aac6e5b258a",
+    "verifiedBeforeDeltaTargetRead": true,
+    "rollout": "/Users/antonkrutov/.codex/sessions/2026/10/26/rollout-2026-10-26T19-12-36-01a17820-74fd-73d2-86a2-9e578c51f475.jsonl",
+    "noNestedAgentOrExternalModelCalls": true
+  },
+  "usage": {
+    "baseline": {
+      "cutoff": "2026-10-26T12:25:13.234Z",
+      "usage": {
+        "input_tokens": 7872243,
+        "cached_input_tokens": 7636096,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 14427,
+        "reasoning_output_tokens": 4633,
+        "total_tokens": 7886670
+      }
+    },
+    "cutoff": "2026-10-26T12:36:28.155Z",
+    "deltaSinceBaseline": {
+      "input_tokens": 2448772,
+      "cached_input_tokens": 2436480,
+      "output_tokens": 4436,
+      "reasoning_output_tokens": 1287,
+      "total_tokens": 2453208
+    },
+    "cumulativeAtCutoff": {
+      "input_tokens": 10321015,
+      "cached_input_tokens": 10072576,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 18863,
+      "reasoning_output_tokens": 5920,
+      "total_tokens": 10339878
+    },
+    "method": "Own-session cumulative difference since supplied prior-assignment cutoff; each request counted once. Cached input is a subset of input and reasoning is a subset of output.",
+    "parentCoordinatorOrchestration": "Unknown to child; parent accounts separately.",
+    "unmeasuredTail": "Report-writing call, final response and any later reporting/platform overhead after cutoff excluded; not zero."
+  },
+  "authorship": "Only new receipt/findings/review-result files under diff-002 written. Frozen components, corpus, checkpoints, Git and UI unchanged."
+}

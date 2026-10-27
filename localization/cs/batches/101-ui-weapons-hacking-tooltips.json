@@ -1,0 +1,282 @@
+[
+  [
+    "requires_missiles",
+    "Vyžaduje raketu"
+  ],
+  [
+    "double_damage",
+    "2× poškození v místnostech bez systému."
+  ],
+  [
+    "chance_of_separator",
+    ", "
+  ],
+  [
+    "chance_of_fire",
+    "Požár"
+  ],
+  [
+    "chance_of_breach",
+    "Průrva"
+  ],
+  [
+    "chance_of_stun",
+    "Omráčení"
+  ],
+  [
+    "chance_low",
+    "Nízká"
+  ],
+  [
+    "chance_medium",
+    "Střední"
+  ],
+  [
+    "chance_high",
+    "Vysoká"
+  ],
+  [
+    "type_beam",
+    "Paprsek"
+  ],
+  [
+    "type_bomb",
+    "Teleportační bomba"
+  ],
+  [
+    "type_laser",
+    "Laser"
+  ],
+  [
+    "type_laser_chain",
+    "Řetězový laser"
+  ],
+  [
+    "type_laser_charge",
+    "Akumulační laser"
+  ],
+  [
+    "type_missile",
+    "Raketa"
+  ],
+  [
+    "type_crystal",
+    "Fyzický projektil"
+  ],
+  [
+    "type_burst",
+    "Výbuch"
+  ],
+  [
+    "type_burst_chain",
+    "Řetězový výbuch"
+  ],
+  [
+    "type_burst_charge",
+    "Akumulační výbuch"
+  ],
+  [
+    "type_ion",
+    "Iont"
+  ],
+  [
+    "type_ion_chain",
+    "Řetězový iont"
+  ],
+  [
+    "type_ion_charge",
+    "Akumulační iont"
+  ],
+  [
+    "type_ion_effect",
+    "Odčerpává energii a blokuje systémy"
+  ],
+  [
+    "type_bomb_effect",
+    "Ignoruje štíty"
+  ],
+  [
+    "type_burst_effect",
+    "Zaměřování plošného účinku"
+  ],
+  [
+    "type_charge_effect",
+    "Vícenásobné nabití"
+  ],
+  [
+    "type_chain_effect",
+    "Zlepšuje se po sobě jdoucími výstřely"
+  ],
+  [
+    "drone_required",
+    "Nasazení vyžaduje součástku dronu"
+  ],
+  [
+    "tip_drone_generic",
+    "Tip: Použití vyžaduje jednu součástku dronu k aktivaci a potom stálé napájení, podobně jako zbraně."
+  ],
+  [
+    "tip_drone_warning",
+    "Varování: Nemáte systém dronů. Můžete si ho koupit v obchodě."
+  ],
+  [
+    "tip_drone_drag",
+    "Tip: Nyní v nákladu. Pro vybavení tímto dronem ho přetáhněte do volného slotu systému dronů."
+  ],
+  [
+    "tip_weapon_drag",
+    "Tip: Nyní v nákladu. Pro vybavení touto zbraní ji přetáhněte do volného slotu zbraňového systému."
+  ],
+  [
+    "tip_beams",
+    "Tip: Každý díl nepřátelských štítů snižuje poškození paprsku o jeden bod. Například paprsek s poškozením tři proti dvěma dílům štítů způsobí jeden bod poškození v každé zasažené místnosti."
+  ],
+  [
+    "tip_missiles",
+    "Tip: Rakety ignorují všechny nepřátelské štíty, ale odpálení spotřebuje jednu raketu. Nepřátelské obranné drony příchozí rakety sestřelují."
+  ],
+  [
+    "tip_bombs",
+    "Tip: Bomby se teleportují přes štíty i obranné drony přímo na loď. Podobně jako rakety spotřebují při odpálení jednu raketu. Nikdy nepoškozují trup, ale mohou účinně narušit posádku a systémy. Můžete je dokonce vypálit na vetřelce ve vlastní lodi."
+  ],
+  [
+    "tip_ion",
+    "Tip: Každý bod iontového poškození odebere cílovému systému jeden díl energie a na 5 sekund ho zablokuje, takže energii nelze znovu přidělit. Pokud iontová zbraň zasáhne štíty, poškození se automaticky uplatní na systém štítů."
+  ],
+  [
+    "tip_laser",
+    "Tip: Každou laserovou střelu zablokuje jediná štítová bublina bez ohledu na poškození laseru."
+  ],
+  [
+    "tip_hull",
+    "Tip: Protitrupové zbraně způsobují dvojnásobné poškození, pokud zasáhnou místnost bez systému i subsystému."
+  ],
+  [
+    "tip_charge",
+    "Tip: Akumulační zbraně lze nabít vícekrát a získat tak větší palebnou sílu. Můžete ušetřit čas a vystřelit předčasně, ale zbraň pak bude mít připraveno méně střel."
+  ],
+  [
+    "tip_chain_laser",
+    "Tip: Řetězové lasery s každým výstřelem zkracují dobu mezi výstřely. Podle zelených světel na zbrani zjistíte, kolikrát už vystřelila."
+  ],
+  [
+    "tip_chain_ion",
+    "Tip: Řetězový iontový výboj s každým výstřelem zvyšuje své poškození. Podle zelených světel na zbrani zjistíte, kolikrát už vystřelil."
+  ],
+  [
+    "tip_flak",
+    "Tip: Šrapnelové zbraně zaměřují oblast místo jedné místnosti. Tato ztráta přesnosti znamená vyšší palebnou sílu a rychlost než u jejich laserových protějšků."
+  ],
+  [
+    "tip_crystal",
+    "Tip: Krystalové zbraně proniknou jedinou vrstvou štítů. Zastaví je pouze štíty úrovně 2 a vyšší."
+  ],
+  [
+    "tip_combat",
+    "Tip: Bojové drony vyžadují k nasazení proti každému novému nepříteli 1 součástku dronu. Útočí na nepřítele, dokud jsou napájené."
+  ],
+  [
+    "tip_defense",
+    "Tip: Obranné drony vyžadují k nasazení na každém novém místě 1 součástku dronu. Brání vaši loď, dokud jsou napájené."
+  ],
+  [
+    "tip_boarding",
+    "Tip: Výsadkové drony vyžadují k nasazení proti každému novému nepříteli 1 součástku dronu. Proniknou na nepřátelskou loď a útočí, dokud jsou napájené."
+  ],
+  [
+    "tip_crew",
+    "Tip: Palubní drony vyžadují k nasazení 1 dron, ale dokud nejsou zničeny, nemusí se nasazovat znovu. Zůstávají na lodi a pomáhají posádce, dokud jsou napájené."
+  ],
+  [
+    "tip_repair_bomb",
+    "Tip: Při zaměření vlastní lodi bomby nikdy neminou, takže tato bomba zaručeně plně opraví kterýkoli váš systém."
+  ],
+  [
+    "tip_heal_bomb",
+    "Tip: Pamatujte, že bomby mohou nepřátelskou loď minout, takže na zaručené vyléčení svého výsadku nespoléhejte!"
+  ],
+  [
+    "tip_fire_beam",
+    "Tip: Tento zápalný paprsek nezpůsobuje poškození trupu, takže nedokáže proniknout žádnými štíty."
+  ],
+  [
+    "tip_crew_beam",
+    "Tip: Tento protiposádkový paprsek nezpůsobuje poškození trupu, takže nedokáže proniknout žádnými štíty. Také neublíží dronům!"
+  ],
+  [
+    "hack_no_system",
+    "Žádné, je nutné hacknout systém."
+  ],
+  [
+    "hack_oxygen",
+    "Dočasně odčerpá kyslík z nepřátelské lodi."
+  ],
+  [
+    "hack_doors",
+    "Dočasně změní všechny nepřátelské dveře na pancéřové dveře přátelské vůči hráči."
+  ],
+  [
+    "hack_shields",
+    "Dočasně odčerpá energii z nepřátelských štítů."
+  ],
+  [
+    "hack_pilot",
+    "Dočasně sníží šanci nepřátelské lodi na úhyb na 0."
+  ],
+  [
+    "hack_engines",
+    "Dočasně sníží šanci nepřátelské lodi na úhyb na 0."
+  ],
+  [
+    "hack_sensors",
+    "Dočasně vypne nepřátelské senzory."
+  ],
+  [
+    "hack_medbay",
+    "Dočasně přiměje ošetřovnu zraňovat nepřátelskou posádku místo léčení."
+  ],
+  [
+    "hack_weapons",
+    "Dočasně odčerpá nabití z nepřátelských zbraní."
+  ],
+  [
+    "hack_drones",
+    "Dočasně zmrazí nepřátelské drony s možností jejich zničení."
+  ],
+  [
+    "hack_teleporter",
+    "Dočasně převezme ovládání nepřátelského teleportéru a vrátí posádku na nepřátelskou loď."
+  ],
+  [
+    "hack_cloaking",
+    "Dočasně vypne nepřítelovu schopnost maskování."
+  ],
+  [
+    "hack_artillery",
+    "Dočasně obrátí nabíjení nepřátelského dělostřelectva."
+  ],
+  [
+    "hack_battery",
+    "Dočasně sníží výkon nepřátelského reaktoru o dva."
+  ],
+  [
+    "hack_clonebay",
+    "Dočasně vyřadí klonovací komoru a zahubí potenciální klony."
+  ],
+  [
+    "hack_mind",
+    "Osvobodí všechny právě ovládané osoby a dočasně ovládne mysl nepřátelské jednotky."
+  ],
+  [
+    "hack_hacking",
+    "Dočasně přeruší a vypne nepřátelské hackování."
+  ],
+  [
+    "hack_oxygen_player",
+    "SYSTÉM NAPADEN HACKOVÁNÍM: RYCHLÝ ÚBYTEK KYSLÍKU."
+  ],
+  [
+    "hack_doors_player",
+    "SYSTÉM NAPADEN HACKOVÁNÍM: DVEŘE NARUŠUJÍ POHYB POSÁDKY."
+  ]
+]

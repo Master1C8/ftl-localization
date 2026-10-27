@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "locale": "el",
+  "kind": "independent-native-UI-caption-correction-delta",
+  "status": "clean",
+  "updatedAt": "2026-10-26T23:06:17.200109+00:00",
+  "reviewerIdentity": "/root/el_native_caption_diff_001",
+  "packetManifestSha256": "67deb07f38a69092a1784a9376324c556d8a6f6699e2463f0d6a27f81614a70e",
+  "generatedManifestSha256": "f99644893298dcbec7d77a4e1d59ad2357c5538bcea87be4682c0ee8fb35a193",
+  "generatedSnapshot": "8d06f8335604817c185b584de3d94941850b1e7e8d717e1ef460e0711fa38544",
+  "previousGeneratedManifestSha256": "3d731069a0c328ae79a8ad60dbd6db91ff11202908999a4118a1c88603da20a5",
+  "previousGeneratedSnapshot": "52a4de61339ae86bc97e2c914f8986a3879f4a9ff9485c08041a742d9fc1121f",
+  "components": {
+    "pairs": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/el/audit/native-caption-diff-001/pairs.json",
+      "sha256": "302612465706b933ae9e9302b957b36861704dad33dd89794f423b5e566c8b7a"
+    },
+    "glossaryContext": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/el/audit/native-caption-diff-001/glossary-context.json",
+      "sha256": "b15ba6b727816b296ebb3565a2364728bd0d4a99b7ac4b5436d52177cb3e637e"
+    },
+    "priorReview": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/el/audit/native-caption-diff-001/prior-review-result.json",
+      "sha256": "8a507aa609b947a726fc02d6d2d3fe3aed1e4ced4d9343eda0dc7959e86ee468"
+    },
+    "previousGeneratedManifest": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/el/generated-runs/52a4de61339ae86bc97e2c914f8986a3879f4a9ff9485c08041a742d9fc1121f/manifest.json",
+      "sha256": "3d731069a0c328ae79a8ad60dbd6db91ff11202908999a4118a1c88603da20a5"
+    },
+    "currentGeneratedManifest": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/el/generated/manifest.json",
+      "sha256": "f99644893298dcbec7d77a4e1d59ad2357c5538bcea87be4682c0ee8fb35a193"
+    },
+    "sourceInventory": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization-assets/english.jsonl",
+      "sha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95"
+    },
+    "sourceGlossary": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/glossary/en.json",
+      "sha256": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7"
+    },
+    "targetGlossary": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/glossary/locales/el.json",
+      "sha256": "8e08bad585c56633382122e96cb34698c85b51701c5240f46b44e21a698863a0"
+    },
+    "specialDecisions": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/el/special-scene-decisions.json",
+      "sha256": "0c4cbbcd94a809d2d6fc9e17d66ff44d1ba2f7b6d29cf97656aca7b9a8c5718c"
+    },
+    "preservation": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/el/audit/native-caption-diff-001/preservation-verification.json",
+      "sha256": "83110433fdcd97c614a2396549d18279c5b2b1961a6b5c64aebee3d76db5e104"
+    }
+  },
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "platformInventorySha256": "076f1a1f933a915078313ccdaa75e11b2252660b4d025c3ce28b0caf9a5e7918",
+  "sourceGlossarySha256": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7",
+  "targetGlossarySha256": "8e08bad585c56633382122e96cb34698c85b51701c5240f46b44e21a698863a0",
+  "specialDecisionsSha256": "0c4cbbcd94a809d2d6fc9e17d66ff44d1ba2f7b6d29cf97656aca7b9a8c5718c",
+  "previousCorpusSha256": "d4f57c15d7b8d049b463d98593e256e4a2580f0f926997bf7c5b8a3c9cc7122d",
+  "currentCorpusSha256": "f4c7f1c0b449e98f781ceee31671fa26f957b666e82b82ebd19a538bce2485af",
+  "modelVerification": {
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "high",
+    "sessionId": "01a17a74-45ec-7031-9a1b-e0e5178591ad",
+    "evidence": "/Users/antonkrutov/.codex/sessions/2026/10/27/rollout-2026-10-27T06-03-22-01a17a74-45ec-7031-9a1b-e0e5178591ad.jsonl",
+    "verification": "Actual own turn_context model and effort read before editorial judgment; every recorded own turn_context agrees. No Astra or additional model/agent requests used."
+  },
+  "sourceUnits": 5496,
+  "changedIds": [
+    "data/text_misc.xml#/FTL[1]/text[357]/text()"
+  ],
+  "changedUnits": 1,
+  "closureIds": [
+    "data/text_events.xml#/FTL[1]/text[3288]/text()",
+    "data/text_events.xml#/FTL[1]/text[3289]/text()",
+    "data/text_misc.xml#/FTL[1]/text[61]/text()",
+    "data/text_misc.xml#/FTL[1]/text[357]/text()",
+    "data/text_misc.xml#/FTL[1]/text[358]/text()",
+    "data/text_misc.xml#/FTL[1]/text[359]/text()",
+    "data/text_misc.xml#/FTL[1]/text[531]/text()"
+  ],
+  "independentActuallyReadUnits": 7,
+  "actualReadIds": [
+    "data/text_events.xml#/FTL[1]/text[3288]/text()",
+    "data/text_events.xml#/FTL[1]/text[3289]/text()",
+    "data/text_misc.xml#/FTL[1]/text[61]/text()",
+    "data/text_misc.xml#/FTL[1]/text[357]/text()",
+    "data/text_misc.xml#/FTL[1]/text[358]/text()",
+    "data/text_misc.xml#/FTL[1]/text[359]/text()",
+    "data/text_misc.xml#/FTL[1]/text[531]/text()"
+  ],
+  "retainedExactUnchangedUnits": 5495,
+  "retainedPriorIndependentAcceptance": "The immutable prior clean review is retained only for the 5,495 exact unchanged source/target rows on its verified old generated manifest/corpus and unchanged glossary/source/input pins. These retained rows were mechanically compared, not newly semantically reread.",
+  "retainedMandatoryRegressionAcceptance": "Exact unchanged prior mandatory regression receipts remain applicable; no new claim of a full regression semantic reread. Changed caption plus complete reproduced seven-row closure actually reviewed.",
+  "verification": {
+    "packetComponentHashesVerified": 10,
+    "oldAndCurrentSnapshotInputHashRecomputed": true,
+    "oldAndCurrentOutputHashesVerifiedEach": 19,
+    "oldAndCurrentPinnedInputsVerifiedEach": 16,
+    "oldAndCurrentBatchBindingsVerifiedEach": 148,
+    "oldChangedBatchBoundToPriorBatchCopy": true,
+    "onlyChangedBatch": "localization/el/batches/140-hangar-combat-controls.json",
+    "currentGeneratedInputBindingIndependentlyReproduced": true,
+    "sourceRowsExactlyRetainedAcrossBothCorpora": 5496,
+    "unchangedTargetRowsExactlyRetained": 5495,
+    "sourceAndBothTargetReadback": "passed: old/current corpus alignment, current authored bindings, named text overlay, platform map and XML field readback; candidates_match checks preserved source/control grammar",
+    "closureRecipeReproducedExactly": true,
+    "caseAccentBaseLettersIdentical": true
+  },
+  "semanticJudgment": "Clean text correction: full CUSTOMIZE meaning retained as the correctly spelled, normally accented title-case noun Προσαρμογή. Complete seven-row source/previous/current comparison found no fidelity, grammar, glossary, actor/agency, adaptation, placeholder or protected-value defect. No unrelated stylistic rewrite required.",
+  "findings": [],
+  "unresolvedFindings": [],
+  "knownSourceFindings": [
+    {
+      "id": "EL-SOURCE-001",
+      "affectedSourceIds": [
+        "data/blueprints.xml#/FTL[1]/weaponBlueprint[3]/tooltip[1]/text()"
+      ],
+      "sourceEvidence": "Tooltip describes small breach chance while weapon XML sets zero.",
+      "controlEvidence": "ARTILLERY_BOSS_3: <breachChance>0</breachChance>; target faithfully retains small chance.",
+      "disposition": "Preserve pinned English meaning and exact XML controls. Nonblocking for independent text review under the owner-approved text-only scope; no silent English/gameplay repair.",
+      "evidence": "localization/el/preparation/known-source-findings-009.json",
+      "evidenceSha256": "4b8963f48f7065a1d7c34b1917d0fb122c3e117902e5bf04036df45c5a3c45d6",
+      "runtime": "not-run"
+    },
+    {
+      "id": "EL-SOURCE-002",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[43]/text()"
+      ],
+      "sourceEvidence": "English says taking down wing leader before the XML loads a hostile ship.",
+      "controlEvidence": "OVERRIDE_FEDERATION_BASE_ASSIST third event loads REBEL_FEDERATION_PDS hostile=true and PDS target=enemy; target retains neutral εξουδετερώνοντας rather than inventing timing/gameplay repair.",
+      "disposition": "Preserve pinned English meaning and exact XML controls. Nonblocking for independent text review under the owner-approved text-only scope; no silent English/gameplay repair.",
+      "evidence": "localization/el/preparation/known-source-findings-009.json",
+      "evidenceSha256": "4b8963f48f7065a1d7c34b1917d0fb122c3e117902e5bf04036df45c5a3c45d6",
+      "runtime": "not-run"
+    },
+    {
+      "id": "EL-SOURCE-003",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[205]/text()",
+        "data/text_events.xml#/FTL[1]/text[765]/text()",
+        "data/text_events.xml#/FTL[1]/text[2465]/text()"
+      ],
+      "sourceEvidence": "Pinned English begins direct quotations without a closing quotation mark in these complete display fields.",
+      "controlEvidence": "Scalar display fields and all original quote states/branches preserved; no parser control changed.",
+      "disposition": "Preserve pinned English meaning and exact XML controls. Nonblocking for independent text review under the owner-approved text-only scope; no silent English/gameplay repair.",
+      "evidence": "localization/el/preparation/known-source-findings-009.json",
+      "evidenceSha256": "4b8963f48f7065a1d7c34b1917d0fb122c3e117902e5bf04036df45c5a3c45d6",
+      "runtime": "not-run"
+    },
+    {
+      "id": "EL-SOURCE-004",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[863]/text()"
+      ],
+      "sourceEvidence": "The station investigation text calls the interior a ship.",
+      "controlEvidence": "STATION_SICK_DRONE_LIST event 3: drone-based station investigation, reward and consumed drone part retained; source onboard-the-ship wording remains.",
+      "disposition": "Preserve pinned English meaning and exact XML controls. Nonblocking for independent text review under the owner-approved text-only scope; no silent English/gameplay repair.",
+      "evidence": "localization/el/preparation/known-source-findings-009.json",
+      "evidenceSha256": "4b8963f48f7065a1d7c34b1917d0fb122c3e117902e5bf04036df45c5a3c45d6",
+      "runtime": "not-run"
+    },
+    {
+      "id": "EL-SOURCE-005",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[1531]/text()",
+        "data/text_events.xml#/FTL[1]/text[1536]/text()"
+      ],
+      "sourceEvidence": "Automated seller says allowance has been consumed in a branch that still grants an emergency fuel reward.",
+      "controlEvidence": "FUEL_SELLER_DISTRESS c1 contains autoReward LOW fuel_only; wording and control both retained.",
+      "disposition": "Preserve pinned English meaning and exact XML controls. Nonblocking for independent text review under the owner-approved text-only scope; no silent English/gameplay repair.",
+      "evidence": "localization/el/preparation/known-source-findings-009.json",
+      "evidenceSha256": "4b8963f48f7065a1d7c34b1917d0fb122c3e117902e5bf04036df45c5a3c45d6",
+      "runtime": "not-run"
+    },
+    {
+      "id": "EL-SOURCE-006",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[1935]/text()",
+        "data/text_events.xml#/FTL[1]/text[1936]/text()",
+        "data/text_events.xml#/FTL[1]/text[1939]/text()"
+      ],
+      "sourceEvidence": "Choice says destroy the rescued scout, while its outcome strips the ship and leaves crew hoping for help.",
+      "controlEvidence": "PIRATE_BRIBER_WIN first event c1 and following text are preserved without changing choice or outcome.",
+      "disposition": "Preserve pinned English meaning and exact XML controls. Nonblocking for independent text review under the owner-approved text-only scope; no silent English/gameplay repair.",
+      "evidence": "localization/el/preparation/known-source-findings-009.json",
+      "evidenceSha256": "4b8963f48f7065a1d7c34b1917d0fb122c3e117902e5bf04036df45c5a3c45d6",
+      "runtime": "not-run"
+    },
+    {
+      "id": "EL-SOURCE-007",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[2249]/text()"
+      ],
+      "sourceEvidence": "deadCrew outcome describes injured and dying Zoltan being captured.",
+      "controlEvidence": "ROCK_ZOLTAN_HELP_ZOLTAN deadCrew grants HIGH standard; preserve custody wording and exact outcome binding.",
+      "disposition": "Preserve pinned English meaning and exact XML controls. Nonblocking for independent text review under the owner-approved text-only scope; no silent English/gameplay repair.",
+      "evidence": "localization/el/preparation/known-source-findings-009.json",
+      "evidenceSha256": "4b8963f48f7065a1d7c34b1917d0fb122c3e117902e5bf04036df45c5a3c45d6",
+      "runtime": "not-run"
+    },
+    {
+      "id": "EL-SOURCE-008",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[2411]/text()"
+      ],
+      "sourceEvidence": "Automated ship deadCrew branch describes no life signs on a pirate ship.",
+      "controlEvidence": "REBEL_AUTO_CIVILIAN auto_blueprint=SHIPS_AUTO has deadCrew text and SAVE_CIVILIAN_LIST continuation; both preserved.",
+      "disposition": "Preserve pinned English meaning and exact XML controls. Nonblocking for independent text review under the owner-approved text-only scope; no silent English/gameplay repair.",
+      "evidence": "localization/el/preparation/known-source-findings-009.json",
+      "evidenceSha256": "4b8963f48f7065a1d7c34b1917d0fb122c3e117902e5bf04036df45c5a3c45d6",
+      "runtime": "not-run"
+    },
+    {
+      "id": "TH-SOURCE-001",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[1585]/text()",
+        "data/text_events.xml#/FTL[1]/text[1586]/text()",
+        "data/text_events.xml#/FTL[1]/text[1587]/text()",
+        "data/text_events.xml#/FTL[1]/text[1588]/text()",
+        "data/text_events.xml#/FTL[1]/text[1589]/text()",
+        "data/text_events.xml#/FTL[1]/text[1590]/text()",
+        "data/text_events.xml#/FTL[1]/text[1591]/text()"
+      ],
+      "sourceEvidence": "The pinned XML uses modifyPursuit +1 for FUEL_FLEET_DISTRESS and -1 for FUEL_FLEET_DELAY; source text variants describe tracking difficulty/delay. Native engine interpretation and reachability were not run.",
+      "controlEvidence": "The pinned XML uses modifyPursuit +1 for FUEL_FLEET_DISTRESS and -1 for FUEL_FLEET_DELAY; source text variants describe tracking difficulty/delay. Native engine interpretation and reachability were not run.",
+      "disposition": "Keep the canonical English meaning and all original XML controls, signs and branch identities. This is a recorded source/engine uncertainty, not permission to reverse target wording or repair the game. Faithful text is not blocked solely by this known source uncertainty.",
+      "evidence": "localization/el/preparation/known-source-findings-009.json",
+      "evidenceSha256": "4b8963f48f7065a1d7c34b1917d0fb122c3e117902e5bf04036df45c5a3c45d6",
+      "runtime": "not-run"
+    },
+    {
+      "id": "EL-INDEPENDENT-SOURCE-001",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[1227]/text()"
+      ],
+      "sourceEvidence": "\"To minimize their impact on our people, we would like you to give them your flight path out of our sector. We would like to remain civil and are willing to pay you in 'scrap' for the increased danger it poses.",
+      "sourceSha256": "e04d44635a4e3ec06e17fe089e29d830ddbd025cb7c94b3d970df3d0134226f8",
+      "controlEvidence": "resource-inspection/source-data/data/text_events.xml:1244, text name=event_CRYSTAL_REQUEST_c1_text, opens a double quotation mark but closes the XML text field without a closing quotation mark. Parser field and branch are intact; target preserves the source quotation state.",
+      "sourceFileSha256": "a2b406e681a3ec85fc842b2c5aba9c6bd50e0b901b8c445926f627f0adfef03f",
+      "disposition": "Preserve pinned English and authored target; source quotation anomaly is visible to coordinator but does not block independent text review by itself. No source or target repair requested.",
+      "runtime": "not-run"
+    },
+    {
+      "id": "EL-INDEPENDENT-SOURCE-002",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[1624]/text()"
+      ],
+      "sourceEvidence": "A nearby settlement sends a small ship in your direction. It keeps its distance and hails you, \"We can give you fuel for a price. Just don't even think of doing anything rash. We've got a teleporter at our base and a squad ready to defend us.",
+      "sourceSha256": "99c14892fa65975d960542bd2a4add19165bcfbc7a82ad5dcd97393fa79d6218",
+      "controlEvidence": "resource-inspection/source-data/data/text_events.xml:1645 text_FUEL_TRADER_TEXT_LIST_3 opens a quote after hails you but has no closing quote before </text>. Target faithfully retains the quotation state.",
+      "sourceFileSha256": "a2b406e681a3ec85fc842b2c5aba9c6bd50e0b901b8c445926f627f0adfef03f",
+      "disposition": "Preserve pinned English and current target; source punctuation uncertainty remains visible, no target fix requested and no text-review blocker by itself.",
+      "runtime": "not-run",
+      "reviewJob": "review-el-002"
+    },
+    {
+      "id": "EL-INDEPENDENT-SOURCE-003",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[994]/text()"
+      ],
+      "sourceEvidence": "The ship emitting the distress beacon messages you, \"Sorry to bother you, but we're out of fuel and can't get out of this barren sector. Could you help us out?",
+      "sourceSha256": "5ede0b1d466af61ec41e5ee1e9adc808bc4141566824a79a560cb60d2ff65bb1",
+      "controlEvidence": "resource-inspection/source-data/data/text_events.xml:1007 text_FRIENDLY_BEACON_5 opens a quotation but closes the XML text field without a closing quotation mark. Current target preserves that quotation state; scalar XML and branch remain intact.",
+      "sourceFileSha256": "a2b406e681a3ec85fc842b2c5aba9c6bd50e0b901b8c445926f627f0adfef03f",
+      "disposition": "Preserve pinned English meaning and exact controls. Source punctuation anomaly remains explicit; nonblocking for text-only review by itself. No target or source repair requested.",
+      "runtime": "not-run",
+      "reviewJob": "review-el-004"
+    }
+  ],
+  "knownSourceFindingsDisposition": "Retained unchanged from the verified prior review; no new native/source investigation or repair claimed.",
+  "readReceipt": "/Users/antonkrutov/Desktop/FTL/localization/el/audit/native-caption-diff-001/read-receipt.json",
+  "runtime": "not-run",
+  "visual": "not-run",
+  "nativeReadability": "not-run",
+  "fonts": "not-run",
+  "installation": "not-run",
+  "release": "not-run",
+  "acceptanceBoundary": "Independent static text acceptance only. Intended fit/larger readable text inside the existing 100px native control remains untested by this read-only text audit.",
+  "usage": {
+    "input": 679842,
+    "cachedInput": 630016,
+    "output": 4950,
+    "reasoningOutputSubset": 1256,
+    "total": 684792,
+    "cutoff": "2026-10-26T23:05:26.818Z",
+    "measurement": "Own session cumulative total independently equals sum of all nonoverlapping own request records; baseline zero; no inherited pre-assignment counter.",
+    "reportingTail": "Current result-writing request, subsequent verification and final report are outside this measured cutoff.",
+    "parentOrchestration": "Separate, not included; parent to measure."
+  },
+  "readReceiptSha256": "70f6b363d4ca098dcc65d628022d56593d07d4c8684563d396b9f8ece04135cf"
+}

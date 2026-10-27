@@ -1,0 +1,342 @@
+[
+  [
+    "enabled",
+    "مفعّل"
+  ],
+  [
+    "manual_override",
+    "تتجاوزها الإعدادات اليدوية"
+  ],
+  [
+    "stretch_not_supported",
+    "غير مدعوم على هذا النظام"
+  ],
+  [
+    "restart_required",
+    "تلزم إعادة التشغيل"
+  ],
+  [
+    "restart_required_dialog",
+    "ستحتاجون إلى إعادة تشغيل FTL حتى تُطبَّق إعدادات الصورة الجديدة."
+  ],
+  [
+    "fullscreen_0",
+    "إيقاف"
+  ],
+  [
+    "fullscreen_1",
+    "تشغيل (تمديد)"
+  ],
+  [
+    "fullscreen_2",
+    "تشغيل (حدود)"
+  ],
+  [
+    "fullscreen_3",
+    "تشغيل (أصلي)"
+  ],
+  [
+    "change_language",
+    "تغيير اللغة"
+  ],
+  [
+    "choose_language",
+    "اختاروا لغة:"
+  ],
+  [
+    "language_name",
+    "العربية"
+  ],
+  [
+    "event_choice_disable_hotkeys",
+    "تعطيل مفاتيح الاختصار"
+  ],
+  [
+    "event_choice_no_delay",
+    "بلا تأخير"
+  ],
+  [
+    "event_choice_brief_delay",
+    "تأخير قصير"
+  ],
+  [
+    "configure_controls",
+    "تخصيص اختصارات لوحة المفاتيح"
+  ],
+  [
+    "sound_volume",
+    "مستوى صوت المؤثرات"
+  ],
+  [
+    "music_volume",
+    "مستوى صوت الموسيقى"
+  ],
+  [
+    "configure_controls_tab",
+    "تخصيص عناصر التحكم"
+  ],
+  [
+    "power_note",
+    "ملاحظة: الضغط على Shift مع مفتاح تزويد النظام بالطاقة يزيل الطاقة منه أيضًا"
+  ],
+  [
+    "press_key",
+    "اضغطوا مفتاحًا"
+  ],
+  [
+    "button_defaults",
+    "الإعدادات الافتراضية"
+  ],
+  [
+    "hotkey_crew1",
+    "تحديد فرد الطاقم 1"
+  ],
+  [
+    "hotkey_crew2",
+    "تحديد فرد الطاقم 2"
+  ],
+  [
+    "hotkey_crew3",
+    "تحديد فرد الطاقم 3"
+  ],
+  [
+    "hotkey_crew4",
+    "تحديد فرد الطاقم 4"
+  ],
+  [
+    "hotkey_crew5",
+    "تحديد فرد الطاقم 5"
+  ],
+  [
+    "hotkey_crew6",
+    "تحديد فرد الطاقم 6"
+  ],
+  [
+    "hotkey_crew7",
+    "تحديد فرد الطاقم 7"
+  ],
+  [
+    "hotkey_crew8",
+    "تحديد فرد الطاقم 8"
+  ],
+  [
+    "hotkey_crew_all",
+    "تحديد الطاقم كله"
+  ],
+  [
+    "hotkey_loadPositions",
+    "العودة إلى المواقع"
+  ],
+  [
+    "hotkey_savePositions",
+    "حفظ المواقع"
+  ],
+  [
+    "hotkey_lockdown",
+    "قدرة الكائن الفضائي السرية"
+  ],
+  [
+    "hotkey_open",
+    "فتح كل الأبواب"
+  ],
+  [
+    "hotkey_close",
+    "إغلاق كل الأبواب"
+  ],
+  [
+    "hotkey_activate_cloak",
+    "تفعيل التخفي"
+  ],
+  [
+    "hotkey_send_tele",
+    "النقل الآني — إرسال"
+  ],
+  [
+    "hotkey_ret_tele",
+    "النقل الآني — استرجاع"
+  ],
+  [
+    "hotkey_start_hacking",
+    "بدء الاختراق"
+  ],
+  [
+    "hotkey_mindControl",
+    "التحكم بالعقل"
+  ],
+  [
+    "hotkey_activate_battery",
+    "تفعيل البطارية"
+  ],
+  [
+    "hotkey_drone1",
+    "خانة المسيّرة 1"
+  ],
+  [
+    "hotkey_drone2",
+    "خانة المسيّرة 2"
+  ],
+  [
+    "hotkey_drone3",
+    "خانة المسيّرة 3"
+  ],
+  [
+    "hotkey_weapon1",
+    "خانة السلاح 1"
+  ],
+  [
+    "hotkey_weapon2",
+    "خانة السلاح 2"
+  ],
+  [
+    "hotkey_weapon3",
+    "خانة السلاح 3"
+  ],
+  [
+    "hotkey_weapon4",
+    "خانة السلاح 4"
+  ],
+  [
+    "hotkey_autofire",
+    "تبديل الإطلاق التلقائي"
+  ],
+  [
+    "hotkey_force_autofire",
+    "معدِّل الإطلاق التلقائي (ضغط مطوّل + تصويب)"
+  ],
+  [
+    "hotkey_pause",
+    "إيقاف اللعبة مؤقتًا"
+  ],
+  [
+    "hotkey_jump",
+    "قفزة فائقة الضوء"
+  ],
+  [
+    "hotkey_ship_info",
+    "فتح الترقيات"
+  ],
+  [
+    "hotkey_ship_inv",
+    "فتح المخزون"
+  ],
+  [
+    "hotkey_store",
+    "فتح المتجر"
+  ],
+  [
+    "hotkey_ship_crew",
+    "فتح قائمة الطاقم"
+  ],
+  [
+    "hotkey_options",
+    "فتح الخيارات"
+  ],
+  [
+    "hotkey_increase_font",
+    "تكبير خط الأحداث"
+  ],
+  [
+    "hotkey_decrease_font",
+    "تصغير خط الأحداث"
+  ],
+  [
+    "hotkey_rightclick",
+    "معدِّل النقر بالزر الأيمن"
+  ],
+  [
+    "hotkey_shields",
+    "تزويد الدروع بالطاقة"
+  ],
+  [
+    "hotkey_engines",
+    "تزويد المحركات بالطاقة"
+  ],
+  [
+    "hotkey_oxygen",
+    "تزويد الأكسجين بالطاقة"
+  ],
+  [
+    "hotkey_medbay",
+    "تزويد الحجرة الطبية / الاستنساخ بالطاقة"
+  ],
+  [
+    "hotkey_teleporter",
+    "تزويد ناقل الطاقم الآني بالطاقة"
+  ],
+  [
+    "hotkey_cloaking",
+    "تزويد التخفي بالطاقة"
+  ],
+  [
+    "hotkey_mind",
+    "تزويد التحكم بالعقل بالطاقة"
+  ],
+  [
+    "hotkey_hacking",
+    "تزويد الاختراق بالطاقة"
+  ],
+  [
+    "hotkey_artillery",
+    "تزويد المدفعية بالطاقة"
+  ],
+  [
+    "hotkey_weapons",
+    "تزويد الأسلحة بالطاقة"
+  ],
+  [
+    "hotkey_drones",
+    "تزويد المسيّرات بالطاقة"
+  ],
+  [
+    "hotkey_un_shields",
+    "إزالة الطاقة من الدروع"
+  ],
+  [
+    "hotkey_un_engines",
+    "إزالة الطاقة من المحركات"
+  ],
+  [
+    "hotkey_un_oxygen",
+    "إزالة الطاقة من الأكسجين"
+  ],
+  [
+    "hotkey_un_medbay",
+    "إزالة الطاقة من الحجرة الطبية / الاستنساخ"
+  ],
+  [
+    "hotkey_un_teleporter",
+    "إزالة الطاقة من ناقل الطاقم الآني"
+  ],
+  [
+    "hotkey_un_cloaking",
+    "إزالة الطاقة من التخفي"
+  ],
+  [
+    "hotkey_un_mind",
+    "إزالة الطاقة من التحكم بالعقل"
+  ],
+  [
+    "hotkey_un_hacking",
+    "إزالة الطاقة من الاختراق"
+  ],
+  [
+    "hotkey_un_artillery",
+    "إزالة الطاقة من المدفعية"
+  ],
+  [
+    "hotkey_un_weapons",
+    "إزالة الطاقة من الأسلحة"
+  ],
+  [
+    "hotkey_un_drones",
+    "إزالة الطاقة من المسيّرات"
+  ],
+  [
+    "hotkey_power_1",
+    "تزويد النظام 1 بالطاقة"
+  ],
+  [
+    "hotkey_power_2",
+    "تزويد النظام 2 بالطاقة"
+  ]
+]

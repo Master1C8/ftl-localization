@@ -1,0 +1,202 @@
+[
+  [
+    "event_CRYSTAL_REQUEST_LIST_1_text",
+    "Krystalické bytosti samy vašim datům nerozumějí, ale předpokládají, že Povstalcům něco řeknou. Pronásledující flotila by si tak měla udělat menší vyhlídkovou plavbu, než se vrátí na správnou stopu."
+  ],
+  [
+    "event_CRYSTAL_REQUEST_LIST_2_text",
+    "Stačí jim jediný pohled na vaši falešnou telemetrii, aby pochopili, co jste udělali. Zřejmě nesnášejí dobře, když jim někdo lže; okamžitě zaútočí!"
+  ],
+  [
+    "event_CRYSTAL_REQUEST_c1_c1_choice",
+    "Dát jim své letové plány."
+  ],
+  [
+    "event_CRYSTAL_REQUEST_c1_c1_text",
+    "Nikdy jste neměli v úmyslu přivést sem Povstalce a upřímně řečeno by se vám šrot hodil. Loď krystalínů okamžitě odskáče informovat Povstalce a vám zbývá uletět flotile!"
+  ],
+  [
+    "event_CRYSTAL_REQUEST_c1_c2_choice",
+    "Přijmout šrot, ale dát jim falešné letové plány."
+  ],
+  [
+    "event_CRYSTAL_REQUEST_c1_c3_choice",
+    "(Klamné bóje) Přijmout šrot, ale dát jim zfalšované letové plány."
+  ],
+  [
+    "event_CRYSTAL_REQUEST_c1_c3_text",
+    "Vaše klamná bóje vám umožní vytvořit velmi přesvědčivý letový plán. Uvěří mu a dají vám šrot. Klam sice možná není nejčestnější taktika, ale udržet si náskok před flotilou je vaší nejvyšší prioritou."
+  ],
+  [
+    "event_CRYSTAL_REQUEST_c1_c4_choice",
+    "Odmítnout."
+  ],
+  [
+    "event_CRYSTAL_REQUEST_c1_c4_text",
+    "Omluvíte se za potíže, které jste jim přinesli, ale vysvětlíte, že nemáte na výběr. Zdá se, že to chápou. Ukončí spojení a pustí se do příprav obrany."
+  ],
+  [
+    "event_CRYSTAL_REQUEST_c1_text",
+    "„Abychom omezili dopad jejich působení na náš lid, chceme, abyste jim předali svou trasu ven z našeho sektoru. Rádi bychom zachovali slušné vztahy a jsme ochotni vám za zvýšené nebezpečí zaplatit ve ‚šrotu‘.“"
+  ],
+  [
+    "event_CRYSTAL_REQUEST_text",
+    "Hned po příletu si všimnete nedaleké lodi krystalínů, která si drží odstup. Pošle vám zprávu: „Ti ‚Povstalci‘, kteří se snaží dostat VÁS, působí spoušť všude, kam přiletí.“"
+  ],
+  [
+    "event_CRYSTAL_SAVED_1_text",
+    "Spojíte se s lodí krystalínů a uslyšíte: „Zdá se, že jste nám přivedli válku až před práh. Doufám, že vás příliš nepřekvapuje, že vás nevítáme s otevřenou náručí. Zasloužili byste si smrt i mou rukou...“ Ukončí spojení."
+  ],
+  [
+    "event_CRYSTAL_SAVED_2_text",
+    "Loď krystalínů vám pošle zprávu: „Vy jste ti, kdo otevřeli náš sektor okolnímu světu, že ano! Bastardi, můj domov právě obsadili vaši ‚Povstalci‘. Nechte nás na pokoji!“ Rychle odskáčou pryč."
+  ],
+  [
+    "event_CRYSTAL_SAVED_3_text",
+    "Spojíte se s druhou lodí: „Děkujeme za pomoc. Je příjemné vědět, že ne všichni z vás cizinců jsou tak barbarští. Přijměte tohle jako odměnu.“"
+  ],
+  [
+    "event_CRYSTAL_SAVED_4_text",
+    "Loď krystalínů se vám ozve: „Je dobře, že jste přiletěli právě včas. Vážíme si vaší pomoci. Prosím, vezměte si za ni tohle.“"
+  ],
+  [
+    "event_CRYSTAL_SAVED_5_text",
+    "Loď krystalínů vám pošle zprávu: „Děkujeme. Nebyli jsme připraveni na to, s jakou divokostí vy mimozemšťané bojujete. Pokud hodláte našemu druhu pomáhat i nadále, dáme vám jednu ze svých zbraní.“"
+  ],
+  [
+    "event_CRYSTAL_SCRAP_EXCITED_LIST_1_text",
+    "„Dobrá, tedy platba v naturáliích. Mám tyhle výbušniny, které napodobují vrozenou schopnost našeho druhu. Možná by vás zajímaly.“"
+  ],
+  [
+    "event_CRYSTAL_SCRAP_EXCITED_LIST_2_text",
+    "„Dobrá, tedy platba v naturáliích. Někde se mi tu válí přebytečná lodní zbraň. Možná byste pro ni našli využití?“"
+  ],
+  [
+    "event_CRYSTAL_SCRAP_EXCITED_c1_c1_choice",
+    "Přijmout."
+  ],
+  [
+    "event_CRYSTAL_SCRAP_EXCITED_c1_c1_text",
+    "„Nebudu si ani balit věci. Jen mi dovolte zanechat zprávu rodině.“ Krystalická bytost se přidá k vaší posádce."
+  ],
+  [
+    "event_CRYSTAL_SCRAP_EXCITED_c1_c2_choice",
+    "Požádat o jinou platbu."
+  ],
+  [
+    "event_CRYSTAL_SCRAP_EXCITED_c1_choice",
+    "Nabídnout 35 šrotu."
+  ],
+  [
+    "event_CRYSTAL_SCRAP_EXCITED_c1_text",
+    "„No tohle! Je to snad... stabilizátor tahu skalňáků z 25. století?! Co za něj chcete? Počkat, mám lepší návrh. Toužím poznat galaxii. Navrhuji, že poletím s vámi. Co vy na to?“"
+  ],
+  [
+    "event_CRYSTAL_SCRAP_EXCITED_c2_choice",
+    "Odmítnout ho."
+  ],
+  [
+    "event_CRYSTAL_SCRAP_EXCITED_c2_text",
+    "Šrot je k nezaplacení, ať jste kdekoli v galaxii. Necháte si své zboží a připravíte se ke skoku."
+  ],
+  [
+    "event_CRYSTAL_SCRAP_EXCITED_text",
+    "Zachytíte signál ze soukromého vysílače na nedaleké obydlené planetě. „Jste ta mimozemská loď, o které se mluví?! Jste! Prosím, sbírám mimozemské artefakty. Jsem si jistý, že to, co je pro vás šrot, je pro mě k nezaplacení.“"
+  ],
+  [
+    "event_CRYSTAL_SHIP_SURRENDER_1_text",
+    "„Děkujeme. Špatně jsme vás odhadli a na vaši laskavost nezapomeneme.“ Bez dalšího slova odletí."
+  ],
+  [
+    "event_CRYSTAL_SHIP_SURRENDER_2_text",
+    "Odpoví: „Dobře. Těší mě slyšet, že v galaxii stále existují tací, kteří si váží života.“ Náhle ukončí spojení a připraví se k odskoku."
+  ],
+  [
+    "event_CRYSTAL_SHIP_SURRENDER_3_text",
+    "„Děkujeme. Doufám, že naše počáteční agrese nezabrání budoucí dohodě mezi našimi národy.“ Jako odškodnění vám předají nějaké zboží."
+  ],
+  [
+    "event_CRYSTAL_SHIP_SURRENDER_4_text",
+    "„Dobře. Ani já nevidím důvod ke krveprolití.“ Vypustí vaším směrem nákladní bednu. „Přijměte tohle jako trofej za vaše jasné vítězství nad námi.“"
+  ],
+  [
+    "event_CRYSTAL_SHIP_SURRENDER_5_text",
+    "Poděkují vám, že jste je ušetřili. Jejich krajní agresivita se rychle změní v klidné smíření. Když suše prohlásí, že „váš druh má nadání pro válčení“, nejste si jisti, zda se vám vysmívají."
+  ],
+  [
+    "event_CRYSTAL_SHIP_SURRENDER_6_text",
+    "„Rádi bychom se omluvili za svou xenofobii. Ukázali jste, že mimozemšťané dokážou být soucitní, což je skutečnost v našich dějinách nezaznamenaná. Prosím, přijměte tohle.“"
+  ],
+  [
+    "event_CRYSTAL_SHIP_SURRENDER_7_c1_choice",
+    "Ano."
+  ],
+  [
+    "event_CRYSTAL_SHIP_SURRENDER_7_c1_text",
+    "„Skvělé!“ Když si na palubu přináší těch pár věcí, které vlastní, přemýšlíte, jak se bytost z krystalu může pohybovat s takovou lehkostí a nadšením."
+  ],
+  [
+    "event_CRYSTAL_SHIP_SURRENDER_7_c2_choice",
+    "Ne."
+  ],
+  [
+    "event_CRYSTAL_SHIP_SURRENDER_7_c2_text",
+    "„Chápu. Vždyť jsme se vás pokusili zabít...“ Než odletí, předají vám trochu materiálu."
+  ],
+  [
+    "event_CRYSTAL_SHIP_SURRENDER_7_text",
+    "Do záběru obrazovky se protlačí někdo, kdo vypadá jako mladý voják: „Kapitán schopný i milosrdný? Vždycky jsem chtěl prozkoumat vesmír za hranicemi našeho uzavřeného sektoru... Prosím, dovolíte mi přidat se k vaší posádce?“"
+  ],
+  [
+    "event_CRYSTAL_UNLOCK_text",
+    "Na souřadnicích najdete mohutný křižník krystalínů zakotvený u malé opravárenské stanice. Zařídíte odeslání lodi zpět na federační základnu, zatímco stanice vylepšuje váš trup."
+  ],
+  [
+    "event_START_BEACON_CRYSTAL_c1_text",
+    "„Dodrželi jste svůj slib a já svůj dodržím také. Souřadnice mé staré lodi už má váš navigační systém.“"
+  ],
+  [
+    "event_START_BEACON_CRYSTAL_text",
+    "Dorazíte do sektoru, který není v žádných hvězdných mapách. Na obzoru se rýsují podivné krystalické lodě. Promluví osoba, která vás doprovází: „Jsme tady, v mém domovském sektoru. Už je to dávno, co sem naposledy zavítali jiní. Zajímalo by mě, jak vás přijmou.“"
+  ],
+  [
+    "text_BOARDERS_CRYSTAL_1",
+    "Zachytíte těžce vyzbrojenou loď krystalínů, která doprovází jakési vězeňské plavidlo. Skeny na jeho palubě ukazují několik nekrystalických forem života; zřejmě shromažďují všechny vetřelce ve svém prostoru! Než stihnete zareagovat, uslyšíte nezaměnitelné zvuky spuštěného teleportéru."
+  ],
+  [
+    "text_BOARDERS_CRYSTAL_2",
+    "Dorazíte poblíž malé osady a osamělá strážní loď vám vyrazí vstříc. Zkusíte se s ní spojit, ale odmítá všechna volání. Najednou uslyšíte odrazy laserových střel uvnitř lodi. Na palubě jsou útočníci!"
+  ],
+  [
+    "text_BOARDERS_CRYSTAL_3",
+    "Zachytíte hovor z nedaleké lodi: „Ano... Tady máme zajímavé exempláře. Tentokrát je zkuste zajmout živé, na mimozemšťanech se dá pěkně vydělat.“ Skenery hlásí, že právě někdo použil vzdálený teleportér."
+  ],
+  [
+    "text_CRYSTAL_FIGHT_1",
+    "Dorazíte poblíž flotily krystalických lodí, podle vzhledu civilních či obchodních. Zastavíte se, abyste jednu proskenovali, ale okamžitě zareagují a vyšlou doprovod, aby vás zahnal. Připravte se na boj!"
+  ],
+  [
+    "text_CRYSTAL_FIGHT_2",
+    "Dorazíte k majáku a okamžitě vás uvítá automatická zpráva nebo jakési varování. Překladač zřejmě nedokáže rozpoznat jeho účel, ale po pár okamžicích se spustí poplach a přiskočí nepřátelská loď!"
+  ],
+  [
+    "text_CRYSTAL_FIGHT_3",
+    "Obdržíte zprávu: „Ha. Vypadá to na další bezcenný krám plný mimozemšťanů. Připravte se stanout před svým stvořitelem!“ Zjištěno zaměření zbraněmi."
+  ],
+  [
+    "text_CRYSTAL_FIGHT_4",
+    "Loď krystalínů vám pošle zprávu: „Donesly se ke mně zvěsti, že naše izolace konečně skončila. Jako válečník musím trvat na tom, že si v boji proti vám vyzkouším své schopnosti!“ Než stihnete odpovědět, vyrazí do útoku."
+  ],
+  [
+    "text_CRYSTAL_FIGHT_5",
+    "Dorazíte do rušného sektoru. Vaší mimozemské lodi si zpočátku nikdo nevšímá, ale brzy zaznamenáte několik skenování. Získáte pocit, že tu nejste vítáni, jen pár vteřin předtím, než vás zaměří nepřátelské zbraně!"
+  ],
+  [
+    "text_CRYSTAL_FIGHT_6",
+    "Skočíte k dopravně rušnému uzlu, ale všechny okolní lodě si vás brzy všimnou a drží si odstup, protože nevědí, na čí straně stojíte. Po trapném vyčkávání se od ostatních oddělí vojenská loď a vyrazí proti vám."
+  ],
+  [
+    "text_CRYSTAL_FIGHT_7",
+    "Komunikátorem se ozve příval skřípání a cvakání. Univerzální překladač rozumí jen máločemu, ale slova ‚mimozemšťané‘, ‚povoleno‘ a ‚ne‘ zazní zcela jasně. Své právo být zde si budete muset vybojovat!"
+  ]
+]

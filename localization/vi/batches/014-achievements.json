@@ -1,0 +1,418 @@
+[
+  [
+    "ACH_SECTOR_5_name",
+    "Mới chỉ bắt đầu"
+  ],
+  [
+    "ACH_SECTOR_5_desc",
+    "Đến khu vực 5."
+  ],
+  [
+    "ACH_SECTOR_8_name",
+    "Căn cứ Liên Bang trong tầm với"
+  ],
+  [
+    "ACH_SECTOR_8_desc",
+    "Đến khu vực 8."
+  ],
+  [
+    "ACH_WIN_EASY_name",
+    "Liên Bang chiến thắng (Dễ)"
+  ],
+  [
+    "ACH_WIN_EASY_desc",
+    "Đánh bại trùm ở độ khó Dễ."
+  ],
+  [
+    "ACH_WIN_NORMAL_name",
+    "Liên Bang chiến thắng (Thường)"
+  ],
+  [
+    "ACH_WIN_NORMAL_desc",
+    "Đánh bại trùm ở độ khó Thường."
+  ],
+  [
+    "ACH_UNLOCK_ALL_name",
+    "Hạm đội của riêng bạn"
+  ],
+  [
+    "ACH_UNLOCK_ALL_desc",
+    "Mở khóa bố trí Loại A của mọi tàu có thể chơi."
+  ],
+  [
+    "ACH_SCRAP_name",
+    "Quy tắc mười: Lòng tham là vĩnh cửu"
+  ],
+  [
+    "ACH_SCRAP_desc",
+    "Thu thập tổng cộng 10.000 phế liệu qua mọi lượt chơi."
+  ],
+  [
+    "ACH_SHIPS_name",
+    "Lãnh chúa chiến tranh"
+  ],
+  [
+    "ACH_SHIPS_desc",
+    "Đánh bại tổng cộng 1000 tàu qua mọi lượt chơi."
+  ],
+  [
+    "ACH_NO_UPGRADES_name",
+    "Ta chẳng cần nâng cấp quái gì cả!"
+  ],
+  [
+    "ACH_NO_UPGRADES_desc",
+    "Đến khu vực 5 mà không nâng cấp hệ thống hay lò phản ứng."
+  ],
+  [
+    "ACH_PACIFIST_name",
+    "Lượt này tôi yêu hòa bình!"
+  ],
+  [
+    "ACH_PACIFIST_desc",
+    "Đến khu vực 5 mà không bắn phát nào, không dùng drone tấn công và không dịch chuyển tức thời."
+  ],
+  [
+    "ACH_NO_REPAIR_name",
+    "Bay bằng niềm tin"
+  ],
+  [
+    "ACH_NO_REPAIR_desc",
+    "Đến khu vực 5 mà không sửa chữa tại cửa hàng."
+  ],
+  [
+    "ACH_NO_MISSILES_name",
+    "Chứng sợ đạn"
+  ],
+  [
+    "ACH_NO_MISSILES_desc",
+    "Đến khu vực 8 mà không dùng tên lửa hay bom."
+  ],
+  [
+    "ACH_NO_DRONES_name",
+    "Chứng sợ công nghệ"
+  ],
+  [
+    "ACH_NO_DRONES_desc",
+    "Đến khu vực 8 mà không dùng drone."
+  ],
+  [
+    "ACH_NO_BUYING_name",
+    "Tự kiếm mà sống"
+  ],
+  [
+    "ACH_NO_BUYING_desc",
+    "Đến khu vực 8 mà không mua gì tại cửa hàng (được phép sửa chữa)."
+  ],
+  [
+    "ACH_NO_DEATH_name",
+    "Ở đây không có lính áo đỏ"
+  ],
+  [
+    "ACH_NO_DEATH_desc",
+    "Đến khu vực 8 mà không mất thành viên thủy thủ đoàn nào."
+  ],
+  [
+    "ACH_BURNING_name",
+    "Có kẻ chỉ thích nhìn tàu bốc cháy"
+  ],
+  [
+    "ACH_BURNING_shortname",
+    "Thiêu rụi chúng"
+  ],
+  [
+    "ACH_BURNING_desc",
+    "Làm mọi ô trên một tàu địch cùng bốc cháy."
+  ],
+  [
+    "ACH_BAD_DODGING_name",
+    "Xác suất thấp đến khó tin"
+  ],
+  [
+    "ACH_BAD_DODGING_desc",
+    "Không né được 5 phát bắn liên tiếp khi động cơ đã được nâng cấp và cấp điện tối đa."
+  ],
+  [
+    "ACH_ONE_VOLLEY_name",
+    "Chúng chẳng kịp hiểu chuyện gì"
+  ],
+  [
+    "ACH_ONE_VOLLEY_desc",
+    "Dùng thiết bị bổ trợ Bộ Khởi Động Sẵn Vũ Khí để phá hủy tàu địch bằng một loạt bắn trước khi địch kịp bắn dù chỉ một phát."
+  ],
+  [
+    "ACH_BOARDING_DRONE_name",
+    "HOÀN THÀNH MỤC TIÊU ĐỘT KÍCH"
+  ],
+  [
+    "ACH_BOARDING_DRONE_desc",
+    "Để một Drone Đổ Bộ duy nhất giết 4 thành viên thủy thủ đoàn trên cùng một tàu."
+  ],
+  [
+    "ACH_INVADE_SHIP_name",
+    "Lái tự động đáng tin cậy"
+  ],
+  [
+    "ACH_INVADE_SHIP_desc",
+    "Đánh bại một tàu địch khi toàn bộ thủy thủ đoàn của bạn đang ở trên tàu đó."
+  ],
+  [
+    "ACH_SLICE_DICE_name",
+    "Thái lát băm nhỏ"
+  ],
+  [
+    "ACH_SLICE_DICE_desc",
+    "Bắn trúng mọi phòng trên một tàu bằng ít nhất một tia trong chưa đầy 5 giây."
+  ],
+  [
+    "ACH_SUFFOCATE_name",
+    "Chiến thắng bằng ngạt thở"
+  ],
+  [
+    "ACH_SUFFOCATE_desc",
+    "Rút cạn ôxy (mức tổng thể dưới 5 phần trăm) của một tàu địch thù địch không phải tàu tự động."
+  ],
+  [
+    "ACH_UNITED_FEDERATION_name",
+    "Liên Bang đoàn kết"
+  ],
+  [
+    "ACH_UNITED_FEDERATION_desc",
+    "Có thành viên thuộc sáu loài khác nhau cùng lúc trên Tuần Dương Hạm Kestrel."
+  ],
+  [
+    "ACH_FULL_ARSENAL_name",
+    "Kho vũ khí đầy đủ"
+  ],
+  [
+    "ACH_FULL_ARSENAL_desc",
+    "Lắp cùng lúc 11 hệ thống trên Tuần Dương Hạm Kestrel."
+  ],
+  [
+    "ACH_TOUGH_SHIP_name",
+    "Tàu nhỏ mà lì"
+  ],
+  [
+    "ACH_TOUGH_SHIP_desc",
+    "Dùng Tuần Dương Hạm Kestrel và sửa chữa về toàn vẹn khi tàu chỉ còn 1 điểm thân tàu."
+  ],
+  [
+    "ACH_ENERGY_SHIELDS_name",
+    "Khiên vẫn vững"
+  ],
+  [
+    "ACH_ENERGY_SHIELDS_desc",
+    "Phá hủy một tàu trước khi nó xuyên thủng Khiên Zoltan."
+  ],
+  [
+    "ACH_ENERGY_POWER_name",
+    "Hết công suất rồi, thuyền trưởng!"
+  ],
+  [
+    "ACH_ENERGY_POWER_desc",
+    "Dùng Tuần Dương Hạm Zoltan và có cùng lúc 29 đơn vị điện trong các hệ thống."
+  ],
+  [
+    "ACH_ENERGY_MANPOWER_name",
+    "Sức người"
+  ],
+  [
+    "ACH_ENERGY_MANPOWER_desc",
+    "Đến khu vực 5 bằng Tuần Dương Hạm Zoltan mà không nâng cấp lò phản ứng."
+  ],
+  [
+    "ACH_STEALTH_DESTROY_name",
+    "Chim săn mồi"
+  ],
+  [
+    "ACH_STEALTH_DESTROY_desc",
+    "Dùng Tuần Dương Hạm Tàng Hình để phá hủy một tàu đang toàn vẹn trong một lần tàng hình duy nhất."
+  ],
+  [
+    "ACH_STEALTH_AVOID_name",
+    "Dịch pha"
+  ],
+  [
+    "ACH_STEALTH_AVOID_desc",
+    "Dùng Tuần Dương Hạm Tàng Hình để tránh 9 điểm sát thương trong một lần tàng hình duy nhất."
+  ],
+  [
+    "ACH_STEALTH_TACTICAL_name",
+    "Tiếp cận chiến thuật"
+  ],
+  [
+    "ACH_STEALTH_TACTICAL_desc",
+    "Dùng Tuần Dương Hạm Tàng Hình để đến khu vực 8 mà không nhảy đến điểm hiệu có hiểm họa môi trường."
+  ],
+  [
+    "ACH_ROBOTIC_name",
+    "Chiến tranh robot"
+  ],
+  [
+    "ACH_ROBOTIC_desc",
+    "Dùng Tuần Dương Hạm Engi và có 3 drone hoạt động cùng lúc."
+  ],
+  [
+    "ACH_ONLY_DRONES_name",
+    "Chẳng cần động tay"
+  ],
+  [
+    "ACH_ONLY_DRONES_desc",
+    "Dùng Tuần Dương Hạm Engi để phá hủy một tàu địch chỉ bằng drone (không dùng vũ khí)."
+  ],
+  [
+    "ACH_IONED_name",
+    "Súng... đã ngừng bắn"
+  ],
+  [
+    "ACH_IONED_desc",
+    "Dùng Tuần Dương Hạm Engi và khiến 4 hệ thống hoặc hệ thống phụ của địch cùng lúc bị ion hóa."
+  ],
+  [
+    "ACH_ROCK_FIRE_name",
+    "Ở đây có hơi nóng không?"
+  ],
+  [
+    "ACH_ROCK_FIRE_desc",
+    "Dùng Tuần Dương Hạm Người Đá và để thủy thủ đoàn của bạn giết một kẻ địch đang cháy trên tàu của chúng."
+  ],
+  [
+    "ACH_ROCK_MISSILES_name",
+    "Drone phòng thủ chẳng phòng được gì!"
+  ],
+  [
+    "ACH_ROCK_MISSILES_shortname",
+    "Mưa tên lửa"
+  ],
+  [
+    "ACH_ROCK_MISSILES_desc",
+    "Dùng Tuần Dương Hạm Người Đá để phá hủy một tàu địch đã triển khai drone phòng thủ, chỉ bằng tên lửa."
+  ],
+  [
+    "ACH_ROCK_CRYSTAL_name",
+    "Tổ tiên"
+  ],
+  [
+    "ACH_ROCK_CRYSTAL_desc",
+    "Tìm khu vực bí mật bằng Tuần Dương Hạm Người Đá."
+  ],
+  [
+    "ACH_MANTIS_CREW_DEAD_name",
+    "Không bắt tù binh!"
+  ],
+  [
+    "ACH_MANTIS_CREW_DEAD_desc",
+    "Dùng Tuần Dương Hạm Bọ Ngựa và giết thủy thủ đoàn của 20 tàu chậm nhất ở khu vực 6."
+  ],
+  [
+    "ACH_MANTIS_SLAUGHTER_name",
+    "Dừng tàu, lũ chó biển!"
+  ],
+  [
+    "ACH_MANTIS_SLAUGHTER_desc",
+    "Dùng Tuần Dương Hạm Bọ Ngựa để giết 5 thành viên thủy thủ đoàn địch trong một trận mà không chịu sát thương thân tàu hay mất thành viên nào."
+  ],
+  [
+    "ACH_MANTIS_SURVIVOR_name",
+    "Trận chiến sinh tử"
+  ],
+  [
+    "ACH_MANTIS_SURVIVOR_desc",
+    "Dùng Tuần Dương Hạm Bọ Ngựa và để thành viên cuối cùng của bạn giết kẻ địch cuối cùng trên tàu của chúng."
+  ],
+  [
+    "ACH_SLUG_VISION_name",
+    "Đã vào vị trí!"
+  ],
+  [
+    "ACH_SLUG_VISION_desc",
+    "Dùng Tuần Dương Hạm Sên và nhìn thấy bên trong mọi phòng trên tàu địch khi cảm biến không hoạt động."
+  ],
+  [
+    "ACH_SLUG_NEBULA_name",
+    "Nhà là nhất"
+  ],
+  [
+    "ACH_SLUG_NEBULA_desc",
+    "Nhảy đến 30 địa điểm trong tinh vân trước khu vực 8."
+  ],
+  [
+    "ACH_SLUG_BIO_name",
+    "Tia phân rã"
+  ],
+  [
+    "ACH_SLUG_BIO_desc",
+    "Dùng Tuần Dương Hạm Sên để giết 3 thành viên thủy thủ đoàn địch bằng một phát bắn từ Tia Diệt Sinh Vật."
+  ],
+  [
+    "ACH_FED_PATIENCE_name",
+    "Bậc thầy kiên nhẫn"
+  ],
+  [
+    "ACH_FED_PATIENCE_desc",
+    "Chỉ dùng Pháo Tia để phá hủy một tàu địch mà không chịu sát thương thân tàu."
+  ],
+  [
+    "ACH_FED_DIPLOMACY_name",
+    "Quyền miễn trừ ngoại giao"
+  ],
+  [
+    "ACH_FED_DIPLOMACY_desc",
+    "Dùng Tuần Dương Hạm Liên Bang và sử dụng thủy thủ đoàn trong 4 lựa chọn sự kiện đặc biệt màu xanh chậm nhất ở khu vực 5."
+  ],
+  [
+    "ACH_FED_UPGRADE_name",
+    "Bậc thầy pháo binh"
+  ],
+  [
+    "ACH_FED_UPGRADE_desc",
+    "Đến khu vực 5 bằng Tuần Dương Hạm Liên Bang mà không nâng cấp hệ thống Vũ Khí."
+  ],
+  [
+    "ACH_CRYSTAL_SHARD_name",
+    "Báo thù ngọt ngào"
+  ],
+  [
+    "ACH_CRYSTAL_SHARD_desc",
+    "Phá hủy một tàu địch bằng mảnh vỡ từ thiết bị bổ trợ Pha Lê Báo Thù (chỉ có trên Tuần Dương Hạm Pha Lê)."
+  ],
+  [
+    "ACH_CRYSTAL_LOCKDOWN_name",
+    "Không lối thoát"
+  ],
+  [
+    "ACH_CRYSTAL_LOCKDOWN_desc",
+    "Dùng Tuần Dương Hạm Pha Lê để nhốt 4 thành viên thủy thủ đoàn địch trong cùng một phòng bằng năng lực của Sinh Vật Pha Lê hoặc Bom Phong Tỏa."
+  ],
+  [
+    "ACH_CRYSTAL_CLASH_name",
+    "Đại chiến khổng lồ"
+  ],
+  [
+    "ACH_CRYSTAL_CLASH_desc",
+    "Dùng Tuần Dương Hạm Pha Lê để phá hủy 10 tàu Người Đá (tính cả hải tặc)."
+  ],
+  [
+    "ACH_LANIUS_ADVANCED_name",
+    "Làm chủ công nghệ tiên tiến"
+  ],
+  [
+    "ACH_LANIUS_ADVANCED_desc",
+    "Có Xâm Nhập, Điều Khiển Tâm Trí và Pin hoạt động cùng lúc."
+  ],
+  [
+    "ACH_LANIUS_SCRAP_name",
+    "Kẻ tích trữ phế liệu"
+  ],
+  [
+    "ACH_LANIUS_SCRAP_desc",
+    "Có ít nhất 600 phế liệu trong kho tàu."
+  ],
+  [
+    "ACH_LANIUS_OXYGEN_name",
+    "Mất áp suất khoang tàu"
+  ],
+  [
+    "ACH_LANIUS_OXYGEN_desc",
+    "Đến khu vực 8 mà mức ôxy tổng thể trên tàu không vượt quá 20 phần trăm (bắt đầu tính sau lần nhảy đầu tiên)."
+  ]
+]

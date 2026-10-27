@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "locale": "hi",
+  "supplement": "localization-assets/special-scenes-supplement-001.json",
+  "supplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "glossarySha256": "755d5ef86421cf373f0395c7597c82fa631e5218261a5f9f3a3b66a665a45833",
+  "primaryRegistrySha256": "2163322f4577aaafea43bf75f7c482a21c887cc6f5194ae1de985133c1da8779",
+  "status": "reviewed",
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "high",
+  "cases": [
+    {
+      "id": "ftl-humanitis-cult-wordplay",
+      "reviewed": true,
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[350]/text()",
+          "target": "आपकी मुलाक़ात मानवों के एक नागरिक यान से होती है जो सेक्टर छोड़ने की तैयारी में है। वे आपको संदेश भेजते हैं, \"हम यहाँ से निकल रहे हैं! कोई पंथ मानवशोथ नाम की बीमारी फैलने की बकवास कर रहा था। उसके अनुयायी ज़बरदस्ती हमारे यान पर चढ़ आए और ‘शुद्ध हो जाओ!’ चिल्लाते हुए हमारे सभी वायुद्वार खोलने की कोशिश करने लगे। क्या अब कहीं भी सुरक्षित जगह नहीं बची?\""
+        }
+      ],
+      "source": "You come across a human civilian ship preparing to leave the sector. They message you, \"We're getting out of here! There was some cult rambling about the spreading of the disease, Humanitis. They forcefully boarded our ship and tried to open all of our airlocks, shouting, \"Be purged!\" Is nowhere safe anymore?\"",
+      "sourceSha256": "41e63ba201abf037150b315c397266f1c48298cc8da967732080455cbdc8ad15",
+      "understandingAndEffect": "The coined disease name combines approved Human-species term with the Hindi inflammation/disease suffix parallel to -itis. It is a cult accusation inside a civilian report, not narrator-confirmed medicine. The cult followers remain violent boarders; the Human civilian ship remains the victim. All airlocks and attempted opening are explicit.",
+      "identityAndAdapterContract": "Display-only text_NOTHING_LANIUS_6 in NOTHING_LANIUS textList entry 6. The eight-entry list, repetitions of entries 1/2 and callers stay unchanged. No input, comparison or lookup depends on disease display spelling. Deferred batch ingestion until primary 13-case gate complete; shared adapter classifies supplement ID as ordinary.",
+      "positiveAcceptance": "Actually read the entire source and target: cult rambling, Human wordplay, forcible boarding and attempted opening of all airlocks survive with questioning disbelief at the end.",
+      "negativeAcceptance": "No real diagnosis, generic illness without Human wordplay, reversed ship/cult agency, completed opening or dropped all/plural.",
+      "runtimeStatus": "not-run",
+      "contextRoot": "data/dlcEvents_anaerobic.xml#/FTL[1]/textList[3]",
+      "contextXml": "<textList name=\"NOTHING_LANIUS\">\n\t<text id=\"text_NOTHING_LANIUS_1\" />\n\t<text id=\"text_NOTHING_LANIUS_2\" />\n\t<text id=\"text_NOTHING_LANIUS_3\" />\n\t<text id=\"text_NOTHING_LANIUS_4\" />\n\t<text id=\"text_NOTHING_LANIUS_5\" />\n\n\n\t<text id=\"text_NOTHING_LANIUS_6\" />\n\t<text id=\"text_NOTHING_LANIUS_1\" />\n\t<text id=\"text_NOTHING_LANIUS_2\" />\n\n</textList>\n\n\n",
+      "contextFileSha256": "f023a874eca0058b6779e9bab7f238d5e2ee0752cbb112e71e8b39eba20dfe84"
+    }
+  ],
+  "knownSourceFinding": {
+    "id": "TH-SOURCE-001",
+    "status": "adjudicated-preserve-source-with-unverified-native-effect",
+    "decision": "Translate pinned pursuit/delay English faithfully when reached; retain +1/-1 XML controls and event identity. Native interpretation and reachability remain unverified, not an open owner decision."
+  },
+  "immediateAuthorRead": {
+    "units": 1,
+    "fullSemanticAuditCredit": 0,
+    "authoredPairs": "localization/hi/preparation/supplement-001-pairs.json",
+    "authoredPairsSha256": "dd5acb9f129f2b99b2b7ab59beb46b2a9eed5eaccbc67411084eba92cba5cc2f"
+  },
+  "nextPacketRequirement": "Include this decision and shared supplement as hashed components; mandatory regression closure adds all eight supplement IDs."
+}

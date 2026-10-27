@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "locale": "tr",
+  "supplement": "localization-assets/special-scenes-supplement-001.json",
+  "supplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "glossarySha256": "ddb414dca9a61f84a6bd5acb92804b9f676941a2b5c67b9164842ccaac8bc444",
+  "status": "reviewed",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "cases": [
+    {
+      "id": "ftl-humanitis-cult-wordplay",
+      "reviewed": true,
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[350]/text()",
+          "alias": "text_NOTHING_LANIUS_6",
+          "source": "You come across a human civilian ship preparing to leave the sector. They message you, \"We're getting out of here! There was some cult rambling about the spreading of the disease, Humanitis. They forcefully boarded our ship and tried to open all of our airlocks, shouting, \"Be purged!\" Is nowhere safe anymore?\"",
+          "sourceSha256": "41e63ba201abf037150b315c397266f1c48298cc8da967732080455cbdc8ad15",
+          "target": "Sektörden ayrılmaya hazırlanan, insanlara ait bir sivil gemiye rastlıyorsunuz. Size mesaj gönderiyorlar: \"Buradan gidiyoruz! Bir tarikat, İnsanitis denen hastalığın yayılması hakkında saçmalayıp duruyordu. Gemimize zorla bindiler ve 'Arının!' diye bağırarak tüm hava kilitlerimizi açmaya çalıştılar. Artık hiçbir yer güvenli değil mi?\"",
+          "batch": "localization/tr/batches/029-lanius-sector-encounters.json",
+          "batchSha256": "97f306cf10b92a84b0b129cc90e3231810ba8a55c83b255f0463dc2e39231fc3"
+        }
+      ],
+      "contextRoots": [
+        {
+          "id": "data/dlcEvents_anaerobic.xml#/FTL[1]/textList[3]",
+          "contextXml": "<textList name=\"NOTHING_LANIUS\">\n\t<text id=\"text_NOTHING_LANIUS_1\" />\n\t<text id=\"text_NOTHING_LANIUS_2\" />\n\t<text id=\"text_NOTHING_LANIUS_3\" />\n\t<text id=\"text_NOTHING_LANIUS_4\" />\n\t<text id=\"text_NOTHING_LANIUS_5\" />\n\n\n\t<text id=\"text_NOTHING_LANIUS_6\" />\n\t<text id=\"text_NOTHING_LANIUS_1\" />\n\t<text id=\"text_NOTHING_LANIUS_2\" />\n\n</textList>\n\n\n",
+          "sha256": "a6a31170f61c630bdfd3ea74389b742fab6af5d87883edd3f061310614818d78"
+        }
+      ],
+      "understandingAndEffect": "İnsanitis combines the approved species name İnsan with a recognizable disease suffix. The frightened civilian report attributes the alleged disease and purge to cult rambling; it does not establish an epidemic. The cult forcibly boards the Human ship and attempts to open all its airlocks. Existing wording accepted unchanged after full source/target and actual XML read.",
+      "identityAndAdapterContract": "Display-only text_NOTHING_LANIUS_6 remains bound through NOTHING_LANIUS textList in data/dlcEvents_anaerobic.xml. Preserve canonical ID, weighted list order and all XML controls; no comparison key or input answer uses İnsanitis. Shared scalar field adapter suffices for static text; native rendering unverified.",
+      "positiveAcceptance": "İnsanitis visibly retains İnsan, the cult is the attacker, the Human civilian ship is the victim, and açmaya çalıştılar preserves attempted action on tüm hava kilitlerimizi.",
+      "negativeAcceptance": "Treating Humanitis as confirmed medicine, losing Human wordplay, reversing victim/attacker, stating airlocks actually opened or reducing all airlocks to one would fail. None is present in accepted wording.",
+      "runtimeStatus": "not-run"
+    }
+  ],
+  "knownSourceFindings": [
+    {
+      "id": "TH-SOURCE-001",
+      "status": "adjudicated-preserve-source-with-unverified-native-effect",
+      "decision": "Translate pinned English faithfully; preserve signs, modifyPursuit controls and branch identities. No reversal of delay wording or invented game fix. Native effect and reachability remain unverified."
+    }
+  ],
+  "mandatoryAdditionalIds": [
+    "data/text_events.xml#/FTL[1]/text[350]/text()",
+    "data/text_events.xml#/FTL[1]/text[1585]/text()",
+    "data/text_events.xml#/FTL[1]/text[1586]/text()",
+    "data/text_events.xml#/FTL[1]/text[1587]/text()",
+    "data/text_events.xml#/FTL[1]/text[1588]/text()",
+    "data/text_events.xml#/FTL[1]/text[1589]/text()",
+    "data/text_events.xml#/FTL[1]/text[1590]/text()",
+    "data/text_events.xml#/FTL[1]/text[1591]/text()"
+  ],
+  "nextPacketRequirement": "Include this locale decision and shared supplement as hashed components and all eight additional mandatory IDs. No previous full semantic closure exists for Turkish."
+}

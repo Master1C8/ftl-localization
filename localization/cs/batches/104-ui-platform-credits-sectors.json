@@ -1,0 +1,262 @@
+[
+  [
+    "third_party",
+    "FTL používá následující knihovny třetích stran"
+  ],
+  [
+    "folder",
+    "(Podrobnosti najdete v přiložené složce s licencemi nebo v souboru readme)"
+  ],
+  [
+    "freetype",
+    "The FreeType Project (c) 1996-2002, 2006, autoři: David Turner, Robert Wilhelm a Werner Lemberg"
+  ],
+  [
+    "bass",
+    "Zvuková knihovna BASS (c) 1999-2012 Un4seen Developments Ltd"
+  ],
+  [
+    "rapidxml",
+    "RapidXML (c) 2006, 2007 Marcin Kalicinski"
+  ],
+  [
+    "font_halflife",
+    "Písma 'Half-Life 1 + 2' použita se svolením freakyfonts.de"
+  ],
+  [
+    "font_dotgothic",
+    "Písmo 'DotGothic' použito v licenci od Fontworks Inc."
+  ],
+  [
+    "touch_skip",
+    "Podržením prstu přeskočíte titulky."
+  ],
+  [
+    "death_tooltip",
+    "Umírá"
+  ],
+  [
+    "open_options",
+    "Otevřít nabídku nastavení"
+  ],
+  [
+    "mind_controlled_tooltip",
+    "Pod vlivem ovládání mysli"
+  ],
+  [
+    "rearrange",
+    "Kliknutím a přetažením změníte pořadí"
+  ],
+  [
+    "pulse_button_broken",
+    "Zničený systém nelze narušit"
+  ],
+  [
+    "powered_deployed",
+    "Nasazen (napájen): Aktivní a plní svou funkci."
+  ],
+  [
+    "unpowered_deployed",
+    "Nasazen (bez napájení): Neaktivní, ale lze znovu napájet bez spotřeby součástky dronu."
+  ],
+  [
+    "undeployed",
+    "Nenasazen: Při prvním zapnutí spotřebuje jednu součástku dronu."
+  ],
+  [
+    "rebuilding",
+    "Dron se po nečekaném zničení obnovuje."
+  ],
+  [
+    "weapon_autofire_off",
+    "Jedním klepnutím připravíte zbraň. Dvojím klepnutím ji připravíte a zapnete automatickou střelbu pro nepřetržitou palbu."
+  ],
+  [
+    "weapon_autofire_on",
+    "Jedním klepnutím připravíte zbraň s automatickou střelbou. Dvojím klepnutím ji připravíte k jedinému výstřelu bez automatické střelby."
+  ],
+  [
+    "confirm_yes",
+    "ANO"
+  ],
+  [
+    "confirm_no",
+    "NE"
+  ],
+  [
+    "button_cancel",
+    "ZRUŠIT"
+  ],
+  [
+    "button_confirm",
+    "POTVRDIT"
+  ],
+  [
+    "tutorial_continue",
+    "POKRAČOVAT"
+  ],
+  [
+    "window_title",
+    "FTL: Faster Than Light"
+  ],
+  [
+    "error_resolution",
+    "Poznámka: FTL vyžaduje rozlišení alespoň 1280x720 a zdá se, že ho váš počítač nepodporuje. Pokud se domníváte, že je tato zpráva chybná, kontaktujte prosím Subset Games na devteam@ftlgame.com."
+  ],
+  [
+    "error_native_fullscreen",
+    "FTL se bohužel nepodařilo spustit v nativním celoobrazovkovém režimu. Váš monitor nepodporuje požadované rozlišení (1280 x 720). Nastavení obrazu bylo automaticky přepnuto na roztaženou celou obrazovku."
+  ],
+  [
+    "error_framebuffer_stretch",
+    "Váš systém nepodporuje buffery snímků, takže režim roztažené celé obrazovky není dostupný a velikost okna FTL nebude možné měnit. Nastavení obrazu bylo automaticky přepnuto na režim v okně."
+  ],
+  [
+    "error_framebuffer",
+    "Váš systém nepodporuje buffery snímků, takže režim roztažené celé obrazovky nebude dostupný a velikost okna FTL nebude možné měnit."
+  ],
+  [
+    "screen_changed_1_second",
+    "1 s"
+  ],
+  [
+    "keep_screen",
+    "Zachovat nastavení obrazovky"
+  ],
+  [
+    "revert_screen",
+    "Vrátit nastavení obrazovky a ukončit"
+  ],
+  [
+    "mind_blocked_shield",
+    "Mysl nelze ovládat skrze superštíty."
+  ],
+  [
+    "mind_blocked_blackout",
+    "Mysl nelze ovládat v místnostech, kde nemůžete zjistit přítomnost života."
+  ],
+  [
+    "rename",
+    "Stiskem ENTER nebo ESCAPE potvrdíte jméno."
+  ],
+  [
+    "stations_saved",
+    "Stanoviště uložena!"
+  ],
+  [
+    "no_stations",
+    "Žádná stanoviště nejsou uložena!"
+  ],
+  [
+    "return_stations",
+    "Zpět na stanoviště!"
+  ],
+  [
+    "nameless_one",
+    "Bezejmenná bytost"
+  ],
+  [
+    "game_center",
+    "Čekání na Game Center"
+  ],
+  [
+    "game_center_slow",
+    "Pokud Game Center nereaguje, můžete ho vypnout na stránce FTL v aplikaci Nastavení."
+  ],
+  [
+    "game_center_disabled",
+    "Poznámka: Podpora Game Center je vypnutá."
+  ],
+  [
+    "default_dead_crew",
+    "Dotyčná osoba bude vaší posádce chybět."
+  ],
+  [
+    "first_run_tip_pc",
+    "TIP: Stiskem ESCAPE otevřete herní nabídku. V ní můžete hru restartovat nebo změnit nastavení."
+  ],
+  [
+    "first_run_tip_ipad",
+    "TIP: Klepnutím na tlačítko NASTAVENÍ v pravém horním rohu obrazovky otevřete herní nabídku. V ní můžete hru restartovat nebo změnit nastavení."
+  ],
+  [
+    "demo_locked",
+    "V demoverzi FTL nedostupné"
+  ],
+  [
+    "tutorial_extra_crew_1",
+    "Tom"
+  ],
+  [
+    "tutorial_extra_crew_2",
+    "Mona"
+  ],
+  [
+    "loading",
+    "NAČÍTÁNÍ"
+  ],
+  [
+    "sectorname_STANDARD_SPACE",
+    "Prostor Federace"
+  ],
+  [
+    "sectorname_FINAL",
+    "Poslední odpor"
+  ],
+  [
+    "sectorname_CIVILIAN_SECTOR",
+    "Civilní sektor"
+  ],
+  [
+    "sectorname_ENGI_SECTOR",
+    "Sektor pod kontrolou engi"
+  ],
+  [
+    "sectorname_ENGI_HOME",
+    "Domovské světy engi"
+  ],
+  [
+    "sectorname_PIRATE_SECTOR",
+    "Sektor pod kontrolou pirátů"
+  ],
+  [
+    "sectorname_REBEL_SECTOR",
+    "Sektor pod kontrolou povstalců"
+  ],
+  [
+    "sectorname_REBEL_SECTOR_MINIBOSS",
+    "Povstalecká pevnost"
+  ],
+  [
+    "sectorname_MANTIS_SECTOR",
+    "Sektor pod kontrolou kudlanek"
+  ],
+  [
+    "sectorname_MANTIS_HOME",
+    "Domovské světy kudlanek"
+  ],
+  [
+    "sectorname_NEBULA_SECTOR",
+    "Nezmapovaná mlhovina"
+  ],
+  [
+    "sectorname_SLUG_SECTOR",
+    "Mlhovina pod kontrolou slimáků"
+  ],
+  [
+    "sectorname_SLUG_HOME",
+    "Domovská mlhovina slimáků"
+  ],
+  [
+    "sectorname_ZOLTAN_SECTOR",
+    "Sektor pod kontrolou zoltanů"
+  ],
+  [
+    "sectorname_ZOLTAN_HOME",
+    "Domovské světy zoltanů"
+  ],
+  [
+    "sectorname_ROCK_SECTOR",
+    "Sektor pod kontrolou skalňáků"
+  ]
+]

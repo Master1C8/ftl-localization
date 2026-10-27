@@ -1,0 +1,222 @@
+[
+  [
+    "event_ZOLTAN_ODD_MOON_CHECK_1_text",
+    "Pemeriksaan lebih dekat memperlihatkan tanda-tanda hunian di permukaan, tetapi tak ada hal lain yang terlalu menarik."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_CHECK_2_text",
+    "Anda mengirim pesawat ulang-alik untuk menjelajahi jaringan gua yang mengundang rasa penasaran, lalu menemukan jejak pertempuran dan senjata yang masih berfungsi!"
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_CHECK_3_text",
+    "Pemindaian mendalam pada permukaan mengungkap jaringan gua sepanjang bermil-mil serta sesuatu yang tampak seperti tumpukan rongsokan sisa pekerjaan konstruksi berat."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_CHECK_4_c1_choice",
+    "Coba ledakkan bahan peledak untuk menembus permukaan. [ Rudal: -1 ]"
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_CHECK_4_c2_choice",
+    "Bahan peledak terlalu berharga untuk dihabiskan demi penggalian. Ayo pergi dari sini."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_CHECK_4_text",
+    "Tampaknya sebuah tim bisa menembus lapisan permukaan bulan yang rapuh itu untuk mencapai gua tersembunyi."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_EXPLOSION_1_text",
+    "Sebagian lapisan permukaan hancur dalam ledakan dahsyat, memperlihatkan gua-gua sepanjang bermil-mil. Anda tidak punya waktu untuk menjelajahi semuanya, tetapi menemukan sejumlah sisa pangkalan bawah tanah tua yang mungkin berguna."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_EXPLOSION_2_text",
+    "Bahan peledak dipasang dari jarak jauh, tetapi ledakannya tidak membuahkan hasil. Sungguh sia-sia."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_EXPLOSION_3_text",
+    "Bahan peledak Anda mengungkap bahwa 'gua' itu sebenarnya pangkalan rahasia dalam jaringan bunker tepat di bawah permukaan. Semua penghuninya sudah mati; jelas ada Mantis yang baru saja melewati tempat ini. Tampaknya para Zoltan sedang meneliti persenjataan kapal canggih. Anda membawa salah satu senjata mereka yang lebih bagus ke kapal."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_c1_choice",
+    "Periksa."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_c2_choice",
+    "Biarkan saja."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_c2_text",
+    "Anda berusaha tidak terus memandangi bulan di pemindai buritan saat menetapkan koordinat lompatan berikutnya."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_c3_c1_text",
+    "Drone Anda menemukan jaringan gua luas dan bukti penggalian. Jauh di bawah permukaan, Anda menemukan ilmuwan Zoltan yang masih tekun bekerja. Ia mengatakan bahwa semua rekannya sudah lama meninggal. Anda memutuskan untuk tidak bertanya dan menawarinya kesempatan bergabung dengan awak Anda."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_c3_choice",
+    "(Drone Penyerbu) Kirim drone untuk menyelidiki permukaan."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_c3_text",
+    "Pemindaian awal menunjukkan jaringan gua tak jauh di bawah tanah. Anda meluncurkan drone penyerbu, yang menembus permukaan dan masuk ke gua di bawahnya."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_text",
+    "Ada sesuatu yang terasa aneh pada bulan di kejauhan."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c1_choice",
+    "Campur tangan: lakukan kontak pertama dengan alien primitif itu."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c1_text",
+    "Penduduk setempat, makhluk mirip kadal pohon berbulu dan bermata satu, mulai melantunkan nyanyian saat melihat Anda. Tiba-tiba langit menyala oleh tembakan laser. Para Zoltan menembaki kapal Anda! Anda bergegas kembali ke pesawat ulang-alik dan ikut bertempur."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c2_choice",
+    "Lindungi cara hidup para alien: serang kapal Pemberontak."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c2_text",
+    "Makhluk-makhluk ini sebaiknya dibiarkan berkembang sesuai laju mereka sendiri. Anda mengarahkan semua senjata ke kapal Pemberontak dan memulai urutan penembakan."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c3_choice",
+    "Pergi."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c3_text",
+    "Anda tidak ingin Pemberontak mengetahui keberadaan Anda, dan tidak ingin membuat Zoltan marah di wilayah mereka sendiri. Solusi terbaik adalah pergi."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_text",
+    "Anda menyadap frekuensi mereka dan mendengar kapten Pemberontak berteriak, \"Kami membebaskan planet ini atas nama pemerintahan Galaksi yang baru! Alien-alien ini tidak akan dibiarkan dalam kebodohan sehingga tak bisa dimanfaatkan!\""
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_text",
+    "Anda tiba di planet primitif yang kabarnya Anda dengar di kantin dan terkejut melihat kapal Zoltan berhadapan dengan kapal serbu Pemberontak."
+  ],
+  [
+    "event_ZOLTAN_RIFT_FIGHT_c1_choice",
+    "Mantis."
+  ],
+  [
+    "event_ZOLTAN_RIFT_FIGHT_c1_text",
+    "\"Kau suka tantangan. Baiklah!\" Sebuah lubang cacing terbentuk dan kapal Mantis yang bingung serta marah melesat ke arah Anda!"
+  ],
+  [
+    "event_ZOLTAN_RIFT_FIGHT_c2_choice",
+    "Slug."
+  ],
+  [
+    "event_ZOLTAN_RIFT_FIGHT_c2_text",
+    "\"Jangan tertipu oleh perut yang lunak, Federasi.\" Anda mendeteksi lubang cacing terbuka, dan beberapa detik kemudian kapal Slug menyerang dari arah sebaliknya!"
+  ],
+  [
+    "event_ZOLTAN_RIFT_FIGHT_c3_choice",
+    "Rockmen."
+  ],
+  [
+    "event_ZOLTAN_RIFT_FIGHT_c3_text",
+    "\"Musuh keras bagi veteran yang sudah ditempa keras.\" Anda mendeteksi lubang cacing terbuka, lalu kapal Rock muncul sambil menembakkan senjata. Tampaknya mereka sedang bertempur saat terlempar melintasi ruang-waktu."
+  ],
+  [
+    "event_ZOLTAN_RIFT_FIGHT_text",
+    "Anda tiba di bagian wilayah Zoltan yang tenang dan bertemu sesepuh bijak Zoltan yang berhasil memanfaatkan kekuatan celah antariksa, tetapi tampaknya menjadi benar-benar gila karena kekuatan itu. \"Pilih ajalmu,\" tuntutnya. Ini semua sudah menjadi bagian dari pekerjaan sehari-hari."
+  ],
+  [
+    "event_ZOLTAN_RIFT_SUCCESS_text",
+    "Saat melihat Anda menang, sesepuh bijak Zoltan itu murka. Celah-celah mengancam merobek antariksa, tetapi justru Zoltan itu yang runtuh ke dalam dirinya, mengirimkan gelombang ledakan berisi rongsokan dan barang pulungan dari dunia-dunia jauh ke arah Anda."
+  ],
+  [
+    "event_ZOLTAN_SCIENCE_DOCK_LIST_1_text",
+    "Anda membiarkan mereka mendekat, tetapi terkejut saat mereka melepaskan tembakan!"
+  ],
+  [
+    "event_ZOLTAN_SCIENCE_DOCK_LIST_2_text",
+    "\"Kami telah mempelajari hubungan antarspesies dan menyimpulkan bahwa 'Federasi' masih berpotensi membawa lebih banyak kebaikan daripada keburukan bagi galaksi. Terimalah hadiah ini untuk membantu perjalanan Anda.\""
+  ],
+  [
+    "event_ZOLTAN_SCIENCE_DOCK_c1_choice",
+    "Bersandar ke kapal mereka."
+  ],
+  [
+    "event_ZOLTAN_SCIENCE_DOCK_c2_choice",
+    "Minta mereka menjaga jarak."
+  ],
+  [
+    "event_ZOLTAN_SCIENCE_DOCK_c2_text",
+    "Mereka pergi tanpa sepatah kata."
+  ],
+  [
+    "event_ZOLTAN_SCIENCE_DOCK_text",
+    "Sesuatu yang tampaknya kapal sains Zoltan meminta izin untuk merapat."
+  ],
+  [
+    "event_ZOLTAN_SURRENDER_c1_choice",
+    "Terima tawaran mereka."
+  ],
+  [
+    "event_ZOLTAN_SURRENDER_c2_choice",
+    "Kami tidak akan menerima penyerahan diri!"
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_SUCCESS_1_text",
+    "Anda memasuki toko perlengkapan kapal. Tokonya lengkap dan menerapkan layanan mandiri. Pesanan dimasukkan ke terminal, rongsokan disetorkan, dan barang dikirim melalui saluran di dekatnya."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_SUCCESS_2_c1_text",
+    "Anda mendengar sekelompok orang membicarakan planet yang baru ditemukan dan belum mengalami kontak pertama, lalu mencatat lokasinya."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_SUCCESS_2_text",
+    "Anda menuju kantin untuk mencari kabar. Topik percakapan di sana berkisar dari mikroba penyebar tanaman hingga nikmatnya pelayaran wisata Slug."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_TALK_1_text",
+    "Spesies Anda jarang terlihat di sini, dan Anda tampak mencolok layaknya Siput Laut Casvagarian dalam Rebusan Udang Plutonian. Anda berhasil kembali ke kapal, tetapi sekelompok penjaga Zoltan membuntuti Anda!"
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_TALK_2_text",
+    "Anda menyamar sebagai pedagang dan berhasil melewati penjagaan pintu kedap udara. Namun, tinggal menunggu waktu sebelum seseorang menyadari kartu identitas Anda palsu!"
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_c1_choice",
+    "Coba membujuk agar diizinkan masuk."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_c2_choice",
+    "(Teleporter) Berteleportasi langsung ke dek sipil."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_c2_text",
+    "Anda muncul kembali di sudut gelap aula utama dan bisa melakukan penyelidikan dengan tenang."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_c3_choice",
+    "(Awak Zoltan) Tunjukkan dokumen resminya dan bayar biaya masuk."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_c3_text",
+    "Mereka memindai identitas yang menyatakan bahwa awak Anda adalah warga resmi, mengambil biaya masuk, lalu mengizinkan Anda lewat."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_c4_choice",
+    "Pergi."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_c4_text",
+    "Anda tidak punya surat-surat, atau tepatnya gelang identitas yang terhubung dengan saraf, untuk masuk. Jadi, sebaiknya jangan mencoba."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_text",
+    "Anda tiba di pusat perdagangan dan perbekalan Zoltan. Semua kebutuhan pengelana yang lelah tersedia, asalkan mereka memiliki dokumen yang tepat."
+  ],
+  [
+    "text_NOTHING_ZOLTAN_1",
+    "Ada sejumlah asteroid kaya mineral di sini yang dibiarkan terbengkalai oleh Zoltan, tetapi Anda tidak memiliki peralatan yang diperlukan untuk menambangnya."
+  ],
+  [
+    "text_NOTHING_ZOLTAN_2",
+    "Harus Anda akui, wilayah Zoltan memang indah dan damai. Namun, prioritas Anda adalah mengaktifkan kembali FTL dan menuntaskan misi, bukan bertamasya."
+  ]
+]

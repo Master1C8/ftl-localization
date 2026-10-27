@@ -1,0 +1,274 @@
+[
+  [
+    "name_Envoy",
+    "Követ"
+  ],
+  [
+    "text_REBEL_1",
+    "Hívják a hajódat. „Végre megtaláltunk. Készülj a halálra!”"
+  ],
+  [
+    "text_REBEL_10",
+    "Egy lázadó hajó őrzi ezt a jeladót. Üldözési pályát rendelsz el, és készülsz még egyet felírni a győzelmi listára."
+  ],
+  [
+    "text_REBEL_2",
+    "Egy kis lázadó hajó dokkol egy kis állomáson. Próbálsz észrevétlen maradni, de kiszúr. Fegyvereket bekapcsolni!"
+  ],
+  [
+    "text_REBEL_3",
+    "Egy lázadó hajó járőrözik ebben a térségben. Amint megérkezel, támadásba kezd."
+  ],
+  [
+    "text_REBEL_4",
+    "Egy lázadó hajó hív: „Föderációs söpredék! Régóta várunk erre!”"
+  ],
+  [
+    "text_REBEL_5",
+    "Adást fogsz: „Sajnálom, uram, semmi személyes, de parancsot teljesítünk.” A lázadó hajó fegyverei tüzelésre készen állnak."
+  ],
+  [
+    "text_REBEL_6",
+    "Mire észreveszed a jeladó mögötti lázadó hajót, már túl késő elkerülni a harcot."
+  ],
+  [
+    "text_REBEL_7",
+    "Egy lázadó hajó hív. „Nem azért vívtunk háborút, hogy egyetlen föderációs hajó összetörje egy jobb galaxisról szőtt álmainkat!” A beszélő célra állítja a fegyvereket."
+  ],
+  [
+    "text_REBEL_8",
+    "Egy lázadó hajó óvatosan közelít. „Én személy szerint – mondja a kapitány – kitartottam volna a Föderáció mellett. De katona vagyok, uram, és harcolni való háború nélkül semmi hasznom. Pajzsokat fel!”"
+  ],
+  [
+    "text_REBEL_9",
+    "Egy lázadó hajó hív: „Ha a felkelés véget ér, majd meglátod, milyen biztonságosabb világot teremtünk. Illetve te nem, de érted, mire gondolok.” Élesítik a fegyvereiket."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_deadCrew_text",
+    "Nekilátsz kifosztani a hajójukat, de semmit sem találsz, ami arra utalna, hogy nem békés küldetésen jártak. Talán elhamarkodtad."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_destroyed_text",
+    "Némi bűntudatot érzel, miközben átkutatod a törmeléket. Valószínűleg csapda volt... ugye?"
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c1_choice",
+    "Végezz velük."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c1_text",
+    "Folytatod a támadást."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c2_choice",
+    "Engedd el őket."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c2_text",
+    "Kikapcsolod a fegyvereidet, és egy idő után a hajó lassan elvánszorog. Minden kommunikációt elutasítanak. Óhatatlanul is bűntudatot érzel."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_text",
+    "Nyilvánvalóan nem tanúsítanak ellenállást. Biztosan el akarod pusztítani őket?"
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK2_destroyed_text",
+    "Legyőzöd támadódat, de a békekövet hajója a zűrzavarban elugrott."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c1_choice",
+    "Támadj."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c1_text",
+    "Energiát adsz a fegyvereidnek, és harcra készülsz."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_c1_choice",
+    "A galaxis hatalmas: máshol is találhattok helyet az eszményeiteknek anélkül, hogy ekkora pusztítást okoznátok."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_c1_text",
+    "„Nem! Nem hagyjuk, hogy az űr eldugott zugaiba szorítsatok minket csak azért, mert nem illünk a »föderációs eszményeitekbe«!” Rohamra indulnak."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_c2_choice",
+    "Valódi fejlődés csak vérontás nélkül érhető el."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_c2_text",
+    "Hirtelen a lázadó hajó minden nyoma eltűnik, és egy zoltán flotta jelenik meg a hajód körül. A korábban megismert hajó kapitánya testet ölt a parancsnoki hidadon."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_choice",
+    "„Talán háború nélkül is összeegyeztethetnénk az eszményeinket?”"
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_text",
+    "„Az eszményeink túlságosan különböznek ahhoz, hogy ilyen könnyen összeegyeztessük őket. Szerinted végződhet ez mással, mint háborúval?”"
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c2_choice",
+    "„Adjátok meg magatokat. Végső pusztulásotok elkerülhetetlen. Lázadók tucatjait hagytuk elpusztítva magunk mögött.”"
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c2_text",
+    "Megszakítják a kapcsolatot, és azonnal harcba bocsátkoznak."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c3_choice",
+    "„A lázadásotok milliók halálát okozza. A meggyőződéseitek megosztják a galaxist. Az egység az egyetlen lehetőség!”"
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c3_text",
+    "„A gyenge Föderációban az embereket az idegenekkel »egyenlőként« kezelik. Idegen vagy emberi életek MILLIÁRDJAINAK feláldozása is indokolt, ha ez kell ahhoz, hogy teljesen kibontakoztathassuk a bennünk rejlő lehetőségeket!” Rohamra indulnak."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_choice",
+    "Próbáld hívni őket."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_text",
+    "Megnyitják a csatornát: „El sem tudom képzelni, mit mondhatnál, amivel megmentenéd magad. A felkelésnek el kell pusztítania azokat, akik még mindig hűek az elavult Föderációhoz.”"
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_text",
+    "Megérkezel a békeszerető zoltánok által megadott helyre, de a közelben csak egy lázadó hajó van, amely gyorsan közelít! „Megtaláltunk! Most nem menekülsz!”"
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_ATTACK_1_text",
+    "Feltöltöd a fegyvereidet, bár ez aligha lesz nehéz küzdelem."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_ATTACK_2_text",
+    "Épp támadni készülsz, amikor a közelben egy ugrás nyomát észleled. Egy zoltán védelmi hajó siet a segítségükre!"
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_REWARD_1_text",
+    "„Bár módszereitek kezdetlegesek és egészen biztosan hatástalanok, egyértelmű, hogy megszívleltétek korábbi találkozásunkat. Ha a hajótok a Föderáció alkalmazkodási hajlandóságát képviseli, megteszünk mindent, amivel segíthetjük a harcukat. Ez a technológia bizonyára segít majd a küldetésetekben.”"
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_REWARD_2_text",
+    "„Bár módszereitek kezdetlegesek és egészen biztosan hatástalanok, egyértelmű, hogy megszívleltétek korábbi találkozásunkat. Ha a hajótok a Föderáció alkalmazkodási hajlandóságát képviseli, megteszünk mindent, amivel segíthetjük a harcukat. Személyesen fogok segíteni.”"
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c1_choice",
+    "Támadd meg őket."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c2_c1_text",
+    "Végül így zárják: „Kérünk, vidd el a megvilágosodás hírét azoknak, akik még nem hallották. Ha megtetted, keresd fel testvéreinket.” Elküldik az úgynevezett „testvéreik” koordinátáit."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c2_choice",
+    "Hallgasd végig őket."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c2_text",
+    "Folytatják: „Hallgatásodat érdeklődő elmélkedésnek vesszük.” Hosszasan beszélnek békéről és harmóniáról, de ez vagy meghaladja egyszerű elmédet, vagy csupa képtelenség."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c3_choice",
+    "Távozz."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c3_text",
+    "Háború dúl a galaxisban, nincs idő a békéről beszélni. Hívásaikat válasz nélkül hagyod, és töltöd az ugróhajtóművet."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_text",
+    "Egy fegyvertelen zoltán szállítóhajó lassan halad az itteni jeladó felé. Hívnak: „Zoltán békekövetség vagyunk. Nincs sem fegyverünk, sem pajzsunk; mások irgalmára hagyatkozva juttatjuk el üzenetünket.”"
+  ],
+  [
+    "name_RobertSmith",
+    "Robert Smith"
+  ],
+  [
+    "event_CONFUSED_MANTIS_DEFAULT_1_text",
+    "Egyórányi győzködés után az imádkozósáska végre megnyugszik, és Robert Smith néven mutatkozik be. Elmondja, hogy egy közeli emberkolóniáról származik, és hálás lenne, ha visszavinnétek."
+  ],
+  [
+    "event_CONFUSED_MANTIS_DEFAULT_2_c0_clone",
+    "Legénységi tagod klónja már vár, amikor visszatérsz a hajóra."
+  ],
+  [
+    "event_CONFUSED_MANTIS_DEFAULT_2_text",
+    "A sarokba szorított, rémült imádkozósáska azonnal támad, amint megközelíted. Kibelezi a legénység egyik tagját, mielőtt a többiek meg tudnák állítani. Az engik sajnálatukat fejezik ki a veszteséged miatt."
+  ],
+  [
+    "event_CONFUSED_MANTIS_DEFAULT_3_text",
+    "A sarokba szorított, rémült imádkozósáska azonnal támad, amint megközelíted. Sikerül megfékeznetek, és egy szomszédos rendszer imádkozósáska-kolóniáján hagyjátok. Úgy tűnik, sem nem örülnek a visszatérésének, sem nem hálásak érte."
+  ],
+  [
+    "event_CONFUSED_MANTIS_HOME_c1_choice",
+    "Ajánlj fel neki egy helyet a hajódon."
+  ],
+  [
+    "event_CONFUSED_MANTIS_HOME_c1_text",
+    "Hálásan elfogadja, hiszen mindig is a Föderációt akarta szolgálni."
+  ],
+  [
+    "event_CONFUSED_MANTIS_HOME_c2_choice",
+    "Kérdezd meg, megnéznék-e a hajtóműveidet."
+  ],
+  [
+    "event_CONFUSED_MANTIS_HOME_c2_text",
+    "Szívesen megnézik őket, és néhány fejlesztési javaslattal is tudnak szolgálni."
+  ],
+  [
+    "event_CONFUSED_MANTIS_HOME_text",
+    "A kolónia FTL-üzemanyagra szakosodott bányatelep. Robert családja, a vezető mérnökök örömmel fogadják őt, és nagyon hálásak a visszatéréséért. Úgy tűnik, megszökött, hogy bátyjához hasonlóan „csatlakozzon a Föderációhoz”, de egy hajóra sem vették fel."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_c1_choice",
+    "Küldj egy kompot egy csapattal, hogy segítsenek."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_c2_choice",
+    "Hagyd őket: egy sarokba szorított imádkozósáska túl veszélyes."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_c3_c1_choice",
+    "Vidd haza."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_c3_choice",
+    "(Ember legénység) Küldd ember legénységi tagodat, hogy beszéljen az imádkozósáskával."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_c3_text",
+    "Az imádkozósáska hálás, hogy „egy másik embert” láthat, és Robert Smith néven mutatkozik be. Elmondja, hogy egy közeli emberkolóniáról származik, és hálás lenne, ha visszavinnétek."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_c4_choice",
+    "(Imádkozósáska legénység) Küldd imádkozósáska legénységi tagodat, hogy beszéljen az imádkozósáskával."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_c4_text",
+    "Az imádkozósáska megrémül legénységi tagod láttán. Azonnal rátámad engi megmentőire, így legénységi tagod kénytelen megölni. Az engik hálásak a segítségedért, és egy kis jutalmat ajánlanak fel."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_c5_choice",
+    "(Elmeirányítás) Nyugtasd meg az elmeirányító rendszereddel."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_c5_text",
+    "Az imádkozósáska megnyugszik, és megköszöni az engiknek és neked a segítséget. Azt kéri, hogy tegyétek ki egy közeli bolygón, azon az emberkolónián, ahol felnevelték. Ott hálásak a visszatéréséért, és jutalmat ajánlanak fel."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_choice",
+    "Hallgasd meg a problémájukat."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_text",
+    "„Hibásan működő imádkozósáskát találtunk. Embernek hiszi magát. Csak embertől fogad bemenetet. Veszélyértékelés: rendkívül magas. Segítséget kérünk.”"
+  ],
+  [
+    "event_CONFUSED_MANTIS_c2_choice",
+    "Magyarázd el, hogy nem tudsz programozni, majd távozz."
+  ],
+  [
+    "event_CONFUSED_MANTIS_text",
+    "Amint a rendszerbe ugrasz, egy közeli civil engi hajó hív. Kapitányuk megjelenik a képernyődön: „Különös hiba. Tudsz segíteni a hibakeresésben?”"
+  ]
+]

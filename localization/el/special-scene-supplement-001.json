@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "locale": "el",
+  "status": "reviewed",
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "high",
+  "supplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "glossarySha256": "8e08bad585c56633382122e96cb34698c85b51701c5240f46b44e21a698863a0",
+  "cases": [
+    {
+      "id": "ftl-humanitis-cult-wordplay",
+      "reviewed": true,
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[350]/text()",
+          "alias": "text_NOTHING_LANIUS_6",
+          "source": "You come across a human civilian ship preparing to leave the sector. They message you, \"We're getting out of here! There was some cult rambling about the spreading of the disease, Humanitis. They forcefully boarded our ship and tried to open all of our airlocks, shouting, \"Be purged!\" Is nowhere safe anymore?\"",
+          "target": "Συναντάς ένα πολιτικό σκάφος Ανθρώπων που ετοιμάζεται να φύγει από τον τομέα. Σου στέλνουν μήνυμα: «Φεύγουμε από εδώ! Μια αίρεση παραληρούσε για την εξάπλωση μιας ασθένειας, της ανθρωπίτιδας. Επιβιβάστηκαν με τη βία στο σκάφος μας και προσπάθησαν να ανοίξουν όλους τους αεροθαλάμους μας, φωνάζοντας “Καθαρθείτε!” Δεν υπάρχει πια κανένα ασφαλές μέρος;»"
+        }
+      ],
+      "understandingAndEffect": "ανθρωπίτιδα joins άνθρωπος (the Human species) to the disease suffix -ίτιδα. The disease is the cult's claim inside a civilian report; no narrator-confirmed epidemic. Cultists forcibly board the civilians and attempt to open every airlock.",
+      "identityAndAdapterContract": "Display-only scalar text under text_NOTHING_LANIUS_6 referenced by NOTHING_LANIUS textList. No input/comparison key. Preserve all textList entries, repetitions, XML controls and original branch identities. Authored as the canonical alias/target pair after the 13-case primary decisions-check passed. No native-engine or runtime claim.",
+      "positiveAcceptance": [
+        "Human-species pun remains intelligible as a made-up disease name.",
+        "The civilians report forced boarding and an attempted opening of ALL airlocks, with the quoted purge imperative."
+      ],
+      "negativeAcceptance": [
+        "Do not present ανθρωπίτιδα as an established real illness.",
+        "Do not reverse cult/victim agency, complete the attempt, or omit all-airlocks."
+      ],
+      "runtimeStatus": "not-run"
+    }
+  ],
+  "contextRoots": {
+    "data/dlcEvents_anaerobic.xml#/FTL[1]/textList[3]": {
+      "file": "data/dlcEvents_anaerobic.xml",
+      "locator": "/FTL[1]/textList[3]",
+      "tag": "textList",
+      "attributes": {
+        "name": "NOTHING_LANIUS"
+      },
+      "units": [
+        "data/text_events.xml#/FTL[1]/text[345]/text()",
+        "data/text_events.xml#/FTL[1]/text[346]/text()",
+        "data/text_events.xml#/FTL[1]/text[347]/text()",
+        "data/text_events.xml#/FTL[1]/text[348]/text()",
+        "data/text_events.xml#/FTL[1]/text[349]/text()",
+        "data/text_events.xml#/FTL[1]/text[350]/text()"
+      ],
+      "loads": [],
+      "contextXml": "<textList name=\"NOTHING_LANIUS\">\n\t<text id=\"text_NOTHING_LANIUS_1\" />\n\t<text id=\"text_NOTHING_LANIUS_2\" />\n\t<text id=\"text_NOTHING_LANIUS_3\" />\n\t<text id=\"text_NOTHING_LANIUS_4\" />\n\t<text id=\"text_NOTHING_LANIUS_5\" />\n\n\n\t<text id=\"text_NOTHING_LANIUS_6\" />\n\t<text id=\"text_NOTHING_LANIUS_1\" />\n\t<text id=\"text_NOTHING_LANIUS_2\" />\n\n</textList>\n\n\n"
+    }
+  },
+  "authoredPairs": "localization/el/batches/030-humanitis-supplement.json",
+  "authoredPairsSha256": "97c6f51393c8201f89decafa2589889cacae01bdba8eb6b6c18c8b326c8ecbff",
+  "appliedToBatches": true,
+  "knownSourceFinding": "TH-SOURCE-001 adjudicated: preserve pinned English meaning and XML pursuit controls. Native-engine interpretation remains unverified.",
+  "boundary": "Accepted full Humanitis source/context/target read retained and verified in author-el-002. Applied unchanged after primary gate passed. Not a full semantic pass or independent review. Include the versioned supplement, this decision and its eight additional mandatory IDs in the next immutable independent packet."
+}

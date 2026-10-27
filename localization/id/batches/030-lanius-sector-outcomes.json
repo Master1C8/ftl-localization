@@ -1,0 +1,242 @@
+[
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_1_c1_choice",
+    "Selamat bergabung!"
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_1_c1_text",
+    "Penyintas itu naik ke kapal."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_1_c2_choice",
+    "Tolak permintaannya."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_1_text",
+    "Kapal yang Anda selamatkan rusak parah dalam pertempuran. Sebagian besar awaknya menerima tawaran Anda untuk diturunkan di stasiun terdekat. Satu di antaranya menawarkan diri untuk bergabung dengan awak Anda."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_2_text",
+    "Ternyata kapal yang diserang itu adalah kapal sains. Mereka berterima kasih karena Anda menyelamatkan mereka dan menawarkan imbalan kecil."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_3_text",
+    "Tampaknya awaknya tidak selamat dari serangan itu. Anda mengambil apa pun yang bisa dimanfaatkan dari sisa-sisa kapal."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_4_c1_choice",
+    "Kapten menawarkan untuk memasang sebuah peralatan di kapal Anda."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_4_text",
+    "Mereka menjawab, \"Untung Anda datang tepat waktu; kalau tidak, kami sudah mati. Saya pembuat kapal dan ingin membantu Anda seperti Anda membantu saya.\""
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_5_text",
+    "\"Sektor ini makin berbahaya bagi sahabat Federasi. Kurasa awakku bisa memperbaiki sebagian kerusakan lambung kalian sebagai ucapan terima kasih.\""
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_6_text",
+    "Kapal sipil itu dengan bijak segera mundur ketika Anda mengalihkan perhatian kapal musuh."
+  ],
+  [
+    "ship_LANIUS_AUTO_REBEL_deadCrew_text",
+    "Tidak ada lagi tanda kehidupan terdeteksi di kapal Lanius. Anda mendekat untuk memeriksa kapal otomatis Pemberontak yang tadi diserapnya."
+  ],
+  [
+    "ship_LANIUS_AUTO_REBEL_destroyed_text",
+    "Kapal Lanius itu hancur berantakan. Anda mendekat untuk memeriksa kapal otomatis Pemberontak yang tadi diserapnya."
+  ],
+  [
+    "ship_LANIUS_AUTO_REBEL_gotaway_text",
+    "Kapal Lanius itu berhasil lolos. Anda mendekat untuk memeriksa kapal otomatis Pemberontak yang tadi diserapnya."
+  ],
+  [
+    "ship_LANIUS_BOARDERS_PDS_deadCrew_text",
+    "Tidak ada lagi tanda kehidupan terdeteksi di kapal Lanius. Anda memutuskan untuk mengambil rongsokannya saat ada kesempatan."
+  ],
+  [
+    "ship_LANIUS_BOARDERS_PDS_destroyed_text",
+    "Kapal itu hancur berantakan. Anda memutuskan untuk mengambil rongsokannya saat ada kesempatan."
+  ],
+  [
+    "ship_LANIUS_FUELING_STATION_SHIP_deadCrew_text",
+    "Tidak ada lagi tanda kehidupan di kapal itu. Anda mengambil bahan-bahan yang berguna darinya."
+  ],
+  [
+    "ship_LANIUS_FUELING_STATION_SHIP_destroyed_c1_choice",
+    "Selidiki platform pengisian bahan bakar."
+  ],
+  [
+    "ship_LANIUS_FUELING_STATION_SHIP_destroyed_text",
+    "Kapal itu meledak, meninggalkan sejumlah rongsokan yang berguna."
+  ],
+  [
+    "ship_LANIUS_HARVESTER_SHIP_deadCrew_text",
+    "Tidak ada lagi tanda kehidupan di kapal itu. Anda mengambil bahan-bahan yang berguna darinya."
+  ],
+  [
+    "ship_LANIUS_HARVESTER_SHIP_destroyed_c1_choice",
+    "Selidiki puing-puing itu."
+  ],
+  [
+    "ship_LANIUS_HARVESTER_SHIP_destroyed_text",
+    "Kapal itu meledak, meninggalkan sejumlah rongsokan yang berguna."
+  ],
+  [
+    "ship_LANIUS_MANTIS_DISTRESS_SHIP_deadCrew_text",
+    "Tidak ada lagi tanda kehidupan di kapal itu. Anda mengambil bahan-bahan yang berguna darinya."
+  ],
+  [
+    "ship_LANIUS_MANTIS_DISTRESS_SHIP_destroyed_c1_choice",
+    "Hubungi Mantis."
+  ],
+  [
+    "ship_LANIUS_MANTIS_DISTRESS_SHIP_destroyed_text",
+    "Kapal itu meledak, meninggalkan sejumlah rongsokan yang berguna."
+  ],
+  [
+    "ship_LANIUS_SLUG_DISTRESS_SHIP_deadCrew_text",
+    "Tidak ada lagi tanda kehidupan di kapal itu. Anda mengambil bahan-bahan yang berguna darinya."
+  ],
+  [
+    "ship_LANIUS_SLUG_DISTRESS_SHIP_destroyed_c1_choice",
+    "Hubungi Slug."
+  ],
+  [
+    "ship_LANIUS_SLUG_DISTRESS_SHIP_destroyed_text",
+    "Kapal itu meledak, meninggalkan sejumlah rongsokan yang berguna."
+  ],
+  [
+    "ship_PIRATE_CIVILIAN_LANIUS_deadCrew_text",
+    "Tidak ada lagi tanda kehidupan terdeteksi di kapal bajak laut. Anda bergegas menghubungi kapal sipil."
+  ],
+  [
+    "ship_PIRATE_CIVILIAN_LANIUS_destroyed_c1_choice",
+    "Hubungi kapal sipil."
+  ],
+  [
+    "ship_PIRATE_CIVILIAN_LANIUS_destroyed_text",
+    "Kapal bajak laut itu hancur berantakan. Anda bergegas menghubungi kapal sipil."
+  ],
+  [
+    "text_LANIUS_PIRATE_CIVILIAN_TEXT_1",
+    "Anda menemukan fasilitas tambang terbengkalai yang sedang 'diakuisisi' oleh Lanius. Namun, Anda segera menerima panggilan dari kapal angkut sipil, \"Tolong! Kami mencoba melarikan diri sebelum Lanius datang, tetapi malah ditangkap bajak laut!\" Anda melihat sebuah kapal bajak laut sedang menyerbu kapal sipil itu."
+  ],
+  [
+    "text_LANIUS_PIRATE_CIVILIAN_TEXT_2",
+    "Sebuah kapal bajak laut muncul dari persembunyian setelah Anda dan kapal lain melompat ke wilayah itu. Sensor menunjukkan bajak laut sempat memindai sistem senjata kapal Anda dengan cepat sebelum pergi mengejar kapal sipil yang tidak bersenjata."
+  ],
+  [
+    "text_LANIUS_PIRATE_CIVILIAN_TEXT_3",
+    "Sebuah kapal bajak laut menembaki kapal-kapal kecil yang merapat di stasiun pengisian bahan bakar. Mereka menyiarkan pesan di saluran pita lebar. Anda menangkap omelan sang kapten yang sedang menggebu-gebu, \"...melihat kalian berdagang dengan pemulung terkutuk itu. Akan kutunjukkan akibat mencoba menawarkan harga lebih rendah daripada geng Red Giant!\""
+  ],
+  [
+    "text_LANIUS_PIRATE_FIGHT_TEXT_1",
+    "Sebuah kapal bajak laut tampaknya mengancam kapal pengungsi kecil di dekat suar. Saat melihat Anda melompat masuk, kapal itu berbalik mendekat. Kapal sipil tidak membuang waktu dan langsung melompat pergi, tetapi itu tampaknya hanya membuat bajak laut makin bertekad."
+  ],
+  [
+    "text_LANIUS_PIRATE_FIGHT_TEXT_2",
+    "Sebuah kapal bajak laut yang ditingkatkan berada di antara bangkai sejumlah kapal Lanius. Kapal itu memanggil Anda, \"Para berandal ini pikir mereka bisa seenaknya masuk ke sektor kami? Menyebalkan, kan? Nah, pasti kau sudah tahu caranya. Ayo mulai.\""
+  ],
+  [
+    "text_LANIUS_PIRATE_FIGHT_TEXT_3",
+    "Puing-puing sejumlah kapal perang tersebar di sekitar suar. Saat Anda mendekati area itu, sebuah kapal bajak laut menerobos bangkai-bangkai kapal untuk menyerang. Pasti mereka menggunakan logam itu untuk memancing Lanius ke dalam jebakan."
+  ],
+  [
+    "text_LANIUS_PIRATE_FIGHT_TEXT_4",
+    "Kapal bajak laut yang berpatroli di sektor ini rupanya sibuk. Puing-puing beberapa pengintai Pemberontak dan setidaknya satu kapal sipil berserakan di area itu. \"Selamat datang, selamat datang, masih ada tempat untuk satu lagi!\" Bajak laut yang kelewat percaya diri itu memanggil Anda sambil mengisi daya senjata dan bergerak menyerang."
+  ],
+  [
+    "text_LANIUS_PIRATE_FIGHT_TEXT_5",
+    "Bajak laut itu melihat Anda lebih dahulu... bersiaplah bertarung!"
+  ],
+  [
+    "text_LANIUS_REBEL_FIGHT_TEXT_1",
+    "Saat tiba, Anda melihat sejumlah kapal Pemberontak berusaha mencegah kapal pemulung Lanius 'mengakuisisi' stasiun garis depan mereka. Kapal patroli Pemberontak yang melintas melihat Anda dan bergerak untuk mencegat."
+  ],
+  [
+    "text_LANIUS_REBEL_FIGHT_TEXT_2",
+    "Kapal pengintai Pemberontak berpatroli di dekat suar. \"Hah! Aku tahu kau akan mencoba menyelinap lewat sektor ini begitu kudengar tempat ini menjadi berbahaya. Menyerahlah!\""
+  ],
+  [
+    "text_LANIUS_REBEL_FIGHT_TEXT_3",
+    "Anda menyadap percakapan antara patroli Pemberontak dan koloni tambang manusia, \"...kami tahu kalian takut, tetapi semua laporan menunjukkan bajingan logam itu hanya mengincar permukiman terbengkalai. Kalau kami memindahkan armada setiap ada permintaan dari pelosok... tunggu, apa itu...\" Sebelum Anda sempat bereaksi, saluran terputus dan kapal Pemberontak bergerak menyerang."
+  ],
+  [
+    "text_LANIUS_REBEL_FIGHT_TEXT_4",
+    "Anda tiba di suar dan melihat kapal kecil Pemberontak mengusir pemulung Lanius dari bangkai kapal perang Pemberontak. Begitu kapal Pemberontak melihat Anda dan bergerak menyerang, kapal-kapal Lanius kembali ke mangsanya seperti lalat mengerubungi sampah."
+  ],
+  [
+    "text_LANIUS_REBEL_FIGHT_TEXT_5",
+    "Seorang Pemberontak menghubungi Anda. \"Siapa sangka kapal paling dicari di kuadran ini kebetulan lewat di stasiunku? Bersiaplah menemui penciptamu.\""
+  ],
+  [
+    "text_LANIUS_REBEL_FIGHT_TEXT_6",
+    "Kedatangan Anda hampir bertepatan dengan sebuah kapal Pemberontak. Sulit mengetahui siapa yang lebih terkejut, tetapi tidak ada pilihan selain bertarung."
+  ],
+  [
+    "text_NOTHING_LANIUS_1",
+    "Peta menunjukkan bahwa di sini pernah terjadi pertempuran kecil untuk memperebutkan fasilitas militer di bulan terdekat. Anehnya, pemindaian tidak menemukan puing-puing pertempuran maupun stasiun. Satu lagi wilayah yang dikuras habis oleh Lanius."
+  ],
+  [
+    "text_NOTHING_LANIUS_2",
+    "Pemindaian tidak menunjukkan tanda kapal atau permukiman di sekitar. Anda tidak bisa mengetahui apakah wilayah ini memang selalu tidak berpenghuni atau telah dihapus bersih oleh Lanius."
+  ],
+  [
+    "text_NOTHING_LANIUS_3",
+    "Beberapa kapal pengungsi bersiap menempuh perjalanan panjang ke sektor lain. Mereka menjelaskan bagaimana sejumlah kapal militer Lanius mengepung mereka dan mulai meretas penggerak FTL mereka. Untungnya, Lanius pergi setelah memindai kapal-kapal sipil itu sebentar, meninggalkan mereka dalam keadaan sangat terguncang."
+  ],
+  [
+    "text_NOTHING_LANIUS_4",
+    "Anda berpapasan dengan kapal sipil yang memperingatkan tentang Lanius di sekitar. \"Salah satu dari mereka menyerang kapal angkut sipil dan mulai melelehkan lambungnya, sialan. Tapi lalu terjadi hal yang sangat aneh... kapal logam lain justru menembaki rekannya sampai mundur.\" Tampaknya Lanius berbeda pendapat tentang apa yang boleh mereka ambil."
+  ],
+  [
+    "text_NOTHING_LANIUS_5",
+    "Anda bertanya kepada penghuni permukiman setempat. Mereka menceritakan armada kapal logam yang tanpa sepatah kata pun mengumpulkan semua logam dan puing terbengkalai di wilayah itu. Saat armada itu mendekati satelit penting, permukiman-permukiman melepaskan beberapa tembakan peringatan ASB. Lanius pergi, meskipun jelas memiliki daya tembak yang cukup untuk menaklukkan permukiman-permukiman itu."
+  ],
+  [
+    "text_NOTHING_LANIUS_6",
+    "Anda bertemu kapal sipil manusia yang bersiap meninggalkan sektor ini. Mereka menghubungi Anda, \"Kami mau keluar dari sini! Ada sekte yang mengoceh soal penyebaran penyakit Manusiaitis. Mereka menyerbu kapal kami secara paksa dan mencoba membuka semua pintu kedap udara sambil berteriak, 'Dimurnikanlah kalian!' Apa sudah tidak ada tempat yang aman?\""
+  ],
+  [
+    "text_START_BEACON_LANIUS_1",
+    "Sebagian besar sektor ini telah ditinggalkan sejak serangkaian pertempuran membinasakan penduduk setempat. Kabarnya, ras alien yang tidak biasa sedang memulung di wilayah ini. Sebaiknya Anda waspada."
+  ],
+  [
+    "text_START_BEACON_LANIUS_2",
+    "Sektor ini menjadi lokasi banyak pertempuran besar antara armada Federasi dan Pemberontak. Anehnya, sangat sedikit bukti pertempuran itu yang tersisa..."
+  ],
+  [
+    "text_START_BEACON_LANIUS_3",
+    "Ada sejumlah laporan tentang kapal canggih yang memulung bangkai kapal dan fasilitas tambang terbengkalai di sektor ini. Mungkinkah Lanius muncul kembali?"
+  ],
+  [
+    "text_START_BEACON_LANIUS_4",
+    "Perang meluluhlantakkan sektor sipil ini, dan belakangan bahkan sedikit tanda kehidupan yang tersisa mulai padam. Desas-desus menyebut Lanius sebagai penyebabnya."
+  ],
+  [
+    "text_STORE_LANIUS_1",
+    "Sebuah kapal angkut besar yang sedang menjalani perawatan memanggil Anda. \"Salam, kawan. Kami akan keluar dari sektor ini begitu Saluran Pendingin ini diperbaiki, dan kusarankan kalian melakukan hal yang sama. Rasanya makhluk logam aneh sialan itu bisa datang dan mencoba melelehkan kapal kami kapan saja. Kami sedang mencoba mengurangi persediaan — tertarik membeli sesuatu?\""
+  ],
+  [
+    "text_STORE_LANIUS_2",
+    "Saat tiba, Anda menemukan sejumlah kapal Lanius merapat pada sesuatu yang tampak seperti stasiun. Anda bergegas pergi, tetapi merasa lega ketika mereka menghubungi Anda dalam bahasa Anda. \"Beli? Jual? Pedagang.\" Tampaknya beberapa pedagang ikut bermigrasi bersama para pemulung."
+  ],
+  [
+    "text_STORE_LANIUS_3",
+    "Sebuah depot perdagangan didirikan di dekat suar. Stasiun itu dijaga kapal militer dalam jumlah yang mengejutkan. Anda menangkap iklan di saluran pita lebar, \"Suku cadang kapal, perbaikan, pengisian bahan bakar, suvenir — semuanya ada. Kunjungi satu-satunya toko di sisi Omacron 6 ini yang tidak takut pada pemulung.\""
+  ],
+  [
+    "text_STORE_LANIUS_4",
+    "Anda tiba di stasiun antariksa kosong, yang pasti ditinggalkan akibat ancaman Lanius. Tanda kehidupan terdeteksi di depot kapal dan Anda melihat beberapa papan seadanya bertuliskan 'Semua Harus Laku!'"
+  ],
+  [
+    "text_STORE_LANIUS_5",
+    "Suar ini ramai dengan aktivitas. Tampaknya beberapa pedagang memutuskan memanfaatkan puluhan kapal pengungsi yang menggunakan lokasi ini untuk mengisi ulang penggerak FTL. Anda melihat-lihat dagangan mereka."
+  ],
+  [
+    "text_STORE_LANIUS_6",
+    "Anda menerima pesan dari stasiun terdekat, \"Kiamat sudah dekat! Iblis logam datang untuk menyerap seluruh keberadaan kalian! Tetapi belum terlambat untuk bersiap menghadapi yang terburuk!\" Rupanya itu iklan untuk dok antariksa. Anda memeriksa produk-produk mereka."
+  ]
+]

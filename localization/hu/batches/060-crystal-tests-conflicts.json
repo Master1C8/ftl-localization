@@ -1,0 +1,146 @@
+[
+  [
+    "event_CRYSTAL_HUMAN_TESTS_ACCEPT_1_c0_clone",
+    "Elfogadod a bocsánatkérésüket, és úgy döntesz, jobb nem említeni, hogy a klónozód éppen újjáéleszti az elvesztett legénységi tagot."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_ACCEPT_1_text",
+    "Kis idő múlva visszatér a tudós: „Sajnálattal... kell közölnünk... hogy súlyos számítási hibát vétettünk. A testetek jóval törékenyebb, mint vártuk, és a társatok... elromlott. Bocsánatot kérünk, és vigaszul felajánlunk egy kiváló, katonai minőségű fegyvert.”"
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_ACCEPT_2_text",
+    "Legénységed tagját az állomásuk fedélzetére viszik, és néhány gyors szkennelésnek és tesztnek vetik alá, akár akarja, akár nem. „Köszönjük a lehetőséget! Reméljük, sokat tanulhatunk a fajotokról.” Fizetségül átküldenek némi ellátmányt."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_ACCEPT_3_text",
+    "A hatalmas kristálylények az állomásra kísérik legénységed tagját, és óvatosan besegítik egy szkennelőkamrába. Néhány másodperc múlva közlik, hogy feltérképezték a teljes genomját, és minden szükséges információt megszereztek. Ellenszolgáltatásként adnak egy tervrajzot."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_REFUSE_1_text",
+    "„Értem. Kár. Talán a következő idegenek, akikkel találkozunk, némi tisztelettel viseltetnek majd a tudomány haladása iránt.”"
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_REFUSE_3_text",
+    "„Értem. Kár. De ezt a lehetőséget nem szalaszthatjuk el. Adjátok meg magatokat, és viszonylag jól bánunk veletek!” Egy közelben dokkoló hadihajó leválik, és rátok ront."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_c1_choice",
+    "Engedd, hogy teszteket végezzenek legénységed egyik tagján."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_c2_choice",
+    "Utasítsd vissza."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_c3_choice",
+    "(Kőlény legénységi tag) Küldd át kőlény legénységi tagodat."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_c3_text",
+    "„Á! Kedves evolúciós rokonom! Ez igazán csodálatos! Számtalan történelmi feljegyzésünk van a fajotokról, de az elmúlt néhány száz évről hiányoznak az információink. Rengeteget tanulhatunk ezekből a felvételekből, mielőbb el kell kezdenünk az elemzésüket! Kérlek, fogadd el ezt.”"
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_c4_choice",
+    "(Tartalék DNS-bank) Küldd át legénységed adatait."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_c4_text",
+    "„Mi ez? Digitálisan tárolt teljes genetikai és személyes profilok? Nem hittem, hogy ez lehetséges... Ez felbecsülhetetlen segítség lesz a kutatásunkban. Kérlek, fogadd el ezt cserébe a segítségetekért.”"
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_text",
+    "Egy kristálylény kutatólétesítménynek tűnő hely közelébe érkezel. Egy tudós hamar üzenetet küld: „Á! Ti vagytok azok az idegenek! Kérlek, annyit hallottam rólatok, és nagyon érdekel az élettanotok! Megengednétek, hogy elvégezzünk néhány egyszerű tesztet?”"
+  ],
+  [
+    "event_CRYSTAL_HUNTER_text",
+    "Amint ideugrasz, kristályszilánkok suhannak el a hajód mellett. Szkenneléssel keresed a támadót, és egy kristálylényhajót fedezel fel, amely több embert szállít a rakterében. Bizonyára a betolakodó hajókra vadászik!"
+  ],
+  [
+    "event_CRYSTAL_MANTIS_CRYSTAL_c1_choice",
+    "Támadd meg az imádkozósáskákat."
+  ],
+  [
+    "event_CRYSTAL_MANTIS_CRYSTAL_c1_text",
+    "Bekapcsolod az impulzushajtóműveket, és töltődő fegyverekkel az imádkozósáskák és prédájuk közé repülsz. Úgy tűnik, most már minden figyelmük a tiéd."
+  ],
+  [
+    "event_CRYSTAL_MANTIS_CRYSTAL_c2_choice",
+    "Ne foglalkozz velük."
+  ],
+  [
+    "event_CRYSTAL_MANTIS_CRYSTAL_c2_text",
+    "Megpróbálsz észrevétlen maradni, és gyorsan felkészülsz az ugrásra."
+  ],
+  [
+    "event_CRYSTAL_MANTIS_CRYSTAL_text",
+    "Több polgári hajót fedezel fel, amelyek a térségből menekülnek. Lövések dördülnek, és megpillantod a támadót: egy imádkozósáska-hajó az egyik kisebb hajót támadja!"
+  ],
+  [
+    "event_CRYSTAL_PIRATE_CRYSTAL_c1_choice",
+    "Támadd meg a kalózt."
+  ],
+  [
+    "event_CRYSTAL_PIRATE_CRYSTAL_c1_text",
+    "Utoléred a kalózt, mielőtt megtámadhatná a polgári hajót. Amikor észleli az igazi fenyegetést, szembefordul veled."
+  ],
+  [
+    "event_CRYSTAL_PIRATE_CRYSTAL_c2_choice",
+    "Ne foglalkozz velük."
+  ],
+  [
+    "event_CRYSTAL_PIRATE_CRYSTAL_c2_text",
+    "Feltételezed, hogy a kristálylényhajó elboldogul. Neked is van elég saját gondod."
+  ],
+  [
+    "event_CRYSTAL_PIRATE_CRYSTAL_text",
+    "Közvetlenül azután, hogy megérkezel a jeladóhoz, egy kalózhajó is ideugrik. Bizonyára követett, miután újra működésbe lépett a nagy hatótávú jeladó. Élesített fegyverekkel kis híján ráveti magát egy kis kristálylény-szállítóhajóra."
+  ],
+  [
+    "event_CRYSTAL_REBEL_CRYSTAL2_c1_choice",
+    "Vedd fel a harcot a lázadó hajóval."
+  ],
+  [
+    "event_CRYSTAL_REBEL_CRYSTAL2_c1_text",
+    "Mielőtt bekapcsolódhatnál, a kristálylényhajó telibe találja és megsemmisíti a lázadó hajót! Megszólítanak: „Ti, ti is olyanok vagytok, mint a többi idegen! Ti hoztátok őket ide!” Ezzel rád fordítják az ágyúikat!"
+  ],
+  [
+    "event_CRYSTAL_REBEL_CRYSTAL2_c2_choice",
+    "Hagyd békén őket."
+  ],
+  [
+    "event_CRYSTAL_REBEL_CRYSTAL2_c2_text",
+    "Legjobb kihasználni azokat a ritka alkalmakat, amikor a lázadók épp nem rád lőnek. Felkészülsz az ugrásra."
+  ],
+  [
+    "event_CRYSTAL_REBEL_CRYSTAL2_text",
+    "Kellemetlen látvány fogad: a távolban egy előretolt lázadó hajó egy kristálylényhajót lő."
+  ],
+  [
+    "event_CRYSTAL_REBEL_CRYSTAL_c1_choice",
+    "Támadd meg a lázadót."
+  ],
+  [
+    "event_CRYSTAL_REBEL_CRYSTAL_c1_text",
+    "Közlöd szándékaidat a kristálylényhajóval, és elindulsz, hogy feltartóztasd a lázadó hajót."
+  ],
+  [
+    "event_CRYSTAL_REBEL_CRYSTAL_c2_choice",
+    "Támadd meg a kristálylényhajót."
+  ],
+  [
+    "event_CRYSTAL_REBEL_CRYSTAL_c2_text",
+    "Elindulsz, hogy feltartóztasd a kristálylényhajót. Amint a lázadó leszkenneli a hajódat, kihasználja az alkalmat, és elugrik. Az a sanda gyanúd, hogy értesítik a flottát a helyzetedről, de jelenleg ez a legkisebb gondod."
+  ],
+  [
+    "event_CRYSTAL_REBEL_CRYSTAL_c3_choice",
+    "Ne foglalkozz velük."
+  ],
+  [
+    "event_CRYSTAL_REBEL_CRYSTAL_c3_text",
+    "Miközben a két hajó egymással harcol, észrevétlenül elosonsz mellettük."
+  ],
+  [
+    "event_CRYSTAL_REBEL_CRYSTAL_text",
+    "Amint megérkezel, kristályszilánkok suhannak át a képernyőn. A szkennerek szerint egy kristálylényhajó egy lázadóval harcol!"
+  ]
+]

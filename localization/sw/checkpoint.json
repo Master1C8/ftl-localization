@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "locale": "sw",
+  "game": "FTL 1.6.13 / Steam build 4710954",
+  "sourceUnits": 5496,
+  "pins": {
+    "localization-assets/english.jsonl": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+    "localization-assets/platform-macos.jsonl": "076f1a1f933a915078313ccdaa75e11b2252660b4d025c3ce28b0caf9a5e7918",
+    "localization-assets/special-scenes.json": "2163322f4577aaafea43bf75f7c482a21c887cc6f5194ae1de985133c1da8779",
+    "localization-assets/manifest.json": "37a1a925db520782c6680fca0c73a4c92ac446610f5683c644ebadab21753cff",
+    "localization/glossary/en.json": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7",
+    "localization/PROCESS.md": "50423d5e1065b12f7b0729579f737b0347cff339cc13fbf8884824e13028f047",
+    "tools/localize_locale.py": "3f1c88c6062437ce5f11282cc81b2f13e97cb5d03c45df9858b3a3d10c99a47c",
+    "tools/localize_text.py": "4f87828626fc3021a785d2c83d8c6a4676e618726707a6a46718e6b49ba3c600",
+    "tools/extract_assets.py": "5bff63f19a4090c188c478d10153c62988a7a5e42151aef03d6265fec613f2e8",
+    "tools/review_context.py": "01308e188e792b1914e2a7302a1a78baa225f8469f6ba54e204c64301b22de30",
+    "localization-assets/fields.jsonl": "aaa7a5aa9eeac98f5bcea89e68d5eb821444e8a10be536c76f75ba22ce6568ba",
+    "localization-assets/source-topology.json": "dbc138ff287a228a8a96376b73d02527b4be19a5ccc8c2040821f5a6fcd6a4a1",
+    "localization-assets/regression-catalog.json": "26bfe7303c564de558399d5a7f0513ac170888c31052a0567f4f23a4126b220a",
+    "localization/feasibility-multilingual.json": "b0a69399cb30550bf268fb43c75011f826c677b018c05097afa3c82f9abc8516",
+    "localization/glossary/locales/sw.json": "b29bfefa0d1e924b35a6289bfc077f504e8329cf44a7650acc0769de1f5d1154",
+    "localization/glossary/acceptance/sw.json": "612b8c3debe42ef4b08498a9abfe61d23a43618acd2a35731816eb5ac6c7a5c2",
+    "/Users/antonkrutov/.codex/instructions/sitefor-mods.md": "d79826050374557f6dd9b945090859aaba23f9a92f6dee3635bbbf500091a5ed",
+    "/Users/antonkrutov/.codex/instructions/game-localization-prompt.md": "ff9d350389685ea11ee91f404c014c702c0d46fbb2fa4ac0f5a6b3652c66dd48",
+    "/Users/antonkrutov/.codex/instructions/game-localization-audit-workflow.md": "d48c07764d092293837d679bf9ccdba082c5d7b665b7db43d0e23e080e3af4b6",
+    "/Users/antonkrutov/.codex/skills/vn-game-localize/references/CHECKPOINT.md": "de6fcd0119aceda9edeed0850eaa659b10aaf8e7cfc7e7c22ce7c627c9849b25",
+    "localization-assets/special-scenes-supplement-001.json": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b"
+  },
+  "phase": "editorial",
+  "subphase": "text-editorial-accepted-coordinator-integration-pending",
+  "status": "independent-clean",
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "high",
+  "sessionId": "01a17624-134e-7081-b608-f3e34bc9fbfa",
+  "counts": {
+    "sourceUnits": 5496,
+    "authoredUnits": 5496,
+    "immediatelyEditedUnits": 5496,
+    "remainingUnauthoredUnits": 0,
+    "fullSemanticReviewedUnits": 5496,
+    "remainingSemanticUnits": 0,
+    "primarySpecialCasesReviewed": 13,
+    "primarySpecialCasesTotal": 13,
+    "supplementCasesReviewed": 1,
+    "appliedSemanticCorrections": 66,
+    "correctionsThisJob": 12,
+    "priorIndependentReviewedUnits": 3191,
+    "priorIndependentSupplementalReadUnits": 6,
+    "currentClosureUnits": 3252,
+    "nextIndependentReviewUnits": 0,
+    "deltaCoreUnits": 70,
+    "mandatoryRegressionUnits": 2005,
+    "newClosureUnits": 61,
+    "removedDependencyUnits": 0,
+    "independentCurrentDeltaReviewedUnits": 2069,
+    "independentCurrentDeltaRemainingUnits": 0,
+    "currentClosureAcceptedUnits": 3252,
+    "mandatoryRegressionReviewedUnits": 2005,
+    "knownSourceFindings": 9,
+    "unresolvedTargetFindings": 0,
+    "assignedIndependentDeltaUnits": 2069
+  },
+  "stages": {
+    "scope": {
+      "status": "passed",
+      "detail": "FTL 1.6.13 / Steam 4710954, base+Advanced Edition, sw, standard text-only scope; canonical Desktop folder. Worker writes only localization/sw and dist/sw; coordinator owns Git."
+    },
+    "probe": {
+      "status": "needs-review",
+      "detail": "Existing shared feasibility matrix: owner accepted unverified rendering for text-only work; native/runtime/font support unverified."
+    },
+    "source": {
+      "status": "passed",
+      "detail": "Reuse unchanged shared 5496-unit source preflight: 207 files, 131593 preserve-exactly fields, zero unresolved display references. All configured hashes reverified; no new source preflight executed."
+    },
+    "glossary": {
+      "status": "passed",
+      "detail": "Accepted 279-entry English/Swahili snapshots pinned and completely loaded; two prior author editorial layers accepted. No independent glossary review claimed."
+    },
+    "translate-edit": {
+      "status": "passed",
+      "detail": "All5496 authored/immediately edited units retained. Consolidated12-field objective repair preflighted with shared writer/parser; all12 final replacements actually author-read;5484 other target values retained."
+    },
+    "editorial": {
+      "status": "passed",
+      "detail": "Author full semantic5496 retained, all66cumulative corrections closed by independent baseline+exactdiff004 delta2069read. All2005mandatoryregressions read; zeroobjective targetfindings;9knownfaithfulsource/nativequestions retained. No independentglossaryreview or runtimeclaim."
+    },
+    "resources": {
+      "status": "passed",
+      "detail": "Final static validate/decisions/build/verify-export passed unchanged34ab51bd snapshot;19outputs exact. Textdataonly."
+    },
+    "package": {
+      "status": "not-run",
+      "detail": "Static text exports built andverified. NoZIP/installer/release requested fromindependentreviewer."
+    },
+    "runtime": {
+      "status": "not-run",
+      "detail": "Owner text-only scope; no game launch or native checks."
+    },
+    "screenshot-upload": {
+      "status": "not-run",
+      "detail": "Excluded by owner scope."
+    },
+    "screenshot-review": {
+      "status": "not-run",
+      "detail": "No screenshots requested or uploaded."
+    },
+    "delivery": {
+      "status": "needs-review",
+      "detail": "Independent text-stageclean; coordinatorverification and canonicalGitintegration pending. Worker performed noGitoperations."
+    }
+  },
+  "independentReview": "clean",
+  "runtime": "not-run",
+  "visual": "not-run",
+  "fonts": "not-run",
+  "textures": "not-run",
+  "unresolvedFindings": [],
+  "knownSourceFindings": [
+    {
+      "id": "SW-SOURCE-001",
+      "classification": "source-display-versus-static-control-discrepancy",
+      "status": "preserved-source; coordinator adjudication pending",
+      "sourceId": "data/blueprints.xml#/FTL[1]/weaponBlueprint[3]/tooltip[1]/text()",
+      "source": "Beam weapon, 2 damage per room with small breach chance.",
+      "contextRoot": "data/blueprints.xml#/FTL[1]/weaponBlueprint[3]",
+      "evidence": "ARTILLERY_BOSS_3 tooltip says small breach chance, but the same pinned XML root contains <breachChance>0</breachChance>. NOLOC=1; native reachability/effect not run.",
+      "authorDecision": "Translate pinned display wording faithfully, including small breach chance, and preserve every XML value. Do not invent an engine/gameplay fix. No inventory or glossary alteration.",
+      "target": "Silaha ya mwale, vipimo 2 vya uharibifu kwa kila chumba, yenye uwezekano mdogo wa kutoboa ganda.",
+      "runtime": "not-run",
+      "blocking": false,
+      "disposition": "Faithful source/native uncertainty retained under the owner-approved text-only scope; not a target defect. Native investigation remains not-run."
+    },
+    {
+      "id": "SW-RUNTIME-001",
+      "classification": "native-pronoun-expansion-unverified",
+      "status": "not-run; accepted text-only boundary",
+      "affectedAliases": [
+        "u00095",
+        "u00097",
+        "u00099",
+        "u00101",
+        "u00108",
+        "u00115",
+        "u00124"
+      ],
+      "evidence": "Case-sensitive %crew/%req name and pronoun macros remain exact. Existing scalar adapter exports symbolic tokens; nativeRuntimeLocale is null. Compiled native pronoun substitution is not translated or tested by these resources.",
+      "authorDecision": "Preserve macros and Swahili surrounding clauses; do not describe token validation as assembled Swahili grammar or native locale support. Separate future native adapter/rendering work.",
+      "runtime": "not-run",
+      "blocking": false,
+      "disposition": "Faithful source/native uncertainty retained under the owner-approved text-only scope; not a target defect. Native investigation remains not-run.",
+      "affectedSourceIds": [
+        "data/nameEvents.xml#/FTL[1]/event[1]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/event[1]/choice[1]/event[1]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/event[1]/choice[3]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/event[2]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/eventList[1]/event[2]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/event[5]/choice[2]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/eventList[4]/event[2]/text[1]/text()"
+      ]
+    },
+    {
+      "id": "SW-SOURCE-002",
+      "classification": "source-choice-versus-result-equipment-tier-label",
+      "status": "preserved-source; coordinator adjudication pending",
+      "sourceId": "data/text_events.xml#/FTL[1]/text[656]/text()",
+      "alias": "event_HIDDEN_FEDERATION_BASE_LIST_4_c2_text",
+      "source": "Your Advanced Sensors pick faint signatures of what appears to be a storage space hidden under the rock. You find the access point and discover a supply cache whose Federation signal emitter has malfunctioned.",
+      "contextRoot": "data/events.xml#/FTL[1]/eventList[35]",
+      "evidence": "The result paragraph says Advanced Sensors, while the associated choice event_HIDDEN_FEDERATION_BASE_LIST_4_c2_choice says Improved Sensors and its XML choice req=sensors lvl=2 max_group=0. The neighboring c3 choice says Advanced Sensors and requires lvl=3.",
+      "authorDecision": "Preserve each pinned English display tier and exact XML controls; do not normalize result to Improved or change a requirement. This is a bounded source discrepancy, not a source/glossary mutation or gameplay fix.",
+      "target": "Vihisi vyako vya Kiwango cha Juu vinatambua ishara hafifu za kinachoonekana kuwa sehemu ya kuhifadhia iliyofichwa chini ya jiwe. Unapata sehemu ya kuingilia na kugundua hifadhi ya vifaa ambayo kitoa ishara chake cha Shirikisho kina hitilafu.",
+      "contextEvidence": "localization/sw/preparation/context-043-events-ghosts.json",
+      "runtime": "not-run",
+      "blocking": false,
+      "disposition": "Faithful source/native uncertainty retained under the owner-approved text-only scope; not a target defect. Native investigation remains not-run."
+    },
+    {
+      "id": "SW-SOURCE-003",
+      "classification": "source-display-versus-equipment-requirement-discrepancy",
+      "status": "preserved-source; coordinator adjudication pending",
+      "sourceId": "data/text_events.xml#/FTL[1]/text[1328]/text()",
+      "alias": "event_ENGI_MONSTER_c2_choice",
+      "source": "(Improved Sensors) Scan the monstrosity.",
+      "contextRoot": "data/events_engi.xml#/FTL[1]/event[6]",
+      "evidence": "ENGI_MONSTER c2 display says Improved Sensors but the pinned XML choice requires sensors lvl=3. Nearby ordinary source convention labels lvl=2 Improved and lvl=3 Advanced. The separate Long-Ranged Scanners choice shares the same result. Native reachability/effect not run.",
+      "authorDecision": "Translate the pinned Improved label as Vihisi Vilivyoboreshwa and preserve the exact lvl=3 control and separate scanner choice. Do not normalize source labels or modify gameplay.",
+      "target": "(Vihisi Vilivyoboreshwa) Changanua jitu hilo.",
+      "contextEvidence": "localization/sw/preparation/context-061-engi-distress.json",
+      "runtime": "not-run",
+      "blocking": false,
+      "disposition": "Faithful source/native uncertainty retained under the owner-approved text-only scope; not a target defect. Native investigation remains not-run."
+    },
+    {
+      "id": "SW-SOURCE-004",
+      "classification": "source-display-versus-equipment-requirement-discrepancy",
+      "status": "preserved-source; coordinator adjudication pending",
+      "sourceId": "data/text_events.xml#/FTL[1]/text[3158]/text()",
+      "alias": "event_TERRAFORMING_SCAN_c1_c2_choice",
+      "source": "(Advanced Sensors) Set sensors to maximum and scan.",
+      "target": "(Vihisi vya Kiwango cha Juu) Weka vihisi katika uwezo wa juu kabisa na uchanganue.",
+      "contextRoot": "data/newEvents.xml#/FTL[1]/event[35]",
+      "evidence": "TERRAFORMING_SCAN c1/c2 display says Advanced Sensors but the XML choice req=sensors lvl=2; usual source labels for level 2 say Improved. The alternative Zoltan route loads the same HIGH_SCAN_TERRAFORMING result.",
+      "authorDecision": "Translate pinned Advanced wording faithfully and retain lvl=2, named result and all controls. Do not normalize display tiers or change gameplay.",
+      "contextEvidence": "localization/sw/preparation/context-099-supply-reactor.json",
+      "runtime": "not-run",
+      "blocking": false,
+      "disposition": "Faithful source/native uncertainty retained under the owner-approved text-only scope; not a target defect. Native investigation remains not-run."
+    },
+    {
+      "id": "TH-SOURCE-001",
+      "status": "adjudicated-preserve-source-with-unverified-native-effect",
+      "sourceEvidence": "The pinned XML uses modifyPursuit +1 for FUEL_FLEET_DISTRESS and -1 for FUEL_FLEET_DELAY; source text variants describe tracking difficulty/delay. Native engine interpretation and reachability were not run.",
+      "decision": "Keep the canonical English meaning and all original XML controls, signs and branch identities. This is a recorded source/engine uncertainty, not permission to reverse target wording or repair the game. Faithful text is not blocked solely by this known source uncertainty.",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[1585]/text()",
+        "data/text_events.xml#/FTL[1]/text[1586]/text()",
+        "data/text_events.xml#/FTL[1]/text[1587]/text()",
+        "data/text_events.xml#/FTL[1]/text[1588]/text()",
+        "data/text_events.xml#/FTL[1]/text[1589]/text()",
+        "data/text_events.xml#/FTL[1]/text[1590]/text()",
+        "data/text_events.xml#/FTL[1]/text[1591]/text()"
+      ],
+      "classification": "source-display-versus-native-pursuit-effect-unverified",
+      "runtime": "not-run",
+      "blocking": false,
+      "disposition": "Keep the canonical English meaning and all original XML controls, signs and branch identities. This is a recorded source/engine uncertainty, not permission to reverse target wording or repair the game. Faithful text is not blocked solely by this known source uncertainty.",
+      "sourceFindingOrigin": "localization-assets/special-scenes-supplement-001.json"
+    },
+    {
+      "id": "SW-IND-SOURCE-001",
+      "classification": "source-display-tier-versus-control-question",
+      "sourceId": "data/text_events.xml#/FTL[1]/text[111]/text()",
+      "alias": "event_LANIUS_DORMANT_INVESTIGATE_c4_choice",
+      "source": "(Advanced Piloting) Engage the autopilot to strip the ship safely.",
+      "target": "(Uendeshaji wa Kiwango cha Juu) Washa uendeshaji otomatiki ili kuondoa vifaa vya meli kwa usalama.",
+      "sourceSha256": "dbd50771d6f2515bcae0f42d165f69fef2504fee848451557a58d6cfb63779a1",
+      "targetSha256": "08f8de2efd05e6aff1b0617eabeedf808d9e2829067e2738a85f31e51fa2034b",
+      "contextRoot": "data/dlcEvents_anaerobic.xml#/FTL[1]/event[32]",
+      "sourceControlEvidence": "DORMANT_INVESTIGATE c4 says Advanced Piloting but req=pilot lvl=2. HARVESTER c2 says Improved Piloting with req=pilot lvl=2 and c3 says Advanced Piloting with lvl=3.",
+      "controlContext": [
+        "data/dlcEvents_anaerobic.xml#/FTL[1]/event[23]"
+      ],
+      "disposition": "Preserve pinned display wording and exact controls. Faithful target; coordinator may adjudicate native/source tier question. No target correction, source mutation or gameplay fix.",
+      "blocking": false,
+      "runtime": "not-run"
+    },
+    {
+      "id": "SW-IND-SOURCE-002",
+      "classification": "source-display-tier-versus-control-question",
+      "affectedRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1914]/text()",
+          "alias": "event_FLOATING_CARGO_SCAN_LIST_2_text",
+          "source": "Your Advanced Sensors are able to breach the protective barrier and scan the cargo. It appears to be filled with military supplies! You take everything you can use.",
+          "target": "Vihisi vyako vya Kiwango cha Juu vinaweza kupenya kizuizi cha kinga na kuchanganua mizigo. Inaonekana imejaa mahitaji ya kijeshi! Unachukua kila kitu unachoweza kutumia.",
+          "sourceSha256": "bac5de9ecd3df832a9adeb25b202ec8e0c7ede873feb00ca61ab4a3637a3308e",
+          "targetSha256": "aa18da337622414fb348a89e75a9ce3b86b66c8826cd281ed5189d3f263f6743"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1922]/text()",
+          "alias": "event_FLOATING_CARGO_c3_choice",
+          "source": "(Advanced Sensors) Run an advanced scan on the boxes.",
+          "target": "(Vihisi vya Kiwango cha Juu) Fanya uchanganuo wa hali ya juu wa masanduku.",
+          "sourceSha256": "e6bfb9c814824f3b4f5e128c578b4a27a45af20b170959554fe1829711d52dcb",
+          "targetSha256": "16c9b91f81ead1e549bf71c0b5c243cb40c35b84937b1993e3ae90612987687f"
+        }
+      ],
+      "contextRoot": "data/events_pirate.xml#/FTL[1]/event[16]",
+      "sourceControlEvidence": "FLOATING_CARGO c3 says Advanced Sensors and loads FLOATING_CARGO_SCAN_LIST with req=sensors lvl=2. Result variant2 also says Advanced Sensors. Standard source Improved/Advanced convention elsewhere uses2/3. Alternate c4 Long-Ranged Scanners shares the result list.",
+      "disposition": "Preserve pinned English labels and exact controls; faithful target is not a linguistic defect. Coordinator adjudication of source/native tier question remains pending. No source or gameplay change.",
+      "blocking": false,
+      "runtime": "not-run"
+    },
+    {
+      "id": "SW-IND-SOURCE-003",
+      "classification": "source-display-label/control-pairing-unverified",
+      "sourceId": "data/text_events.xml#/FTL[1]/text[2513]/text()",
+      "alias": "event_BATTLEFIELD_SURVIVOR_c2_choice",
+      "source": "(Advanced Medbay) Get them into the medbay!",
+      "target": "(Chumba cha Matibabu cha Kiwango cha Juu) Mpeleke kwenye chumba cha matibabu!",
+      "contextRoot": "data/events_slug.xml#/FTL[1]/event[36]",
+      "sourceControlEvidence": "BATTLEFIELD_SURVIVOR choice2 says Advanced Medbay and requires medbay lvl=2, while e.g. STRANDED choice4 is medbay lvl=3 for advanced medical treatment. Both pinned wording and exact source controls are preserved; this pairing is reported for any later native adjudication, not asserted as a target defect or an engine bug.",
+      "disposition": "Preserve pinned English display meaning and all XML values; no target correction or source/gameplay mutation. Native interpretation/reachability remains not-run.",
+      "blocking": false,
+      "runtime": "not-run",
+      "evidence": "localization/sw/audit/independent-001/review-sw-005/context-reg-0671-0710.json"
+    }
+  ],
+  "blockers": [],
+  "nextAction": "Coordinator verification and canonical Git integration",
+  "generatedManifest": "localization/sw/generated-runs/34ab51bd9ba0fa09c87bbb53517f7eb2e6e22f410cdec178405397a86e2d14c7/manifest.json",
+  "generatedSnapshot": "localization/sw/generated-runs/34ab51bd9ba0fa09c87bbb53517f7eb2e6e22f410cdec178405397a86e2d14c7",
+  "generatedManifestSha256": "fbe6955573634a54de893f13569288c8cf2fc5e7b8d6a8eb31f2eb5503d16a3a",
+  "semanticEvidence": "localization/sw/audit/semantic-001/full-pass-result.json",
+  "diffPacket": "localization/sw/audit/diff-004/manifest.json",
+  "changedIds": "localization/sw/audit/diff-004/changed-ids.txt",
+  "closureIds": "localization/sw/audit/diff-004/closure-ids.txt",
+  "deltaIds": "localization/sw/audit/diff-004/delta-review-ids.txt",
+  "correctionEvidence": "localization/sw/audit/corrections-002/manifest.json",
+  "authorResult": "localization/sw/author-result.json",
+  "sourceFindings": "localization/sw/source-findings.json",
+  "usage": "localization/sw/audit/independent-001/review-sw-005/usage.json",
+  "latestVerification": "localization/sw/audit/independent-001/review-sw-005/final-integrity-verification.json",
+  "historicalIndependentReview": {
+    "path": "localization/sw/audit/independent-001/review-sw-005/intake-review-result.json",
+    "sha256": "20f406f7ad0632f69ae0e5e79847ab20d6bae8bebb6910e3edf37f6bfa17cc97",
+    "status": "corrections-required on old snapshot; all11 proposals now applied, plus1 same-class dependency correction",
+    "reviewedClosureUnits": 3191,
+    "reviewedSupplementalUnits": 6,
+    "baselineClosure": "localization/sw/audit/diff-002/closure-ids.txt"
+  },
+  "specialPreparation": {
+    "status": "passed",
+    "primaryCases": 13,
+    "primaryCaseDecisionPath": "localization/sw/special-scene-decisions.json",
+    "supplementCases": 1,
+    "supplementDecisionPath": "localization/sw/special-scene-supplement-001.json",
+    "decisionsCheck": "PASS final hashes. Four changed target bindings in three groups author-reviewed/rebound; remaining primary decisions retained. Humanitis supplement unchanged and actually reread; all eight additional regression IDs included.",
+    "runtime": "not-run"
+  },
+  "resumeVerification": {
+    "status": "verified-exact-independent-delta-completed",
+    "evidence": "localization/sw/audit/independent-001/review-sw-005/intake-verification.json",
+    "fullRestartApplied": false,
+    "retainedFullSemanticUnits": 5496,
+    "retainedPriorClosureUnits": 1183
+  },
+  "resumePoint": {
+    "semanticPass": "semantic-001",
+    "semanticReviewedUnits": 5496,
+    "firstUnreadIndex": null,
+    "nextId": null,
+    "nextAction": "Coordinator verification and canonical Git integration"
+  },
+  "evidence": [
+    "localization/sw/audit/semantic-001/full-pass-result.json",
+    "localization/sw/audit/corrections-002/manifest.json",
+    "localization/sw/audit/diff-004/manifest.json",
+    "localization/sw/audit/corrections-002/usage.json",
+    "localization/sw/review-result.json",
+    "localization/sw/audit/independent-001/review-sw-005/receipt-index.json",
+    "localization/sw/audit/independent-001/review-sw-005/final-integrity-verification.json"
+  ],
+  "findingBoundary": "Zero unresolved objective target defects. Nine faithful source/native questions remain explicit and nonblocking for text-only acceptance; runtime/visual/fonts/native integration not-run.",
+  "reviewResult": "localization/sw/review-result.json"
+}

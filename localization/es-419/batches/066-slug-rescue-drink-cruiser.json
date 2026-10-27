@@ -1,0 +1,262 @@
+[
+  [
+    "event_SLUG_DISTRESS_PILOTING_c3_text",
+    "Reconectas rápidamente los circuitos a través de un módulo de control secundario. Cuando comprenden que probablemente no aceptarás sus exigencias, se acercan para atacar."
+  ],
+  [
+    "event_SLUG_DISTRESS_PILOTING_c4_choice",
+    "(Sistema de hackeo) Contrarrestar el hackeo remoto."
+  ],
+  [
+    "event_SLUG_DISTRESS_PILOTING_c4_text",
+    "Tu sistema de hackeo contrarresta automáticamente el ataque digital y te acercas para luchar contra la nave."
+  ],
+  [
+    "event_SLUG_DISTRESS_PILOTING_text",
+    "La señal de auxilio proviene de una baliza de salto manipulada. Una nave babosa llega de un salto y él anuncia que ha hackeado tu sistema de motores. \"Por supuesto, si ustedes, como una de las pocas naves que quedan de la Federación, juran lealtad al Imperio Babosa, podrán irse libremente.\""
+  ],
+  [
+    "event_SLUG_DISTRESS_RESCUE_LIST_1_c1_choice",
+    "Rescatarlo."
+  ],
+  [
+    "event_SLUG_DISTRESS_RESCUE_LIST_1_c1_text",
+    "Cuando ve la lanzadera dirigirse a su posición, la babosa te agradece con lo que parece sinceridad. Se une de buena gana a tu tripulación."
+  ],
+  [
+    "event_SLUG_DISTRESS_RESCUE_LIST_1_c2_choice",
+    "Dejarlo."
+  ],
+  [
+    "event_SLUG_DISTRESS_RESCUE_LIST_1_c2_text",
+    "Cierras la frecuencia y continúas preparando el salto. Si esta babosa es tan héroe, encontrará por su cuenta cómo salir de esa luna."
+  ],
+  [
+    "event_SLUG_DISTRESS_RESCUE_c1_choice",
+    "Contratar a Slocknog."
+  ],
+  [
+    "event_SLUG_DISTRESS_RESCUE_c2_choice",
+    "Ignorar a Slocknog."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_AVOID_1_text",
+    "No tienes intención de provocar a las babosas en su propio territorio. Las dejas en paz."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_AVOID_2_text",
+    "No tienes intención de provocar a las babosas en su propio territorio. Las dejas en paz."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_AVOID_3_text",
+    "Después de que las babosas abordan la nave, te sorprende ver que la nave roca cobra vida y destroza a la otra. Te envían un mensaje: \"Patético. O eres cobarde o estás del lado de las babosas. En cualquier caso, no mereces vivir\"."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_FIGHT_1_text",
+    "Cargas las armas y las babosas retroceden de inmediato. Cuando vuelves al carguero, los roca ya han reparado los peores daños y se marchan de un salto sin decir nada más."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_FIGHT_2_text",
+    "Cargas las armas y las babosas cambian rápidamente de rumbo para hacer frente a tu ataque."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_RESULT_1_text",
+    "Parece que la nave roca se fue durante tu batalla. Dudas que pudieran haber mostrado menos gratitud por tu ayuda."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_RESULT_2_text",
+    "Tras la batalla, la nave roca te llama. Quien la comanda solo dice \"Gracias\" y se marcha de un salto. Es bastante amable de su parte, dada la reputación de los roca."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_RESULT_3_text",
+    "Parece que la nave roca fue abandonada hace mucho. Le quitas todo lo útil que puedes."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_c1_choice",
+    "Entablar combate con la nave babosa."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_c2_choice",
+    "Ignorarlos."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_text",
+    "Llegas y encuentras una nave babosa en pleno abordaje de un carguero roca inutilizado."
+  ],
+  [
+    "event_SLUG_DISTRESS_TRICK_LIST_1_text",
+    "En cuanto abordas su nave, sus intenciones hostiles quedan claras. Pese a la inferioridad numérica, tu tripulación logra escapar de la trampa babosa y abrirse paso luchando hasta la esclusa. Te separas de la nave enemiga, pero no antes de que unas cuantas babosas suban a bordo."
+  ],
+  [
+    "event_SLUG_DISTRESS_TRICK_LIST_2_c0_clone",
+    "Por suerte, la sala de clonación devolvió de inmediato la vida a tu tripulante."
+  ],
+  [
+    "event_SLUG_DISTRESS_TRICK_LIST_2_text",
+    "En cuanto abordas su nave, sus intenciones hostiles quedan claras. Durante el regreso a la esclusa, un disparo certero de un bláster babosa acaba con alguien de tu tripulación."
+  ],
+  [
+    "event_SLUG_DISTRESS_TRICK_LIST_3_text",
+    "Abordas su nave con cautela y enseguida hueles el aire viciado de un soporte vital averiado. En muy poco tiempo logras arreglar el problema y vuelves a marcharte con algo de chatarra extra en la bodega."
+  ],
+  [
+    "event_SLUG_DISTRESS_TRICK_c1_choice",
+    "Enviar tripulantes para ayudar."
+  ],
+  [
+    "event_SLUG_DISTRESS_TRICK_c2_choice",
+    "Ignorarlos."
+  ],
+  [
+    "event_SLUG_DISTRESS_TRICK_c2_text",
+    "Sabes que no conviene confiar en las babosas. Cortas las comunicaciones y te preparas para saltar."
+  ],
+  [
+    "event_SLUG_DISTRESS_TRICK_c3_choice",
+    "(Tripulante mantis) Pedirle a tu tripulante mantis que supervise las reparaciones."
+  ],
+  [
+    "event_SLUG_DISTRESS_TRICK_c3_text",
+    "Una vez a bordo, queda claro que su sistema de O2 no tiene ningún problema. Casi como si lo esperara, tu tripulante mantis responde con calma a la trampa. Después de que un par de babosas quedan esparcidas por las paredes de su nave, las demás se rinden."
+  ],
+  [
+    "event_SLUG_DRINK_DRINK_1_text",
+    "Das un trago con cautela. Es asqueroso, pero no causa ningún daño duradero. Es una posibilidad entre mil, pero esta babosa realmente parece de fiar. Celebra con naturalidad tu nueva confianza reparando parte de tu nave y ofreciéndose a venderte su mercancía."
+  ],
+  [
+    "event_SLUG_DRINK_DRINK_2_text",
+    "Das un trago y despiertas con el resto de la tripulación en la bodega de carga... que contiene bastante menos chatarra que antes."
+  ],
+  [
+    "event_SLUG_DRINK_ROCK_1_text",
+    "Aunque la bebida contuviera algo dañino, dudas que afectara al sistema digestivo roca. La babosa celebra con naturalidad tu nueva confianza reparando parte de tu nave y ofreciéndose a venderte su mercancía."
+  ],
+  [
+    "event_SLUG_DRINK_ROCK_2_text",
+    "Tu tripulante logra identificar un potente anestésico en el frasco al sentir algo de sueño: el sistema digestivo roca es muy resistente. Descubierto su engaño, la babosa vuelve de inmediato a su nave y abre fuego."
+  ],
+  [
+    "event_SLUG_DRINK_c1_choice",
+    "Beber."
+  ],
+  [
+    "event_SLUG_DRINK_c2_choice",
+    "Rechazar."
+  ],
+  [
+    "event_SLUG_DRINK_c2_text",
+    "La babosa finge ofenderse por tu negativa, pero percibes que respeta tu cautela. Eso, sin embargo, no le impide volver a su nave y abrir fuego."
+  ],
+  [
+    "event_SLUG_DRINK_c3_choice",
+    "(Tripulante roca) Hacer que tu tripulante roca finja estar al mando."
+  ],
+  [
+    "event_SLUG_FIGHT_text",
+    "Es raro que las babosas permanezcan expuestas en el espacio abierto durante mucho tiempo. La nave de aquí quizá se haya perdido o solo esté de paso, ¡pero de cualquier forma él se acerca para atacar!"
+  ],
+  [
+    "event_SLUG_MANTIS_text",
+    "Interceptas conversaciones de una nave mantis que se aproxima. \"Mira. Esta nave no parece pertenecer a los blandos. Quizá no huelan tan mal cuando los abramos.\" Se dirigen hacia tu posición."
+  ],
+  [
+    "event_SLUG_SURRENDER_LIST_2_text",
+    "Transfieren una cantidad insignificante de material. \"Ahí está... ahora cumple tu palabra...\""
+  ],
+  [
+    "event_SLUG_SURRENDER_c1_choice",
+    "Dejarlos vivir."
+  ],
+  [
+    "event_SLUG_SURRENDER_c2_choice",
+    "¡No aceptaremos su rendición!"
+  ],
+  [
+    "event_SLUG_UNLOCK_1_c1_choice",
+    "Lanzarte contra ellos antes de que escapen."
+  ],
+  [
+    "event_SLUG_UNLOCK_1_c1_text",
+    "Al acercarte, la nave de asalto se lanza a interceptarte. ¡Prepárate para luchar!"
+  ],
+  [
+    "event_SLUG_UNLOCK_1_c2_choice",
+    "Intentar seguirlos sin que te detecten."
+  ],
+  [
+    "event_SLUG_UNLOCK_1_text",
+    "Llegas y descubres un impresionante crucero en el que trabajan unas pocas naves más pequeñas, protegido por una nave de asalto. La plataforma móvil de construcción se adentra lentamente en las nubes. Aún no te han detectado."
+  ],
+  [
+    "event_SLUG_UNLOCK_2_c1_choice",
+    "Volar lentamente hacia su última posición conocida."
+  ],
+  [
+    "event_SLUG_UNLOCK_2_c1_text",
+    "Avanzas lentamente cuando la nave de asalto irrumpe de repente entre las nubes. ¡Debieron de detectarte con su telepatía!"
+  ],
+  [
+    "event_SLUG_UNLOCK_2_c2_choice",
+    "Esperar con la esperanza de que se marche la escolta."
+  ],
+  [
+    "event_SLUG_UNLOCK_2_c2_text",
+    "Esperas un tiempo antes de intentar avanzar hacia la plataforma. Sin embargo, tras buscar frenéticamente, no sabes si se marcharon o si simplemente calculaste mal tu trayectoria... Abandonas la búsqueda y te preparas para irte."
+  ],
+  [
+    "event_SLUG_UNLOCK_2_c3_c1_text",
+    "La única nave que queda cerca del crucero es un interceptor. ¡Esto debería ser fácil!"
+  ],
+  [
+    "event_SLUG_UNLOCK_2_c3_choice",
+    "(Tripulante babosa) Pedirle a tu tripulante que vigile sus firmas vitales."
+  ],
+  [
+    "event_SLUG_UNLOCK_2_c3_text",
+    "Intentas mantenerte a la distancia suficiente para que no detecten tus firmas vitales sin buscarte de forma activa. Al cabo de un tiempo, tu tripulante babosa te dice que la nave con más tripulantes se ha marchado de un salto. Guía el timón hacia la plataforma..."
+  ],
+  [
+    "event_SLUG_UNLOCK_2_c4_choice",
+    "(Sensores mejorados) Intentar mantener fijadas sus naves a distancia."
+  ],
+  [
+    "event_SLUG_UNLOCK_2_c4_text",
+    "Sobrecargas los sensores para intentar que funcionen entre las nubes. Funcionan lo justo para seguir su posición general. Al cabo de un tiempo, la nave de asalto y la mayor parte de la escolta se alejan de la plataforma de un salto. Aprovechas la oportunidad y te acercas para atacar."
+  ],
+  [
+    "event_SLUG_UNLOCK_2_text",
+    "Te adentras en la nebulosa sin que te detecten, pero a este paso es probable que te pierdas y dejes de seguirles el rastro."
+  ],
+  [
+    "event_SLUG_UNLOCK_SURRENDER_c1_c1_choice",
+    "Aceptar el prototipo de arma."
+  ],
+  [
+    "event_SLUG_UNLOCK_SURRENDER_c1_c1_text",
+    "Esta extraña arma de rayos no daña a las naves, ¡pero en cambio causa un gran daño a la tripulación! ¡Diabólico!"
+  ],
+  [
+    "event_SLUG_UNLOCK_SURRENDER_c1_c2_choice",
+    "No queremos el arma, queremos información."
+  ],
+  [
+    "event_SLUG_UNLOCK_SURRENDER_c1_choice",
+    "Dejarlos vivir."
+  ],
+  [
+    "event_SLUG_UNLOCK_SURRENDER_c2_choice",
+    "¡No aceptaremos su rendición!"
+  ],
+  [
+    "text_NEBULA_NOTHING_SLUG_1",
+    "Con las babosas, la falta de noticias no siempre es buena noticia. Sin embargo, si están observando, no parecen querer enfrentarse a ti."
+  ],
+  [
+    "text_NEBULA_NOTHING_SLUG_2",
+    "No es raro sentir paranoia en una nebulosa controlada por las babosas, pero por una vez no tiene fundamento."
+  ],
+  [
+    "text_NEBULA_NOTHING_SLUG_3",
+    "O esta parte del espacio babosa está desierta o es tan densa que ni las babosas pueden detectar tu presencia. Es hora de moverte."
+  ]
+]

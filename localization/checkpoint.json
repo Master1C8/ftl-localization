@@ -748,5 +748,121 @@
       "verification": "localization/cli-runs/20261026T004105Z-sol-priority-six/verification.json",
       "firstReleasedSlotVerified": true
     }
+  },
+  "nativeIntegration": {
+    "status": "installed-and-verified",
+    "locales": 21,
+    "nativeLanguageEntries": 32,
+    "acceptedNativeScreenshots": 84,
+    "screenshotDimensions": [
+      1280,
+      720
+    ],
+    "verification": "native/verification.json",
+    "unboundStaticPlatformStartupFields": 3,
+    "normalProfileLaunch": "not-run; isolated QA only",
+    "historicalCheckpointBeforeFinalAcceptance": {
+      "ownerRequest": "Fix localization blockers; wire all21 remaining locales into the installed game; capture four comparable native screenshots per locale at1280x720. Preserve foreign changes and owner saves.",
+      "requestDate": "2026-10-26",
+      "workingRoot": "/Users/antonkrutov/Desktop/FTL",
+      "type": "traditional",
+      "scopeSupersedesHistoricalTextOnlyRuntimeExclusion": true,
+      "mapping": "App/multilingual-native.json",
+      "textStatusCommand": "python3 tools/localization_status.py",
+      "textAuthorship": "21/21 complete and independently clean;5496 units each. Hindi and Greek one-field native UI adaptations independently accepted with7 closure reads each and5495 exact unchanged units retained.",
+      "nativeExecutable": "32-entry prepared signed candidate;10 official plusRU plus21 new",
+      "renderer": "renderer038 signed immutable candidate; all84 native originals/restorations verified, final per-image review in progress",
+      "fontEvidence": [
+        "dist/validation/multilingual-integration-20261026/coretext-corpus-001/receipt.json",
+        "dist/validation/multilingual-integration-20261026/coretext-corpus-001/lastresort-supplement.json",
+        "dist/validation/multilingual-integration-20261026/coretext-corpus-delta-002/receipt.json",
+        "dist/validation/multilingual-integration-20261026/coretext-corpus-delta-003/receipt.json",
+        "dist/validation/multilingual-integration-20261026/coretext-corpus-delta-004/receipt.json",
+        "dist/validation/multilingual-integration-20261026/coretext-corpus-delta-005/receipt.json",
+        "dist/validation/multilingual-integration-20261026/coretext-corpus-delta-006/receipt.json"
+      ],
+      "textureSourceInventory": "dist/validation/multilingual-integration-20261026/native-image-source-001/inventory.json",
+      "nativeTrials": "Original renderer020 all84 native captures and reviews retained. Later targeted repairs retain their own exact artifact/evidence bindings. Latest composition-pilot-030-recheck-003 captured four Persian scenes and restored product/profile; it is not final84 acceptance.",
+      "screenshots": {
+        "requested": 84,
+        "finalAccepted": null,
+        "dimensions": [
+          1280,
+          720
+        ],
+        "scenes": [
+          "settings",
+          "hangar-weapon",
+          "newgame-introduction",
+          "equipment-weapon"
+        ],
+        "status": "capture-restored-complete",
+        "diagnosticsAreFinal": false,
+        "captureDirectory": "dist/screenshots/multilingual-20261027-final",
+        "batch": "dist/validation/multilingual-integration-20261026/final-batch-005",
+        "visualReview": "dist/validation/multilingual-integration-20261026/final-batch-005/review-001",
+        "captured": 84,
+        "firstReviewCycle": {
+          "path": "dist/validation/multilingual-integration-20261026/final-batch-002/review-001/review-progress.json",
+          "reviewed": 84,
+          "counts": {
+            "passed": 53,
+            "needs-review": 22,
+            "failed": 9
+          }
+        },
+        "remainingCaptureLocales": [],
+        "retainedCaptures": 72,
+        "newCurrentCandidateCaptures": 12,
+        "captureCompatibility": "dist/validation/multilingual-integration-20261026/renderer-038/capture-compatibility/proof.json"
+      },
+      "preservation": {
+        "lastFixture": "composition-pilot-030-recheck-003/runs/fa",
+        "ownerProfileByteExact": true,
+        "originalArchiveAndExecutableRestored": true,
+        "foreignTrackedPaths": [
+          "README.md",
+          "localization/fil/author-result.json",
+          "tools/ru_acl_runtime_review.py"
+        ],
+        "lastRestoredFixture": "final-batch-005/runs/he",
+        "activeQueueOwnsTemporaryState": false
+      },
+      "currentObstruction": "Remaining independent per-image acceptance; permanent install gated until all84 exact final slots pass.",
+      "nextAction": "Complete independent final84 visual review, install exact accepted artifact, commit intended source and preserve all unrelated changes.",
+      "publication": "not-requested; not-run",
+      "ownerImageInstruction": "картинки не трогай",
+      "imageAssets": "preserve-byte-exact; texture work excluded by owner",
+      "imageDecisionEvidence": "dist/validation/multilingual-integration-20261026/owner-image-preservation.json",
+      "textLocalesIndependentClean": 21,
+      "authoredUnits": 115416,
+      "finalScreenshots": 84,
+      "screenshotsRequired": 84,
+      "storageRecovery": "dist/validation/multilingual-integration-20261026/storage-native-qa-contract.json",
+      "nativeUTF8Repair": "dist/validation/multilingual-integration-20261026/utf8-crew-name-finding.json",
+      "languagePicker": "All32 entries visually reviewed; actual last-entry Hebrew selection persisted and exact saved QA settings accepted after restart. See chooser-selection-reconciliation.json.",
+      "activeRepairCandidate": "renderer038 plus native-text-21-final-003: independently clean Hindi/Greek crew captions and strong-RTL-sensitive paragraph direction; original verified font path and finite isolated native input bridge.",
+      "activeNativeQueue": null,
+      "targetedResults": {
+        "HindiWeaponTooltip022": "2/2 originals passed; full content visible",
+        "PersianWeaponTooltip022": "layout/right-edge passed; small background text remained uncertain",
+        "GreekStatus021": "contained in hangar/equipment; equipment small HUD uncertain",
+        "UkrainianSettings021": "passed",
+        "Korean025": "hangar/introduction passed; equipment drive heading/status uncertain",
+        "ThaiHangar023": "passed",
+        "Korean023": "failed wrapping into pictogram band; superseded by bounded fitting",
+        "TraditionalChinese023": "heading crowding/small text uncertain; bounded heading placement under repair",
+        "ThaiHangar028": "Full original plus native-pixel ROI passed, same unchanged original; prior uncertainty retained in earlier cycle.",
+        "ThaiIntroduction028": "Full original plus one native-pixel ROI passed in source-complete context002; imported1/1, not final84 acceptance.",
+        "PersianComposition030": "Four native scenes captured and restored; replayed2 captions after equipment. No visual judgment yet.",
+        "Korean032": "Full equipment original passed, including drive/readiness and all tiny labels.",
+        "Hindi033": "Layout/content/contamination passed; exact marks remained uncertain at10.25px; not visual accepted.",
+        "Hindi034": "Bounded alternate small-font trial retained; exact crew marks still uncertain, no further font cycling; restore original verified font path.",
+        "NativeBridgeIsolation034": "Korean four native scenes captured/restored with finite native handlers plus exact-PID mouse filter; no global pointer input.",
+        "Greek038": "Full current hangar original plus native-pixel ROI passed all checks; title-case caption and final accented eta readable.",
+        "Hindi036": "Four final originals passed; adapted customization caption readable."
+      },
+      "ownerLatestImageScope": "Owner clarified2026-10-27: preserve game textures; new native captures and visual reviews explicitly authorized."
+    }
   }
 }

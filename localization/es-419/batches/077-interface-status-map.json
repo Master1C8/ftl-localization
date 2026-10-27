@@ -1,0 +1,562 @@
+[
+  [
+    "hard_title",
+    "Modo difícil"
+  ],
+  [
+    "advanced_on_button",
+    "ACTIVADO"
+  ],
+  [
+    "advanced_on_title",
+    "Contenido avanzado"
+  ],
+  [
+    "advanced_on_text",
+    "¡Nuevos sistemas, armas, especie alienígena y más! Recomendado para jugadores con experiencia."
+  ],
+  [
+    "advanced_on_demo_text",
+    "NO DISPONIBLE EN LA DEMO"
+  ],
+  [
+    "advanced_off_button",
+    "DESACTIVADO"
+  ],
+  [
+    "advanced_off_title",
+    "Contenido predeterminado"
+  ],
+  [
+    "advanced_off_text",
+    "La experiencia predeterminada de Faster Than Light."
+  ],
+  [
+    "ship_rename_button",
+    "RENOMBRAR"
+  ],
+  [
+    "ship_list_button",
+    "LISTA"
+  ],
+  [
+    "ship_random_button",
+    "NAVE ALEATORIA"
+  ],
+  [
+    "typebutton_a",
+    "A"
+  ],
+  [
+    "typebutton_b",
+    "B"
+  ],
+  [
+    "typebutton_c",
+    "C"
+  ],
+  [
+    "ship_showrooms_button",
+    "MOSTRAR SALAS"
+  ],
+  [
+    "ship_hiderooms_button",
+    "OCULTAR SALAS"
+  ],
+  [
+    "crewbox_customize",
+    "PERSONALIZAR"
+  ],
+  [
+    "crewbox_rename",
+    "RENOMBRAR"
+  ],
+  [
+    "crewbox_accept",
+    "ACEPTAR"
+  ],
+  [
+    "shiplist_title",
+    "ELIGE TU NAVE"
+  ],
+  [
+    "typebutton_type_a",
+    "TIPO A"
+  ],
+  [
+    "typebutton_type_b",
+    "TIPO B"
+  ],
+  [
+    "typebutton_type_c",
+    "TIPO C"
+  ],
+  [
+    "no_type_c",
+    "Sin tipo C"
+  ],
+  [
+    "shiplist_accept_button",
+    "ACEPTAR"
+  ],
+  [
+    "alt_unlock_crystal",
+    "Derrota a la nave insignia con el tipo A y el tipo B de todas las demás naves, excepto el crucero lanius"
+  ],
+  [
+    "unidentified",
+    "Crucero sin identificar"
+  ],
+  [
+    "status_hull",
+    "CASCO"
+  ],
+  [
+    "status_shields",
+    "ESCUDOS"
+  ],
+  [
+    "button_jump",
+    "SALTAR"
+  ],
+  [
+    "ftl_drive",
+    "Motor FTL"
+  ],
+  [
+    "ftl_charging",
+    "CARGANDO"
+  ],
+  [
+    "ftl_ready",
+    "¡LISTO!"
+  ],
+  [
+    "button_store",
+    "TIENDA"
+  ],
+  [
+    "button_options",
+    "OPCIONES"
+  ],
+  [
+    "button_pause",
+    "PAUSA"
+  ],
+  [
+    "button_autofire",
+    "DISPARO AUTOMÁTICO"
+  ],
+  [
+    "button_lockdown",
+    "CONFINAMIENTO"
+  ],
+  [
+    "weapons_label",
+    "ARMAS"
+  ],
+  [
+    "drones_label",
+    "DRONES"
+  ],
+  [
+    "subsystems_label",
+    "SUBSISTEMAS"
+  ],
+  [
+    "miss",
+    "FALLO"
+  ],
+  [
+    "resist",
+    "RESISTIDO"
+  ],
+  [
+    "paused",
+    "EN PAUSA"
+  ],
+  [
+    "auto_paused",
+    "PAUSA AUTOMÁTICA"
+  ],
+  [
+    "auto_paused_text",
+    "El juego se reanudará al completar la acción"
+  ],
+  [
+    "paused_crew",
+    "SELECCIÓN DE TRIPULACIÓN"
+  ],
+  [
+    "paused_crew_text",
+    "Arrastra para seleccionar varios tripulantes"
+  ],
+  [
+    "paused_door",
+    "CONTROL DE PUERTAS"
+  ],
+  [
+    "paused_door_text",
+    "Toca o arrastra para abrir y cerrar puertas"
+  ],
+  [
+    "paused_hacking",
+    "HACKEO"
+  ],
+  [
+    "paused_hacking_text",
+    "Toca una sala para enviar un dron de hackeo"
+  ],
+  [
+    "paused_mind",
+    "CONTROL MENTAL"
+  ],
+  [
+    "paused_mind_text",
+    "Toca a alguien del bando enemigo para que se pase temporalmente al tuyo"
+  ],
+  [
+    "paused_room",
+    "SELECCIÓN DE SALA"
+  ],
+  [
+    "paused_room_text",
+    "Toca una sala para seleccionar un destino"
+  ],
+  [
+    "paused_targeting",
+    "SELECCIÓN DE BLANCOS"
+  ],
+  [
+    "paused_targeting_text",
+    "Toca una sala para seleccionar un blanco"
+  ],
+  [
+    "paused_targeting_text_beam",
+    "Toca y arrastra para seleccionar la zona objetivo"
+  ],
+  [
+    "paused_teleport",
+    "TELETRANSPORTACIÓN"
+  ],
+  [
+    "paused_teleport_text_in",
+    "Toca una sala de la nave enemiga para recuperar a los tripulantes que haya dentro"
+  ],
+  [
+    "paused_teleport_text_out",
+    "Toca una sala de la nave enemiga para enviar tu equipo de abordaje"
+  ],
+  [
+    "warning_warning",
+    "¡ADVERTENCIA!"
+  ],
+  [
+    "warning_in_danger",
+    "EN PELIGRO"
+  ],
+  [
+    "warning_environment_danger",
+    "¡PELIGRO!"
+  ],
+  [
+    "warning_pds_allies",
+    "¡ALIADOS!"
+  ],
+  [
+    "warning_oxygen",
+    "¡O2 BAJO!"
+  ],
+  [
+    "warning_clone_off_1",
+    "CLONACIÓN DESACTIVADA"
+  ],
+  [
+    "warning_clone_off_2",
+    "¡LA TRIPULACIÓN MUERE!"
+  ],
+  [
+    "warning_engine",
+    "MOTORES CRÍTICOS"
+  ],
+  [
+    "warning_hull_75",
+    "CASCO AL 75%"
+  ],
+  [
+    "warning_hull_50",
+    "CASCO AL 50%"
+  ],
+  [
+    "warning_hull_25",
+    "CASCO CRÍTICO"
+  ],
+  [
+    "warning_shields",
+    "ESCUDOS CRÍTICOS"
+  ],
+  [
+    "warning_no_missiles",
+    "SIN MISILES"
+  ],
+  [
+    "warning_no_drones",
+    "SIN DRONES"
+  ],
+  [
+    "warning_ftl_charging",
+    "FTL ENEMIGO CARGANDO"
+  ],
+  [
+    "warning_ftl_delayed",
+    "FTL ENEMIGO RETRASADO"
+  ],
+  [
+    "warning_ftl_imminent",
+    "SALTO INMINENTE"
+  ],
+  [
+    "target_window",
+    "BLANCO"
+  ],
+  [
+    "neutral",
+    "Neutral"
+  ],
+  [
+    "hostile",
+    "Hostil"
+  ],
+  [
+    "engines_hacked",
+    "Motores hackeados"
+  ],
+  [
+    "pilot_hacked",
+    "Pilotaje hackeado"
+  ],
+  [
+    "oxygen_hacked",
+    "Oxígeno hackeado"
+  ],
+  [
+    "ion_intruder",
+    "Intruso iónico"
+  ],
+  [
+    "crew_repair_drone",
+    "Dron reparador"
+  ],
+  [
+    "anti_person_drone",
+    "Dron antipersonal"
+  ],
+  [
+    "boarder_drone",
+    "Dron de abordaje"
+  ],
+  [
+    "hacking_tooltip",
+    "No puede seleccionarse como blanco. Dron de hackeo."
+  ],
+  [
+    "repair_tooltip",
+    "No puede seleccionarse como blanco. Dron de reparación de naves."
+  ],
+  [
+    "boarding_tooltip",
+    "No puede seleccionarse como blanco. Dron de abordaje."
+  ],
+  [
+    "shield_tooltip",
+    "No puede seleccionarse como blanco. Sobrecargador de escudo."
+  ],
+  [
+    "map_title",
+    "MAPA DE BALIZAS"
+  ],
+  [
+    "map_sector",
+    "SECTOR"
+  ],
+  [
+    "map_icon_base",
+    "BASE"
+  ],
+  [
+    "map_icon_distress",
+    "AUXILIO"
+  ],
+  [
+    "map_icon_exit",
+    "SALIDA"
+  ],
+  [
+    "map_icon_quest",
+    "MISIÓN"
+  ],
+  [
+    "map_icon_repair",
+    "REPARACIÓN"
+  ],
+  [
+    "map_icon_store",
+    "TIENDA"
+  ],
+  [
+    "button_nextsector",
+    "SIGUIENTE SECTOR"
+  ],
+  [
+    "button_wait",
+    "ESPERAR"
+  ],
+  [
+    "button_distress_off",
+    "DESACTIVADA"
+  ],
+  [
+    "button_distress_on",
+    "ACTIVADA"
+  ],
+  [
+    "map_nofuel",
+    "SIN COMBUSTIBLE"
+  ],
+  [
+    "map_waiting",
+    "Esperando..."
+  ],
+  [
+    "sector_title",
+    "MAPA DE SECTORES"
+  ],
+  [
+    "sector_legend_civilian",
+    "Civil"
+  ],
+  [
+    "sector_legend_hostile",
+    "Hostil"
+  ],
+  [
+    "sector_legend_nebula",
+    "Nebulosa"
+  ],
+  [
+    "sector_civilian",
+    "Sector civil sin identificar"
+  ],
+  [
+    "sector_hostile",
+    "Sector hostil sin identificar"
+  ],
+  [
+    "sector_nebula",
+    "Sector de nebulosa sin identificar"
+  ],
+  [
+    "sector_unknown",
+    "Sector sin identificar"
+  ],
+  [
+    "boss_jumps",
+    "Turnos hasta la destrucción de la base"
+  ],
+  [
+    "ipad_boss",
+    "La nave insignia destruirá la base de la Federación si permanece allí tres turnos consecutivos. El icono rojo giratorio de la nave insignia indica su posición. Cuando la línea de salto de la nave sea continua, saltará a la baliza indicada en ese turno. Las estaciones de reparación reparan parte del daño gratis."
+  ],
+  [
+    "final_sector_wait",
+    "Espera en tu ubicación actual."
+  ],
+  [
+    "map_current_loc",
+    "Tu ubicación actual."
+  ],
+  [
+    "map_boss_loc",
+    "Nave insignia rebelde"
+  ],
+  [
+    "map_base_loc",
+    "Esta es la base de la Federación."
+  ],
+  [
+    "map_exit_loc",
+    "Esta es la baliza de salida. Ve aquí para viajar al siguiente sector."
+  ],
+  [
+    "map_rebels_loc",
+    "¡Los rebeldes están a punto de tomar el control de esta baliza!"
+  ],
+  [
+    "map_store_loc",
+    "Ya encontraste una tienda en este lugar."
+  ],
+  [
+    "map_repair_loc",
+    "Estación de reparación de la Federación. Repara el casco y proporciona suministros."
+  ],
+  [
+    "map_fleet_loc",
+    "Los rebeldes controlan este lugar. Muy peligroso."
+  ],
+  [
+    "map_hostile_loc",
+    "Quedó un enemigo hostil en este lugar."
+  ],
+  [
+    "map_nothing_loc",
+    "Lugar explorado. Ya no queda nada de interés."
+  ],
+  [
+    "map_distress_loc",
+    "Baliza de auxilio. Alguien podría necesitar ayuda."
+  ],
+  [
+    "map_ship_loc",
+    "Sin visitar. Posible nave detectada."
+  ],
+  [
+    "map_quest_loc",
+    "Sin visitar. Destino de misión."
+  ],
+  [
+    "map_merchant_loc",
+    "Sin visitar. Ubicación de comerciante informada."
+  ],
+  [
+    "map_unvisited_loc",
+    "Un lugar sin visitar."
+  ],
+  [
+    "map_nebula_fleet_loc",
+    "La flota rebelde estaba preparada para la nebulosa de este sector, así que no será un escondite tan eficaz."
+  ],
+  [
+    "map_nebula_loc",
+    "La nebulosa de aquí ralentizará la persecución de la flota, pero interferirá con tus sensores."
+  ],
+  [
+    "map_asteroid_loc",
+    "Campo de asteroides detectado en este lugar."
+  ],
+  [
+    "map_sun_loc",
+    "Las coordenadas de la baliza parecen estar muy cerca de un sol cercano."
+  ],
+  [
+    "map_ion_loc",
+    "Esta zona de la nebulosa experimenta una tormenta iónica."
+  ],
+  [
+    "map_pulsar_loc",
+    "Un púlsar inunda esta zona de peligrosas fuerzas electromagnéticas."
+  ],
+  [
+    "map_pds_fleet",
+    "Las baterías antinave de la flota te dispararán en este lugar."
+  ]
+]

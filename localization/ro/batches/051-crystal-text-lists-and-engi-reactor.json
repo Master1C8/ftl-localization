@@ -1,0 +1,206 @@
+[
+  [
+    "event_CRYSTAL_UNLOCK_text",
+    "Ajungi la coordonate și găsești un crucișător cristalin masiv andocat la o mică stație de reparații. Aranjezi trimiterea navei înapoi la baza Federației, în timp ce stația îți îmbunătățește coca."
+  ],
+  [
+    "event_START_BEACON_CRYSTAL_c1_text",
+    "„V-ați ținut promisiunea și la fel voi face și eu. Coordonatele vechii mele nave au fost transmise sistemului vostru de navigație.”"
+  ],
+  [
+    "event_START_BEACON_CRYSTAL_text",
+    "Ajungi într-un sector care nu apare pe nicio hartă stelară. Nave cristaline ciudate împânzesc orizontul. Ființa care te însoțește vorbește: „Iată-ne ajunși în sectorul meu natal. A trecut mult timp de când au mai pus alții piciorul aici; mă întreb cum veți fi primiți.”"
+  ],
+  [
+    "text_BOARDERS_CRYSTAL_1",
+    "Detectezi o navă cristalină puternic înarmată care escortează un fel de navă-închisoare. Scanările indică mai multe forme de viață necristaline la bord; probabil adună toți intrușii din spațiul lor! Înainte să poți reacționa, auzi sunetele inconfundabile ale activării unui teleportor."
+  ],
+  [
+    "text_BOARDERS_CRYSTAL_2",
+    "Ajungi lângă o mică așezare și o navă de pază solitară se îndreaptă să te intercepteze. Încerci s-o contactezi, dar refuză toate apelurile. Deodată auzi lasere ricoșând din interiorul navei. Ai intruși la bord!"
+  ],
+  [
+    "text_BOARDERS_CRYSTAL_3",
+    "Recepționezi discuții de pe o navă din apropiere: „Da... Iată niște specimene interesante. Încercați să le luați în viață de data asta, se pot câștiga mulți bani de pe urma extratereștrilor.” Scanerele indică faptul că tocmai a fost folosit un teleportor de la distanță."
+  ],
+  [
+    "text_CRYSTAL_FIGHT_1",
+    "Ajungi lângă o flotă de nave cristaline, civile sau comerciale după înfățișare. Te oprești să scanezi una, dar reacționează imediat și trimit o escortă să te alunge prin luptă. Pregătește-te de confruntare!"
+  ],
+  [
+    "text_CRYSTAL_FIGHT_2",
+    "Ajungi la baliză și te întâmpină imediat un mesaj automat sau un fel de avertisment. Traducătorul nu pare să-i poată desluși scopul, dar după câteva clipe pornește o alarmă și o navă ostilă apare prin salt!"
+  ],
+  [
+    "text_CRYSTAL_FIGHT_3",
+    "Primești un mesaj: „Ha. Se pare că e încă o ambarcațiune de nimic, plină de extratereștri. Pregătiți-vă să vă întâlniți creatorul!” Se detectează arme care te-au fixat ca țintă."
+  ],
+  [
+    "text_CRYSTAL_FIGHT_4",
+    "O navă cristalină îți transmite: „Am auzit povești că izolarea noastră s-a sfârșit în cele din urmă. Ca războinic, trebuie să vă cer să-mi pun abilitățile la încercare împotriva voastră!” Înainte să poți răspunde, se apropie să atace."
+  ],
+  [
+    "text_CRYSTAL_FIGHT_5",
+    "Ajungi într-un sector aglomerat. La început nimeni nu dă atenție navei tale extraterestre, dar în curând înregistrezi mai multe semnături de scanare. Ai sentimentul că prezența ta nu este dorită aici cu doar câteva secunde înainte să înregistrezi arme inamice fixate asupra ta!"
+  ],
+  [
+    "text_CRYSTAL_FIGHT_6",
+    "Faci saltul lângă un nod aglomerat de trafic, dar în scurt timp toate navele din apropiere te observă și păstrează distanța, nesigure de loialitatea ta. După un impas stânjenitor, o navă militară se desprinde de restul și se năpustește spre tine."
+  ],
+  [
+    "text_CRYSTAL_FIGHT_7",
+    "Prin comunicații se transmite un șuvoi de hârșâituri și clicuri; traducătorul universal înțelege puțin, dar cuvintele «extratereștri», «permis» și «nu» se aud destul de clar. Va trebui să-ți dovedești prin luptă dreptul de a fi aici!"
+  ],
+  [
+    "text_CRYSTAL_SHIP_SURRENDER_1",
+    "„Ne predăm, extratereștrilor. Nu dorim să murim luptând cu voi.”"
+  ],
+  [
+    "text_CRYSTAL_SHIP_SURRENDER_2",
+    "„Ne-ați învins! Nu vă voi mai subestima, Străinilor. Vă rugăm să ne lăsați să plecăm în pace.”"
+  ],
+  [
+    "text_CRYSTAL_SHIP_SURRENDER_3",
+    "Par să transmită semnalele universale de capitulare. Îi vei lăsa să plece?"
+  ],
+  [
+    "text_CRYSTAL_SHIP_SURRENDER_4",
+    "Îți transmit: „Văd acum că a fost o neînțelegere și nu este nevoie de mai multă vărsare de sânge. Ne veți ierta lipsa de discernământ?”"
+  ],
+  [
+    "text_CRYSTAL_SHIP_SURRENDER_5",
+    "„Nu vă putem învinge, ne predăm. Cu siguranță există milă oriunde v-ați avea obârșia.”"
+  ],
+  [
+    "text_CRYSTAL_SHIP_SURRENDER_6",
+    "„Ne-ați învins! Nu vă voi mai subestima, invadatorilor. Vă rugăm să ne lăsați să plecăm în pace.”"
+  ],
+  [
+    "text_CRYSTAL_SHIP_SURRENDER_7",
+    "Îți transmit: „Văd acum că a fost o neînțelegere și acum nu mai este nevoie de vărsare de sânge. Ne veți ierta lipsa de discernământ?”"
+  ],
+  [
+    "text_NOTHING_CRYSTAL_1",
+    "Imediat ce ajungi, toate navele andocate la o stație din apropiere se împrăștie și fac saltul, în timp ce stația însăși folosește o formă de tehnologie de camuflaj pentru a dispărea. Probabil că nu le plac străinii aici..."
+  ],
+  [
+    "text_NOTHING_CRYSTAL_2",
+    "Nu există nave în rază, așa că îți faci timp să scanezi zona. Se pare că fiecare planetă pe care ai văzut-o până acum prezintă semne de locuire foarte dezvoltată, fără suprapopulare. Probabil au o societate foarte structurată și bine reglementată."
+  ],
+  [
+    "text_NOTHING_CRYSTAL_3",
+    "Se pare că nu locuiește nimeni lângă acest nod, o priveliște rară în acest sector foarte dezvoltat."
+  ],
+  [
+    "text_NOTHING_CRYSTAL_4",
+    "Ajungi lângă o așezare civilă. Se pare că locuințele, navele și stațiile lor se bazează în mare măsură pe un material cristalin intrigant. Te întrebi cum reușesc să creeze atât de mult din această substanță, încă nedescoperită în restul galaxiei."
+  ],
+  [
+    "text_NOTHING_CRYSTAL_5",
+    "Câteva nave comerciale trec prin apropiere, dar fie îți ignoră apelurile, fie calculatorul lor nu este conceput să funcționeze pe aceleași frecvențe..."
+  ],
+  [
+    "text_NOTHING_CRYSTAL_6",
+    "Mai multe nave civile par să evacueze o mică colonie. O navă îți transmite înainte să plece prin salt: „Blestemați să fiți, extratereștrilor! Tocmai de asta am închis de la bun început Baliza de rază lungă!”"
+  ],
+  [
+    "text_NOTHING_CRYSTAL_7",
+    "Imediat ce ajungi, toate navele andocate la o stație din apropiere se împrăștie și pleacă prin salt, în timp ce stația însăși folosește o formă de tehnologie de camuflaj pentru a dispărea. Probabil că nu le plac străinii aici..."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_DRONE_1_c0_clone",
+    "Din fericire, persoana din echipaj era suficient de aproape de navă pentru a putea fi readusă la viață de Camera de clonare."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_DRONE_1_text",
+    " Echipa ta de debarcare se întoarce cu bunurile, dar, în timp ce trece înapoi pe navă, o mică explozie aruncă în aer ecluza și o persoană din echipaj este aspirată în spațiu!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_DRONE_2_text",
+    "Cei din specia Engi nu simt lucrurile la fel ca alte specii. Ar vrea ca tehnologia să fie salvată. Echipajul tău se întoarce în siguranță la ecluză cu sistemul de control al dronelor, iar tu te îndepărtezi de stație înainte să explodeze."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_ENGI_1_c0_clone",
+    "Clona persoanei curajoase din echipaj iese cu pași hotărâți din Camera de clonare, plină de sine după un asemenea act eroic."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_ENGI_1_c1_text",
+    "Ființa Engi salvată se oferă să intre în echipajul tău."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_ENGI_1_text",
+    "Cineva din echipajul tău apucă vitejește ființa Engi și o aruncă în ecluză chiar înainte ca reactorul să explodeze și ușile blindate automate să se închidă brusc. Nu ai de ales decât să jelești sacrificiul persoanei din echipaj și să mergi mai departe."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_ENGI_2_text",
+    "Echipajul tău se întoarce în siguranță la ecluză cu ființa Engi rănită, iar tu te îndepărtezi de stație înainte să explodeze. Impresionată de echipajul tău, ființa Engi se oferă să vi se alăture."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_1_text",
+    "Trimiți o echipă de debarcare să investigheze, dar nu găsește decât duhoarea acidă a componentelor Engi arse. Locul acesta este mort."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_c1_choice",
+    "Salvează ființa Engi!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_c2_choice",
+    "Salvează schema de dronă."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_c3_choice",
+    "Salvați-vă pe voi!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_c3_text",
+    "Este un ordin greu, dar viețile echipajului tău au prioritate. Lasă totul și se întorc nevătămați la navă. Te îndepărtezi de stație înainte să explodeze."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_text",
+    "Echipa de debarcare raportează o ființă Engi rănită și o schemă de dronă funcțională. Apoi cineva strigă. Reactorul stației se supraîncarcă și timpul lor se scurge!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_c1_choice",
+    "Salvează ființa Engi!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_c1_text",
+    "Echipa de debarcare merge direct la ființa Engi și se întoarce cu timp din belșug. Te îndepărtezi de stație înainte să explodeze, iar ființa Engi este atât de impresionată de echipajul tău, încât se oferă să vi se alăture!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_c2_choice",
+    "Salvează schema de dronă!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_c2_text",
+    "Cei din specia Engi nu simt lucrurile la fel ca alte specii. Ar vrea ca tehnologia să fie salvată. Echipa de debarcare merge direct la bunuri și se întoarce cu timp din belșug. Te îndepărtezi de stație înainte să explodeze."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_text",
+    "Scanările dezvăluie că reactorul stației se supraîncarcă! Mai mult, o ființă Engi rănită și o schemă de dronă funcțională sunt încă la bord! Nu este timp pentru amândouă..."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c1_choice",
+    "Urcă la bordul stației."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c2_choice",
+    "Ignoră stația."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c2_text",
+    "Locul arată rău, probabil nu mai este nimic util acolo. E timpul să mergi mai departe."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c3_choice",
+    "(Senzori îmbunătățiți) Efectuează încă o scanare."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c4_choice",
+    "(Scanere cu rază lungă) Efectuează încă o scanare."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_text",
+    "Ajungi la o stație de cercetare Engi care încă fumegă, cu apelul de ajutor fără răspuns; cel mai probabil a fost atacată de pirați sau de Mantis. Poate că a mai rămas cineva în viață sau ceva valoros la bord."
+  ]
+]

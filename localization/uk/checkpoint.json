@@ -1,0 +1,582 @@
+{
+  "locale": "uk",
+  "game": "FTL 1.6.13 / Steam build 4710954",
+  "sourceUnits": 5496,
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "glossarySha256": "25b5a1e66a89e03f3388f0d78f83449ff82b14fb9a48ad261231f9995383ed96",
+  "pins": {
+    "localization-assets/english.jsonl": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+    "localization-assets/platform-macos.jsonl": "076f1a1f933a915078313ccdaa75e11b2252660b4d025c3ce28b0caf9a5e7918",
+    "localization-assets/special-scenes.json": "2163322f4577aaafea43bf75f7c482a21c887cc6f5194ae1de985133c1da8779",
+    "localization-assets/manifest.json": "37a1a925db520782c6680fca0c73a4c92ac446610f5683c644ebadab21753cff",
+    "localization/glossary/en.json": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7",
+    "localization/PROCESS.md": "50423d5e1065b12f7b0729579f737b0347cff339cc13fbf8884824e13028f047",
+    "tools/localize_locale.py": "3f1c88c6062437ce5f11282cc81b2f13e97cb5d03c45df9858b3a3d10c99a47c",
+    "tools/localize_text.py": "4f87828626fc3021a785d2c83d8c6a4676e618726707a6a46718e6b49ba3c600",
+    "tools/extract_assets.py": "5bff63f19a4090c188c478d10153c62988a7a5e42151aef03d6265fec613f2e8",
+    "tools/review_context.py": "01308e188e792b1914e2a7302a1a78baa225f8469f6ba54e204c64301b22de30",
+    "localization-assets/fields.jsonl": "aaa7a5aa9eeac98f5bcea89e68d5eb821444e8a10be536c76f75ba22ce6568ba",
+    "localization-assets/source-topology.json": "dbc138ff287a228a8a96376b73d02527b4be19a5ccc8c2040821f5a6fcd6a4a1",
+    "localization-assets/regression-catalog.json": "26bfe7303c564de558399d5a7f0513ac170888c31052a0567f4f23a4126b220a",
+    "localization/feasibility-multilingual.json": "b0a69399cb30550bf268fb43c75011f826c677b018c05097afa3c82f9abc8516",
+    "localization/glossary/locales/uk.json": "25b5a1e66a89e03f3388f0d78f83449ff82b14fb9a48ad261231f9995383ed96",
+    "localization/glossary/acceptance/uk.json": "c7e8fccc3fc50a871271174fb6f8edd90edc67a1fb4cd646375908329f1c48c8",
+    "/Users/antonkrutov/.codex/instructions/sitefor-mods.md": "d79826050374557f6dd9b945090859aaba23f9a92f6dee3635bbbf500091a5ed",
+    "/Users/antonkrutov/.codex/instructions/game-localization-prompt.md": "ff9d350389685ea11ee91f404c014c702c0d46fbb2fa4ac0f5a6b3652c66dd48",
+    "/Users/antonkrutov/.codex/instructions/game-localization-audit-workflow.md": "d48c07764d092293837d679bf9ccdba082c5d7b665b7db43d0e23e080e3af4b6",
+    "/Users/antonkrutov/.codex/skills/vn-game-localize/references/CHECKPOINT.md": "de6fcd0119aceda9edeed0850eaa659b10aaf8e7cfc7e7c22ce7c627c9849b25"
+  },
+  "processBinding": "localization/PROCESS.md",
+  "scope": "Standard text-only localization. Writes confined to localization/uk and dist/uk; coordinator owns Git.",
+  "stages": {
+    "scope": "passed",
+    "probe": "not-run: owner accepted unverified rendering",
+    "source": "passed: shared pinned preflight reused",
+    "glossary": "passed: two accepted author layers; independent review not claimed",
+    "translate-edit": "passed: all 5496 directly authored and immediately edited units; 13 primary groups and supplemental Humanitis wording reviewed",
+    "editorial": "passed: retained verified 5496 author full-semantic coverage; independent exact diff-004 48-ID core plus all 2005 mandatory regressions read clean (2023 unique IDs); zero unresolved objective proposals",
+    "resources": "not-run",
+    "package": "passed: final unchanged-hash validate/decisions-check/build/verify-export and full static readback; generated snapshot only; no ZIP created by reviewer",
+    "runtime": "not-run",
+    "screenshot-upload": "not-run",
+    "screenshot-review": "not-run",
+    "delivery": "clean independent static review complete; coordinator verification and canonical Git integration pending"
+  },
+  "authoredUnits": 5496,
+  "immediatelyEditedUnits": 5496,
+  "fullSemanticReviewedUnits": 5496,
+  "specialCasesReviewed": [
+    "ftl-password-abadoth",
+    "ftl-slug-moons",
+    "ftl-crystal-translator",
+    "ftl-engi-union",
+    "ftl-zoltan-delirium",
+    "ftl-great-eye",
+    "ftl-robert-bug-reveal",
+    "ftl-zoltan-peace-test",
+    "ftl-lanius-miscommunication",
+    "ftl-dynamic-crew",
+    "ftl-ui-format",
+    "ftl-names-wordplay",
+    "ftl-slug-hiss"
+  ],
+  "blockers": [],
+  "nextAction": "Coordinator verification and canonical Git integration",
+  "independentReview": {
+    "status": "clean",
+    "result": "localization/uk/review-result.json",
+    "reviewerJob": "review-uk-007",
+    "reviewerSession": "01a17457-4149-7e33-961b-514acfba319f",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "high",
+    "currentPacket": "localization/uk/audit/diff-004",
+    "coreDeltaCount": 48,
+    "mandatoryRegressionCount": 2005,
+    "assignedReviewCount": 2023,
+    "actualAssignedReviewedUnits": 2023,
+    "unreadAssignedUnits": 0,
+    "unresolvedObjectiveProposals": 0,
+    "evidenceDirectory": "localization/uk/audit/independent-001/delta-004-review-007",
+    "evidenceManifestSha256": "c7088473c38bb9346ea07993b38f55695296d85253d6d37cfd917131fd67f36b",
+    "artifactFingerprint": "0a49443f96335934fd0587e3d9c2bd3298dcb48dbfa29e80cd8216e81a7f8844",
+    "currentArtifactIndependentlyAccepted": true
+  },
+  "runtime": "not-run",
+  "visual": "not-run",
+  "fonts": "not-run",
+  "textures": "not-run",
+  "modelConfiguration": "gpt-6.1-sol / high; actual launch process and current run manifest verified; historical attribution preserved",
+  "usage": {
+    "input": null,
+    "cachedInput": null,
+    "output": null,
+    "total": null,
+    "note": "Per-request completed-session telemetry unavailable to worker; coordinator owns accounting. No nested model calls, agents or delegation."
+  },
+  "batches": [
+    {
+      "path": "localization/uk/batches/001-password.json",
+      "sha256": "3eafa88d33e5dac2625262e0f0595b49153c2d33fc3fff2c23165d6868f8d17d",
+      "entries": 21
+    },
+    {
+      "path": "localization/uk/batches/002-moons.json",
+      "sha256": "a90a6bbe58ecc2c74b57a46c1c570d98df787f213de2a5b9f4017cc534cf908d",
+      "entries": 14
+    },
+    {
+      "path": "localization/uk/batches/003-crystal.json",
+      "sha256": "e30e89462aed916aa57b56e6668952ff32925561d966a9419dee6f473b240409",
+      "entries": 6
+    },
+    {
+      "path": "localization/uk/batches/004-engi-union.json",
+      "sha256": "69e0beceba1393f924ec8c36ff23e0ce7fcc2bdafc2b57a571966ed403eb83cd",
+      "entries": 10
+    },
+    {
+      "path": "localization/uk/batches/005-delirium.json",
+      "sha256": "b41a0ed91421c0b7b6a4767e8c6f912796f053475661bd8d591a7c16b4138327",
+      "entries": 7
+    },
+    {
+      "path": "localization/uk/batches/006-great-eye.json",
+      "sha256": "0f9ade8d0e17a7a8c9e88656112784249273dfd01f254ad325fdaf4504712a9c",
+      "entries": 9
+    },
+    {
+      "path": "localization/uk/batches/007-robert.json",
+      "sha256": "924b4254ad071c186aa16a3ff7449f74c2e331a7fd4da0100e0735188d8f0b7a",
+      "entries": 23
+    },
+    {
+      "path": "localization/uk/batches/008-peace.json",
+      "sha256": "c12f8a2c53fff200a7671c55e29cc234731cf6ed936f5f70b88b3ce7d19dbf64",
+      "entries": 45
+    },
+    {
+      "path": "localization/uk/batches/009-lanius-beacon-conflict.json",
+      "sha256": "fa3e53cd9bc602a3ff67f8313bdd8f82a186ecef6146a42284b70c6c10dd9b80",
+      "entries": 44
+    },
+    {
+      "path": "localization/uk/batches/010-lanius-research-civilians.json",
+      "sha256": "f1ec57cb2114b19a509770ad44a9a43ec3b255d9bffd1ae27cf43d4671c284b1",
+      "entries": 31
+    },
+    {
+      "path": "localization/uk/batches/011-lanius-translator.json",
+      "sha256": "fac9c4f967fd83cf46c12f4ea62c406213c46b910e148589439b1b22d38945aa",
+      "entries": 33
+    },
+    {
+      "path": "localization/uk/batches/012-lanius-variants.json",
+      "sha256": "09cf1f8b2d766001ca0aa1255fe8410ea969ea3d7596ae8cd201743912e7383c",
+      "entries": 35
+    },
+    {
+      "path": "localization/uk/batches/013-dynamic-crew.json",
+      "sha256": "fb0ce47bbb363bf3040447f49da732c9a70286b5607945723e97e5eeb0148166",
+      "entries": 43
+    },
+    {
+      "path": "localization/uk/batches/014-ui-format-a.json",
+      "sha256": "4e82f1091e4890454e9611d6cb0d9f2a780c636460b08d11ff4d36863304f4c6",
+      "entries": 65
+    },
+    {
+      "path": "localization/uk/batches/015-ui-format-b.json",
+      "sha256": "9102686c30948b226661c764474858899060630c6656fc2f20fd10389f752677",
+      "entries": 65
+    },
+    {
+      "path": "localization/uk/batches/016-ui-format-c.json",
+      "sha256": "bc99636fab3e069e1da68ba1e80a1c349d2a144ebb0b1cc94893bf05163453f1",
+      "entries": 65
+    },
+    {
+      "path": "localization/uk/batches/017-ui-format-d.json",
+      "sha256": "0931e991c39e43f2dafd07be1595703998d864ebcbbcc1f24e42eb4de32ef226",
+      "entries": 67
+    },
+    {
+      "path": "localization/uk/batches/018-name-pools.json",
+      "sha256": "7660c354dce07b2b73a811bb2da1c2f2647ef2a803e171aa16f7055de9b497f7",
+      "entries": 179
+    },
+    {
+      "path": "localization/uk/batches/019-achievements.json",
+      "sha256": "c323583073169e74aa7d412d75629ff994b992901e6fc3cb5ad9ffb384d0f47d",
+      "entries": 104
+    },
+    {
+      "path": "localization/uk/batches/020-player-ships-a.json",
+      "sha256": "fbe903d275d3e8513935198556e62a3d397edfef7b98c4c6ea00fb6e53568ed9",
+      "entries": 60
+    },
+    {
+      "path": "localization/uk/batches/021-player-ships-b.json",
+      "sha256": "9f7d3557175aa80d0144346c801d0052b473445a9f96e2c4db3957fd810e0e6c",
+      "entries": 60
+    },
+    {
+      "path": "localization/uk/batches/022-slug-context-a.json",
+      "sha256": "92ae211839af79e56dbb840ceb5955b26da7a3f34aeaf6b743a939efb952be2a",
+      "entries": 40
+    },
+    {
+      "path": "localization/uk/batches/023-slug-context-b.json",
+      "sha256": "ab1154ca89c33888b2d432cafe1b2a7e19325e2ea744cfc4ebe19ad253a8ff53",
+      "entries": 40
+    },
+    {
+      "path": "localization/uk/batches/024-slug-speech.json",
+      "sha256": "b6a158b7c5dddeee2e7def005001206477a3c66d64e4221d9a48e310bf5300f5",
+      "entries": 45
+    },
+    {
+      "path": "localization/uk/batches/025-inline-blueprints-tests.json",
+      "sha256": "57aa47c6663c68dbb3daf02ab20837ca3c65c69793582c35b2dc28e8fd77dc2a",
+      "entries": 90
+    },
+    {
+      "path": "localization/uk/batches/026-augmentations-species.json",
+      "sha256": "0f1bc361d2f94aa4a0215569aaf57296577011d378f36099f221009f1e63eeff",
+      "entries": 116
+    },
+    {
+      "path": "localization/uk/batches/027-drones-items.json",
+      "sha256": "2598173ebc063c1b48fa0a218f42c53edba456a276954830bc45b78fa8353893",
+      "entries": 51
+    },
+    {
+      "path": "localization/uk/batches/028-enemy-ship-classes.json",
+      "sha256": "9843ea28a7edb98289aae634005498f01fa1a362068daed89a828bf6570a3d9c",
+      "entries": 105
+    },
+    {
+      "path": "localization/uk/batches/029-systems-beams-bombs.json",
+      "sha256": "7ad75f06ff14325ac9e13ec9bfe4845e346b4cb47fdedb16b8a874c69d252e8f",
+      "entries": 99
+    },
+    {
+      "path": "localization/uk/batches/030-crystal-ion-lasers.json",
+      "sha256": "0a612e47ca9dadcd3e0fc5b9d2c6450fec9d1c16dbdd3897897f3b421e71e8a4",
+      "entries": 104
+    },
+    {
+      "path": "localization/uk/batches/031-missiles-flak.json",
+      "sha256": "10fb88bb4b140014584df901dbec7838597b93f6599acdc7b29cc7d148ed05c8",
+      "entries": 48
+    },
+    {
+      "path": "localization/uk/batches/032-rebel-batteries-lanius-salvage.json",
+      "sha256": "64b8be2b63cdd88f3694b6955eb3101f7b32bba083b8da8ac10ddefbc49e1cf3",
+      "entries": 55
+    },
+    {
+      "path": "localization/uk/batches/033-lanius-dormancy-fuel-harvest.json",
+      "sha256": "3a389c4669d4494dfdb48cb7eb0b26d60b2fd56b69279e57b48b127a633e038d",
+      "entries": 58
+    },
+    {
+      "path": "localization/uk/batches/034-lanius-rescue-crafting.json",
+      "sha256": "0f6653d56ab26c1646e506fb458f08528cdacd75937d4c869117018a4812ee94",
+      "entries": 55
+    },
+    {
+      "path": "localization/uk/batches/035-lanius-outcomes-sector.json",
+      "sha256": "13d3880d7d0c59b5f23ac9dd3ab85031c85ef56ba80023630bfb444bc6e94f43",
+      "entries": 50
+    },
+    {
+      "path": "localization/uk/batches/036-defectors-crystal-pod.json",
+      "sha256": "54fe1204e8d96db22fe8683083aac1322b8f4c58968645a1e367dc91aeb067d1",
+      "entries": 55
+    },
+    {
+      "path": "localization/uk/batches/037-asteroids-slavers-spiders.json",
+      "sha256": "c513c5c1d2d73e59a302ae82a6b5ace6e094b43c261224ca66bd82b3f6a4f138",
+      "entries": 68
+    },
+    {
+      "path": "localization/uk/batches/038-station-distress.json",
+      "sha256": "02bde2cdc4689d0cae50b36f686ef436421430dece0355554abb1b11ce760547",
+      "entries": 60
+    },
+    {
+      "path": "localization/uk/batches/039-donor-escort-federation.json",
+      "sha256": "4988c60719a3b47772beaebaad65a8b7a8429f3c9fa9b6b26308caf48b1d2a00",
+      "entries": 65
+    },
+    {
+      "path": "localization/uk/batches/040-ghosts-hidden-base-castaway.json",
+      "sha256": "df50cc17a3d2f249a7685eb4c58c7d2cd8bb2137dd322b87ba13d699e69319ac",
+      "entries": 67
+    },
+    {
+      "path": "localization/uk/batches/041-mercenaries-merchant-delivery.json",
+      "sha256": "66a610c363f32ed28282844aa99790ad0a95407751700c6fcc3f33beec021f43",
+      "entries": 65
+    },
+    {
+      "path": "localization/uk/batches/042-capture-invasion-rescue.json",
+      "sha256": "f024e1ed3d18ca98f7ced00174fed8ff4edd1ba6198d989d552213f255c55534",
+      "entries": 68
+    },
+    {
+      "path": "localization/uk/batches/043-stations-crystal-link-charlie.json",
+      "sha256": "7bd3581f04cd0f16db33e4e7ba722b1d71de7141932e22fd33c4d6df41608d63",
+      "entries": 69
+    },
+    {
+      "path": "localization/uk/batches/044-tutorial-ruwen-combat-outcomes.json",
+      "sha256": "98f743b157f214da5360aaf0188e0f7ed51f7047e73996574a34aae0bbe17b90",
+      "entries": 65
+    },
+    {
+      "path": "localization/uk/batches/045-resources-ghost-intros-surrender.json",
+      "sha256": "84583bbe41af2fa0e8322fbd2b4d43454b0dad93924f81cf85d7017340a03bd0",
+      "entries": 55
+    },
+    {
+      "path": "localization/uk/batches/046-merchants-last-stand.json",
+      "sha256": "48eb3c2eaa7b16a3089574644b01fc893862f8753656ce8c9e0abcee28a114a9",
+      "entries": 60
+    },
+    {
+      "path": "localization/uk/batches/047-last-stand-crystal-cache.json",
+      "sha256": "2a3e0b20cec9da8badc08d88c1f7d6d4f5f371e035844e50b4cc337ec16b4098",
+      "entries": 58
+    },
+    {
+      "path": "localization/uk/batches/048-crystal-excavation-science-conflicts.json",
+      "sha256": "c94d759d02e15d8d595f54dee233819ef18656fde58c4ee90a4963c3f9bf733f",
+      "entries": 63
+    },
+    {
+      "path": "localization/uk/batches/049-crystal-requests-surrender-sector.json",
+      "sha256": "feda28d4b42e7ee6f4ba81a56043cf9d2c153d0d05917807bb514f69fba316d8",
+      "entries": 65
+    },
+    {
+      "path": "localization/uk/batches/050-engi-distress-reactor.json",
+      "sha256": "88854ffee236efd9a3059d27faf8a85dabec38262a33b2e2a553d9de13d93608",
+      "entries": 60
+    },
+    {
+      "path": "localization/uk/batches/051-engi-stolen-tech-virus.json",
+      "sha256": "1cf6018b79c49ca63a577bbcd2fa7784cb3e0376bbec6be8c2447c582a700eb4",
+      "entries": 58
+    },
+    {
+      "path": "localization/uk/batches/052-engi-sector-fuel-approach.json",
+      "sha256": "7dbe2ce2bd380a04c4ba102ade7e493ad2b965d51c50b43ab45dba1c33329ead",
+      "entries": 62
+    },
+    {
+      "path": "localization/uk/batches/053-fuel-rescue-traders.json",
+      "sha256": "a4fa865132fcf137911dd0d4fdf4a32f7a2ef719db5beb2c6b65d5b84b21f629",
+      "entries": 61
+    },
+    {
+      "path": "localization/uk/batches/054-fuel-refugees-waiting.json",
+      "sha256": "87bfef59d68ae252ec0b2f17900d8be9eb7168ffb62786bebd4b10d1b271eb06",
+      "entries": 71
+    },
+    {
+      "path": "localization/uk/batches/055-fuel-hostiles-mantis-captives.json",
+      "sha256": "07cfe04b9abdc7fb4982b9b292409b76ac2b3200442797b16d942f51b7473a1d",
+      "entries": 67
+    },
+    {
+      "path": "localization/uk/batches/056-mantis-captains-encounters.json",
+      "sha256": "0dc82d2332cbf67e93c04eaa137a001af4f2950edd42468cb14e8ea502558afb",
+      "entries": 70
+    },
+    {
+      "path": "localization/uk/batches/057-nebula-stations-chases.json",
+      "sha256": "d3c3b11b26a9dbf5f26e70d5e38fffbc85094bf01e5a4a1d9364d8877cb1d836",
+      "entries": 62
+    },
+    {
+      "path": "localization/uk/batches/058-nebula-traders-storms.json",
+      "sha256": "ff569d3d68cf8b6b861e26b1b7398117caa637e9b06dd8abfaa21442124cc3d9",
+      "entries": 70
+    },
+    {
+      "path": "localization/uk/batches/059-nebula-piracy-slavers.json",
+      "sha256": "8d2b04ef7f55c634a6e1a90aa8a342017a8035f8333bd62713fbc0d86d95159d",
+      "entries": 67
+    },
+    {
+      "path": "localization/uk/batches/060-pirate-trade-rebel-drones.json",
+      "sha256": "68a654755a9aeec6937daddf40fc3056a241fd2dab579eeb25148f2f95186c80",
+      "entries": 68
+    },
+    {
+      "path": "localization/uk/batches/061-rebel-data-flagship-transports.json",
+      "sha256": "c16a46f8f3c776145969267c9cc1a8bab8905d78c92d85619aa388f3d3edae07",
+      "entries": 68
+    },
+    {
+      "path": "localization/uk/batches/062-rock-hunters-school-uprising.json",
+      "sha256": "7b4195f98f8faff8320ac5309fd4bd26774729ea712b208e3acbd4ee7152dfce",
+      "entries": 72
+    },
+    {
+      "path": "localization/uk/batches/063-rock-marriage-mine-trial.json",
+      "sha256": "e7141a2fc534117b20fffa67ba5dcf41e8643ecac34655cfbb76502394c75e24",
+      "entries": 62
+    },
+    {
+      "path": "localization/uk/batches/064-rock-encounters-crystal-outcomes.json",
+      "sha256": "5b6b540860bdab4f33dc6142aef7e2d2113d0936e506c6e619f8e75308ea15ec",
+      "entries": 65
+    },
+    {
+      "path": "localization/uk/batches/065-ship-salvage-hacking-outcomes.json",
+      "sha256": "aa84b478a103cbd45bd3a39c509e17670c2f553cba778e5fddf7158338bd38dc",
+      "entries": 60
+    },
+    {
+      "path": "localization/uk/batches/066-ship-chases-stations-rewards.json",
+      "sha256": "3dd93cdb0ac26853ef7bb176532dbd865962e05dbc699cbe32316922e12b6d02",
+      "entries": 66
+    },
+    {
+      "path": "localization/uk/batches/067-ship-outcomes-slug-repairs.json",
+      "sha256": "86657eb88ba2b918ca5603fd67e722fae2b96e4ff1e058cc535a0de998a17e20",
+      "entries": 63
+    },
+    {
+      "path": "localization/uk/batches/068-slug-hacking-piracy-rescue.json",
+      "sha256": "6ba0dcfa13f4912d020df28ef2526bd357e2af4616a8f6316bef5bb5f5ff1f98",
+      "entries": 63
+    },
+    {
+      "path": "localization/uk/batches/069-slug-drinks-cruiser-encounters.json",
+      "sha256": "318cc9eee6cbc4ff2c45d13956e28dbd1bc5bc02e184ef8a3dbf641693479996",
+      "entries": 60
+    },
+    {
+      "path": "localization/uk/batches/070-zoltan-borders-liferaft-moon.json",
+      "sha256": "25f901a8bffdf356f25be30460a4577c31a584376a891473586e008fc3452540",
+      "entries": 69
+    },
+    {
+      "path": "localization/uk/batches/071-zoltan-rift-trade-surrender.json",
+      "sha256": "64fcac31ae55f5c421a1da339503b815fabe8d047891e0e508d2aafa1dfd615a",
+      "entries": 64
+    },
+    {
+      "path": "localization/uk/batches/072-stations-salesmen-miners.json",
+      "sha256": "03190314fef02358e6272c7b0363a9db762207e9309069abe86c57b4700347d0",
+      "entries": 65
+    },
+    {
+      "path": "localization/uk/batches/073-mining-terraforming-construction.json",
+      "sha256": "68432d1a6c2f604fcf79827cf7263907db6deea0eae427537944e42dfbd43be5",
+      "entries": 67
+    },
+    {
+      "path": "localization/uk/batches/074-refugees-reactor-dispute.json",
+      "sha256": "8ac2cf01228266209ef2e7ac03740d4ecc3191d0295371e1a4963ac15bbf0a0d",
+      "entries": 68
+    },
+    {
+      "path": "localization/uk/batches/075-prototypes-upgrades-wreckage.json",
+      "sha256": "c73553053d4e8082c94d4704c0d0879e54893f160eeda4c6eebde551f42f2b53",
+      "entries": 66
+    },
+    {
+      "path": "localization/uk/batches/076-civilian-consequences-gameplay-tips.json",
+      "sha256": "9b7c087dc6b774b74b6b2ff09cfdf7264208f8b0041dc48895d9309f9d63017d",
+      "entries": 75
+    },
+    {
+      "path": "localization/uk/batches/077-platform-tips-main-menu.json",
+      "sha256": "9ead514f08a64b8bae3b41bba5d2b6031a9a2b8313b24710093890de242741b1",
+      "entries": 65
+    },
+    {
+      "path": "localization/uk/batches/078-hotkeys-keycaps.json",
+      "sha256": "4478d248d899787418424c3da2f5b0c18104c60ab9fb68b47c11fb1e22eb1dd7",
+      "entries": 140
+    },
+    {
+      "path": "localization/uk/batches/079-stats-hangar.json",
+      "sha256": "7b107012187dd970fc879c24893f9be3416d8b06a632604b5df88f167548bede",
+      "entries": 100
+    },
+    {
+      "path": "localization/uk/batches/080-combat-controls-warnings-map.json",
+      "sha256": "ed09fa7380a34d58f3f1c591ecbda6c814b4c1b1a7a3271850dc9edcd0948c6a",
+      "entries": 100
+    },
+    {
+      "path": "localization/uk/batches/081-map-store-system-levels.json",
+      "sha256": "c81cb09127d245372af54d671dd8ffc5d6d82d3715f64fc705881c5d72440c6e",
+      "entries": 100
+    },
+    {
+      "path": "localization/uk/batches/082-system-status-weapon-mechanics.json",
+      "sha256": "b4993da9b764a46e88aa43f52027c8f29eccb4e751ae3479aa1d631a367c1af9",
+      "entries": 100
+    },
+    {
+      "path": "localization/uk/batches/083-hacking-unlocks-installed-systems.json",
+      "sha256": "0b82a6b1e7aff7e1e3f34dde1bed3f4a9acf1c025b99f940035d98fae4f56767",
+      "entries": 80
+    },
+    {
+      "path": "localization/uk/batches/084-gameover-credits-drone-states.json",
+      "sha256": "4b893506361df2250ab9f80c27c3d1a574b22bf7e212cccc25e9d4bb6571eb16",
+      "entries": 80
+    },
+    {
+      "path": "localization/uk/batches/085-prompts-sector-names.json",
+      "sha256": "69a64e8b13c5087f3b2fe6a1ab59f75aa81ea7bb2d894d90d0fe7dc495f5dde7",
+      "entries": 70
+    },
+    {
+      "path": "localization/uk/batches/086-final-tooltips-macos.json",
+      "sha256": "579a422d87223da6dd771d023e166c0a286a30d86ed2158c2ab5ef9163b6e7c2",
+      "entries": 67
+    }
+  ],
+  "specialDecisionEvidence": {
+    "path": "localization/uk/special-scene-decisions.json",
+    "sha256": "c9347cc7ada6a6f9166cfa1b0dcd7ebc4a5ea053ad9eff8a64ac6374355f92cb"
+  },
+  "pendingImmediateFindings": [],
+  "immediateCorrectionsEvidence": "localization/uk/evidence/immediate-corrections-003-applied.json",
+  "semanticEvidence": "localization/uk/evidence/repair-006-author-semantic.json",
+  "generatedManifest": "localization/uk/generated-runs/0a49443f96335934fd0587e3d9c2bd3298dcb48dbfa29e80cd8216e81a7f8844/manifest.json",
+  "generatedSnapshot": "localization/uk/generated-runs/0a49443f96335934fd0587e3d9c2bd3298dcb48dbfa29e80cd8216e81a7f8844",
+  "continuationEvidence": "localization/uk/evidence/resume-sol-001.json",
+  "specialSceneSupplement": {
+    "path": "localization/uk/special-scene-supplement-001.json",
+    "sha256": "0240771fe916c88bd44765cf69738bc8fadc83d1826124f47de7c720ac75b991",
+    "sharedSupplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b"
+  },
+  "diffPacket": "localization/uk/audit/diff-004",
+  "changedIds": "localization/uk/audit/diff-004/changed-ids.txt",
+  "closureIds": "localization/uk/audit/diff-004/closure-ids.txt",
+  "changedCount": 5,
+  "closureCount": 2573,
+  "unresolvedFindings": [],
+  "technicalEvidence": "localization/uk/audit/correction-003/static-verification.json",
+  "artifactHashes": {
+    "generatedManifest": "c701102ed412d54567d0bd482bef93600fba77ebe15299a4b4f10894b964dad1",
+    "semanticEvidence": "018e3260abbc7b1f9a0627c027a05778a1a60f0eb815b8da70d54410d2bd1701",
+    "packetManifest": "ea4a1d9b68b21d69bf92f9c9d4d4060516c414ddfa14d1cf3e151b1bd38b8ee9",
+    "changedIds": "84f2e145313e8c7b4bcfd349fc2fbbc2d367a524160054244979dfda898c3c27",
+    "closureIds": "e5f87e1ad04c7b0541f85d252a528f09ec99819848d844086e380ad01ff04436",
+    "reviewIds": "4030ac52bd0e3b8a66c7820feec4b0c36d322a8fd79e4f90643ba7cde7ac51e1"
+  },
+  "helpersCurrentHashes": {
+    "localization/uk/semantic_reader.py": "b599af19d08c3b7918e0653537ac9e8922ff6137f78a1c23553e38f883d975ba",
+    "localization/uk/record_semantic_read.py": "b25b18e9da5b1a359fb2d7d75d7c86c1a303167671cb7342d469680edfe922b4",
+    "localization/uk/apply_semantic_corrections.py": "5ea369259f38f0412c780e91a5859396e2114cd75a692b7516bca6de74831a8a",
+    "localization/uk/generate_diff_packet.py": "7aa16caff5101fc04f813b22005e04eb110603c96723ec252de7b3134d2f8c5d",
+    "localization/uk/repair_006.py": "41e990311ecfd9023594415d41229252ff226c2207b35978e824e81957d5f16f",
+    "localization/uk/verify_repair_006.py": "0f2f403df1569a4b8ea430e163ed0568dd3ca85e381c3d1e995c0a049cd794c9",
+    "localization/uk/generate_repair_006_packet.py": "56d8ef556e3a5a716c4a837e38ec78504f9544df57ed153bca3061e727b64852"
+  },
+  "sharedRepairRequests": [
+    {
+      "findingId": "UK-SHARED-DOC-001",
+      "path": "localization/uk/audit/independent-001/shared-findings.json",
+      "blocking": false
+    }
+  ],
+  "independentContinuationEvidence": "localization/uk/audit/independent-001/delta-004-review-007/input-verification.json",
+  "originalFullSemanticEvidence": "localization/uk/audit/semantic-001/author-semantic-result.json",
+  "coreDeltaCount": 48,
+  "assignedReviewCount": 2023,
+  "repairEvidence": "localization/uk/audit/correction-003",
+  "authorRepairReadEvidence": "localization/uk/evidence/repair-006-author-semantic.json",
+  "currentJob": "review-uk-007",
+  "independentFinalStaticEvidence": "localization/uk/audit/independent-001/delta-004-review-007/static-verification.json"
+}

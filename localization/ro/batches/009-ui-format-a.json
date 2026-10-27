@@ -1,0 +1,322 @@
+[
+  [
+    "bullet",
+    "-\\1"
+  ],
+  [
+    "welcome",
+    "Bun venit în FTL: Faster Than Light!\\n\\nÎți recomandăm călduros să acorzi câteva clipe tutorialului. Am făcut tot posibilul să fie cât mai scurt și la obiect!\\n\\nSperăm să te bucuri de joc.\\n\\n-- Subset Games"
+  ],
+  [
+    "welcome_demo",
+    "Bun venit în versiunea demonstrativă FTL!\\n\\nÎți recomandăm călduros să acorzi câteva clipe tutorialului. Am făcut tot posibilul să fie cât mai scurt și la obiect!\\n\\nSperăm să te bucuri de joc.\\n\\n-- Subset Games"
+  ],
+  [
+    "version",
+    "Versiunea \\1"
+  ],
+  [
+    "demo_version",
+    "Versiunea DEMO \\1"
+  ],
+  [
+    "help_crew_text_pc_select",
+    "Clic stânga sau glisează\\npentru a selecta echipajul."
+  ],
+  [
+    "help_crew_text_pc_move",
+    "Clic dreapta pentru a muta\\nechipajul selectat."
+  ],
+  [
+    "help_crew_text_pc_bottom",
+    "Echipajul repară automat sistemele sau\\nluptă cu intrușii din încăperea în care se află."
+  ],
+  [
+    "help_crew_text_ipad_select",
+    "Selectează un membru prin atingere\\nsau atinge și glisează pentru a selecta\\nmai mulți membri ai echipajului."
+  ],
+  [
+    "help_crew_text_ipad_move",
+    "Atinge o încăpere pentru a trimite\\nacolo membrii selectați ai echipajului."
+  ],
+  [
+    "help_crew_text_ipad_bottom",
+    "Echipajul repară sau luptă automat\\nîn încăperea în care se află."
+  ],
+  [
+    "help_pause_text_pc_2",
+    "Poți da în continuare comenzi\\nși ordine în timpul pauzei."
+  ],
+  [
+    "help_pause_text_ipad_1",
+    "Apasă butonul Pauză din dreapta\\njos pentru a pune jocul pe pauză."
+  ],
+  [
+    "help_pause_text_ipad_2",
+    "Poți da în continuare comenzi\\nși ordine în timpul pauzei."
+  ],
+  [
+    "help_pause_text_ipad_auto",
+    "Jocul intră automat în pauză\\nîn unele situații (poți dezactiva\\nasta din meniul de opțiuni)."
+  ],
+  [
+    "help_power_text_pc_add",
+    "Clic stânga pentru\\na adăuga energie."
+  ],
+  [
+    "help_power_text_pc_remove",
+    "Clic dreapta pentru\\na retrage energie."
+  ],
+  [
+    "help_power_text_ipad_1",
+    "Glisează degetul în sus/jos pentru a\\nmări/micșora energia sistemului."
+  ],
+  [
+    "help_power_text_ipad_2",
+    "Reactorul trebuie să aibă destulă\\nenergie pentru a alimenta sistemul."
+  ],
+  [
+    "help_weapons_text_pc_power",
+    "Clic stânga pentru\\na alimenta o armă."
+  ],
+  [
+    "help_weapons_text_pc_activate",
+    "Încă un clic stânga\\npentru a o activa."
+  ],
+  [
+    "help_weapons_text_pc_target",
+    "Clic stânga pe\\no navă inamică\\npentru a o ținti."
+  ],
+  [
+    "help_weapons_text_pc_bottom2",
+    "Dacă sistemul este avariat, obiectul\\ndin extrema dreaptă pierde primul energia."
+  ],
+  [
+    "help_weapons_text_ipad_power",
+    "Atinge\\nsistemul\\nde arme."
+  ],
+  [
+    "help_weapons_text_ipad_activate",
+    "Atinge o armă pentru a o\\nalimenta și încă o dată\\npentru a o activa."
+  ],
+  [
+    "help_weapons_text_ipad_target",
+    "Atinge\\nîncăperea-țintă."
+  ],
+  [
+    "help_weapons_text_ipad_autofire",
+    "Atingerea de două ori a unei arme\\nactivează tragerea automată\\npentru arma respectivă."
+  ],
+  [
+    "help_weapons_text_ipad_bottom1",
+    "Atinge și glisează pentru a reordona\\narmele/dronele."
+  ],
+  [
+    "help_weapons_text_ipad_bottom2",
+    "Dacă sistemul este avariat,\\nobiectul aflat cel mai sus\\npierde primul energia."
+  ],
+  [
+    "fullscreen",
+    "Ecran complet: \\1"
+  ],
+  [
+    "v_sync",
+    "Sincronizare verticală: \\1"
+  ],
+  [
+    "frame_limit",
+    "Limită de cadre: \\1"
+  ],
+  [
+    "dynamic_back",
+    "Fundaluri dinamice: \\1"
+  ],
+  [
+    "colorblind",
+    "Mod pentru daltonism: \\1"
+  ],
+  [
+    "event_choice",
+    "Selectarea opțiunilor în evenimente: \\1"
+  ],
+  [
+    "show_paths",
+    "Arată rutele balizelor la survolarea cu cursorul: \\1"
+  ],
+  [
+    "show_paths_ipad",
+    "Arată rutele balizelor la atingere: \\1"
+  ],
+  [
+    "achievement_popup",
+    "Notificări despre realizări: \\1"
+  ],
+  [
+    "window_focus",
+    "Pauză automată la pierderea focalizării ferestrei: \\1"
+  ],
+  [
+    "touch_autopause",
+    "Pauză automată la comenzi tactile: \\1"
+  ],
+  [
+    "button_delete_profile",
+    "ȘTERGE\\nPROFILUL"
+  ],
+  [
+    "stats_ranking",
+    "#\\1"
+  ],
+  [
+    "shipselect_type_suffix",
+    " \\1"
+  ],
+  [
+    "victory_ach_title",
+    "Victorie: \\1"
+  ],
+  [
+    "victory_ach",
+    "Învinge Nava-amiral cu orice configurație a navei \\1"
+  ],
+  [
+    "quest_ach_title",
+    "Misiune: \\1"
+  ],
+  [
+    "quest_ach",
+    "Încheie misiunea de deblocare pentru \\1"
+  ],
+  [
+    "achieved_with",
+    "Obținut cu \\1 (\\2)"
+  ],
+  [
+    "scorelist_score",
+    "SCOR     \\1"
+  ],
+  [
+    "scorelist_sector",
+    "SECTOR    \\1"
+  ],
+  [
+    "gameover_score",
+    "SCOR: \\1"
+  ],
+  [
+    "welcome_hangar_pc",
+    "Bun venit în hangarul Federației!\\n\\nAici îți poți alege nava și poți da nume navei și membrilor echipajului. Deocamdată ai la dispoziție doar Vânturelul, dar pe parcursul jocului vei debloca și alte nave.\\n\\nPoți schimba dificultatea din dreapta sus. Dacă abia începi, ar fi bine să încerci mai întâi nivelul Ușor."
+  ],
+  [
+    "welcome_hangar_ipad",
+    "Bun venit în hangarul Federației!\\n\\nAici îți poți alege nava și poți da nume navei și membrilor echipajului. Deocamdată ai la dispoziție doar Vânturelul, dar pe parcursul jocului vei debloca și alte nave.\\n\\nPoți schimba dificultatea din partea dreaptă a ecranului. Dacă abia începi, ar fi bine să încerci mai întâi nivelul Ușor."
+  ],
+  [
+    "tutorial_list_open",
+    "Ai deblocat o navă nouă!\\n\\nApasă butonul LISTĂ pentru a vedea navele disponibile și a afla cum poți debloca altele."
+  ],
+  [
+    "list_tutorial_2",
+    "Ai două opțiuni pentru a debloca o navă nouă:\\n\\nGăsește și încheie o misiune unică în lumea jocului. Acestea încep adesea în sectoarele «lumilor natale».\\n\\nAlternativ, termină jocul cu nava precedentă din listă pentru a o debloca pe următoarea.\\n\\nȚine cursorul deasupra oricărei nave pentru mai multe detalii!"
+  ],
+  [
+    "list_tutorial_2_ipad",
+    "Ai două opțiuni pentru a debloca o navă nouă:\\n\\nGăsește și încheie o misiune unică în lumea jocului. Acestea încep adesea în sectoarele «lumilor natale».\\n\\nAlternativ, termină jocul cu nava precedentă din listă pentru a o debloca pe următoarea.\\n\\nAtinge orice navă pentru mai multe detalii!"
+  ],
+  [
+    "hangar_advanced_warning",
+    "ACTIVEAZĂ CONȚINUTUL\\nADVANCED EDITION PENTRU ACCES"
+  ],
+  [
+    "normal_text",
+    "Recompense în fier vechi și inamici standard.\\n\\nScorul tău crește cu 25 la sută."
+  ],
+  [
+    "hard_text",
+    "Recompense mici în fier vechi și inamici mai dificili.\\n\\nScorul tău crește cu 50 la sută."
+  ],
+  [
+    "ship_unlock_victory",
+    "Învinge Nava-amiral cu orice configurație a navei \\1 pentru a debloca \\2"
+  ],
+  [
+    "ship_unlock_sector5",
+    "Ajunge în sectorul cinci cu orice configurație a navei \\1 pentru a debloca \\2"
+  ],
+  [
+    "alt_unlock",
+    "Deblocare alternativă: \\1"
+  ],
+  [
+    "alt_unlock_victory",
+    "Învinge Nava-amiral cu orice configurație a navei \\1"
+  ],
+  [
+    "alt_unlock_victory_locked",
+    "Învinge Nava-amiral cu orice configurație a navei \\1 (blocată)"
+  ],
+  [
+    "button_autofire_ipad",
+    "TRAGERE\\nAUTOMATĂ"
+  ],
+  [
+    "door_close_all",
+    "ÎNCHIDE\\nTOATE"
+  ],
+  [
+    "door_open_all",
+    "DESCHIDE\\nTOATE"
+  ],
+  [
+    "paused_text",
+    "Apasă \\1 pentru a continua"
+  ],
+  [
+    "warning_solar_flare",
+    "ERUPȚIE SOLARĂ\\nIMINENTĂ!"
+  ],
+  [
+    "warning_ion_pulse",
+    "IMPULS IONIC\\nIMINENT!"
+  ],
+  [
+    "warning_pds_locked",
+    "ȚINTĂ ASB\\nFIXATĂ!"
+  ],
+  [
+    "warning_power_surge",
+    "DESCĂRCARE DE ENERGIE\\nDETECTATĂ"
+  ],
+  [
+    "warning_intruders",
+    "INTRUȘI\\nDETECTAȚI"
+  ],
+  [
+    "warning_no_enemy_ship",
+    "NICIO\\nNAVĂ\\nINAMICĂ"
+  ],
+  [
+    "warning_no_power",
+    "NU E\\nDESTULĂ\\nENERGIE"
+  ],
+  [
+    "warning_no_power_ipad",
+    "ENERGIE\\nPREA\\nPUȚINĂ"
+  ],
+  [
+    "warning_system_broken",
+    "SISTEM\\nDEFECT"
+  ],
+  [
+    "warning_needs_upgrade",
+    "NECESITĂ\\nÎMBUNĂTĂȚIREA\\nSISTEMULUI"
+  ],
+  [
+    "warning_no_system_power",
+    "ENERGIE INSUFICIENTĂ\\nPENTRU SISTEM"
+  ],
+  [
+    "warning_super_shield_mind",
+    "SUPERSCUTURILE\\nBLOCHEAZĂ\\nCONTROLUL\\nMENTAL"
+  ]
+]

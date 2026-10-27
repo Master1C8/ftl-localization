@@ -1,0 +1,122 @@
+[
+  [
+    "text_FUEL_ON_MANTIS_ATTACK_1",
+    "Tinawagan ka ng isang barko ng Mantis, \"Mukhang nakita na natin ang kawawang mga hangal na nangangailangan ng tulong. Halikayo, mga kapatid, 'tulungan' natin sila!\" Lumapit sila upang umatake."
+  ],
+  [
+    "text_FUEL_ON_MANTIS_ATTACK_2",
+    "Di-nagtagal ay may barkong tumalon sa malapit, walang dudang tumutugon sa iyong beacon. Gayunman, naglaho ang anumang ginhawang nadama mo nang makilala mong disenyong Mantis ang barko. Maghandang lumaban."
+  ],
+  [
+    "text_FUEL_ON_MANTIS_ATTACK_3",
+    "May natukoy kang barko ng Mantis na papalapit at na-hack mo ang kanilang channel ng komunikasyon at narinig, \"...sana mas lumaban sila kaysa sa huling barko ng Pederasyon. Nakadidismaya ang araw na ito hanggang ngayon.\" Mukhang hindi sila narito upang tumulong."
+  ],
+  [
+    "text_FUEL_ON_MANTIS_ATTACK_4",
+    "May barko ng Mantis na tumalon sa malapit. May natukoy ang mga sensor na mga sandatang naka-lock sa iyo at naglaho ang lahat ng pag-asang maiwasan ang labanan."
+  ],
+  [
+    "text_FUEL_ON_REBEL_ATTACK_1",
+    "Tinawagan ka ng isang barko ng mga Rebelde, \"Kumusta, mamamayan. Tumutugon kami sa inyong tawag ng saklolo at makatutulong... Sandali lang... Kayo ang barkong iyon! Maghanda kayong mamatay!\""
+  ],
+  [
+    "text_FUEL_ON_REBEL_ATTACK_2",
+    "May barko ng mga Rebelde na tumalon sa malapit, \"Hindi ko inaabangan ang pagpapatrolya sa nakakabagot na sektor na ito pero heto kayo, ang pinakahinahanap na barko sa lugar, halos humihiling na mahanap ko kayo. Mukhang suwerte ako ngayon!\" Pinagana nila ang kanilang mga sandata."
+  ],
+  [
+    "text_FUEL_ON_REBEL_ATTACK_3",
+    "Malamang na gumagana ang iyong beacon ng saklolo dahil may barkong katatalon lang sa malapit. Ini-scan mo ito at pinagana ang pulang alerto. Mandirigma ito ng mga Rebelde!"
+  ],
+  [
+    "text_FUEL_ON_REBEL_ATTACK_4",
+    "May barko ng mga Rebelde na tumalon papasok at tinawagan ka, \"Alam kong magkakamali rin kayo balang araw. Sumuko kayo nang walang gulo!\""
+  ],
+  [
+    "text_FUEL_TRADER_DISTRESS_TEXT_LIST_1",
+    "May barkong pangkalakalang tumalon papasok sa sektor, na malinaw na tumutugon sa beacon ng saklolo ng iyong barko. Tinawagan ka nila at nag-alok ng palitan para sa gatong."
+  ],
+  [
+    "text_FUEL_TRADER_DISTRESS_TEXT_LIST_2",
+    "May barkong dumating sa beacon. \"Napansin namin ang inyong senyas ng saklolo. Palagay ko ay ubos na ang inyong gatong? Medyo kaunti na rin ang amin pero baka maaari tayong makipagpalitan.\""
+  ],
+  [
+    "text_FUEL_TRADER_DISTRESS_TEXT_LIST_3",
+    "May barkong naglalakbay malapit sa beacon na lumapit sa iyong barko at tumawag. \"Ubos na ang gatong? Magandang pagkakataon ito para sa ating dalawa... Gusto ninyong makipagpalitan?\""
+  ],
+  [
+    "text_FUEL_TRADER_DISTRESS_TEXT_LIST_4",
+    "May barko ng mga mersenaryong dumating sa beacon. \"May kaunti kaming sobrang gatong na maibibigay sa inyo... sa isang halaga.\""
+  ],
+  [
+    "text_FUEL_TRADER_TEXT_LIST_1",
+    "May barkong pangkalakalang tumalon papasok sa sektor at mabilis mo silang tinawagan upang humingi ng tulong. Tumugon sila, \"Baka maaari tayong magkasundo sa isang palitan...\""
+  ],
+  [
+    "text_FUEL_TRADER_TEXT_LIST_2",
+    "May ilang barkong dumaraan sa sektor. Ipinadala mo ang iyong mensahe sa bawat isa, at sa wakas ay may tumugon. \"Wala akong gaanong maitutulong ngayon pero baka maaari tayong makipagkalakalan.\""
+  ],
+  [
+    "text_FUEL_TRADER_TEXT_LIST_3",
+    "Nagpadala ng maliit na barko patungo sa iyo ang isang kalapit na pamayanan. Nanatili itong malayo at tinawagan ka, \"Maaari namin kayong bigyan ng gatong sa isang halaga. Huwag lang ninyong isiping gumawa ng anumang padalus-dalos. May teleporter kami sa aming base at isang pangkat na handang ipagtanggol kami."
+  ],
+  [
+    "text_FUEL_TRADER_TEXT_LIST_4",
+    "May malaking karaban ng mga barkong pangkalakalang tumalon sa isang lokasyong malapit sa iyong kinaroroonan. Naramdaman ang pagkakataon, may barkong humiwalay sa armada upang alukin ka ng palitan."
+  ],
+  [
+    "text_FUEL_TRADER_TEXT_LIST_5",
+    "May binagong barkong pangkargamentong YT-1300 na tumalon sa isang lugar na malapit sa iyong sektor. Sinasabi ng kutob mong mga kontrabandista ang mga ito, ngunit mukhang bukal sa kanilang loob na tumulong at naglahad sila ng alok na tulong."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_KILL_1_text",
+    "Hindi nagpakita ng takot ang komandong Mantis habang isinasara ang mga panloob na pinto ng airlock at naghihintay ang kalawakan na angkinin siya. Pinindot mo ang switch at naglaho na siya, mabilis na nahatak palabas sa malawak na kadiliman."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_KILL_2_text",
+    "Hinakot mo ang laman ng barko ng Engi bago maghandang harapin ang Mantis. Gayunman, agad na napagtanto ng komando ang iyong mga hangarin at umatake!"
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_RELEASE_1_text",
+    "Tumulong kang paganahin muli ang barko ng Engi ngunit kumuha ng ilan sa mga suplay nito. Umalis siya nang wala nang ibang sinabi."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_RELEASE_2_text",
+    "Itinuring niyang kahinaan ang iyong awa at naghanda ng maliit na pampasabog na may takdang oras bago tumakas sa barko ng Engi."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_TALK_1_text",
+    "Hindi malinaw kung ano ang naganap sa pagitan ng dalawang Mantis sa likod ng nakakandadong pinto, ngunit nang lumabas sila, handa nang magbigay ang komando ng telemetriya sa lokal na sektor. Umalis siya pagkatapos sakay ng barko ng Engi. Na-update na ang iyong mapa."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_TALK_2_text",
+    "Matapos ang maikling panahong makasama nang mag-isa ang komando, sinabi sa iyong nais niyang sumali sa mga tripulante. Bagaman nagulat ka sa kagustuhan ng komandong lumipat ng katapatan, nagtiwala ka sa paghusga ng iyong tripulante tungkol sa kanya."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c1_choice",
+    "Pakawalan siya."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c2_choice",
+    "Patayin siya."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c3_choice",
+    "(Tripulanteng Mantis) Usisain siya."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c4_c1_text",
+    "Nakita mo ang sandata sa isang nakatagong imbakan at nagpasiyang kumpunihin nang sapat ang barko upang makaalis ang Mantis."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c4_choice",
+    "(Pagkontrol sa Isip) Usisain siya."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c4_text",
+    "Dahil sa iyong kasangkapan ng pagkontrol sa isip, mabilis mong nakuha ang kanyang kuwento nang walang paglaban. Mukhang sinusubukang nakawin ng pangkat na panlusob ang isang sandatang dinadala ng barko ng Engi. Gayunman, nalipol ng mga drone ang kanilang pangkat."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_text",
+    "May nakatagpo kang wasak na barko ng Engi na may iisang palatandaan ng buhay sa loob; lumabas na siya ang tanging nakaligtas sa pangkat na panlusob ng Mantis na lumipol sa mga tripulante ng barko. Wala siya sa kalagayang makalaban at dinala siya sa iyong barko."
+  ]
+]

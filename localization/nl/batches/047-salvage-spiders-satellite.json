@@ -1,0 +1,194 @@
+[
+  [
+    "event_CREW_STUCK_text",
+    "Omdat je teleporter beschadigd is en niet kan worden gerepareerd, neem je een van de shuttles van het vijandelijke schip om naar je eigen schip terug te keren."
+  ],
+  [
+    "event_DEAD_CREW_DEFAULT_1_text",
+    "Er zijn geen levenstekens meer op het schip. Je ontdoet het van bruikbare materialen."
+  ],
+  [
+    "event_DEAD_CREW_DEFAULT_6_text",
+    "Nu de bemanning dood is, kun je de brandstof uit het vrachtruim halen. Je neemt ook zo veel schroot mee als je kunt."
+  ],
+  [
+    "event_DEAD_CREW_DEFAULT_8_text",
+    "Nu er geen vijanden meer op hun schip zijn, doorzoek je het. Uiteindelijk vind je een gevangene die aanbiedt zich bij je bemanning aan te sluiten."
+  ],
+  [
+    "event_DEAD_CREW_DEFAULT_9_text",
+    "Je vindt een wapensysteem op hun schip. Nu er geen bemanning meer is om je tegen te houden, kun je het op je eigen schip installeren."
+  ],
+  [
+    "event_DEAD_CREW_SLAVER_1_c1_choice",
+    "Eis dat de Mantis bij je bemanning komt, maar laat de rest vrij."
+  ],
+  [
+    "event_DEAD_CREW_SLAVER_1_c1_text",
+    "De Mantis lijkt geen bezwaar te hebben tegen het bevel en zegt: \"Ik doe mee als dat betekent dat we wat Rebellen mogen doden!\" Je zet de rest af bij een nabijgelegen station."
+  ],
+  [
+    "event_DEAD_CREW_SLAVER_1_c2_choice",
+    "Eis dat de Rotsmens bij je bemanning komt, maar laat de rest vrij."
+  ],
+  [
+    "event_DEAD_CREW_SLAVER_1_c2_text",
+    "De Rotsmens zwijgt en je vreest moeilijkheden. Als je hem echter een taak geeft, voert hij die zonder klagen uit. Misschien levert hij toch geen problemen op."
+  ],
+  [
+    "event_DEAD_CREW_SLAVER_1_c3_choice",
+    "Eis dat de Engi bij je bemanning komt, maar laat de rest vrij."
+  ],
+  [
+    "event_DEAD_CREW_SLAVER_1_c3_text",
+    "\"Bevestig: hoofddoel is Rebellen verslaan, vrede herstellen?\" Je knikt en de Engi antwoordt: \"Aanvaardbaar.\" Je zet de rest af bij een nabijgelegen station en stript het schip."
+  ],
+  [
+    "event_DEAD_CREW_SLAVER_1_text",
+    "Je vindt een aantal slaven in het vrachtruim. Ze kijken je vragend aan en één vraagt of ze worden vrijgelaten. Je kunt extra bemanning gebruiken, maar je wilt hen niet allemaal dwingen voortaan voor jou te werken..."
+  ],
+  [
+    "event_DEAD_CREW_SLAVER_2_text",
+    "De slaven lijken het gevecht niet te hebben overleefd. Je vindt hun verbrande lichamen in het vrachtruim, maar voordat je het schip stript, hoor je zachte geluiden in de muren. Je breekt een grendel af en een slaaf valt hoestend uit een verborgen compartiment. Eenmaal bekomen biedt de overlevende aan zich bij je bemanning aan te sluiten."
+  ],
+  [
+    "event_DEAD_CREW_SLAVER_3_text",
+    "Je scant het schip en detecteert geen levenstekens. De slaven lijken tijdens het gevecht te zijn gestorven. Je stript het schip en bereidt een sprong voor."
+  ],
+  [
+    "event_DESTROYED_DEFAULT_1_text",
+    "Het schip ontploft en laat een aanzienlijke hoeveelheid bruikbaar schroot achter."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_LIST_1_c0_clone",
+    "Vol hoop ga je naar de Kloonruimte. Tot je opluchting staat er al een kloon klaar voor het verloren bemanningslid."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_LIST_1_text",
+    "Je bemanning gaat het station binnen en beweegt voorzichtig door de gangen. Plotseling barst een spinachtige ter grootte van een mens uit een ventilatieopening in het plafond, gevolgd door talloze andere. Je vecht je terug naar de luchtsluis en moet vertrekken voordat alle bemanningsleden zijn geteld. Niet iedereen is teruggekomen."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_LIST_2_c1_choice",
+    "Neem contact op met de eigenaars van het station."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_LIST_2_c1_text",
+    "Ze zijn dolblij met je succes en bieden je een beloning aan."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_LIST_2_text",
+    "Je bemanning besluipt langzaam een groep wezens van achteren. Zonder waarschuwing draaien de reuzenspinnen zich om en stormen op hen af. Je team houdt echter het hoofd koel en al snel hebben jullie ze teruggedreven."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_c1_choice",
+    "Stuur de bemanning om te helpen! Reusachtige buitenaardse spinnen zijn geen grap."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_c2_choice",
+    "Laat ze met rust."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_c2_text",
+    "Je kunt niet op elk afgelegen station dat je tegenkomt het risico nemen tegen onbekende buitenaardse wezens te vechten. Je bereidt een sprong voor."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_c3_choice",
+    "(Antipersoneelsdrone) Stuur je gevechtsdrone om te helpen."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_c3_text",
+    "Je legt aan naast het station en laat de drone via de luchtsluis naar binnen. Al snel zijn de meeste wezens dood, met slechts weinig bijkomende schade. De bewoners spreken hun oprechte dank uit."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_c4_choice",
+    "(Enterdrone) Lanceer een enterdrone het station in."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_c4_text",
+    "Je lanceert de drone, die door hun romp heen slaat en een enorme romplek achterlaat. Je ziet hoe de drone de wezens verscheurt terwijl puin en dode lichamen door de romplek naar buiten vliegen. De eigenaars van het station bedanken je bepaald niet uitbundig en bieden slechts een karige betaling. Misschien is dit een goed moment om te vertrekken..."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_c5_choice",
+    "(Biostraal) Gebruik de straal om de spinnen uit te schakelen."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_c5_text",
+    "Je vraagt ze hun schilden te laten zakken en kunt de wezens doden zonder het station te beschadigen. \"De monsters vlogen gewoon voor onze ogen in brand. Wat een angstaanjagend wapen... Hier, neem dit als dank voor je hulp, vriend.\""
+  ],
+  [
+    "event_DISTRESS_INFESTATION_text",
+    "Je vindt meerdere schepen die van een klein ruimtestation wegvluchten. Je roept ze op en vraagt wat er aan de hand is: \"Help! We worden overspoeld door een soort reusachtige buitenaardse spinnen!\""
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c1_choice",
+    "Beschiet het verdedigingssysteem gewoon van een afstand."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c2_choice",
+    "(Ionenwapen) Schakel het verdedigingssysteem uit."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c2_text",
+    "Met je ionenwapens schakel je het kanon lang genoeg uit om de reparatieploegen hun werk te laten doen. Je krijgt een bericht: \"Zo'n wapen heb ik nog nooit gezien! Bedankt voor de hulp. Aanvaard alsjeblieft deze beloning.\""
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c3_choice",
+    "(Verhulling) Gebruik je verhulling om het systeem uit te schakelen."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c3_text",
+    "Je gebruikt de verhulling van je schip om te voorkomen dat het verdedigingssysteem je als doel vergrendelt. Voordat je het systeem veilig kunt uitschakelen, valt je verhulling echter weg en moet je de satelliet vernietigen. Niemand is gewond geraakt, maar ze lijken niet blij met je oplossing."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c4_choice",
+    "(Verbeterde verhulling) Gebruik je verhulling om het systeem uit te schakelen."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c4_text",
+    "Je gebruikt de verhulling van je schip om te voorkomen dat het verdedigingssysteem je als doel vergrendelt. Eenmaal dichterbij schakel je het systeem haastig uit zonder het te beschadigen. Het was slordig werk, maar ze waarderen het en bieden een beloning aan."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c5_choice",
+    "(Geavanceerde verhulling) Gebruik je verhulling om het systeem uit te schakelen."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c5_text",
+    "Dankzij de geavanceerde verhulling van je schip kun je het verdedigingssysteem zonder problemen naderen. Eenmaal dichterbij kun je het systeem veilig uitschakelen. Ze bedanken je voor de hulp en bieden een beloning aan."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c6_choice",
+    "(Engi-bemanning) Repareer het richtsysteem op afstand."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c6_text",
+    "Je bemanningslid kan de storing in de verdedigings-AI op afstand verhelpen, zodat de reparatieploeg kan naderen en het werk afmaken. Het station bedankt je en geeft je een beloning."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_choice",
+    "Beloof te helpen."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_text",
+    "Je overweegt je mogelijkheden."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c2_choice",
+    "Laat ze met rust."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c2_text",
+    "Je kunt ze niet helpen en maakt je klaar om verder te gaan."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_text",
+    "Het noodsignaal komt van een klein ruimtestation in een baan om een onbewoonde planeet. Hun satellietverdediging is op hol geslagen en de reparatieploeg kan niet naderen zonder te worden beschoten. Ze zoeken hulp om het systeem te repareren of uit te schakelen."
+  ],
+  [
+    "event_SATELLITE_DEFENSE_BORING_1_text",
+    "Je vuurt van een afstand een paar salvo's af. Het is duidelijk dat het verdedigingssysteem niet tegen je wapens is opgewassen. Het station lijkt echter niet blij met je 'oplossing'. Je bergt wat je kunt en springt weg voordat er problemen ontstaan."
+  ],
+  [
+    "event_SATELLITE_DEFENSE_BORING_2_text",
+    "Je vuurt een paar salvo's af, maar komt niet door de schilden van het verdedigingssysteem. De wapens ervan doorboren jouw schilden echter moeiteloos en je loopt wat schade op voordat je ontsnapt. Het station zal elders hulp moeten zoeken."
+  ]
+]

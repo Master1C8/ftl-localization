@@ -1,0 +1,274 @@
+[
+  [
+    "event_LANIUS_SOLO_SALVAGE_LIST_1_text",
+    "Wahudumu wako wanawasiliana na meli yao, wakiuliza kama wana mabaki ya ziada yanayoweza kutumika. Wahudumu wao wanaonekana kufurahi kugawana nawe."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_LIST_2_text",
+    "Mhudumu wako anawasiliana nao, akiuliza kama wana vyuma chakavu vya ziada. Wanasema wana vichache sana na hawawezi kutoa chochote."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_LIST_3_c1_choice",
+    "Shambulia meli."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_LIST_3_c1_text",
+    "Unakaribia na kuzipatia umeme silaha zako. Wanapogundua tishio, wanaacha walichokuwa wakifanya na kujiandaa kwa pambano."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_LIST_3_c2_choice",
+    "Ondoka."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_LIST_3_c2_text",
+    "Unapuuza sauti yao ya dharau na kujiandaa kuruka."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_LIST_3_text",
+    "Wanadharau ombi la mhudumu wako na kusema kitu kinachotafsiriwa kama, \"Jitafutie vyako, wewe metali mvivu ya kuunganishia.\""
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_c1_choice",
+    "Shambulia meli."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_c1_text",
+    "Unakaribia na kuzipatia umeme silaha zako. Wanapogundua tishio, wanaacha walichokuwa wakifanya na kujiandaa kwa pambano."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_c2_choice",
+    "Waache walivyo."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_c2_text",
+    "Unaipuuza meli na kujiandaa kuruka."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_c3_choice",
+    "(Mhudumu wa Lanius) Omba vyuma chakavu."
+  ],
+  [
+    "event_LANIUS_TRADER_LIST_1_text",
+    "Mabadilishano yanapokamilika, wanaondoka bila neno."
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c1_choice",
+    "Kubali mabadilishano."
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c2_choice",
+    "Kataa."
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c2_text",
+    "Wanaondoka bila neno."
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c3_c1_choice",
+    "Nunua kifaa cha kutafsiri kwa vyuma chakavu 40."
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c3_c1_text",
+    "Meli zenu zinaungana, nawe unashangaa sana Lanius uliyezungumza naye anapoingia kwenye meli yako. Inaonekana 'kifaa' ulichonunua kilikuwa mmoja wa viumbe hao aliyejifunza lugha yako."
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c3_c2_choice",
+    "Kataa tena."
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c3_c2_text",
+    "\"Haijalishi. Hiki hakina tatizo na meli hii.\" Wanaondoka, nawe unabaki kujiuliza kilimaanisha nini kwa hilo. Labda kifaa cha kutafsiri bado hakijakamilishwa?"
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c3_choice",
+    "Kataa lakini uliza kuhusu kifaa chao cha kutafsiri."
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c3_text",
+    "\"Ndiyo. Ni bora. Meli yetu ina ziada. Unataka kununua?\""
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_text",
+    "Mfanyabiashara wa Lanius anaonekana kuwa na kifaa cha kutafsiri kilichoboreshwa sana, kwani unaelewa ujumbe wake wazi. \"Kiasi cha metali kinatosha na kuzidi. Je, meli yako inataka kubadilishana rasilimali kwa metali yetu ya ziada?\""
+  ],
+  [
+    "ship_LANIUS_CIVILIAN_deadCrew_text",
+    "Hakuna ishara nyingine za uhai zinazogunduliwa kwenye meli ya Lanius. Unaharakisha kuwasiliana na meli ya raia."
+  ],
+  [
+    "ship_LANIUS_CIVILIAN_destroyed_c1_choice",
+    "Wasiliana na meli ya raia."
+  ],
+  [
+    "ship_LANIUS_CIVILIAN_destroyed_text",
+    "Chombo cha Lanius kinavunjika vipande. Unaharakisha kuwasiliana na meli ya raia."
+  ],
+  [
+    "ship_LANIUS_ROCK_DISTRESS_SHIP_deadCrew_text",
+    "Hakuna ishara zozote za uhai zilizobaki melini. Unaondoa vifaa vyake vyenye manufaa."
+  ],
+  [
+    "ship_LANIUS_ROCK_DISTRESS_SHIP_destroyed_c1_choice",
+    "Wasiliana na Rockmen."
+  ],
+  [
+    "ship_LANIUS_ROCK_DISTRESS_SHIP_destroyed_text",
+    "Meli inalipuka na kuacha mkusanyiko wa vyuma chakavu vyenye manufaa."
+  ],
+  [
+    "ship_LANIUS_SHIP_gotaway_text",
+    "Meli ya Lanius imetoroka."
+  ],
+  [
+    "text_LANIUS_CIVILIAN_TEXT_1",
+    "Unapokea ujumbe mara tu unapofika, \"Msaada! Washenzi hawa wa metali wamepagawa!\" Mawasiliano yanatoka kwenye ganda la meli iliyovunjwa kwa sehemu, iliyoko kati ya meli nyingine kadhaa zilizoangamizwa. Meli yenye jeuri ya Lanius iliyosababisha mauaji haya inawasogelea manusura."
+  ],
+  [
+    "text_LANIUS_CIVILIAN_TEXT_2",
+    "Unachanganua eneo baada ya kufika kwenye mfumo huu wa nyota. Meli ya Lanius inaifuatilia kwa kasi meli ya raia isiyo na silaha. Ni vigumu kusema kama kweli ni tishio, kwani silaha zake hazichaji."
+  ],
+  [
+    "text_LANIUS_CIVILIAN_TEXT_3",
+    "Unafika mahali palipotokea pambano hivi karibuni. Kwa kutazama mabaki, walowezi fulani walijaribu kupambana na meli ndogo kadhaa za Lanius, ingawa haiwezekani kujua nani alianza uhasama. Mapigano machache madogo yanaonekana kwa mbali, lakini hasa meli moja ya Lanius inafyatulia risasi meli ya raia iliyoharibika sana."
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_1",
+    "Vihisi vinaonyesha meli ndogo ya kivita ya Lanius ikikusanya vifaa vya meli nyingine ndogo ya Lanius. Kabla hujapata nafasi ya kujiuliza kilichowafanya wageukiane, meli iliyonusurika inakuona na kuja kushambulia."
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_10",
+    "Umekutana kwa bahati na msafara wa uchimbaji madini. Kwa bahati mbaya, wachimbaji ni Lanius, nao wameichagua meli yako kuwa shabaha yao!"
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_2",
+    "Muda mfupi baada ya kufika kwako, meli ya Lanius inaruka hadi karibu na kinara. Inaanza kusonga polepole kuelekea kwako. Unafungua njia za mawasiliano za masafa mapana ukijaribu kuwasiliana. Hata hivyo, ama inakupuuza au haiwezi kupokea ujumbe. Wanapokaribia zaidi, unatoa amri ya kuchaji silaha na kugundua kwamba nao wanafanya vivyo hivyo."
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_3",
+    "Unapokea ujumbe kwenye masafa mapana, unaotoka kwenye meli ya Lanius inayokaribia. Inaonekana hauelekezwi kwako, lakini kifaa chako cha kutafsiri kinajitahidi hata hivyo: \"... fursa ya metali... upataji... kwa nguvu...\" Inaonekana utakabiliwa na pambano."
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_4",
+    "Chombo cha kijeshi cha Lanius kinaacha kubadilisha matumizi ya satelaiti iliyotelekezwa mara tu unaporuka kufika. Kinazuia miito yote ya mawasiliano na kuzipatia umeme silaha zake."
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_5",
+    "Kinara kimezungukwa na vyombo vingi vidogo sana vya Lanius, ambavyo hakika vinaweza kubeba kiumbe mmoja tu kila kimoja. Labda ni aina fulani ya vyombo vya upelelezi wa mbele vinavyotafuta 'fursa za metali'? Unapotafakari hilo, chombo kikubwa zaidi cha Lanius kinakuja kupigana nawe, na vyombo vya upelelezi vinatawanyika kila upande."
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_6",
+    "Unafika na kuona chombo cha Lanius chenye silaha nyingi kikijiandaa kuvunja meli ya doria ya Waasi iliyoharibika sana ili kupata vifaa. Wanapoona kufika kwako, Lanius wanasonga kwa pupa kuzuia shabaha yao ya pili ya siku."
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_7",
+    "Unapofika kwenye mfumo wa nyota, king'ora chako cha kuonya ukaribu kinaanza kulia kwa nguvu: kuna meli ya Lanius karibu kabisa nawe! Kabla hujapata nafasi ya kuwasiliana, wanafyatua risasi!"
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_8",
+    "Unapojaribu kujua ulipo, meli nyingine inafika ghafla kinarani. Ni Lanius, nao wameichagua meli yako ili waivunje wapate vifaa!"
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_9",
+    "Mwanzoni kila kitu kinaonekana kuwa kimya, kisha vichanganuzi vyako vinagundua meli inayokaribia kwa kasi kubwa. Lanius wamegundua kufika kwako na wanazipatia umeme silaha zao!"
+  ],
+  [
+    "text_LANIUS_SOLO_SALVAGE_TEXT_1",
+    "Unakutana na meli moja ya Lanius ikivunja chombo kidogo cha raia ili kupata vifaa. Huwezi kujua kama walikishambulia au walikikuta tu."
+  ],
+  [
+    "text_LANIUS_SOLO_SALVAGE_TEXT_2",
+    "Kuna mabaki ya pambano kali hapa. Kati ya maganda ya meli kuna vyombo vidogo vya Lanius vinavyovunja mabaki polepole. Moja ya meli hizo iko karibu vya kutosha kwamba pengine unaweza kuishambulia bila kuwatahadharisha wengine mara moja."
+  ],
+  [
+    "text_LANIUS_SOLO_SALVAGE_TEXT_3",
+    "Unapofika kinarani, unagundua kitu ambacho lazima ni mabaki ya pambano kubwa. Hata hivyo, sehemu kubwa sana ya metali imeondolewa kwenye meli; aina mbalimbali za plastiki na vifaa vingine pekee ndivyo vinavyoelea katika duara kuizunguka sayari. Meli moja ya Lanius inapita katikati ya mabaki ikitafuta vifaa zaidi vya kukusanya."
+  ],
+  [
+    "text_LANIUS_SOLO_SALVAGE_TEXT_4",
+    "Ukanda mdogo wa asteroidi uko karibu na kinara hiki cha kuruka. Lazima una madini mengi, kwani meli ya Lanius imeegeshwa kwenye jiwe kubwa, ikifyonza sehemu zake polepole. Pengine unaweza kuvuta uangalifu wao kwa urahisi kabisa."
+  ],
+  [
+    "text_LANIUS_SOLO_SALVAGE_TEXT_5",
+    "Meli ya Lanius inakusanya polepole vifaa kutoka kwenye mabaki ya kituo kidogo cha utafiti. Ni vigumu kusema kama kilitelekezwa au kushambuliwa na Lanius."
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_1",
+    "Picha ya kapteni wa Lanius aliyenyamaza inaonekana kwenye skrini yako. Picha za chumba chao cha mizigo kilichojaa sana zinafuata. Unafikia hitimisho kwamba wanajaribu kununua kusitishwa kwa mapigano kwa kubadilishana bidhaa."
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_2",
+    "Meli ya Lanius inawasiliana nawe. Kifaa chako cha kutafsiri kinapata shida na kutoa kwa kukatakata \"Zuia kifo... Mwenye huruma... Mwenye toba...\". Unaamini wanajisalimisha."
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_3",
+    "Unapokea mwito kutoka melini, ukifuatiwa na kifaa duni cha kutafsiri kinachotoa kwa kukatakata, \"Simama. Simama. Simama.\""
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_4",
+    "Unapokea picha ya kapteni wao, akiwa kivuli mbele ya maangamizi yaliyo melini mwake. Anainama mbele, na viungo vya metali vinavyozunguka mwili wake vinafanya vivyo hivyo. Anaonekana kuomba huruma."
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_5",
+    "Mfumo wako wa mawasiliano unapokea video ya wahudumu wa meli ya adui wakipeperusha bendera ndogo nyeupe walizotengeneza kwa vifaa walivyopata. Inaonekana wamechukulia utafiti kuhusu desturi za utamaduni wako kwa maana ya moja kwa moja kabisa."
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_6",
+    "Unapokea ujumbe kutoka kwenye meli ya adui ambao kifaa chako cha kutafsiri kinapata shida kuuelewa, \"Toba kwa metali. Nia ya kutoa.\""
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_7",
+    "Unapokea ujumbe wa neno moja kutoka kwenye meli ya adui, \"Kujisalimisha.\" Unadhani wanaomba kujisalimisha badala ya kudai ujisalimishe."
+  ],
+  [
+    "text_LANIUS_TRADER_TEXT_1",
+    "Kwa msaada wa kifaa cha kutafsiri kilichorekebishwa, meli ya karibu ya Lanius ya kukusanya mabaki inakutumia ujumbe unaosema, \"Metali ya kutosha. Omba mabadilishano.\" Inaonekana kuna baadhi ya Lanius wanaotaka mahusiano ya kirafiki na jamii nyingine."
+  ],
+  [
+    "text_LANIUS_TRADER_TEXT_2",
+    "Chombo kidogo cha Lanius kinakaribia. Unajiandaa kwa pambano, lakini hawaonekani kubeba silaha zozote. Baada ya muda mfupi wanakutumia ujumbe, ingawa kifaa chako cha kutafsiri kinapata shida na lahaja isiyozoeleka. Inaonekana wanataka kufanya biashara."
+  ],
+  [
+    "text_LANIUS_TRADER_TEXT_3",
+    "Unafika na kukuta chombo kikubwa cha Lanius kimebeba metali iliyokusanywa hivi karibuni. Inaonekana wanajitolea kufanya biashara ili kupata mahitaji wanayokosa."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_1_c1_choice",
+    "Karibu melini!"
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_1_c1_text",
+    "Manusura anaingia melini."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_1_c2_choice",
+    "Kataa ombi lao."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_1_text",
+    "Meli uliyoiokoa iliharibika sana katika pambano. Wahudumu wengi wanakubali pendekezo lako la kuwaacha kwenye kituo cha karibu. Mmoja anajitolea kujiunga na wahudumu wako."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_2_text",
+    "Inaonekana meli iliyokuwa ikishambuliwa ilikuwa chombo cha kisayansi. Wanakushukuru kwa kuwaokoa na kukupa zawadi ndogo."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_3_text",
+    "Inaonekana wahudumu hawakunusurika shambulio. Unachukua unachoweza kutoka kwenye mabaki ya meli."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_4_c1_choice",
+    "Kapteni anajitolea kuweka kifaa kimoja kwenye meli yako."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_4_text",
+    "Wanajibu, \"Ni vizuri ulifika wakati ulipofika; la sivyo sasa tungekuwa tumekufa. Mimi ni fundi wa kujenga meli, na ningependa kukusaidia kama ulivyonisaidia.\""
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_5_text",
+    "\"Sekta hii imezidi kuwa hatari kwa marafiki wa Shirikisho. Nafikiri wahudumu wangu wanaweza kurekebisha sehemu ya uharibifu wa ganda lako kama shukrani.\""
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_6_text",
+    "Kwa busara, meli ya raia ilirudi nyuma haraka ulipokuwa ukiwashughulisha adui."
+  ]
+]

@@ -1,0 +1,302 @@
+[
+  [
+    "name_Translator",
+    "Mtafsiri"
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_ASK_1_c1_choice",
+    "Wape vyuma chakavu 30."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_ASK_1_c1_text",
+    "Unavitoa vifaa hivyo kupitia mlango wa hewa, na Lanius wanavikusanya haraka na kuanza kuviyeyusha. Wanashukuru kwa msaada wako na kutuma kiongezo cha meli."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_ASK_1_c2_choice",
+    "Ondoka."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_ASK_1_text",
+    "Baada ya ujumbe mrefu, kifaa cha kutafsiri kinaweza kutoa tu \"dharura... lazima... metali...\" Unaweza kukisia tu kwamba wanahitaji sana vyuma chakavu."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_ASK_2_text",
+    "Unaanza kuitumia meli ujumbe, lakini inazipatia umeme silaha zake haraka kujilinda. Inaonekana inafanya kazi kikamilifu na kutafuta pambano!"
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_LEAVE_1_text",
+    "Unajiandaa kuruka haraka iwezekanavyo. Hutaki kuwepo hapa wakikifanya kinara hiki kisiweze kufanya kazi."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_LEAVE_4_text",
+    "Unajiandaa kuruka lakini unashangaa meli ya Lanius inapoondoka kinarani kuelekea kwako. Inaonekana inafanya kazi kikamilifu!"
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_SCRAP_1_text",
+    "Unavitoa vifaa hivyo kupitia mlango wa hewa, na Lanius wanavikusanya haraka na kuanza kuviyeyusha. Wanashukuru kwa msaada wako na kutuma kiongezo cha meli."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_SCRAP_2_text",
+    "Unavitoa vyuma chakavu kupitia mlango wa hewa, nao wanavikusanya kwa pupa. Muda mfupi baadaye, injini zao za msukumo zinawaka kwa kutetema na wanazipatia umeme silaha zao. Inaonekana hujatosheleza tamaa yao ya metali!"
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c1_choice",
+    "Waulize kama wanahitaji msaada."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c2_choice",
+    "Watumie vyuma chakavu 30."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c3_choice",
+    "Ondoka."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c4_c1_choice",
+    "Wape vyuma chakavu 30."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c4_c1_text",
+    "Unavitoa vifaa hivyo kupitia mlango wa hewa, na Lanius wanavikusanya haraka na kuanza kuviyeyusha. Wanashukuru kwa msaada wako na kutuma kiongezo cha meli."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c4_c2_choice",
+    "Wape makombora 6."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c4_c3_choice",
+    "Wape vipuri vya droni 6."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c4_c4_choice",
+    "Kataa."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c4_choice",
+    "(Mhudumu wa Lanius) Waulize kama wanahitaji msaada."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c4_text",
+    "Baada ya muda, unaambiwa kwamba walikuwa wameharibiwa na hawakuweza kukarabati meli yao kwa kukosa metali. Wanajitolea kubadilishana kifaa kimoja cha meli yao kwa vyuma chakavu au vifaa vingine vyenye manufaa."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c5_choice",
+    "(Droni ya Ukarabati wa Ganda) Tuma droni kusaidia."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c5_text",
+    "Mara tu droni inapokaribia, Lanius aliyevaa aina fulani ya kifaa cha kujiendesha nje ya meli angani anaikamata na kuanza kuivunja mara moja apate metali. Unajiandaa kwa pambano, lakini wanaonekana kushukuru sana kwa kitendo hicho. Wanaanza kutumia metali hiyo kukarabati sehemu muhimu za meli yao. Kutokana na unachoweza kuelewa kutoka kwenye kifaa cha kutafsiri, inaonekana mmoja wa wahudumu wao anataka kujiunga nawe."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_text",
+    "Unagundua meli iliyoharibika iliyounganishwa na kinara cha kuruka. Inaonekana Lanius wanafyonza metali kutoka kinarani, wakihatarisha kukiangamiza na kukwama hapo."
+  ],
+  [
+    "event_LANIUS_CIVILIAN_c1_choice",
+    "Shambulia meli ya Lanius."
+  ],
+  [
+    "event_LANIUS_CIVILIAN_c1_text",
+    "Unachaji silaha zako, jambo linalovuta uangalifu wa meli ya Lanius mara moja."
+  ],
+  [
+    "event_LANIUS_CIVILIAN_c2_choice",
+    "Epuka mgogoro."
+  ],
+  [
+    "event_LANIUS_CIVILIAN_c2_text",
+    "Kwa bahati mbaya, misheni yako si kuokoa kila mtu aliyeathiriwa na vita hivi au uvamizi wa Lanius."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_LANIUS_1_text",
+    "Baada ya mazungumzo ambayo kifaa chako cha kutafsiri hakiwezi kuelewa, meli ya adui inazima umeme wa silaha zake. Unajua kwamba mhudumu wako amefanikiwa kuwakumbusha andiko lao linaloahidi kuacha mali ya viumbe wenye akili wa jamii nyingine bila kuigusa. Ikiwa hii ni sheria iliyoenea katika jamii hii, inaonekana kuna wengi wasiokubaliana nayo. Unajaribu kuwasiliana na meli ya raia sasa kwa kuwa ni salama."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_LANIUS_2_text",
+    "Meli inakataa miito yote ya mawasiliano, hata kutoka kwa mmoja wa jamii yake. Inaonekana imeasi kabisa. Kabla hujachukua hatua, inaanza kuilenga meli yako. Jiandae kwa pambano."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_c1_choice",
+    "Pigana na meli ya Lanius."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_c1_text",
+    "Unasonga kuizuia meli. Wanapogundua tishio kubwa zaidi, Lanius wanajiandaa kupigana."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_c2_choice",
+    "Epuka mgogoro."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_c2_text",
+    "Wahudumu wako wanaonekana kutofurahia kuwaacha raia kwenye hatima hiyo, lakini unajaribu kuwashawishi kwamba ni kwa manufaa makubwa zaidi. Hata hivyo, huzungumzii mashaka yako mwenyewe."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_c3_choice",
+    "(Mhudumu wa Lanius) Waambie wahudumu wako wamkemee kapteni wao."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_text",
+    "Unafanya uchanganuo wa masafa mafupi mara tu baada ya kufika kinarani. Inaonekana ishara inatoka kwenye meli ndogo ya raia inayoshambuliwa na meli ya Lanius. Si Lanius wote wanaoridhika na kukusanya tu mabaki ya mapambano yaliyopita."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_LIST_1_text",
+    "Unajitahidi kuwaeleza kwamba kundi la meli za Waasi linalokaribia lina meli otomatiki zisizohesabika zinazowafanyia upelelezi. Hata hivyo, ama kifaa cha kutafsiri kimeshindwa au hawapendezwi tu. Wanakata mawasiliano na kuendelea kufyonza meli."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_LIST_2_text",
+    "Unajitahidi kuwaeleza kwamba kundi la meli za Waasi linalokaribia lina meli otomatiki zisizohesabika zinazowafanyia upelelezi. Huna hakika kama wamekuelewa vibaya, lakini wanaonekana kudharau pendekezo lako. Meli nyingi zinaendelea na shughuli zake, lakini meli moja inakuja kupigana nawe."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_LIST_3_text",
+    "Unajitahidi kuwaeleza kwamba kundi la meli za Waasi linalokaribia lina meli otomatiki zisizohesabika zinazowafanyia upelelezi. Wanakushukuru kwa dokezo na kujiandaa kuruka kuelekea ulikotoka. Tunatumaini hilo litalichelewesha kundi la meli. Unakusanya vyuma chakavu kutoka kwenye mabaki ya kituo cha Waasi."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_c1_choice",
+    "Jaribu kuwatumia kuwachelewesha Waasi."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_c2_choice",
+    "Waache walivyo."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_c2_text",
+    "Unaamua kwamba ni bora uwaache walivyo."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_c3_choice",
+    "(Mhudumu wa Lanius) Jaribu kuwatumia kuwachelewesha Waasi."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_c3_text",
+    "Mhudumu wako anawaeleza kuhusu kundi la meli linalokaribia na idadi ya meli otomatiki wanazotumia kupeleleza mbele. Wanakushukuru kwa dokezo na kujiandaa kuruka kuelekea ulikotoka. Tunatumaini hilo litalichelewesha kundi la meli. Unakusanya vyuma chakavu kutoka kwenye mabaki ya kituo cha Waasi."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_text",
+    "Unaona meli kadhaa za Lanius zikifyonza kituo cha mbele cha Waasi na meli zake otomatiki za upelelezi. Hawaonekani kuwa na uhasama. Labda tamaa yao ya metali inaweza kuwa na manufaa?"
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CONTACT_LIST2_1_text",
+    "Wanashukuru kwa mchango wako na kukupa vifaa fulani vya Lanius walivyokuwa wakivichunguza awali."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CONTACT_LIST_1_text",
+    "\"Kunapaswa kuwa na metali chakavu ya ziada katika mojawapo ya vyumba vya mizigo...\" Unawashukuru baada ya kukuhamishia vyuma chakavu na kujiandaa kuendelea."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CONTACT_LIST_2_text",
+    "\"Tunatumia droni mara nyingi katika kazi yetu na tuna vipuri vya ziada hapa.\" Wanahamisha vipuri hivyo kwako, nawe unawashukuru kwa ukarimu wao."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CONTACT_LIST_3_text",
+    "\"Tulikuwa tukifanya utafiti kuhusu baadhi ya silaha za Lanius hapo awali. Natumaini hutalazimika kuzitumia, lakini labda zitakusaidia katika misheni yako.\" Unawashukuru na kujiandaa kuendelea."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CONTACT_LIST_4_text",
+    "\"Samahani, kwa kweli hatubebi vifaa vingi vinavyoweza kuifaa meli ya kijeshi.\" Unawashukuru na kujiandaa kuendelea."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CONTACT_c1_choice",
+    "Waulize kama wana chochote kinachoweza kusaidia misheni yako."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CONTACT_c2_choice",
+    "(Mhudumu wa Lanius) Jitolee kuwanakilia mkusanyiko wa data wa kifaa chako cha kutafsiri."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CONTACT_c2_text",
+    "Wahudumu wako wa Lanius walikuwa wamerekebisha kifaa cha kutafsiri cha meli ili kijiboreshe polepole kadiri muda unavyopita. Data iliyokusanywa katika mawasiliano yako na Lanius inaweza kuwasaidia sana wanasayansi hawa."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CONTACT_c3_choice",
+    "Ondoka."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CONTACT_c3_text",
+    "Unawatakia kila la heri na kujiandaa kuruka."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CONTACT_text",
+    "Chombo cha kisayansi cha Shirikisho kimeunganishwa na meli chache za Lanius. Unawasiliana nao na kuuliza kinachoendelea. \"Salamu! Tumekuwa tukijaribu kuwaelewa wageni wapya zaidi katika eneo letu, Lanius, ingawa hatujapiga hatua kubwa katika kufasiri lugha yao.\""
+  ],
+  [
+    "event_LANIUS_ROCK_DISTRESS_END_1_text",
+    "Rockmen wanatuma ujumbe uliotafsiriwa kwa namna isiyo ya kawaida, unaoonekana kuashiria shukrani fulani. Kisha wanaruka kuondoka bila neno jingine."
+  ],
+  [
+    "event_LANIUS_ROCK_DISTRESS_END_2_text",
+    "Meli ya Rockman iliruka kuondoka wakati wa pambano, lakini iliacha sehemu kubwa ya ganda lake na vipuri vikielea nyuma. Unakusanya unachoweza kutumia na kujiandaa kuruka."
+  ],
+  [
+    "event_LANIUS_ROCK_DISTRESS_c1_choice",
+    "Shambulia meli ya Lanius."
+  ],
+  [
+    "event_LANIUS_ROCK_DISTRESS_c1_text",
+    "Rockmen wanahitaji msaada wako. Unailenga meli ya Lanius na kujiandaa kwa pambano kwa ukakamavu."
+  ],
+  [
+    "event_LANIUS_ROCK_DISTRESS_c2_choice",
+    "Waache Rockmen wakabiliane na hatima yao."
+  ],
+  [
+    "event_LANIUS_ROCK_DISTRESS_c2_text",
+    "Unapotoroka, injini za meli ya Rockman zinalipuka, nawe unatazama meli ya Lanius ikila mabaki polepole, pamoja na wahudumu."
+  ],
+  [
+    "event_LANIUS_ROCK_DISTRESS_text",
+    "Ishara ya kinara cha kuomba msaada inamulika hafifu kutoka kwenye meli ya Rockman katika mfumo huu wa nyota... ganda lao (pamoja na wahudumu wao) linachimbwa na Lanius huku leza na silaha zikiipasua meli!"
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_LIST_1_text",
+    "Unauliza wanachotaka, na kifaa cha kutafsiri kinatoa jibu lao kwa mlio mfupi, \"Chunguza. Tathmini uwezekano wa biashara.\" Inaonekana ni meli ya biashara inayojaribu kuanzisha mahusiano na jamii nyingine. Raia huyo lazima aliogopa sana hata akaacha kuuliza. Unakagua wanachouza kwa sasa."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_LIST_2_text",
+    "Unauliza wanafanya nini hapa, lakini ni wazi kifaa cha kutafsiri kinashindwa kuelewa swali. Kinatoa jibu lao kwa mlio mfupi, \"Futa... La maua... Pendekezo...\" Unajaribu kufafanua jibu lao, bila mafanikio. Wewe na kapteni wa Lanius mnakata mawasiliano mkiwa mmevunjika moyo."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_LIST_3_text",
+    "Unauliza wanafanya nini hapa, lakini ni wazi kifaa cha kutafsiri kinashindwa kuelewa swali. Lanius wanaonekana kukasirika sana kwa sababu isiyoweza kueleweka. Wanakata mawasiliano na kuzipatia umeme silaha zao. Inaonekana itabidi upigane hata hivyo!"
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_c1_choice",
+    "Shambulia meli ya Lanius."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_c1_text",
+    "Meli ya raia inarudi nyuma kwa haraka huku ukiizuia njia meli ya Lanius na kuielekezea silaha. Inageuka na kujiandaa kwa pambano."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_c2_choice",
+    "Usiingilie."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_c2_text",
+    "Unapuuza vilio vya meli hiyo na kuitazama ikitoroka kwa haraka. Ajabu, meli ya Lanius haifanyi jitihada yoyote ya kuifuatilia. Unajiuliza kama waliwahi kuwa tishio kabisa."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_c3_c1_choice",
+    "Wapuuze na uendelee."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_c3_choice",
+    "Jaribu kuwasiliana na meli ya Lanius."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_c3_text",
+    "Unaikaribia meli bila kuwasha silaha, na meli ya raia inasema, \"Usikaribie zaidi! Waue tu!\" kabla ya kurudi nyuma kwa haraka."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_c4_choice",
+    "(Mhudumu wa Lanius) Jaribu kuwasiliana na meli."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_c4_text",
+    "Mhudumu wako anafungua njia ya mawasiliano nao. Inaonekana wanafanya upelelezi kwa niaba ya chama cha wafanyabiashara kinachotaka kuanzisha mahusiano na jamii nyingine zenye akili. Unapendekeza watumie muda wa utafiti kutengeneza vifaa bora zaidi vya kutafsiri, na kuuliza kama wanauza chochote kwa sasa."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_text",
+    "Unafika kinarani na kukuta meli ya raia ikiikimbia meli moja ya Lanius. Meli ya raia inakutumia ujumbe, \"Msaada! Mijitu ya metali inakuja kuyeyusha meli yetu!\" Ajabu, hakuna ishara za silaha zinazofanya kazi zinazogunduliwa."
+  ]
+]

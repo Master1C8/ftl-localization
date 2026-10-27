@@ -1,0 +1,350 @@
+[
+  [
+    "traitor_crew",
+    "\\1 mostantól ellenség"
+  ],
+  [
+    "item_removed",
+    "Tárgy eltávolítva: \\1"
+  ],
+  [
+    "damage_alert",
+    "\\1 sebzés a hajótesteden"
+  ],
+  [
+    "heal_alert",
+    "\\1 hajótestpont kijavítva"
+  ],
+  [
+    "fleet_delayed",
+    "A flotta késleltetése: \\1 ugrás"
+  ],
+  [
+    "fleet_speed",
+    "A flotta üldözési sebessége megduplázódott \\1 ugrásra"
+  ],
+  [
+    "autofire_tooltip_on",
+    "Automatikus tüzelés bekapcsolva. A fegyverek alapértelmezés szerint folyamatosan lövik a célpontjukat.\\n\\nFegyver élesítésekor koppints kétszer az egyéni üzemmód váltásához."
+  ],
+  [
+    "autofire_tooltip_off",
+    "Automatikus tüzelés kikapcsolva. A fegyverek csak egyszer lőnek a célpontjukra.\\n\\nFegyver élesítésekor koppints kétszer az egyéni üzemmód váltásához."
+  ],
+  [
+    "health_tooltip",
+    "Életerő: \\1/\\2"
+  ],
+  [
+    "save_stations_tooltip",
+    "A legénység jelenlegi helyének mentése\\nGyorsbillentyű: \\1"
+  ],
+  [
+    "ret_stations_tooltip",
+    "A legénység visszaküldése a mentett helyére\\nGyorsbillentyű: \\1"
+  ],
+  [
+    "ship_info",
+    "Megnyitja a hajóinformációs képernyőket. Veszélyben lévő hajónál nem érhető el.\\nGyorsbillentyű: \\1"
+  ],
+  [
+    "open_store",
+    "Újra megnyitja a jelenlegi helyen lévő boltot.\\nGyorsbillentyű: \\1"
+  ],
+  [
+    "hotkey",
+    "Gyorsbillentyű: \\1"
+  ],
+  [
+    "jump_button",
+    "Megnyitja a csillagtérképet az ugrás céljának kiválasztásához.\\nGyorsbillentyű: \\1"
+  ],
+  [
+    "activate_battery",
+    "Bekapcsolja a tartalék akkumulátort, további reaktor-energiasávokat biztosítva\\nGyorsbillentyű: \\1"
+  ],
+  [
+    "mind_button",
+    "Ideiglenesen szövetségessé teszi az ellenségeket.\\nGyorsbillentyű: \\1"
+  ],
+  [
+    "hack_button",
+    "Feltörődrónt indít; költsége 1 drónalkatrész.\\nGyorsbillentyű: \\1"
+  ],
+  [
+    "open_doors",
+    "Kinyitja a hajó összes ajtaját.\\nGyorsbillentyű: \\1"
+  ],
+  [
+    "close_doors",
+    "Bezárja a hajó összes ajtaját.\\nGyorsbillentyű: \\1"
+  ],
+  [
+    "tele_ret",
+    "Visszahozza a legénységet a célzott ellenséges helyiségből a saját teleportálóhelyiségbe.\\nGyorsbillentyű: \\1"
+  ],
+  [
+    "tele_send",
+    "A saját teleportálóhelyiségben lévő legénységet a célzott ellenséges helyiségbe küldi.\\nGyorsbillentyű: \\1"
+  ],
+  [
+    "cloak_button",
+    "Ideiglenesen álcázza a hajót, megállítva az ellenséges fegyverek töltését és 60-nal növelve a kitérést\\nGyorsbillentyű: \\1"
+  ],
+  [
+    "confirm_buy_clonebay",
+    "Biztos vagy benne?\\nA klónozó felváltja a gyengélkedőt."
+  ],
+  [
+    "confirm_buy_last_system",
+    "Ez a hajód utolsó rendszerhelye.\\nBiztos vagy benne?"
+  ],
+  [
+    "confirm_buy_medbay",
+    "Biztos vagy benne?\\nA gyengélkedő felváltja a klónozót."
+  ],
+  [
+    "confirm_dismiss",
+    "A legénységi tag\\nvégleg\\ntávozik.\\nBiztos vagy benne?"
+  ],
+  [
+    "confirm_end_game",
+    "Biztos vagy benne?\\nMinden előrehaladás elveszik."
+  ],
+  [
+    "confirm_leave_crew",
+    "Biztos vagy benne?\\nLegénységed még\\naz ellenséges hajó\\nfedélzetén van."
+  ],
+  [
+    "confirm_new_game",
+    "FIGYELEM:\\nBiztosan új játékot indítasz? Korábbi előrehaladásod elveszik."
+  ],
+  [
+    "confirm_reset_keys",
+    "Minden billentyűkötés\\nalaphelyzetbe állítása?"
+  ],
+  [
+    "confirm_wipe_profile",
+    "Biztos vagy benne?\\nElveszíted az összes\\nfeloldott hajót,\\nteljesítményt\\nés statisztikát."
+  ],
+  [
+    "error_manual_resolution",
+    "Sajnáljuk, az FTL nem tudott elindulni a kézzel megadott felbontásban (\\1 x \\2). A videóbeállítások automatikusan visszaálltak ablakos módra."
+  ],
+  [
+    "screen_changed",
+    "Nemrég módosítottad a képernyőbeállításokat. Megfelelők így?\\n\\nKilépés és automatikus visszaállítás ennyi idő múlva: \\1"
+  ],
+  [
+    "screen_changed_seconds",
+    "\\1 másodperc"
+  ],
+  [
+    "beam_tutorial",
+    "A sugárfegyverek több helyiséget is eltalálhatnak. Célzáskor HÚZD az ujjadat a kezdeti nyomvonal megrajzolásához.\\n\\nA megrajzolás után EGY ujj további húzásával a szöget módosíthatod, KÉT ujjal pedig a helyzetet változtathatod meg. Kísérletezz az optimális nyomvonal megtalálásához!"
+  ],
+  [
+    "save_error",
+    "Az „FTL: Faster Than Light” nem tudja menteni az előrehaladást.\\n\\nLépj ki, és ellenőrizd, nem blokkolja-e a vírusirtód.\\n\\nHa a probléma továbbra is fennáll, írj nekünk a contact@subsetgames.com címre."
+  ],
+  [
+    "tooltip_autofire",
+    "Átkapcsolja a fegyverek automatikus tüzelését. \\nGyorsbillentyű: \\1\\n\\n\\2 + CÉLZÁS: a fegyver az aktuális beállítással ellentétesen működik"
+  ],
+  [
+    "tutorial_SHIP_INTRO_2",
+    "A képernyő alján látható kör alakú ikonok a hajód fő rendszerei. \\n\\nA rendszerek a reaktorból kapják az energiát (erre mutat a nyíl)."
+  ],
+  [
+    "tutorial_SHIP_INTRO_3",
+    "Ezek a hajód alrendszerei. \\n\\nA rendszerekkel ellentétben nem igényelnek reaktorenergiát."
+  ],
+  [
+    "tutorial_SHIP_INTRO_4_PC",
+    "Mutass az egérrel bármely rendszerikonra, hogy többet megtudj a rendszerről. \\n\\nAz adott rendszer helyisége felvillan."
+  ],
+  [
+    "tutorial_SHIP_INTRO_5",
+    "A hajótestmérő, a pajzsszint és a jelenlegi erőforrások a bal felső sarokban vannak. \\n\\nHa a hajótestmérőd nullára csökken, a hajód felrobban."
+  ],
+  [
+    "tutorial_POWER_SYSTEM_1",
+    "Indulnunk kellene, de úgy tűnik, a hajtóműveid jelenleg nem kapnak energiát. \\n\\nA ZÖLD rendszermezők kapnak energiát. A FEHÉR rendszermezők nem kapnak energiát, és semmi hasznot nem hajtanak a Vércsének!"
+  ],
+  [
+    "tutorial_POWER_SYSTEM_2_PC",
+    "BAL KATTINTÁS a hajtóművek rendszerikonján: az energia a REAKTORBÓL a HAJTÓMŰVEKBE kerül. \\n\\nIgyekezz a létfontosságú rendszereket teljesen ellátni energiával. JOBB KATTINTÁSSAL vonhatsz el energiát egy rendszertől, ha máshová szeretnéd irányítani!"
+  ],
+  [
+    "tutorial_POWER_SYSTEM_2_IPAD",
+    "HÚZD FELFELÉ az ujjadat a hajtóműrendszeren: az energia a REAKTORBÓL a HAJTÓMŰVEKBE kerül. \\n\\nIgyekezz a létfontosságú rendszereket teljesen ellátni energiával. LEFELÉ HÚZÁSSAL vonhatsz el energiát egy rendszertől, ha máshová szeretnéd irányítani!"
+  ],
+  [
+    "tutorial_IPAD_TOOLTIPS_IPAD",
+    "HÚZD JOBBRA az ujjadat egy rendszeren az információs panel megnyitásához (ahogy az információs nyíl jelzi). \\n\\nÍgy részletesebb leírást kapsz a rendeltetéséről és az állapotáról."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_1",
+    "Jaj ne! A gépházad 2 sebzést kapott! Rendszerikonja pirosra váltott, jelezve, hogy üzemképtelen. \\n\\nA hajótestmérőd is 2 sebzést kapott."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_2_PC",
+    "A legénységed nem tudja megjavítani a hajótestet, de a hajtóműveket igen! \\n\\nBAL KATTINTÁSSAL jelölhetsz ki legénységi tagokat. Több tag kijelöléséhez tartsd lenyomva a bal egérgombot, és húzd az egeret. \\n\\nA folytatáshoz jelölj ki legénységi tagokat."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_2_IPAD",
+    "A legénységed nem tudja megjavítani a hajótestet, de a hajtóműveket igen! \\n\\nKOPPINTÁSSAL jelölhetsz ki egy legénységi tagot, vagy az ujjad fölöttük való HÚZÁSÁVAL többet is. \\n\\nA folytatáshoz jelölj ki legénységi tagokat."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_3_PC",
+    "Ha kijelölted a legénységet, JOBB KATTINTÁSSAL küldheted őket egy helyiségbe. \\n\\nPróbáld a gépházba küldeni a legénységi tagjaidat."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_3_IPAD",
+    "Ha kijelölted a legénységet, KOPPINTS egy helyiségre, hogy odaküldd őket. \\n\\nPróbáld a gépházba küldeni a legénységi tagjaidat."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_4",
+    "A legénységi tagok maguktól javítják a rendszereket, oltják a tüzet, tömítik a lékeket és harcolnak a behatolókkal a helyiségükben. \\n\\nA harc, az oxigénhiány és a tűz sebzi a legénységet."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_5",
+    "Remek, a hajtóműveidet megjavították! \\n\\nFigyeld meg: a megjavított rendszerek automatikusan megpróbálnak visszaállni a legutóbbi energiaellátási szintjükre."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_5_5",
+    "Egyes rendszereket legénységi tagok kezelhetnek, kis bónuszt biztosítva a rendszernek. A legénység automatikusan kezeli a helyiségében lévő működő rendszert. \\n\\nAz energiasávok feletti sziluett mutatja, hogy van-e kezelő."
+  ],
+  [
+    "tutorial_FIRE_IPAD_1_IPAD",
+    "Jaj ne! Tűz ütött ki a jobb oldali zsilipedben! Oda is küldhetnéd a legénységedet oltani, de inkább használjuk ki a zsilipet. \\n\\nKOPPINTS a jobb alsó ajtórendszerre a hajó ajtajainak vezérléséhez."
+  ],
+  [
+    "tutorial_FIRE_IPAD_2_IPAD",
+    "KOPPINTS egy ajtóra a kinyitásához vagy bezárásához. HÚZD át az ujjadat az ajtókon, hogy gyorsan többet is kinyiss (vagy bezárj). \\n\\nPróbáld most kinyitni a zsilip AJTAJAIT."
+  ],
+  [
+    "tutorial_FIRE_PC_1_PC",
+    "Jaj ne! Tűz ütött ki a jobb oldali zsilipedben! Oda is küldhetnéd a legénységedet oltani, de inkább használjuk ki a zsilipet. \\n\\nBAL KATTINTÁSSAL nyisd ki a zsilip egyik AJTAJÁT."
+  ],
+  [
+    "tutorial_FIRE_END",
+    "Az ajtók kinyitásával kiengedheted az oxigént a hajó egyes részeiből, és elolthatod a tüzeket. \\n\\nA helyiségek rózsaszínre váltanak, ahogy elfogy az oxigén. Ha megszűnnek a szivárgások, az oxigénrendszer lassan újratölti a hajót."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_7_PC",
+    "Minden ugrás 1 üzemanyagot fogyaszt. Üzemanyag nélkül ott rekedsz, és nem tudsz ugrani. Az ugráshoz legénységi tag is kell a kormányzáshoz, valamint energiával ellátott hajtóműrendszer. \\n\\nA folytatáshoz kattints az UGRÁS gombra."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_7_IPAD",
+    "Minden ugrás 1 üzemanyagot fogyaszt. Üzemanyag nélkül ott rekedsz, és nem tudsz ugrani. Az ugráshoz legénységi tag is kell a kormányzáshoz, valamint energiával ellátott hajtóműrendszer. \\n\\nA folytatáshoz koppints az UGRÁS gombra."
+  ],
+  [
+    "tutorial_STAR_MAP_1_PC",
+    "Ez a jeladótérkép. Egy hajó jelzi a jelenlegi helyzetedet. \\n\\nMutass az egérrel egy helyre, hogy többet megtudj róla. \\n\\nBAL KATTINTÁSSAL utazz most egy kapcsolódó ponthoz."
+  ],
+  [
+    "tutorial_STAR_MAP_1_IPAD",
+    "Ez a jeladótérkép. Egy hajó jelzi a jelenlegi helyzetedet. \\n\\nKOPPINTS egy helyre, hogy többet megtudj róla. \\n\\nVálassz egy szomszédos helyet, és koppints az UGRÁS gombra, hogy odautazz."
+  ],
+  [
+    "tutorial_COMBAT_0_PC",
+    "Üdv a harcban! A SZÓKÖZZEL vagy a KÖZÉPSŐ EGÉRGOMBBAL bármikor szüneteltetheted a játékot, hogy taktikázz, parancsokat adj vagy átcsoportosítsd az energiát. \\n\\nPróbáld most szüneteltetni a játékot."
+  ],
+  [
+    "tutorial_COMBAT_0_IPAD",
+    "Üdv a harcban! A SZÜNET GOMBRA koppintva bármikor szüneteltetheted a játékot, hogy taktikázz, parancsokat adj vagy átcsoportosítsd az energiát. \\n\\nPróbáld most szüneteltetni a játékot."
+  ],
+  [
+    "tutorial_COMBAT_IPAD_0_IPAD",
+    "Láthatod, hogy egyszerre egy hajó van a középpontban. KOPPINTS valamelyik hajóra, hogy arra válts és felnagyítsd. \\n\\nHa készen állsz, KOPPINTS a fegyverrendszeredre a tüzelés előkészítéséhez!"
+  ],
+  [
+    "tutorial_COMBAT_1_PC",
+    "A harchoz energiával kell ellátnod a fegyveredet. A szükséges energiamennyiség a fegyver mezőjében látható (alul megjelölve). \\n\\nBAL KATTINTÁSSAL kapcsold be az energiaellátást (az ellátott fegyver FEHÉRRE vált). JOBB KATTINTÁSSAL elveheted a fegyver energiáját."
+  ],
+  [
+    "tutorial_COMBAT_1_IPAD",
+    "A harchoz energiával kell ellátnod a fegyveredet. A szükséges energiamennyiség a fegyver mezőjében látható. \\n\\nKOPPINTÁSSAL kapcsold be az energiaellátást (az ellátott fegyver FEHÉRRE vált). A KI gombra koppintva elveheted a fegyver energiáját."
+  ],
+  [
+    "tutorial_COMBAT_2_PC",
+    "BAL KATTINTÁSSAL élesíts egy energiával ellátott fegyvert, majd BAL KATTINTÁSSAL célozz meg egy helyiséget az ellenséges hajón. Az 1–4 gyorsbillentyűkkel is elérheted a fegyvereidet. \\n\\nA fegyver tüzel, amint készen áll. Ügyelj arra, hogy a játék ne szüneteljen (SZÓKÖZ vagy KÖZÉPSŐ EGÉRGOMB)."
+  ],
+  [
+    "tutorial_COMBAT_2_IPAD",
+    "A fegyver most már kap energiát. KOPPINTS újra a fegyverre az élesítéshez, majd KOPPINTÁSSAL célozz meg egy helyiséget az ellenséges hajón. \\n\\nA fegyver tüzel, amint készen áll. Ügyelj arra, hogy a játék ne szüneteljen (a jobb alsó gombbal kapcsolható)."
+  ],
+  [
+    "tutorial_COMBAT_3",
+    "Jaj ne! A kétlövetű lézered nem tud áthatolni a kalóz 2. szintű pajzsain, de szerencsére ő sem jut át a tiéden. \\n\\n(Megjegyzés: a pajzsrendszer minden 2 energiával ellátott sávja 1 további pajzsot ad.)"
+  ],
+  [
+    "tutorial_COMBAT_4",
+    "Az Artemisz automatikusan bekerült egy üres fegyverhelyre. Tüzelése fogyasztja rakétakészletedet, de a rakéták áthatolnak az összes ellenséges pajzson. \\n\\nA rakétával rongáld meg az ellenséges PAJZSRENDSZERT, hogy a lézereid is átjuthassanak."
+  ],
+  [
+    "tutorial_COMBAT_4_5",
+    "Figyeld meg: ha az ellenséges rendszerek MEGSÉRÜLNEK vagy MEGSEMMISÜLNEK, ikonjaik NARANCSSÁRGÁRA, illetve PIROSRA váltanak. \\n\\nEgy PIROS rendszer ismételt támadása már nem okoz további rendszersebzést, de továbbra is sebzi az ellenséges HAJÓTESTET. Csökkentsd a hajótestét nullára, és felrobban."
+  ],
+  [
+    "tutorial_COMBAT_4_6_PC",
+    "Ha emlékeztető kell az ellenséges rendszerikonok jelentéséről, mutass az egérrel a célpontmező alján lévő zöld jelekre. \\n\\nBölcsen válassz célpontot; a fegyverek és pajzsok gyakran jó választások. Most győzd le a kalózt!"
+  ],
+  [
+    "tutorial_COMBAT_4_6_IPAD",
+    "Ha emlékeztető kell az ellenséges rendszerikonok jelentéséről, KOPPINTS a célpontmező alján lévő zöld jelekre, és TARTSD rajtuk az ujjadat. \\n\\nBölcsen válassz célpontot; a fegyverek és pajzsok gyakran jó választások."
+  ],
+  [
+    "tutorial_INVENTORY_1_PC",
+    "A fegyverek és drónok a raktérbe kerülnek, ha nincs több hely a megfelelő rendszerükben. \\n\\nKattints BAL GOMBBAL a hajóinformációs gombra, hogy felszerelhessük az új fegyveredet."
+  ],
+  [
+    "tutorial_INVENTORY_1_IPAD",
+    "A fegyverek és drónok a raktérbe kerülnek, ha nincs több hely a megfelelő rendszerükben. \\n\\nKOPPINTS a hajóinformációs gombra, hogy felszerelhessük az új fegyveredet."
+  ],
+  [
+    "tutorial_INVENTORY_2_PC",
+    "Ez a felszerelési képernyőd. A fegyverekről, drónokról és hajókiegészítőkről részletesebb információt kaphatsz, ha rájuk mutatsz az egérrel. \\n\\nKattintással és húzással vidd az új alabárdsugaradat az Artemisz fölé a cseréjükhöz. Aztán nyomd meg az ELFOGADÁS gombot."
+  ],
+  [
+    "tutorial_INVENTORY_2_IPAD",
+    "Ez a felszerelési képernyőd. A fegyverekről, drónokról és hajókiegészítőkről részletesebb információt kaphatsz, ha rájuk koppintasz. \\n\\nKoppintással és húzással vidd az új alabárdsugaradat az Artemisz fölé a cseréjükhöz. Aztán koppints az ELFOGADÁS gombra."
+  ],
+  [
+    "tutorial_COMBAT_5",
+    "Hoppá, a fegyverrendszered (maximális energia: 2) nincs eléggé fejlesztve az új fegyveredhez (energiaigény: 3). \\n\\nNyisd meg újra a hajóképernyőt, hogy kijavíthassuk ezt."
+  ],
+  [
+    "tutorial_UPGRADES_1",
+    "Ez a fejlesztési képernyő. Részletes információt láthatsz a rendszereidről, és ÓCSKAVAS elköltésével fejlesztheted őket. \\n\\nA menü alján a REAKTORT is fejlesztheted, ami fontos ahhoz, hogy minden teljes energiaellátást kapjon."
+  ],
+  [
+    "tutorial_UPGRADES_1_2_IPAD",
+    "KOPPINTS a fegyverrendszerre a kijelöléséhez, majd a jobb oldali FEJLESZTÉS gombra, hogy ócskavasért fejleszd a rendszert. \\n\\nHa kész vagy, koppints az ELFOGADÁS gombra a fejlesztési képernyő bezárásához."
+  ],
+  [
+    "tutorial_UPGRADES_2_PC",
+    "Most lásd el energiával az új fegyveredet. \\n\\nLehet, hogy ki kell kapcsolnod a másik fegyvert, hogy elég energiád legyen (JOBB KATTINTÁSSAL veheted el a fegyverek energiáját)."
+  ],
+  [
+    "tutorial_UPGRADES_2_IPAD",
+    "Most lásd el energiával az új fegyveredet. \\n\\nLehet, hogy ki kell kapcsolnod a másik fegyvert, hogy elég energiád legyen (a KI gombra koppintva veheted el a fegyverek energiáját)."
+  ],
+  [
+    "tutorial_UPGRADES_3_PC",
+    "Utolsó tipp: kattintással és húzással átrendezheted a fegyvereket a fegyverrendszer eszköztárán. \\n\\nHa megsérül a fegyverrendszered, ez a sorrend határozza meg, hogyan veszítik el az energiát (jobbról balra)."
+  ],
+  [
+    "tutorial_UPGRADES_3_IPAD",
+    "Utolsó tipp: koppintással és húzással átrendezheted a fegyvereket a fegyverrendszer eszköztárán. \\n\\nHa megsérül a fegyverrendszered, ez a sorrend határozza meg, hogyan veszítik el az energiát (fentről lefelé)."
+  ],
+  [
+    "tutorial_DONE_1_PC",
+    "Ennyit az alapokról. Sok szerencsét odakint! \\n\\nAz oktatójátékból való kilépéshez nyomd meg a FOLYTATÁS gombot."
+  ],
+  [
+    "tutorial_DONE_1_IPAD",
+    "Ennyit az alapokról. Sok szerencsét odakint! \\n\\nAz oktatójátékból való kilépéshez koppints a FOLYTATÁS gombra."
+  ]
+]

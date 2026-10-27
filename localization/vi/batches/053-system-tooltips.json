@@ -1,0 +1,254 @@
+[
+  [
+    "tooltip_oxygen",
+    "Ôxy: Bổ sung nguồn ôxy cho tàu."
+  ],
+  [
+    "tooltip_doors",
+    "Cửa: Cho phép mở/đóng cửa từ xa."
+  ],
+  [
+    "tooltip_doors_touch",
+    "Cửa: Cho phép mở/đóng cửa từ xa. Trên tàu mình, chạm từng cửa hoặc kéo qua nhiều cửa để mở hay đóng."
+  ],
+  [
+    "tooltip_shields",
+    "Khiên: Duy trì khiên chặn đạn. Có người vận hành sẽ tăng tốc độ nạp lại khiên."
+  ],
+  [
+    "tooltip_pilot",
+    "Điều Khiển Lái: Cần một thủy thủ để né tránh khi chiến đấu hoặc thực hiện cú nhảy."
+  ],
+  [
+    "tooltip_engines",
+    "Động Cơ: Nạp Động Cơ FTL và cung cấp khả năng né tránh. Có người vận hành sẽ tăng cơ hội né tránh."
+  ],
+  [
+    "tooltip_sensors",
+    "Cảm Biến: Cho phép thấy mọi phòng và thông tin tàu địch."
+  ],
+  [
+    "tooltip_medbay",
+    "Phòng Y Tế: Hồi máu cho thủy thủ trong Phòng Y Tế"
+  ],
+  [
+    "tooltip_weapons",
+    "Vũ Khí: Nhấp vào vũ khí để nạp và bắn. Có người vận hành sẽ giảm thời gian nạp."
+  ],
+  [
+    "tooltip_weapons_touch",
+    "Vũ Khí: Chạm vào vũ khí để nạp và bắn. Có người vận hành sẽ giảm thời gian nạp."
+  ],
+  [
+    "tooltip_drones",
+    "Drone: Cấp năng lượng cho robot tự động tấn công và phòng thủ."
+  ],
+  [
+    "tooltip_teleporter",
+    "Máy Dịch Chuyển: Đưa thủy thủ trong phòng dịch chuyển sang đổ bộ lên tàu địch."
+  ],
+  [
+    "tooltip_cloaking",
+    "Tàng Hình: Biến mất một phần vào chiều không gian khác, cộng 60 né tránh và tạm ngăn vũ khí địch nạp cũng như nhắm mục tiêu."
+  ],
+  [
+    "tooltip_artillery",
+    "Pháo: Tự động bắn tia gây 1 sát thương, xuyên mọi khiên."
+  ],
+  [
+    "tooltip_powerTotal",
+    "Lò Phản Ứng: Năng lượng lò phản ứng chưa dùng có thể cấp cho các hệ thống."
+  ],
+  [
+    "tooltip_battery",
+    "Pin: Kích hoạt để tạm thời tăng năng lượng lò phản ứng sẵn có."
+  ],
+  [
+    "tooltip_clonebay",
+    "Khoang Nhân Bản: Tự động nhân bản mọi thủy thủ đã chết."
+  ],
+  [
+    "tooltip_mind",
+    "Điều Khiển Tâm Trí: Tạm biến kẻ địch thành đồng minh."
+  ],
+  [
+    "tooltip_hacking",
+    "Xâm Nhập: Phong tỏa phòng hệ thống, đồng thời định kỳ gây gián đoạn hệ thống và làm choáng thủy thủ."
+  ],
+  [
+    "tooltip_oxygen_enemy",
+    "Ôxy: Bổ sung nguồn ôxy cho tàu địch."
+  ],
+  [
+    "tooltip_doors_enemy",
+    "Cửa: Cấp năng lượng cho cửa chống nổ của địch, làm chậm quân đổ bộ di chuyển."
+  ],
+  [
+    "tooltip_shields_enemy",
+    "Khiên: Cấp năng lượng cho khiên chặn đạn của địch."
+  ],
+  [
+    "tooltip_pilot_enemy",
+    "Điều Khiển Lái: Nếu hoạt động và có thủy thủ vận hành, địch có thể né đạn của bạn."
+  ],
+  [
+    "tooltip_engines_enemy",
+    "Động Cơ: Nạp Động Cơ FTL của địch và cung cấp khả năng né tránh."
+  ],
+  [
+    "tooltip_sensors_enemy",
+    "Cảm Biến: Không có chức năng đối với địch."
+  ],
+  [
+    "tooltip_medbay_enemy",
+    "Phòng Y Tế: Hồi máu cho thủy thủ địch."
+  ],
+  [
+    "tooltip_weapons_enemy",
+    "Vũ Khí: Cấp năng lượng cho vũ khí địch."
+  ],
+  [
+    "tooltip_weapons_touch_enemy",
+    "Vũ Khí: Cấp năng lượng cho vũ khí địch. Phá hủy hệ thống này để ngăn chúng bắn."
+  ],
+  [
+    "tooltip_drones_enemy",
+    "Drone: Cấp năng lượng cho drone địch. Phá hủy hệ thống này để tắt chúng."
+  ],
+  [
+    "tooltip_teleporter_enemy",
+    "Máy Dịch Chuyển: Địch dùng nó để dịch chuyển quân xâm nhập lên tàu bạn."
+  ],
+  [
+    "tooltip_cloaking_enemy",
+    "Tàng Hình: Khi được sử dụng, vũ khí của bạn không thể nạp và né tránh của địch tăng 60."
+  ],
+  [
+    "tooltip_artillery_enemy",
+    "Pháo: Cấp năng lượng cho một vũ khí mạnh duy nhất."
+  ],
+  [
+    "tooltip_battery_enemy",
+    "Pin: Tạm cấp thêm năng lượng cho địch."
+  ],
+  [
+    "tooltip_clonebay_enemy",
+    "Khoang Nhân Bản: Sẽ tự động nhân bản mọi thủy thủ bạn giết, hồi sinh họ để tiếp tục chiến đấu!"
+  ],
+  [
+    "tooltip_mind_enemy",
+    "Điều Khiển Tâm Trí: Có thể tạm chiếm quyền điều khiển thủy thủ của bạn. Phá hủy hệ thống này để ngăn điều đó."
+  ],
+  [
+    "tooltip_hacking_enemy",
+    "Xâm Nhập: Phóng drone xâm nhập có thể tạm vô hiệu hóa một hệ thống."
+  ],
+  [
+    "tooltip_hull",
+    "Độ bền thân tàu hiện tại. Nếu về không, tàu bị phá hủy."
+  ],
+  [
+    "tooltip_droneCount",
+    "Số Linh Kiện Drone. Dùng một Drone tiêu thụ một Linh Kiện Drone."
+  ],
+  [
+    "tooltip_fuelCount",
+    "Lượng nhiên liệu. Mỗi cú nhảy tiêu thụ một nhiên liệu."
+  ],
+  [
+    "tooltip_missileCount",
+    "Số Tên Lửa. Một số vũ khí tiêu thụ một Tên Lửa khi bắn."
+  ],
+  [
+    "tooltip_scrapCount",
+    "Tổng phế liệu hiện tại"
+  ],
+  [
+    "tooltip_FTLButton",
+    "Mở bản đồ sao để chọn điểm nhảy."
+  ],
+  [
+    "tooltip_jump_noPiloting",
+    "Hệ Thống Điều Khiển Lái phải hoạt động để Nhảy."
+  ],
+  [
+    "tooltip_jump_noCrew",
+    "Phải có thủy thủ ở Hệ Thống Điều Khiển Lái để Nhảy."
+  ],
+  [
+    "tooltip_jump_noEngines",
+    "Hệ Thống Động Cơ phải hoạt động để Nhảy."
+  ],
+  [
+    "tooltip_jump_noFuel",
+    "Không thể nhảy khi hết nhiên liệu."
+  ],
+  [
+    "tooltip_shieldDisplay",
+    "Trạng thái khiên hiện tại."
+  ],
+  [
+    "tooltip_evadeDisplay",
+    "Né Tránh: Tỷ lệ phần trăm khả năng đạn bay đến trượt tàu bạn. Do mức năng lượng Động Cơ quyết định."
+  ],
+  [
+    "tooltip_oxygenDisplay",
+    "Ôxy: Mức ôxy trung bình trên tàu. Hầu hết thủy thủ cần ôxy để sống. Hệ Thống Ôxy sẽ bổ sung nếu được cấp năng lượng."
+  ],
+  [
+    "tooltip_energyShieldDisplay",
+    "Khiên Năng Lượng Zoltan: Chặn hoàn toàn sát thương bay đến từ mọi loại vũ khí."
+  ],
+  [
+    "tooltip_asteroids",
+    "Bạn đang ở trong bãi tiểu hành tinh. Tiểu hành tinh sẽ định kỳ va vào tàu."
+  ],
+  [
+    "tooltip_sun",
+    "Bạn ở quá gần một ngôi sao. Bùng phát mặt trời sẽ gây cháy trên tàu. Khiên sẽ giảm tác động."
+  ],
+  [
+    "tooltip_nebula",
+    "Bạn đang ở trong tinh vân. Cảm biến không hoạt động, nhưng Hạm Đội Nổi Dậy sẽ tiến về phía bạn chậm hơn."
+  ],
+  [
+    "tooltip_storm",
+    "Vùng tinh vân này đang có bão plasma. Lò phản ứng chính chỉ hoạt động được ở nửa công suất."
+  ],
+  [
+    "tooltip_pulsar",
+    "Bạn ở gần một sao xung. Các đợt sóng năng lượng điện từ định kỳ sẽ gây gián đoạn hệ thống."
+  ],
+  [
+    "tooltip_PDS_FLEET",
+    "Các khẩu đội Pháo Chống Tàu của hạm đội đang nhắm vào bạn."
+  ],
+  [
+    "tooltip_PDS_PLAYER",
+    "Một khẩu đội Pháo Chống Tàu trên hành tinh đang nhắm vào bạn."
+  ],
+  [
+    "tooltip_PDS_ENEMY",
+    "Một khẩu đội Pháo Chống Tàu trên hành tinh đang nhắm vào kẻ địch của bạn."
+  ],
+  [
+    "tooltip_PDS_ALL",
+    "Một khẩu đội Pháo Chống Tàu trên hành tinh đang bắn vào mọi tàu trong khu vực."
+  ],
+  [
+    "tooltip_map_wait",
+    "Chờ trợ giúp đến."
+  ],
+  [
+    "tooltip_map_distress",
+    "Bật/tắt tín hiệu cầu cứu có thể tăng cơ hội được tìm thấy, nhưng không thể biết ai sẽ tìm ra bạn trước."
+  ],
+  [
+    "tooltip_rename",
+    "Nhấp để đổi tên"
+  ],
+  [
+    "tooltip_subsystems",
+    "Hệ thống phụ được cấp năng lượng miễn phí miễn là còn hoạt động."
+  ]
+]

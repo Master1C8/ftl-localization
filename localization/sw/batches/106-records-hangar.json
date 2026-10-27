@@ -1,0 +1,262 @@
+[
+  [
+    "total_scrap_stat",
+    "Jumla ya Vyuma Chakavu Vilivyokusanywa"
+  ],
+  [
+    "total_crew_stat",
+    "Jumla ya Wahudumu Walioajiriwa"
+  ],
+  [
+    "crew_evasions",
+    "Ukwepaji Wakati wa Kuendesha"
+  ],
+  [
+    "crew_repairs",
+    "Ukarabati"
+  ],
+  [
+    "crew_kills",
+    "Waliouawa Vitani"
+  ],
+  [
+    "crew_jumps",
+    "Miruko Iliyookokwa"
+  ],
+  [
+    "crew_masteries",
+    "Ujuzi Uliofikia Kiwango cha Umahiri"
+  ],
+  [
+    "most_crew_evasions",
+    "Rekodi ya Ukwepaji Wakati wa Kuendesha"
+  ],
+  [
+    "most_crew_repairs",
+    "Rekodi ya Ukarabati"
+  ],
+  [
+    "most_crew_kills",
+    "Rekodi ya Waliouawa Vitani"
+  ],
+  [
+    "most_crew_jumps",
+    "Rekodi ya Miruko Iliyookokwa"
+  ],
+  [
+    "most_crew_masteries",
+    "Rekodi ya Ujuzi Uliofikia Kiwango cha Umahiri"
+  ],
+  [
+    "records_heading",
+    "Rekodi za Kipindi:"
+  ],
+  [
+    "crew_heading",
+    "Rekodi za Wahudumu:"
+  ],
+  [
+    "stats_heading",
+    "Takwimu za Kipindi:"
+  ],
+  [
+    "total_heading",
+    "Jumla:"
+  ],
+  [
+    "final_score",
+    "Alama za Mwisho"
+  ],
+  [
+    "total_games",
+    "Jumla ya Michezo Iliyochezwa"
+  ],
+  [
+    "total_victories",
+    "Jumla ya Ushindi"
+  ],
+  [
+    "progression_heading",
+    "Maendeleo ya Jumla:"
+  ],
+  [
+    "distance_heading",
+    "Kufika Mbali:"
+  ],
+  [
+    "skill_heading",
+    "Matendo Makubwa ya Ujuzi na Vifaa:"
+  ],
+  [
+    "new_crew",
+    "Mpya!"
+  ],
+  [
+    "new_achievement",
+    "Mpya!"
+  ],
+  [
+    "new_score",
+    "Mpya!"
+  ],
+  [
+    "type_a",
+    "Aina A"
+  ],
+  [
+    "type_b",
+    "Aina B"
+  ],
+  [
+    "type_c",
+    "Aina C"
+  ],
+  [
+    "ach_unlocked",
+    "Mafanikio Yamefunguliwa!"
+  ],
+  [
+    "layout_unlocked",
+    "Mpangilio Umefunguliwa!"
+  ],
+  [
+    "ship_unlocked",
+    "Meli Imefunguliwa!"
+  ],
+  [
+    "ach_easy",
+    "Yamefunguliwa kwa RAHISI"
+  ],
+  [
+    "ach_normal",
+    "Yamefunguliwa kwa KAWAIDA"
+  ],
+  [
+    "ach_hard",
+    "Yamefunguliwa kwa NGUMU"
+  ],
+  [
+    "victory",
+    "Ushindi"
+  ],
+  [
+    "advanced",
+    "Kilichopanuliwa"
+  ],
+  [
+    "easy",
+    "Rahisi"
+  ],
+  [
+    "normal",
+    "Kawaida"
+  ],
+  [
+    "hard",
+    "Ngumu"
+  ],
+  [
+    "new_high",
+    "Rekodi Mpya ya Alama!"
+  ],
+  [
+    "list_tutorial",
+    "Hii ndiyo orodha ya meli. Hapa unaweza kupata muhtasari wa mafanikio yako yote na kuona maendeleo yako ya kufungua meli zote zinazoweza kuchezwa."
+  ],
+  [
+    "list_tutorial_2_demo",
+    "Kwa kuwa hili ni toleo la majaribio tu la FTL, huwezi kufungua meli za ziada. Lakini toleo kamili lina meli 10 zinazoweza kuchezwa, kila moja ikiwa na mipangilio kadhaa ya kipekee."
+  ],
+  [
+    "hangar_frame_ship",
+    "MELI"
+  ],
+  [
+    "hangar_frame_layout",
+    "MPANGILIO"
+  ],
+  [
+    "hangar_frame_crew",
+    "WAHUDUMU"
+  ],
+  [
+    "hangar_achievements_title",
+    "Timiza 2 kwa Mpangilio B"
+  ],
+  [
+    "hangar_advanced_title",
+    "Maudhui ya Toleo Lililopanuliwa"
+  ],
+  [
+    "start_button",
+    "ANZA"
+  ],
+  [
+    "hangar_exit_button",
+    "MENYU KUU"
+  ],
+  [
+    "easy_button",
+    "RAHISI"
+  ],
+  [
+    "easy_title",
+    "Hali Rahisi"
+  ],
+  [
+    "easy_text",
+    "Zawadi zaidi za vyuma chakavu na maadui wanaozalishwa walio rahisi zaidi."
+  ],
+  [
+    "normal_button",
+    "KAWAIDA"
+  ],
+  [
+    "normal_title",
+    "Hali ya Kawaida"
+  ],
+  [
+    "hard_button",
+    "NGUMU"
+  ],
+  [
+    "hard_title",
+    "Hali Ngumu"
+  ],
+  [
+    "advanced_on_button",
+    "IMERUHUSIWA"
+  ],
+  [
+    "advanced_on_title",
+    "Maudhui Yaliyopanuliwa"
+  ],
+  [
+    "advanced_on_text",
+    "Mifumo mipya, silaha, jamii ya kigeni na mengi zaidi! Yanapendekezwa kwa wachezaji wenye uzoefu."
+  ],
+  [
+    "advanced_on_demo_text",
+    "HAYAPATIKANI KATIKA TOLEO LA MAJARIBIO"
+  ],
+  [
+    "advanced_off_button",
+    "IMEZUIWA"
+  ],
+  [
+    "advanced_off_title",
+    "Maudhui Chaguomsingi"
+  ],
+  [
+    "advanced_off_text",
+    "Uchezaji chaguomsingi wa Faster Than Light."
+  ],
+  [
+    "ship_rename_button",
+    "BADILI JINA"
+  ],
+  [
+    "ship_list_button",
+    "ORODHA"
+  ]
+]

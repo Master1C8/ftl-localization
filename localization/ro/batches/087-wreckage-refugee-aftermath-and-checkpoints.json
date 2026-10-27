@@ -1,0 +1,202 @@
+[
+  [
+    "event_WRECKAGE_EVENT_c3_choice",
+    "Investighează câmpul de luptă."
+  ],
+  [
+    "event_WRECKAGE_EVENT_c4_choice",
+    "Ignoră resturile și continuă drumul."
+  ],
+  [
+    "event_WRECKAGE_INVESTIGATE_1_text",
+    "Scanezi câmpul de luptă și găsești puține rămășițe. Cu dezamăgire, te pregătești de salt."
+  ],
+  [
+    "event_WRECKAGE_INVESTIGATE_5_text",
+    "Scanezi câmpul de luptă și reușești să recuperezi materiale utile din resturi."
+  ],
+  [
+    "event_WRECKAGE_INVESTIGATE_6_text",
+    "Când te apropii de resturi, o navă Mantis năvălește în sistem... fie simțind prada, fie ca să termine treaba începută de ai săi."
+  ],
+  [
+    "event_WRECKAGE_INVESTIGATE_7_text",
+    "Resturile par să provină dintr-o bătălie între nave de luptă ale Federației și crucișătoare rebele. Deși în inferioritate numerică, se pare că Federația a luptat vitejește. Când începi o scanare mai detaliată a resturilor, întăririle rebele sosesc în sistem și îți iau nava în vizor!"
+  ],
+  [
+    "event_WRECKAGE_INVESTIGATE_8_text",
+    "Când te apropii de resturi, sosește o navă Zoltan. Te confundă imediat cu unul dintre atacatori, vă declară agresori ostili care încalcă spațiul Zoltan și deschide focul!"
+  ],
+  [
+    "event_WRECKAGE_INVESTIGATE_9_text",
+    "Când te apropii de resturi, sosește o navă a limacșilor. Ezită o clipă, de parcă ar fi surprinsă că a mai rămas cineva, apoi pleacă prin salt fără un cuvânt. Reiei scanarea sistemului, cu băgare de seamă la alți vizitatori."
+  ],
+  [
+    "event_WRECKAGE_SCANNED_1_text",
+    "Scanezi câmpul de luptă și, cu ajutorul Senzorilor, reușești să recuperezi o cantitate bună de materiale din resturi. Cu proviziile refăcute, te pregătești de salt."
+  ],
+  [
+    "event_WRECKAGE_SCANNED_2_text",
+    "Scanezi câmpul de luptă și găsești printre resturi o navă militară prototip! Echipajul a fost ucis, dar ansamblul de arme prototip încă funcțional este intact! Îl recuperezi și îl aduci la bord."
+  ],
+  [
+    "ship_IMPOSSIBLE_PIRATE_destroyed_text",
+    "Imposibil! Trebuia să fie de neînvins! Splendid!"
+  ],
+  [
+    "ship_PIRATE_REFUGEE_deadCrew_c1_text",
+    "Cei de pe nava de refugiați susțin că pirații îi urmăresc de când și-au părăsit lumea natală. Ca gest de bunăvoință (și văzând cât de eficient ai eliminat nava inamică), îți oferă proviziile de care se pot lipsi."
+  ],
+  [
+    "ship_PIRATE_REFUGEE_deadCrew_text",
+    "Nava piraților, acum lipsită de forme de viață, este ușor de golit de materiale utile."
+  ],
+  [
+    "ship_PIRATE_REFUGEE_destroyed_c1_choice",
+    "Contactează nava de refugiați."
+  ],
+  [
+    "ship_PIRATE_REFUGEE_destroyed_c1_text",
+    "Cei de pe nava de refugiați îți mulțumesc pentru ajutor. Ca gest de bunăvoință (și văzând cât de eficient ai eliminat nava inamică), îți oferă proviziile de care se pot lipsi."
+  ],
+  [
+    "ship_PIRATE_REFUGEE_destroyed_text",
+    "Nava piraților se rupe în bucăți și recuperezi ce poți."
+  ],
+  [
+    "ship_QUEST_CONSTRUCTIONYARD_SHIP_destroyed_c1_choice",
+    "Contactează nava cargo."
+  ],
+  [
+    "ship_QUEST_CONSTRUCTIONYARD_SHIP_destroyed_c1_text",
+    "În mijlocul tirului Bateriei antinavă, nava cargo a scăpat de la stație. Au aruncat niște fier vechi spre nava ta înainte să plece prin salt."
+  ],
+  [
+    "ship_QUEST_CONSTRUCTIONYARD_SHIP_destroyed_text",
+    "Recuperezi rapid ce poți de pe navă."
+  ],
+  [
+    "ship_REBEL_HELPERS_SHIP_deadCrew_text",
+    "După moartea echipajului rebel, golești nava de echipamente. Le făcuseră deja livrarea civililor."
+  ],
+  [
+    "ship_REBEL_HELPERS_SHIP_destroyed_c1_choice",
+    "Fură proviziile civililor."
+  ],
+  [
+    "ship_REBEL_HELPERS_SHIP_destroyed_c2_choice",
+    "Lasă civilii în pace."
+  ],
+  [
+    "ship_REBEL_HELPERS_SHIP_destroyed_text",
+    "După distrugerea navei rebele, îți iei timp să aduni puținul fier vechi rămas. Le făcuseră deja livrarea civililor."
+  ],
+  [
+    "ship_ROCK_SLUG_REACTOR_SHIP_deadCrew_text",
+    "După moartea echipajului stâncar, dezmembrezi nava pentru provizii."
+  ],
+  [
+    "ship_ROCK_SLUG_REACTOR_SHIP_destroyed_c1_choice",
+    "Contactează limacșii."
+  ],
+  [
+    "ship_ROCK_SLUG_REACTOR_SHIP_destroyed_text",
+    "După distrugerea navei stâncarilor, îți iei timp să aduni puținul fier vechi rămas."
+  ],
+  [
+    "ship_SLUG_REFUGEE_deadCrew_text",
+    "Nava limacșilor, acum lipsită de forme de viață, este ușor de golit de materiale utile."
+  ],
+  [
+    "ship_SLUG_REFUGEE_destroyed_c1_choice",
+    "Contactează nava de refugiați."
+  ],
+  [
+    "ship_SLUG_REFUGEE_destroyed_c1_text",
+    "Cei de pe nava de refugiați susțin că limacșii îi hărțuiesc de când și-au părăsit lumea natală. Ca gest de bunăvoință (și văzând cât de eficient ai eliminat nava inamică), îți oferă proviziile de care se pot lipsi."
+  ],
+  [
+    "ship_SLUG_REFUGEE_destroyed_text",
+    "Nava limacșilor se rupe în bucăți și recuperezi ce poți."
+  ],
+  [
+    "ship_ZOLTAN_REFUGEE_deadCrew_text",
+    "Nava Zoltan, acum lipsită de forme de viață, este ușor de golit de materiale utile."
+  ],
+  [
+    "ship_ZOLTAN_REFUGEE_destroyed_c1_choice",
+    "Contactează nava de refugiați."
+  ],
+  [
+    "ship_ZOLTAN_REFUGEE_destroyed_c1_text",
+    "Cei de pe nava de refugiați îți mulțumesc pentru ajutor. Ca gest de bunăvoință (și văzând cât de eficient ai eliminat nava inamică), îți oferă proviziile de care se pot lipsi."
+  ],
+  [
+    "ship_ZOLTAN_REFUGEE_destroyed_text",
+    "Nava Zoltan se rupe în bucăți și recuperezi ce poți."
+  ],
+  [
+    "text_EMPTY_STATION2_TEXT_1",
+    "Găsești o mică stație spațială care pare abandonată."
+  ],
+  [
+    "text_EMPTY_STATION2_TEXT_2",
+    "La sosire, găsești ceea ce pare o lună colonizată, însă scanările arată că a fost abandonată. Detectezi și o stație spațială abandonată lângă baliză."
+  ],
+  [
+    "text_EMPTY_STATION2_TEXT_3",
+    "Această zonă poartă urmele unei bătălii de acum ceva timp. Sunt împrăștiate resturi de nave, dar o stație pare intactă."
+  ],
+  [
+    "text_GENERIC_HIDE_TEXT_1",
+    "Zboară în spatele unei luni și rămâi fără să te arăți."
+  ],
+  [
+    "text_GENERIC_HIDE_TEXT_2",
+    "Oprește toate sistemele neesențiale și rămâi fără să te arăți."
+  ],
+  [
+    "text_GENERIC_HIDE_TEXT_3",
+    "Păstrează liniștea și speră că nu te observă."
+  ],
+  [
+    "text_GENERIC_HIDE_TEXT_4",
+    "Stai departe de ei și încarcă-ți propulsorul FTL."
+  ],
+  [
+    "text_REBEL_BRIBE_TEXT_1",
+    "Acești rebeli sunt ușor de înduplecat cu perspectiva unor unități de fier vechi în plus. Eliberează navele civile și toți sunt liberi să plece."
+  ],
+  [
+    "text_REBEL_BRIBE_TEXT_2",
+    "Ca majoritatea rebelilor, aceștia sunt doar oameni care încearcă să se descurce într-o galaxie dură. Îți iau fierul vechi și îi lasă pe toți să-și continue călătoriile."
+  ],
+  [
+    "text_REBEL_BRIBE_TEXT_3",
+    "Cum toți cei care așteaptă acum inspecția sunt oricum oameni, rebelii îi lasă să plece. Îți iau fierul vechi și îți spun să te grăbești."
+  ],
+  [
+    "text_REBEL_BRIBE_TEXT_4",
+    "Îți acceptă cu nerăbdare mita; evident, revoluționarii sunt prost plătiți. Toate navele civile încep să plece prin salt."
+  ],
+  [
+    "text_REBEL_CHECKPOINT_TEXT_1",
+    "Se pare că această baliză găzduiește un punct de control rebel. Opresc și percheziționează orice navă care trece. Civilii sunt hărțuiți, iar membrii Federației sunt reținuți. Rebelii nu te-au observat încă."
+  ],
+  [
+    "text_REBEL_CHECKPOINT_TEXT_2",
+    "Un alt punct de control rebel supraveghează acest loc. Mai multe nave civile așteaptă inspecția; pe oricare dintre ele s-ar putea afla susținători ai Federației. Rebelii nu te-au observat încă."
+  ],
+  [
+    "text_REBEL_CHECKPOINT_TEXT_3",
+    "O stație spațială rebelă și o singură navă de luptă supraveghează această baliză pentru a depista activitatea Federației. Mai multe nave civile sunt andocate, așteptând inspecția rebelilor și o posibilă reținere dacă sunt susținătoare ale Federației. Rebelii nu te-au observat încă."
+  ],
+  [
+    "text_REBEL_CHECKPOINT_TEXT_4",
+    "O flotă destul de mare de nave civile este ținută pe loc la această baliză. Pare un punct de control rebel; toți sunt verificați pentru posibile legături cu Federația. Nimeni nu te-a observat încă."
+  ],
+  [
+    "text_REBEL_HELPERS_TEXT_1",
+    "Dai peste o navă rebelă care distribuie provizii coloniilor civile locale. Probabil nu este nimic de nivel militar, dar orice ajutor contează..."
+  ]
+]

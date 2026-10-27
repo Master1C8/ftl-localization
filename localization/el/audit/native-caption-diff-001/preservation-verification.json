@@ -1,0 +1,10 @@
+{
+  "all5496SourceRowsExact": true,
+  "all5495OtherTargetsExact": true,
+  "sourceGlossaryAndSpecialDecisionPinsExact": true,
+  "changedIds": [
+    "data/text_misc.xml#/FTL[1]/text[357]/text()"
+  ],
+  "authorActualClosureReadUnits": 7,
+  "partialPreparation": "Source batch/export completed before a list/dict glossary-format error. Exact one-field state and all input/snapshot identities reconciled before metadata continuation; no repeated batch mutation."
+}

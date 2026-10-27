@@ -1,0 +1,222 @@
+[
+  [
+    "event_FUEL_TRADER_PT2_1_c1_choice",
+    "Acceptă oferta."
+  ],
+  [
+    "event_FUEL_TRADER_PT2_1_text",
+    "Răspund: „Având în vedere că aveți nevoie, este acceptabil acest schimb?”"
+  ],
+  [
+    "event_FUEL_TRADER_PT2_1_c2_choice",
+    "Refuză din nou."
+  ],
+  [
+    "event_FUEL_TRADER_PT2_2_c2_choice",
+    "Refuză din nou."
+  ],
+  [
+    "event_FUEL_TRADER_PT2_2_c2_text",
+    "Căpitanul lor închide canalul și, fără alt cuvânt, nava se pregătește să plece prin salt."
+  ],
+  [
+    "event_FUEL_TRADER_PT2_2_text",
+    "„Nu fac asta din caritate, să știți”, spune căpitanul lor. „Acesta este singurul alt mod în care vă voi da combustibilul meu.”"
+  ],
+  [
+    "event_FUEL_TRADER_PT2_3_text",
+    "Înainte să plece prin salt, căpitanul lor spune: „Îmi pare rău, dar nu vă putem ajuta în alt fel.”"
+  ],
+  [
+    "event_FUEL_TRADER_PT3_1_text",
+    "Li se face milă de tine și îți oferă niște combustibil gratuit."
+  ],
+  [
+    "event_FUEL_TRADER_PT3_2_text",
+    "Încheie discuția și se pregătesc să plece prin salt."
+  ],
+  [
+    "event_FUEL_TRADER_c1_choice",
+    "Acceptă cu plăcere schimbul."
+  ],
+  [
+    "event_FUEL_TRADER_c2_choice",
+    "Refuză politicos."
+  ],
+  [
+    "event_NO_FUEL_FLEET_DLC_text",
+    "Nava ta evită cu dibăcie, sub comanda pilotului, tirul de artilerie al flotei din jur, în timp ce încerci să-ți dai seama ce plan ai... Una dintre numeroasele nave de luptă care se apropie intră în raza armelor, iar scanerele tale detectează că are combustibil în surplus. Poate că încă mai poți reuși."
+  ],
+  [
+    "event_NO_FUEL_FLEET_text",
+    "Flota rebelă te-a ajuns din urmă. Detectezi rezerve considerabile de combustibil într-una dintre navele lor de luptă din apropiere și te îndrepți spre ea ca să ataci. Poate că încă mai poți reuși."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_1_text",
+    "O navă de refugiați care fuge din calea înaintării rebelilor intră în sistem, după ce ți-a detectat baliza de ajutor. Deși nu are prea mult combustibil de prisos, cei de la bord recunosc că faci parte din Federație și se oferă să împartă cu tine combustibilul rămas."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_c1_choice",
+    "Dă niște fier vechi în schimbul combustibilului."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_c1_text",
+    "Refugiații îți mulțumesc pentru piese și îți dau bucuroși combustibilul atât de necesar. Îți urează succes în misiune și își declară sprijinul pentru Federație."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_c2_c1_choice",
+    "Acceptă."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_c2_c2_choice",
+    "Refuză."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_c2_choice",
+    "(Membru Engi) Negociază un schimb mai avantajos."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_c2_text",
+    "Persoana Engi din echipajul tău analizează scanările daunelor extinse ale cocii lor, calculând costurile posibile ale reparațiilor. Refugiații mormăie și protestează, dar în cele din urmă recunosc că nevoia lor de reparații depășește surplusul de combustibil și oferă un schimb mai avantajos."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_c3_choice",
+    "Refuză oferta lor."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_c4_choice",
+    "Refugiații lipsiți de apărare sunt ținte ușoare. Atacă-i."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_c4_text",
+    "Cuprinși de panică, refugiații se predau imediat ce armele tale sunt alimentate. Îți dau combustibilul și puținele provizii care le-au mai rămas în schimbul vieților lor."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_text",
+    "O navă de refugiați care fuge din calea înaintării rebelilor intră în sistem, după ce ți-a detectat baliza de ajutor. Deși nu are prea mult combustibil de prisos, coca pare avariată: are mare nevoie de fier vechi și este dispusă să dea combustibil în schimbul lui."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_FRIENDLY_text",
+    "O navă de refugiați care fuge din calea înaintării rebelilor intră în sistem. Cei de la bord par surprinși să vadă că nava ta a rămas blocată și recunosc că te urmăreau de la distanță, sperând că îi vei conduce în spațiul Federației. Deși nu au prea mult combustibil de prisos, recunosc că faci parte din Federație și se oferă să împartă cu tine combustibilul rămas."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_PIRATE_ACCEPT_1_text",
+    "Cei de pe nava de refugiați fac schimbul și îți urează succes în misiune."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_PIRATE_ACCEPT_2_text",
+    "După schimbul de provizii, nava își activează brusc sistemele și atacă: este o navă de pirați!"
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_PIRATE_REJECT_1_text",
+    "Cei de pe nava de refugiați își cer scuze, dar au nevoie de combustibilul lor. Îți urează numai bine, apoi dispar din sistem."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_PIRATE_REJECT_2_text",
+    "Observându-ți reticența, cei de pe nava de refugiați renunță totuși la o mică parte din combustibil. Te avertizează să părăsești sectorul cât mai repede, înainte să fie ocupat de rebeli, apoi nava face un salt și dispare spre o destinație necunoscută."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_PIRATE_REJECT_3_text",
+    "Luându-ți reticența drept slăbiciune, nava de refugiați se înțesează brusc de arme: este o navă de pirați, iar cei de la bord cred că au găsit o pradă ușoară!"
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_PIRATE_c1_choice",
+    "Oferă niște rachete în schimbul combustibilului."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_PIRATE_c2_choice",
+    "Refuză oferta lor."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_PIRATE_text",
+    "O navă de refugiați care fuge din calea înaintării rebelilor intră în sistem, după ce ți-a detectat baliza de ajutor. Deși nu are prea mult combustibil de prisos, are mare nevoie de armament și este dispusă să facă un schimb pentru a-l obține."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_REFUSE_1_text",
+    "Nava de refugiați întrerupe comunicațiile și părăsește sistemul prin salt fără alt cuvânt: echivalentul galactic al unei atitudini glaciale față de tine."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_REFUSE_2_c1_choice",
+    "Acceptă."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_REFUSE_2_c2_choice",
+    "Refuză din nou oferta lor."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_REFUSE_2_text",
+    "Refuzul tău îi aduce pe refugiați la disperare: se pare că au coca și mai avariată decât părea la început. Aproape implorându-te, oferă un schimb mai avantajos decât înainte."
+  ],
+  [
+    "ship_FUEL_OFF_ROCK_CURIOUS_destroyed_text",
+    "Ai grijă să recuperezi cât mai mult combustibil din epavă."
+  ],
+  [
+    "ship_FUEL_OFF_ROCK_CURIOUS_gotaway_text",
+    "Nava pleacă prin salt fără un cuvânt. Speri că nu s-au dus după întăriri."
+  ],
+  [
+    "text_FUEL_FLEET_DELAY_LIST_1",
+    "Cum nu atragi atenția, nu ai nicio îndoială că flota rebelă îți urmărește cu greu nava."
+  ],
+  [
+    "text_FUEL_FLEET_DELAY_LIST_2",
+    "Deoarece baliza ta de ajutor nu a fost activată, ai încredere că flota rebelă te urmărește cu dificultate. Asta ar trebui să-ți câștige puțin timp."
+  ],
+  [
+    "text_FUEL_FLEET_DELAY_LIST_3",
+    "Scanerele cu rază lungă arată că flota rebelă și-a oprit temporar înaintarea spre poziția ta. Decizia ta de a lăsa baliza de ajutor dezactivată a fost prevăzătoare."
+  ],
+  [
+    "text_FUEL_FLEET_DELAY_LIST_4",
+    "Scanerele arată că flota rebelă a întrerupt urmărirea pentru scurt timp."
+  ],
+  [
+    "text_FUEL_FLEET_DELAY_LIST_5",
+    "Intuiția de căpitan îți spune că rebelii întâmpină dificultăți în încercarea de a-ți găsi nava."
+  ],
+  [
+    "text_FUEL_FLEET_DELAY_LIST_6",
+    "Fără o baliză de ajutor sau semnături FTL pe care să le urmărească, nu ai nicio îndoială că rebelii se chinuie să te găsească. Nu poți decât să speri că deruta lor va dura până când vei găsi mai mult combustibil."
+  ],
+  [
+    "text_FUEL_FLEET_DELAY_LIST_7",
+    "Flota rebelă pare incapabilă să localizeze semnătura navei tale. Dacă ai putea obține niște combustibil, poate ai mai avea o șansă să pui ceva distanță între tine și ei..."
+  ],
+  [
+    "text_FUEL_FLEET_DISTRESS_LIST_1",
+    "Cum nu atragi atenția, nu ai nicio îndoială că flota rebelă îți urmărește cu greu nava."
+  ],
+  [
+    "text_FUEL_FLEET_DISTRESS_LIST_2",
+    "Deoarece baliza ta de ajutor nu a fost activată, ai încredere că flota rebelă te urmărește cu dificultate. Asta ar trebui să-ți câștige puțin timp."
+  ],
+  [
+    "text_FUEL_FLEET_DISTRESS_LIST_3",
+    "Scanerele cu rază lungă arată că flota rebelă și-a oprit temporar înaintarea spre poziția ta. Decizia ta de a lăsa baliza de ajutor dezactivată a fost prevăzătoare."
+  ],
+  [
+    "text_FUEL_FLEET_DISTRESS_LIST_4",
+    "Scanerele arată că flota rebelă a întrerupt urmărirea pentru scurt timp."
+  ],
+  [
+    "text_FUEL_FLEET_DISTRESS_LIST_5",
+    "Intuiția de căpitan îți spune că rebelii întâmpină dificultăți în încercarea de a-ți găsi nava."
+  ],
+  [
+    "text_FUEL_FLEET_DISTRESS_LIST_6",
+    "Fără o baliză de ajutor sau semnături FTL pe care să le urmărească, nu ai nicio îndoială că rebelii se chinuie să te găsească. Nu poți decât să speri că deruta lor va dura până când vei găsi mai mult combustibil."
+  ],
+  [
+    "text_FUEL_FLEET_DISTRESS_LIST_7",
+    "Flota rebelă pare incapabilă să localizeze semnătura navei tale. Dacă ai putea obține niște combustibil, poate ai mai avea o șansă să pui ceva distanță între tine și rebeli..."
+  ],
+  [
+    "text_FUEL_NOTHING_DISTRESS_LIST_1",
+    "Te gândești că e o veste bună că sistemul de susținere a vieții al navei nu depinde de celulele de combustibil FTL."
+  ],
+  [
+    "text_FUEL_NOTHING_DISTRESS_LIST_2",
+    "Nu se întâmplă nimic. Apelurile tale rămân fără răspuns."
+  ]
+]

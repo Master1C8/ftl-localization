@@ -1,0 +1,242 @@
+[
+  [
+    "event_DISTRESS_ENGI_REBEL_LIST1_1_text",
+    "Las palabras que usan son \"Necesidad = satisfecha\", pero lo interpretas como agradecimiento. Dan el siguiente salto de su largo viaje a casa."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_LIST1_2_text",
+    "Los engi están agradecidos. No tienen suministros ni armas que puedan cederte, pero te envían un dispersor autoteletransportable de robots médicos que esperan no necesitar."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_LIST1_3_text",
+    "Los engi están agradecidos. No tienen muchos suministros, pero te ofrecen un diseño de dron para que lo uses."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_LIST2_text",
+    "Con ese equipamiento no llegarían más allá de unos pocos saltos. Les proporcionas todas las municiones y suministros que deberían necesitar para volver a casa. \"Magnitud de generosidad imprevista. Error de sintaxis en bienestar [valor demasiado alto]. Acepten esta muestra de gratitud.\""
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_c1_choice",
+    "Darles 25 de chatarra."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_c2_choice",
+    "Darles 40 de chatarra, 2 misiles y 2 de combustible."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_c3_choice",
+    "No darles nada."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_c3_text",
+    "Los engi no pueden sentir miedo, así que no te guardan rencor cuando les explicas que no quieres ayudar. Emprenden su viaje y tú haces lo mismo."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_text",
+    "La nave engi resulta estar muy mal equipada: en realidad, apenas sirve para trayectos cortos. Intentan escapar de los rebeldes y necesitan toda la ayuda posible."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_text",
+    "La señal de auxilio proviene de una pequeña nave engi bajo el ataque de un caza rebelde, ¡pero al ver los emblemas de la Federación, los rebeldes se vuelven contra ti!"
+  ],
+  [
+    "event_ENGI_FLEET_DELAY_c1_choice",
+    "Preparar una trampa explosiva en el alijo."
+  ],
+  [
+    "event_ENGI_FLEET_DELAY_c1_text",
+    "Envías algunas ojivas de misiles a la superficie y los engi las preparan para que exploten antes de activar una señal de auxilio que atraiga la atención de la flota."
+  ],
+  [
+    "event_ENGI_FLEET_DELAY_c2_choice",
+    "Recuperar el alijo."
+  ],
+  [
+    "event_ENGI_FLEET_DELAY_c2_text",
+    "Indicas a los engi que terminen las excavaciones y lleven los suministros a bordo."
+  ],
+  [
+    "event_ENGI_FLEET_DELAY_text",
+    "Detectas una colonia engi oculta al otro lado de una luna cercana. Resulta que están excavando un alijo de equipo de la guerra entre la Federación y los mantis, y sugieren que podría usarse como señuelo para atraer a la flota rebelde que te persigue."
+  ],
+  [
+    "event_ENGI_MONSTER_c1_choice",
+    "Saltar de inmediato."
+  ],
+  [
+    "event_ENGI_MONSTER_c2_choice",
+    "(Sensores mejorados) Escanear a la monstruosidad."
+  ],
+  [
+    "event_ENGI_MONSTER_c2_text",
+    "Detectas un débil patrón arrítmico de subondas. ¿Podría estar comunicándose la criatura? Envías tus observaciones a la nave engi y te lo agradecen."
+  ],
+  [
+    "event_ENGI_MONSTER_c3_choice",
+    "(Escáneres de largo alcance) Escanear a la monstruosidad."
+  ],
+  [
+    "event_ENGI_MONSTER_text",
+    "Al llegar del salto, una nave científica engi a lo lejos te llama con urgencia. \"Proponemos que no están viendo a la criatura.\" No hay nada en el escáner, ¡y entonces comprendes que no puedes ver a la criatura porque estás dentro de ella!"
+  ],
+  [
+    "event_ENGI_PIRATE_FIGHT_text",
+    "Antes de que estallara la guerra, los piratas debían de encontrar buenos botines por aquí. El pirata con el que te topas parece desgastado, pero hambriento. ¡Tendrás que luchar!"
+  ],
+  [
+    "event_ENGI_REBEL_FIGHT_text",
+    "El caza rebelde de este lugar parece indicar que parte de la flota rebelde ya está realizando incursiones en el espacio engi. Te dispones a entablar combate."
+  ],
+  [
+    "event_ENGI_STATION_DISTRESS_LIST_1_text",
+    "Recibes otro mensaje de la nave, esta vez con un mantis en la consola de comunicaciones. \"Estúpidos sacos de carne\", grita. Los sensores indican que la nave se acerca para atacar, y varios intrusos se teletransportan desde la estación."
+  ],
+  [
+    "event_ENGI_STATION_DISTRESS_LIST_2_text",
+    "Te acercas y descubres una nave mantis que ataca una pequeña estación espacial engi. ¡Te preparas para luchar!"
+  ],
+  [
+    "event_ENGI_STATION_DISTRESS_c1_choice",
+    "Responder a la llamada y acercarte para ayudar."
+  ],
+  [
+    "event_ENGI_STATION_DISTRESS_c2_choice",
+    "Mantener la distancia."
+  ],
+  [
+    "event_ENGI_STATION_DISTRESS_text",
+    "Recibes una llamada de auxilio de una nave engi cercana. \"Asistencia solicitada. Peligro presente. Destrucción inminente.\""
+  ],
+  [
+    "event_ENGI_SURRENDER_LIST_1_text",
+    "Los engi parecen aliviados y ansiosos por seguir su camino. Parten sin despedirse."
+  ],
+  [
+    "event_ENGI_SURRENDER_LIST_2_text",
+    "Tu explicación satisface a los engi. \"Beneficioso. Objetivo del sujeto: viaje largo, largo. Sigue siendo compatible con transferencia de bienes de los engi.\" Te envían el equipo de buena gana y eso te hace sentir mejor."
+  ],
+  [
+    "event_ENGI_SURRENDER_c1_choice",
+    "Explicar que vienes en son de paz."
+  ],
+  [
+    "event_ENGI_SURRENDER_c2_choice",
+    "Aceptar su rendición."
+  ],
+  [
+    "event_ENGI_SURRENDER_c2_text",
+    "Los engi transfieren los bienes obedientemente y siguen su camino. Dinero sin esfuerzo."
+  ],
+  [
+    "event_ENGI_SURRENDER_text",
+    "Una nave engi cercana, al verte llegar del salto con armas hasta los dientes, transmite de inmediato su rendición: \"Objetivo del sujeto: riqueza. Motivación engi: supervivencia. ¿Transferencia de bienes aceptable?\""
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c1_choice",
+    "Enviarles un mensaje y preguntar si puedes ayudar."
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c1_text",
+    "Su líder, con cierta sorpresa ante tu pregunta, responde enseguida: \"Oferta rechazada con gratitud y disculpas. Tema de discusión privado, no incumbe a la Federación.\""
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c2_choice",
+    "Ignorarlo y seguir adelante."
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c2_text",
+    "Mientras te preparas para saltar, no puedes evitar preguntarte de qué hablaban."
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c3_c1_c1_c1_choice",
+    "Aceptar."
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c3_c1_c1_text",
+    "\"Sin embargo, rastreamos segunda nave hasta otra base. Calcularíamos probabilidad, pero datos insuficientes. No podemos arriesgar conflicto evidente entre rebeldes y engi. Además, necesitamos tiempo para adquirir naves militares. ¿Ayudar a encontrar tecnología?\""
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c3_c1_choice",
+    "Ofrecer tu ayuda."
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c3_c1_text",
+    "\"Tecnologías secretas robadas por mantis. Conexión implícita con rebeldes. Implícita. Rastreamos mantis hasta base rebelde oculta, cargando coordenadas.\""
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c3_choice",
+    "(Tripulante engi) Pedirle a tu tripulante engi que se comunique con ellos."
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c3_text",
+    "Tu tripulante se sincroniza con la unidad de comunicaciones para hablar directamente con ellos. Ofreces tu ayuda y un resumen de la misión de la nave. Responden: \"Nuestros objetivos tienen elementos análogos. Sin embargo, no todo se puede revelar, discreción necesaria.\""
+  ],
+  [
+    "event_ENGI_UNLOCK_1_text",
+    "Llegas cerca de una pequeña flota de naves civiles engi. Basta con descifrar y traducir su frecuencia de comunicaciones para saber que discuten frenéticamente sobre algo que evidentemente les preocupa."
+  ],
+  [
+    "event_ENGI_UNLOCK_2FAKE_SURRENDER_c1_c1_choice",
+    "Dejarlos ir."
+  ],
+  [
+    "event_ENGI_UNLOCK_2FAKE_SURRENDER_c1_c2_choice",
+    "Ignorarlo y atacar."
+  ],
+  [
+    "event_ENGI_UNLOCK_2FAKE_SURRENDER_c1_c2_text",
+    "\"No, espera...\" Cortas la transmisión y continúas el ataque."
+  ],
+  [
+    "event_ENGI_UNLOCK_2FAKE_SURRENDER_c1_choice",
+    "Exigir información sobre la tecnología robada."
+  ],
+  [
+    "event_ENGI_UNLOCK_2FAKE_SURRENDER_c1_text",
+    "\"Ah, así que eso es lo que buscas. Qué lástima, seguiste a la nave equivocada. El emisario que pasó por aquí era falso, para engañar a idiotas como tú. ¡Ahora déjanos ir!\""
+  ],
+  [
+    "event_ENGI_UNLOCK_2FAKE_SURRENDER_text",
+    "\"¡Alto! No quiero morir aquí.\""
+  ],
+  [
+    "event_ENGI_UNLOCK_2FAKE_text",
+    "Llegas a una de las bases rebeldes de las que te hablaron los engi. Parece abandonada, salvo por una nave exploradora. Quizá puedas sacarles información."
+  ],
+  [
+    "event_ENGI_UNLOCK_2REAL_SURRENDER_c1_c1_choice",
+    "Dejarlos ir."
+  ],
+  [
+    "event_ENGI_UNLOCK_2REAL_SURRENDER_c1_c1_text",
+    "Preparas un mensaje FTL con las coordenadas para enviárselo a los engi y te dispones a saltar."
+  ],
+  [
+    "event_ENGI_UNLOCK_2REAL_SURRENDER_c1_choice",
+    "Exigir información sobre la tecnología robada."
+  ],
+  [
+    "event_ENGI_UNLOCK_2REAL_SURRENDER_c1_text",
+    "\"Claro, por eso estás aquí. Sí, pasaron por aquí, pero yo no tuve nada que ver; no sé qué llevaban. Transmitiré las coordenadas. Ahora déjanos ir...\""
+  ],
+  [
+    "event_ENGI_UNLOCK_2REAL_SURRENDER_text",
+    "\"¡Alto! Esto no vale la pena como para morir...\""
+  ],
+  [
+    "event_ENGI_UNLOCK_2REAL_text",
+    "Llegas a una de las bases rebeldes de las que te hablaron los engi. Parece abandonada, salvo por una nave exploradora. Quizá puedas sacarles información."
+  ],
+  [
+    "event_ENGI_UNLOCK_3_text",
+    "Por fin has alcanzado a las naves que perseguías. Varias naves mantis escoltan a un carguero del tamaño de un hangar. Mientras reconsideras el ataque, un escuadrón de naves engi con emblemas piratas llega de un salto para ayudarte. ¡Te preparas para luchar contra los mantis, pero los escaneos indican que sus tripulantes son rebeldes!"
+  ],
+  [
+    "event_ENGI_UNLOCK_4_c1_c1_choice",
+    "Transmitir las coordenadas del mando de la Federación."
+  ],
+  [
+    "event_ENGI_UNLOCK_4_c1_c1_text",
+    "\"Satisfactorio. Entrega de tecnología ayudará a causa de Federación. Gratitud sola insuficiente. Iniciando reparación de nave y compensación.\" Sus tripulaciones entregan una mejora auxiliar avanzada para que la instales, pero te alegra más saber que la Federación tendrá un arsenal mejorado."
+  ]
+]

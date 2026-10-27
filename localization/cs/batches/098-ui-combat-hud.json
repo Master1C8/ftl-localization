@@ -1,0 +1,322 @@
+[
+  [
+    "typebutton_c",
+    "C"
+  ],
+  [
+    "ship_showrooms_button",
+    "ZOBRAZIT MÍSTNOSTI"
+  ],
+  [
+    "ship_hiderooms_button",
+    "SKRÝT MÍSTNOSTI"
+  ],
+  [
+    "crewbox_customize",
+    "UPRAVIT"
+  ],
+  [
+    "crewbox_rename",
+    "PŘEJMENOVAT"
+  ],
+  [
+    "crewbox_accept",
+    "PŘIJMOUT"
+  ],
+  [
+    "shiplist_title",
+    "VYBERTE SI LOĎ"
+  ],
+  [
+    "typebutton_type_a",
+    "TYP A"
+  ],
+  [
+    "typebutton_type_b",
+    "TYP B"
+  ],
+  [
+    "typebutton_type_c",
+    "TYP C"
+  ],
+  [
+    "no_type_c",
+    "Bez typu C"
+  ],
+  [
+    "shiplist_accept_button",
+    "PŘIJMOUT"
+  ],
+  [
+    "alt_unlock_crystal",
+    "Porazte vlajkovou loď s typem A i typem B všech ostatních lodí kromě křižníku druhu lanius"
+  ],
+  [
+    "unidentified",
+    "Neidentifikovaný křižník"
+  ],
+  [
+    "status_hull",
+    "TRUP"
+  ],
+  [
+    "status_shields",
+    "ŠTÍTY"
+  ],
+  [
+    "button_jump",
+    "SKOK"
+  ],
+  [
+    "ftl_drive",
+    "Pohon FTL"
+  ],
+  [
+    "ftl_charging",
+    "NABÍJENÍ"
+  ],
+  [
+    "ftl_ready",
+    "PŘIPRAVEN!"
+  ],
+  [
+    "button_store",
+    "OBCHOD"
+  ],
+  [
+    "button_options",
+    "NASTAVENÍ"
+  ],
+  [
+    "button_pause",
+    "PAUZA"
+  ],
+  [
+    "button_autofire",
+    "AUTO. STŘELBA"
+  ],
+  [
+    "button_lockdown",
+    "UZAMČENÍ"
+  ],
+  [
+    "weapons_label",
+    "ZBRANĚ"
+  ],
+  [
+    "drones_label",
+    "DRONY"
+  ],
+  [
+    "subsystems_label",
+    "SUBSYSTÉMY"
+  ],
+  [
+    "miss",
+    "VEDLE"
+  ],
+  [
+    "resist",
+    "ODOLÁNO"
+  ],
+  [
+    "paused",
+    "POZASTAVENO"
+  ],
+  [
+    "auto_paused",
+    "AUTOMATICKÁ PAUZA"
+  ],
+  [
+    "auto_paused_text",
+    "Hra bude pokračovat po dokončení akce"
+  ],
+  [
+    "paused_crew",
+    "VÝBĚR POSÁDKY"
+  ],
+  [
+    "paused_crew_text",
+    "Tažením vyberete více členů posádky"
+  ],
+  [
+    "paused_door",
+    "OVLÁDÁNÍ DVEŘÍ"
+  ],
+  [
+    "paused_door_text",
+    "Klepnutím nebo tažením otevřete a zavřete dveře"
+  ],
+  [
+    "paused_hacking",
+    "HACKOVÁNÍ"
+  ],
+  [
+    "paused_hacking_text",
+    "Klepnutím na místnost vyšlete hackovacího drona"
+  ],
+  [
+    "paused_mind",
+    "OVLÁDÁNÍ MYSLI"
+  ],
+  [
+    "paused_mind_text",
+    "Klepnutím na nepřítele ho dočasně obrátíte na svou stranu"
+  ],
+  [
+    "paused_room",
+    "VÝBĚR MÍSTNOSTI"
+  ],
+  [
+    "paused_room_text",
+    "Klepnutím na místnost vyberete cíl přesunu"
+  ],
+  [
+    "paused_targeting",
+    "ZAMĚŘOVÁNÍ"
+  ],
+  [
+    "paused_targeting_text",
+    "Klepnutím na místnost vyberete cíl"
+  ],
+  [
+    "paused_targeting_text_beam",
+    "Klepnutím a tažením vyberete cílovou oblast"
+  ],
+  [
+    "paused_teleport",
+    "TELEPORTACE"
+  ],
+  [
+    "paused_teleport_text_in",
+    "Klepnutím na místnost nepřátelské lodi přenesete posádku uvnitř zpět"
+  ],
+  [
+    "paused_teleport_text_out",
+    "Klepnutím na místnost nepřátelské lodi vyšlete výsadkový tým"
+  ],
+  [
+    "warning_warning",
+    "VAROVÁNÍ!"
+  ],
+  [
+    "warning_in_danger",
+    "V OHROŽENÍ"
+  ],
+  [
+    "warning_environment_danger",
+    "NEBEZPEČÍ!"
+  ],
+  [
+    "warning_pds_allies",
+    "SPOJENCI!"
+  ],
+  [
+    "warning_oxygen",
+    "MÁLO O2!"
+  ],
+  [
+    "warning_clone_off_1",
+    "KLONOVÁNÍ VYPNUTO"
+  ],
+  [
+    "warning_clone_off_2",
+    "POSÁDKA UMÍRÁ!"
+  ],
+  [
+    "warning_engine",
+    "MOTORY KRITICKÉ"
+  ],
+  [
+    "warning_hull_75",
+    "TRUP NA 75%"
+  ],
+  [
+    "warning_hull_50",
+    "TRUP NA 50%"
+  ],
+  [
+    "warning_hull_25",
+    "TRUP KRITICKÝ"
+  ],
+  [
+    "warning_shields",
+    "ŠTÍTY KRITICKÉ"
+  ],
+  [
+    "warning_no_missiles",
+    "ŽÁDNÉ RAKETY"
+  ],
+  [
+    "warning_no_drones",
+    "ŽÁDNÉ DRONY"
+  ],
+  [
+    "warning_ftl_charging",
+    "NEPŘÁTELSKÉ FTL SE NABÍJÍ"
+  ],
+  [
+    "warning_ftl_delayed",
+    "NEPŘÁTELSKÉ FTL ZPOŽDĚNO"
+  ],
+  [
+    "warning_ftl_imminent",
+    "SKOK SE BLÍŽÍ"
+  ],
+  [
+    "target_window",
+    "CÍL"
+  ],
+  [
+    "neutral",
+    "Neutrální"
+  ],
+  [
+    "hostile",
+    "Nepřátelský"
+  ],
+  [
+    "engines_hacked",
+    "Motory napadeny hackováním"
+  ],
+  [
+    "pilot_hacked",
+    "Pilotáž napadena hackováním"
+  ],
+  [
+    "oxygen_hacked",
+    "Kyslík napaden hackováním"
+  ],
+  [
+    "ion_intruder",
+    "Iontový vetřelec"
+  ],
+  [
+    "anti_person_drone",
+    "Protipěchotní dron"
+  ],
+  [
+    "boarder_drone",
+    "Výsadkový dron"
+  ],
+  [
+    "hacking_tooltip",
+    "Nelze zaměřit. Hackovací dron."
+  ],
+  [
+    "repair_tooltip",
+    "Nelze zaměřit. Dron na opravu lodi."
+  ],
+  [
+    "boarding_tooltip",
+    "Nelze zaměřit. Výsadkový dron."
+  ],
+  [
+    "shield_tooltip",
+    "Nelze zaměřit. Posilovač štítu."
+  ],
+  [
+    "map_title",
+    "MAPA MAJÁKŮ"
+  ]
+]

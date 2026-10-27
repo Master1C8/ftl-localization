@@ -1,0 +1,162 @@
+[
+  [
+    "text_START_BEACON_ENGI_1",
+    "Dorazili jste do prostoru engiů. Kudlanky ohrožují jejich hlavní světy, ale měli byste tu mít možnost doplnit zásoby na cestu."
+  ],
+  [
+    "text_START_BEACON_ENGI_2",
+    "Dorazili jste do prostoru engiů. Pád Federace přinesl těmto robotickým formám života těžké časy, ale obvykle jsou ochotné pomoci."
+  ],
+  [
+    "text_STORE_ENGI_1",
+    "Engiové dokážou s pouhou hromadou šrotu pozoruhodné věci. Jejich roj u tohoto majáku prodává vybavení právě za něj."
+  ],
+  [
+    "text_STORE_ENGI_2",
+    "Přijde zpráva: „Váš šrot náš. Naše zbraně pro vás.“ Už chcete zapnout štíty, když vám dojde, že jde jen o obchodníka engiů, který chce obchodovat."
+  ],
+  [
+    "text_STORE_ENGI_3",
+    "Ozve se loď engiů: „Vylepšení motorů nutné pro cestu domů. Prodej vybavení nutný pro vylepšení motorů.“"
+  ],
+  [
+    "event_FUEL_APPROACH_ACCEPT_LIST_1_text",
+    "Přiletí blíž k vaší lodi a vyloží trochu paliva se slovy: „Snažte se, ať vám palivo znovu nedojde. Jsou nebezpečné časy; kdo ví, kdo se tu mohl objevit.“"
+  ],
+  [
+    "event_FUEL_APPROACH_ACCEPT_LIST_2_c1_choice",
+    "S radostí obchodovat."
+  ],
+  [
+    "event_FUEL_APPROACH_ACCEPT_LIST_2_c2_choice",
+    "Zdvořile odmítnout."
+  ],
+  [
+    "event_FUEL_APPROACH_ACCEPT_LIST_2_text",
+    "Přiblíží se a připojí se k vaší lodi. Na palubě vám předloží nabídku."
+  ],
+  [
+    "event_FUEL_APPROACH_ACCEPT_LIST_3_text",
+    "Když jejich loď připlouvá k vaší, kapitán pokračuje: „Ano, rozhodně vám pomůžeme... Pomůžeme vám od té pěkné lodi!“ Senzory zachytí aktivaci skrytého teleportéru. Máme na palubě vetřelce!"
+  ],
+  [
+    "event_FUEL_APPROACH_ACCEPT_LIST_4_text",
+    "Při jejich přibližování zachytíte zapínání zbraní. Zdá se, že mají nepřátelské úmysly!"
+  ],
+  [
+    "event_FUEL_APPROACH_DECLINE_LIST_1_text",
+    "„Ujišťuji vás, že vám nechceme ublížit. Podívejte, pošleme vám trochu paliva transportem.“ Připojí se malá loď a vyloží palivo přesně podle jejich slov. Odletí s rozloučením: „Tak na sebe dávejte pozor.“"
+  ],
+  [
+    "event_FUEL_APPROACH_DECLINE_LIST_2_text",
+    "„Dnes už nikdo nikomu nevěří...“ Loď odskáče pryč."
+  ],
+  [
+    "event_FUEL_APPROACH_DECLINE_LIST_3_text",
+    "Odpoví: „Máme si držet odstup? Tak schválně, jestli nás zastavíte!“ Zapnou zbraně a přiblíží se."
+  ],
+  [
+    "event_FUEL_APPROACH_SCAN_LIST_1_text",
+    "Senzory ukazují, že jejich loď nemá vojenskou výzbroj, ani ruční zbraně. Dovolíte jim připojit se a oni vám dají trochu paliva se slovy: „Pamatuji dobu, kdy jsme nemuseli tak paranoidně podezírat úmysly druhých... Opatrujte se.“"
+  ],
+  [
+    "event_FUEL_APPROACH_SCAN_LIST_2_c1_choice",
+    "Zapnout zbraně a připravit se na boj."
+  ],
+  [
+    "event_FUEL_APPROACH_SCAN_LIST_2_c2_choice",
+    "(Maskování) Zamaskovat se a uniknout z dosahu skenování, než vás stačí zaměřit."
+  ],
+  [
+    "event_FUEL_APPROACH_SCAN_LIST_2_c2_text",
+    "Váš vysoce pokročilý maskovací systém vám umožní snadno uniknout z dosahu, protože jste stále byli mimo dostřel. Loď nakonec odskáče pryč."
+  ],
+  [
+    "event_FUEL_APPROACH_SCAN_LIST_2_text",
+    "Senzory zachytávají ozbrojenou posádku a podstatně více výzbroje, než je pro plavidlo této velikosti povoleno. Tohle je určitě past."
+  ],
+  [
+    "event_FUEL_APPROACH_c1_choice",
+    "Vděčně přijmout jejich nabídku."
+  ],
+  [
+    "event_FUEL_APPROACH_c2_choice",
+    "Požádat je, aby si drželi odstup."
+  ],
+  [
+    "event_FUEL_APPROACH_c3_choice",
+    "(Pokročilé senzory) Než odpovíte, provést podrobný sken senzory."
+  ],
+  [
+    "event_FUEL_APPROACH_c4_choice",
+    "(Dálkové skenery) Než odpovíte, provést podrobný sken."
+  ],
+  [
+    "event_FUEL_APPROACH_text",
+    "Blíží se loď. Ozve se vám se slovy: „Potřebujete palivo? Připravíme se k připojení, abychom pomohli.“"
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_1_c1_choice",
+    "Přiblížit se k poli asteroidů a proskenovat ho."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_1_c2_choice",
+    "Vyhnout se riziku."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_1_text",
+    "Nedaleko majáku náhodou narazíte na malé pole asteroidů."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_2_c1_choice",
+    "Vyměnit 20 šrotu za 5 paliva."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_2_c1_text",
+    "S radostí obchod uzavřete."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_2_c2_choice",
+    "Vyměnit 10 šrotu za 2 paliva."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_2_c2_text",
+    "Tohle palivo dlouho nevydrží, ale obchod s radostí uzavřete."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_2_c3_choice",
+    "Vyměnit 5 šrotu za 1 palivo."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_2_c3_text",
+    "Tohle palivo dlouho nevydrží, ale alespoň můžete skočit k jinému majáku."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_2_c4_choice",
+    "Neobchodovat."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_2_text",
+    "Najdete malou základnu pro místní cestovatele, ale zdá se, že pohon FTL v této oblasti používá jen málo lodí. Palivových článků mají málo a jejich cena je vysoká, ale v nouzi není na vybranou..."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_3_text",
+    "Na vaše volání neodpoví žádné lodě a nenajdete nic zajímavého."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_4_text",
+    "Zabloudíte do dosahu skenerů malého povstaleckého automatického průzkumníka!"
+  ],
+  [
+    "event_FUEL_EXPLORE_c1_choice",
+    "Prozkoumat okolí."
+  ],
+  [
+    "event_FUEL_EXPLORE_c2_choice",
+    "Zůstat poblíž majáku."
+  ],
+  [
+    "event_FUEL_EXPLORE_text",
+    "Nedostatek palivových článků sice brání vaší lodi ve skoku, ale impulsní motory můžete používat dál. Věnujete nějaký čas průzkumu okolní soustavy?"
+  ]
+]

@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 1,
+  "locale": "el",
+  "kind": "independent-correction-delta-actual-read-receipt",
+  "reviewerIdentity": "/root/el_native_caption_diff_001",
+  "updatedAt": "2026-10-26T23:06:17.200109+00:00",
+  "modelVerification": {
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "high",
+    "sessionId": "01a17a74-45ec-7031-9a1b-e0e5178591ad",
+    "evidence": "/Users/antonkrutov/.codex/sessions/2026/10/27/rollout-2026-10-27T06-03-22-01a17a74-45ec-7031-9a1b-e0e5178591ad.jsonl",
+    "verification": "Actual own turn_context model and effort read before editorial judgment; every recorded own turn_context agrees. No Astra or additional model/agent requests used."
+  },
+  "packetManifestSha256": "67deb07f38a69092a1784a9376324c556d8a6f6699e2463f0d6a27f81614a70e",
+  "generatedManifestSha256": "f99644893298dcbec7d77a4e1d59ad2357c5538bcea87be4682c0ee8fb35a193",
+  "generatedSnapshot": "8d06f8335604817c185b584de3d94941850b1e7e8d717e1ef460e0711fa38544",
+  "previousGeneratedManifestSha256": "3d731069a0c328ae79a8ad60dbd6db91ff11202908999a4118a1c88603da20a5",
+  "previousGeneratedSnapshot": "52a4de61339ae86bc97e2c914f8986a3879f4a9ff9485c08041a742d9fc1121f",
+  "components": {
+    "pairs": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/el/audit/native-caption-diff-001/pairs.json",
+      "sha256": "302612465706b933ae9e9302b957b36861704dad33dd89794f423b5e566c8b7a"
+    },
+    "glossaryContext": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/el/audit/native-caption-diff-001/glossary-context.json",
+      "sha256": "b15ba6b727816b296ebb3565a2364728bd0d4a99b7ac4b5436d52177cb3e637e"
+    },
+    "priorReview": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/el/audit/native-caption-diff-001/prior-review-result.json",
+      "sha256": "8a507aa609b947a726fc02d6d2d3fe3aed1e4ced4d9343eda0dc7959e86ee468"
+    },
+    "previousGeneratedManifest": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/el/generated-runs/52a4de61339ae86bc97e2c914f8986a3879f4a9ff9485c08041a742d9fc1121f/manifest.json",
+      "sha256": "3d731069a0c328ae79a8ad60dbd6db91ff11202908999a4118a1c88603da20a5"
+    },
+    "currentGeneratedManifest": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/el/generated/manifest.json",
+      "sha256": "f99644893298dcbec7d77a4e1d59ad2357c5538bcea87be4682c0ee8fb35a193"
+    },
+    "sourceInventory": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization-assets/english.jsonl",
+      "sha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95"
+    },
+    "sourceGlossary": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/glossary/en.json",
+      "sha256": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7"
+    },
+    "targetGlossary": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/glossary/locales/el.json",
+      "sha256": "8e08bad585c56633382122e96cb34698c85b51701c5240f46b44e21a698863a0"
+    },
+    "specialDecisions": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/el/special-scene-decisions.json",
+      "sha256": "0c4cbbcd94a809d2d6fc9e17d66ff44d1ba2f7b6d29cf97656aca7b9a8c5718c"
+    },
+    "preservation": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/el/audit/native-caption-diff-001/preservation-verification.json",
+      "sha256": "83110433fdcd97c614a2396549d18279c5b2b1961a6b5c64aebee3d76db5e104"
+    }
+  },
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "platformInventorySha256": "076f1a1f933a915078313ccdaa75e11b2252660b4d025c3ce28b0caf9a5e7918",
+  "sourceGlossarySha256": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7",
+  "targetGlossarySha256": "8e08bad585c56633382122e96cb34698c85b51701c5240f46b44e21a698863a0",
+  "specialDecisionsSha256": "0c4cbbcd94a809d2d6fc9e17d66ff44d1ba2f7b6d29cf97656aca7b9a8c5718c",
+  "previousCorpusSha256": "d4f57c15d7b8d049b463d98593e256e4a2580f0f926997bf7c5b8a3c9cc7122d",
+  "currentCorpusSha256": "f4c7f1c0b449e98f781ceee31671fa26f957b666e82b82ebd19a538bce2485af",
+  "readUnits": 7,
+  "readIds": [
+    "data/text_events.xml#/FTL[1]/text[3288]/text()",
+    "data/text_events.xml#/FTL[1]/text[3289]/text()",
+    "data/text_misc.xml#/FTL[1]/text[61]/text()",
+    "data/text_misc.xml#/FTL[1]/text[357]/text()",
+    "data/text_misc.xml#/FTL[1]/text[358]/text()",
+    "data/text_misc.xml#/FTL[1]/text[359]/text()",
+    "data/text_misc.xml#/FTL[1]/text[531]/text()"
+  ],
+  "readMode": "Actual complete source, previous target and current target read for all seven closure units; no new semantic read claimed for the retained 5,495-row corpus.",
+  "reads": [
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[3288]/text()",
+      "alias": "text_TIPS_LIST_PC_3",
+      "sourceSha256": "9efeb904856dd329e781c047fec71e01f8c8ca62f7003765c68da4cc5f26c152",
+      "previousTargetSha256": "88c0bea19fef5d2d1588fcb12ff409daa7cbddd3000d5ab24a3cf4304f5a5c9f",
+      "currentTargetSha256": "88c0bea19fef5d2d1588fcb12ff409daa7cbddd3000d5ab24a3cf4304f5a5c9f",
+      "completeSourceAndBothTargetsRead": true,
+      "judgment": "clean",
+      "notes": "Weapon charging/arming, keyboard slots 1-4 and drones 5-7, and option customization are faithfully retained; player second-person agency preserved."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[3289]/text()",
+      "alias": "text_TIPS_LIST_PC_4",
+      "sourceSha256": "0abb846de60d68dc035da2a7b1dd617aadcbbca5babdd378bc5c84199b8297ed",
+      "previousTargetSha256": "14defce46104c34bd3401f843c09562dd68152805f81c4b3abb17ae404428336",
+      "currentTargetSha256": "14defce46104c34bd3401f843c09562dd68152805f81c4b3abb17ae404428336",
+      "completeSourceAndBothTargetsRead": true,
+      "judgment": "clean",
+      "notes": "Font/event text size and +/- key action retained; option-customizable parenthesis remains unchanged. No changed dependency."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[61]/text()",
+      "alias": "help_customize",
+      "sourceSha256": "276f5099144f25324e6ebb5bf92a013535673a18ce740b44b8cceb0c9ece2b29",
+      "previousTargetSha256": "8da0db1b258020f7494c619726168c47a65e90252aa7525068c24dc1b04a2ba1",
+      "currentTargetSha256": "8da0db1b258020f7494c619726168c47a65e90252aa7525068c24dc1b04a2ba1",
+      "completeSourceAndBothTargetsRead": true,
+      "judgment": "clean",
+      "notes": "Overview qualification and ability to customize many hotkeys in the Options menu retained with the same player agency."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[357]/text()",
+      "alias": "crewbox_customize",
+      "sourceSha256": "5b6728469b192620a47d6e12723f3180553bffc934d5ab62ebb1a0ea9cb4d8aa",
+      "previousTargetSha256": "450b47bb66e5aed41603eff97c55a517785fc60168c43874a139bf47300c4dcc",
+      "currentTargetSha256": "17617074b12e494b85746496358148f6817adf6b617b706a9ffa2090ce206c2c",
+      "completeSourceAndBothTargetsRead": true,
+      "judgment": "clean",
+      "notes": "Προσαρμογή is the complete feminine noun for customization, correctly spelled and accented on final ή in ordinary mixed case. Previous unaccented all-capitals ΠΡΟΣΑΡΜΟΓΗ and current form contain the same base letters; the required tonos is restored with mixed case. This standard nominal UI caption preserves CUSTOMIZE meaning. No letters, meaning, actors, protected values or instructions are removed. Actual native width, larger rendered size, clipping and readability are not established by text review."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[358]/text()",
+      "alias": "crewbox_rename",
+      "sourceSha256": "5db570de5d5fc953a8e9bec28cfc8008e143bca70cea71b2cd40a15c155d443a",
+      "previousTargetSha256": "b598c2846b901407ef39c64c75d33ebc43fa6a491db251a0bb67e680a4e1e145",
+      "currentTargetSha256": "b598c2846b901407ef39c64c75d33ebc43fa6a491db251a0bb67e680a4e1e145",
+      "completeSourceAndBothTargetsRead": true,
+      "judgment": "clean",
+      "notes": "Complete nominal RENAME caption ΜΕΤΟΝΟΜΑΣΙΑ is unchanged and semantically valid; its all-capitals style does not require another caption to use capitals."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[359]/text()",
+      "alias": "crewbox_accept",
+      "sourceSha256": "22655acc6c5508dc185b492655bc695af0445c3e374e1d75244c7fa348e5b9b2",
+      "previousTargetSha256": "2d33123b6b103afac4b0a9a0cf507c059f553a12421eddf19a6a25d8a4364a73",
+      "currentTargetSha256": "2d33123b6b103afac4b0a9a0cf507c059f553a12421eddf19a6a25d8a4364a73",
+      "completeSourceAndBothTargetsRead": true,
+      "judgment": "clean",
+      "notes": "Complete nominal ACCEPT caption ΑΠΟΔΟΧΗ is unchanged and semantically valid."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[531]/text()",
+      "alias": "crewbox_dismiss",
+      "sourceSha256": "497885b5ccb662620757f7d2e12b094d0616b7c8f715dd5eddda88a003beca0a",
+      "previousTargetSha256": "4c0296942e494326c1c0d6543b4a914594e1e8bc977f13a8efead7aea49bb748",
+      "currentTargetSha256": "4c0296942e494326c1c0d6543b4a914594e1e8bc977f13a8efead7aea49bb748",
+      "completeSourceAndBothTargetsRead": true,
+      "judgment": "clean",
+      "notes": "Complete nominal crew DISMISS caption ΑΠΟΛΥΣΗ is unchanged and semantically valid; no character identity or gender inference."
+    }
+  ],
+  "glossaryContext": {
+    "packetContextActuallyRead": true,
+    "directCustomizationConcepts": "No customi[sz] source glossary term/meaning or Greek προσαρμογ target glossary term/meaning exists; independently reproduced.",
+    "additionalRelevantEntriesActuallyRead": [
+      "ftl-001",
+      "ftl-033",
+      "ftl-275"
+    ],
+    "result": "Customization label introduces no changed glossary concept, player/crew identity or gender assumption; customization stems in related hotkey text remain consistent."
+  },
+  "closureRecipe": {
+    "selector": "Canonical inventory order: alias starts with crewbox_ OR English source matches customi[sz] case-insensitively.",
+    "reproducedIds": [
+      "data/text_events.xml#/FTL[1]/text[3288]/text()",
+      "data/text_events.xml#/FTL[1]/text[3289]/text()",
+      "data/text_misc.xml#/FTL[1]/text[61]/text()",
+      "data/text_misc.xml#/FTL[1]/text[357]/text()",
+      "data/text_misc.xml#/FTL[1]/text[358]/text()",
+      "data/text_misc.xml#/FTL[1]/text[359]/text()",
+      "data/text_misc.xml#/FTL[1]/text[531]/text()"
+    ],
+    "reproducedExactly": true,
+    "furtherCandidateScreening": "Accent-insensitive current Greek προσαρμογ search additionally finds text_events[1334] (targeting-computer adjustment) and text_misc[892]/[909] (localization credits). Inspected complete source/current target fields as dependency candidates only: they are distinct senses, exact unchanged, with no shared caption binding or casing rule changed; prior acceptance retained. No semantic-coverage increment claimed.",
+    "expansionRequired": false
+  },
+  "retainedCoverage": {
+    "sourceRowsComparedExactly": 5496,
+    "platformEnglishRowsIncluded": 3,
+    "exactUnchangedSourceTargetRows": 5495,
+    "priorCleanReviewManifestBound": true,
+    "newFullCorpusSemanticRead": false
+  },
+  "runtime": "not-run",
+  "visual": "not-run",
+  "nativeReadability": "not-run",
+  "usage": {
+    "input": 679842,
+    "cachedInput": 630016,
+    "output": 4950,
+    "reasoningOutputSubset": 1256,
+    "total": 684792,
+    "cutoff": "2026-10-26T23:05:26.818Z",
+    "measurement": "Own session cumulative total independently equals sum of all nonoverlapping own request records; baseline zero; no inherited pre-assignment counter.",
+    "reportingTail": "Current result-writing request, subsequent verification and final report are outside this measured cutoff.",
+    "parentOrchestration": "Separate, not included; parent to measure."
+  }
+}

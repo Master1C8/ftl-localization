@@ -1,0 +1,402 @@
+[
+  [
+    "button_close",
+    "ĐÓNG"
+  ],
+  [
+    "mainmenu_continue",
+    "TIẾP TỤC"
+  ],
+  [
+    "mainmenu_newgame",
+    "VÁN MỚI"
+  ],
+  [
+    "mainmenu_stats",
+    "THỐNG KÊ"
+  ],
+  [
+    "mainmenu_options",
+    "TÙY CHỌN"
+  ],
+  [
+    "mainmenu_credits",
+    "ĐỘI NGŨ THỰC HIỆN"
+  ],
+  [
+    "mainmenu_quit",
+    "THOÁT"
+  ],
+  [
+    "no_load",
+    "Không có ván chơi trước đó"
+  ],
+  [
+    "new_player",
+    "Một người chơi mới đã đăng nhập vào Game Center. Đang trở về màn hình tiêu đề."
+  ],
+  [
+    "escape_continue",
+    "TIẾP TỤC"
+  ],
+  [
+    "escape_mainmenu",
+    "MENU CHÍNH"
+  ],
+  [
+    "escape_hangar",
+    "NHÀ CHỨA TÀU"
+  ],
+  [
+    "escape_reset",
+    "CHƠI LẠI"
+  ],
+  [
+    "escape_options",
+    "TÙY CHỌN"
+  ],
+  [
+    "escape_controls",
+    "ĐIỀU KHIỂN"
+  ],
+  [
+    "escape_save",
+    "LƯU+THOÁT"
+  ],
+  [
+    "menu_status_difficulty",
+    "Độ khó"
+  ],
+  [
+    "menu_status_ae_content",
+    "Nội dung AE"
+  ],
+  [
+    "menu_status_achievements",
+    "Thành tựu của tàu hiện tại"
+  ],
+  [
+    "help_crew_title",
+    "ĐIỀU KHIỂN THỦY THỦ"
+  ],
+  [
+    "help_crew_text_top",
+    "Cách ra lệnh:"
+  ],
+  [
+    "help_pause_title",
+    "TẠM DỪNG"
+  ],
+  [
+    "help_pause_text_pc_1",
+    "Nhấn phím cách để tạm dừng."
+  ],
+  [
+    "help_power_title",
+    "ĐIỀU KHIỂN NĂNG LƯỢNG"
+  ],
+  [
+    "help_power_text_top",
+    "Cấp/rút năng lượng cho hệ thống:"
+  ],
+  [
+    "help_weapons_title",
+    "VŨ KHÍ/DRONE"
+  ],
+  [
+    "help_weapons_text_top",
+    "Cách khai hỏa:"
+  ],
+  [
+    "help_weapons_text_pc_bottom1",
+    "Nhấp chuột trái và kéo để đổi thứ tự vũ khí/drone."
+  ],
+  [
+    "help_tap_close",
+    "Chạm màn hình để trở lại trò chơi."
+  ],
+  [
+    "help_customize",
+    "Lưu ý: Đây là hướng dẫn tổng quan. Bạn có thể tùy chỉnh nhiều phím tắt trong menu Tùy Chọn."
+  ],
+  [
+    "options_tab",
+    "TÙY CHỌN"
+  ],
+  [
+    "options_frame_video",
+    "HÌNH ẢNH"
+  ],
+  [
+    "options_frame_gameplay",
+    "LỐI CHƠI"
+  ],
+  [
+    "options_frame_audio",
+    "ÂM THANH"
+  ],
+  [
+    "on",
+    "Bật"
+  ],
+  [
+    "off",
+    "Tắt"
+  ],
+  [
+    "disabled",
+    "Tắt"
+  ],
+  [
+    "enabled",
+    "Bật"
+  ],
+  [
+    "manual_override",
+    "Bị ghi đè bởi thiết lập thủ công"
+  ],
+  [
+    "stretch_not_supported",
+    "Không được hỗ trợ trên hệ thống này"
+  ],
+  [
+    "restart_required",
+    "Cần khởi động lại"
+  ],
+  [
+    "restart_required_dialog",
+    "Bạn cần khởi động lại FTL để thiết lập hình ảnh mới có hiệu lực."
+  ],
+  [
+    "fullscreen_0",
+    "Tắt"
+  ],
+  [
+    "fullscreen_1",
+    "Bật (Kéo giãn)"
+  ],
+  [
+    "fullscreen_2",
+    "Bật (Có viền)"
+  ],
+  [
+    "fullscreen_3",
+    "Bật (Gốc)"
+  ],
+  [
+    "change_language",
+    "Đổi ngôn ngữ"
+  ],
+  [
+    "choose_language",
+    "Chọn ngôn ngữ:"
+  ],
+  [
+    "language_name",
+    "Tiếng Việt"
+  ],
+  [
+    "event_choice_disable_hotkeys",
+    "Tắt phím tắt"
+  ],
+  [
+    "event_choice_no_delay",
+    "Không trì hoãn"
+  ],
+  [
+    "event_choice_brief_delay",
+    "Trì hoãn ngắn"
+  ],
+  [
+    "configure_controls",
+    "Cấu hình phím tắt bàn phím"
+  ],
+  [
+    "sound_volume",
+    "Âm lượng hiệu ứng"
+  ],
+  [
+    "music_volume",
+    "Âm lượng nhạc"
+  ],
+  [
+    "configure_controls_tab",
+    "CẤU HÌNH ĐIỀU KHIỂN"
+  ],
+  [
+    "power_note",
+    "Lưu ý: Shift + phím cấp năng lượng hệ thống cũng sẽ rút năng lượng của hệ thống đó"
+  ],
+  [
+    "press_key",
+    "NHẤN PHÍM"
+  ],
+  [
+    "button_defaults",
+    "MẶC ĐỊNH"
+  ],
+  [
+    "hotkey_crew1",
+    "Chọn thủy thủ 1"
+  ],
+  [
+    "hotkey_crew2",
+    "Chọn thủy thủ 2"
+  ],
+  [
+    "hotkey_crew3",
+    "Chọn thủy thủ 3"
+  ],
+  [
+    "hotkey_crew4",
+    "Chọn thủy thủ 4"
+  ],
+  [
+    "hotkey_crew5",
+    "Chọn thủy thủ 5"
+  ],
+  [
+    "hotkey_crew6",
+    "Chọn thủy thủ 6"
+  ],
+  [
+    "hotkey_crew7",
+    "Chọn thủy thủ 7"
+  ],
+  [
+    "hotkey_crew8",
+    "Chọn thủy thủ 8"
+  ],
+  [
+    "hotkey_crew_all",
+    "Chọn tất cả thủy thủ"
+  ],
+  [
+    "hotkey_loadPositions",
+    "Trở về vị trí"
+  ],
+  [
+    "hotkey_savePositions",
+    "Lưu vị trí"
+  ],
+  [
+    "hotkey_lockdown",
+    "Năng lực của loài ngoài hành tinh bí mật"
+  ],
+  [
+    "hotkey_open",
+    "Mở tất cả cửa"
+  ],
+  [
+    "hotkey_close",
+    "Đóng tất cả cửa"
+  ],
+  [
+    "hotkey_activate_cloak",
+    "Kích hoạt Tàng Hình"
+  ],
+  [
+    "hotkey_send_tele",
+    "Dịch chuyển - Đưa đi"
+  ],
+  [
+    "hotkey_ret_tele",
+    "Dịch chuyển - Đưa về"
+  ],
+  [
+    "hotkey_start_hacking",
+    "Bắt đầu Xâm Nhập"
+  ],
+  [
+    "hotkey_mindControl",
+    "Điều Khiển Tâm Trí"
+  ],
+  [
+    "hotkey_activate_battery",
+    "Kích hoạt Pin"
+  ],
+  [
+    "hotkey_drone1",
+    "Ô drone 1"
+  ],
+  [
+    "hotkey_drone2",
+    "Ô drone 2"
+  ],
+  [
+    "hotkey_drone3",
+    "Ô drone 3"
+  ],
+  [
+    "hotkey_weapon1",
+    "Ô vũ khí 1"
+  ],
+  [
+    "hotkey_weapon2",
+    "Ô vũ khí 2"
+  ],
+  [
+    "hotkey_weapon3",
+    "Ô vũ khí 3"
+  ],
+  [
+    "hotkey_weapon4",
+    "Ô vũ khí 4"
+  ],
+  [
+    "hotkey_autofire",
+    "Bật/tắt tự động khai hỏa"
+  ],
+  [
+    "hotkey_force_autofire",
+    "Phím bổ trợ tự động khai hỏa (Giữ + Nhắm)"
+  ],
+  [
+    "hotkey_pause",
+    "Tạm dừng trò chơi"
+  ],
+  [
+    "hotkey_jump",
+    "Nhảy FTL"
+  ],
+  [
+    "hotkey_ship_info",
+    "Mở nâng cấp"
+  ],
+  [
+    "hotkey_ship_inv",
+    "Mở kho đồ"
+  ],
+  [
+    "hotkey_store",
+    "Mở cửa hàng"
+  ],
+  [
+    "hotkey_ship_crew",
+    "Mở danh sách thủy thủ"
+  ],
+  [
+    "hotkey_options",
+    "Mở tùy chọn"
+  ],
+  [
+    "hotkey_increase_font",
+    "Tăng cỡ chữ sự kiện"
+  ],
+  [
+    "hotkey_decrease_font",
+    "Giảm cỡ chữ sự kiện"
+  ],
+  [
+    "hotkey_rightclick",
+    "Phím bổ trợ nhấp chuột phải"
+  ],
+  [
+    "hotkey_shields",
+    "Cấp năng lượng cho Khiên"
+  ],
+  [
+    "hotkey_engines",
+    "Cấp năng lượng cho Động Cơ"
+  ]
+]

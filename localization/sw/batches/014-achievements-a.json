@@ -1,0 +1,402 @@
+[
+  [
+    "ACH_SECTOR_5_name",
+    "Ndiyo Kwanza Tunaanza"
+  ],
+  [
+    "ACH_SECTOR_5_desc",
+    "Fika sekta ya 5."
+  ],
+  [
+    "ACH_SECTOR_8_name",
+    "Kituo cha Shirikisho Kiko Ndani ya Masafa"
+  ],
+  [
+    "ACH_SECTOR_8_desc",
+    "Fika sekta ya 8."
+  ],
+  [
+    "ACH_WIN_EASY_name",
+    "Ushindi wa Shirikisho (Rahisi)"
+  ],
+  [
+    "ACH_WIN_EASY_desc",
+    "Mshinde adui mkuu katika kiwango cha Rahisi."
+  ],
+  [
+    "ACH_WIN_NORMAL_name",
+    "Ushindi wa Shirikisho (Kawaida)"
+  ],
+  [
+    "ACH_WIN_NORMAL_desc",
+    "Mshinde adui mkuu katika kiwango cha Kawaida."
+  ],
+  [
+    "ACH_UNLOCK_ALL_name",
+    "Kundi Lako Mwenyewe la Meli"
+  ],
+  [
+    "ACH_UNLOCK_ALL_desc",
+    "Fungua mpangilio wa Aina A wa kila meli inayoweza kuchezwa."
+  ],
+  [
+    "ACH_SCRAP_name",
+    "Kanuni ya Kumi: Tamaa ni ya Milele"
+  ],
+  [
+    "ACH_SCRAP_desc",
+    "Kusanya vyuma chakavu 10,000 katika michezo yote kwa jumla."
+  ],
+  [
+    "ACH_SHIPS_name",
+    "Mbabe wa Vita"
+  ],
+  [
+    "ACH_SHIPS_desc",
+    "Shinda meli 1000 katika safari zote za kucheza kwa jumla."
+  ],
+  [
+    "ACH_NO_UPGRADES_name",
+    "Sihitaji maboresho yenu ya ovyo!"
+  ],
+  [
+    "ACH_NO_UPGRADES_desc",
+    "Fika sekta ya 5 bila maboresho yoyote ya mifumo/reakta."
+  ],
+  [
+    "ACH_PACIFIST_name",
+    "Naja kwa safari yangu ya amani!"
+  ],
+  [
+    "ACH_PACIFIST_desc",
+    "Fika sekta ya 5 bila kufyatua risasi, kutumia droni ya kushambulia au kusafirisha kwa papo hapo."
+  ],
+  [
+    "ACH_NO_REPAIR_name",
+    "Kwa Bawa na Sala"
+  ],
+  [
+    "ACH_NO_REPAIR_desc",
+    "Fika sekta ya 5 bila kufanya ukarabati dukani."
+  ],
+  [
+    "ACH_NO_MISSILES_name",
+    "Hofu ya Silaha za Kurusha"
+  ],
+  [
+    "ACH_NO_MISSILES_desc",
+    "Fika sekta ya 8 bila kutumia makombora/mabomu."
+  ],
+  [
+    "ACH_NO_DRONES_name",
+    "Hofu ya Teknolojia"
+  ],
+  [
+    "ACH_NO_DRONES_desc",
+    "Fika sekta ya 8 bila kutumia droni."
+  ],
+  [
+    "ACH_NO_BUYING_name",
+    "Kuishi kwa Ulichokipata Njiani"
+  ],
+  [
+    "ACH_NO_BUYING_desc",
+    "Fika sekta ya 8 bila kununua dukani (Ukarabati unaruhusiwa)."
+  ],
+  [
+    "ACH_NO_DEATH_name",
+    "Hakuna Wavaa Mashati Mekundu Hapa"
+  ],
+  [
+    "ACH_NO_DEATH_desc",
+    "Fika sekta ya 8 bila kupoteza mhudumu."
+  ],
+  [
+    "ACH_BURNING_name",
+    "Watu wengine hupenda tu kuona meli zikiungua"
+  ],
+  [
+    "ACH_BURNING_shortname",
+    "Waunguze Watoke"
+  ],
+  [
+    "ACH_BURNING_desc",
+    "Hakikisha kila mraba wa meli ya adui unawaka moto kwa wakati mmoja."
+  ],
+  [
+    "ACH_BAD_DODGING_name",
+    "Uwezekano Mdogo wa Kiastronomia"
+  ],
+  [
+    "ACH_BAD_DODGING_desc",
+    "Shindwa kukwepa risasi 5 mfululizo ukiwa na injini iliyoboreshwa kikamilifu na yenye umeme kamili."
+  ],
+  [
+    "ACH_ONE_VOLLEY_name",
+    "Hawakujua kilichowajia"
+  ],
+  [
+    "ACH_ONE_VOLLEY_desc",
+    "Tumia kiongezo cha Kiwashaji cha Awali cha Silaha kuangamiza meli ya adui kwa msururu mmoja kabla adui hajapata kufyatua hata risasi moja."
+  ],
+  [
+    "ACH_BOARDING_DRONE_name",
+    "LENGO LA UVAMIZI LIMETIMIA"
+  ],
+  [
+    "ACH_BOARDING_DRONE_desc",
+    "Hakikisha droni moja ya uvamizi inaua wahudumu 4 kwenye meli moja."
+  ],
+  [
+    "ACH_INVADE_SHIP_name",
+    "Uendeshaji Otomatiki wa Kuaminika"
+  ],
+  [
+    "ACH_INVADE_SHIP_desc",
+    "Shinda meli ya adui wahudumu wako wote wakiwa ndani yake."
+  ],
+  [
+    "ACH_SLICE_DICE_name",
+    "Kata Vipande Vidogovidogo"
+  ],
+  [
+    "ACH_SLICE_DICE_desc",
+    "Piga kila chumba cha meli kwa angalau mwale mmoja ndani ya sekunde zisizofika 5."
+  ],
+  [
+    "ACH_SUFFOCATE_name",
+    "Ushindi kwa Kukosesha Hewa"
+  ],
+  [
+    "ACH_SUFFOCATE_desc",
+    "Ondoa oksijeni (kiwango cha jumla chini ya asilimia 5) kwenye meli hasimu ya adui isiyo otomatiki."
+  ],
+  [
+    "ACH_UNITED_FEDERATION_name",
+    "Shirikisho Lililoungana"
+  ],
+  [
+    "ACH_UNITED_FEDERATION_desc",
+    "Kuwa na viumbe sita wa jamii tofauti kwenye Meli ya Kivita ya Kestrel kwa wakati mmoja."
+  ],
+  [
+    "ACH_FULL_ARSENAL_name",
+    "Ghala Kamili la Silaha"
+  ],
+  [
+    "ACH_FULL_ARSENAL_desc",
+    "Weka mifumo 11 kwenye Meli ya Kivita ya Kestrel kwa wakati mmoja."
+  ],
+  [
+    "ACH_TOUGH_SHIP_name",
+    "Meli Ndogo Imara"
+  ],
+  [
+    "ACH_TOUGH_SHIP_desc",
+    "Ukitumia Meli ya Kivita ya Kestrel, ikarabati hadi afya kamili wakati imebakiwa na kipimo 1 tu cha afya."
+  ],
+  [
+    "ACH_ENERGY_SHIELDS_name",
+    "Ngao Zimeshikilia"
+  ],
+  [
+    "ACH_ENERGY_SHIELDS_desc",
+    "Angamiza meli kabla haijapenya Ngao ya Zoltan."
+  ],
+  [
+    "ACH_ENERGY_POWER_name",
+    "Naipa kila nguvu iliyo nayo, Kapteni!"
+  ],
+  [
+    "ACH_ENERGY_POWER_desc",
+    "Ukitumia Meli ya Kivita ya Zoltan, kuwa na umeme wa vipimo 29 kwenye mifumo kwa wakati mmoja."
+  ],
+  [
+    "ACH_ENERGY_MANPOWER_name",
+    "Nguvu za Wahudumu"
+  ],
+  [
+    "ACH_ENERGY_MANPOWER_desc",
+    "Fika sekta ya 5 bila kuboresha reakta yako katika Meli ya Kivita ya Zoltan."
+  ],
+  [
+    "ACH_STEALTH_DESTROY_name",
+    "Ndege wa Mawindo"
+  ],
+  [
+    "ACH_STEALTH_DESTROY_desc",
+    "Angamiza meli yenye afya kamili katika kipindi kimoja cha kujificha ukitumia Meli ya Kivita ya Kujificha."
+  ],
+  [
+    "ACH_STEALTH_AVOID_name",
+    "Mabadiliko ya Awamu"
+  ],
+  [
+    "ACH_STEALTH_AVOID_desc",
+    "Ukitumia Meli ya Kivita ya Kujificha, epuka vipimo 9 vya uharibifu katika kipindi kimoja cha kujificha."
+  ],
+  [
+    "ACH_STEALTH_TACTICAL_name",
+    "Mbinu ya Kukaribia"
+  ],
+  [
+    "ACH_STEALTH_TACTICAL_desc",
+    "Ukitumia Meli ya Kivita ya Kujificha, fika sekta ya 8 bila kuruka kwenda kwenye kinara chenye hatari ya mazingira."
+  ],
+  [
+    "ACH_ROBOTIC_name",
+    "Vita vya Roboti"
+  ],
+  [
+    "ACH_ROBOTIC_desc",
+    "Ukitumia Meli ya Kivita ya Engi, kuwa na droni 3 zinazofanya kazi kwa wakati mmoja."
+  ],
+  [
+    "ACH_ONLY_DRONES_name",
+    "Sikuhangaika hata kidogo"
+  ],
+  [
+    "ACH_ONLY_DRONES_desc",
+    "Ukitumia Meli ya Kivita ya Engi, angamiza meli ya adui kwa kutumia droni pekee (bila silaha)."
+  ],
+  [
+    "ACH_IONED_name",
+    "Mizinga... Imeacha kufyatua"
+  ],
+  [
+    "ACH_IONED_desc",
+    "Hakikisha mifumo mikuu au saidizi 4 ya adui inaathiriwa na ioni kwa wakati mmoja ukitumia Meli ya Kivita ya Engi."
+  ],
+  [
+    "ACH_ROCK_FIRE_name",
+    "Kuna joto humu?"
+  ],
+  [
+    "ACH_ROCK_FIRE_desc",
+    "Wahudumu wako wamuue adui anayewaka moto kwenye meli yake ukitumia Meli ya Kivita ya Rock."
+  ],
+  [
+    "ACH_ROCK_MISSILES_name",
+    "Droni za Ulinzi Hazizuii Chochote!"
+  ],
+  [
+    "ACH_ROCK_MISSILES_shortname",
+    "Mvua ya Makombora"
+  ],
+  [
+    "ACH_ROCK_MISSILES_desc",
+    "Ukitumia Meli ya Kivita ya Rock na makombora pekee, angamiza meli ya adui iliyotuma droni ya ulinzi."
+  ],
+  [
+    "ACH_ROCK_CRYSTAL_name",
+    "Asili ya Ukoo"
+  ],
+  [
+    "ACH_ROCK_CRYSTAL_desc",
+    "Pata sekta ya siri ukitumia Meli ya Kivita ya Rock."
+  ],
+  [
+    "ACH_MANTIS_CREW_DEAD_name",
+    "Msichukue wafungwa!"
+  ],
+  [
+    "ACH_MANTIS_CREW_DEAD_desc",
+    "Ua wahudumu wa meli 20 kufikia sekta ya 6 ukitumia Meli ya Kivita ya Mantis."
+  ],
+  [
+    "ACH_MANTIS_SLAUGHTER_name",
+    "Simameni, enyi mbwa wa baharini!"
+  ],
+  [
+    "ACH_MANTIS_SLAUGHTER_desc",
+    "Ua wahudumu 5 wa adui katika pambano bila kupata uharibifu wa ganda wala kupoteza mhudumu ukitumia Meli ya Kivita ya Mantis."
+  ],
+  [
+    "ACH_MANTIS_SURVIVOR_name",
+    "Pambano la Kubaki Hai"
+  ],
+  [
+    "ACH_MANTIS_SURVIVOR_desc",
+    "Ukitumia Meli ya Kivita ya Mantis, muue adui wa mwisho kwa mhudumu wako wa mwisho akiwa kwenye meli yao."
+  ],
+  [
+    "ACH_SLUG_VISION_name",
+    "Tuko Kwenye Nafasi!"
+  ],
+  [
+    "ACH_SLUG_VISION_desc",
+    "Ukitumia Meli ya Kivita ya Slug, uone kila chumba cha meli ya adui bila vihisi vinavyofanya kazi."
+  ],
+  [
+    "ACH_SLUG_NEBULA_name",
+    "Nyumbani ni Nyumbani"
+  ],
+  [
+    "ACH_SLUG_NEBULA_desc",
+    "Ruka kwenda kwenye maeneo 30 ya nebula kabla ya sekta ya 8."
+  ],
+  [
+    "ACH_SLUG_BIO_name",
+    "Mwale wa Kutenganisha Chembe"
+  ],
+  [
+    "ACH_SLUG_BIO_desc",
+    "Ukitumia Meli ya Kivita ya Slug, ua wahudumu 3 wa adui kwa fyatuo moja la Mwale wa Kupambana na Viumbe Hai."
+  ],
+  [
+    "ACH_FED_PATIENCE_name",
+    "Bingwa wa Subira"
+  ],
+  [
+    "ACH_FED_PATIENCE_desc",
+    "Tumia Mwale wa Mzinga pekee kuangamiza meli ya adui bila kupata uharibifu wowote wa ganda."
+  ],
+  [
+    "ACH_FED_DIPLOMACY_name",
+    "Kinga ya Kidiplomasia"
+  ],
+  [
+    "ACH_FED_DIPLOMACY_desc",
+    "Ukitumia Meli ya Kivita ya Shirikisho, tumia wahudumu wako katika machaguo maalumu 4 ya bluu ya matukio kufikia sekta ya 5."
+  ],
+  [
+    "ACH_FED_UPGRADE_name",
+    "Umahiri wa Mizinga"
+  ],
+  [
+    "ACH_FED_UPGRADE_desc",
+    "Fika sekta ya 5 katika Meli ya Kivita ya Shirikisho bila kuboresha mfumo wako wa Silaha."
+  ],
+  [
+    "ACH_CRYSTAL_SHARD_name",
+    "Utamu wa Kisasi"
+  ],
+  [
+    "ACH_CRYSTAL_SHARD_desc",
+    "Angamiza meli ya adui kwa kipande kutoka kwenye kiongezo cha Kisasi cha Fuwele (cha Meli ya Kivita ya Crystal pekee)."
+  ],
+  [
+    "ACH_CRYSTAL_LOCKDOWN_name",
+    "Hakuna Kutoroka"
+  ],
+  [
+    "ACH_CRYSTAL_LOCKDOWN_desc",
+    "Ukitumia Meli ya Kivita ya Crystal, wanase wahudumu 4 wa adui katika chumba kimoja kwa kutumia uwezo wa Kiumbe cha Crystal au Bomu la Kufungia Chumba."
+  ],
+  [
+    "ACH_CRYSTAL_CLASH_name",
+    "Mgongano wa Majitu"
+  ],
+  [
+    "ACH_CRYSTAL_CLASH_desc",
+    "Angamiza Meli 10 za Rock (za maharamia zinahesabiwa) ukitumia Meli ya Kivita ya Crystal."
+  ],
+  [
+    "ACH_LANIUS_ADVANCED_name",
+    "Umahiri wa Mbinu za Kiwango cha Juu"
+  ],
+  [
+    "ACH_LANIUS_ADVANCED_desc",
+    "Kuwa na Udukuzi, Udhibiti wa Akili na Betri vikifanya kazi kwa wakati mmoja."
+  ]
+]

@@ -1,0 +1,242 @@
+[
+  [
+    "text_START_BEACON_ZOLTAN_4",
+    "Tady na zoltanském území jste daleko od domovského prostoru Federace a není jasné, zda úřadům ještě zbývá nějaká dobrá vůle. Přesto musíte pokračovat vpřed."
+  ],
+  [
+    "text_STORE_ZOLTAN_1",
+    "Zoltany fascinují jiné druhy a zřídili si tu cosi jako obchod s mimozemskými drobnostmi. Proč se nepodívat?"
+  ],
+  [
+    "text_STORE_ZOLTAN_2",
+    "Ozve se lidská loď: „Přátelé! Prosím, není nic, co nemám, a není nic žádoucího, co nedokážu sehnat. Nechcete se porozhlédnout po mém obchodě?“"
+  ],
+  [
+    "text_STORE_ZOLTAN_3",
+    "Zdejší posádka kudlanek se zabydlela v břiše dávno mrtvé vesmírné velryby. Nejspíš je to jediný způsob, jak mohou nepozorovaně provozovat svůj černý trh. Stojí to za prohlídku?"
+  ],
+  [
+    "text_ZOLTAN_PIRATE_1",
+    "„Nouze, všem lodím v dosahu, jsme pod útokem!“ Frekvence odpovídá blízké zoltanské lodi. Zamíříte k jejímu pronásledovateli. Váš zásah si vyloží jako pokyn ke skoku pryč. Zbabělci."
+  ],
+  [
+    "text_ZOLTAN_PIRATE_2",
+    "Přiskočíte právě včas, abyste viděli přetížení pohonu FTL zoltanské lodi. Její kapitán vás v posledních chvílích života prosí, abyste nezasahovali, ale už je pozdě: útočník se už vrhl na vás!"
+  ],
+  [
+    "text_ZOLTAN_PIRATE_3",
+    "Navzdory opatřením začali piráti napadat místní zoltanské osady po celém sektoru. Jedna taková pirátská loď vás spatří a vyrazí do útoku."
+  ],
+  [
+    "text_ZOLTAN_PIRATE_4",
+    "Loď s pirátským označením požaduje vaši kapitulaci. Jsou to smutné časy, když piráti sužují i zoltanský prostor. Pochybujete, že tihle hlupáci budou někomu chybět."
+  ],
+  [
+    "text_ZOLTAN_PIRATE_5",
+    "Spatříte pirátskou loď vybírající malý zoltanský křižník. Všimnou si vás a zaútočí, než se váš pohon FTL stihne znovu nabít."
+  ],
+  [
+    "text_ZOLTAN_PIRATE_6",
+    "Přiskočíte právě včas, abyste viděli přetížení pohonu FTL zoltanské lodi. V posledních chvílích vás prosí, abyste nezasahovali, ale už je pozdě: útočník se už vrhl na vás!"
+  ],
+  [
+    "text_ZOLTAN_PIRATE_7",
+    "Loď s pirátským označením požaduje vaši kapitulaci. Jsou to smutné časy, když piráti sužují i zoltanský prostor. Pochybujete, že tihle hlupáci budou někomu chybět."
+  ],
+  [
+    "text_ZOLTAN_SURRENDER_1",
+    "„Ano, ano, schopnost vašeho druhu páchat násilí jste předvedli opravdu důkladně, výborně. Když vaše úsilí odměníme, budete obtěžovat někoho jiného?“"
+  ],
+  [
+    "text_ZOLTAN_SURRENDER_2",
+    "Nepřátelská loď se ozve. Na obrazovce vidíte její můstek zasypávaný jiskrami z porouchaného vybavení. Lze bezpečně předpokládat, že se chtějí vzdát. Přijmout jejich nabídku?"
+  ],
+  [
+    "text_ZOLTAN_SURRENDER_3",
+    "Spojaři hlásí, že zoltané vysílají na všech frekvencích. Na obrazovce se objeví kapitán a řekne: „Ano, nepřekvapuje mě to, váš druh sotva vypadá osvíceně. Dobrá. Vezměte si, co chcete.“"
+  ],
+  [
+    "text_ZOLTAN_SURRENDER_4",
+    "Ozve se zoltanský kapitán a mumlá něco o tom, že vás pohraniční hlídka jednoho dne dostihne. Vás víc zajímá jeho nabídka kapitulace."
+  ],
+  [
+    "text_ZOLTAN_SURRENDER_5",
+    "„Předpokládali jsme, že inteligence vašeho druhu je přímo úměrná vaší hrubé síle. Vzdáváme se.“"
+  ],
+  [
+    "text_ZOLTAN_SURRENDER_6",
+    "„Přemohli jste nás. Kéž by váš druh věnoval úsilí zlepšování galaxie místo své vojenské moci.“"
+  ],
+  [
+    "event_CONTACT_PIRATE_SALESMAN_c1_choice",
+    "Připojit se k lodi."
+  ],
+  [
+    "event_CONTACT_PIRATE_SALESMAN_c2_choice",
+    "Zdá se to nebezpečné, odletět."
+  ],
+  [
+    "event_CONTACT_PIRATE_SALESMAN_c2_text",
+    "Jakmile začnete s lodí couvat, pirát odhalí skrytou výzbroj a začne vás pronásledovat. Abyste unikli, budete s ním muset bojovat!"
+  ],
+  [
+    "event_CONTACT_PIRATE_SALESMAN_c3_choice",
+    "(Slimák) „Kapitáne, můžeme se připojit, ale cítím, že bychom měli počítat s nákupem…“"
+  ],
+  [
+    "event_CONTACT_PIRATE_SALESMAN_c4_choice",
+    "(Hackování) Před připojením vyřadit jejich zbraňový systém."
+  ],
+  [
+    "event_CONTACT_PIRATE_SALESMAN_c4_text",
+    "Jakmile váš hackovací systém dokončí práci, ozve se volání: „Co jste to udělali!? Lodím Federace se nedá věřit! Tady máte své ‚běžné mýtné‘. Měl bych vážně obchodovat jinde, vy špíno.“"
+  ],
+  [
+    "event_CONTACT_PIRATE_SALESMAN_text",
+    "Loď odpoví: „Ano, máme bohaté zásoby! Pojďte na palubu a prohlédněte si naše zboží!“"
+  ],
+  [
+    "event_DEMO_END_text",
+    "Gratulujeme, dospěli jste na konec výcvikové simulace! V poslední lekci si vyzkoušíte, jaké to je být zničeni silnějším nepřítelem. Tohle je nedokončená verze nejmocnější lodi povstalecké flotily, přesto by na zničení vaší ubohé lodi měla stačit. A vypnuli jsme vám i motory, takže nemá cenu pokoušet se o útěk."
+  ],
+  [
+    "event_DOCK_BOMB_SALESMAN_c1_choice",
+    "Koupit nějaké rakety."
+  ],
+  [
+    "event_DOCK_BOMB_SALESMAN_c2_choice",
+    "Koupit odpalovač bomb."
+  ],
+  [
+    "event_DOCK_BOMB_SALESMAN_c3_choice",
+    "Koupit raketovou zbraň."
+  ],
+  [
+    "event_DOCK_BOMB_SALESMAN_c4_choice",
+    "Nic nekupovat."
+  ],
+  [
+    "event_DOCK_BOMB_SALESMAN_c4_text",
+    "„Ach, to mě mrzí! Šťastnou cestu.“ Jakmile se vrátíte ke kormidlu, otřese vaší lodí série výbuchů. Pirátská loď zapnula zbraně!"
+  ],
+  [
+    "event_DOCK_BOMB_SALESMAN_text",
+    "Na palubě vás přivítá člověk v přepychovém obleku. „Vítejte na mé lodi! Specializujeme se na výbušniny všeho druhu. Mohu vám nějaké nabídnout?“"
+  ],
+  [
+    "event_DOCK_DRONE_SALESMAN_c1_choice",
+    "Koupit nějaké součástky dronů."
+  ],
+  [
+    "event_DOCK_DRONE_SALESMAN_c2_choice",
+    "Koupit schéma dronu."
+  ],
+  [
+    "event_DOCK_DRONE_SALESMAN_c3_choice",
+    "Koupit vylepšení systému dronů."
+  ],
+  [
+    "event_DOCK_DRONE_SALESMAN_c6_choice",
+    "Nic nekupovat."
+  ],
+  [
+    "event_DOCK_DRONE_SALESMAN_c6_text",
+    "„Ach, to mě mrzí! Šťastnou cestu.“ Jakmile se vrátíte ke kormidlu, otřese vaší lodí série výbuchů. Pirátská loď zapnula zbraně! Dostanete zprávu: „Neměli byste plýtvat cizím časem, kapitáne!“"
+  ],
+  [
+    "event_DOCK_DRONE_SALESMAN_text",
+    "Na palubě vás přivítá člověk v přepychovém obleku. „Vítejte na mé lodi! Specializujeme se na drony všeho druhu. Mohu vám nějaké nabídnout?“"
+  ],
+  [
+    "event_EMPTY_STATION2_CLONE_1_text",
+    "Naklonovaná osoba je nesmírně zmatená, ale když se pokusíte vysvětlit situaci, uklidní se. Nemá jiné možnosti, a tak nabídne, že bude nějakou dobu pracovat na vaší lodi."
+  ],
+  [
+    "event_EMPTY_STATION2_CLONE_2_text",
+    "Naklonovaná osoba je nesmírně zmatená, ale zdá se, že svou novou situaci přijímá. Nemá jiné možnosti, a tak nabídne, že bude nějakou dobu pracovat na vaší lodi."
+  ],
+  [
+    "event_EMPTY_STATION2_CLONE_3_text",
+    "Naklonovaná osoba se objeví v šíleném záchvatu zuřivosti a odmítá se uklidnit. Nemáte jinou možnost než bojovat."
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_1_text",
+    "Při přiblížení se ukáže, že stanice je jen prázdná skořápka. Užitečné materiály z ní někdo odnesl už dávno."
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_2_text",
+    "Opatrně se přiblížíte, ale žádné nebezpečí neodhalíte. Zřejmě šlo o malou odpočinkovou zastávku, která byla před nějakou dobou opuštěna. Vezmete si těch pár zásob, které najdete."
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_3_text",
+    "Při bližším průzkumu se zdá, že velká část trupu je zničená. Vezmete si těch pár zásob, které najdete."
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_4_c1_choice",
+    "(Klonovací komora) Pátrat po zachované bance DNA."
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_4_c1_text",
+    "Přestože klonovací zařízení už nefunguje, zjistíte, že ve frontě na klonování někdo čekal. Přenesete jeho data do své klonovací komory a po nějaké době je tělo této osoby znovu vytvořeno."
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_4_c2_choice",
+    "Rozebrat stroje na šrot."
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_4_c2_text",
+    "Vezmete, co se dá, a připravíte se pokračovat dál."
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_4_text",
+    "Na stanici je chaos. Najdete částečně zachovalou klonovací komoru, ale nic jiného zřejmě nefunguje."
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_5_text",
+    "Připojíte se ke stanici, abyste se podívali dovnitř. Sotva však otevřete přechodovou komoru, vtrhnou dovnitř piráti. Skenery mezitím zachytí dosud nezjištěnou pirátskou loď blížící se k útoku!"
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_6_text",
+    "Připojíte se ke stanici, abyste se podívali dovnitř. Sotva však otevřete přechodovou komoru, vtrhnou dovnitř piráti. Na můstku se mezitím rozezní několik varovných signálů. Piráti zapnuli vzdálený planetární obranný systém a ten zaměřuje vaši loď!"
+  ],
+  [
+    "event_EMPTY_STATION2_c1_choice",
+    "Přiblížit se a prozkoumat stanici."
+  ],
+  [
+    "event_EMPTY_STATION2_c2_choice",
+    "Zůstat poblíž majáku."
+  ],
+  [
+    "event_EMPTY_STATION2_c2_text",
+    "Rozhodnete se, že průzkum nestojí za ten čas."
+  ],
+  [
+    "event_FUELING_STATION_BLOW_1_text",
+    "Podaří se vám bezpečně doplnit palivo a vzdálit se, než stanice vybuchne."
+  ],
+  [
+    "event_FUELING_STATION_BLOW_2_text",
+    "Právě když se připojíte k doplnění paliva, stanice vzplane a vybuchne. Vznítí se i vaše vlastní zásoba paliva, čímž přijdete o drahocenné palivo a vaše loď utrpí škody."
+  ],
+  [
+    "event_FUELING_STATION_IGNORE_1_text",
+    "Když se chystáte opustit soustavu, na skenerech se náhle objeví pirátská loď. Zdá se, že se pokoušela využít plošinu jako návnadu!"
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_1_c1_choice",
+    "Přijmout nabídku."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_1_c2_choice",
+    "Odmítnout nabídku."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_1_text",
+    "Plošina předloží nabídku."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_2_c1_choice",
+    "Ukrást palivo."
+  ]
+]

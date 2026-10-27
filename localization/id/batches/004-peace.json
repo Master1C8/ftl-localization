@@ -1,0 +1,182 @@
+[
+  [
+    "name_Envoy",
+    "Utusan"
+  ],
+  [
+    "text_REBEL_1",
+    "Kapal Anda dihubungi. \"Akhirnya kami menemukanmu. Bersiaplah mati!\""
+  ],
+  [
+    "text_REBEL_10",
+    "Sebuah kapal Pemberontak menjaga suar ini. Anda memerintahkan pengejaran dan bersiap menambah satu lagi korban musuh."
+  ],
+  [
+    "text_REBEL_2",
+    "Sebuah kapal kecil Pemberontak berlabuh di stasiun kecil. Anda berusaha tidak mencolok, tetapi kapal itu melihat Anda. Nyalakan senjata!"
+  ],
+  [
+    "text_REBEL_3",
+    "Sebuah kapal Pemberontak berpatroli di wilayah ini. Begitu Anda tiba, kapal itu mulai menyerang."
+  ],
+  [
+    "text_REBEL_4",
+    "Sebuah kapal Pemberontak menghubungi Anda: \"Sampah Federasi! Sudah lama kami menunggu saat ini!\""
+  ],
+  [
+    "text_REBEL_5",
+    "Anda menerima transmisi: \"Maaf, Kapten. Ini bukan masalah pribadi, tetapi kami menjalankan perintah.\" Senjata kapal Pemberontak itu siap menembak."
+  ],
+  [
+    "text_REBEL_6",
+    "Saat Anda menyadari adanya kapal Pemberontak di balik suar, sudah terlambat untuk menghindari pertempuran."
+  ],
+  [
+    "text_REBEL_7",
+    "Sebuah kapal Pemberontak menghubungi Anda. \"Kami tidak berperang hanya untuk membiarkan satu kapal Federasi menghancurkan impian kami akan galaksi yang lebih baik!\" Ia mengunci sasaran senjatanya."
+  ],
+  [
+    "text_REBEL_8",
+    "Sebuah kapal Pemberontak mendekat dengan hati-hati. \"Secara pribadi,\" kata kaptennya, \"aku lebih memilih tetap bersama Federasi. Tetapi aku seorang prajurit, Kapten, dan aku tak berguna tanpa perang untuk diperjuangkan. Aktifkan perisaimu!\""
+  ],
+  [
+    "text_REBEL_9",
+    "Sebuah kapal Pemberontak menghubungi Anda: \"Saat pemberontakan ini selesai, kau akan melihat dunia lebih aman yang kami ciptakan. Yah, kau tak akan sempat melihatnya, tetapi kau paham maksudku.\" Mereka menyiapkan senjata."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_deadCrew_text",
+    "Anda mulai melucuti kapal mereka dan tidak menemukan tanda bahwa mereka menjalankan misi selain misi perdamaian. Mungkin Anda terlalu gegabah."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_destroyed_text",
+    "Anda tak bisa mengusir sedikit rasa bersalah saat menggeledah puing-puing. Itu mungkin jebakan... bukan?"
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c1_choice",
+    "Habisi mereka."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c1_text",
+    "Anda melanjutkan serangan."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c2_choice",
+    "Biarkan mereka pergi."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c2_text",
+    "Anda mematikan senjata dan, beberapa saat kemudian, kapal itu tertatih-tatih menjauh. Mereka menolak segala komunikasi. Anda tak bisa mengusir sedikit rasa bersalah."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_text",
+    "Mereka jelas tidak melawan. Anda yakin ingin menghancurkan mereka?"
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK2_destroyed_text",
+    "Anda mengalahkan penyerang, tetapi kapal perdamaian itu sudah melompat pergi di tengah kekacauan."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c1_choice",
+    "Serang."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c1_text",
+    "Anda menyalakan senjata dan bersiap bertarung."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_c1_choice",
+    "Galaksi ini luas. Kalian bisa mencari tempat lain untuk cita-cita kalian tanpa menyebabkan kehancuran ini."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_c1_text",
+    "\"Tidak! Kami tidak mau dibuang ke pelosok antariksa hanya karena kami tidak cocok dengan 'cita-cita Federasi' kalian!\" Mereka menyerbu."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_c2_choice",
+    "Kemajuan sejati hanya dapat dicapai tanpa pertumpahan darah."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_c2_text",
+    "Mendadak semua tanda keberadaan kapal Pemberontak memudar, dan armada Zoltan muncul mengelilingi kapal Anda. Kapten kapal yang Anda temui sebelumnya muncul di anjungan Anda."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_choice",
+    "\"Mungkin cita-cita kita bisa dipertemukan tanpa perang?\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_text",
+    "\"Cita-cita kita terlalu berbeda untuk dipertemukan semudah itu. Kau pikir ini bisa berakhir selain dengan perang?\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c2_choice",
+    "\"Menyerahlah. Pada akhirnya kehancuran kalian tak terelakkan. Sudah puluhan Pemberontak yang kami hancurkan sepanjang perjalanan.\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c2_text",
+    "Mereka memutus komunikasi dan langsung menyerang."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c3_choice",
+    "\"Pemberontakan kalian menyebabkan jutaan kematian. Keyakinan kalian memecah belah galaksi. Persatuan adalah satu-satunya pilihan!\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c3_text",
+    "\"Manusia diperlakukan 'setara' dengan alien dalam Federasi yang lemah. Pengorbanan MILIARAN nyawa alien ataupun manusia bisa dibenarkan jika dengan itu kami mencapai potensi penuh kami!\" Mereka menyerbu."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_choice",
+    "Coba hubungi mereka."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_text",
+    "Mereka membuka komunikasi: \"Aku tak bisa membayangkan ucapan apa pun darimu yang bisa menyelamatkanmu. Pemberontakan ini harus menghancurkan mereka yang masih setia kepada Federasi yang sudah usang.\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_text",
+    "Anda tiba di lokasi yang ditunjukkan Zoltan pencinta damai itu, tetapi satu-satunya yang ada di dekat sini adalah kapal Pemberontak yang melaju mendekat! \"Kami menemukanmu! Kali ini kau tak akan lolos!\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_ATTACK_1_text",
+    "Anda mengisi daya senjata. Ini seharusnya tidak sulit."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_ATTACK_2_text",
+    "Tepat saat Anda bersiap menyerang, Anda mendeteksi jejak lompatan di dekat sini. Sebuah kapal pertahanan Zoltan datang membantu mereka!"
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_REWARD_1_text",
+    "\"Meskipun cara kalian kasar dan jelas tidak efektif, kalian terbukti sungguh merenungkan pertemuan kita sebelumnya. Jika kapal kalian mencerminkan kesediaan Federasi untuk menyesuaikan diri, kami akan membantu perjuangannya sebisa kami. Teknologi ini seharusnya membantu misi kalian.\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_REWARD_2_text",
+    "\"Meskipun cara kalian kasar dan jelas tidak efektif, kalian terbukti sungguh merenungkan pertemuan kita sebelumnya. Jika kapal kalian mencerminkan kesediaan Federasi untuk menyesuaikan diri, kami akan membantu perjuangannya sebisa kami. Aku sendiri akan membantu.\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c1_choice",
+    "Serang mereka."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c2_c1_text",
+    "Mereka mengakhiri pembicaraan: \"Tolong sebarkan ajaran pencerahan kepada mereka yang belum mendengarnya. Setelah itu, hubungi saudara-saudara kami.\" Mereka mengirim koordinat orang-orang yang mereka sebut \"saudara\" itu."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c2_choice",
+    "Dengarkan mereka sampai selesai."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c2_text",
+    "Mereka melanjutkan. \"Kami menganggap kebisuan kalian sebagai perenungan yang penuh minat.\" Mereka berbicara panjang lebar tentang perdamaian dan keharmonisan, tetapi entah ajaran itu melampaui akal Anda yang sederhana atau semuanya hanya omong kosong."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c3_choice",
+    "Pergi."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c3_text",
+    "Galaksi sedang berperang. Tak ada waktu untuk membicarakan perdamaian. Anda membiarkan panggilan mereka tak terjawab dan mengisi daya penggerak lompatan."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_text",
+    "Sebuah kapal angkut Zoltan tanpa senjata perlahan menuju suar ini. Mereka menghubungi Anda: \"Kami utusan perdamaian Zoltan. Kami tidak membawa senjata ataupun perisai dan mengandalkan belas kasih pihak lain untuk menyampaikan pesan kami.\""
+  ]
+]

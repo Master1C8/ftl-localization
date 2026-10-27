@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "locale": "fil",
+  "status": "reviewed",
+  "supplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "glossarySha256": "8a6c677a07c479979e61e483a0f2072fbb51232a795b5130c3fbf096c6b5cb44",
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "high",
+  "cases": [
+    {
+      "id": "ftl-humanitis-cult-wordplay",
+      "reviewed": true,
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[350]/text()",
+          "target": "May nakasalubong kang barkong sibilyan ng mga Tao na naghahandang umalis sa sektor. Nagpadala sila sa iyo ng mensahe, \"Aalis na kami rito! May kultong kung anu-ano ang pinagsasabi tungkol sa pagkalat ng sakit na Taoitis. Sapilitan silang sumakay sa barko namin at sinubukang buksan ang lahat ng aming airlock habang sumisigaw ng, \"Mapadalisay kayo!\" Wala na bang ligtas na lugar?\""
+        }
+      ],
+      "understandingAndEffect": "Taoitis combines the approved Human-species word Tao with disease suffix -itis. It is the cult’s invented accusation inside the civilians’ report, not a narrator-confirmed diagnosis. The purging demand remains a religious threat.",
+      "identityAndAdapterContract": "Display-only replacement for text_NOTHING_LANIUS_6 in NOTHING_LANIUS textList[3], called by the identically named event. Preserve repeated weighted list entries, XML IDs and controls. No runtime adapter change.",
+      "positiveAcceptance": "Human civilians report forced boarding by the cult and an attempt to open all their airlocks; the fictional disease name evokes Human + disease.",
+      "negativeAcceptance": "Do not confirm disease, reverse the boarding agency, complete the attempted opening, reduce all-airlocks to one or lose the Human wordplay.",
+      "runtimeStatus": "not-run"
+    }
+  ],
+  "sourceFindingDisposition": {
+    "TH-SOURCE-001": "adjudicated: preserve pinned English and original controls; native pursuit-sign interpretation remains unverified"
+  },
+  "authoredPairFile": "localization/fil/batches/041-special-humanitis-supplement.json",
+  "integration": "Integrated exact accepted wording after primary 13-case decisions-check passed.",
+  "immediateEditReason": "The initial purge shout could read as a factual statement. Mapadalisay kayo! expresses the cult’s wish/demand for purification.",
+  "batchSha256": "5aba2d1b2b4b5b30dcc5421ecfd3c2daecb4fa259effd34ba5c150bf996dc6ef"
+}

@@ -1,0 +1,402 @@
+[
+  [
+    "ship_list_button",
+    "СПИСОК"
+  ],
+  [
+    "ship_random_button",
+    "ВИПАДКОВИЙ КОРАБЕЛЬ"
+  ],
+  [
+    "typebutton_a",
+    "A"
+  ],
+  [
+    "typebutton_b",
+    "B"
+  ],
+  [
+    "typebutton_c",
+    "C"
+  ],
+  [
+    "ship_showrooms_button",
+    "ПОКАЗАТИ КІМНАТИ"
+  ],
+  [
+    "ship_hiderooms_button",
+    "СХОВАТИ КІМНАТИ"
+  ],
+  [
+    "crewbox_customize",
+    "НАЛАШТУВАТИ"
+  ],
+  [
+    "crewbox_rename",
+    "ПЕРЕЙМЕНУВАТИ"
+  ],
+  [
+    "crewbox_accept",
+    "ПРИЙНЯТИ"
+  ],
+  [
+    "shiplist_title",
+    "ВИБЕРІТЬ КОРАБЕЛЬ"
+  ],
+  [
+    "typebutton_type_a",
+    "ТИП A"
+  ],
+  [
+    "typebutton_type_b",
+    "ТИП B"
+  ],
+  [
+    "typebutton_type_c",
+    "ТИП C"
+  ],
+  [
+    "no_type_c",
+    "Немає типу C"
+  ],
+  [
+    "shiplist_accept_button",
+    "ПРИЙНЯТИ"
+  ],
+  [
+    "alt_unlock_crystal",
+    "Здолайте Флагман на кораблях типів A і B усіх інших моделей (крім крейсера ланіусів)"
+  ],
+  [
+    "unidentified",
+    "Невпізнаний крейсер"
+  ],
+  [
+    "status_hull",
+    "КОРПУС"
+  ],
+  [
+    "status_shields",
+    "ЩИТИ"
+  ],
+  [
+    "button_jump",
+    "СТРИБОК"
+  ],
+  [
+    "ftl_drive",
+    "Надсвітловий двигун"
+  ],
+  [
+    "ftl_charging",
+    "ЗАРЯДЖАННЯ"
+  ],
+  [
+    "ftl_ready",
+    "ГОТОВО!"
+  ],
+  [
+    "button_store",
+    "КРАМНИЦЯ"
+  ],
+  [
+    "button_options",
+    "НАЛАШТУВАННЯ"
+  ],
+  [
+    "button_pause",
+    "ПАУЗА"
+  ],
+  [
+    "button_autofire",
+    "АВТОВОГОНЬ"
+  ],
+  [
+    "button_lockdown",
+    "БЛОКАДА"
+  ],
+  [
+    "weapons_label",
+    "ЗБРОЯ"
+  ],
+  [
+    "drones_label",
+    "ДРОНИ"
+  ],
+  [
+    "subsystems_label",
+    "ПІДСИСТЕМИ"
+  ],
+  [
+    "miss",
+    "ПРОМАХ"
+  ],
+  [
+    "resist",
+    "ОПІР"
+  ],
+  [
+    "paused",
+    "ПАУЗА"
+  ],
+  [
+    "auto_paused",
+    "АВТОПАУЗА"
+  ],
+  [
+    "auto_paused_text",
+    "Гра продовжиться після завершення дії"
+  ],
+  [
+    "paused_crew",
+    "ВИБІР ЕКІПАЖУ"
+  ],
+  [
+    "paused_crew_text",
+    "Проведіть пальцем, щоб вибрати кількох членів екіпажу"
+  ],
+  [
+    "paused_door",
+    "КЕРУВАННЯ ДВЕРИМА"
+  ],
+  [
+    "paused_door_text",
+    "Торкайтеся або проводьте пальцем, щоб відкривати й закривати двері"
+  ],
+  [
+    "paused_hacking",
+    "ЗЛОМ"
+  ],
+  [
+    "paused_hacking_text",
+    "Торкніться кімнати, щоб відправити дрона злому"
+  ],
+  [
+    "paused_mind",
+    "КОНТРОЛЬ РОЗУМУ"
+  ],
+  [
+    "paused_mind_text",
+    "Торкніться ворога, щоб тимчасово переманити на свій бік"
+  ],
+  [
+    "paused_room",
+    "ВИБІР КІМНАТИ"
+  ],
+  [
+    "paused_room_text",
+    "Торкніться кімнати, щоб вибрати пункт призначення"
+  ],
+  [
+    "paused_targeting",
+    "ПРИЦІЛЮВАННЯ"
+  ],
+  [
+    "paused_targeting_text",
+    "Торкніться кімнати, щоб вибрати ціль"
+  ],
+  [
+    "paused_targeting_text_beam",
+    "Торкніться й проведіть пальцем, щоб вибрати ділянку ураження"
+  ],
+  [
+    "paused_teleport",
+    "ТЕЛЕПОРТАЦІЯ"
+  ],
+  [
+    "paused_teleport_text_in",
+    "Торкніться кімнати ворожого корабля, щоб повернути членів екіпажу з неї"
+  ],
+  [
+    "paused_teleport_text_out",
+    "Торкніться кімнати ворожого корабля, щоб відправити туди абордажну групу"
+  ],
+  [
+    "warning_warning",
+    "УВАГА!"
+  ],
+  [
+    "warning_in_danger",
+    "У НЕБЕЗПЕЦІ"
+  ],
+  [
+    "warning_environment_danger",
+    "НЕБЕЗПЕКА!"
+  ],
+  [
+    "warning_pds_allies",
+    "СОЮЗНИКИ!"
+  ],
+  [
+    "warning_oxygen",
+    "МАЛО O2!"
+  ],
+  [
+    "warning_clone_off_1",
+    "КЛОНУВАННЯ ВИМКНЕНО"
+  ],
+  [
+    "warning_clone_off_2",
+    "ЕКІПАЖ ПОМИРАЄ!"
+  ],
+  [
+    "warning_engine",
+    "ДВИГУНИ В КРИТИЧНОМУ СТАНІ"
+  ],
+  [
+    "warning_hull_75",
+    "КОРПУС: 75%"
+  ],
+  [
+    "warning_hull_50",
+    "КОРПУС: 50%"
+  ],
+  [
+    "warning_hull_25",
+    "КОРПУС У КРИТИЧНОМУ СТАНІ"
+  ],
+  [
+    "warning_shields",
+    "ЩИТИ В КРИТИЧНОМУ СТАНІ"
+  ],
+  [
+    "warning_no_missiles",
+    "НЕМАЄ РАКЕТ"
+  ],
+  [
+    "warning_no_drones",
+    "НЕМАЄ ДРОНІВ"
+  ],
+  [
+    "warning_ftl_charging",
+    "ВОРОГ ЗАРЯДЖАЄ НАДСВІТЛОВИЙ ДВИГУН"
+  ],
+  [
+    "warning_ftl_delayed",
+    "НАДСВІТЛОВИЙ СТРИБОК ВОРОГА ЗАТРИМАНО"
+  ],
+  [
+    "warning_ftl_imminent",
+    "НЕЗАБАРОМ СТРИБОК"
+  ],
+  [
+    "target_window",
+    "ЦІЛЬ"
+  ],
+  [
+    "neutral",
+    "Нейтральний"
+  ],
+  [
+    "hostile",
+    "Ворожий"
+  ],
+  [
+    "engines_hacked",
+    "Двигуни зламано"
+  ],
+  [
+    "pilot_hacked",
+    "Пілотування зламано"
+  ],
+  [
+    "oxygen_hacked",
+    "Кисневу систему зламано"
+  ],
+  [
+    "ion_intruder",
+    "Іонний диверсант"
+  ],
+  [
+    "crew_repair_drone",
+    "Ремонтний дрон"
+  ],
+  [
+    "anti_person_drone",
+    "Протипіхотний дрон"
+  ],
+  [
+    "boarder_drone",
+    "Абордажний дрон"
+  ],
+  [
+    "hacking_tooltip",
+    "Не можна обрати ціллю. Дрон злому."
+  ],
+  [
+    "repair_tooltip",
+    "Не можна обрати ціллю. Дрон ремонту корабля."
+  ],
+  [
+    "boarding_tooltip",
+    "Не можна обрати ціллю. Абордажний дрон."
+  ],
+  [
+    "shield_tooltip",
+    "Не можна обрати ціллю. Надзаряджувач щита."
+  ],
+  [
+    "map_title",
+    "МАПА МАЯКІВ"
+  ],
+  [
+    "map_sector",
+    "СЕКТОР"
+  ],
+  [
+    "map_icon_base",
+    "БАЗА"
+  ],
+  [
+    "map_icon_distress",
+    "ЛИХО"
+  ],
+  [
+    "map_icon_exit",
+    "ВИХІД"
+  ],
+  [
+    "map_icon_quest",
+    "ЗАВДАННЯ"
+  ],
+  [
+    "map_icon_repair",
+    "РЕМОНТ"
+  ],
+  [
+    "map_icon_store",
+    "КРАМНИЦЯ"
+  ],
+  [
+    "button_nextsector",
+    "НАСТУПНИЙ СЕКТОР"
+  ],
+  [
+    "button_wait",
+    "ЧЕКАТИ"
+  ],
+  [
+    "button_distress_off",
+    "ВИМК."
+  ],
+  [
+    "button_distress_on",
+    "УВІМК."
+  ],
+  [
+    "map_nofuel",
+    "НЕМАЄ ПАЛИВА"
+  ],
+  [
+    "map_waiting",
+    "Очікування..."
+  ],
+  [
+    "sector_title",
+    "МАПА СЕКТОРІВ"
+  ],
+  [
+    "sector_legend_civilian",
+    "Цивільний"
+  ]
+]

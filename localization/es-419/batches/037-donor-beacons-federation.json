@@ -1,0 +1,302 @@
+[
+  [
+    "event_DONOR_BLACK_RAVEN_SLUG_1_text",
+    "La mirada de tu tripulante babosa se vuelve vidriosa mientras los dos telépatas se concentran. Solo puedes preguntarte qué ocurre. Poco después, tu camarada gruñe de dolor y se desploma en el suelo, sin poder reaccionar. Nights responde: \"¡Ja! ¡Hará falta másss que essso para derrotarme! ¡Que empiece la verdadera batalla!\"."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_SLUG_2_text",
+    "La mirada de tu tripulante babosa se vuelve vidriosa mientras los dos telépatas se concentran. No puedes hacer nada para ayudar, pero poco después tu camarada sale del aturdimiento y parece haber ganado."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_c1_choice",
+    "Aceptar su desafío."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_c2_choice",
+    "Rechazar."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_c3_choice",
+    "(Tripulante babosa) Participar en un duelo mental."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_choice",
+    "No."
+  ],
+  [
+    "event_DONOR_MANTIS_CHASE2_c1_text",
+    "\"¡TÚ otra vez no! ¿Sabes cuánto me van a costar estas reparaciones? Es hora de sacar la artillería pesada\"."
+  ],
+  [
+    "event_DONOR_MANTIS_CHASE2_text",
+    "Alcanzas a la nave mantis que había escapado, ¡solo para ver cómo trasladan a su tripulación a una nave aún más grande!"
+  ],
+  [
+    "event_DONOR_MANTIS_CHASE_text",
+    "Una impresionante nave mantis te contacta de inmediato: \"Tu nave sería un magnífico trofeo. ¡Prepárate para la batalla!\"."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_1_text",
+    "El hedor a muerte y descomposición te rodea. Las lecturas de señales de vida debían de estar fallando, porque dudas mucho que algo pueda seguir vivo aquí. Regresas rápidamente a la nave."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_2_text",
+    "Hay cadáveres humanos por toda la estación. Encuentras el origen de la señal: una única persona sobreviviente que se encerró en un armario de almacenamiento. Regresas rápidamente a la nave con ella y esperas que pueda recuperarse lo suficiente para ser de alguna utilidad."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_c1_text",
+    "Tu tripulante insiste en que lo dejes atrás para no poner en peligro al resto. Sabes que tiene razón y te apresuras a volver a la nave."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_c1_c0_clone",
+    "Detienes la formación del clon de tu tripulante, pues sabes que la enfermedad persistiría en su siguiente vida."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_c2_choice",
+    "(Enfermería mejorada) Intentar curar la enfermedad."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_c2_text",
+    "Tu avanzado equipo médico logra aislar la causa del problema y administrar un antídoto. Faltó poco."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_text",
+    "El hedor a muerte y descomposición te rodea. De pronto, alguien de tu tripulación se dobla y empieza a tener arcadas violentas. Alguna enfermedad debe de haber acabado con la estación. Te retiras hacia la nave, pero parece que tu tripulante no sobrevivirá."
+  ],
+  [
+    "event_DONOR_PLAGUE_c1_choice",
+    "Abordar la estación y buscar sobrevivientes."
+  ],
+  [
+    "event_DONOR_PLAGUE_c2_choice",
+    "Recuperar chatarra de los escombros."
+  ],
+  [
+    "event_DONOR_PLAGUE_c2_text",
+    "Mientras esperas a que se cargue el motor FTL, recorres el borde de la estación y recoges algo de chatarra."
+  ],
+  [
+    "event_DONOR_PLAGUE_text",
+    "Llegas cerca de una estación espacial dañada y deteriorada. Parece abandonada, pero detectas débiles señales de vida a bordo."
+  ],
+  [
+    "event_DONOR_PONY_PEACE_1_text",
+    "Ninguno de tus intentos de comunicación parece funcionar: solo te miran en silencio. Cuando te preparas para irte, una de las criaturas se acerca al galope y te empuja con fuerza para alejarte de la nave. Parece querer que la sigas. Al final, te guían hasta los restos de una antigua nave engi estrellada. ¡Dentro logras encontrar y reactivar a una persona engi!"
+  ],
+  [
+    "event_DONOR_PONY_PEACE_2_text",
+    "Intentas comunicarte de todas las formas posibles, pero se quedan ahí, juzgándote en silencio con sus grandes ojos inexpresivos. Te preparas para partir."
+  ],
+  [
+    "event_DONOR_PONY_SELL_1_text",
+    "Las criaturas, aparentemente dóciles, se vuelven violentas en cuanto revelas tus intenciones hostiles. Su estampida bien organizada te obliga a sacar las armas y retirarte hacia la lanzadera de forma apresurada y caótica."
+  ],
+  [
+    "event_DONOR_PONY_SELL_2_c0_clone",
+    "El clon de la persona de tu tripulación que fue pisoteada ya está listo cuando regresas a la nave."
+  ],
+  [
+    "event_DONOR_PONY_SELL_2_text",
+    "Las criaturas, aparentemente dóciles, se vuelven violentas en cuanto muestras tus intenciones hostiles. Se lanzan en estampida con una fuerza aterradora y pisotean a alguien de tu tripulación antes de que puedas reaccionar. Te abres paso a la fuerza hasta la lanzadera y te preparas para saltar."
+  ],
+  [
+    "event_DONOR_PONY_c1_c1_choice",
+    "Intentar comunicarse pacíficamente."
+  ],
+  [
+    "event_DONOR_PONY_c1_c2_choice",
+    "Llevar algunas criaturas a bordo para venderlas."
+  ],
+  [
+    "event_DONOR_PONY_c1_c3_choice",
+    "Irse."
+  ],
+  [
+    "event_DONOR_PONY_c1_c3_text",
+    "No es momento para la exobiología. Regresas a la nave."
+  ],
+  [
+    "event_DONOR_PONY_c1_c4_c1_text",
+    "Sigues sus indicaciones y descubres una antigua nave engi. Dentro encuentras a una persona engi desactivada y desvías energía de tu lanzadera para reanimarla. Al cabo de un rato, se reinicia, se reconstruye y ofrece unirse a tu tripulación."
+  ],
+  [
+    "event_DONOR_PONY_c1_c4_choice",
+    "(Tripulante babosa) Intentar comunicarse por telepatía."
+  ],
+  [
+    "event_DONOR_PONY_c1_c4_text",
+    "Después de un momento, tu tripulante te dice que son seres sencillos que disfrutan de una vida pacífica. Sin embargo, no es la primera vez que una nave aterriza aquí. Te informan de un lugar cercano donde se estrelló una nave."
+  ],
+  [
+    "event_DONOR_PONY_c1_choice",
+    "Investigar."
+  ],
+  [
+    "event_DONOR_PONY_c1_text",
+    "Aterrizas una pequeña lanzadera en una pradera enorme, cuyos únicos habitantes son unos pequeños animales de seis patas y colores vivos, parecidos a caballos. ¿Serán lo que detectaron los escáneres?"
+  ],
+  [
+    "event_DONOR_PONY_c2_choice",
+    "Ignorarlo."
+  ],
+  [
+    "event_DONOR_PONY_c2_text",
+    "Ignoras las lecturas y te preparas para seguir adelante."
+  ],
+  [
+    "event_DONOR_PONY_text",
+    "Los escáneres detectan formas de vida inteligentes en un planeta cercano. No hay ninguna coincidencia en la base de datos."
+  ],
+  [
+    "event_DUMMY_text",
+    "Marcador de prueba"
+  ],
+  [
+    "event_EQUIP_FULL_text",
+    "Tu nave está completamente equipada y ya no tiene espacio de carga. No te queda más remedio que convertir el objeto en chatarra."
+  ],
+  [
+    "event_ESCORT_BEACON_c1_choice",
+    "Guiarlos hasta su destino."
+  ],
+  [
+    "event_ESCORT_BEACON_c1_text",
+    "\"Toma esta chatarra como anticipo. Seguiremos las señales de tus saltos. Nos estás ayudando muchísimo\"."
+  ],
+  [
+    "event_ESCORT_BEACON_c2_choice",
+    "Rechazar."
+  ],
+  [
+    "event_ESCORT_BEACON_c2_text",
+    "\"Está bien... Si no vas en esa dirección, supongo que no hay nada que hacer. Esperaremos a la próxima nave\"."
+  ],
+  [
+    "event_ESCORT_BEACON_c3_choice",
+    "(Navegación FTL avanzada) Hacer que tu programa de navegación calcule una ruta y envíe las instrucciones a su nave."
+  ],
+  [
+    "event_ESCORT_BEACON_c3_text",
+    "\"Estamos recibiendo tu transmisión... Vaya, no sabía que se podían encadenar saltos con esta clase de nave. ¡Volveremos en un solo salto! Muchísimas gracias, acepta esto, por favor\"."
+  ],
+  [
+    "event_ESCORT_BEACON_text",
+    "Cuando llegas al lugar de la llamada de socorro, una nave civil te contacta: \"Gracias por responder a nuestra baliza. Nuestro sistema de navegación FTL se descontroló y no podemos trazar una ruta al depósito más cercano para repararlo. ¿Podrías guiarnos hasta allí?\"."
+  ],
+  [
+    "event_FAMILY_RETURN_1_text",
+    "Al parecer, la familia es dueña de una de las empresas mineras más valiosas del sector. Por traer a su hijo sano y salvo, el patriarca te ofrece una recompensa considerable."
+  ],
+  [
+    "event_FAMILY_RETURN_2_text",
+    "La familia de la persona sobreviviente es de recursos modestos, pero aun así consigue ofrecerte una recompensa por tu buena acción."
+  ],
+  [
+    "event_FAMILY_RETURN_3_text",
+    "Feliz por el regreso de su hijo, la familia del sobreviviente organiza la reparación del casco de tu nave como compensación."
+  ],
+  [
+    "event_FEDERATION_BASE_ASSIST_1_text",
+    "Llegas al sector y ves un pequeño puesto de avanzada bombardeado por un dron automático. ¡Debe de ser la base de la Federación de la que te hablaron!"
+  ],
+  [
+    "event_FEDERATION_PLANET_SIGNAL_LIST_1_text",
+    "Encuentras un puesto de avanzada secreto de la Federación. Por desgracia, se quedaron sin suministros, pero se apresuran a hablarte de otra base secreta. Te dan las coordenadas."
+  ],
+  [
+    "event_FEDERATION_PLANET_SIGNAL_LIST_2_text",
+    "Encuentras un puesto de avanzada oculto de la Federación. Te envían un mensaje: \"¡Rápido! ¡Acabamos de recibir noticias de otro puesto: los rebeldes lo descubrieron y lo están atacando! ¡Si sigues siendo leal a la Federación, ve a salvarlos!\"."
+  ],
+  [
+    "event_FEDERATION_PLANET_SIGNAL_LIST_3_text",
+    "Encuentras un puesto de avanzada secreto de la Federación... pero parece que los rebeldes llegaron antes. El lugar está vacío y se ven tenues manchas de sangre en los alojamientos. Encuentras el emisor de la señal cifrada y lo apagas antes de irte."
+  ],
+  [
+    "event_FEDERATION_PLANET_SIGNAL_LIST_4_text",
+    "Encuentras una pequeña reserva de suministros, seguramente dejada para las naves leales a la Federación que estén en problemas. Tomas todo lo que necesitas y dejas algo para los demás."
+  ],
+  [
+    "event_FEDERATION_PLANET_SIGNAL_LIST_5_text",
+    "Al acercarte a la señal, recibes un mensaje por un canal rebelde: \"Sabía que pescaríamos a algunos de la Federación con esta señal. ¡Prepárense para el abordaje, escoria!\"."
+  ],
+  [
+    "event_FEDERATION_PLANET_SIGNAL_c1_choice",
+    "Enviar un equipo a investigar."
+  ],
+  [
+    "event_FEDERATION_PLANET_SIGNAL_c2_choice",
+    "Podría ser una trampa. Sigamos adelante."
+  ],
+  [
+    "event_FEDERATION_PLANET_SIGNAL_text",
+    "Un planeta cercano transmite una señal cifrada de la Federación."
+  ],
+  [
+    "event_FINISH_BEACON_NEBULA_text",
+    "Esta baliza de largo alcance está casi oculta dentro de una nebulosa. Cuando se cargue el motor FTL, podrás saltar al siguiente sector."
+  ],
+  [
+    "event_FINISH_BEACON_text",
+    "Llegaste a la baliza de largo alcance. Cuando se cargue el motor FTL, podrás saltar al siguiente sector."
+  ],
+  [
+    "event_FLEET_EASY_BEACON_DLC_text",
+    "¡Encontraste la baliza de salida, pero los rebeldes llegaron primero! Debes sobrevivir el tiempo suficiente para poder saltar al siguiente sector."
+  ],
+  [
+    "event_FLEET_EASY_BEACON_text",
+    "¡Encontraste la baliza de salida, pero los rebeldes llegaron primero! Debes sobrevivir el tiempo suficiente para poder saltar al siguiente sector."
+  ],
+  [
+    "event_FLEET_EASY_DLC_text",
+    "La flota rebelde te encontró y un explorador cercano se dirige hacia ti para atacar. ¡Los cruceros a lo lejos te están disparando!"
+  ],
+  [
+    "event_FLEET_EASY_text",
+    "La flota rebelde te encontró y un explorador cercano se dirige hacia ti para atacar. ¡Los cruceros a lo lejos te están disparando!"
+  ],
+  [
+    "event_FLEET_HARD_text",
+    "La flota rebelde te encontró y un explorador cercano se dirige hacia ti para atacar. ¡Debes huir antes de que sus cruceros abran fuego!"
+  ],
+  [
+    "event_FRIENDLY_BEACON_c1_choice",
+    "Darles el combustible."
+  ],
+  [
+    "event_FRIENDLY_BEACON_c1_text",
+    "Les das el combustible."
+  ],
+  [
+    "event_FRIENDLY_BEACON_c2_choice",
+    "Disculparse, desearles suerte y seguir adelante."
+  ],
+  [
+    "event_FRIENDLY_BEACON_c2_text",
+    "\"Lo entendemos... Por favor, envíanos ayuda si encuentras a alguien de confianza\"."
+  ],
+  [
+    "event_FUEL_ESCAPE_ASTEROIDS_text",
+    "Mientras esperabas, lograste salir del campo de asteroides usando solo los motores de impulso."
+  ],
+  [
+    "event_FUEL_ESCAPE_STORM_text",
+    "La tormenta iónica se disipó y dejó tu nave en paz mientras esperas ayuda."
+  ],
+  [
+    "event_FUEL_ESCAPE_SUN_text",
+    "Mientras esperabas ayuda, agotaste la poca energía que te quedaba para alejarte del sol hasta una distancia segura."
+  ],
+  [
+    "event_FUEL_FOR_DRONE_c1_choice",
+    "Aceptar la oferta."
+  ],
+  [
+    "event_FUEL_FOR_DRONE_c2_choice",
+    "Rechazar su oferta."
+  ],
+  [
+    "event_GHOST_BOARDED_text",
+    "¡Los fantasmas siguen a tu tripulación de regreso a bordo de la nave!"
+  ]
+]

@@ -1,0 +1,346 @@
+[
+  [
+    "event_CRYSTAL_AUTO_text",
+    "Hẳn Quân Nổi Dậy đã phái tàu trinh sát tự động đi tìm bạn. Một chiếc nhảy đến và lập tức lao vào tấn công."
+  ],
+  [
+    "event_CRYSTAL_CACHE_BREAK_1_text",
+    "Bạn khai hỏa mọi vũ khí mình có, nhưng rào chắn pha lê vẫn vững chắc. Một lúc sau, bạn bỏ cuộc và đi tiếp."
+  ],
+  [
+    "event_CRYSTAL_CACHE_BREAK_3_c1_choice",
+    "Khám xét kho cất giấu."
+  ],
+  [
+    "event_CRYSTAL_CACHE_BREAK_3_text",
+    "Bất chấp mọi dự liệu, một phát bắn may mắn trúng khe nứt có sẵn trong pha lê, khiến nó nứt toác rộng dần cho đến khi cả một mảng rào chắn rơi ra!"
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_1_text",
+    "Đến đáy hố, đội của bạn phát hiện một kho vũ khí đã bị lãng quên từ lâu. Phần lớn thiết bị không còn hoạt động, nhưng không phải tất cả!"
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_2_text",
+    "Đội của bạn được chủ nhân kho cất giấu đón ngay tại hố, và họ chẳng hề vui vẻ. Bạn vơ lấy những gì có thể rồi chạy về tàu, nhưng họ đã kịp dịch chuyển lên tàu bạn!"
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_c1_c0_clone",
+    "May thay, khoang nhân bản có thể hồi sinh thành viên thủy thủ đoàn của bạn."
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_c1_choice",
+    "Rút lui ngay!"
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_c1_text",
+    "Bạn đẩy động cơ xung lực đến giới hạn và thoát được khỏi giếng hấp dẫn. Thành viên thủy thủ đoàn cùng kho dự trữ bị nén xuống bằng quả bóng tennis, nhưng tàu bạn vẫn nguyên vẹn."
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_c2_choice",
+    "Kích nổ toàn bộ nhiên liệu dự trữ để thoát cùng thủy thủ đoàn và hàng hóa."
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_c2_text",
+    "Bạn lao vào tâm vùng méo không gian và đón thành viên thủy thủ đoàn cùng hàng hóa. Sau đó, bạn xả nhiên liệu FTL rồi châm cháy, tạo sóng xung kích đẩy tàu ra xa khỏi chân trời sự kiện của điểm kỳ dị. Suýt nữa thì nguy."
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_c3_choice",
+    "(Máy Dịch Chuyển Cải Tiến) Dịch chuyển thành viên thủy thủ đoàn trở lại tàu."
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_c3_text",
+    "Bạn cho động cơ chạy hết công suất để thoát giếng hấp dẫn, đồng thời cố khóa mục tiêu dịch chuyển vào thành viên thủy thủ đoàn bất chấp nhiễu cực mạnh. Bạn đưa được họ về tàu vừa kịp trước khi cả khu vực bị điểm kỳ dị nuốt chửng."
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_c4_choice",
+    "(Động Cơ Tiên Tiến) Cứu thành viên thủy thủ đoàn và hàng hóa."
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_c4_text",
+    "Bạn lao vào tâm vùng méo không gian và đón thành viên thủy thủ đoàn cùng hàng hóa. Động cơ xung lực tối tân chỉ vừa đủ sức đưa tàu thoát khỏi giếng hấp dẫn trước khi cả tàu bị nuốt chửng. Suýt nữa thì nguy."
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_text",
+    "Bạn cử một thành viên thủy thủ đoàn xuống khám xét kho cất giấu. Liên lạc đột ngột mất, rồi ngay sau đó thiết bị phát hiện lực hấp dẫn cực lớn trên tiểu hành tinh. Hẳn bạn đã kích hoạt một loại bẫy điểm kỳ dị! Phải rời đi ngay trước khi bị hút vào!"
+  ],
+  [
+    "event_CRYSTAL_CACHE_c1_choice",
+    "Thử phá xuyên qua bằng các vũ khí hiện có."
+  ],
+  [
+    "event_CRYSTAL_CACHE_c2_c1_choice",
+    "Khám xét kho cất giấu."
+  ],
+  [
+    "event_CRYSTAL_CACHE_c2_choice",
+    "(Tên Lửa Tạo Lỗ Thủng) Dùng một Tên Lửa Tạo Lỗ Thủng."
+  ],
+  [
+    "event_CRYSTAL_CACHE_c2_text",
+    "Đầu đạn tạo lỗ thủng của bạn đánh bật và làm vỡ một mảng pha lê khổng lồ, để lại đủ chỗ cho đội của bạn trèo xuống xem xét."
+  ],
+  [
+    "event_CRYSTAL_CACHE_c3_choice",
+    "(Thủy Thủ Pha Lê) Nhờ sinh vật Pha Lê của bạn hiệu chỉnh lại vũ khí."
+  ],
+  [
+    "event_CRYSTAL_CACHE_c3_text",
+    "Thành viên thủy thủ đoàn Pha Lê điều chỉnh được tần số kích nổ của vũ khí để cộng hưởng với loại pha lê này, khiến rào chắn hầu như không chống đỡ nổi."
+  ],
+  [
+    "event_CRYSTAL_CACHE_text",
+    "Tín hiệu radar lạ từ một tiểu hành tinh khổng lồ đang bay trên quỹ đạo ở đây cho thấy có một kho cất giấu nào đó của loài Pha Lê. Một hố sâu đã được bịt kín bằng lớp pha lê dày để bảo vệ thứ bên trong; phải có hỏa lực đáng gờm mới phá xuyên được."
+  ],
+  [
+    "event_CRYSTAL_CHATTY_LIST_1_text",
+    "Bạn trò chuyện hồi lâu về những điều không mấy thú vị. \"Chà, cảm ơn nhé. Ồ nhìn kìa, một tàu ngoài hành tinh nữa! Không biết họ có tốt bụng như bạn không.\" Thấy phù hiệu Quân Nổi Dậy, bạn không nghĩ họ thân thiện. Họ phát hiện bạn và tiến đến tấn công, trong khi tàu dân sự Pha Lê nhảy đi."
+  ],
+  [
+    "event_CRYSTAL_CHATTY_LIST_2_text",
+    "Bạn trò chuyện hồi lâu về những điều không mấy thú vị. \"Chà, cảm ơn nhé! Không biết có ích cho bạn không, nhưng chúng tôi có ít vật tư muốn tặng. Có lẽ bạn dùng được trên hành trình!\""
+  ],
+  [
+    "event_CRYSTAL_CHATTY_LIST_3_text",
+    "Bạn trò chuyện hồi lâu về những điều không mấy thú vị. \"Chà, cảm ơn nhé! Có lẽ chúng tôi có thể sửa một phần thân tàu để cảm ơn bạn đã thỏa mãn trí tò mò của tôi. Chúng tôi khá giỏi sửa chữa đấy.\""
+  ],
+  [
+    "event_CRYSTAL_CHATTY_c1_c1_choice",
+    "Thử trả lời các câu hỏi của anh ấy."
+  ],
+  [
+    "event_CRYSTAL_CHATTY_c1_c2_choice",
+    "\"Tôi không có thời gian cho việc này.\""
+  ],
+  [
+    "event_CRYSTAL_CHATTY_c1_c2_text",
+    "\"Tôi hiểu. Thôi vậy. Có lẽ người ngoài hành tinh tiếp theo tôi gặp sẽ tử tế hơn...\" Bạn chuẩn bị nhảy."
+  ],
+  [
+    "event_CRYSTAL_CHATTY_c1_choice",
+    "Có."
+  ],
+  [
+    "event_CRYSTAL_CHATTY_c1_text",
+    "\"Bạn ăn gì? Văn hóa của các bạn thế nào? Loài của bạn sống được bao lâu?\""
+  ],
+  [
+    "event_CRYSTAL_CHATTY_c2_choice",
+    "Không."
+  ],
+  [
+    "event_CRYSTAL_CHATTY_c2_text",
+    "\"Tôi hiểu... Chắc bạn đang bận.\""
+  ],
+  [
+    "event_CRYSTAL_CHATTY_c3_choice",
+    "(Thủy Thủ Pha Lê) Nhờ thủy thủ của bạn nói chuyện với họ."
+  ],
+  [
+    "event_CRYSTAL_CHATTY_c3_text",
+    "\"Chà, bạn là đồng loại của chúng tôi! Tôi không biết chúng ta đã liên minh với người ngoài hành tinh. Chắc tôi không nên làm phiền bạn nữa, nhưng đây, hãy nhận ít vật tư dư của chúng tôi!\""
+  ],
+  [
+    "event_CRYSTAL_CHATTY_text",
+    "Một tàu dân sự nhỏ nhắn cho bạn: \"Chà! Bạn chính là người ngoài hành tinh đã mở cánh cổng, đúng không! Bạn có bận không? Tôi hỏi bạn một câu được chứ?\""
+  ],
+  [
+    "event_CRYSTAL_CONVOY_text",
+    "Một đoàn tàu dân sự đông đảo, ì ạch có vẻ đang đi qua vùng này. Bạn không tỏ ý thù địch, nhưng họ không chịu mạo hiểm, lập tức phái tàu hộ tống đến tấn công!"
+  ],
+  [
+    "event_CRYSTAL_FED_DESERTER_c1_choice",
+    "Tặng vật tư."
+  ],
+  [
+    "event_CRYSTAL_FED_DESERTER_c1_text",
+    "Bạn chuyển ít vật tư để giúp họ lên đường, và đổi lại họ tải kế hoạch bay lên máy tính của bạn, cho phép bạn lập bản đồ khu vực! \"Hạm đội Liên Bang vẫn trụ vững; hãy đến đó khi còn có thể!\""
+  ],
+  [
+    "event_CRYSTAL_FED_DESERTER_c2_choice",
+    "Tấn công bọn phản bội."
+  ],
+  [
+    "event_CRYSTAL_FED_DESERTER_c2_text",
+    "Không thể dung thứ cho kẻ đào ngũ. Bạn khai hỏa vào bọn hèn nhát, dù chẳng vui vẻ gì khi làm thế. Liên Bang cần mọi binh sĩ có thể có được."
+  ],
+  [
+    "event_CRYSTAL_FED_DESERTER_c3_choice",
+    "Để họ yên."
+  ],
+  [
+    "event_CRYSTAL_FED_DESERTER_c3_text",
+    "Bạn thiện chí cảnh báo họ về đoàn chiến hạm Quân Nổi Dậy đang truy đuổi mình, rồi lên đường kẻo bị bắt kịp."
+  ],
+  [
+    "event_CRYSTAL_FED_DESERTER_text",
+    "Thoáng đầu bạn tưởng thiết bị trục trặc, nhưng không... bạn đã tìm thấy một tàu quân sự Liên Bang! Họ gọi bạn và sau một hồi dò hỏi, tiết lộ mình đã đào ngũ khỏi hạm đội Liên Bang trước khi vô tình đến khu vực này để tìm nơi trú ẩn."
+  ],
+  [
+    "event_CRYSTAL_FED_LIST_1_text",
+    "\"Cảm ơn! Chúng tôi nghe nói bạn nhảy vào một khu vực chưa biết và nghĩ đó sẽ là nơi đủ an toàn để trốn Quân Nổi Dậy. Chúng tôi đã lầm!\" Họ chuyển ít vật liệu dư để cảm ơn công sức của bạn."
+  ],
+  [
+    "event_CRYSTAL_FED_LIST_2_text",
+    "Con tàu trông tơi tả và sắp vỡ ra. Bạn nhanh chóng tiến đến cứu những người sống sót, nhưng có vẻ chỉ một người thoát được. Người đó đề nghị gia nhập thủy thủ đoàn để cảm ơn bạn."
+  ],
+  [
+    "event_CRYSTAL_FED_c1_choice",
+    "Cứu tàu Liên Bang."
+  ],
+  [
+    "event_CRYSTAL_FED_c1_text",
+    "Có vẻ tàu Liên Bang không chịu đựng thêm được bao lâu. Bạn bay đến đánh chặn tàu Pha Lê."
+  ],
+  [
+    "event_CRYSTAL_FED_c2_choice",
+    "Chuẩn bị rời đi."
+  ],
+  [
+    "event_CRYSTAL_FED_c2_text",
+    "Tàu Liên Bang đang làm tàu tuần phòng phân tâm, nên bạn có thể tiếp tục nhiệm vụ."
+  ],
+  [
+    "event_CRYSTAL_FED_text",
+    "Dường như đang có giao tranh gần đó. Một tàu biên phòng Pha Lê đang đuổi theo một tàu Liên Bang nhỏ!"
+  ],
+  [
+    "event_CRYSTAL_HELP_DIG_c1_c1_choice",
+    "Để thành viên thủy thủ đoàn ở lại."
+  ],
+  [
+    "event_CRYSTAL_HELP_DIG_c1_c1_text",
+    "Bạn quyết tâm vừa cứu Liên Bang vừa giữ gìn những nguyên tắc mà Liên Bang đã nỗ lực duy trì. Thành viên thủy thủ đoàn sẽ ở lại thực hiện lời hứa, còn bạn vẫn phải cứu cả thiên hà. Họ tặng bạn ít vật tư để cảm ơn công sức."
+  ],
+  [
+    "event_CRYSTAL_HELP_DIG_c1_c2_choice",
+    "Rút thủy thủ của bạn về."
+  ],
+  [
+    "event_CRYSTAL_HELP_DIG_c1_c2_text",
+    "Thuyền trưởng Pha Lê khẩn cấp liên lạc: \"Chuyện này là sao?! Nếu không muốn giúp, các vị cứ từ chối là được, nhưng THẾ NÀY... là sỉ nhục!\" Ông ấy quay con tàu khổng lồ về phía tàu bạn, và bạn chuẩn bị chiến đấu giành mạng sống."
+  ],
+  [
+    "event_CRYSTAL_HELP_DIG_c1_c3_c3_text",
+    "Thêm một chu kỳ trôi qua trong khi hạm đội Quân Nổi Dậy ngày càng đến gần. Bạn liên lạc lại với thuyền trưởng. \"Thuyền trưởng ngoài hành tinh, sự am hiểu phong tục của các vị khiến chúng tôi rất ấn tượng. Thủy thủ của các vị đang quay về, cùng một món quà bày tỏ lòng kính trọng của chúng tôi.\""
+  ],
+  [
+    "event_CRYSTAL_HELP_DIG_c1_c3_choice",
+    "Chờ."
+  ],
+  [
+    "event_CRYSTAL_HELP_DIG_c1_c3_text",
+    "Bạn đã hứa, và lời hứa vẫn có giá trị. Bạn chờ một chu kỳ nhảy rồi hỏi thuyền trưởng Pha Lê về tiến độ công việc. \"Chúng tôi kính trọng sức mạnh của các vị. Công việc cần thêm một chu kỳ nữa.\""
+  ],
+  [
+    "event_CRYSTAL_HELP_DIG_c1_choice",
+    "Cử một thành viên thủy thủ đoàn đến giúp."
+  ],
+  [
+    "event_CRYSTAL_HELP_DIG_c1_text",
+    "Bạn làm theo yêu cầu, cử một thành viên thủy thủ đoàn xuống hành tinh hỗ trợ. Họ phát hiện một cuộc khai quật quy mô lớn của loài Pha Lê, và nhanh chóng hiểu rằng công việc sẽ mất nhiều ngày chứ không phải vài giờ."
+  ],
+  [
+    "event_CRYSTAL_HELP_DIG_c2_choice",
+    "Từ chối."
+  ],
+  [
+    "event_CRYSTAL_HELP_DIG_c2_text",
+    "\"Chúng tôi hiểu. Các vị phụ thuộc quá nhiều vào máy móc. Loài của các vị mềm yếu đến mức chúng tôi có lẽ còn chẳng nhận ra các vị có mặt. Thượng lộ bình an.\""
+  ],
+  [
+    "event_CRYSTAL_HELP_DIG_text",
+    "Một tàu Pha Lê lớn đang lơ lửng giữa không gian ở đây. Họ gọi: \"Người ngoài hành tinh?! Thật lạ lùng. Chúng tôi cần các vị giúp. Người của chúng tôi bị chôn vùi trên hành tinh gần đây, chúng tôi phải đào họ lên.\""
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_ACCEPT_1_c0_clone",
+    "Bạn chấp nhận lời xin lỗi và quyết định tốt hơn hết là không nói khoang nhân bản đang hồi sinh thành viên thủy thủ đoàn đã mất."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_ACCEPT_1_text",
+    "Một lát sau, nhà khoa học quay lại: \"Chúng tôi... rất lấy làm tiếc... chúng tôi đã tính toán sai nghiêm trọng. Cơ thể các vị mong manh hơn nhiều so với dự kiến, và bạn đồng hành của các vị đã... hỏng. Chúng tôi xin lỗi và xin tặng một vũ khí cấp quân sự tốt để an ủi.\""
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_ACCEPT_2_text",
+    "Thành viên thủy thủ đoàn được đưa lên trạm của họ và buộc phải trải qua vài lượt quét cùng kiểm tra nhanh. \"Cảm ơn vì cơ hội này! Chúng tôi hy vọng học được nhiều điều từ loài của các vị.\" Họ chuyển ít vật tư làm thù lao."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_ACCEPT_3_text",
+    "Các sinh vật Pha Lê to lớn dẫn thủy thủ của bạn lên trạm và cẩn thận giúp họ vào buồng quét. Sau vài giây, họ báo đã lập bản đồ toàn bộ bộ gen của thủy thủ và có đủ mọi thứ cần thiết. Họ tặng bạn một bản thiết kế làm thù lao."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_REFUSE_1_text",
+    "\"Tôi hiểu. Thật đáng tiếc. Có lẽ những người ngoài hành tinh tiếp theo chúng tôi gặp sẽ biết tôn trọng sự tiến bộ của khoa học.\""
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_REFUSE_3_text",
+    "\"Tôi hiểu. Thật đáng tiếc. Nhưng chúng tôi không được để vuột mất cơ hội này. Hãy phục tùng, rồi các vị sẽ được đối xử khá tử tế!\" Một tàu quân sự đang neo gần đó tách ra và lao về phía bạn."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_c1_choice",
+    "Cho phép họ thử nghiệm trên một thành viên thủy thủ đoàn."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_c2_choice",
+    "Từ chối."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_c3_choice",
+    "(Thủy Thủ Người Đá) Cử thủy thủ Người Đá của bạn đi."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_c3_text",
+    "\"À! Người họ hàng tiến hóa thân mến! Thật tuyệt vời! Chúng tôi có vô số ghi chép lịch sử về loài của các vị, nhưng lại thiếu thông tin về vài trăm năm gần đây. Chúng tôi có thể học được rất nhiều từ những bản quét này, phải bắt đầu phân tích càng sớm càng tốt! Xin nhận món này.\""
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_c4_choice",
+    "(Ngân Hàng ADN Dự Phòng) Gửi dữ liệu thủy thủ đoàn của bạn."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_c4_text",
+    "\"Đây là gì? Hồ sơ di truyền và cá nhân đầy đủ được lưu dưới dạng số? Tôi không nghĩ việc này khả thi... Nó sẽ giúp ích vô cùng cho nghiên cứu của chúng tôi. Xin nhận món này để đổi lấy sự giúp đỡ của các vị.\""
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_text",
+    "Bạn đến gần một nơi có vẻ là cơ sở nghiên cứu của loài Pha Lê. Một nhà khoa học nhanh chóng nhắn: \"À! Các vị chính là những người ngoài hành tinh đó! Tôi đã nghe rất nhiều về các vị và vô cùng tò mò về sinh lý của các vị! Xin hãy cho chúng tôi thực hiện vài kiểm tra đơn giản được không?\""
+  ],
+  [
+    "ship_CRYSTAL_CONVOY_deadCrew_text",
+    "Thủy thủ đoàn tàu địch đã bị tiêu diệt. Bạn thu hồi những gì có thể. Các tàu còn lại trong đoàn đã tận dụng thời gian để bỏ xa bạn. Chẳng còn gì để làm ngoài nhảy đi."
+  ],
+  [
+    "ship_CRYSTAL_CONVOY_destroyed_text",
+    "Tàu Pha Lê vỡ tan, bạn thu nhặt những gì có thể từ các mảnh vỡ. Các tàu còn lại trong đoàn đã tận dụng thời gian để bỏ xa bạn. Chẳng còn gì để làm ngoài nhảy đi."
+  ],
+  [
+    "ship_CRYSTAL_CONVOY_surrender_c1_c1_text",
+    "Họ xin lỗi vì đã phản ứng hấp tấp khi bạn xuất hiện và dành thời gian tiếp nhiên liệu, sửa chữa cả hai tàu."
+  ],
+  [
+    "ship_CRYSTAL_CONVOY_surrender_c1_choice",
+    "Dừng giao tranh."
+  ],
+  [
+    "ship_CRYSTAL_CONVOY_surrender_c1_text",
+    "Họ chấp nhận lời giải thích và cho phép bạn đến gần đoàn tàu. Có vẻ họ là thợ mỏ và dân thuộc địa từ một khu định cư ngoại vi, đang chạy đến vùng không gian được bảo vệ tốt hơn sau khi nghe tin về các cuộc tấn công của hải tặc và Quân Nổi Dậy."
+  ],
+  [
+    "ship_CRYSTAL_CONVOY_surrender_c2_choice",
+    "Kết liễu chúng."
+  ],
+  [
+    "ship_CRYSTAL_CONVOY_surrender_c2_text",
+    "Chúng muốn đánh nhau với bạn thì cứ chiều chúng."
+  ],
+  [
+    "ship_CRYSTAL_CONVOY_surrender_text",
+    "Tàu họ có vẻ hư hại nặng và dường như họ đang cân nhắc lại việc giao chiến. Bạn có nên ngắt điện vũ khí và giải thích rằng mình không có ý đe dọa không?"
+  ],
+  [
+    "ship_CRYSTAL_FED_deadCrew_text",
+    "Thủy thủ đoàn tàu địch đã bị tiêu diệt. Bạn thu hồi những gì có thể."
+  ],
+  [
+    "ship_CRYSTAL_FED_destroyed_text",
+    "Tàu Pha Lê vỡ tan, bạn thu nhặt những gì có thể từ các mảnh vỡ."
+  ]
+]

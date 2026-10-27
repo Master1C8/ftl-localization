@@ -1,0 +1,182 @@
+[
+  [
+    "name_Envoy",
+    "Emisario"
+  ],
+  [
+    "text_REBEL_1",
+    "Recibes una llamada. «Por fin te encontramos. ¡Prepárate para morir!»"
+  ],
+  [
+    "text_REBEL_10",
+    "Una nave rebelde vigila esta baliza. Ordenas seguirla y te preparas para sumar otra baja enemiga."
+  ],
+  [
+    "text_REBEL_2",
+    "Una pequeña nave rebelde está atracada en una pequeña estación. Intentas evitar llamar la atención, pero te detecta. ¡Energía a las armas!"
+  ],
+  [
+    "text_REBEL_3",
+    "Una nave rebelde ha estado patrullando esta región. En cuanto llegas, comienza su ataque."
+  ],
+  [
+    "text_REBEL_4",
+    "Una nave rebelde te llama: «¡Escoria de la Federación! ¡Llevamos mucho tiempo esperando esto!»"
+  ],
+  [
+    "text_REBEL_5",
+    "Recibes una transmisión: «Lo siento, con todo respeto, no es nada personal, pero tenemos órdenes». Las armas de la nave rebelde se activan."
+  ],
+  [
+    "text_REBEL_6",
+    "Cuando descubres la nave rebelde detrás de la baliza, ya es demasiado tarde para evitar el combate."
+  ],
+  [
+    "text_REBEL_7",
+    "Llega una llamada de una nave rebelde. «¡No libramos una guerra para que una sola nave de la Federación destruya nuestros sueños de una galaxia mejor!» Él fija sus armas en ti."
+  ],
+  [
+    "text_REBEL_8",
+    "Una nave rebelde se acerca con cautela. «Personalmente», dice quien la comanda, «yo habría seguido con la Federación. Pero sirvo en el ejército, con todo respeto, y no sirvo de nada sin una guerra que librar. ¡Activen sus escudos!»"
+  ],
+  [
+    "text_REBEL_9",
+    "Una nave rebelde te llama: «Cuando la rebelión termine, verás el mundo más seguro que ofreceremos. Bueno, tú no, pero entiendes la idea». Preparan sus armas."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_deadCrew_text",
+    "Comienzas a desmantelar su nave y no encuentras nada que indique que su misión no fuera pacífica. Quizá te precipitaste."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_destroyed_text",
+    "No puedes evitar sentir algo de culpa mientras revisas los restos. Probablemente era una trampa... ¿verdad?"
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c1_choice",
+    "Acabar con ellos."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c1_text",
+    "Continúas el ataque."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c2_choice",
+    "Dejarlos ir."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c2_text",
+    "Desactivas tus armas y, al cabo de un rato, la nave se aleja lentamente y con dificultad. Rechazan toda comunicación. No puedes evitar sentir algo de culpa."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_text",
+    "Está claro que no están oponiendo resistencia. ¿De verdad quieres destruirlos?"
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK2_destroyed_text",
+    "Derrotas a tu atacante, pero la nave de paz saltó durante el alboroto."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c1_choice",
+    "Atacar."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c1_text",
+    "Suministras energía a tus armas y te preparas para luchar."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_c1_choice",
+    "La galaxia es enorme. Pueden encontrar un lugar para sus ideales en otra parte sin causar esta destrucción."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_c1_text",
+    "«¡No! ¡No nos van a relegar a los rincones olvidados del espacio solo porque no encajamos en sus “ideales de la Federación”!» Se lanzan al ataque."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_c2_choice",
+    "El verdadero progreso solo se puede alcanzar sin derramamiento de sangre."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_c2_text",
+    "De repente desaparece todo rastro de la nave rebelde y una flota zoltan aparece alrededor de tu nave. Quien comandaba la nave que encontraste antes se materializa en tu puente."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_choice",
+    "«¿Quizá podríamos reconciliar nuestros ideales sin recurrir a la guerra?»"
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_text",
+    "«Nuestros ideales son demasiado distintos para reconciliarlos tan fácilmente. ¿Crees que esto puede terminar de otra forma que no sea una guerra?»"
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c2_choice",
+    "«Ríndanse. Su destrucción final es inevitable. Hemos dejado a decenas de rebeldes destruidos a nuestro paso»."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c2_text",
+    "Cortan las comunicaciones y atacan de inmediato."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c3_choice",
+    "«Su rebelión está causando millones de muertes. Sus creencias dividen la galaxia. ¡La unidad es la única opción!»"
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c3_text",
+    "«En la débil Federación, los humanos reciben un trato “igual” al de los alienígenas. ¡El sacrificio de MILES DE MILLONES de vidas alienígenas o humanas está justificado si con ello alcanzamos todo nuestro potencial!» Se lanzan al ataque."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_choice",
+    "Intentar comunicarse con ellos."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_text",
+    "Abren las comunicaciones: «No imagino qué podrías decir para salvarte. La rebelión debe destruir a quienes aún son leales a la obsoleta Federación»."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_text",
+    "Llegas al lugar indicado por los pacíficos zoltan, ¡pero lo único que hay cerca es una nave rebelde que se aproxima rápidamente! «¡Te encontramos! ¡Esta vez no escaparás!»"
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_ATTACK_1_text",
+    "Cargas tus armas, aunque esto no requerirá mucho esfuerzo."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_ATTACK_2_text",
+    "Justo cuando te preparas para atacar, detectas la señal de un salto cercano. ¡Una nave de defensa zoltan viene a ayudarlos!"
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_REWARD_1_text",
+    "«Aunque tus métodos son rudimentarios y, sin duda, ineficaces, está claro que tomaste en serio nuestro encuentro anterior. Si tu nave representa la disposición de la Federación a adaptarse, haremos lo que podamos para ayudarla en su lucha. Esta tecnología debería ayudarte en tu misión»."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_REWARD_2_text",
+    "«Aunque tus métodos son rudimentarios y, sin duda, ineficaces, está claro que tomaste en serio nuestro encuentro anterior. Si tu nave representa la disposición de la Federación a adaptarse, haremos lo que podamos para ayudarla en su lucha. Te ayudaré personalmente»."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c1_choice",
+    "Atacarlos."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c2_c1_text",
+    "Concluyen: «Por favor, transmitan el mensaje de iluminación a quienes no lo hayan escuchado. Una vez que lo hagan, contacten a nuestros hermanos». Te transmiten las coordenadas de sus supuestos «hermanos»."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c2_choice",
+    "Escuchar lo que tienen que decir."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c2_text",
+    "Continúan: «Interpretamos su silencio como una reflexión interesada». Hablan largo y tendido de paz y armonía, pero o bien supera tu mente sencilla, o bien son puras tonterías."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c3_choice",
+    "Marcharte."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c3_text",
+    "La galaxia está en guerra; no hay tiempo para hablar de paz. Dejas sus llamadas sin respuesta y cargas el motor de salto."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_text",
+    "Una nave de transporte zoltan desarmada avanza lentamente hacia esta baliza. Te llaman: «Somos una delegación de paz zoltan. No llevamos armas ni escudos y dependemos de la misericordia de los demás para comunicar nuestro mensaje»."
+  ]
+]

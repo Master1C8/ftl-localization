@@ -1,0 +1,908 @@
+{
+  "locale": "nl",
+  "game": "FTL 1.6.13 / Steam build 4710954",
+  "sourceUnits": 5496,
+  "authoredUnits": 5496,
+  "fullSemanticReviewedUnits": 5496,
+  "stage": "editorial",
+  "specialSceneGate": "All 13 primary groups and Humanitis supplement retain reviewed author wording. Sickness narration bound in ftl-slug-hiss reviewed/rebound; shared decisions-check passed. Runtime not-run.",
+  "pins": {
+    "localization-assets/english.jsonl": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+    "localization-assets/platform-macos.jsonl": "076f1a1f933a915078313ccdaa75e11b2252660b4d025c3ce28b0caf9a5e7918",
+    "localization-assets/special-scenes.json": "2163322f4577aaafea43bf75f7c482a21c887cc6f5194ae1de985133c1da8779",
+    "localization-assets/manifest.json": "37a1a925db520782c6680fca0c73a4c92ac446610f5683c644ebadab21753cff",
+    "localization/glossary/en.json": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7",
+    "localization/PROCESS.md": "50423d5e1065b12f7b0729579f737b0347cff339cc13fbf8884824e13028f047",
+    "tools/localize_locale.py": "3f1c88c6062437ce5f11282cc81b2f13e97cb5d03c45df9858b3a3d10c99a47c",
+    "tools/localize_text.py": "4f87828626fc3021a785d2c83d8c6a4676e618726707a6a46718e6b49ba3c600",
+    "tools/extract_assets.py": "5bff63f19a4090c188c478d10153c62988a7a5e42151aef03d6265fec613f2e8",
+    "tools/review_context.py": "01308e188e792b1914e2a7302a1a78baa225f8469f6ba54e204c64301b22de30",
+    "localization-assets/fields.jsonl": "aaa7a5aa9eeac98f5bcea89e68d5eb821444e8a10be536c76f75ba22ce6568ba",
+    "localization-assets/source-topology.json": "dbc138ff287a228a8a96376b73d02527b4be19a5ccc8c2040821f5a6fcd6a4a1",
+    "localization-assets/regression-catalog.json": "26bfe7303c564de558399d5a7f0513ac170888c31052a0567f4f23a4126b220a",
+    "localization/feasibility-multilingual.json": "b0a69399cb30550bf268fb43c75011f826c677b018c05097afa3c82f9abc8516",
+    "localization/glossary/locales/nl.json": "8572f895e3cad1c4992cdfa0ffca4dfc29b2db3c51214263d61cdb682057b1c7",
+    "localization/glossary/acceptance/nl.json": "ea8de45347cbaaed0f9e67a47523b943f5d28cac5eefc21595079f72ccd6c82a",
+    "/Users/antonkrutov/.codex/instructions/sitefor-mods.md": "d79826050374557f6dd9b945090859aaba23f9a92f6dee3635bbbf500091a5ed",
+    "/Users/antonkrutov/.codex/instructions/game-localization-prompt.md": "ff9d350389685ea11ee91f404c014c702c0d46fbb2fa4ac0f5a6b3652c66dd48",
+    "/Users/antonkrutov/.codex/instructions/game-localization-audit-workflow.md": "d48c07764d092293837d679bf9ccdba082c5d7b665b7db43d0e23e080e3af4b6",
+    "/Users/antonkrutov/.codex/skills/vn-game-localize/references/CHECKPOINT.md": "de6fcd0119aceda9edeed0850eaa659b10aaf8e7cfc7e7c22ce7c627c9849b25",
+    "localization/multilingual.json": "7ec7754dacaac00a39c9df8a63fbda74ddb63e6e17a3cfd10b5e5b93b3d7cf34",
+    "localization-assets/special-scenes-supplement-001.json": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b"
+  },
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "glossarySha256": "8572f895e3cad1c4992cdfa0ffca4dfc29b2db3c51214263d61cdb682057b1c7",
+  "stages": {
+    "scope": "passed",
+    "probe": "not-run",
+    "source": "passed",
+    "glossary": "passed",
+    "translate-edit": "passed",
+    "editorial": "passed: full author semantic evidence plus clean independent exact delta on final unchanged hashes",
+    "resources": "not-run",
+    "package": "static resources reproduced and verified; final ZIP remains coordinator-owned",
+    "runtime": "not-run",
+    "screenshot-upload": "not-run",
+    "screenshot-review": "not-run",
+    "delivery": "independent text acceptance complete; coordinator verification, final static ZIP and canonical Git integration pending"
+  },
+  "probe": "Static source preflight reused; Dutch rendering unverified; owner accepted text-only work.",
+  "independentReview": "clean on unchanged diff-002/artifact hashes; 61 fresh delta reads and verified retained independent coverage",
+  "runtime": "not-run",
+  "visual": "not-run",
+  "fonts": "not-run",
+  "textures": "excluded",
+  "blockers": [],
+  "nextAction": "Coordinator verification and canonical Git integration",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "usage": {
+    "session": "01a1751f-f9fe-7792-8b4f-adc2d0924495",
+    "model": "gpt-6.1-sol",
+    "reasoning": "high",
+    "measurementCutoff": "2026-10-25T22:18:45.574Z",
+    "input": 3740747,
+    "cachedInput": 3576832,
+    "output": 14116,
+    "reasoningOutput": 3016,
+    "total": 3754863,
+    "scope": "Cumulative completed-request telemetry for this fresh independent review session only. Cached input included in input; reasoning included in output. No delegation/orchestration occurred.",
+    "note": "Measured subtotal; tool finalization/reporting tail and any platform overhead after cutoff unmeasured. Dispatcher owns final accounting. No cost estimate."
+  },
+  "batches": [
+    {
+      "path": "localization/nl/batches/001-password.json",
+      "sha256": "7fa0262bcec3851e1c21c6d5a894514d9d307dd2f5b68168963923a99d19cd14",
+      "entries": 21
+    },
+    {
+      "path": "localization/nl/batches/002-moons.json",
+      "sha256": "c654fd6161513946a52449a1c25d7d30f6fc1b087a5bbed289bf3dfa418eb98b",
+      "entries": 14
+    },
+    {
+      "path": "localization/nl/batches/003-crystal-engi.json",
+      "sha256": "873219cdb859f851e9a1a3150fd426f165127c85aedf653e1c29456f6d2e0a94",
+      "entries": 16
+    },
+    {
+      "path": "localization/nl/batches/004-delirium-eye.json",
+      "sha256": "9a59db1603c0ee9b3488718cc039c7c482bfb3f61db223511728b3e09e1e1633",
+      "entries": 16
+    },
+    {
+      "path": "localization/nl/batches/005-robert.json",
+      "sha256": "ba5169d0428d2c2cd31d81ac930b04afefea0302cef5156eceb3b65d36361a48",
+      "entries": 23
+    },
+    {
+      "path": "localization/nl/batches/006-peace.json",
+      "sha256": "03f5a98b177c4732b4b06515672dec2b785653fe7a3104a1709d1b3c6f955994",
+      "entries": 45
+    },
+    {
+      "path": "localization/nl/batches/007-personal-names-a.json",
+      "sha256": "308daabe942b4da459ef48bbb8e2fa1aabb5863fc0c463b11429b06f6d0c1422",
+      "entries": 110
+    },
+    {
+      "path": "localization/nl/batches/008-personal-names-b.json",
+      "sha256": "bcf8d44d4fb0eb2cdbc4616a99dd2e091abb50c61a4ee6e2363cae6737165f01",
+      "entries": 69
+    },
+    {
+      "path": "localization/nl/batches/009-achievements.json",
+      "sha256": "e2cf56a5dc9b5d637487352474dcb280c0cbf636497b4dfc7ebbaf24807d2b73",
+      "entries": 104
+    },
+    {
+      "path": "localization/nl/batches/010-ships-a.json",
+      "sha256": "03ac8834ea16527281e3dd6d481413417daaf88e4d858c604b3582fea6e06aeb",
+      "entries": 64
+    },
+    {
+      "path": "localization/nl/batches/011-ships-b.json",
+      "sha256": "ac011eb79462ef62219cd501543a0bc9cf06c6171dfc7ad7ac48c7f6cf917594",
+      "entries": 57
+    },
+    {
+      "path": "localization/nl/batches/012-lanius-a.json",
+      "sha256": "e404ce286431a77080946f0ef4016c67e407b679ffb77559a2863ab01971db61",
+      "entries": 43
+    },
+    {
+      "path": "localization/nl/batches/013-lanius-b.json",
+      "sha256": "6fea066796b98df5e20ad15a6a7b5475142e264d29785196bd3943ccf2b4c74b",
+      "entries": 31
+    },
+    {
+      "path": "localization/nl/batches/014-lanius-c.json",
+      "sha256": "667eb40716a4c4a5020964fedebd760134bbb762afb5743e29e58f9a35fca405",
+      "entries": 68
+    },
+    {
+      "path": "localization/nl/batches/015-ui-a.json",
+      "sha256": "2bca1378fd8b26722462ff39e696693c2420588e823bfdf25cbd51051b9db0bd",
+      "entries": 75
+    },
+    {
+      "path": "localization/nl/batches/016-ui-b.json",
+      "sha256": "0388725b0dd687db175eadf08f0107459461c026390c840e132cead08430eda1",
+      "entries": 80
+    },
+    {
+      "path": "localization/nl/batches/017-ui-c.json",
+      "sha256": "c34954aa5e328556e677affe1fb30b4f8cd82cf830848f169cb8a32eda996407",
+      "entries": 58
+    },
+    {
+      "path": "localization/nl/batches/018-ui-tutorial.json",
+      "sha256": "8bd71dc0f03ee52d388cb679d3cd56bf8eee2193e79ce4395bd3477526d9a906",
+      "entries": 49
+    },
+    {
+      "path": "localization/nl/batches/019-dynamic.json",
+      "sha256": "647902967c21a14b97866b59ab4c8ac69c559848320661074962c11c64d99d91",
+      "entries": 43
+    },
+    {
+      "path": "localization/nl/batches/020-slug-a.json",
+      "sha256": "a4b2c4a241590170f634ecc649f3b4353f9e93a890c08ac1930d49f9390d4313",
+      "entries": 45
+    },
+    {
+      "path": "localization/nl/batches/021-slug-b.json",
+      "sha256": "73996fb55c5da59b0e26b8fda884d4ec52962f77fc6d4fbf129e3250f9526285",
+      "entries": 45
+    },
+    {
+      "path": "localization/nl/batches/022-slug-c.json",
+      "sha256": "1fe24a28f60d72c999c50702054ed04e2a6aaced35351cfa7644cd34c8bdf188",
+      "entries": 35
+    },
+    {
+      "path": "localization/nl/batches/023-inline-diagnostics.json",
+      "sha256": "0b059b4918d9d6d856a92c45e8485e130ac6d54eee04430b02a8962c11cd754c",
+      "entries": 90
+    },
+    {
+      "path": "localization/nl/batches/024-augment-crew.json",
+      "sha256": "70cdc0ac2628a3a9a0defd79061fc7a7f4bdca9084310b8c38a5c3d2b0dbb11d",
+      "entries": 116
+    },
+    {
+      "path": "localization/nl/batches/025-drones-items.json",
+      "sha256": "fc2d56bc61af14a29c4873c39842978d47261b1ab8c323cb88244a0815994aab",
+      "entries": 51
+    },
+    {
+      "path": "localization/nl/batches/026-classes-systems.json",
+      "sha256": "505c96b651f90dbef811d6b28f538f304f86d135dabc7828bcbf3da98780bf2a",
+      "entries": 135
+    },
+    {
+      "path": "localization/nl/batches/027-beams-bombs.json",
+      "sha256": "13ddf2b8fb4140086636f4bef179ab26b9a08d4b66779b46945ac9e1d04cbe1c",
+      "entries": 81
+    },
+    {
+      "path": "localization/nl/batches/028-ion-lasers.json",
+      "sha256": "6c16453a129daa744a7c18d28c596f6edd886c218171f2e5a3b18f57625925f4",
+      "entries": 76
+    },
+    {
+      "path": "localization/nl/batches/029-heavy-missiles-flak.json",
+      "sha256": "60b6fb2f6e7b84010922bee353dc3cdff41bd9b5ca76cf91d709ca4622ad7aee",
+      "entries": 64
+    },
+    {
+      "path": "localization/nl/batches/030-sectors-platform-tutorial.json",
+      "sha256": "3e4559bac31d1d4a28efdb82d6661210aaa8d98eef2f02348452651de4384277",
+      "entries": 44
+    },
+    {
+      "path": "localization/nl/batches/031-tool-tips.json",
+      "sha256": "0fd1804a89248d2159e852f3be70acd786dbb51a526d23fee376a01358671736",
+      "entries": 63
+    },
+    {
+      "path": "localization/nl/batches/032-menu-controls.json",
+      "sha256": "4de7cb661486cb09bfaa4cd2c8a896a660d3bdd976f2be60990c53ba106aff4c",
+      "entries": 100
+    },
+    {
+      "path": "localization/nl/batches/033-power-keycaps.json",
+      "sha256": "177cd6c88bd9f9e46c49ef7778772177f6df610d58d9fa5546d9faca696a9808",
+      "entries": 110
+    },
+    {
+      "path": "localization/nl/batches/034-stats-hangar.json",
+      "sha256": "5b5d62a1001175b0c7e3ef08cf0ef91239779ac6c12ba12dca2b411217868192",
+      "entries": 100
+    },
+    {
+      "path": "localization/nl/batches/035-hud-map.json",
+      "sha256": "c24d4923125df52ac2ac1693305625d993ae4eda9aa551b3ece2ca3246ca6797",
+      "entries": 100
+    },
+    {
+      "path": "localization/nl/batches/036-store-upgrades.json",
+      "sha256": "0b4ae4783686e563d8e762b962a0ef41e6dfd4476e64dd11f249df94d852f7d3",
+      "entries": 100
+    },
+    {
+      "path": "localization/nl/batches/037-status-weapon-tips.json",
+      "sha256": "eac93f871b484f5b1170d1c83fb4aba769ad9b05ddf5053af51b2130e28be997",
+      "entries": 100
+    },
+    {
+      "path": "localization/nl/batches/038-events-credits.json",
+      "sha256": "1ad2a6774c58349b16d594622efeeb47f904f2c56931c603f6ca28baa0db86dd",
+      "entries": 100
+    },
+    {
+      "path": "localization/nl/batches/039-credits-platform.json",
+      "sha256": "7d503f2ce9748f50193f9dc6494041e9cd4d5580f9df5ec5a497b3ce9a06bdee",
+      "entries": 69
+    },
+    {
+      "path": "localization/nl/batches/040-rebel-batteries.json",
+      "sha256": "b762125ae754090074f2c19b6fec0a6a33ec694168c4b60b628246ae2b68e45c",
+      "entries": 50
+    },
+    {
+      "path": "localization/nl/batches/041-lanius-dormant-fuel.json",
+      "sha256": "eb713d34264cf1e8cd782b4f3b34b8f6dbb808bc96e5863d01fd951ec9dbf713",
+      "entries": 49
+    },
+    {
+      "path": "localization/nl/batches/042-lanius-harvest-craft.json",
+      "sha256": "77ee35d62aea128891f6aad2a2948caf54a1450383618b56059646422c3b0e3d",
+      "entries": 48
+    },
+    {
+      "path": "localization/nl/batches/043-lanius-rescues.json",
+      "sha256": "ea891fccf04ab7209ac19ebb700a1c07310080dbb721bbbe46dca8ff7c417bf5",
+      "entries": 41
+    },
+    {
+      "path": "localization/nl/batches/044-lanius-sector.json",
+      "sha256": "7bc37eb16379faec622736eb1ff157db9877faf08a034cd620059913e7cbabbb",
+      "entries": 30
+    },
+    {
+      "path": "localization/nl/batches/045-defectors-stasis.json",
+      "sha256": "a3cd8206f03267003a784d03df63edb7c802d107961671d86a6ac5dbdbcdd080",
+      "entries": 52
+    },
+    {
+      "path": "localization/nl/batches/046-asteroid-rescue.json",
+      "sha256": "428f19933b05cd5047dcad169b8d380af924b36bf6797b07ee3cbc06cb55d417",
+      "entries": 41
+    },
+    {
+      "path": "localization/nl/batches/047-salvage-spiders-satellite.json",
+      "sha256": "af397729fb23209ad55ed37d73713a94dd1702285ed60733ac5bf38dc19f7f42",
+      "entries": 48
+    },
+    {
+      "path": "localization/nl/batches/048-disease-fire.json",
+      "sha256": "e81fd4e65c15f165e329436c8f9089f1394f578e44a85e2c9fd14fcd43c40df7",
+      "entries": 33
+    },
+    {
+      "path": "localization/nl/batches/049-miner-donor-encounters.json",
+      "sha256": "fc446a385112a28838afb456ed63e7b773dc1193eafda96dd5f3524a55c4fa11",
+      "entries": 47
+    },
+    {
+      "path": "localization/nl/batches/050-escorts-federation-fleet.json",
+      "sha256": "6bb165d94711fc954adb8eb1d8546c45bfe395b30d12673a0e86825e8e64c8a3",
+      "entries": 35
+    },
+    {
+      "path": "localization/nl/batches/051-ghosts-hidden-bases.json",
+      "sha256": "a0bd858b151192285a9f8df70525e1fea59c95afc0e00f8dc2bdf00c88392aa7",
+      "entries": 39
+    },
+    {
+      "path": "localization/nl/batches/052-survivor-mercenaries.json",
+      "sha256": "b34b2f5ddc5b6152337f033b272ffc356ccd3b8312c9cbcffad6aa322615083b",
+      "entries": 32
+    },
+    {
+      "path": "localization/nl/batches/053-merchant-jobs.json",
+      "sha256": "cb3f53362859ab36e2fae3586e875b85dd41e9bf73465ca12412839308347bd6",
+      "entries": 44
+    },
+    {
+      "path": "localization/nl/batches/054-pirates-capture-escort.json",
+      "sha256": "2d061e24ad069d00d57f56326e3a6b9a244a9a94ae5a9addedc2117669de26c0",
+      "entries": 42
+    },
+    {
+      "path": "localization/nl/batches/055-mantis-camp-federation-rescue.json",
+      "sha256": "ad4be4858625d8a81bcb7387c5b343de7871a8f9e37309e6cf324518eb58e7c1",
+      "entries": 41
+    },
+    {
+      "path": "localization/nl/batches/056-stations-crystal-beacon-start.json",
+      "sha256": "d77d1a410fa2d6449e3dd0a132be80a736a84e71f88963d92842354f81bca894",
+      "entries": 43
+    },
+    {
+      "path": "localization/nl/batches/057-stranded-tutorial-stasis.json",
+      "sha256": "82b426d955d46467d67fae4478ac1a85f85e5b856ff16e9dfcd9b1ee85e5d72b",
+      "entries": 42
+    },
+    {
+      "path": "localization/nl/batches/058-ship-outcomes-found-equipment.json",
+      "sha256": "6246f7f01d032c8fc40ca1317873178c1609186a6889a14b94b5275052d4b0a1",
+      "entries": 46
+    },
+    {
+      "path": "localization/nl/batches/059-arrivals-services-surrender.json",
+      "sha256": "babde212f06593b2d90b35e1d7a5776caedf6f0ea98bc71c0ab731acbc60e723",
+      "entries": 48
+    },
+    {
+      "path": "localization/nl/batches/060-arrivals-final-sector.json",
+      "sha256": "0be93e9794096c5f72258f7b730b5e6d9be8b3ae1f7a53dc18bc937b05a4f0e7",
+      "entries": 46
+    },
+    {
+      "path": "localization/nl/batches/061-final-sector-fleets.json",
+      "sha256": "54f6ef4ad334fa862074d4aef09638491417ac1daed2c28895d2c491896edf43",
+      "entries": 40
+    },
+    {
+      "path": "localization/nl/batches/062-crystal-cache-conversation.json",
+      "sha256": "743e9284ca8bcd56d984aedd0eef261c074e91f6d38de368cdfae3152e8de552",
+      "entries": 36
+    },
+    {
+      "path": "localization/nl/batches/063-crystal-federation-dig-tests.json",
+      "sha256": "c99853e4144446bd23ec8abc45e2ccc93ad2837ad083266c127ab74c0caaddca",
+      "entries": 40
+    },
+    {
+      "path": "localization/nl/batches/064-crystal-conflicts-flight-plans.json",
+      "sha256": "8743bbfb801d89adb2983a633ddf03514927222e63c0c9fb8422e1b87a58735f",
+      "entries": 35
+    },
+    {
+      "path": "localization/nl/batches/065-crystal-rescues-collector-surrender.json",
+      "sha256": "f317e7e05db460958c25c470315606cd83eb12bc99d0a2821ce779d56f417cdc",
+      "entries": 46
+    },
+    {
+      "path": "localization/nl/batches/066-crystal-arrivals-engi-reactor.json",
+      "sha256": "13ab222a0ef320c666ab3a1b2bc1e8cb153e6bb2a9be3abfd653c465a8a4820a",
+      "entries": 31
+    },
+    {
+      "path": "localization/nl/batches/067-engi-distress-services.json",
+      "sha256": "f02578bc402eddca25b58564f31eace3cc35cae7632b1dae945ee3d6ec26e340",
+      "entries": 33
+    },
+    {
+      "path": "localization/nl/batches/068-engi-stolen-technology.json",
+      "sha256": "e535e993bc11c0c0dce918b171435b4914825e0a5544fd2de0ffe73d8b6ad1f2",
+      "entries": 30
+    },
+    {
+      "path": "localization/nl/batches/069-engi-virus.json",
+      "sha256": "0b8b8127c37b8d9a9f4302b0ddc3d475a5b345b7cb4e053471af15706d0e5381",
+      "entries": 19
+    },
+    {
+      "path": "localization/nl/batches/070-engi-stations-region.json",
+      "sha256": "e3e05757e0908d8ee844efda90629246244dc154ee2422dd68a441eb812b1134",
+      "entries": 39
+    },
+    {
+      "path": "localization/nl/batches/071-fuel-help-exploration.json",
+      "sha256": "acc4ce1e283191532bdc861a4cd9d6580f69d13e70dc90c2b6eaab82dae7a79c",
+      "entries": 35
+    },
+    {
+      "path": "localization/nl/batches/072-fuel-engi-rock-wreck.json",
+      "sha256": "9e4f7659a6ae9032af001d6356cde59a47e28268e56b17b7702c72b2bb673b02",
+      "entries": 40
+    },
+    {
+      "path": "localization/nl/batches/073-fuel-slug-traders-fleet.json",
+      "sha256": "a2d15e5d9d568f24bd309045b1124bce9e3003d22de0b3534c2d9579ec3afabf",
+      "entries": 35
+    },
+    {
+      "path": "localization/nl/batches/074-refugees-fuel-delay.json",
+      "sha256": "0058868b5947d51db7c8b26fabb18310217e8505dad127cd5fd8fe97af2704d5",
+      "entries": 39
+    },
+    {
+      "path": "localization/nl/batches/075-fuel-waiting-encounters.json",
+      "sha256": "2f7798d4e0f9b5c8af0d3e97f6e3c81ead682b633379a496256fbda30f08921f",
+      "entries": 35
+    },
+    {
+      "path": "localization/nl/batches/076-mantis-commando-pod-evasion.json",
+      "sha256": "c24908575707a46dacc72311ecbaf80ef0365c14605e8d873d068934a45e37f8",
+      "entries": 33
+    },
+    {
+      "path": "localization/nl/batches/077-mantis-gambling-thief.json",
+      "sha256": "d9b3f83261a525229640a6c70926fcc923429a61a0750ab8a278556da6942bf7",
+      "entries": 55
+    },
+    {
+      "path": "localization/nl/batches/078-mantis-encounters.json",
+      "sha256": "b00cc9e639fb27c93a71b64131afd0e750ab9c396243bc4803fc3059d35fbda9",
+      "entries": 38
+    },
+    {
+      "path": "localization/nl/batches/079-nebula-stations-rescues.json",
+      "sha256": "93f19b6ba23eebf3cf6b3831745cc652e8a15adc5fc16e87e60ec86dd4551e58",
+      "entries": 38
+    },
+    {
+      "path": "localization/nl/batches/080-nebula-chases-traders.json",
+      "sha256": "5b0b18614553d8d1c1f148f582a6c23e8d4d306665e0138b462996c454300a23",
+      "entries": 46
+    },
+    {
+      "path": "localization/nl/batches/081-nebula-storms-wrecks.json",
+      "sha256": "dbcd1d8cd0e11b4860d5b74640ba1ec60d5197dae2598fa96876d9af6f5f8ea2",
+      "entries": 42
+    },
+    {
+      "path": "localization/nl/batches/082-nebula-arrivals-slavers.json",
+      "sha256": "a7c30359146fc14c162fa0ec46bcc2b2d3b935435d94fe0d768d5c7b7abc898b",
+      "entries": 37
+    },
+    {
+      "path": "localization/nl/batches/083-pirates-bribes-slavers.json",
+      "sha256": "f4f9db6077729227a1debcef872ce455cfbbb0e973d923036a41105ae69a74da",
+      "entries": 41
+    },
+    {
+      "path": "localization/nl/batches/084-pirate-arrivals-auto-stations.json",
+      "sha256": "055ab5d7bf83ef9a4e0dc06f192bb9046f43b7ff51814a844f9f6e8d7a7c7246",
+      "entries": 44
+    },
+    {
+      "path": "localization/nl/batches/085-rebel-hacking-shipyards-transports.json",
+      "sha256": "4eb101d25bc9b93387063f0e6a05d3a7a28a6068eaed83248c7daf1603e30307",
+      "entries": 50
+    },
+    {
+      "path": "localization/nl/batches/086-rebel-outposts-arrivals.json",
+      "sha256": "072fe098dc63740e875bf39cbdf96b7be0eda4424d13db534fc032631333b035",
+      "entries": 39
+    },
+    {
+      "path": "localization/nl/batches/087-rock-dissent-hunters.json",
+      "sha256": "c595631a64b2783046799618509ee4cc6b27c95259b9c7f2b618a68564053dc4",
+      "entries": 36
+    },
+    {
+      "path": "localization/nl/batches/088-rock-student-uprising.json",
+      "sha256": "42ab73edd0a7986a53d656f4027f5445261c113dfb86dfd1036d64c7fd042b75",
+      "entries": 28
+    },
+    {
+      "path": "localization/nl/batches/089-rock-marriage-mines-unlock.json",
+      "sha256": "6355e49beac19e5a29713c6f3ecf51859db10e876484a36d13829d6cdf69c625",
+      "entries": 41
+    },
+    {
+      "path": "localization/nl/batches/090-rock-zoltan-conflicts.json",
+      "sha256": "98ddc2a727e19d6e9a411762ed7ec318655e290387dbd8a67fef6835a33d95ed",
+      "entries": 40
+    },
+    {
+      "path": "localization/nl/batches/091-rock-arrivals-crystal-outcomes.json",
+      "sha256": "4bd54cf0e18b7db5683a104b890e8c97dcd7670f5c8f6fbf81a5f88a77a15727",
+      "entries": 45
+    },
+    {
+      "path": "localization/nl/batches/092-ship-rescues-hack-recovery.json",
+      "sha256": "1adce3335386813359fc8e9e53a8f6f2104178e8689051bb224dc3a119201700",
+      "entries": 49
+    },
+    {
+      "path": "localization/nl/batches/093-pirate-surrenders-auto-warnings.json",
+      "sha256": "86b5b3e407caac660fd2bd0a9934e4aff593cb95e442559ec5fec3bfed789a64",
+      "entries": 35
+    },
+    {
+      "path": "localization/nl/batches/094-rebel-escape-rock-trials.json",
+      "sha256": "5551367aad76b9d90480e9aacbeb7da9c7c151319c6e87684922f04e6f667842",
+      "entries": 43
+    },
+    {
+      "path": "localization/nl/batches/095-ship-station-zoltan-outcomes.json",
+      "sha256": "f97eaf7c0f102dce92c4911704452df90fd0f64ac30bf91c3191f2304e338c90",
+      "entries": 36
+    },
+    {
+      "path": "localization/nl/batches/096-slug-battlefields-repair-traps.json",
+      "sha256": "49cd03960c006c67bfa40fdff0cff2feee81286fabe29392528eb917db2a419c",
+      "entries": 36
+    },
+    {
+      "path": "localization/nl/batches/097-slug-raids-allegiance.json",
+      "sha256": "bc12e507117f9ee8bed91031f9e84c968119906fcade437ae0b86955bf94cb8d",
+      "entries": 37
+    },
+    {
+      "path": "localization/nl/batches/098-slug-rescues-drinks-cruiser.json",
+      "sha256": "47911528ad52379612a15e4b123ca7719cee3c1a0267afc77ee67ad8a2466f98",
+      "entries": 49
+    },
+    {
+      "path": "localization/nl/batches/099-slug-arrivals-surrender.json",
+      "sha256": "1b72beb75eb062a0180d6e0ee5d949883181dc4ca1a828bae8277fda86ca30b3",
+      "entries": 37
+    },
+    {
+      "path": "localization/nl/batches/100-zoltan-checkpoints-law.json",
+      "sha256": "c8820ce48ea1464fa4cc594116be85430102922fa81f1c6ff8f9c9d94099ba92",
+      "entries": 35
+    },
+    {
+      "path": "localization/nl/batches/101-zoltan-rescues-moon-quest.json",
+      "sha256": "d0fff283c923aa3c43f6a6ea7a56749a5a6bc6606e1cf9c4b3a8b4a007cecdca",
+      "entries": 33
+    },
+    {
+      "path": "localization/nl/batches/102-zoltan-rift-trading-hub.json",
+      "sha256": "49b2e8d46a789ee957e8292e4ed63ec467040d80c8717a05f5c7d5ffba1904b4",
+      "entries": 40
+    },
+    {
+      "path": "localization/nl/batches/103-zoltan-pirates-dealer-simulation.json",
+      "sha256": "d500363ed4b8d501874cc736736f74f83abe8711783ef3ea6cd60d4f568de1b4",
+      "entries": 36
+    },
+    {
+      "path": "localization/nl/batches/104-empty-stations-refuelling.json",
+      "sha256": "88b8152cb45aabd0fcaf5d5fa279d7931b54f591940822ddc06bf3b26e4607fe",
+      "entries": 39
+    },
+    {
+      "path": "localization/nl/batches/105-miners-terraforming.json",
+      "sha256": "2cebe36df35185f8b802d5d3ac1fc952cd040911a353c2bcb370f43546fceba8",
+      "entries": 30
+    },
+    {
+      "path": "localization/nl/batches/106-constructionyard-civilian-aid.json",
+      "sha256": "721ef4d3995941f623582686416b4aff536d0c902bf30373c546ae7231bd9091",
+      "entries": 36
+    },
+    {
+      "path": "localization/nl/batches/107-refugee-distress-ghosts.json",
+      "sha256": "982992794321bc18ff33eee128ffe3a8ebe21f89ea13a675845a5d49a0e93d47",
+      "entries": 35
+    },
+    {
+      "path": "localization/nl/batches/108-refugee-trade-rock-slug-debt.json",
+      "sha256": "0db40df84d5858233b40c938766138d96c6375325e686bdca964681630799bfb",
+      "entries": 36
+    },
+    {
+      "path": "localization/nl/batches/109-rogue-rebel-prototypes-terraformers.json",
+      "sha256": "99cd8fc9038fccd9aab682a21505d665350bee33b5c50202b3b2d05824e18ca8",
+      "entries": 28
+    },
+    {
+      "path": "localization/nl/batches/110-system-traders-battlefield-salvage.json",
+      "sha256": "c00304f6f15f4e04818e9a7ff77cfd813e4419b18d4a62ca7fa015ab2a9e39c3",
+      "entries": 29
+    },
+    {
+      "path": "localization/nl/batches/111-refugee-rescues-checkpoints.json",
+      "sha256": "ebe44b2b20468583a58aec159ad27ce36b02b88dde0dade6a1b8ebc8e2e4791a",
+      "entries": 39
+    },
+    {
+      "path": "localization/nl/batches/112-civilian-supplies-mercenary-intros.json",
+      "sha256": "6495ea567ab3626f1392b6c6aeb7209f5c9c52114db05e0d8e80b70718a39d05",
+      "entries": 16
+    },
+    {
+      "path": "localization/nl/batches/113-gameplay-tips-final-intros.json",
+      "sha256": "0213fae8d44a8f25b715397379f41768fe913bf5ca788e5ed1d9ae177286e79e",
+      "entries": 49
+    }
+  ],
+  "immediateEditingEvidence": [
+    "localization/nl/evidence/immediate-001-password.json",
+    "localization/nl/evidence/immediate-002-moons.json",
+    "localization/nl/evidence/immediate-003-crystal-engi.json",
+    "localization/nl/evidence/immediate-004-delirium-eye.json",
+    "localization/nl/evidence/immediate-005-robert.json",
+    "localization/nl/evidence/immediate-006-peace.json",
+    "localization/nl/evidence/immediate-007-personal-names-a.json",
+    "localization/nl/evidence/immediate-008-personal-names-b.json",
+    "localization/nl/evidence/immediate-009-achievements.json",
+    "localization/nl/evidence/immediate-010-ships-a.json",
+    "localization/nl/evidence/immediate-011-ships-b.json",
+    "localization/nl/evidence/immediate-012-lanius-a.json",
+    "localization/nl/evidence/immediate-013-lanius-b.json",
+    "localization/nl/evidence/immediate-014-lanius-c.json",
+    "localization/nl/evidence/immediate-015-ui-a.json",
+    "localization/nl/evidence/immediate-016-ui-b.json",
+    "localization/nl/evidence/immediate-017-ui-c.json",
+    "localization/nl/evidence/immediate-018-ui-tutorial.json",
+    "localization/nl/evidence/immediate-019-dynamic.json",
+    "localization/nl/evidence/immediate-020-slug-a.json",
+    "localization/nl/evidence/immediate-021-slug-b.json",
+    "localization/nl/evidence/immediate-022-slug-c.json",
+    "localization/nl/evidence/immediate-023-inline-diagnostics.json",
+    "localization/nl/evidence/immediate-024-augment-crew.json",
+    "localization/nl/evidence/immediate-025-drones-items.json",
+    "localization/nl/evidence/immediate-026-classes-systems.json",
+    "localization/nl/evidence/immediate-027-beams-bombs.json",
+    "localization/nl/evidence/immediate-028-ion-lasers.json",
+    "localization/nl/evidence/immediate-029-heavy-missiles-flak.json",
+    "localization/nl/evidence/immediate-030-sectors-platform-tutorial.json",
+    "localization/nl/evidence/immediate-031-tool-tips.json",
+    "localization/nl/evidence/immediate-032-menu-controls.json",
+    "localization/nl/evidence/immediate-033-power-keycaps.json",
+    "localization/nl/evidence/immediate-034-stats-hangar.json",
+    "localization/nl/evidence/immediate-035-hud-map.json",
+    "localization/nl/evidence/immediate-036-store-upgrades.json",
+    "localization/nl/evidence/immediate-037-status-weapon-tips.json",
+    "localization/nl/evidence/immediate-038-events-credits.json",
+    "localization/nl/evidence/immediate-039-credits-platform.json",
+    "localization/nl/evidence/immediate-040-rebel-batteries.json",
+    "localization/nl/evidence/immediate-041-lanius-dormant-fuel.json",
+    "localization/nl/evidence/immediate-042-lanius-harvest-craft.json",
+    "localization/nl/evidence/immediate-043-lanius-rescues.json",
+    "localization/nl/evidence/immediate-044-lanius-sector.json",
+    "localization/nl/evidence/immediate-045-defectors-stasis.json",
+    "localization/nl/evidence/immediate-046-asteroid-rescue.json",
+    "localization/nl/evidence/immediate-047-salvage-spiders-satellite.json",
+    "localization/nl/evidence/immediate-048-disease-fire.json",
+    "localization/nl/evidence/immediate-049-miner-donor-encounters.json",
+    "localization/nl/evidence/immediate-050-escorts-federation-fleet.json",
+    "localization/nl/evidence/immediate-051-ghosts-hidden-bases.json",
+    "localization/nl/evidence/immediate-052-survivor-mercenaries.json",
+    "localization/nl/evidence/immediate-053-merchant-jobs.json",
+    "localization/nl/evidence/immediate-054-pirates-capture-escort.json",
+    "localization/nl/evidence/immediate-055-mantis-camp-federation-rescue.json",
+    "localization/nl/evidence/immediate-056-stations-crystal-beacon-start.json",
+    "localization/nl/evidence/immediate-057-stranded-tutorial-stasis.json",
+    "localization/nl/evidence/immediate-058-ship-outcomes-found-equipment.json",
+    "localization/nl/evidence/immediate-059-arrivals-services-surrender.json",
+    "localization/nl/evidence/immediate-060-arrivals-final-sector.json",
+    "localization/nl/evidence/immediate-061-final-sector-fleets.json",
+    "localization/nl/evidence/immediate-062-crystal-cache-conversation.json",
+    "localization/nl/evidence/immediate-063-crystal-federation-dig-tests.json",
+    "localization/nl/evidence/immediate-064-crystal-conflicts-flight-plans.json",
+    "localization/nl/evidence/immediate-065-crystal-rescues-collector-surrender.json",
+    "localization/nl/evidence/immediate-066-crystal-arrivals-engi-reactor.json",
+    "localization/nl/evidence/immediate-067-engi-distress-services.json",
+    "localization/nl/evidence/immediate-068-engi-stolen-technology.json",
+    "localization/nl/evidence/immediate-069-engi-virus.json",
+    "localization/nl/evidence/immediate-070-engi-stations-region.json",
+    "localization/nl/evidence/immediate-071-fuel-help-exploration.json",
+    "localization/nl/evidence/immediate-072-fuel-engi-rock-wreck.json",
+    "localization/nl/evidence/immediate-073-fuel-slug-traders-fleet.json",
+    "localization/nl/evidence/immediate-074-refugees-fuel-delay.json",
+    "localization/nl/evidence/immediate-075-fuel-waiting-encounters.json",
+    "localization/nl/evidence/immediate-076-mantis-commando-pod-evasion.json",
+    "localization/nl/evidence/immediate-077-mantis-gambling-thief.json",
+    "localization/nl/evidence/immediate-078-mantis-encounters.json",
+    "localization/nl/evidence/immediate-079-nebula-stations-rescues.json",
+    "localization/nl/evidence/immediate-080-nebula-chases-traders.json",
+    "localization/nl/evidence/immediate-081-nebula-storms-wrecks.json",
+    "localization/nl/evidence/immediate-082-nebula-arrivals-slavers.json",
+    "localization/nl/evidence/immediate-083-pirates-bribes-slavers.json",
+    "localization/nl/evidence/immediate-084-pirate-arrivals-auto-stations.json",
+    "localization/nl/evidence/immediate-085-rebel-hacking-shipyards-transports.json",
+    "localization/nl/evidence/immediate-086-rebel-outposts-arrivals.json",
+    "localization/nl/evidence/immediate-087-rock-dissent-hunters.json",
+    "localization/nl/evidence/immediate-088-rock-student-uprising.json",
+    "localization/nl/evidence/immediate-089-rock-marriage-mines-unlock.json",
+    "localization/nl/evidence/immediate-090-rock-zoltan-conflicts.json",
+    "localization/nl/evidence/immediate-091-rock-arrivals-crystal-outcomes.json",
+    "localization/nl/evidence/immediate-092-ship-rescues-hack-recovery.json",
+    "localization/nl/evidence/immediate-093-pirate-surrenders-auto-warnings.json",
+    "localization/nl/evidence/immediate-094-rebel-escape-rock-trials.json",
+    "localization/nl/evidence/immediate-095-ship-station-zoltan-outcomes.json",
+    "localization/nl/evidence/immediate-096-slug-battlefields-repair-traps.json",
+    "localization/nl/evidence/immediate-097-slug-raids-allegiance.json",
+    "localization/nl/evidence/immediate-098-slug-rescues-drinks-cruiser.json",
+    "localization/nl/evidence/immediate-099-slug-arrivals-surrender.json",
+    "localization/nl/evidence/immediate-100-zoltan-checkpoints-law.json",
+    "localization/nl/evidence/immediate-101-zoltan-rescues-moon-quest.json",
+    "localization/nl/evidence/immediate-102-zoltan-rift-trading-hub.json",
+    "localization/nl/evidence/immediate-103-zoltan-pirates-dealer-simulation.json",
+    "localization/nl/evidence/immediate-104-empty-stations-refuelling.json",
+    "localization/nl/evidence/immediate-105-miners-terraforming.json",
+    "localization/nl/evidence/immediate-106-constructionyard-civilian-aid.json",
+    "localization/nl/evidence/immediate-107-refugee-distress-ghosts.json",
+    "localization/nl/evidence/immediate-108-refugee-trade-rock-slug-debt.json",
+    "localization/nl/evidence/immediate-109-rogue-rebel-prototypes-terraformers.json",
+    "localization/nl/evidence/immediate-110-system-traders-battlefield-salvage.json",
+    "localization/nl/evidence/immediate-111-refugee-rescues-checkpoints.json",
+    "localization/nl/evidence/immediate-112-civilian-supplies-mercenary-intros.json",
+    "localization/nl/evidence/immediate-113-gameplay-tips-final-intros.json"
+  ],
+  "technicalStatus": "localization/nl/technical-status.json",
+  "specialPreparationSnapshot": "localization/nl/evidence/special-preparation-001",
+  "specialSceneDecisions": "localization/nl/special-scene-decisions.json",
+  "ordinaryCorrectionEvidence": "localization/nl/evidence/ordinary-corrections-001/receipt.json",
+  "ordinaryRetentionEvidence": "localization/nl/evidence/unchanged-ordinary-001.json",
+  "status": "author-complete",
+  "immediatelyEditedUnits": 5496,
+  "remainingUnits": 0,
+  "stopReason": "Author task complete; independent acceptance is a different reviewer assignment owned by coordinator.",
+  "resumePoint": null,
+  "authoringSnapshot": "localization/nl/audit/semantic-001",
+  "contextReadEvidence": "localization/nl/evidence/event-authoring-context-001.json",
+  "unresolvedWork": [
+    "Independent diff acceptance on the immutable packet.",
+    "Optional static-data ZIP after independent acceptance; not an installer or playable release."
+  ],
+  "newNameDecisions": [
+    {
+      "aliases": [
+        "text_NOTHING_LANIUS_6"
+      ],
+      "name": "Humanitis",
+      "decision": "Retain the source fictional disease name in the cult quotation; no diagnosis asserted as fact and no new species identity added."
+    },
+    {
+      "aliases": [
+        "text_STORE_LANIUS_3"
+      ],
+      "name": "Omacron 6",
+      "decision": "Retain the proper location name and numeral exactly."
+    },
+    {
+      "aliases": [
+        "text_LANIUS_PIRATE_CIVILIAN_TEXT_3"
+      ],
+      "source": "Red Giant gang",
+      "target": "Rode Reus-bende",
+      "decision": "Directly translate the astronomical descriptive gang name in this threat; no glossary entry is changed."
+    }
+  ],
+  "technicalFingerprint": "79a49147851a2262471ca9adec1efdef20d2385df1a4bcc371b4f051296a2119",
+  "continuationEvidence": "localization/nl/evidence/continuation-author-nl-004.json",
+  "specialSceneSupplement": "localization/nl/special-scene-supplement-001.json",
+  "specialSceneSupplementSha256": "fafa1ee2dc418306d9a2aa3ab19086390e1f90a3c0b444b577ef919dcd73f283",
+  "authoringSnapshotManifest": "localization/nl/audit/semantic-001/baseline.json",
+  "ordinaryCorrectionEvidenceCurrent": "localization/nl/evidence/ordinary-corrections-003/receipt.json",
+  "sourceFindingEvidence": "localization/nl/evidence/supplement-source-finding-001.json",
+  "sessionAuthoring": {
+    "job": "repair-nl-007",
+    "addedUnits": 0,
+    "authoredTargetsChanged": 4,
+    "newFullSemanticUnits": 0,
+    "retainedFullSemanticReviewedUnits": 5496
+  },
+  "semanticPendingUnits": 0,
+  "semanticEvidence": "localization/nl/audit/semantic-001/coverage-029.json",
+  "semanticBaselineSha256": "4f26fc06775cdf86de38990c9095f82bb5e77391011362496b4280ebef217c1e",
+  "semanticCoverageSha256": "15f0a21b7c2fca5f491e32fdb1e62b341234275e396779f2c0cc643514b16e3a",
+  "generatedManifest": "localization/nl/generated-runs/79a49147851a2262471ca9adec1efdef20d2385df1a4bcc371b4f051296a2119/manifest.json",
+  "generatedSnapshot": "localization/nl/generated-runs/79a49147851a2262471ca9adec1efdef20d2385df1a4bcc371b4f051296a2119",
+  "generatedManifestSha256": "b4102d5a02ddbba2ca704545a8e2bb0a25ae069adaad70ddb8fd9d5eb0fc586b",
+  "fullDraftPreflight": "localization/nl/evidence/full-draft-preflight-001.json",
+  "unresolvedFindings": [],
+  "sourceFindings": [
+    {
+      "findingId": "NL-SOURCE-001",
+      "alias": "u00014",
+      "sourceEvidence": "ARTILLERY_BOSS_3 tooltip says small breach chance while the same pinned XML root contains breachChance=0.",
+      "decision": "Translate the pinned English tooltip faithfully, preserve the exact XML control, and leave native effect unverified. No gameplay or inventory repair is authorized.",
+      "status": "preserve-source; coordinator visibility required; not an unresolved Dutch wording choice",
+      "id": "data/blueprints.xml#/FTL[1]/weaponBlueprint[3]/tooltip[1]/text()",
+      "source": "Beam weapon, 2 damage per room with small breach chance.",
+      "frozenTarget": "Straalwapen, 2 schade per kamer met een kleine kans op een rompbreuk.",
+      "notes": "localization/nl/audit/semantic-001/reads/00001-00020/notes.json",
+      "notesSha256": "60161c86503aac8d80bc462d0a623ecd9d53f96f75ba6c4e1a3bc0f0cf895e4e"
+    }
+  ],
+  "resourceScope": "Static text data only; no native wiring or font/rendering claim.",
+  "semanticContinuationEvidence": "localization/nl/audit/semantic-001/continuation-001.json",
+  "semanticContinuationSha256": "bb63f33d7c62daae5b01149da2661faf17095649e48e6c18b5771419151efce2",
+  "sessionSemanticProgress": {
+    "job": "author-nl-004",
+    "startingReviewedUnits": 1500,
+    "newActuallyReadUnits": 3996,
+    "totalReviewedUnits": 5496
+  },
+  "continuationEndEvidence": "localization/nl/evidence/author-final-review-004.json",
+  "technicalDraftExportVerification": {
+    "command": "python3 tools/localize_locale.py --locale nl verify-export",
+    "result": "pass",
+    "inputFingerprint": "3ece2652becb05552c9ffa96f772ade7f916b75acf7a05a4f0ad56b177cc06e8",
+    "scope": "Unchanged complete pre-semantic draft only; final post-correction double build still pending."
+  },
+  "diffPacket": "localization/nl/audit/diff-002/packet.json",
+  "diffPacketSha256": "fe4f927ee6c3a50a229349dbac11c1e73c2983cdc136b86cdf5ded87e9d5680d",
+  "changedIds": "localization/nl/audit/diff-002/changed-ids.txt",
+  "closureIds": "localization/nl/audit/diff-002/closure-ids.txt",
+  "changedUnits": 4,
+  "closureUnits": 3091,
+  "mandatoryRegressionUnits": 2005,
+  "knownSourceFindings": [
+    {
+      "id": "TH-SOURCE-001",
+      "status": "adjudicated-preserve-source-with-unverified-native-effect",
+      "sourceEvidence": "The pinned XML uses modifyPursuit +1 for FUEL_FLEET_DISTRESS and -1 for FUEL_FLEET_DELAY; source text variants describe tracking difficulty/delay. Native engine interpretation and reachability were not run.",
+      "decision": "Keep the canonical English meaning and all original XML controls, signs and branch identities. This is a recorded source/engine uncertainty, not permission to reverse target wording or repair the game. Faithful text is not blocked solely by this known source uncertainty.",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[1585]/text()",
+        "data/text_events.xml#/FTL[1]/text[1586]/text()",
+        "data/text_events.xml#/FTL[1]/text[1587]/text()",
+        "data/text_events.xml#/FTL[1]/text[1588]/text()",
+        "data/text_events.xml#/FTL[1]/text[1589]/text()",
+        "data/text_events.xml#/FTL[1]/text[1590]/text()",
+        "data/text_events.xml#/FTL[1]/text[1591]/text()"
+      ]
+    }
+  ],
+  "authorFinalReview": "localization/nl/audit/repair-007/author-repair-read-receipt.json",
+  "finalStaticGate": "localization/nl/audit/repair-007/final-static-gate.json",
+  "staticZip": "deferred-pending-independent-acceptance",
+  "independentReviewEvidence": {
+    "result": "localization/nl/review-result.json",
+    "resultSha256": "e31ed5857737c71350cbf5065da0383aefb4266ca9afab493e8bc6f607f4d78f",
+    "coverage": "localization/nl/audit/independent-001/coverage-002.json",
+    "coverageSha256": "b78a1aaeaab0be71f7771fab5771fc3b538d04b72d16bfb450b53b8b48f875f4",
+    "reviewer": "review-nl-006",
+    "reviewerSession": "01a17502-a728-7d60-b157-e533fb6b6daf",
+    "model": "gpt-6.1-sol",
+    "reasoning": "high",
+    "reviewedUnits": 3044,
+    "assignedUnits": 3044,
+    "additionalReadUnits": 25,
+    "nextUnread": null,
+    "proposals": "localization/nl/audit/independent-001/proposals-006.json",
+    "dependencyFindings": "localization/nl/audit/independent-001/dependency-findings-006.json",
+    "correctionDeltaRequirements": "localization/nl/audit/independent-001/correction-delta-requirements-006.json",
+    "runtime": "not-run"
+  },
+  "job": "repair-nl-007",
+  "repairEvidence": "localization/nl/audit/repair-007",
+  "cumulativeChangedUnits": 75,
+  "deltaIds": "localization/nl/audit/diff-002/delta-review-ids.txt",
+  "deltaReviewUnits": 85,
+  "requiredNewReadIds": "localization/nl/audit/diff-002/required-new-read-ids.txt",
+  "requiredNewReadUnits": 61,
+  "retainedReadCandidateUnits": 2000,
+  "finalStaticGateSha256": "70f518d34fc08f0c08b97c66768e52aa6600ce62be2317d61fa7eb099df5c2e4",
+  "usageEvidence": "localization/nl/audit/repair-007/session-usage-cutoff.json",
+  "independentReviewResult": "localization/nl/review-result.json",
+  "independentReviewResultSha256": "940b817e1d1b3bcb2aea0da1b4fdf645f2af136cb7a99b6776de147166d90d40",
+  "independentEvidenceDirectory": "localization/nl/audit/independent-001/delta-008",
+  "independentCoverage": "localization/nl/audit/independent-001/delta-008/coverage.json",
+  "independentCoverageSha256": "d679173465471fa9a2920c1c942968fcd8298b8d5be509325c67ecafe2d43782",
+  "independentPendingUnits": 0
+}

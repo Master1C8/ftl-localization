@@ -1,0 +1,198 @@
+[
+  [
+    "weapon_SHOTGUN_2_title",
+    "Cañón de fragmentación modelo II"
+  ],
+  [
+    "weapon_SHOTGUN_2_short",
+    "Frag. II"
+  ],
+  [
+    "weapon_SHOTGUN_2_flavorType",
+    "Ráfaga de proyectiles físicos"
+  ],
+  [
+    "weapon_SHOTGUN_2_desc",
+    "Dispara una ráfaga de fragmentos sobre un área aleatoria y causa hasta 7 de daño. Es eficaz contra los escudos, pero difícil de apuntar."
+  ],
+  [
+    "weapon_SHOTGUN_2_tooltip",
+    "Dispara una ráfaga de fragmentos sobre un área aleatoria y causa hasta 7 de daño."
+  ],
+  [
+    "weapon_SHOTGUN_PLAYER_title",
+    "Cañón de fragmentación avanzado"
+  ],
+  [
+    "weapon_SHOTGUN_PLAYER_short",
+    "Frag. avanz."
+  ],
+  [
+    "weapon_SHOTGUN_PLAYER_flavorType",
+    "Ráfaga de proyectiles físicos"
+  ],
+  [
+    "weapon_SHOTGUN_PLAYER_desc",
+    "Dispara una ráfaga de fragmentos sobre un área aleatoria y causa hasta 3 de daño. Es eficaz contra los escudos, pero difícil de apuntar."
+  ],
+  [
+    "weapon_SHOTGUN_PLAYER_tooltip",
+    "Dispara una ráfaga de fragmentos sobre un área aleatoria y causa hasta 3 de daño."
+  ],
+  [
+    "event_REBEL_AUTO_PDS_c1_choice",
+    "Prepararte para luchar."
+  ],
+  [
+    "event_REBEL_AUTO_PDS_c2_choice",
+    "(Hackeo básico) Confundir los objetivos de la batería antinave."
+  ],
+  [
+    "event_REBEL_AUTO_PDS_c2_text",
+    "Detectas una vulnerabilidad en los satélites de selección de blancos. Tu tripulación logra lanzar un dron de hackeo para confundir periódicamente la señal de fijación de la ASB. Ahora debería disparar a veces contra la nave rebelde."
+  ],
+  [
+    "event_REBEL_AUTO_PDS_c3_choice",
+    "(Hackeo avanzado) Cambiar el objetivo de la ASB."
+  ],
+  [
+    "event_REBEL_AUTO_PDS_c3_text",
+    "Detectas una vulnerabilidad en los satélites de selección de blancos. Tu tripulación logra lanzar un dron de hackeo mejorado para reemplazar los blancos fijados por la ASB. ¡Ahora disparará contra la nave rebelde!"
+  ],
+  [
+    "event_REBEL_PDS_c1_choice",
+    "Prepararte para luchar."
+  ],
+  [
+    "event_REBEL_PDS_c2_choice",
+    "(Hackeo básico) Confundir los objetivos de la batería antinave."
+  ],
+  [
+    "event_REBEL_PDS_c2_text",
+    "Detectas una vulnerabilidad en los satélites de selección de blancos. Tu tripulación logra lanzar un dron de hackeo para confundir la matriz de selección de blancos de la batería antinave. Ahora debería disparar también contra la nave rebelde."
+  ],
+  [
+    "event_REBEL_PDS_c3_choice",
+    "(Hackeo avanzado) Reemplazar el objetivo de la batería antinave."
+  ],
+  [
+    "event_REBEL_PDS_c3_text",
+    "Detectas una vulnerabilidad en los satélites de selección de blancos. Tu tripulación logra lanzar un dron de hackeo mejorado para reemplazar la matriz de selección de blancos de la batería antinave. ¡Ahora disparará contra la nave rebelde!"
+  ],
+  [
+    "event_STORE_REBELSIDE_SEARCH_1_text",
+    "Encuentras una sola tienda que responde a tus llamadas: «No abran canales de banda ancha. Les venderemos, pero no queremos llamar la atención»."
+  ],
+  [
+    "event_STORE_REBELSIDE_SEARCH_2_text",
+    "Tu búsqueda de un mercado amistoso no da resultados, pero al cabo de un rato se acerca una pequeña lanzadera. Liberan suministros en tu dirección con el mensaje: «No todos somos amigos de la flota rebelde. Manténganse firmes»."
+  ],
+  [
+    "event_STORE_REBELSIDE_SEARCH_3_text",
+    "Al parecer, hablaste con la persona equivocada mientras buscabas una tienda. Suenan las alarmas y detectas una nave rebelde automatizada que se acerca para atacar."
+  ],
+  [
+    "event_STORE_REBELSIDE_c1_choice",
+    "Buscar entre las tiendas para ver si alguien te vende algo."
+  ],
+  [
+    "event_STORE_REBELSIDE_c2_choice",
+    "Marcharte."
+  ],
+  [
+    "event_STORE_REBELSIDE_c2_text",
+    "Decides que es mejor no tentar a la suerte y seguir adelante."
+  ],
+  [
+    "event_STORE_REBELSIDE_c3_choice",
+    "(Control mental) Cambiar la opinión del locutor."
+  ],
+  [
+    "event_STORE_REBELSIDE_c3_text",
+    "Localizas el origen del anuncio y «convences» al locutor de que se retracte de lo que dijo. Con suerte, tendrás tiempo suficiente para comprar antes de que entienda qué acaba de pasar."
+  ],
+  [
+    "event_STORE_REBELSIDE_c4_choice",
+    "(Control mental mejorado) Cambiar la opinión del locutor."
+  ],
+  [
+    "event_STORE_REBELSIDE_c4_text",
+    "Localizas el origen del anuncio y «convences» al locutor de que se retracte de lo que dijo. Además, se disculpa ofreciéndote suministros de cortesía. Con suerte, tendrás tiempo suficiente para comprar antes de que entienda qué acaba de pasar."
+  ],
+  [
+    "event_STORE_REBELSIDE_c5_choice",
+    "(Control mental avanzado) Cambiar la opinión del locutor."
+  ],
+  [
+    "event_STORE_REBELSIDE_c5_text",
+    "Localizas el origen del anuncio y «convences» al locutor de que se retracte de lo que dijo. Además, se disculpa ofreciéndote una cantidad considerable de suministros de cortesía. Con suerte, tendrás tiempo suficiente para comprar antes de que entienda qué acaba de pasar."
+  ],
+  [
+    "event_STORE_REBELSIDE_text",
+    "Encuentras una gran estación comercial. Sin embargo, en cuanto te acercas, se emite una advertencia para todas las naves de la región: «No colaboren con esa nave simpatizante de la Federación. Se castigará a cualquiera que se oponga a los rebeldes»."
+  ],
+  [
+    "text_PIRATE_PULSAR_TEXT_1",
+    "Los sensores se vuelven locos al detectar un púlsar cercano. Mientras intentas recalibrar el motor FTL, una nave pirata se acerca a escondidas con las armas cargándose. ¡Prepárate para luchar!"
+  ],
+  [
+    "text_PIRATE_PULSAR_TEXT_2",
+    "Al llegar, un púlsar domina la pantalla. Ves una pequeña silueta pasar frente a la estrella. Antes de que puedas preguntarte qué es, se activan las alarmas. ¡Parece ser una nave en posición de disparo!"
+  ],
+  [
+    "text_PIRATE_PULSAR_TEXT_3",
+    "Una pequeña estación de investigación orbita un púlsar cercano. Parece casi abandonada, pero detectas señales de energía que se activan en cuanto entras en su alcance de escaneo. Una pequeña nave de combate sale de la estación. ¡Piratas!"
+  ],
+  [
+    "text_REBEL_AUTO_PDS_TEXT_1",
+    "En cuanto llegas, se activan varias alarmas. Se detecta una nave automatizada hostil y una batería antinave empieza a disparar. ¡Esto no pinta bien!"
+  ],
+  [
+    "text_REBEL_PDS_TEXT_1",
+    "Te sorprende descubrir una base de avanzada rebelde en este planeta. Una patrullera se acerca para interceptarte y los sensores indican que una batería antinave está a punto de disparar. ¡Tenemos que salir de aquí!"
+  ],
+  [
+    "text_REBEL_PULSAR_TEXT_1",
+    "Quien comanda una nave rebelde aparece en pantalla. «Creí que nos habían condenado a misiones en lugares olvidados. ¡Esta es mi oportunidad de recuperar el favor del alto mando! ¡Carguen las armas!»"
+  ],
+  [
+    "text_REBEL_PULSAR_TEXT_2",
+    "Una pequeña estación de investigación rebelde vigila una estrella pulsante. Antes de que puedas reaccionar, una nave rebelde te detecta y se acerca para atacar."
+  ],
+  [
+    "text_REBEL_PULSAR_TEXT_3",
+    "Llegas a una baliza poco utilizada cerca de un púlsar. Poco después, una nave rebelde llega de casualidad con un salto cercano. Parece que tendrás que luchar."
+  ],
+  [
+    "event_OVERRIDE_FEDERATION_BASE_ASSIST_1_text",
+    "Al llegar al sector, ves un pequeño puesto bombardeado por un dron automatizado. ¡Debe de ser la base de la Federación de la que te hablaron!"
+  ],
+  [
+    "event_OVERRIDE_FEDERATION_BASE_ASSIST_3_text",
+    "Al llegar al sector, ves el puesto de la Federación bajo el fuego de varias naves rebeldes. Sin embargo, mientras te acercas, activan su batería antinave e inutilizan dos de las naves más pequeñas. Te lanzas a ayudar, derribando a la nave que lidera el escuadrón."
+  ],
+  [
+    "event_OVERRIDE_FEDERATION_BASE_ASSIST_4_text",
+    "Al llegar al sector, ves un pequeño puesto de la Federación disparando con su batería antinave contra un dron automatizado. Hay restos de otras naves dispersos por la zona. Parece que lo peor de la batalla ya pasó. Te acercas para ayudar."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_deadCrew_text",
+    "Con la tripulación muerta, desmantelas la nave para obtener chatarra."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_destroyed_text",
+    "Recuperas chatarra de los restos."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_escape_text",
+    "Tras ver la destrucción de su escuadrón, parece que su líder se prepara para dar media vuelta y huir."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_gotaway_c1_text",
+    "Una vez que desaparece la amenaza, contactas al puesto de la Federación. Responden: «¡Descubrieron nuestra ubicación! Tomen todo lo que puedan y, por favor, dejen a nuestros supervivientes en la próxima estación». Alguien de sus tropas se ofrece a quedarse y luchar."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_gotaway_text",
+    "La nave rebelde escapó con un salto."
+  ]
+]

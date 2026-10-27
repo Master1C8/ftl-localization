@@ -1,0 +1,206 @@
+[
+  [
+    "event_STALEMATE_SURRENDER_text",
+    "Loď náhle vypne zbraně. Bez vysvětlení a bez odpovědi na vaše volání. Zdá se, že během bitvy ztratila ze skladu několik palivových článků. Rychle je posbíráte a odletíte."
+  ],
+  [
+    "event_START_BEACON_text",
+    "Vítejte v novém sektoru! Dostaňte se k výstupnímu majáku a skočte do dalšího sektoru dřív, než vás pronásledující povstalci chytí!"
+  ],
+  [
+    "event_START_DEMO_text",
+    "Vítejte ve výcvikové simulaci Federace! Čeká vás velmi nebezpečná mise: přeprava dat životně důležitých pro federační flotilu. Tento simulátor jsme připravili, abyste získali představu, co vás na skutečné cestě čeká. Prozkoumávejte sektor, shánějte zásoby, ale dostaňte se k východu dřív, než vás dostihne simulovaná povstalecká flotila!"
+  ],
+  [
+    "event_START_GAME_text",
+    "Data, která vezete, jsou životně důležitá pro zbytky federační flotily. Na cestu budete potřebovat zásoby, proto každý sektor prozkoumejte, než přejdete do dalšího. K východu se však dostaňte dřív, než vás dostihne pronásledující povstalecká flotila!"
+  ],
+  [
+    "event_STORE_RESCUE_c1_choice",
+    "Zjistit, zda jim můžete pomoci."
+  ],
+  [
+    "event_STORE_RESCUE_c1_text",
+    "Zdá se, že malý vesmírný dok něčím rozhněval povstalce. Zdejší obchod vede jeho rodina a on vás úpěnlivě prosí, abyste ji zachránili. Nahraje souřadnice stanice do vašeho navigačního systému."
+  ],
+  [
+    "event_STORE_RESCUE_c2_choice",
+    "Nevšímat si jejich proseb."
+  ],
+  [
+    "event_STORE_RESCUE_c2_text",
+    "Zablokujete kanál a připravíte se co nejdříve skočit pryč."
+  ],
+  [
+    "event_STORE_RESCUE_text",
+    "Po příletu do této osídlené oblasti okamžitě zachytíte tísňový signál. Malý raketoplán žádá každého, kdo naslouchá, o pomoc s ochranou rodiny před povstaleckou lodí. Není divu, že zatím nikdo neodpověděl."
+  ],
+  [
+    "event_STRANDED_1_c1_choice",
+    "Pozvat ho do posádky."
+  ],
+  [
+    "event_STRANDED_1_c2_choice",
+    "Odvézt ho domů k rodině na blízkou planetu v této soustavě."
+  ],
+  [
+    "event_STRANDED_1_text",
+    "Najdete kolonii, která byla zřejmě nedávno napadena. Při průzkumu spouště objevíte jediného přeživšího."
+  ],
+  [
+    "event_STRANDED_2_c1_choice",
+    "Vzít ho na loď v naději, že pro něj najdete pomoc."
+  ],
+  [
+    "event_STRANDED_2_c2_choice",
+    "Nechat šílence jeho blouznění. Za to riziko nestojí."
+  ],
+  [
+    "event_STRANDED_2_c3_choice",
+    "(Vylepšená ošetřovna) Přenést ho na ošetřovnu."
+  ],
+  [
+    "event_STRANDED_2_c3_text",
+    "Na ošetřovně systém dokáže uzdravit jeho tělo a napravit část poškození mozku. Po probuzení řekne: „Už se cítím skoro jako dřív... Děkuji. Prosím, dovolte mi sloužit na vaší lodi.“"
+  ],
+  [
+    "event_STRANDED_2_c4_choice",
+    "(Pokročilá ošetřovna) Přenést ho na ošetřovnu."
+  ],
+  [
+    "event_STRANDED_2_c4_text",
+    "Na pokročilé ošetřovně systém dokáže rozpoznat a zmírnit trauma z tak dlouhé samoty. Po probuzení řekne: „Nevím, jak vám to splatím. Cítím se o 10 let mladší... Dovolte mi sloužit na vaší lodi.“"
+  ],
+  [
+    "event_STRANDED_2_c5_choice",
+    "(Slimák v posádce) „Dovolte mi posssoudit jeho duševní ssstav.“"
+  ],
+  [
+    "event_STRANDED_2_text",
+    "Najdete muže žijícího samotného v jeskyni. Podle stavu vraku jeho lodi tu zřejmě strávil mnoho let. Vypadá zdravě, ale jeho duševní stav je pochybný."
+  ],
+  [
+    "event_STRANDED_BEACON_c1_choice",
+    "Sestoupit na povrch a prozkoumat to."
+  ],
+  [
+    "event_STRANDED_BEACON_c2_choice",
+    "Nevšímat si signálu."
+  ],
+  [
+    "event_STRANDED_BEACON_text",
+    "Zdá se, že tísňový signál přichází z povrchu blízkého měsíce. Senzory zachycují jedinou formu života."
+  ],
+  [
+    "event_STRANDED_CHARLIES_1_text",
+    "Řekne vám, že než tu uvízl, obsluhoval zbraně. Ochotně nabídne na čas své služby výměnou za to, že se „dostane z toho šutru“."
+  ],
+  [
+    "event_STRANDED_CHARLIES_2_text",
+    "Řekne vám, že než tu uvízl, obsluhoval štíty. Ochotně nabídne na čas své služby výměnou za to, že se „dostane z toho šutru“."
+  ],
+  [
+    "event_STRANDED_CHARLIES_3_text",
+    "Řekne vám, že než tu uvízl, byl pilotem. Ochotně nabídne na čas své služby výměnou za to, že se „dostane z toho šutru“."
+  ],
+  [
+    "event_STRANDED_CHARLIES_4_text",
+    "Řekne vám, že než tu uvízl, byl technikem. Ochotně nabídne na čas své služby výměnou za to, že se „dostane z toho šutru“."
+  ],
+  [
+    "event_STRANDED_CHARLIES_5_text",
+    "Řekne vám, že než tu uvízl, sloužil u pěchoty. Ochotně nabídne na čas své služby výměnou za to, že se „dostane z toho šutru“."
+  ],
+  [
+    "event_STRANDED_CHARLIES_6_text",
+    "Řekne vám, že než tu uvízl, stavěl lodě. Ochotně nabídne na čas své služby výměnou za to, že se „dostane z toho šutru“."
+  ],
+  [
+    "event_TOO_MANY_CREW_text",
+    "Vaše loď nedokáže pojmout další aktivní členy posádky. Omluvíte se a přebytečnou posádku necháte na nejbližší přátelské základně. Za námahu vám zaplatí."
+  ],
+  [
+    "event_TRADER_CIV_c1_choice",
+    "Obchodovat."
+  ],
+  [
+    "event_TRADER_CIV_c2_choice",
+    "Nevšímat si jich."
+  ],
+  [
+    "event_TUTORIAL_ENEMY_c2_choice",
+    "Zvláštní MODRÉ možnosti, jako je tato, se odemykají určitými vylepšeními nebo vybavením. Téměř vždy jsou dobrou volbou."
+  ],
+  [
+    "event_TUTORIAL_ENEMY_text",
+    "Na každém novém místě vás čeká podobná událost. Můžete při ní mít na výběr z několika možností. V tomto příkladu se vás snaží zničit slabá pirátská loď."
+  ],
+  [
+    "event_TUTORIAL_MISSILE_text",
+    "Zdá se, že s průnikem nepřátelskými štíty potřebujete trochu pomoci! Některé události vám mohou dát vybavení. Tato vám poskytne raketomet Artemis."
+  ],
+  [
+    "event_TUTORIAL_START_c1_c1_text",
+    "Budete cestovat nebezpečnými sektory galaxie s povstaleckou flotilou v patách. V každém sektoru se dostaňte k výstupnímu majáku dřív, než vás povstalci chytí."
+  ],
+  [
+    "event_TUTORIAL_START_c1_c2_choice",
+    "Spustit výuku."
+  ],
+  [
+    "event_TUTORIAL_START_c1_text",
+    "Federaci právě trhají na kusy nelítostní povstalci. Vaše loď nese data životně důležitá pro její obranu."
+  ],
+  [
+    "event_TUTORIAL_START_text",
+    "Vítejte v FTL! Velíte federační hvězdné lodi na velmi důležité misi."
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_LIST_1_text",
+    "Vaše posádka se klidně seřadí, aby zoltané mohli provést měření. Za chvíli je hotovo. Ozvou se vám: „Děkujeme za účast ve studii. Přijměte prosím tyto malé koláčky z tuhého těsta a trochu šrotu.“"
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_LIST_3_text",
+    "Jakmile přistanete, na palubu vtrhnou piráti a na radaru se objeví nepřátelská loď. Z dálky slyšíte zoltany křičet: „Drží nás jako rukojmí!“"
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_c1_choice",
+    "Zúčastnit se studie."
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_c2_choice",
+    "Odmítnout."
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_c2_text",
+    "„Dobrá. Šťastný let.“ Připravujete se k odletu."
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_c3_choice",
+    "(Pokročilá ošetřovna) Předat jim zdravotní záznamy."
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_c3_text",
+    "„Děkujeme! Nečekali jsme tak významné množství údajů o zdraví vaší posádky během cestování FTL. Prosím, přijměte tohle za námahu.“"
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_c4_c1_c1_text",
+    "Pomalu promluví: „Zdravím vás. Zdá se, že vám něco dlužím. Můj lid se před dávnou dobou izoloval, ale možná je čas znovu navázat spojení. Poblíž domovských světů skalňáků je skrytá červí díra. Mohli byste mě tam vzít? Pak se vám mohu náležitě odvděčit.“"
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_c4_c1_text",
+    "„Úžasné! Dokáže obnovit tělo, pokud se při přepravě poškodí. Dívejte se.“ Znovu aktivují kapsli a vy sledujete, jak se kusy krystalů uvnitř přeskupují do humanoidního tvaru. Kapsle se otevře a nově zformovaný mimozemšťan vystoupí ven."
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_c4_choice",
+    "(Poškozená stázová kapsle) Zeptat se, zda ji dokážou opravit."
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_c4_text",
+    "„Zajímavé. Takový kryogenní systém vidím poprvé. Zdá se, že stále funguje...“ Připojí ho ke svému systému a provedou řadu testů."
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_text",
+    "Dorazíte k zoltanskému výzkumnému zařízení. Prý zkoumají genetické změny způsobené stázovým spánkem a dlouhodobým cestováním FTL. Ptají se, zda má vaše posádka čas podstoupit několik skenů."
+  ]
+]

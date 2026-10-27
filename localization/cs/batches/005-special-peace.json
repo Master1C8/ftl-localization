@@ -1,0 +1,182 @@
+[
+  [
+    "name_Envoy",
+    "Vyslanec"
+  ],
+  [
+    "text_REBEL_1",
+    "Ozve se vám cizí loď. „Konečně jsme vás našli. Připravte se na smrt!“"
+  ],
+  [
+    "text_REBEL_10",
+    "Tento maják střeží povstalecká loď. Nařídíte ji pronásledovat a připravíte se připsat si další zářez."
+  ],
+  [
+    "text_REBEL_2",
+    "U malé stanice kotví malá povstalecká loď. Snažíte se zůstat nenápadní, ale všimne si vás. Zapnout zbraně!"
+  ],
+  [
+    "text_REBEL_3",
+    "V této oblasti hlídkuje povstalecká loď. Jakmile dorazíte, zahájí útok."
+  ],
+  [
+    "text_REBEL_4",
+    "Ozve se vám povstalecká loď: „Federální špíno! Na tohle jsme čekali dlouho!“"
+  ],
+  [
+    "text_REBEL_5",
+    "Zachytíte zprávu: „Omlouváme se, kapitáne, není to nic osobního, ale máme rozkazy.“ Zbraně povstalecké lodi se aktivují."
+  ],
+  [
+    "text_REBEL_6",
+    "Než si všimnete povstalecké lodi za majákem, je už příliš pozdě vyhnout se boji."
+  ],
+  [
+    "text_REBEL_7",
+    "Ozve se vám povstalecká loď. „Nebojovali jsme ve válce proto, aby nám jediná loď Federace zničila sny o lepší galaxii!“ Mluvčí vás zaměří zbraněmi."
+  ],
+  [
+    "text_REBEL_8",
+    "Povstalecká loď se opatrně přiblíží. „Osobně,“ říká osoba velící lodi, „by mi víc vyhovovalo zůstat u Federace. Ale patřím k vojákům, kapitáne, a bez války, v níž se dá bojovat, nejsem k ničemu. Zvedněte štíty!“"
+  ],
+  [
+    "text_REBEL_9",
+    "Ozve se vám povstalecká loď: „Až povstání skončí, uvidíte bezpečnější svět, který zajistíme. No, vy vlastně ne, ale chápete, co tím myslíme.“ Aktivují zbraně."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_deadCrew_text",
+    "Začnete jejich loď rozebírat a nenajdete nic, co by naznačovalo jinou než mírovou misi. Možná jste jednali příliš ukvapeně."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_destroyed_text",
+    "Při prohledávání trosek se nedokážete zbavit pocitu viny. Nejspíš to byla past... že?"
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c1_choice",
+    "Dorazit je."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c1_text",
+    "Pokračujete v útoku."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c2_choice",
+    "Nechat je odletět."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c2_text",
+    "Vypnete zbraně a loď se po chvíli začne pomalu belhat pryč. Odmítají veškeré spojení. Nedokážete se zbavit pocitu viny."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_text",
+    "Zjevně se nebrání. Opravdu je chcete zničit?"
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK2_destroyed_text",
+    "Porazíte útočníka, ale mírová loď během zmatku odskočila pryč."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c1_choice",
+    "Zaútočit."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c1_text",
+    "Zapnete zbraně a připravíte se k boji."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_c1_choice",
+    "Galaxie je obrovská. Pro své ideály můžete najít místo jinde, aniž byste působili takovou zkázu."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_c1_text",
+    "„Ne! Nenecháme se vykázat do vesmírského zapadákova jen proto, že nezapadáme do vašich ‚ideálů Federace‘!“ Vyrazí do útoku."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_c2_choice",
+    "Skutečného pokroku lze dosáhnout jedině bez krveprolití."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_c2_text",
+    "Náhle zmizí veškeré stopy povstalecké lodi a kolem vaší lodi se objeví zoltanská flotila. Na můstku se zhmotní osoba velící lodi, s níž jste se už setkali."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_choice",
+    "„Možná by se naše ideály daly usmířit i bez války?“"
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_text",
+    "„Naše ideály se příliš liší, než aby šly tak snadno usmířit. Myslíte, že tohle může skončit jinak než válkou?“"
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c2_choice",
+    "„Vzdejte se. Vaše konečná zkáza je nevyhnutelná. Zanechali jsme za sebou desítky zničených povstalců.“"
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c2_text",
+    "Přeruší spojení a okamžitě zaútočí."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c3_choice",
+    "„Vaše povstání způsobuje miliony úmrtí. Vaše přesvědčení rozděluje galaxii. Jednota je jediná možnost!“"
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c3_text",
+    "„Ve slabé Federaci se s lidmi zachází jako s ‚rovnými‘ mimozemšťanům. Obětovat MILIARDY mimozemských či lidských životů je oprávněné, pokud tak dosáhneme svého plného potenciálu!“ Vyrazí do útoku."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_choice",
+    "Pokusit se je kontaktovat."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_text",
+    "Navážou spojení: „Nedovedu si představit nic, co byste mohli říct na svou záchranu. Povstání musí zničit všechny, kdo zůstávají věrní zastaralé Federaci.“"
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_text",
+    "Dorazíte na místo určené mírumilovnými zoltany, ale nablízku je jen povstalecká loď, která se rychle přibližuje! „Našli jsme vás! Tentokrát neutečete!“"
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_ATTACK_1_text",
+    "Nabijete zbraně. Moc práce to beztak nedá."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_ATTACK_2_text",
+    "Právě když se chystáte zaútočit, zaznamenáte poblíž známky skoku. Na pomoc jim přilétá zoltanská obranná loď!"
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_REWARD_1_text",
+    "„Ačkoli jsou vaše metody hrubé a zcela jistě neúčinné, je zřejmé, že jste si naše předchozí setkání vzali k srdci. Pokud vaše loď představuje ochotu Federace přizpůsobit se, uděláme vše, co bude v našich silách, abychom jí v boji pomohli. Tato technologie by měla vašemu poslání pomoci.“"
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_REWARD_2_text",
+    "„Ačkoli jsou vaše metody hrubé a zcela jistě neúčinné, je zřejmé, že jste si naše předchozí setkání vzali k srdci. Pokud vaše loď představuje ochotu Federace přizpůsobit se, uděláme vše, co bude v našich silách, abychom jí v boji pomohli. Pomohu vám osobně.“"
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c1_choice",
+    "Zaútočit na ně."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c2_c1_text",
+    "Nakonec řeknou: „Prosím, šiřte poselství osvícení mezi těmi, k nimž ještě nedolehlo. Až tak učiníte, kontaktujte naše bratry.“ Pošlou vám souřadnice svých takzvaných „bratrů“."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c2_choice",
+    "Vyslechnout je až do konce."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c2_text",
+    "Pokračují: „Vaše mlčení chápeme jako zaujaté rozjímání.“ Dlouze hovoří o míru a harmonii, ale buď je to nad možnosti vaší prosté mysli, nebo je to celé nesmysl."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c3_choice",
+    "Odletět."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c3_text",
+    "Galaxie je ve válce, na řeči o míru není čas. Jejich volání necháte bez odpovědi a nabijete skokový pohon."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_text",
+    "K místnímu majáku pomalu míří neozbrojené zoltanské transportní plavidlo. Ozve se vám: „Zde zoltanská mírová delegace. Nemáme zbraně ani štíty a při šíření našeho poselství spoléháme na milosrdenství ostatních.“"
+  ]
+]

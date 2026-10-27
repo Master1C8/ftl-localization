@@ -1,0 +1,134 @@
+[
+  [
+    "event_DISTRESS_INFESTATION_LIST_1_c0_clone",
+    "Bạn đến Khoang Nhân Bản với chút hy vọng và nhẹ nhõm khi thấy bản sao của thủy thủ đã mất đã được chuẩn bị sẵn."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_LIST_1_text",
+    "Thủy thủ đoàn lên trạm, thận trọng di chuyển qua các hành lang. Bỗng một sinh vật hình nhện to bằng người lao ra từ lỗ thông khí trên trần, theo sau là vô số con khác. Bạn vừa đánh vừa rút về khoang khóa khí và buộc phải rời đi trước khi kiểm đủ thủy thủ. Không phải ai cũng trở về."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_LIST_2_c1_choice",
+    "Liên lạc với chủ trạm."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_LIST_2_c1_text",
+    "Họ mừng rỡ trước thành công của bạn và tặng bạn phần thưởng."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_LIST_2_text",
+    "Thủy thủ đoàn từ từ lẻn đến sau một đám sinh vật. Không chút báo trước, những con nhện khổng lồ quay lại lao tới. Tuy nhiên, đội của bạn vẫn giữ được bình tĩnh và chẳng mấy chốc đã đẩy lùi được chúng."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_c1_choice",
+    "Cử thủy thủ đoàn đến giúp! Nhện ngoài hành tinh khổng lồ không phải chuyện đùa."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_c2_choice",
+    "Để mặc họ."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_c2_text",
+    "Bạn không thể mạo hiểm đánh sinh vật ngoài hành tinh chưa biết rõ ở mọi trạm hẻo lánh mình gặp. Bạn chuẩn bị nhảy."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_c3_choice",
+    "(Drone Chống Người) Đưa drone chiến đấu vào giúp."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_c3_text",
+    "Bạn áp sát trạm và thả drone qua khoang khóa khí. Chỉ một lát sau, phần lớn sinh vật đã chết, chỉ gây chút hư hại ngoài ý muốn. Họ bày tỏ lòng biết ơn chân thành nhất."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_c4_choice",
+    "(Drone Đổ Bộ) Phóng Drone Đổ Bộ vào trạm."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_c4_text",
+    "Bạn phóng drone và nó đâm xuyên vỏ trạm, để lại một lỗ thủng lớn. Bạn nhìn drone xé nát lũ sinh vật trong khi mảnh vỡ và xác chết bay ra ngoài qua lỗ thủng. Chủ trạm cảm ơn chẳng mấy nồng nhiệt và chỉ trả một khoản ít ỏi. Có lẽ nên rời đi ngay..."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_c5_choice",
+    "(Tia Diệt Sinh Vật) Dùng tia diệt từng con nhện."
+  ],
+  [
+    "event_DISTRESS_INFESTATION_c5_text",
+    "Bạn bảo họ hạ khiên và tiêu diệt được lũ sinh vật mà không làm hỏng trạm. \"Lũ quái vật cứ thế bốc cháy ngay trước mắt chúng tôi. Đúng là vũ khí đáng sợ... Đây, bạn hãy nhận lấy để cảm ơn đã giúp đỡ.\""
+  ],
+  [
+    "event_DISTRESS_INFESTATION_text",
+    "Bạn thấy nhiều tàu đang chạy khỏi một trạm không gian nhỏ. Bạn gọi họ, hỏi có chuyện gì: \"Cứu với! Một loại nhện ngoài hành tinh khổng lồ đang tràn vào đây, chúng tôi không chống đỡ nổi!\""
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c1_choice",
+    "Cứ bắn vào hệ thống phòng thủ từ xa."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c2_choice",
+    "(Vũ Khí Ion) Vô hiệu hóa hệ thống phòng thủ."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c2_text",
+    "Bạn dùng vũ khí ion vô hiệu hóa khẩu pháo đủ lâu để đội sửa chữa của họ khắc phục sự cố. Họ nhắn: \"Tôi chưa từng thấy vũ khí nào như thế! Cảm ơn bạn đã giúp. Xin nhận phần thưởng này.\""
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c3_choice",
+    "(Tàng Hình) Dùng Tàng Hình để vô hiệu hóa hệ thống."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c3_text",
+    "Bạn dùng Tàng Hình của tàu để cố ngăn hệ thống phòng thủ khóa mục tiêu. Nhưng trước khi bạn kịp vô hiệu hóa hệ thống một cách an toàn, tàng hình hết hiệu lực và bạn buộc phải phá hủy vệ tinh. Không ai bị thương, nhưng họ có vẻ không hài lòng với giải pháp của bạn."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c4_choice",
+    "(Tàng Hình Cải Tiến) Dùng Tàng Hình để vô hiệu hóa hệ thống."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c4_text",
+    "Bạn dùng Tàng Hình của tàu để ngăn hệ thống phòng thủ khóa mục tiêu. Khi đến gần hơn, bạn vội vô hiệu hóa hệ thống mà không làm hỏng nó. Công việc khá vụng về, nhưng họ vẫn biết ơn và tặng phần thưởng."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c5_choice",
+    "(Tàng Hình Nâng Cao) Dùng Tàng Hình để vô hiệu hóa hệ thống."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c5_text",
+    "Tàng Hình Nâng Cao cho phép tàu bạn tiếp cận hệ thống phòng thủ mà không gặp trở ngại. Khi đến gần hơn, bạn vô hiệu hóa hệ thống một cách an toàn. Họ cảm ơn bạn đã giúp đỡ và tặng phần thưởng."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c6_choice",
+    "(Thủy Thủ Engi) Sửa hệ thống nhắm mục tiêu từ xa."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_c6_text",
+    "Thủy thủ của bạn khắc phục được lỗi trong AI phòng thủ từ xa, cho phép đội sửa chữa đến gần và hoàn tất công việc. Trạm gửi lời cảm ơn cùng phần thưởng."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_choice",
+    "Hứa giúp đỡ."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c1_text",
+    "Bạn cân nhắc các lựa chọn."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c2_choice",
+    "Để mặc họ."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_c2_text",
+    "Bạn không thể giúp họ nên chuẩn bị tiếp tục hành trình."
+  ],
+  [
+    "event_DISTRESS_SATELLITE_DEFENSE_text",
+    "Tín hiệu cầu cứu phát ra từ một trạm không gian nhỏ quay quanh hành tinh không có cư dân. Hệ thống phòng thủ vệ tinh của họ bị trục trặc, và đội sửa chữa cứ đến gần là bị bắn. Họ đang tìm người giúp sửa hoặc vô hiệu hóa nó."
+  ],
+  [
+    "event_SATELLITE_DEFENSE_BORING_1_text",
+    "Bạn bắn vài loạt từ xa, và rõ ràng hệ thống phòng thủ không địch nổi vũ khí của bạn. Tuy nhiên, trạm có vẻ không hài lòng với 'giải pháp' ấy. Bạn thu hồi những gì có thể rồi nhảy đi trước khi có rắc rối."
+  ],
+  [
+    "event_SATELLITE_DEFENSE_BORING_2_text",
+    "Bạn bắn vài loạt nhưng không xuyên được khiên của hệ thống phòng thủ. Trong khi đó, vũ khí của nó dễ dàng xuyên qua khiên bạn, khiến bạn chịu hư hại nhẹ trước khi chạy thoát. Trạm sẽ phải tìm sự trợ giúp ở nơi khác."
+  ]
+]

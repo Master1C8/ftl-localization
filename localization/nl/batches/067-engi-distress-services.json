@@ -1,0 +1,134 @@
+[
+  [
+    "event_DISTRESS_ENGI_REBEL_LIST1_1_text",
+    "Hun woorden zijn 'Behoefte = vervuld', maar je vat het op als dankbaarheid. Ze maken de volgende sprong op hun lange reis naar huis."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_LIST1_2_text",
+    "De Engi zijn dankbaar. Ze hebben geen voorraden of wapens over, maar sturen wel een zichzelf teleporterende medibotverspreider, waarvan ze hopen die niet nodig te zullen hebben."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_LIST1_3_text",
+    "De Engi zijn dankbaar. Ze hebben niet veel voorraden, maar bieden je wel een droneontwerp aan om te gebruiken."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_LIST2_text",
+    "Met die uitrusting zouden ze niet meer dan een paar sprongen ver komen. Je geeft ze alle munitie en voorraden die ze voor de thuisreis nodig zouden moeten hebben. \"Omvang vrijgevigheid onvoorspeld. Welzijn syntaxisfout [waarde te hoog]. Aanvaard dit teken.\""
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_c1_choice",
+    "Geef ze 25 schroot."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_c2_choice",
+    "Geef ze 40 schroot, 2 raketten en 2 brandstof."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_c3_choice",
+    "Geef ze niets."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_c3_text",
+    "Engi kunnen geen angst voelen, dus nemen ze het je niet kwalijk wanneer je uitlegt dat je niet wilt helpen. Ze vervolgen hun reis en jij doet hetzelfde."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_text",
+    "Het Engi-vaartuig blijkt bijzonder slecht uitgerust te zijn; eigenlijk nauwelijks meer dan een pendelbootje. Ze proberen de Rebellen voor te blijven en kunnen alle hulp gebruiken."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_text",
+    "Het noodsignaal is afkomstig van een klein Engi-schip dat door een Rebellenjager wordt aangevallen, maar wanneer de Rebellen de Federatiemarkeringen zien, keren ze zich tegen jou!"
+  ],
+  [
+    "event_ENGI_FLEET_DELAY_c1_choice",
+    "Voorzie de voorraad van een valstrik."
+  ],
+  [
+    "event_ENGI_FLEET_DELAY_c1_text",
+    "Je brengt een paar raketgevechtskoppen naar beneden en de Engi maken ze klaar om te ontploffen. Daarna zetten ze een noodsignaal aan om de aandacht van de vloot te trekken."
+  ],
+  [
+    "event_ENGI_FLEET_DELAY_c2_choice",
+    "Stel de voorraad veilig."
+  ],
+  [
+    "event_ENGI_FLEET_DELAY_c2_text",
+    "Je laat de Engi hun opgravingen afmaken en de voorraden aan boord brengen."
+  ],
+  [
+    "event_ENGI_FLEET_DELAY_text",
+    "Je merkt een Engi-kolonie op die zich aan de andere kant van een nabije maan schuilhoudt. Ze blijken een uitrustingsvoorraad uit de Federatie-Mantis-oorlog op te graven en stellen voor die te gebruiken om de achtervolgende Rebellenvloot te lokken."
+  ],
+  [
+    "event_ENGI_MONSTER_c1_choice",
+    "Spring zo snel mogelijk weg."
+  ],
+  [
+    "event_ENGI_MONSTER_c2_choice",
+    "(Verbeterde sensoren) Scan het monster."
+  ],
+  [
+    "event_ENGI_MONSTER_c2_text",
+    "Je detecteert een zwak, onregelmatig subgolfpatroon. Zou het wezen communiceren? Je stuurt je waarnemingen door naar het Engi-vaartuig en zij bedanken je op hun beurt."
+  ],
+  [
+    "event_ENGI_MONSTER_c3_choice",
+    "(Langeafstandsscanners) Scan het monster."
+  ],
+  [
+    "event_ENGI_MONSTER_text",
+    "Zodra je tevoorschijn springt, roept een Engi-wetenschapsschip in de verte je dringend op. \"Wij opperen dat je het wezen niet ziet.\" Er staat niets op de scanner en dan besef je dat je het wezen niet kunt zien omdat je erin zit!"
+  ],
+  [
+    "event_ENGI_PIRATE_FIGHT_text",
+    "Hier moet voor piraten veel te halen zijn geweest voordat de oorlog uitbrak. De piraat die je hier tegenkomt, ziet er afgemat maar hongerig uit. Je zult moeten vechten!"
+  ],
+  [
+    "event_ENGI_REBEL_FIGHT_text",
+    "De Rebellenjager hier lijkt erop te wijzen dat delen van de Rebellenvloot de Engi-ruimte al binnendringen. Je gaat eropaf om het gevecht aan te gaan."
+  ],
+  [
+    "event_ENGI_STATION_DISTRESS_LIST_1_text",
+    "Je ontvangt nog een bericht van het schip, deze keer met een Mantis bij de communicatieconsole. \"Dwaze vleeszakken,\" schreeuwt hij. Sensoren geven aan dat het schip op je afkomt om aan te vallen en er teleporteren enterploegen vanaf het station."
+  ],
+  [
+    "event_ENGI_STATION_DISTRESS_LIST_2_text",
+    "Je nadert en ziet een Mantis-schip dat een klein Engi-ruimtestation aanvalt. Je maakt je klaar voor een gevecht!"
+  ],
+  [
+    "event_ENGI_STATION_DISTRESS_c1_choice",
+    "Beantwoord de oproep en ga eropaf om te helpen."
+  ],
+  [
+    "event_ENGI_STATION_DISTRESS_c2_choice",
+    "Houd afstand."
+  ],
+  [
+    "event_ENGI_STATION_DISTRESS_text",
+    "Je ontvangt een noodoproep van een nabij Engi-schip. \"Hulp gevraagd. Gevaar aanwezig. Vernietiging ophanden.\""
+  ],
+  [
+    "event_ENGI_SURRENDER_LIST_1_text",
+    "De Engi lijken opgelucht en willen graag verder. Ze vertrekken zonder afscheid te nemen."
+  ],
+  [
+    "event_ENGI_SURRENDER_LIST_2_text",
+    "De Engi zijn tevreden met je uitleg. \"Gunstig. Doel subject: lange, lange reis. Blijft verenigbaar met overdracht goederen van Engi.\" Ze sturen de uitrusting vrijwillig over en daardoor voel je je beter."
+  ],
+  [
+    "event_ENGI_SURRENDER_c1_choice",
+    "Leg uit dat je vriendelijk bent."
+  ],
+  [
+    "event_ENGI_SURRENDER_c2_choice",
+    "Accepteer hun aanbod tot overgave."
+  ],
+  [
+    "event_ENGI_SURRENDER_c2_text",
+    "De Engi dragen de goederen gehoorzaam over en vervolgen hun weg. Gratis geld."
+  ],
+  [
+    "event_ENGI_SURRENDER_text",
+    "Wanneer een nabij Engi-schip je tot de tanden bewapend tevoorschijn ziet springen, zendt het meteen zijn overgave uit: \"Doel subject: rijkdom. Motivatie Engi: overleven. Overdracht goederen aanvaardbaar?\""
+  ]
+]

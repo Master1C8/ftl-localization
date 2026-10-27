@@ -1,0 +1,242 @@
+[
+  [
+    "credits_loc_de",
+    "ฉบับภาษาเยอรมัน"
+  ],
+  [
+    "credits_loc_de_names",
+    "Ulrich Onken, Constanze Vogl, Roland Strube"
+  ],
+  [
+    "credits_loc_es",
+    "ฉบับภาษาสเปน"
+  ],
+  [
+    "credits_loc_es_names",
+    "Alba Calvo, Ramón Méndez, Juan Ramón Acedo, Fernando Moreiras"
+  ],
+  [
+    "credits_loc_pl",
+    "ฉบับภาษาโปแลนด์"
+  ],
+  [
+    "credits_loc_pl_names",
+    "Andrzej Wróblewski, Marcin Serkies, Maciej Kowalik"
+  ],
+  [
+    "credits_loc_pt_BR",
+    "ฉบับภาษาโปรตุเกสบราซิล"
+  ],
+  [
+    "credits_loc_pt_BR_names",
+    "Bruno Dias, Caio Uliana, Diego Perez, Thierry Banhete"
+  ],
+  [
+    "credits_loc_ru",
+    "ฉบับภาษารัสเซีย"
+  ],
+  [
+    "credits_loc_ru_names",
+    "Alexander Skakovsky, Vladimir Emyshev, Mikhail Shvyryaev, Dmitry Usov, Irina Nechaeva"
+  ],
+  [
+    "credits_loc_ja",
+    "การแปลภาษาญี่ปุ่น:"
+  ],
+  [
+    "credits_loc_ja_84",
+    "8-4, Ltd."
+  ],
+  [
+    "credits_loc_ja_names",
+    "Kimitaka Ogawa, Hiroyuki Matsushita, Dermot Creegan, Graeme Howard, John Ricciardi"
+  ],
+  [
+    "kickstarter",
+    "ขอบคุณผู้สนับสนุน Kickstarter ทุกคนที่เอื้อเฟื้ออย่างยิ่ง และขอขอบคุณเป็นพิเศษแก่:"
+  ],
+  [
+    "third_party",
+    "FTL ใช้ไลบรารีของบุคคลที่สามดังต่อไปนี้"
+  ],
+  [
+    "folder",
+    "(ดูรายละเอียดเพิ่มเติมในโฟลเดอร์ใบอนุญาตหรือไฟล์ readme ที่แนบมา)"
+  ],
+  [
+    "freetype",
+    "The FreeType Project (c) 1996-2002, 2006 โดย David Turner, Robert Wilhelm และ Werner Lemberg"
+  ],
+  [
+    "bass",
+    "ไลบรารีเสียง BASS (c) 1999-2012 Un4seen Developments Ltd"
+  ],
+  [
+    "rapidxml",
+    "RapidXML (c) 2006, 2007 Marcin Kalicinski"
+  ],
+  [
+    "font_halflife",
+    "ใช้แบบอักษร 'Half-Life 1 + 2' โดยได้รับอนุญาตจาก freakyfonts.de"
+  ],
+  [
+    "font_dotgothic",
+    "ใช้แบบอักษร 'DotGothic' ภายใต้ใบอนุญาตจาก Fontworks Inc."
+  ],
+  [
+    "touch_skip",
+    "กดนิ้วค้างไว้เพื่อข้ามรายชื่อผู้จัดทำ"
+  ],
+  [
+    "death_tooltip",
+    "กำลังตาย"
+  ],
+  [
+    "open_options",
+    "เปิดเมนูการตั้งค่า"
+  ],
+  [
+    "mind_controlled_tooltip",
+    "ถูกควบคุมจิตใจ"
+  ],
+  [
+    "rearrange",
+    "คลิกแล้วลากเพื่อจัดลำดับใหม่"
+  ],
+  [
+    "pulse_button_broken",
+    "รบกวนระบบไม่ได้เมื่อระบบถูกทำลาย"
+  ],
+  [
+    "powered_deployed",
+    "ส่งออกปฏิบัติการแล้ว (มีพลังงาน): ทำงานและให้ผลตามหน้าที่"
+  ],
+  [
+    "unpowered_deployed",
+    "ส่งออกปฏิบัติการแล้ว (ไม่มีพลังงาน): ไม่ทำงาน แต่จ่ายพลังงานกลับเข้าไปได้โดยไม่เสียชิ้นส่วนโดรน"
+  ],
+  [
+    "undeployed",
+    "ยังไม่ส่งออกปฏิบัติการ: จะใช้ชิ้นส่วนโดรนหนึ่งชิ้นเมื่อจ่ายพลังงานครั้งแรก"
+  ],
+  [
+    "rebuilding",
+    "โดรนกำลังสร้างใหม่หลังถูกทำลายโดยไม่คาดคิด"
+  ],
+  [
+    "weapon_autofire_off",
+    "แตะครั้งเดียวเพื่อเตรียมยิง แตะสองครั้งเพื่อเตรียมยิงพร้อมเปิดยิงอัตโนมัติให้ยิงต่อเนื่อง"
+  ],
+  [
+    "weapon_autofire_on",
+    "แตะครั้งเดียวเพื่อเตรียมยิงแบบอัตโนมัติ แตะสองครั้งเพื่อเตรียมยิงครั้งเดียวโดยไม่เปิดยิงอัตโนมัติ"
+  ],
+  [
+    "confirm_yes",
+    "ใช่"
+  ],
+  [
+    "confirm_no",
+    "ไม่"
+  ],
+  [
+    "button_cancel",
+    "ยกเลิก"
+  ],
+  [
+    "button_confirm",
+    "ยืนยัน"
+  ],
+  [
+    "tutorial_continue",
+    "ดำเนินต่อ"
+  ],
+  [
+    "window_title",
+    "FTL: Faster Than Light"
+  ],
+  [
+    "error_resolution",
+    "หมายเหตุ: FTL ต้องใช้ความละเอียดอย่างน้อย 1280x720 ขึ้นไป และดูเหมือนคอมพิวเตอร์ของคุณจะไม่รองรับ หากคุณคิดว่าข้อความนี้แสดงขึ้นโดยผิดพลาด โปรดติดต่อ Subset Games ที่ devteam@ftlgame.com"
+  ],
+  [
+    "error_native_fullscreen",
+    "ขออภัย FTL ไม่สามารถเริ่มในโหมดเต็มหน้าจอความละเอียดดั้งเดิมได้ จอของคุณไม่รองรับความละเอียดที่ต้องใช้ (1280 x 720) การตั้งค่าภาพจึงเปลี่ยนกลับเป็นเต็มหน้าจอแบบยืดภาพโดยอัตโนมัติ"
+  ],
+  [
+    "error_framebuffer_stretch",
+    "ระบบของคุณไม่รองรับเฟรมบัฟเฟอร์ จึงใช้โหมดเต็มหน้าจอแบบยืดภาพไม่ได้ และปรับขนาดหน้าต่าง FTL ไม่ได้ การตั้งค่าภาพเปลี่ยนกลับเป็นโหมดหน้าต่างโดยอัตโนมัติแล้ว"
+  ],
+  [
+    "error_framebuffer",
+    "ระบบของคุณไม่รองรับเฟรมบัฟเฟอร์ จึงจะใช้โหมดเต็มหน้าจอแบบยืดภาพไม่ได้ และปรับขนาดหน้าต่าง FTL ไม่ได้"
+  ],
+  [
+    "screen_changed_1_second",
+    "1 วินาที"
+  ],
+  [
+    "keep_screen",
+    "เก็บการตั้งค่าหน้าจอไว้"
+  ],
+  [
+    "revert_screen",
+    "คืนการตั้งค่าหน้าจอแล้วออก"
+  ],
+  [
+    "mind_blocked_shield",
+    "ควบคุมจิตใจผ่านโล่พิเศษไม่ได้"
+  ],
+  [
+    "mind_blocked_blackout",
+    "ไม่สามารถควบคุมจิตใจได้ หากคุณตรวจจับสิ่งมีชีวิตในห้องนั้นไม่ได้"
+  ],
+  [
+    "rename",
+    "กด ENTER หรือ ESCAPE เพื่อยืนยันชื่อ"
+  ],
+  [
+    "stations_saved",
+    "บันทึกตำแหน่งประจำแล้ว!"
+  ],
+  [
+    "no_stations",
+    "ยังไม่ได้บันทึกตำแหน่งประจำ!"
+  ],
+  [
+    "return_stations",
+    "กลับประจำตำแหน่ง!"
+  ],
+  [
+    "nameless_one",
+    "ผู้ไร้นาม"
+  ],
+  [
+    "game_center",
+    "กำลังรอ Game Center"
+  ],
+  [
+    "game_center_slow",
+    "ถ้า Game Center ไม่ตอบสนอง คุณปิดใช้งานได้ในหน้า FTL ของแอปการตั้งค่า"
+  ],
+  [
+    "game_center_disabled",
+    "หมายเหตุ: ปิดการรองรับ Game Center อยู่"
+  ],
+  [
+    "default_dead_crew",
+    "ลูกเรือคนนี้ของคุณจะเป็นที่คิดถึง"
+  ],
+  [
+    "first_run_tip_pc",
+    "เคล็ดลับ: กด ESCAPE เพื่อเปิดเมนูในเกม คุณเริ่มใหม่หรือเปลี่ยนตัวเลือกได้จากที่นั่น"
+  ],
+  [
+    "first_run_tip_ipad",
+    "เคล็ดลับ: แตะปุ่มตัวเลือกที่มุมขวาบนของหน้าจอเพื่อเปิดเมนูในเกม คุณเริ่มใหม่หรือเปลี่ยนตัวเลือกได้จากที่นั่น"
+  ],
+  [
+    "demo_locked",
+    "ไม่มีให้ใช้ใน FTL รุ่นสาธิต"
+  ]
+]

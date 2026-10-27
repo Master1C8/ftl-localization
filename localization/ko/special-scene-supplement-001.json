@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "locale": "ko",
+  "supplement": "localization-assets/special-scenes-supplement-001.json",
+  "supplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "glossarySha256": "1304f5b6d323fee4303b39da9171abdefafb1084e9c927505eabc8a8825c3b2c",
+  "status": "reviewed",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "cases": [
+    {
+      "id": "ftl-humanitis-cult-wordplay",
+      "reviewed": true,
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[350]/text()",
+          "alias": "text_NOTHING_LANIUS_6",
+          "target": "구역을 떠날 준비를 하는 인간 민간 함선을 만납니다. 그들이 통신을 보내옵니다. \"우린 여길 떠날 거예요! 무슨 사이비 집단이 인간염이라는 병이 퍼진다며 횡설수설하더군요. 우리 배에 강제로 올라타서는 '정화되어라!'라고 외치며 에어록을 모조리 열려고 했어요. 이젠 안전한 곳이 하나도 없는 건가요?\""
+        }
+      ],
+      "understandingAndEffect": "인간염 combines approved Human species 인간 with disease suffix 염. It is the cult's invented derogatory disease name inside a frightened civilian's quoted report, not a medically established condition. The narrator identifies the human civilian ship; the cult are the forcible boarders and try to open every airlock.",
+      "identityAndAdapterContract": "Display-only scalar text_NOTHING_LANIUS_6 referenced by data/dlcEvents_anaerobic.xml#/FTL[1]/textList[3]. One existing canonical ID; no comparison/input key changed. Preserve XML text-list membership/order and eight weighted entries, including repeated alternatives. Shared byte-span writer and XML escaping handle Korean punctuation; native glyph rendering is unverified.",
+      "positiveAcceptance": [
+        "Actual full English paragraph, Korean target and complete NOTHING_LANIUS textList context read. Author compared all facts: human civilians preparing to leave, cult disease allegation, forced boarding, attempted all-airlock opening, purge cry, question about safety.",
+        "인간염 preserves the Human plus disease-suffix wordplay; 강제로 올라타서는 retains cult agency, 모조리 열려고 retains all and attempted action."
+      ],
+      "negativeAcceptance": [
+        "Reject a real confirmed epidemic, generic disease name without Human association, reversed attacker/victim, successfully opened airlocks, or a dropped plural/all scope.",
+        "No target remedy changes native controls or pursuit signs."
+      ],
+      "runtimeStatus": "not-run"
+    }
+  ],
+  "knownSourceFindingDisposition": {
+    "TH-SOURCE-001": "Adjudicated source/native uncertainty remains explicit. Keep pinned English meaning and existing XML modifyPursuit signs/branches; no game fix or reversed delay wording. Relevant seven additional mandatory IDs remain required in future review packet."
+  },
+  "mandatoryAdditionalIds": [
+    "data/text_events.xml#/FTL[1]/text[350]/text()",
+    "data/text_events.xml#/FTL[1]/text[1585]/text()",
+    "data/text_events.xml#/FTL[1]/text[1586]/text()",
+    "data/text_events.xml#/FTL[1]/text[1587]/text()",
+    "data/text_events.xml#/FTL[1]/text[1588]/text()",
+    "data/text_events.xml#/FTL[1]/text[1589]/text()",
+    "data/text_events.xml#/FTL[1]/text[1590]/text()",
+    "data/text_events.xml#/FTL[1]/text[1591]/text()"
+  ],
+  "nextIndependentPacket": "Hash this supplement and these decisions as separate components; retain earlier evidence and extend mandatory regressions by all eight IDs. No final diff packet exists yet.",
+  "runtime": "not-run"
+}

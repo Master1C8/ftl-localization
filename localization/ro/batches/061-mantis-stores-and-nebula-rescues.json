@@ -1,0 +1,202 @@
+[
+  [
+    "text_NOTHING_MANTIS_1",
+    "În acest punct aproape că te aștepți la o luptă cu Mantis, dar această baliză pare complet lipsită de alte nave. Profiți de răgaz ca să-ți tragi sufletul și să verifici încă o dată sistemele navei."
+  ],
+  [
+    "text_NOTHING_MANTIS_2",
+    "Singurele lucruri pe care le oferă această baliză sunt o priveliște spre spațiul îndepărtat și un scurt răgaz de la lupte. Pentru unii, acesta trebuie să fie un refugiu binevenit."
+  ],
+  [
+    "text_NOTHING_MANTIS_3",
+    "O exploatare minieră Mantis din apropiere folosește în mod evident munca grea a sclavilor Engi. Te gândești pentru o clipă la posibilitatea de a elibera sclavii, dar forțele Mantis de aici sunt prea puternice. Hotărăști să nu atragi atenția."
+  ],
+  [
+    "text_NOTHING_MANTIS_4",
+    "Nu sunt prea multe locuri în spațiul Mantis care să nu fie presărate cu epavele luptelor trecute, dar acesta este unul dintre ele. Inspiri adânc și te pregătești să mergi mai departe."
+  ],
+  [
+    "text_NOTHING_MANTIS_5",
+    "Aici nu sunt decât resturi spațiale și câțiva planetoizi nelocuibili."
+  ],
+  [
+    "text_NOTHING_MANTIS_6",
+    "Ți se pare că vezi ceva mișcându-se în umbra balizei, dar totul rămâne nemișcat."
+  ],
+  [
+    "text_STORE_MANTIS_1",
+    "Când ajungi la baliză, te contactează un individ Mantis cu o exprimare aleasă: „Salutări, ființă călătoare. Trăim vremuri periculoase. Poate că aveți nevoie de serviciile noastre?” Pare să fie comerciant."
+  ],
+  [
+    "text_STORE_MANTIS_2",
+    "Neștiind ce vei descoperi la această baliză, scanezi împrejurimile. Detectezi mai multe avertismente pe canale de bandă largă, care descurajează orice violență în spațiul comercial protejat. Poate găsești niște mărfuri în apropiere."
+  ],
+  [
+    "text_STORE_MANTIS_3",
+    "Comercianții nu sunt prea respectați în specia Mantis, așa că puțini aleg această profesie. Te surprinde puțin să primești o reclamă de la un doc spațial din apropiere. Hotărăști să vezi ce au de oferit."
+  ],
+  [
+    "text_STORE_MANTIS_4",
+    "Identifici un post comercial Mantis în față și îi semnalizezi, pentru ca apropierea ta să nu fie luată drept o amenințare. Persoana aflată la conducere te contactează: „Aveți fier vechi? Repede, veniți să andocați înainte să vă vadă războinicii.”"
+  ],
+  [
+    "text_STORE_MANTIS_5",
+    "O navă cargo Mantis aflată în dificultate, care se îndreaptă spre nod, ridică ce a mai rămas din scuturi când apari prin salt. Îți alimentezi armele ca demonstrație de forță, iar cei de la bord acceptă fără tragere de inimă să-ți dea o parte din încărcătură, contra cost."
+  ],
+  [
+    "text_STORE_MANTIS_6",
+    "Rebelii sunt deja aici! Echipajul se pregătește pentru impact, dar acesta nu vine. Senzorii raportează că nava rebelă de aprovizionare fără echipaj este defectă și a rămas blocată în modul de vânzare: pentru puțin fier vechi, poți alege ce dorești."
+  ],
+  [
+    "event_FLEET_EASY_NEBULA_text",
+    "O navă de vânătoare rebelă avansată ți-a găsit cu ușurință nava. Nu o poți vedea prin nebuloasă, dar poți presupune că flota este chiar lângă tine. Trebuie să scapi repede."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_CLOAK_1_text",
+    "Reușești să te strecori pe lângă navă și să intri în stație fără să atragi atenția."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_CLOAK_2_text",
+    "Încerci să te strecori pe lângă nava automată, dar aceasta se întoarce rapid și atacă!"
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_HACK_1_text",
+    "Reușești să piratezi stația și să întrerupi legătura cu nava automată. Intri în stație fără să atragi atenția."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_HACK_2_text",
+    "Trimiți o dronă să pirateze stația, dar nava automată o observă și se întoarce ca să atace!"
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c1_choice",
+    "Atacă nava automată ca să ajungi la stație."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c2_choice",
+    "Evită să provoci nava."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c3_choice",
+    "(Camuflaj) Încearcă să intri pe furiș în stația spațială."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c4_choice",
+    "(Camuflaj îmbunătățit) Folosește camuflajul ca să intri în stația spațială."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c4_text",
+    "Reușești să te strecori pe lângă navă și să intri în stație fără să atragi atenția."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c5_choice",
+    "(Piratare) Încearcă să piratezi stația ca să împiedici declanșarea alarmei."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c6_choice",
+    "(Piratare îmbunătățită) Piratează stația ca să împiedici declanșarea alarmei."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c6_text",
+    "Reușești să piratezi stația și să întrerupi legătura cu nava automată, intrând în stație fără ca prezența ta să fie detectată deloc."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_text",
+    "O navă automată rebelă avansată rămâne staționată lângă o mică stație spațială rebelă. Totuși, fără senzori funcționali este imposibil să afli ce se găsește înăuntru."
+  ],
+  [
+    "event_NEBULA_AUTO_WARNING_text",
+    "Se pare că o navă de recunoaștere automată a rebelilor a fost poziționată în nebuloasă pentru a semnala trecerea ta."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_LIST2_1_text",
+    "Radarul tău local pâlpâie, indicând periodic un obiect mare în norii din apropiere. Totuși, este suficient ca să obții coordonate și găsești nava... o cocă goală, de pe care componentele funcționale au fost luate de mult."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_LIST2_2_text",
+    "Urmărești semnăturile slabe și îi găsești plutind în derivă nu prea departe, în nebuloasă. Încântați că au fost găsiți de aliați, vin la bord și își abandonează nava distrusă."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_LIST_1_text",
+    "Căutarea ta este fără speranță. Senzorii tăi nu pot detecta nimic în nebuloasă."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_LIST_2_text",
+    "În timp ce cauți fără rezultat prin nebuloasă, dai peste nava rebelă de care probabil se ascundeau cei loiali Federației. Te pregătești de luptă."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_LIST_3_text",
+    "Ai noroc și îi găsești plutind în derivă nu prea adânc în nebuloasă. Încântați că au fost găsiți de aliați, vin la bord și își abandonează nava distrusă."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_c1_choice",
+    "Încearcă să-i urmărești și să-i ajuți."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_c2_choice",
+    "Menține-ți poziția; se pot descurca singuri."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_c3_choice",
+    "(Teleportor) Fixează semnalele lor vitale cu teleportorul."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_c3_text",
+    "Teleportezi echipajul Federației la bord. O persoană intră cu bucurie în echipajul tău, iar ceilalți așteaptă să fie lăsați la următoarea stație."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_c4_choice",
+    "(Scanere cu rază lungă) Alocă energie suplimentară senzorilor și încearcă să-i urmărești."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_text",
+    "O navă a Federației grav avariată se ascunde în nebuloasă la această baliză. Înainte să ai timp să iei legătura cu cei de la bord, nava dispare în nebuloasă."
+  ],
+  [
+    "event_NEBULA_MANTIS_CHOICE_c1_choice",
+    "Nu va mai exista o dată viitoare. Deschide focul!"
+  ],
+  [
+    "event_NEBULA_MANTIS_CHOICE_c2_choice",
+    "Locul acesta este deja destul de periculos. Mergi mai departe."
+  ],
+  [
+    "event_NEBULA_MANTIS_CHOICE_text",
+    "Navigând orbește prin ceață, aproape că îți ciocnești coca de o navă Mantis. Cei de la bord te contactează: „Pah! Această abatere va fi trecută cu vederea. Nebuloasa, foarte periculoasă. Data viitoare, oamenii mor toți.”"
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c1_choice",
+    "Atacă piratul."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c1_text",
+    "Îți alimentezi armele și te apropii pentru a începe lupta."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c2_choice",
+    "Ignoră nava."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c2_text",
+    "După o vreme, pleacă prin salt."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c3_c1_choice",
+    "Acceptă mita lor."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c3_c2_choice",
+    "Ignoră mita și atacă."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c3_choice",
+    "(Arme) Activează-ți amenințător armele avansate."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c3_text",
+    "Te contactează: „Nu e nevoie de agresivitate... Poate că asta v-ar convinge să vă uitați în altă parte?”"
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_text",
+    "O navă de pirați sosește la scurt timp după tine. Judecând după faptul că încearcă să-ți evite nava, presupui că este o navă de contrabandă care încearcă să stea departe de balize."
+  ]
+]

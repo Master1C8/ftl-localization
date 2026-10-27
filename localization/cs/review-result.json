@@ -1,0 +1,401 @@
+{
+  "schemaVersion": 1,
+  "status": "clean",
+  "locale": "cs",
+  "job": "review-cs-007",
+  "reviewer": "01a174ef-9646-7fc1-b902-3cf420906dc5",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "game": "FTL 1.6.13 / Steam build 4710954",
+  "sourceUnits": 5496,
+  "authorFullSemanticReviewedUnits": 5496,
+  "authorSemanticEvidence": "localization/cs/audit/final-semantic-coverage-002.json",
+  "authorSemanticEvidenceSha256": "71fd920cbdb8e2037c1631808e7ef25cb5198a87ea345e022f714d425c8008e6",
+  "assignedReviewUnits": 2039,
+  "independentlyReviewedUnitsThisCycle": 2039,
+  "additionalContextUnitsRead": 54,
+  "effectiveCurrentClosureUnits": 3605,
+  "retainedUnchangedPriorClosureUnits": 1566,
+  "deltaUnits": 35,
+  "mandatoryRegressions": {
+    "total": 2005,
+    "actuallyRead": 2005,
+    "pending": 0,
+    "status": "passed-static-editorial",
+    "evidence": "localization/cs/audit/independent-001/delta-002-review-cs-007/regressions.json"
+  },
+  "objectiveFindings": 0,
+  "findingsExhaustive": true,
+  "acceptedPriorTextCorrections": 12,
+  "dismissedCurrentProposals": 1,
+  "proposals": "localization/cs/audit/independent-001/delta-002-review-cs-007/proposals.json",
+  "proposalsSha256": "1e599a5443448cec9340ef53ed3e956e73825e2596c84ebbea354b52deedb8e6",
+  "priorResult": "localization/cs/audit/independent-001/delta-002-review-cs-007/initial-review-result.json",
+  "priorResultSha256": "6ebafcb9196821b08e8ef562a2a359e566eac6e27b6225a9ec6d4794d2a8b12a",
+  "reviewedIds": "localization/cs/audit/independent-001/delta-002-review-cs-007/reviewed-ids.txt",
+  "reviewedIdsSha256": "97400b4b4879830d8b28988e9a462f6e2dfb817ce1a9b056f845ca0b73e5bb62",
+  "pendingIds": "localization/cs/audit/independent-001/delta-002-review-cs-007/pending-ids.txt",
+  "pendingUnits": 0,
+  "firstUnreadId": null,
+  "evidenceDirectory": "localization/cs/audit/independent-001/delta-002-review-cs-007",
+  "evidenceManifest": "localization/cs/audit/independent-001/delta-002-review-cs-007/evidence-manifest.json",
+  "evidenceManifestSha256": "fbf221e31937f5e2dd2f5f623a831cc8d3cc00dba3e3f53e64bd1cf6ce273358",
+  "receipts": [
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/0001-0025.json",
+      "sha256": "ab92b3ef003a7a3dcb4125c07937bd40caf0b7524df988839eaa8cc5fc606d95",
+      "count": 25
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/0026-0045.json",
+      "sha256": "a8199ec431f2222e175a51a4ded9299680bcfd0a4baba23ae1336b8ca952dc57",
+      "count": 20
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/0046-0220.json",
+      "sha256": "46a9e8082a0c465fc882b1e92b8ddc309ba0c46d3afc4f3ab98f31b25caa43fe",
+      "count": 175
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/0221-0270.json",
+      "sha256": "2e6458c2e1210847cfe37c71ad7484afa300813dddbd522826b7069dd3febe6f",
+      "count": 50
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/0271-0320.json",
+      "sha256": "df5ab581eac18a9a206914df37a929e6d8b6c3d0e69015ab2db95768ae941dae",
+      "count": 50
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/0321-0350.json",
+      "sha256": "7fbe2ecfef66c35b91d01cadda5217375115d4eb4c8182002c8c66347efb579a",
+      "count": 30
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/0351-0410.json",
+      "sha256": "4187094c572b042ce3fb4a44e680280a39a54afb3163bfa1d161463b64c69c6f",
+      "count": 60
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/0411-0455.json",
+      "sha256": "e8b74ecd7f7ddf919455e5c351950305311e1dd62bb6fdfb1db4ec2ea4ebf6e4",
+      "count": 45
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/0456-0480.json",
+      "sha256": "b289d97c88783a9b45744363cd39cd1a75a402243d4996221533c387cf5d5414",
+      "count": 25
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/0481-0505.json",
+      "sha256": "5a90d16c2a92e50174645de28e7d12630203aba1922124bedff3b34a88b3dfaa",
+      "count": 25
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/0506-0535.json",
+      "sha256": "4125840ea79e45480748c9dccec88331bd73cd3ad038e6e13896895d350af24d",
+      "count": 30
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/0536-0565.json",
+      "sha256": "30e7ec64c69e5a263b903361bd4c49e30c08b6dce9f8d804df4c1e27b2c9814f",
+      "count": 30
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/0566-0590.json",
+      "sha256": "92baa7fcd59fdbde5702e52418e7f3526238bed0ce2b257f0e643a28717fb61c",
+      "count": 25
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/0591-0620.json",
+      "sha256": "777db2b01728b5a13e164084e0fa213a989f1bbdf1ba7053fc95d838eaaa3ea5",
+      "count": 30
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/0621-0650.json",
+      "sha256": "5f86221b8426a57aceaf1bb6d7f55654bfcf7bf457510b228bd7290b03c3205d",
+      "count": 30
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/0651-0680.json",
+      "sha256": "014fc5fe01f4ed2da048df311814e245f8a02b0f1f74957a3259125f25da038f",
+      "count": 30
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/0681-0710.json",
+      "sha256": "520cf9da18f594738fb0ee07dce2acb5083fbfe1a0b79b4e692bf2bc0eb09f35",
+      "count": 30
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/0711-0740.json",
+      "sha256": "6c15ab8f6663f08158a44a101edc34bf7d4d9d80139963e9124cd47e12f5977a",
+      "count": 30
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/0741-0775.json",
+      "sha256": "9a56e4a9f685399bb18e0ce1e6d71ba7727abfa1f9e23afd8668863ee2846bd7",
+      "count": 35
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/0776-0810.json",
+      "sha256": "f50a8456a0155074f033d1a5729e95ebe6703be0058d47c940ec31f191873eb6",
+      "count": 35
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/0811-0840.json",
+      "sha256": "4bac658b3ab5cccd797b2410edb4e42e3990bb2ec663a79304c63f8333feeca8",
+      "count": 30
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/0841-0870.json",
+      "sha256": "a8e7f8f3717e395c5c32ad584a35549cead2f6af4a14692393f163334db4017a",
+      "count": 30
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/0871-0900.json",
+      "sha256": "2405368413c5b640f0322e8e7663cb609db132e4bb6055019370402336b98804",
+      "count": 30
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/0901-0970.json",
+      "sha256": "4a52c787d346a871c08679459fbf0d9678c7ca7424c2129cd6476b2b21e72299",
+      "count": 70
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/0971-1040.json",
+      "sha256": "dbb783e8d0c51231679818f1b3c17f6cef1dbef651416f1de2376ebfc3f01261",
+      "count": 70
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/1041-1120.json",
+      "sha256": "be9d06b5d63fd8b742fa376f3a7f3ce963c51b4e59231b9c7d06298408e8c225",
+      "count": 80
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/1121-1200.json",
+      "sha256": "125d8612e06cff301fc8aa0a555304d191e8451015ee42a23b61a182b53465fb",
+      "count": 80
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/1201-1270.json",
+      "sha256": "02d48597b99e6dc6ec8f5c4a8639a0b362a219e66c2011f6b08867ed11b2c1a6",
+      "count": 70
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/1271-1340.json",
+      "sha256": "f3735301581fa1865a2cffb74dc230e2deb2c22d14ce0f101cff5c51b4851f27",
+      "count": 70
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/1341-1410.json",
+      "sha256": "82c79f8d8ceaf269c30c31f002113fb5d5c4641d3603ffece7ba1bf710e965bf",
+      "count": 70
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/1411-1480.json",
+      "sha256": "c99dc959313620d8da3a8a477f79a5405eefb3fb64c1aa94d1ef3ac27408046f",
+      "count": 70
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/1481-1550.json",
+      "sha256": "82e27a25364055caf73d94aa46975b28b27ef02739c29a72f78b2668e286bd12",
+      "count": 70
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/1551-1620.json",
+      "sha256": "38d8c1a2fec7b93aff9c444d39c2caa5cd7eaaa3b52b5d49dd026f0f34833dd5",
+      "count": 70
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/1621-1630.json",
+      "sha256": "6cbab519ec73e40714b7d289dcfa4c384cc4910c4ee40fd16deaba242cb6011c",
+      "count": 10
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/1631-1680.json",
+      "sha256": "556ded89d821f9330c730b0ab6fc2ac2edc9ea93916cc6bfb9d8285e371d0d70",
+      "count": 50
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/1681-1750.json",
+      "sha256": "db724bec29a5b640d3565854fd6061aa95b0db380340476be3803e0f2fc0d6e8",
+      "count": 70
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/1751-1820.json",
+      "sha256": "fd8556d9b998db9f4bf5a2bd652e7e67fb06764f6c2333e4d7119a5ef38be0ff",
+      "count": 70
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/1821-1882.json",
+      "sha256": "c14480cebab2a2041550e31f9bf1ed69ecee87ec262a7c013d76de76176abd86",
+      "count": 62
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/1883-1920.json",
+      "sha256": "b5fd8a2479ade755c5a65196f6a23171bb791bb584e9acd5713eb58b6228654e",
+      "count": 38
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/1921-1955.json",
+      "sha256": "d28639ea4537b7eaf781853b0a83b25020e5e11f4a1d407e60d84a327085d7a4",
+      "count": 35
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/1956-1984.json",
+      "sha256": "866e329c6bfb7d2a308951755348d544e8ede594162eed2a9d5e9d2247a0bbba",
+      "count": 29
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/1985-2000.json",
+      "sha256": "28b5abcead6f5a313581f296ba9b6aa34db5cb6d215d95ef012058c727826516",
+      "count": 16
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/2001-2018.json",
+      "sha256": "abdf9a9da4750e33f7f6b900a4b3203bde8f16e54ba903c116b6f537e6cc37b3",
+      "count": 18
+    },
+    {
+      "path": "localization/cs/audit/independent-001/delta-002-review-cs-007/reads/2019-2039.json",
+      "sha256": "085f6fef44a97bcb39f32c33598ffdb9e0ed245127dd1584b69695a25b60287c",
+      "count": 21
+    }
+  ],
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "platformInventorySha256": "076f1a1f933a915078313ccdaa75e11b2252660b4d025c3ce28b0caf9a5e7918",
+  "sourceGlossarySha256": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7",
+  "glossarySha256": "713acbb77327d80b4ceace6f2b29b38fbe5ebc1a3064a735c37ba524545304d0",
+  "generatedSnapshot": "localization/cs/generated-runs/d85e906ab7a41d7d163d25c2bb45eae7314b0a3a778cf8fbc94a988b96b02e3c",
+  "generatedManifestSha256": "7726ec6448aedd7c933108ef92947320887deceafda8ff7b40966e80cc0734b4",
+  "artifactFingerprints": {
+    "localization/cs/generated-runs/d85e906ab7a41d7d163d25c2bb45eae7314b0a3a778cf8fbc94a988b96b02e3c/corpus.jsonl": {
+      "sha256": "237db4d2cb38e5ce8db333e8b9d68a7b20fd0b84d3c339bf13bbe85003206735",
+      "bytes": 1837608
+    },
+    "localization/cs/generated-runs/d85e906ab7a41d7d163d25c2bb45eae7314b0a3a778cf8fbc94a988b96b02e3c/platform-macos-cs.json": {
+      "sha256": "0628da9e34dcdb1c4eb463ebb2e4a6567e8a7a90ec0658fe157f731d047c3382",
+      "bytes": 149
+    },
+    "localization/cs/generated-runs/d85e906ab7a41d7d163d25c2bb45eae7314b0a3a778cf8fbc94a988b96b02e3c/source-field-replacements/data/blueprints.xml": {
+      "sha256": "9918b6f2650e400ba1f55178c70b8a8d7db7e48abce9f5e51dde1d8e2dd76eab",
+      "bytes": 134497
+    },
+    "localization/cs/generated-runs/d85e906ab7a41d7d163d25c2bb45eae7314b0a3a778cf8fbc94a988b96b02e3c/source-field-replacements/data/dlcBlueprints.xml": {
+      "sha256": "2d01aa367afffd58f4770379cf66d1ff029a5075f3ed356511094ad84ab3ee35",
+      "bytes": 40575
+    },
+    "localization/cs/generated-runs/d85e906ab7a41d7d163d25c2bb45eae7314b0a3a778cf8fbc94a988b96b02e3c/source-field-replacements/data/dlcEvents.xml": {
+      "sha256": "8dc82a07da00100cf740795227a75fcd3e31179b41bb8c3ed059709f5dd15b09",
+      "bytes": 6725
+    },
+    "localization/cs/generated-runs/d85e906ab7a41d7d163d25c2bb45eae7314b0a3a778cf8fbc94a988b96b02e3c/source-field-replacements/data/events.xml": {
+      "sha256": "50834569ae17aa788f3accf633414629e83075792a8a06963cc62f84b349616f",
+      "bytes": 99196
+    },
+    "localization/cs/generated-runs/d85e906ab7a41d7d163d25c2bb45eae7314b0a3a778cf8fbc94a988b96b02e3c/source-field-replacements/data/events_pirate.xml": {
+      "sha256": "cd20b30cbb44d36647c6b973d1185ca39592500d5c2f73ca5f927f2e108db641",
+      "bytes": 14487
+    },
+    "localization/cs/generated-runs/d85e906ab7a41d7d163d25c2bb45eae7314b0a3a778cf8fbc94a988b96b02e3c/source-field-replacements/data/events_ships.xml": {
+      "sha256": "0e7cf21ee4507dabc1ee401552acc6cd190ff468f5225990b2db7172a30598c6",
+      "bytes": 51073
+    },
+    "localization/cs/generated-runs/d85e906ab7a41d7d163d25c2bb45eae7314b0a3a778cf8fbc94a988b96b02e3c/source-field-replacements/data/nameEvents.xml": {
+      "sha256": "4120df35c84ececebdaf58c2065230ba87302687b7a37eaf0c55c730b19fb56b",
+      "bytes": 8670
+    },
+    "localization/cs/generated-runs/d85e906ab7a41d7d163d25c2bb45eae7314b0a3a778cf8fbc94a988b96b02e3c/source-field-replacements/data/names.xml": {
+      "sha256": "231cc8aff5ccc114051e8b7b093e111d2e4e18c503c9b56d7a1969f3ca5c2425",
+      "bytes": 45941
+    },
+    "localization/cs/generated-runs/d85e906ab7a41d7d163d25c2bb45eae7314b0a3a778cf8fbc94a988b96b02e3c/source-field-replacements/data/newEvents.xml": {
+      "sha256": "b8dc259aa2d73dd84bb03d89b42d4e516424964e067fad03642ad48f53e23d4d",
+      "bytes": 61484
+    },
+    "localization/cs/generated-runs/d85e906ab7a41d7d163d25c2bb45eae7314b0a3a778cf8fbc94a988b96b02e3c/source-field-replacements/data/text_achievements.xml": {
+      "sha256": "e09c8ee282f05ecf208de8794c8199ff62cf3b88e2710015cdaa55b834d0268c",
+      "bytes": 10025
+    },
+    "localization/cs/generated-runs/d85e906ab7a41d7d163d25c2bb45eae7314b0a3a778cf8fbc94a988b96b02e3c/source-field-replacements/data/text_blueprints.xml": {
+      "sha256": "faa434a4acefe23c15db56b12da1c52af97971acd6cf28c058712405505535f6",
+      "bytes": 60510
+    },
+    "localization/cs/generated-runs/d85e906ab7a41d7d163d25c2bb45eae7314b0a3a778cf8fbc94a988b96b02e3c/source-field-replacements/data/text_events.xml": {
+      "sha256": "f0c1c994e9a37141e2585c8f43184371bb42438460ca4cac5778b2bff9824397",
+      "bytes": 576893
+    },
+    "localization/cs/generated-runs/d85e906ab7a41d7d163d25c2bb45eae7314b0a3a778cf8fbc94a988b96b02e3c/source-field-replacements/data/text_misc.xml": {
+      "sha256": "cfafb67463236dc94772b1029b76d521e523f4b012952c8552960f43e13d1e20",
+      "bytes": 95517
+    },
+    "localization/cs/generated-runs/d85e906ab7a41d7d163d25c2bb45eae7314b0a3a778cf8fbc94a988b96b02e3c/source-field-replacements/data/text_sectorname.xml": {
+      "sha256": "e2683c313011ae0aef123360a432f1b50259f39defd25a8a2f88f04ff2f25dd5",
+      "bytes": 2873
+    },
+    "localization/cs/generated-runs/d85e906ab7a41d7d163d25c2bb45eae7314b0a3a778cf8fbc94a988b96b02e3c/source-field-replacements/data/text_tooltips.xml": {
+      "sha256": "68baee2c170a6523397b7c7453b6b2fc2a9e3810088dbe3bc6fcc1608b8daecf",
+      "bytes": 8007
+    },
+    "localization/cs/generated-runs/d85e906ab7a41d7d163d25c2bb45eae7314b0a3a778cf8fbc94a988b96b02e3c/source-field-replacements/data/text_tutorial.xml": {
+      "sha256": "c60892ed38312391b18549d7d22a83b5c5fad6012efbe55e58595653c129d1c2",
+      "bytes": 12462
+    },
+    "localization/cs/generated-runs/d85e906ab7a41d7d163d25c2bb45eae7314b0a3a778cf8fbc94a988b96b02e3c/text-cs.vnrevival.xml": {
+      "sha256": "17c107074c6bf206617566081ca158cfbf8233102084c1aaa40fbf09015b1eba",
+      "bytes": 804561
+    }
+  },
+  "closureHashes": {
+    "manifest.json": "23dc186eb046f3923a23d535c3c4581912e331b2754afa14e40243675ceb4ac2",
+    "closure-ids.txt": "67a3b44b917c0f54e8674402227d913c9d368a6f3ae7580fe0fb0636cc35fb3c",
+    "review-rows.jsonl": "61ebe74719794d836328125c1922527ca2cca711676dc94311a54f8c42fd8d55",
+    "review-ids.txt": "97400b4b4879830d8b28988e9a462f6e2dfb817ce1a9b056f845ca0b73e5bb62",
+    "delta-ids.txt": "01ef29f899273001111af2f751231907f7a697e2f1657fcaeda37b3a185045de",
+    "changed-ids.txt": "7ebd57a724ede5b68c2bfb27b1067216192b8d0188be25739a6b6185848ed0e4"
+  },
+  "supplementRegistrySha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+  "supplementDecisionSha256": "834dc10cca9a9a010e0722d227f4aa2e20b3351b3edf6ecccccab5299d2a4656",
+  "finalStaticGate": {
+    "validate": "passed",
+    "decisions-check": "passed",
+    "build": "passed; unchanged immutable snapshot",
+    "verify-export": "passed",
+    "exactPreservation": "passed: all 131593 protected and 48194 reference-only values across 207 files; 5496-target readback",
+    "evidence": "localization/cs/audit/independent-001/delta-002-review-cs-007/static-checks.json",
+    "exactGateEvidence": "localization/cs/audit/independent-001/delta-002-review-cs-007/exact-gate-run.json",
+    "inputAndArtifactFingerprints": "localization/cs/audit/independent-001/delta-002-review-cs-007/final-fingerprints.json"
+  },
+  "sourcePreservedInformationalFindings": {
+    "path": "localization/cs/preparation/source-observations.json",
+    "sha256": "67bfdd05b3e783ab9ccfa2ccb24c9164c864138924e3973a2179daeec868723f",
+    "pendingCoordinatorInformationalDisposition": [
+      "CS-SOURCE-001",
+      "CS-SOURCE-002"
+    ],
+    "TH-SOURCE-001": "Adjudicated preserve source and controls; native effect unverified."
+  },
+  "targetsChanged": false,
+  "runtime": "not-run",
+  "visual": "not-run",
+  "fonts": "not-run",
+  "release": "not-run",
+  "usage": {
+    "session": "01a174ef-9646-7fc1-b902-3cf420906dc5",
+    "input": 17578023,
+    "cachedInput": 17210624,
+    "output": 26367,
+    "reasoning": 7867,
+    "total": 17604390,
+    "cutoff": "2026-10-25T21:33:27.549Z",
+    "source": "Bounded 512 KiB current-session tail; latest cumulative token_count once, no inherited session. Cached input is subset of input and reasoning subset of output.",
+    "unmeasuredTail": "Finalization, final verification and final report after this cutoff are not included. Dispatcher owns terminal accounting.",
+    "orchestration": "No nested delegation or extra CLI/model task. All measured requests belong to this worker assignment; parent coordinator usage unavailable and excluded."
+  },
+  "nextAction": "Coordinator verification and canonical Git integration",
+  "remainingDelivery": [
+    "Coordinator verification/integration; no worker Git operation",
+    "Coordinator-owned final static ZIP must include shared supplement, Czech decisions and current hashed audit evidence"
+  ],
+  "boundary": "Clean exact independent delta/regression audit with retained verified first-cycle evidence, not an independent reread of all 5496 units. Static text export only; no native locale wiring, font, runtime, visual, installer or playable release acceptance."
+}

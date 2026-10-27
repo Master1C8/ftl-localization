@@ -1,0 +1,238 @@
+[
+  [
+    "u00005",
+    "ssss"
+  ],
+  [
+    "u00006",
+    "Fsss"
+  ],
+  [
+    "u00093",
+    "SSSSSSSSSSSSSSSSS"
+  ],
+  [
+    "event_BOARDERS_HACKING_c1_text",
+    "Düşman uzay istasyonundan sıçrayarak uzaklaşana kadar sensörleriniz devre dışı kalacak. Ama önce geminize girenlerle ilgilenmelisiniz!"
+  ],
+  [
+    "event_BOARDERS_HACKING_c2_choice",
+    "(Sistem Korsanlığı) Uzaktan yapılan saldırıyı engelleyin."
+  ],
+  [
+    "event_BOARDERS_HACKING_c2_text",
+    "Sistem korsanlığı sisteminiz dijital saldırıyı otomatik olarak engelliyor. Sensörleriniz titreyerek yeniden açılıyor; gemiye girenlerle savaşmaya hazırlanıyorsunuz."
+  ],
+  [
+    "event_BOARDERS_HACKING_text",
+    "Sensörleriniz beklenmedik biçimde kapanmadan hemen önce bir uzay istasyonundan gelen tuhaf bir sinyal görüyorsunuz. Sensörlerinizin sinyalinin karıştırıldığını fark ettiğiniz sırada düşmanların geminize ışınlandığını duyuyorsunuz."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_SLUG_2_c1_text",
+    "Yüzü acıyla buruşan Nights yenilgiyi kabul ediyor: \"Emrinizdekiler bu düzeydeyssse sssizi yenmemizin imkânı yok. Bunu alın da utancımızla gitmemize izin verin.\""
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_c2_text",
+    "\"Anlıyorum... Ama bu konuda sssöz hakkınız yok!\" Saldırıya geçiyorlar."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_text",
+    "\"Ben sssizi duydum ve sssöyledikleri kadar tehlikeli misssiniz, görmeliyim. Size meydan okuyorum!\""
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_text",
+    "Sıçramanızın ardından, bir yanında \"Kara Kuzgun\" yazan etkileyici bir Sümüklüböcek korsan gemisini hemen fark ediyorsunuz. Sizinle bağlantı kuruyorlar. \"Ssselamlar. Ben korku sssalan korsan Kaptan Nights. Şimdi korkudan titriyorsunuzdur, değil mi? Beni duymuşsssunuzdur... değil mi?\""
+  ],
+  [
+    "event_STATION_SICK_DRONE_LIST_1_text",
+    "İstasyonu keşfetmesi için Personelsavar Dronunuzu gönderiyorsunuz. Bulduklarınız tedirgin edici... Bir şeyin bilim insanlarıyla muhafızları birbirlerini paramparça etmeye sürüklediği anlaşılıyor. Bulaşıcı olmasından korktuğunuz için dronu istasyonda bırakıyorsunuz."
+  ],
+  [
+    "event_STATION_SICK_DRONE_LIST_2_text",
+    "Dronunuz istasyona girer girmez çılgına dönmüş bilim insanları ve muhafızların saldırısına uğruyor. Sonunda kalabalık onu parçalıyor, ama size istasyondan ayrılıp uzay boşluğuna kaçmaya yetecek kadar zaman kazandırıyor."
+  ],
+  [
+    "event_STATION_SICK_DRONE_LIST_3_text",
+    "Personelsavar Dronunuzun kameraları karmakarışık bir manzara gösteriyor. Ortalıkta kimse yok, ama gemide yakın zamanda bir çatışma yaşandığı açıkça görülüyor. Ayrılmadan önce drona işe yarar birkaç malzeme toplamasını emrediyorsunuz."
+  ],
+  [
+    "event_STATION_SICK_LIST_1_text",
+    "İçeride büyük bir boğuşmanın izleri var; bilim insanları, vahşice parçalanmış bedenleriyle düştükleri yerde ölü yatıyor. Kapının yanındaki masadan birkaç araştırma dronu parçası alıp hızla ayrılıyorsunuz."
+  ],
+  [
+    "event_STATION_SICK_LIST_2_c1_choice",
+    "Çatışmaya hazırlanın!"
+  ],
+  [
+    "event_STATION_SICK_LIST_2_c2_choice",
+    "(Revir) Gelişmiş Revirde durumlarını analiz edin."
+  ],
+  [
+    "event_STATION_SICK_LIST_2_c2_text",
+    "Onları uzak tutarak Revire çekiliyorsunuz. Gelişmiş sistemler, bu çılgınlığın nedeninin uzaylı bir nörotoksin olduğunu saptıyor. Bir panzehir sentezleyip odaya salıyor. Bir süre sonra bilim insanları kendilerine geliyor. İçlerinden biri, onları kurtardığınız için teşekkür olarak hizmetlerini sunuyor."
+  ],
+  [
+    "event_STATION_SICK_LIST_2_text",
+    "İstasyona yanaştığınızda, hava kilidinin kapısını telaşla yumruklayan birini görüyorsunuz. Geminize girer girmez yere yığılıyor: \"Arkadaşlarım... Hepsi... çıldırdı... Geliyorlar!\" Eline bir blaster verip döndüğünüzde bir grup insanın gemiye doğru hücum ettiğini görüyorsunuz."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c1_choice",
+    "Onu gemiye sürükleyin ve çatışmaya hazırlanın."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c1_text",
+    "Gemiye döndüğünüzde yaralı arkadaşınız ayağa kalkıp çığlıklar atarak size saldırmaya başlıyor. Hazırlıksız yakalanan diğer mürettebatınız geri çekilirken öteki bilim insanları dövüşerek gemiye giriyor."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c2_choice",
+    "(Işınlayıcı) Mürettebatınızı geri getirmek için Işınlayıcıyı kullanın."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c2_text",
+    "Dışarı gönderdiğiniz ekibi gemiye geri ışınlayıp istasyondan ayrılıyorsunuz. Gemi güvende olsa da enfekte mürettebat üyeniz kısa sürede çılgına dönüp saldırıyor."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c3_choice",
+    "(Revir) Onu Revire sürükleyin."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c3_text",
+    "Onu bastırıp hareketsiz tutuyorsunuz. Revir, gemideki nörotoksinin mürettebatınızı tamamen etkisi altına almasını önlemeyi başarıyor. Arkadaşınız iyileştiğinde, artık kurtarılamayacak durumdaki bilim insanlarıyla savaşmaya hazırlanıyorsunuz."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c4_choice",
+    "(Gelişmiş Revir) Gelişmiş Revirde durumlarını analiz edin."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c4_text",
+    "Onları uzak tutarak Revire çekiliyorsunuz. Gelişmiş sistemler, mürettebat üyenizi çıldırtanın uzaylı bir nörotoksin olduğunu saptıyor. Bir panzehir sentezleyip gemiye salıyor. Bir süre sonra çılgına dönmüş bilim insanları kendilerine geliyor; içlerinden biri, onları kurtardığınız için teşekkür olarak yardım etmeyi öneriyor."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_text",
+    "Üssü keşfederken çılgınca çığlıklar duyuluyor. Ekibiniz, silahlı bilim insanlarının takibi altında geminize çekiliyor. Ekipten biri öksürmeye başlıyor ve kasılarak yere düşüyor."
+  ],
+  [
+    "event_STATION_SICK_SCANNER_1_text",
+    "Sensörler, mürettebatın çoğu ölmüş olsa da dağınık yaşam belirtileri gösteriyor. Ancak hayatta kalanların sağlık verileri, saldırgan ve dengesiz olduklarını ortaya koyuyor. Kalan mürettebatla karşılaşma riskini almak yerine yolunuza devam etmeye karar veriyorsunuz."
+  ],
+  [
+    "event_STATION_SICK_SCANNER_2_text",
+    "Birkaç ölü mürettebat üyesi görünmesine rağmen gemide yaşam belirtisi saptanmıyor. Havadan bulaşan bir hastalık da görünmediği için mürettebatınız, yola devam etmeden önce işe yarar ne varsa hızla topluyor. İstasyonun başına ne geldiğini merak etmekten başka bir şey yapamıyorsunuz."
+  ],
+  [
+    "event_STATION_SICK_c1_choice",
+    "İstasyona yanaşın ve araştırın."
+  ],
+  [
+    "event_STATION_SICK_c2_choice",
+    "Kendi hâline bırakın."
+  ],
+  [
+    "event_STATION_SICK_c3_choice",
+    "(Personelsavar Dron) Araştırmak için bir Personelsavar Dron kullanın."
+  ],
+  [
+    "event_STATION_SICK_c4_choice",
+    "(Yaşam Formu Tarayıcısı) Gelişmiş yaşam taramaları yapın."
+  ],
+  [
+    "event_STATION_SICK_text",
+    "Vardığınızda yardım sinyali gönderen küçük bir araştırma istasyonu buluyorsunuz. Çağrılarınıza yanıt gelmiyor."
+  ],
+  [
+    "ship_DONOR_BLACK_RAVEN_surrender_text",
+    "\"Sssöylentiler doğruymuş. Pesss ediyorum, sizinle boy ölçüşemeyiz. Bunu alın da utancımızla gitmemize izin verin.\""
+  ],
+  [
+    "text_BOARDERS_TEXT_1",
+    "Sivil gibi görünen bir gemi dostça selam veriyor. Gemiye yaklaşırken bir ışınlayıcı sinyali saptıyorsunuz, ama artık çok geç... Davetsiz misafirler geminize ışınlandı!"
+  ],
+  [
+    "text_BOARDERS_TEXT_2",
+    "Ağır hasarlı bir gemi bu işaret noktasının yakınında sürükleniyor. Bir ileti alıyorsunuz: \"Merhaba! Uğramanız ne hoş. Gördüğünüz gibi gemimizin hali pek iyi değil. Sizinki gayet güzel görünüyor; sanırım şimdi onu sizden alacağız.\" Davetsiz misafirler geminize ışınlanıyor."
+  ],
+  [
+    "text_BOARDERS_TEXT_3",
+    "Doğrudan işaret noktasının üzerinde yaşam belirtileri saptıyorsunuz! Bir ışınlayıcı sinyali sizi uyarıyor, ama çok geç: İşaret noktasından geminize ışınlandılar ve görünüşe göre gemiyi ele geçirmeye kararlılar."
+  ],
+  [
+    "text_BOARDERS_TEXT_4",
+    "Geminiz yakındaki bir uydudan gelen zayıf bir yardım sinyali saptıyor. Bu kaya parçasına yaklaşırken, düşmanlar gizli bir yerden gemiye ışınlanıyor ve uyarı ışıkları yanıp sönüyor."
+  ],
+  [
+    "text_BOARDERS_TEXT_5",
+    "Varır varmaz işaret noktasının yakınında küçük bir Asi karakolu fark ediyorsunuz. Daha emir vermeye fırsat bulamadan küçük bir ekip geminize ışınlanıyor. Sizi bekliyor olmalılar..."
+  ],
+  [
+    "event_BOARDERS_SUN_text",
+    "Vardığınızda kendinizi bir yıldızın son derece yakınında buluyorsunuz. Bir korsan gemisinden ileti geliyor: \"İyi ki geldiniz; gemimiz hasarlı, umudumuzu yitirmek üzereydik... Umarım sizinkini almamıza kızmazsınız.\" Gemimizde düşmanlar saptandı!"
+  ],
+  [
+    "event_FLOATING_CARGO_LIST_1_text",
+    "İçleri askerî malzemelerle dolu görünüyor! Kullanabileceğiniz her şeyi alıp gerisini uzaya atıyorsunuz."
+  ],
+  [
+    "event_FLOATING_CARGO_LIST_2_text",
+    "Kargo çoğunlukla tüketim malları ve giysilerden oluşuyor; pek işe yarar bir şey yok. Biraz hurda toplamayı başarıyorsunuz."
+  ],
+  [
+    "event_FLOATING_CARGO_LIST_3_text",
+    "Kargoyu geminize aldıktan sonra, sandıklardan birinden bir korsan fırlıyor: \"Of... İçeride her yerim tutuldu. Ha, evet! Ölmeye hazırlanın!\" Bu savaş narasının hemen ardından geminizi kırılıp açılan sandıkların sesi dolduruyor..."
+  ],
+  [
+    "event_FLOATING_CARGO_LIST_4_text",
+    "Kargoyu gemiye alıyorsunuz. Daha açmaya fırsat bulamadan, saklandığı yerden çıkan bir korsan gemisi saldırıya geçiyor. Aynı anda sandıklar açılıveriyor. Gemide davetsiz misafirler var!"
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_1_text",
+    "Kargoda pek ilgi çekici bir şey görünmüyor. Yok edilmiş gemiden biraz hurda topluyorsunuz."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_2_text",
+    "Gelişmiş Sensörleriniz koruyucu engeli aşıp kargoyu tarayabiliyor. İçi askerî malzemelerle dolu görünüyor! Kullanabileceğiniz her şeyi alıyorsunuz."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_c1_choice",
+    "Başka bir geminin tuzağa düşmesini önlemek için sandıkları yok edin."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_c1_text",
+    "Sandıklara ateş açarak onları parçalıyor, korsanları uzay boşluğuna savuruyorsunuz. Bir korsan gemisi birden ortaya çıkıp ileti gönderiyor: \"Bunun bedelini ödeyeceksiniz!\""
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_c2_choice",
+    "Kendi hâline bırakın ve sıçramaya hazırlanın."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_text",
+    "Gelişmiş sensörleriniz kargonun içinde zayıf yaşam belirtileri algılıyor. Yaşam formları silahlı görünüyor. Bu, önceden hazırlanmış bir korsan pususuna benziyor."
+  ],
+  [
+    "event_FLOATING_CARGO_c1_choice",
+    "Gemiye alın."
+  ],
+  [
+    "event_FLOATING_CARGO_c2_choice",
+    "Kendi hâline bırakın; şüpheli görünüyor."
+  ],
+  [
+    "event_FLOATING_CARGO_c2_text",
+    "Kargoya dokunmayıp sıçramaya hazırlanıyorsunuz."
+  ],
+  [
+    "event_FLOATING_CARGO_c3_choice",
+    "(Gelişmiş Sensörler) Kutularda gelişmiş bir tarama yapın."
+  ],
+  [
+    "event_FLOATING_CARGO_c4_choice",
+    "(Uzun Menzilli Tarayıcılar) Kutularda gelişmiş bir tarama yapın."
+  ],
+  [
+    "event_FLOATING_CARGO_text",
+    "İşaret noktasından çok uzakta olmayan, yok edilmiş bir kargo gemisi saptıyorsunuz. Sağlam kalan yükü çevresine saçılmış."
+  ],
+  [
+    "ship_JELLY_PIRATE_WITHBOARDERS_gotaway_text",
+    "Korsan, daha zayıf hedefler aramak üzere sıçrayıp uzaklaştı."
+  ]
+]

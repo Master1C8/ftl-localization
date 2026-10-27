@@ -1,0 +1,230 @@
+[
+  [
+    "text_STORE_LANIUS_2",
+    "La sosire descoperi mai multe nave Lanius andocate la ceea ce pare o stație. Te grăbești să pleci, dar răsufli cu ușurare când îți trimit un mesaj în limba ta. „Cumpărați? Vindeți? Negustori.” Se pare că unii negustori au emigrat alături de recuperatori."
+  ],
+  [
+    "text_STORE_LANIUS_3",
+    "Lângă baliză a fost amenajat un depozit comercial. Un număr surprinzător de nave militare păzește stația. Recepționezi o reclamă pe un canal de bandă largă: „Piese de navă, reparații, realimentare, suveniruri: avem de toate. Vizitați singurul magazin care nu se teme de recuperatori de pe această parte a lui Omacron 6.”"
+  ],
+  [
+    "text_STORE_LANIUS_4",
+    "Ajungi la o stație spațială goală, fără îndoială abandonată din cauza amenințării Lanius. La depozitul de nave sunt detectate semne de viață și observi câteva panouri rudimentare pe care scrie „Lichidare totală de stoc!”"
+  ],
+  [
+    "text_STORE_LANIUS_5",
+    "Această baliză freamătă de activitate. Se pare că unii negustori au hotărât să profite de faptul că zeci de nave de refugiați folosesc locul pentru a-și reîncărca propulsoarele FTL. Le cercetezi mărfurile."
+  ],
+  [
+    "text_STORE_LANIUS_6",
+    "Primești un mesaj de la o stație din apropiere: „Sfârșitul ne pândește! Demonii de metal au venit să vă absoarbă însăși ființa! Dar nu e prea târziu să vă pregătiți pentru ce-i mai rău!” Se pare că era o reclamă pentru un doc spațial. Le examinezi produsele."
+  ],
+  [
+    "event_ALISON_DEFECTOR_HELP_1_text",
+    "Rebelul lipsit de onoare te-a înșelat. Îți avariază motoarele și îți fură datele de zbor înainte de a se teleporta departe. Flota te va putea urmări cu ușurință. Asta dacă nu reușesc să te omoare chiar acum!"
+  ],
+  [
+    "event_ALISON_DEFECTOR_HELP_2_1_text",
+    "Rebelul lipsit de onoare te-a înșelat. Îți avariază nava și fură informații despre ea înainte de a se teleporta departe. Flota te va putea urmări cu ușurință. Asta dacă nu reușesc să te omoare chiar acum!"
+  ],
+  [
+    "event_ALISON_DEFECTOR_HELP_2_2_text",
+    "Noul membru al echipajului tău zâmbește, apoi dezvăluie un mic declanșator de la distanță în palmă. Exploziile zguduie nava în timp ce alți intruși se teleportează la bord!"
+  ],
+  [
+    "event_ALISON_DEFECTOR_HELP_2_3_text",
+    "Noul membru al echipajului tău, ușurat și amețit, se apucă de treabă în timp ce nava rebelă atacă."
+  ],
+  [
+    "event_ALISON_DEFECTOR_HELP_2_6_c0_clone",
+    "Din camera de clonare țâșnește o clonă a ființei spintecate din echipaj, dornică de răzbunare."
+  ],
+  [
+    "event_ALISON_DEFECTOR_HELP_2_6_text",
+    "Rebelul se îndreaptă spre postul care i-a fost atribuit, apoi se întoarce brusc și spintecă cel mai apropiat membru al echipajului. Alertă roșie!"
+  ],
+  [
+    "event_ALISON_DEFECTOR_HELP_2_text",
+    "Noul membru al echipajului tău zâmbește, apoi dezvăluie un mic declanșator de la distanță în palmă. Exploziile zguduie nava în timp ce alți intruși se teleportează la bord!"
+  ],
+  [
+    "event_ALISON_DEFECTOR_HELP_3_text",
+    "Noul membru al echipajului tău, ușurat și amețit, se apucă de treabă în timp ce nava rebelă atacă."
+  ],
+  [
+    "event_ALISON_DEFECTOR_HELP_6_c0_clone",
+    "Din camera de clonare țâșnește o clonă a ființei spintecate din echipaj, dornică de răzbunare."
+  ],
+  [
+    "event_ALISON_DEFECTOR_HELP_6_text",
+    "Rebelul se îndreaptă spre postul care i-a fost atribuit, apoi se întoarce brusc și spintecă cel mai apropiat membru al echipajului. Alertă roșie!"
+  ],
+  [
+    "event_ALISON_DEFECTOR_QUEST_1_text",
+    "Ajungând la coordonatele indicate, găsești o ascunzătoare cu o cantitate însemnată de materiale utile."
+  ],
+  [
+    "event_ALISON_DEFECTOR_QUEST_2_text",
+    "Ajungi la locul comorii, dar descoperi că nu era chiar atât de mare pe cât ți se spusese."
+  ],
+  [
+    "event_ALISON_DEFECTOR_REJECT_1_text",
+    "Echipajul tău neînfricat învinge cu ușurință intrusul, dar mai trebuie să te ocupi de nava rebelă."
+  ],
+  [
+    "event_ALISON_DEFECTOR_REJECT_2_text",
+    "Nu e niciodată ușor să faci față unor atacuri din interior și din exterior în același timp!"
+  ],
+  [
+    "event_ALISON_DEFECTOR_REJECT_3_c1_choice",
+    "Acceptă fără tragere de inimă propunerea lui și luptă cu nava rebelă."
+  ],
+  [
+    "event_ALISON_DEFECTOR_REJECT_3_c2_choice",
+    "Refuză-l categoric și execută-l pe loc."
+  ],
+  [
+    "event_ALISON_DEFECTOR_REJECT_3_c3_choice",
+    "Refuză-i din nou oferta."
+  ],
+  [
+    "event_ALISON_DEFECTOR_REJECT_3_text",
+    "Se oferă să te conducă la o ascunzătoare secretă cu fier vechi din apropiere dacă îl lași să se alăture echipajului tău."
+  ],
+  [
+    "event_ALISON_DEFECTOR_c1_c1_choice",
+    "Acceptă propunerea lui și pregătește-te să lupți cu nava rebelă."
+  ],
+  [
+    "event_ALISON_DEFECTOR_c1_c2_choice",
+    "Refuză-i oferta. Nu poți avea niciodată încredere în rebelii ăștia."
+  ],
+  [
+    "event_ALISON_DEFECTOR_c1_text",
+    "Un soldat rebel îmbujorat și panicat s-a teleportat la bord. Rebelul, care pare neînarmat, își declară în repetate rânduri intențiile pașnice. Se pare că viața de rebel și-a pierdut farmecul."
+  ],
+  [
+    "event_ALISON_DEFECTOR_text",
+    "O navă rebelă patrulează la această baliză și se întoarce imediat să te înfrunte. În timp ce echipajul tău se grăbește să se pregătească de luptă, senzorii detectează un semnal de teleportare cu rază scurtă. Un intrus este la bord!"
+  ],
+  [
+    "event_ALISON_MANTIS_CREW_HELP_1_text",
+    "A fost o capcană! Ființa Mantis îți sabotează nava înainte de a se teleporta departe."
+  ],
+  [
+    "event_ALISON_MANTIS_CREW_HELP_2_text",
+    "El îți mulțumește și se pregătește să te ajute să lupți cu urmăritorul său."
+  ],
+  [
+    "event_ALISON_MANTIS_CREW_REJECT_1_text",
+    "Ființa Engi de la comanda navei este încântată și aranjează rapid transferul prizonierului."
+  ],
+  [
+    "event_ALISON_MANTIS_CREW_REJECT_2_text",
+    "În ochii fugarului Mantis scânteiază furia. Nu se va lăsa dus ușor și provoacă avarii serioase înainte să poată fi capturat."
+  ],
+  [
+    "event_ALISON_MANTIS_CREW_REJECT_3_text",
+    "Nava urmăritoare răspunde cu un mesaj complet neinteligibil. Tânărul Mantis tresare, se îndreaptă brusc și ia o poziție de luptă. A fost o capcană!"
+  ],
+  [
+    "event_ALISON_MANTIS_CREW_c1_c1_choice",
+    "Treci de partea fugarului și luptă cu nava Engi."
+  ],
+  [
+    "event_ALISON_MANTIS_CREW_c1_c2_choice",
+    "Acceptă să-l predai pe fugarul Mantis în schimbul unei recompense."
+  ],
+  [
+    "event_ALISON_MANTIS_CREW_c1_text",
+    "Un tânăr Mantis într-o uniformă carbonizată s-a teleportat pe punte. El imploră să-l adăpostești de cei din specia Engi și se oferă să intre în serviciul tău în schimbul protecției. Cei din specia Engi au urmărit deja semnalul de teleportare și oferă o înțelegere în schimbul prizonierului."
+  ],
+  [
+    "event_ALISON_MANTIS_CREW_text",
+    "Ajungi tocmai la timp ca să vezi o navă Engi neobișnuit de bine înarmată distrugând o mică navă de pirați. Este detectat un semnal de teleportare... intrus pe punte!"
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_ROCK_1_c1_c1_choice",
+    "Ia arma și orice fier vechi disponibil."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_ROCK_1_c1_c1_text",
+    "Echipajul tău ia tot ce poate și se întoarce pe navă înainte de impactul asteroidului. Examinezi cele recuperate după ce ieși din câmpul de asteroizi."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_ROCK_1_c1_c2_c1_text",
+    "Capsula pare să funcționeze, dar înăuntru nu vezi decât cioburi de cristal. Poate că altcineva va ști cum să o deschidă."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_ROCK_1_c1_c2_choice",
+    "Ia camera de stază."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_ROCK_1_c1_c2_text",
+    "Echipajul tău târăște capsula înapoi pe nava ta înainte ca asteroidul să izbească nava abandonată, spărgând învelișul de cristal și distrugând-o."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_ROCK_1_c1_text",
+    "Se pare că un asteroid masiv se află pe un curs de coliziune directă cu nava abandonată! Trebuie să-ți retragi echipajul, dar membrii lui vor să ia mai întâi tot ce pot. Ce vor lua?"
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_ROCK_1_text",
+    "Găsești rămășițele degradate ale unui fel de navă acoperită cu gheață sau cristal. Trimiți o parte din echipaj la bord să cerceteze. Aproape totul este distrus sau imposibil de identificat, dar una dintre arme pare recuperabilă și îți atrage atenția o capsulă de stază ciudată."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_SEARCH_1_text",
+    "Găsești ceea ce par a fi bucăți dintr-o navă abandonată, acoperită cu gheață sau cristal. Înainte să apuci să andochezi, câțiva asteroizi trec de scuturile tale și îți avariază parțial motoarele. Va trebui să te retragi!"
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_SEARCH_2_text",
+    "Găsești o navă de pirați avariată și abandonată. Recuperezi tot ce poți și pleci mai departe."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_SEARCH_3_c1_c1_choice",
+    "Ia arma și orice fier vechi disponibil."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_SEARCH_3_c1_c1_text",
+    "Echipajul tău ia tot ce poate și se întoarce pe navă înainte de impactul asteroidului. Examinezi cele recuperate după ce ieși din câmpul de asteroizi."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_SEARCH_3_c1_c2_c1_text",
+    "Capsula pare să funcționeze, dar înăuntru nu vezi decât cioburi de cristal. Poate că altcineva va ști cum să o deschidă."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_SEARCH_3_c1_c2_choice",
+    "Ia camera de stază."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_SEARCH_3_c1_c2_text",
+    "Echipajul tău târăște capsula înapoi pe nava ta înainte ca asteroidul să izbească nava abandonată, spărgând învelișul de cristal și distrugând-o."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_SEARCH_3_c1_text",
+    "Se pare că un asteroid masiv se află pe un curs de coliziune directă cu nava abandonată! Trebuie să-ți retragi echipajul, dar membrii lui vor să ia mai întâi tot ce pot. Ce vor lua?"
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_SEARCH_3_text",
+    "Găsești rămășițele degradate ale unui fel de navă acoperită cu gheață sau cristal. Trimiți o parte din echipaj la bord să cerceteze. Aproape totul este distrus sau imposibil de identificat, dar una dintre arme pare recuperabilă și îți atrage atenția o capsulă de stază ciudată."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_c1_choice",
+    "Caută nava."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_c2_choice",
+    "Evită zona."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_c2_text",
+    "Prudența este cea mai bună parte a curajului. Mai bine nu riști."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_c3_choice",
+    "(Blindaj de stâncar) Caută amănunțit nava fără teama asteroizilor rătăciți."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_text",
+    "O navă fără forme de viață, aflată într-un câmp dens de asteroizi din apropiere, emite apelul de ajutor. Să investigăm? Ar putea fi periculos."
+  ]
+]

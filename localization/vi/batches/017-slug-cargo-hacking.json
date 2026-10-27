@@ -1,0 +1,162 @@
+[
+  [
+    "event_FLOATING_CARGO_LIST_4_text",
+    "Bạn đưa hàng lên tàu. Chưa kịp mở ra thì một tàu hải tặc xuất hiện từ chỗ ẩn nấp và lao tới. Cùng lúc đó, các thùng hàng bật tung. Có kẻ đột nhập trên tàu!"
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_1_text",
+    "Hàng hóa dường như không có gì đáng chú ý. Bạn thu hồi ít phế liệu từ con tàu bị phá hủy."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_2_text",
+    "Cảm Biến Tiên Tiến xuyên được qua lớp chắn bảo vệ và quét hàng hóa. Có vẻ bên trong đầy quân nhu! Bạn lấy mọi thứ dùng được."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_c1_choice",
+    "Phá hủy các thùng để ngăn tàu khác trở thành nạn nhân."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_c1_text",
+    "Bạn bắn vào các thùng, phá tung chúng và hất đám hải tặc văng ra không gian trống. Một tàu hải tặc xuất hiện từ đâu không rõ, gửi lời nhắn: \"Ngươi sẽ phải trả giá!\""
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_c2_choice",
+    "Để mặc chúng và chuẩn bị nhảy."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_text",
+    "Cảm biến tiên tiến phát hiện dấu hiệu sự sống yếu trong hàng hóa. Những dạng sống ấy có vẻ được trang bị vũ khí. Trông như một cuộc phục kích được hải tặc sắp đặt."
+  ],
+  [
+    "event_FLOATING_CARGO_c1_choice",
+    "Đưa hàng lên tàu."
+  ],
+  [
+    "event_FLOATING_CARGO_c2_choice",
+    "Để mặc chúng, trông đáng ngờ lắm."
+  ],
+  [
+    "event_FLOATING_CARGO_c2_text",
+    "Bạn bỏ qua hàng hóa và chuẩn bị nhảy."
+  ],
+  [
+    "event_FLOATING_CARGO_c3_choice",
+    "(Cảm Biến Tiên Tiến) Quét nâng cao các thùng hàng."
+  ],
+  [
+    "event_FLOATING_CARGO_c4_choice",
+    "(Máy Quét Tầm Xa) Quét nâng cao các thùng hàng."
+  ],
+  [
+    "event_FLOATING_CARGO_text",
+    "Không xa điểm hiệu, bạn phát hiện một tàu chở hàng bị phá hủy, hàng hóa vẫn nguyên vẹn nằm rải rác gần đó."
+  ],
+  [
+    "ship_JELLY_PIRATE_WITHBOARDERS_gotaway_text",
+    "Tàu hải tặc đã nhảy đi tìm những mục tiêu yếu hơn."
+  ],
+  [
+    "ship_JELLY_STATUS_HACKING_deadCrew_text",
+    "Thủy thủ đoàn địch đã chết; bạn nhanh chóng tắt mô-đun xâm nhập của họ và hệ thống của bạn trở lại bình thường. Bạn tháo lấy mọi thứ trên tàu."
+  ],
+  [
+    "ship_JELLY_STATUS_HACKING_destroyed_text",
+    "Tàu Sên vỡ tan và mô-đun xâm nhập của họ bị phá hủy. Bạn thu gom những gì có thể."
+  ],
+  [
+    "ship_JELLY_STATUS_OXYGEN_deadCrew_text",
+    "Thủy thủ đoàn địch đã chết; bạn nhanh chóng tắt mô-đun xâm nhập của họ và các hệ thống của bạn trở lại bình thường. Bạn tháo lấy mọi thứ trên tàu."
+  ],
+  [
+    "ship_JELLY_STATUS_OXYGEN_destroyed_text",
+    "Tàu Sên vỡ tan và các hệ thống của bạn trở lại bình thường. Bạn thu gom những gì có thể."
+  ],
+  [
+    "ship_JELLY_STATUS_SHIELDS_deadCrew_text",
+    "Thủy thủ đoàn địch đã chết; bạn nhanh chóng tắt mô-đun xâm nhập của họ và khiên của bạn trở lại bình thường. Bạn tháo lấy mọi thứ trên tàu."
+  ],
+  [
+    "ship_JELLY_STATUS_SHIELDS_destroyed_text",
+    "Tàu Sên vỡ tan và khiên của bạn trở lại bình thường. Bạn thu gom những gì có thể."
+  ],
+  [
+    "ship_JELLY_STATUS_WEAPONS_deadCrew_text",
+    "Thủy thủ đoàn địch đã chết; bạn nhanh chóng tắt mô-đun xâm nhập của họ và hệ thống vũ khí của bạn trở lại bình thường. Bạn tháo lấy mọi thứ trên tàu."
+  ],
+  [
+    "ship_JELLY_STATUS_WEAPONS_destroyed_text",
+    "Tàu Sên vỡ tan và hệ thống vũ khí của bạn trở lại bình thường. Bạn thu gom những gì có thể."
+  ],
+  [
+    "ship_QUEST_SLUG_PIRATE_TRAP1_surrender_c2_text",
+    "Tàu hải tặc hư hỏng quá nặng nên không đuổi theo được, và bạn bắt kịp Sên trước khi họ nhảy. \"À, dĩ nhiên, chúng tôi không đời nào bỏ đi khi chưa trao sssố chiến lợi phẩm đã thỏa thuận.\" Họ chuyển sang một phần lợi nhuận kha khá rồi khởi hành."
+  ],
+  [
+    "ship_SLUG_DISTRESS_MANTIS_deadCrew_text",
+    "Bọ Ngựa đã bị đánh bại, bạn liên lạc với tàu Sên đang suy yếu. \"Bạn thấy đấy,\" họ mở lời, \"chúng tôi vô cùng biết ơn, nhưng mà, nghĩa là, lúc này chúng tôi không có tài sssản lưu động để thưởng cho bạn.\""
+  ],
+  [
+    "ship_SLUG_DISTRESS_MANTIS_destroyed_text",
+    "Bọ Ngựa đã bị đánh bại, bạn liên lạc với tàu Sên đang suy yếu. \"Bạn thấy đấy,\" họ mở lời, \"chúng tôi vô cùng biết ơn, nhưng mà, nghĩa là, lúc này chúng tôi không có tài sssản lưu động để thưởng cho bạn.\""
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c1_choice",
+    "Khiên."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c1_text",
+    "\"Vậy thì tốt lắm!\" Công suất khiên của bạn đột ngột giảm và họ lao tới."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c2_choice",
+    "Ôxy."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c2_text",
+    "\"Một sssinh vật lại chọn chết ngạt ư? Tôi là ai mà phán xét...\" Hệ thống hỗ trợ sự sống của bạn bị phá hoại và họ tiến vào tấn công."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c3_choice",
+    "Vũ khí."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c3_text",
+    "\"Sssự chấp nhận cái chết của bạn gần như đáng ngưỡng mộ... Gần như thôi.\" Hệ thống vũ khí phát hiện một mô-đun xâm nhập. Bạn chưa kịp phản ứng thì họ đã tấn công."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c4_choice",
+    "Đề nghị trả 35 phế liệu để họ để yên cho bạn."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c4_text",
+    "\"Tôi thật sssự đang thấy hào phóng...\" Họ lấy phế liệu rồi rời đi."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c5_choice",
+    "(Hệ Thống Xâm Nhập) Chống mọi nỗ lực xâm nhập."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c5_text",
+    "\"Sssự im lặng không bảo vệ được bạn đâu. Tôi sssẽ tự chọn... Khoan. Sao cái này không hoạt động?\" Bạn ngắt liên lạc và tiến vào tấn công."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_text",
+    "Một con tàu có vẻ nguy hiểm đang bảo vệ trạm lập tức gọi bạn. \"Hôm nay tôi thấy hào phóng. Tôi sssẽ cho bạn tự chọn cách chết. Bạn thích thứ nào ít nhất: khiên, ôxy hay vũ khí?\""
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LEAVING_1_text",
+    "\"Thôi được... Lũ ngoài hành tinh sssốt ruột...\" Bạn chuẩn bị nhảy."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LEAVING_2_text",
+    "Bạn chuẩn bị rời đi nhưng nghe tiếng động trong tàu. Có vẻ thương nhân đã cố câu giờ để họ xâm nhập các hệ thống của bạn. Bạn vừa kịp ra lệnh báo động đỏ thì một chiến hạm xuyên qua những đám mây, quyết tâm tiêu diệt bạn!"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LIST_1_text",
+    "\"Tốt lắm. Để tôi cho bạn xem hàng. Hiếm khi tôi gặp được người ngoài hành tinh kiên nhẫn, hãy nhận cả sssố nhiên liệu tặng thêm này.\""
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LIST_2_text",
+    "\"Trong lúc chúng ta nói chuyện, thuộc hạ của tôi đã mạn phép vô hiệu hóa vũ khí của bạn để tránh sssự cố khi hoàn tất... giao dịch... của chúng ta.\" Bạn đột nhiên phát hiện nhiều vũ khí đã khóa mục tiêu vào mình, nhưng vũ khí của bạn không phản hồi. Rời khỏi đó ngay!"
+  ]
+]

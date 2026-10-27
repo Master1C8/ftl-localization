@@ -1,0 +1,502 @@
+[
+  [
+    "sensors",
+    "az érzékelők"
+  ],
+  [
+    "medbay",
+    "a gyengélkedő"
+  ],
+  [
+    "weapons",
+    "a fegyverek"
+  ],
+  [
+    "drones",
+    "a drónrendszer"
+  ],
+  [
+    "teleporter",
+    "a teleportáló"
+  ],
+  [
+    "cloaking",
+    "az álcázás"
+  ],
+  [
+    "artillery",
+    "a tüzérség"
+  ],
+  [
+    "battery",
+    "a tartalék akkumulátor"
+  ],
+  [
+    "clonebay",
+    "a klónozó"
+  ],
+  [
+    "mind",
+    "az elmeirányítás"
+  ],
+  [
+    "hacking",
+    "a rendszerfeltörő rendszer"
+  ],
+  [
+    "reactor",
+    "a reaktor"
+  ],
+  [
+    "oxygen_installed",
+    "Oxigénrendszer telepítve"
+  ],
+  [
+    "doors_installed",
+    "Ajtók alrendszere telepítve"
+  ],
+  [
+    "shields_installed",
+    "Pajzsrendszer telepítve"
+  ],
+  [
+    "pilot_installed",
+    "Kormányzás alrendszere telepítve"
+  ],
+  [
+    "engines_installed",
+    "Hajtóművek telepítve"
+  ],
+  [
+    "sensors_installed",
+    "Érzékelők alrendszere telepítve"
+  ],
+  [
+    "medbay_installed",
+    "Gyengélkedő telepítve"
+  ],
+  [
+    "weapons_installed",
+    "Fegyverrendszer telepítve"
+  ],
+  [
+    "drones_installed",
+    "Drónrendszer telepítve"
+  ],
+  [
+    "teleporter_installed",
+    "Teleportáló telepítve"
+  ],
+  [
+    "cloaking_installed",
+    "Álcázórendszer telepítve"
+  ],
+  [
+    "artillery_installed",
+    "Tüzérség telepítve"
+  ],
+  [
+    "battery_installed",
+    "Tartalék akkumulátor telepítve"
+  ],
+  [
+    "clonebay_installed",
+    "Klónozó telepítve"
+  ],
+  [
+    "mind_installed",
+    "Elmeirányító rendszer telepítve"
+  ],
+  [
+    "hacking_installed",
+    "Rendszerfeltörő rendszer telepítve"
+  ],
+  [
+    "reactor_installed",
+    "Reaktor telepítve"
+  ],
+  [
+    "new_system_last",
+    "Figyelem: egy új rendszer hozzáadásával a hajód megtelik, és több rendszer már nem fér el."
+  ],
+  [
+    "new_system_penultimate",
+    "Figyelem: egy új rendszer hozzáadása után még 1 rendszerhelyed marad."
+  ],
+  [
+    "new_system_clonebay",
+    "Figyelem: a klónozó elfogadása lecseréli a gyengélkedődet."
+  ],
+  [
+    "new_system_medbay",
+    "Figyelem: a gyengélkedő elfogadása lecseréli a klónozódat."
+  ],
+  [
+    "new_system_full",
+    "Figyelem: több rendszer nem fér el."
+  ],
+  [
+    "new_system_owned",
+    "Figyelem: a felajánlott rendszer már megvan."
+  ],
+  [
+    "intruder_alert",
+    "Behatolók a fedélzeten"
+  ],
+  [
+    "heal_1_alert",
+    "1 hajótestpont megjavítva"
+  ],
+  [
+    "fleet_delayed_1",
+    "Flotta 1 ugrással késleltetve"
+  ],
+  [
+    "fleet_speed_1",
+    "Flotta üldözési sebessége megduplázva 1 ugrásra"
+  ],
+  [
+    "gameover_title_gameover",
+    "JÁTÉK VÉGE"
+  ],
+  [
+    "gameover_title_victory",
+    "GYŐZELEM!"
+  ],
+  [
+    "gameover_button_stats",
+    "STATISZTIKÁK"
+  ],
+  [
+    "gameover_button_restart",
+    "ÚJRAKEZDÉS"
+  ],
+  [
+    "gameover_button_hangar",
+    "HANGÁR"
+  ],
+  [
+    "gameover_button_mainmenu",
+    "FŐMENÜ"
+  ],
+  [
+    "gameover_button_quit",
+    "KILÉPÉS"
+  ],
+  [
+    "gameover_win",
+    "Gratulálunk! Legyőzted a lázadó zászlóshajót, és biztosítottad a Föderáció győzelmét!"
+  ],
+  [
+    "gameover_win_demo",
+    "Gratulálunk! Legyőzted a „Lehetetlen kalózt”, és teljesítetted a demót!"
+  ],
+  [
+    "gameover_crew",
+    "A legénység minden tagja meghalt. Hajód az örökkévalóságig sodródik tovább. Vagy amíg fosztogatók el nem pusztítják."
+  ],
+  [
+    "gameover_blowup",
+    "Egy utolsó robbanás pecsételi meg a sorsodat, ahogy hajód darabokra szakad."
+  ],
+  [
+    "gameover_fedbase",
+    "A lázadó zászlóshajó elpusztította a Föderáció bázisát. Minden elveszett, ők győztek."
+  ],
+  [
+    "gameover_tutorial",
+    "Valahogy sikerült meghalnod a bevezető kiképzés alatt. Nyugodtan próbáld újra, de ez nem sok jót ígér a küldetésedre nézve."
+  ],
+  [
+    "crewlist_comma",
+    ", "
+  ],
+  [
+    "crewlist_and",
+    " és "
+  ],
+  [
+    "thank_ship",
+    "Hála e hajó hősies helytállásának:"
+  ],
+  [
+    "thank_crew",
+    "És sikeres legénységének:"
+  ],
+  [
+    "credit_victory",
+    "A lázadók zászlóshajója megsemmisült, káoszba taszítva flottájukat és biztosítva a Föderáció győzelmét"
+  ],
+  [
+    "game_from",
+    "A játékot készítette:"
+  ],
+  [
+    "subset_games",
+    "subset games"
+  ],
+  [
+    "created_by",
+    "Alkotók:"
+  ],
+  [
+    "matthew_justin",
+    "Matthew Davis és Justin Ma"
+  ],
+  [
+    "addition_code",
+    "További programozás:"
+  ],
+  [
+    "andrew_church",
+    "Andrew Church"
+  ],
+  [
+    "music_by",
+    "Zene és hang:"
+  ],
+  [
+    "ben_prunty",
+    "Ben Prunty"
+  ],
+  [
+    "writing_by",
+    "Szövegíró:"
+  ],
+  [
+    "tom_jubert",
+    "Tom Jubert"
+  ],
+  [
+    "guest_writer",
+    "Az Advanced Edition különleges vendégírója:"
+  ],
+  [
+    "chris_a",
+    "Chris Avellone"
+  ],
+  [
+    "additional_art",
+    "További grafika és tervezés:"
+  ],
+  [
+    "bryan_ma",
+    "Bryan Ma"
+  ],
+  [
+    "editing",
+    "További szerkesztés és tervezés:"
+  ],
+  [
+    "alison_w",
+    "Alison Waller"
+  ],
+  [
+    "additional_testing",
+    "További tesztelés, tanácsok és felbecsülhetetlen támogatás:"
+  ],
+  [
+    "family_friends",
+    "Alison, Maria, Bryan, Matthieu, Collin, Anton, Ethan, Andy, Xia Tai Yi, a szüleink és még sokan mások"
+  ],
+  [
+    "credits_loc_riotloc",
+    "Lokalizáció: Riotloc"
+  ],
+  [
+    "credits_loc_project",
+    "Projektkoordináció"
+  ],
+  [
+    "credits_loc_project_names",
+    "Vladimir Konoplitsky, Alexander Skakovsky"
+  ],
+  [
+    "credits_loc_fr",
+    "Francia változat"
+  ],
+  [
+    "credits_loc_fr_names",
+    "Eric Holweck, Bérangère Holweck, Guillaume Pelletier"
+  ],
+  [
+    "credits_loc_it",
+    "Olasz változat"
+  ],
+  [
+    "credits_loc_it_names",
+    "Alain Dellepiane, Fabio Bortolotti, Lorenzo Bertolucci, Matteo Scarabelli"
+  ],
+  [
+    "credits_loc_de",
+    "Német változat"
+  ],
+  [
+    "credits_loc_de_names",
+    "Ulrich Onken, Constanze Vogl, Roland Strube"
+  ],
+  [
+    "credits_loc_es",
+    "Spanyol változat"
+  ],
+  [
+    "credits_loc_es_names",
+    "Alba Calvo, Ramón Méndez, Juan Ramón Acedo, Fernando Moreiras"
+  ],
+  [
+    "credits_loc_pl",
+    "Lengyel változat"
+  ],
+  [
+    "credits_loc_pl_names",
+    "Andrzej Wróblewski, Marcin Serkies, Maciej Kowalik"
+  ],
+  [
+    "credits_loc_pt_BR",
+    "Brazil portugál változat"
+  ],
+  [
+    "credits_loc_pt_BR_names",
+    "Bruno Dias, Caio Uliana, Diego Perez, Thierry Banhete"
+  ],
+  [
+    "credits_loc_ru",
+    "Orosz változat"
+  ],
+  [
+    "credits_loc_ru_names",
+    "Alexander Skakovsky, Vladimir Emyshev, Mikhail Shvyryaev, Dmitry Usov, Irina Nechaeva"
+  ],
+  [
+    "credits_loc_ja",
+    "Japán lokalizáció:"
+  ],
+  [
+    "credits_loc_ja_84",
+    "8-4, Ltd."
+  ],
+  [
+    "credits_loc_ja_names",
+    "Kimitaka Ogawa, Hiroyuki Matsushita, Dermot Creegan, Graeme Howard, John Ricciardi"
+  ],
+  [
+    "kickstarter",
+    "Köszönjük minden rendkívül nagylelkű Kickstarter-támogatónknak, különösen nekik:"
+  ],
+  [
+    "third_party",
+    "Az FTL a következő külső könyvtárakat használja"
+  ],
+  [
+    "folder",
+    "(További részletek a mellékelt licencmappában vagy az olvassel fájlban)"
+  ],
+  [
+    "freetype",
+    "The FreeType Project (c) 1996-2002, 2006 by David Turner, Robert Wilhelm, and Werner Lemberg"
+  ],
+  [
+    "bass",
+    "BASS audio library (c) 1999-2012 Un4seen Developments Ltd"
+  ],
+  [
+    "rapidxml",
+    "RapidXML (c) 2006, 2007 Marcin Kalicinski"
+  ],
+  [
+    "font_halflife",
+    "A „Half-Life 1 + 2” betűtípusokat a freakyfonts.de engedélyével használjuk"
+  ],
+  [
+    "font_dotgothic",
+    "A „DotGothic” betűtípust a Fontworks Inc. licence alapján használjuk."
+  ],
+  [
+    "touch_skip",
+    "A stáblista átugrásához tartsd lenyomva az ujjadat."
+  ],
+  [
+    "death_tooltip",
+    "Haldoklik"
+  ],
+  [
+    "open_options",
+    "Beállítások menü megnyitása"
+  ],
+  [
+    "mind_controlled_tooltip",
+    "Elmeirányítás alatt"
+  ],
+  [
+    "rearrange",
+    "Kattintással és húzással átrendezheted"
+  ],
+  [
+    "pulse_button_broken",
+    "Megsemmisült rendszer nem zavarható meg"
+  ],
+  [
+    "powered_deployed",
+    "Bevetve (energiával): aktív, és ellátja a feladatát."
+  ],
+  [
+    "unpowered_deployed",
+    "Bevetve (energia nélkül): inaktív, de újabb drónalkatrész felhasználása nélkül ismét energiát kaphat."
+  ],
+  [
+    "undeployed",
+    "Nincs bevetve: az első energiaadáskor egy drónalkatrészt használ fel."
+  ],
+  [
+    "rebuilding",
+    "Drón újjáépítése váratlan megsemmisülés után."
+  ],
+  [
+    "weapon_autofire_off",
+    "Egy érintés: élesítés. Két érintés: élesítés és automatikus, folyamatos tüzelés."
+  ],
+  [
+    "weapon_autofire_on",
+    "Egy érintés: élesítés automatikus tüzeléssel. Két érintés: élesítés egyetlen lövéshez, automatikus tüzelés nélkül."
+  ],
+  [
+    "confirm_yes",
+    "IGEN"
+  ],
+  [
+    "confirm_no",
+    "NEM"
+  ],
+  [
+    "button_cancel",
+    "MÉGSE"
+  ],
+  [
+    "button_confirm",
+    "MEGERŐSÍTÉS"
+  ],
+  [
+    "tutorial_continue",
+    "FOLYTATÁS"
+  ],
+  [
+    "window_title",
+    "FTL: Faster Than Light"
+  ],
+  [
+    "error_resolution",
+    "Megjegyzés: az FTL legalább 1280x720-as felbontást igényel, és úgy tűnik, ezt a számítógéped nem támogatja. Ha szerinted tévesen kaptad ezt az üzenetet, írj a Subset Gamesnek a devteam@ftlgame.com címre."
+  ],
+  [
+    "error_native_fullscreen",
+    "Az FTL nem tudott natív teljes képernyős módban elindulni. A monitorod nem támogatja a szükséges felbontást (1280 x 720). A képbeállítások automatikusan visszaálltak nyújtott teljes képernyős módra."
+  ],
+  [
+    "error_framebuffer_stretch",
+    "A rendszered nem támogatja a képpuffereket, ezért a nyújtott teljes képernyős mód nem érhető el, és az FTL ablaka nem lesz átméretezhető. A képbeállítások automatikusan visszaálltak ablakos módra."
+  ],
+  [
+    "error_framebuffer",
+    "A rendszered nem támogatja a képpuffereket, ezért a nyújtott teljes képernyős mód nem lesz elérhető, és az FTL ablaka nem lesz átméretezhető."
+  ]
+]

@@ -1,0 +1,402 @@
+[
+  [
+    "event_ROCK_SLUG_ARGUMENT_c1_c3_choice",
+    "Fontosabb dolgod is van, hagyd őket magukra."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_c1_choice",
+    "Hívd őket, hogy megtudd, mi a baj."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_c1_text",
+    "A csiga kapitány elmagyarázza, hogy fejlesztettek a kőlény hajó reaktorán, de azok a „buta sziklafők” most nem hajlandók fizetni az elvégzett munkáért. A kőlény kapitány szerint a „nyálkagolyók” pocsék munkát végeztek, amely nem éri meg a megállapodás szerinti árat."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_c2_choice",
+    "Hagyd őket békén."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_text",
+    "Egy csigacirkálóra és egy kőlény hajóra bukkansz, amelyek farkasszemet néznek egymással. Mindkettő felfegyverezve, harcra készen áll. Közbeléphetnél, mielőtt elfajul a helyzet."
+  ],
+  [
+    "event_ROCK_SLUG_COMMAND_1_text",
+    "Úgy tűnik, a kőlény kapitány bosszúsabb volt, mint gondoltad. Megszakít minden kapcsolatot, és ellened, a „nyálkagolyók” védelmezője ellen fordul."
+  ],
+  [
+    "event_ROCK_SLUG_COMMAND_2_text",
+    "Hosszas morgolódás után a kőlény kapitány beleegyezik, hogy kifizeti az árat."
+  ],
+  [
+    "event_ROCK_SLUG_COMMAND_3_text",
+    "Hatalmas robbanás rázza meg a kőlény hajót, szétszakítja a burkolatát, és elkerülhetetlenül a te hajód felé repíti a törmeléket. Úgy tűnik, végül mégis pocsék munkát végeztek a reaktor fejlesztésekor. A csigák kihasználják az alkalmat, és elugranak."
+  ],
+  [
+    "event_ROCK_SLUG_GRATEFUL_1_text",
+    "A csigák megköszönik a segítségedet, és elugranak. Kétséges, mennyire őszinte a hálájuk, de legalább visszatérhetsz a küldetésedhez."
+  ],
+  [
+    "event_ROCK_SLUG_GRATEFUL_2_text",
+    "A csiga kapitány ingyenes reaktorfejlesztést ajánl fel a segítségedért. Egy kis energiatöbblet sosem árt!"
+  ],
+  [
+    "event_ROCK_SLUG_GRATEFUL_3_c1_choice",
+    "Fogadd el az árat."
+  ],
+  [
+    "event_ROCK_SLUG_GRATEFUL_3_c1_text",
+    "Felengeded a csapatukat a fedélzetre, és rövid idő alatt végeznek is a munkával."
+  ],
+  [
+    "event_ROCK_SLUG_GRATEFUL_3_c2_choice",
+    "Utasítsd vissza az ajánlatot."
+  ],
+  [
+    "event_ROCK_SLUG_GRATEFUL_3_c2_text",
+    "Megszakítod a kapcsolatot, és készülsz továbbindulni."
+  ],
+  [
+    "event_ROCK_SLUG_GRATEFUL_3_text",
+    "A csiga kapitány hálából a segítségedért felajánlja, hogy fejleszt a hajód reaktorán... „méltányos” áron."
+  ],
+  [
+    "event_ROGUE_REBEL_SEARCH_1_text",
+    "Egy ideig kutatsz a környéken, de a szkennereid semmi nyomát nem találják a lázadó hajónak. Készülsz továbbindulni."
+  ],
+  [
+    "event_ROGUE_REBEL_SEARCH_2_text",
+    "Rövid keresés után megtalálod a lázadó hajót. Remélhetőleg legyőzni is olyan könnyű lesz, mint megtalálni."
+  ],
+  [
+    "event_ROGUE_REBEL_SEARCH_3_text",
+    "Gyorsan a lázadó nyomára bukkansz. Remélhetőleg legyőzni is olyan könnyű lesz, mint megtalálni."
+  ],
+  [
+    "event_ROGUE_REBEL_SEARCH_4_text",
+    "Túl sok időt töltesz a kereséssel, de végül a nyomára bukkansz. Harcba indulsz, és azon töprengsz, mennyit veszíthettél a lázadó flottával szembeni előnyödből..."
+  ],
+  [
+    "event_ROGUE_REBEL_c1_choice",
+    "Indulj a lázadó hajó keresésére."
+  ],
+  [
+    "event_ROGUE_REBEL_c2_choice",
+    "Nincs idő keresgélni, készülj az elugrásra."
+  ],
+  [
+    "event_ROGUE_REBEL_c3_choice",
+    "(Fejlesztett érzékelők) Vizsgáld át a környéket."
+  ],
+  [
+    "event_ROGUE_REBEL_c3_text",
+    "Gyorsan megtalálod a lázadó hajót, és az elfogására indulsz."
+  ],
+  [
+    "event_ROGUE_REBEL_c4_choice",
+    "(Fejlett érzékelők) Határozd meg pontosan a lázadó helyzetét."
+  ],
+  [
+    "event_ROGUE_REBEL_c4_text",
+    "A lázadó hajót egy közeli aszteroidán rejtőzve találod. Még mielőtt észrevennének, leadsz egy lövést, és végleg működésképtelenné teszed a hajtóműveiket."
+  ],
+  [
+    "event_STEALTH_1_text",
+    "Ez a prototípushajó fejlett álcázási technológiát használ. Ennek ára a pajzsok és a fegyverzet hiánya. Használd ki, hogy az álcázóberendezés segítségével az ellenséges lövések célt téveszthetnek."
+  ],
+  [
+    "event_STEALTH_2_text",
+    "Ez a hajó olyan tervek alapján készült, amelyek még azelőtt léteztek, hogy a pajzstechnológia minden hajón alapfelszereléssé vált volna. Fő erősségei a páncélozott burkolat és a fokozott mozgékonyság."
+  ],
+  [
+    "event_STEALTH_3_text",
+    "Ez a hajó a Föderáció új, fejlett pajzsújratöltési technológiájának tesztelésére készült. Sajnos kénytelen vagy egyedül tesztelni."
+  ],
+  [
+    "event_STEALTH_4_text",
+    "Ezt a hajót az ellenséges vonalak mögötti csapatszállításra tervezték. Ezért alapból nincsenek fegyverei, de a legjobbak legjobbjai szolgálnak rajta."
+  ],
+  [
+    "event_STEALTH_5_text",
+    "Ez a hajó egy átalakított bányászhajó, amelyben fejlett mesterséges intelligencia irányította a drónokat. Még nem igazán harckész, de remélhetőleg a drónok ellensúlyozzák a hiányosságait."
+  ],
+  [
+    "event_STEALTH_6_text",
+    "Új hajód csúcstechnológiás androidokkal és sugárfegyverekkel van felszerelve. Nehéz volt teljes legénységet toborozni, mert az androidok mellett dolgozni meglehetősen rémisztő."
+  ],
+  [
+    "event_STEALTH_7_text",
+    "A hajót tervező mérnök nyilvánvalóan imádta a rakétákat. Kevés ellenfél bírja majd a hajó rakétazáporát, de figyelj a lőszerkészletedre."
+  ],
+  [
+    "event_TAVERN_HIRE_c1_choice",
+    "Bérelj fel egy legénységi tagot."
+  ],
+  [
+    "event_TAVERN_HIRE_c3_choice",
+    "Ne bérelj fel senkit."
+  ],
+  [
+    "event_TERRAFORMING_SCAN_c1_c1_choice",
+    "Próbáld átvizsgálni a bolygót."
+  ],
+  [
+    "event_TERRAFORMING_SCAN_c1_c2_choice",
+    "(Fejlett érzékelők) Állítsd maximális teljesítményre az érzékelőket, és vizsgáld át a bolygót."
+  ],
+  [
+    "event_TERRAFORMING_SCAN_c1_c3_choice",
+    "(Zoltán) Küldd át a legénységi tagodat, hogy túltöltse a rendszereiket."
+  ],
+  [
+    "event_TERRAFORMING_SCAN_c1_choice",
+    "Ajánld fel a segítségedet."
+  ],
+  [
+    "event_TERRAFORMING_SCAN_c1_text",
+    "„Köszönjük! Életjelek után kell kutatnunk ezen a bolygón, mielőtt elkezdhetnénk a terraformálást, de az érzékelőink nem kapnak elég energiát ahhoz, hogy átlássanak a légkörön. Tartani kell az ütemtervet. Tudnál segíteni?”"
+  ],
+  [
+    "event_TERRAFORMING_SCAN_c2_c1_choice",
+    "Készülj az elugrásra."
+  ],
+  [
+    "event_TERRAFORMING_SCAN_c2_choice",
+    "Nincs időd."
+  ],
+  [
+    "event_TERRAFORMING_SCAN_c2_text",
+    "„Megértjük. Sok szerencsét a küldetéséhez, uram!”"
+  ],
+  [
+    "event_TERRAFORMING_SCAN_text",
+    "Egy közeli bolygó körül keringő állomás hív. „Kapitány, mi vagyunk a Föderáció C12-es terraformálócsapata, és segítségre van szükségünk. Van egy kis ideje?”"
+  ],
+  [
+    "event_TRADER_UPGRADES_EXCHANGE_LIST_1_text",
+    "Lebonyolítod a cserét, majd a csapatuk a fedélzetre jön, hogy megpróbáljon fejleszteni a reaktorodon."
+  ],
+  [
+    "event_TRADER_UPGRADES_EXCHANGE_c1_choice",
+    "Fogadd el a cserét."
+  ],
+  [
+    "event_TRADER_UPGRADES_EXCHANGE_c2_choice",
+    "Udvariasan utasítsd vissza."
+  ],
+  [
+    "event_TRADER_UPGRADES_EXCHANGE_c2_text",
+    "Úgy döntesz, szükséged van a meglévő készleteidre."
+  ],
+  [
+    "event_TRADER_UPGRADES_LIST_1_c1_choice",
+    "Fogadd el a cserét."
+  ],
+  [
+    "event_TRADER_UPGRADES_LIST_1_c1_text",
+    "Felengeded a csapatukat a fedélzetre, és rövid idő alatt végeznek is a munkával."
+  ],
+  [
+    "event_TRADER_UPGRADES_LIST_1_c3_choice",
+    "Utasítsd vissza."
+  ],
+  [
+    "event_TRADER_UPGRADES_LIST_1_c3_text",
+    "Megköszönöd, de készülsz továbbindulni."
+  ],
+  [
+    "event_TRADER_UPGRADES_LIST_1_text",
+    "Némi ócskavasért cserébe fejlesztést ajánlanak az oxigénrendszeredhez."
+  ],
+  [
+    "event_TRADER_UPGRADES_LIST_2_text",
+    "Némi ócskavasért cserébe fejlesztést ajánlanak a kormányzás alrendszeredhez."
+  ],
+  [
+    "event_TRADER_UPGRADES_LIST_3_text",
+    "Némi ócskavasért cserébe fejlesztést ajánlanak az ajtók alrendszeredhez."
+  ],
+  [
+    "event_TRADER_UPGRADES_LIST_4_text",
+    "Némi ócskavasért cserébe fejlesztést ajánlanak az érzékelők alrendszeredhez."
+  ],
+  [
+    "event_TRADER_UPGRADES_LIST_5_text",
+    "Némi ócskavasért cserébe fejlesztést ajánlanak a reaktorodhoz."
+  ],
+  [
+    "event_TRADER_UPGRADES_c1_choice",
+    "Érdeklődj a szakterületükről."
+  ],
+  [
+    "event_TRADER_UPGRADES_c2_choice",
+    "Utasítsd vissza."
+  ],
+  [
+    "event_TRADER_UPGRADES_c2_text",
+    "Megköszönöd az ajánlatukat, de készülsz továbbindulni."
+  ],
+  [
+    "event_WRECKAGE_EVENT_c1_choice",
+    "(Fejlesztett érzékelők) Vizsgáld át a roncsokat az érzékelőiddel."
+  ],
+  [
+    "event_WRECKAGE_EVENT_c1_text",
+    "Átvizsgálod a csatateret, és érzékelőid segítségével közepes mennyiségű anyagot tudsz kimenteni a roncsokból. Készülsz az ugrásra."
+  ],
+  [
+    "event_WRECKAGE_EVENT_c2_choice",
+    "(Fejlett érzékelők) Vizsgáld át a roncsokat az érzékelőiddel."
+  ],
+  [
+    "event_WRECKAGE_EVENT_c3_choice",
+    "Vizsgáld meg a csatateret."
+  ],
+  [
+    "event_WRECKAGE_EVENT_c4_choice",
+    "Hagyd a roncsokat, és folytasd az utadat."
+  ],
+  [
+    "event_WRECKAGE_INVESTIGATE_1_text",
+    "Átvizsgálod a csatateret, de alig találsz valamit. Csalódottan készülsz az ugrásra."
+  ],
+  [
+    "event_WRECKAGE_INVESTIGATE_5_text",
+    "Átvizsgálod a csatateret, és sikerül némi hasznos anyagot kimentened a roncsokból."
+  ],
+  [
+    "event_WRECKAGE_INVESTIGATE_6_text",
+    "Ahogy megközelíted a roncsokat, egy imádkozósáska-hajó süvít a rendszerbe... talán prédát szimatolt, vagy be akarja fejezni, amit a társai elkezdtek."
+  ],
+  [
+    "event_WRECKAGE_INVESTIGATE_7_text",
+    "A roncsok alapján föderációs vadászok és lázadó cirkálók csaptak össze. Bár túlerővel néztek szembe, úgy tűnik, a föderációsak vitézül harcoltak. Amint részletesebben kezdenéd átvizsgálni a roncsokat, lázadó erősítés érkezik a rendszerbe, és célba veszi a hajódat!"
+  ],
+  [
+    "event_WRECKAGE_INVESTIGATE_8_text",
+    "Ahogy megközelíted a roncsokat, megérkezik egy zoltán hajó. Azonnal az egyik támadónak néz, a zoltán űrbe behatoló ellenséges agresszornak nyilvánít, és tüzet nyit!"
+  ],
+  [
+    "event_WRECKAGE_INVESTIGATE_9_text",
+    "Ahogy megközelíted a roncsokat, megérkezik egy csigahajó. Egy pillanatra megtorpan, mintha meglepné, hogy maradt itt valaki, majd szó nélkül elugrik. Folytatod a rendszer átvizsgálását, de résen vagy, hátha újabb látogató érkezik."
+  ],
+  [
+    "event_WRECKAGE_SCANNED_1_text",
+    "Átvizsgálod a csatateret, és érzékelőid segítségével jókora mennyiségű anyagot tudsz kimenteni a roncsokból. Feltöltött készletekkel készülsz az ugrásra."
+  ],
+  [
+    "event_WRECKAGE_SCANNED_2_text",
+    "Átvizsgálod a csatateret, és egy katonai prototípushajóra bukkansz a törmelék között! A legénység meghalt, de a működő prototípus-fegyverrendszerük még ép! Kimented, és a fedélzetre hozod."
+  ],
+  [
+    "ship_IMPOSSIBLE_PIRATE_destroyed_text",
+    "Lehetetlen! Úgy volt, hogy legyőzhetetlen! Remek munka!"
+  ],
+  [
+    "ship_PIRATE_REFUGEE_deadCrew_c1_text",
+    "A menekülthajó szerint a kalózok azóta a nyomukban vannak, hogy elhagyták a szülőbolygójukat. Jó szándékuk jeléül, és látva, milyen hatékonyan elintézted az ellenséges hajót, felajánlják, amit nélkülözni tudnak a készleteikből."
+  ],
+  [
+    "ship_PIRATE_REFUGEE_deadCrew_text",
+    "A kalózhajón már nincs élet, így könnyű kimenteni róla a hasznos holmikat."
+  ],
+  [
+    "ship_PIRATE_REFUGEE_destroyed_c1_choice",
+    "Lépj kapcsolatba a menekülthajóval."
+  ],
+  [
+    "ship_PIRATE_REFUGEE_destroyed_c1_text",
+    "A menekülthajó megköszöni a segítségedet. Jó szándékuk jeléül, és látva, milyen hatékonyan elintézted az ellenséges hajót, felajánlják, amit nélkülözni tudnak a készleteikből."
+  ],
+  [
+    "ship_PIRATE_REFUGEE_destroyed_text",
+    "A kalózhajó darabokra hullik, te pedig kimented, amit tudsz."
+  ],
+  [
+    "ship_QUEST_CONSTRUCTIONYARD_SHIP_destroyed_c1_choice",
+    "Lépj kapcsolatba a teherhajóval."
+  ],
+  [
+    "ship_QUEST_CONSTRUCTIONYARD_SHIP_destroyed_c1_text",
+    "A hajóelhárító üteg robbanásai közepette a teherhajó megszökött az állomásról. Elugrás előtt némi ócskavasat dobtak ki a hajód felé."
+  ],
+  [
+    "ship_QUEST_CONSTRUCTIONYARD_SHIP_destroyed_text",
+    "Gyorsan kimented a hajóból, amit tudsz."
+  ],
+  [
+    "ship_REBEL_HELPERS_SHIP_deadCrew_text",
+    "A lázadó legénység halott, így kifosztod a hajójukat felszerelés után kutatva. A szállítmányt már átadták a civileknek."
+  ],
+  [
+    "ship_REBEL_HELPERS_SHIP_destroyed_c1_choice",
+    "Lopd el a civilek készleteit."
+  ],
+  [
+    "ship_REBEL_HELPERS_SHIP_destroyed_c2_choice",
+    "Hagyd békén a civileket."
+  ],
+  [
+    "ship_REBEL_HELPERS_SHIP_destroyed_text",
+    "A lázadó hajó megsemmisült. Összeszeded a kevés megmaradt ócskavasat. A szállítmányt már átadták a civileknek."
+  ],
+  [
+    "ship_ROCK_SLUG_REACTOR_SHIP_deadCrew_text",
+    "A kőlény legénység halott, így szétbontod a hajót ellátmányért."
+  ],
+  [
+    "ship_ROCK_SLUG_REACTOR_SHIP_destroyed_c1_choice",
+    "Lépj kapcsolatba a csigákkal."
+  ],
+  [
+    "ship_ROCK_SLUG_REACTOR_SHIP_destroyed_text",
+    "A kőlény hajó megsemmisült. Összeszeded a kevés megmaradt ócskavasat."
+  ],
+  [
+    "ship_SLUG_REFUGEE_deadCrew_text",
+    "A csigahajón már nincs élet, így könnyű kimenteni róla a hasznos holmikat."
+  ],
+  [
+    "ship_SLUG_REFUGEE_destroyed_c1_choice",
+    "Lépj kapcsolatba a menekülthajóval."
+  ],
+  [
+    "ship_SLUG_REFUGEE_destroyed_c1_text",
+    "A menekülthajó szerint a csigák azóta üldözik őket, hogy elhagyták a szülőbolygójukat. Jó szándékuk jeléül, és látva, milyen hatékonyan elintézted az ellenséges hajót, felajánlják, amit nélkülözni tudnak a készleteikből."
+  ],
+  [
+    "ship_SLUG_REFUGEE_destroyed_text",
+    "A csigahajó darabokra hullik, te pedig kimented, amit tudsz."
+  ],
+  [
+    "ship_ZOLTAN_REFUGEE_deadCrew_text",
+    "A zoltán hajón már nincs élet, így könnyű kimenteni róla a hasznos holmikat."
+  ],
+  [
+    "ship_ZOLTAN_REFUGEE_destroyed_c1_choice",
+    "Lépj kapcsolatba a menekülthajóval."
+  ],
+  [
+    "ship_ZOLTAN_REFUGEE_destroyed_c1_text",
+    "A menekülthajó megköszöni a segítségedet. Jó szándékuk jeléül, és látva, milyen hatékonyan elintézted az ellenséges hajót, felajánlják, amit nélkülözni tudnak a készleteikből."
+  ],
+  [
+    "ship_ZOLTAN_REFUGEE_destroyed_text",
+    "A zoltán hajó darabokra hullik, te pedig kimented, amit tudsz."
+  ],
+  [
+    "text_EMPTY_STATION2_TEXT_1",
+    "Egy kis űrállomásra bukkansz, amely elhagyatottnak tűnik."
+  ],
+  [
+    "text_EMPTY_STATION2_TEXT_2",
+    "Érkezéskor egy látszólag benépesített holdat találsz, de az átvizsgálásból kiderül, hogy elhagyatott. A jeladó közelében egy elhagyott űrállomást is észlelsz."
+  ],
+  [
+    "text_EMPTY_STATION2_TEXT_3",
+    "A környéken egy régebbi csata nyomai látszanak. Hajóroncsok hevernek szerteszét, de egy állomás épnek tűnik."
+  ],
+  [
+    "text_GENERIC_HIDE_TEXT_1",
+    "Repülj egy hold mögé, és maradj rejtve."
+  ]
+]

@@ -1,0 +1,262 @@
+[
+  [
+    "ship_MANTIS_ENGI_STATION_deadCrew_text",
+    "No se detectan más señales de vida en la nave mantis. Te apresuras a contactar a los engi."
+  ],
+  [
+    "ship_MANTIS_ENGI_STATION_destroyed_c1_choice",
+    "Intentar contactar a los engi."
+  ],
+  [
+    "ship_MANTIS_ENGI_STATION_destroyed_text",
+    "La nave mantis se desintegra."
+  ],
+  [
+    "ship_MANTIS_ENGI_UNLOCK_3_deadCrew_text",
+    "Recuperas todo lo útil que puedes y contactas a las naves engi."
+  ],
+  [
+    "ship_MANTIS_FUEL_deadCrew_text",
+    "Con la tripulación muerta, puedes convertir la nave en chatarra sin problemas."
+  ],
+  [
+    "ship_MANTIS_FUEL_destroyed_text",
+    "La nave explota y deja una colección de materiales de chatarra útiles."
+  ],
+  [
+    "ship_MANTIS_FUEL_gotaway_text",
+    "La nave se marcha de un salto sin decir nada. Esperas que no se hayan ido a buscar refuerzos."
+  ],
+  [
+    "ship_MANTIS_NAMED_THIEF_destroyed_text",
+    "KazaaakplethKilik lucha hasta el final y recoges chatarra del cadáver de su nave. Sin embargo, sientes que su muerte ha dejado un gran misterio sin resolver."
+  ],
+  [
+    "ship_PIRATE_BRIBER_deadCrew_text",
+    "Todos los piratas están muertos y la nave queda inerte en el espacio. Recuperas lo que puedes de su nave antes de contactar a su antigua presa."
+  ],
+  [
+    "ship_PIRATE_BRIBER_destroyed_text",
+    "La nave pirata explota y deja una cantidad considerable de materiales de chatarra útiles. Te acercas a examinar la nave que acabas de salvar."
+  ],
+  [
+    "ship_PIRATE_BRIBER_escape_text",
+    "Has demostrado estar a la altura de los piratas; están activando su motor FTL e intentando escapar."
+  ],
+  [
+    "ship_PIRATE_BRIBER_gotaway_text",
+    "El pirata ha dejado de perseguirte tanto a ti como a su antigua presa. Intentas llamar a la nave dañada."
+  ],
+  [
+    "ship_PIRATE_BRIBER_surrender_c1_choice",
+    "Aceptar el soborno más generoso y marcharte."
+  ],
+  [
+    "ship_PIRATE_BRIBER_surrender_c2_choice",
+    "Rechazar la oferta y continuar el ataque."
+  ],
+  [
+    "ship_PIRATE_BRIBER_surrender_text",
+    "\"¡Está bien! Nuestra oferta anterior no era lo bastante generosa; vamos a mejorarla.\""
+  ],
+  [
+    "ship_PIRATE_CIVILIAN_deadCrew_text",
+    "No se detectan más señales de vida en la nave pirata. Te apresuras a contactar a la nave civil."
+  ],
+  [
+    "ship_PIRATE_CIVILIAN_destroyed_c1_choice",
+    "Contactar a la nave civil."
+  ],
+  [
+    "ship_PIRATE_CIVILIAN_destroyed_text",
+    "La nave pirata se desintegra. Te apresuras a contactar a la nave civil."
+  ],
+  [
+    "ship_PIRATE_CRYSTAL_deadCrew_text",
+    "Con la tripulación muerta, recuperas todos los materiales posibles de la nave."
+  ],
+  [
+    "ship_PIRATE_CRYSTAL_destroyed_text",
+    "La nave explota y recuperas toda la chatarra que puedes."
+  ],
+  [
+    "ship_PIRATE_FUEL_gotaway_text",
+    "La nave se marcha de un salto sin decir nada. Esperas que no se hayan ido a buscar refuerzos."
+  ],
+  [
+    "ship_PIRATE_NO_ESCAPE_deadCrew_text",
+    "Con la nave pirata inutilizada, tus motores vuelven a funcionar. Recuperas lo que puedes de su nave."
+  ],
+  [
+    "ship_PIRATE_NO_ESCAPE_destroyed_text",
+    "Con la nave pirata destruida, el sistema de tu nave recupera toda su funcionalidad. Recuperas lo que puedes de los escombros."
+  ],
+  [
+    "ship_PIRATE_SLAVER_destroyed_text",
+    "La nave esclavista ha sido destruida. No continuarán con su malvado comercio, pero probablemente se perdieron muchas vidas en esa nave."
+  ],
+  [
+    "ship_PIRATE_SLAVER_surrender_c1_choice",
+    "Aceptar su oferta."
+  ],
+  [
+    "ship_PIRATE_SLAVER_surrender_c2_choice",
+    "La rendición no es una opción."
+  ],
+  [
+    "ship_PIRATE_SLAVER_surrender_text",
+    "¡Nos rendimos! ¡Tomen como tributo a una de las personas que tenemos esclavizadas; si nos destruyen, todas morirán de todos modos!"
+  ],
+  [
+    "ship_PIRATE_SMUGGLE_escape_text",
+    "Parece que no quieren luchar. Intentan escapar."
+  ],
+  [
+    "ship_PIRATE_SMUGGLE_surrender_c1_choice",
+    "Aceptar su oferta."
+  ],
+  [
+    "ship_PIRATE_SMUGGLE_surrender_c2_choice",
+    "Ignorar sus súplicas y atacar."
+  ],
+  [
+    "ship_PIRATE_SMUGGLE_surrender_text",
+    "Te llaman: \"Entendemos que nuestra nave no puede con la tuya. Si nos dejas ir, podemos hacer que valga la pena\"."
+  ],
+  [
+    "ship_PIRATE_ZOLTAN_CREW_STUDY_deadCrew_text",
+    "Inutilizas la nave y contactas a la estación de investigación."
+  ],
+  [
+    "ship_PIRATE_ZOLTAN_CREW_STUDY_destroyed_c1_text",
+    "\"¡Gracias por rescatarnos! Nos tenían de rehenes para emboscar a quienes pasaban sin sospechar nada. Por favor, tomen esto.\""
+  ],
+  [
+    "ship_PIRATE_ZOLTAN_CREW_STUDY_destroyed_text",
+    "Eliminas a la nave y contactas a la estación de investigación."
+  ],
+  [
+    "ship_QUEST_SLUG_PIRATE_TRAP1_destroyed_text",
+    "Con el pirata derrotado, escaneas los escombros en busca de algo útil. La nave babosa se fue hace rato con el botín del alijo."
+  ],
+  [
+    "ship_QUEST_SLUG_PIRATE_TRAP1_surrender_c1_choice",
+    "Seguir luchando contra el pirata."
+  ],
+  [
+    "ship_QUEST_SLUG_PIRATE_TRAP1_surrender_c1_text",
+    "Lo mejor es terminar esto, pero te preguntas si lo que lleva el pirata será tan valioso como lo que las babosas se llevaron a escondidas."
+  ],
+  [
+    "ship_QUEST_SLUG_PIRATE_TRAP1_surrender_c2_choice",
+    "Dejar escapar al pirata y perseguir a la nave babosa."
+  ],
+  [
+    "ship_QUEST_SLUG_PIRATE_TRAP1_surrender_text",
+    "¡Cuando la nave pirata parece estar a punto de desintegrarse, notas que la nave babosa se ha apoderado del botín y se prepara para marcharse de un salto!"
+  ],
+  [
+    "ship_QUEST_SLUG_PIRATE_TRAP2_deadCrew_text",
+    "Con el pirata derrotado, vuelves a buscar el alijo que protegía, pero se ha perdido entre las nubes. Te consuelas con los materiales recuperados de la nave pirata bien armada."
+  ],
+  [
+    "ship_QUEST_SLUG_PIRATE_TRAP2_destroyed_text",
+    "Una vez resuelto lo del pirata, vuelves a buscar el alijo que protegía, pero se ha perdido entre las nubes. Te consuelas con los materiales recuperados de la nave pirata bien armada."
+  ],
+  [
+    "ship_REBEL_AUTO_BAIT_destroyed_text",
+    "Mientras la nave se desintegra, detectas el pulso de un mensaje de largo alcance. Debió de informar a la flota de tu posición."
+  ],
+  [
+    "ship_REBEL_AUTO_BAIT_escape_text",
+    "¡Cuidado! ¡Los sensores indican que esta nave automatizada está preparada para informar a la flota de tu ubicación si es destruida! Es mejor evitar el riesgo y dejarla en paz; de lo contrario, la flota te encontrará más rápido en este sector."
+  ],
+  [
+    "ship_REBEL_AUTO_BAIT_gotaway_text",
+    "La nave exploradora se marcha de un salto. Sin duda habrá informado a la flota de tu posición. ¡Debes llegar al siguiente sector lo antes posible!"
+  ],
+  [
+    "ship_REBEL_AUTO_CIVILIAN_deadCrew_text",
+    "No se detectan más señales de vida en la nave pirata. Te apresuras a contactar a la nave civil."
+  ],
+  [
+    "ship_REBEL_AUTO_CIVILIAN_destroyed_c1_choice",
+    "Contactar a la nave civil."
+  ],
+  [
+    "ship_REBEL_AUTO_CIVILIAN_destroyed_text",
+    "La nave se desintegra. Te apresuras a contactar a la nave civil."
+  ],
+  [
+    "ship_REBEL_AUTO_FUEL_destroyed_text",
+    "La nave explota y deja una colección de materiales de chatarra útiles."
+  ],
+  [
+    "ship_REBEL_AUTO_FUEL_gotaway_text",
+    "La nave se marcha de un salto sin decir nada. Esperas que no se hayan ido a buscar refuerzos."
+  ],
+  [
+    "ship_REBEL_AUTO_HACKSHIELDS_destroyed_text",
+    "La nave explota y deja una colección de materiales de chatarra útiles."
+  ],
+  [
+    "ship_REBEL_AUTO_ITEM_destroyed_c1_choice",
+    "Investigar la estación."
+  ],
+  [
+    "ship_REBEL_AUTO_ITEM_destroyed_text",
+    "Recuperas lo que puedes de la nave destrozada."
+  ],
+  [
+    "ship_REBEL_AUTO_MAP_destroyed_text",
+    "Accedes a los escaneos recientes de la estación sin vigilancia. Tu mapa se ha actualizado con detalles de la zona circundante."
+  ],
+  [
+    "ship_REBEL_AUTO_RADAR_destroyed_c1_choice",
+    "Intentar hackear manualmente la estación."
+  ],
+  [
+    "ship_REBEL_AUTO_RADAR_destroyed_c2_choice",
+    "No arriesgarte. Abandonar la estación."
+  ],
+  [
+    "ship_REBEL_AUTO_RADAR_destroyed_c3_choice",
+    "(Hackeo) Usar un dron para hackear la estación."
+  ],
+  [
+    "ship_REBEL_AUTO_RADAR_destroyed_c3_text",
+    "Logras hackear su sistema y transmites información falsa sobre tu ubicación. Eso debería retrasar a la flota al menos por un rato. También logras descargar datos sobre las balizas de los alrededores."
+  ],
+  [
+    "ship_REBEL_AUTO_RADAR_destroyed_text",
+    "Recuperas lo que puedes y te acercas a la estación. Se usa para transmitir información a la flota rebelde. Podrías intentar hackearla para dar información falsa a los rebeldes."
+  ],
+  [
+    "ship_REBEL_AUTO_REFUEL_destroyed_c1_text",
+    "El puesto te llama tras la destrucción de la nave exploradora: \"Gracias por la ayuda. Esos exploradores nos han acosado sin parar. Tomen esto, invita la casa\"."
+  ],
+  [
+    "ship_REBEL_AUTO_REFUEL_destroyed_text",
+    "La nave se desintegra y recuperas rápidamente lo que puedes."
+  ],
+  [
+    "ship_REBEL_AUTO_WARNING_destroyed_text",
+    "La nave se desintegra y sientes alivio al pensar que, con suerte, seguirás un paso por delante de la flota."
+  ],
+  [
+    "ship_REBEL_AUTO_WARNING_escape_text",
+    "La nave empieza a activar su motor FTL. ¡Si escapa, sin duda avisará a la flota de tu posición!"
+  ],
+  [
+    "ship_REBEL_AUTO_WARNING_gotaway_text",
+    "La nave exploradora se marcha de un salto. Sin duda habrá informado a la flota de tu posición. ¡Debes llegar al siguiente sector lo antes posible!"
+  ],
+  [
+    "ship_REBEL_CRYSTAL_REBEL_CRYSTAL_destroyed_text",
+    "Con los rebeldes destruidos, rebuscas entre los restos de su nave."
+  ],
+  [
+    "ship_REBEL_ENGI_UNLOCK_2FAKE_deadCrew_text",
+    "Una rápida revisión de sus registros de comunicaciones muestra que la tecnología que buscabas nunca pasó por esta base... ¡Debió de ser un señuelo! Recuperas todo lo útil que puedes y te preparas para saltar."
+  ]
+]

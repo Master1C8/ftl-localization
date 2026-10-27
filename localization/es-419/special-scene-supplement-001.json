@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "locale": "es-419",
+  "status": "reviewed",
+  "supplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "glossarySha256": "69a48742a26d07f8eea5d65f2581fa1a6b73d79d93a17565cf16b89ac43c300e",
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "high",
+  "cases": [
+    {
+      "id": "ftl-humanitis-cult-wordplay",
+      "reviewed": true,
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[350]/text()",
+          "alias": "text_NOTHING_LANIUS_6",
+          "source": "You come across a human civilian ship preparing to leave the sector. They message you, \"We're getting out of here! There was some cult rambling about the spreading of the disease, Humanitis. They forcefully boarded our ship and tried to open all of our airlocks, shouting, \"Be purged!\" Is nowhere safe anymore?\"",
+          "target": "Encuentras una nave civil humana que se prepara para abandonar el sector. Te envían un mensaje: \"¡Nos vamos de aquí! Había una secta que desvariaba sobre la propagación de una enfermedad llamada humanitis. Abordaron nuestra nave por la fuerza e intentaron abrir todas las esclusas, gritando: '¡Que sean purgados!'. ¿Ya no queda ningún lugar seguro?\"."
+        }
+      ],
+      "understandingAndEffect": "humanitis combines humano with the familiar disease suffix -itis. The civilians quote a cult accusation, not a medical diagnosis. Their Human identity, forced boarding, attempted opening of every airlock and frightened question all remain explicit. Existing wording accepted unchanged after actual source/target/context reading.",
+      "identityAndAdapterContract": "Same canonical display ID, NOTHING_LANIUS textList choice and XML controls. Display-only wordplay; no comparison, input, lookup, branch, reward or delay sign changes. Shared byte-span adapter preserves XML controls; native engine effect remains unverified.",
+      "positiveAcceptance": [
+        "The quoted sect calls the supposed disease humanitis; readers can infer humano + -itis.",
+        "Abordaron nuestra nave por la fuerza assigns the boarding to the cult; intentaron abrir todas las esclusas preserves attempt and ALL plural airlocks."
+      ],
+      "negativeAcceptance": [
+        "A confirmed medical epidemic or a generic unnamed disease loses the reported cult pun.",
+        "Reversing aggressor/victim, saying all airlocks were opened, or omitting todas fails."
+      ],
+      "contextRoots": [
+        {
+          "key": "data/dlcEvents_anaerobic.xml#/FTL[1]/textList[3]",
+          "contextXml": "<textList name=\"NOTHING_LANIUS\">\n\t<text id=\"text_NOTHING_LANIUS_1\" />\n\t<text id=\"text_NOTHING_LANIUS_2\" />\n\t<text id=\"text_NOTHING_LANIUS_3\" />\n\t<text id=\"text_NOTHING_LANIUS_4\" />\n\t<text id=\"text_NOTHING_LANIUS_5\" />\n\n\n\t<text id=\"text_NOTHING_LANIUS_6\" />\n\t<text id=\"text_NOTHING_LANIUS_1\" />\n\t<text id=\"text_NOTHING_LANIUS_2\" />\n\n</textList>\n\n\n"
+        }
+      ],
+      "runtimeStatus": "not-run"
+    }
+  ],
+  "sourceFindingAdjudication": {
+    "id": "TH-SOURCE-001",
+    "status": "adjudicated-preserve-source-with-unverified-native-effect",
+    "decision": "Translate the pinned English faithfully, retain every XML sign/control and original branch identity. The reported pursuit-delay discrepancy is source/native-engine uncertainty, not an unresolved owner decision or authority to reverse wording."
+  },
+  "mandatoryAdditionalIds": [
+    "data/text_events.xml#/FTL[1]/text[350]/text()",
+    "data/text_events.xml#/FTL[1]/text[1585]/text()",
+    "data/text_events.xml#/FTL[1]/text[1586]/text()",
+    "data/text_events.xml#/FTL[1]/text[1587]/text()",
+    "data/text_events.xml#/FTL[1]/text[1588]/text()",
+    "data/text_events.xml#/FTL[1]/text[1589]/text()",
+    "data/text_events.xml#/FTL[1]/text[1590]/text()",
+    "data/text_events.xml#/FTL[1]/text[1591]/text()"
+  ],
+  "targetChanges": [],
+  "independentReview": "pending",
+  "runtime": "not-run"
+}

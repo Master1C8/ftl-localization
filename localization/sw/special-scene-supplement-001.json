@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "locale": "sw",
+  "status": "reviewed",
+  "supplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "glossarySha256": "b29bfefa0d1e924b35a6289bfc077f504e8329cf44a7650acc0769de1f5d1154",
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "high",
+  "cases": [
+    {
+      "id": "ftl-humanitis-cult-wordplay",
+      "reviewed": true,
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[350]/text()",
+          "target": "Unakutana na meli ya raia wa jamii ya Binadamu inayojiandaa kuondoka kwenye sekta. Wanakutumia ujumbe, \"Tunaondoka hapa! Kulikuwa na dhehebu fulani lililokuwa likipayuka kuhusu kuenea kwa ugonjwa wa Ubinadamuitisi. Walivamia meli yetu kwa nguvu na kujaribu kufungua milango yetu yote ya hewa, wakipiga kelele, \"Takasweni!\" Hakuna mahali salama tena?\""
+        }
+      ],
+      "understandingAndEffect": "Ubinadamuitisi joins ubinadamu (Human identity) to a disease-like -itisi suffix. The invented accusation remains inside the civilian report of a rambling cult; the narrator does not confirm an epidemic. The victims are Human civilians; cult members force boarding and only attempt to open ALL plural airlocks. Takasweni retains the violent religious purge command.",
+      "identityAndAdapterContract": "Display text_NOTHING_LANIUS_6, canonical text_events.xml text[350], selected by NOTHING_LANIUS textList[3] in dlcEvents_anaerobic.xml. No comparison, input key, XML control or event outcome changes. Existing scalar text span writer; engine rendering is unverified. Authored pair in localization/sw/batches/018-humanitis.json; original preparatory pair remains preserved. Primary gate completed before integration.",
+      "positiveAcceptance": "Actual wording reads Walivamia ... kwa nguvu na kujaribu kufungua milango yetu yote ya hewa; human target and invented Ubinadamuitisi remain explicit within their report.",
+      "negativeAcceptance": "Reject completed opening, singular/partial airlock opening, civilian aggressors, a factual disease diagnosis or removal of the Human pun.",
+      "runtimeStatus": "not-run"
+    }
+  ],
+  "knownSourceFinding": {
+    "id": "TH-SOURCE-001",
+    "status": "adjudicated-preserve-source-with-unverified-native-effect",
+    "decision": "Keep pinned English delay/tracking meaning and exact modifyPursuit signs/branch identity; do not infer engine effect."
+  },
+  "batchIntegration": "Integrated without wording changes into localization/sw/batches/018-humanitis.json after primary decisions-check passed.",
+  "authoredBatch": "localization/sw/batches/018-humanitis.json"
+}

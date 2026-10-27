@@ -1,0 +1,402 @@
+[
+  [
+    "ftl_drive",
+    "FTL-aandrijving"
+  ],
+  [
+    "ftl_charging",
+    "OPLADEN"
+  ],
+  [
+    "ftl_ready",
+    "GEREED!"
+  ],
+  [
+    "button_store",
+    "WINKEL"
+  ],
+  [
+    "button_options",
+    "OPTIES"
+  ],
+  [
+    "button_pause",
+    "PAUZE"
+  ],
+  [
+    "button_autofire",
+    "AUTOMATISCH VUREN"
+  ],
+  [
+    "button_lockdown",
+    "AFSLUITING"
+  ],
+  [
+    "weapons_label",
+    "WAPENS"
+  ],
+  [
+    "drones_label",
+    "DRONES"
+  ],
+  [
+    "subsystems_label",
+    "SUBSYSTEMEN"
+  ],
+  [
+    "miss",
+    "MIS"
+  ],
+  [
+    "resist",
+    "WEERSTAAN"
+  ],
+  [
+    "paused",
+    "GEPAUZEERD"
+  ],
+  [
+    "auto_paused",
+    "AUTOMATISCH GEPAUZEERD"
+  ],
+  [
+    "auto_paused_text",
+    "Het spel gaat verder zodra de actie is voltooid"
+  ],
+  [
+    "paused_crew",
+    "BEMANNING SELECTEREN"
+  ],
+  [
+    "paused_crew_text",
+    "Sleep om meerdere bemanningsleden te selecteren"
+  ],
+  [
+    "paused_door",
+    "DEUREN BEDIENEN"
+  ],
+  [
+    "paused_door_text",
+    "Tik of sleep om deuren te openen en te sluiten"
+  ],
+  [
+    "paused_hacking",
+    "HACKEN"
+  ],
+  [
+    "paused_hacking_text",
+    "Tik op een kamer om een hackdrone te sturen"
+  ],
+  [
+    "paused_mind",
+    "GEDACHTENCONTROLE"
+  ],
+  [
+    "paused_mind_text",
+    "Tik op een vijand om die tijdelijk aan jouw kant te krijgen"
+  ],
+  [
+    "paused_room",
+    "KAMER SELECTEREN"
+  ],
+  [
+    "paused_room_text",
+    "Tik op een kamer om een bestemming te kiezen"
+  ],
+  [
+    "paused_targeting",
+    "RICHTEN"
+  ],
+  [
+    "paused_targeting_text",
+    "Tik op een kamer om een doel te kiezen"
+  ],
+  [
+    "paused_targeting_text_beam",
+    "Tik en sleep om het doelgebied te kiezen"
+  ],
+  [
+    "paused_teleport",
+    "TELEPORTEREN"
+  ],
+  [
+    "paused_teleport_text_in",
+    "Tik op een kamer in het vijandelijke schip om je bemanning daaruit terug te halen"
+  ],
+  [
+    "paused_teleport_text_out",
+    "Tik op een kamer in het vijandelijke schip om je enterploeg te sturen"
+  ],
+  [
+    "warning_warning",
+    "WAARSCHUWING!"
+  ],
+  [
+    "warning_in_danger",
+    "IN GEVAAR"
+  ],
+  [
+    "warning_environment_danger",
+    "GEVAAR!"
+  ],
+  [
+    "warning_pds_allies",
+    "BONDGENOTEN!"
+  ],
+  [
+    "warning_oxygen",
+    "WEINIG O2!"
+  ],
+  [
+    "warning_clone_off_1",
+    "KLOONRUIMTE UIT"
+  ],
+  [
+    "warning_clone_off_2",
+    "BEMANNING STERFT!"
+  ],
+  [
+    "warning_engine",
+    "MOTOREN KRITIEK"
+  ],
+  [
+    "warning_hull_75",
+    "ROMP OP 75%"
+  ],
+  [
+    "warning_hull_50",
+    "ROMP OP 50%"
+  ],
+  [
+    "warning_hull_25",
+    "ROMP KRITIEK"
+  ],
+  [
+    "warning_shields",
+    "SCHILDEN KRITIEK"
+  ],
+  [
+    "warning_no_missiles",
+    "GEEN RAKETTEN"
+  ],
+  [
+    "warning_no_drones",
+    "GEEN DRONES"
+  ],
+  [
+    "warning_ftl_charging",
+    "VIJANDELIJKE FTL LAADT OP"
+  ],
+  [
+    "warning_ftl_delayed",
+    "VIJANDELIJKE FTL VERTRAAGD"
+  ],
+  [
+    "warning_ftl_imminent",
+    "SPRONG OP HANDEN"
+  ],
+  [
+    "target_window",
+    "DOEL"
+  ],
+  [
+    "neutral",
+    "Neutraal"
+  ],
+  [
+    "hostile",
+    "Vijandig"
+  ],
+  [
+    "engines_hacked",
+    "Motoren gehackt"
+  ],
+  [
+    "pilot_hacked",
+    "Besturing gehackt"
+  ],
+  [
+    "oxygen_hacked",
+    "Zuurstof gehackt"
+  ],
+  [
+    "ion_intruder",
+    "Ionenenterdrone"
+  ],
+  [
+    "crew_repair_drone",
+    "Reparatiedrone"
+  ],
+  [
+    "anti_person_drone",
+    "Antipersoneelsdrone"
+  ],
+  [
+    "boarder_drone",
+    "Enterdrone"
+  ],
+  [
+    "hacking_tooltip",
+    "Kan niet als doel worden gekozen. Hackdrone."
+  ],
+  [
+    "repair_tooltip",
+    "Kan niet als doel worden gekozen. Scheepsreparatiedrone."
+  ],
+  [
+    "boarding_tooltip",
+    "Kan niet als doel worden gekozen. Enterdrone."
+  ],
+  [
+    "shield_tooltip",
+    "Kan niet als doel worden gekozen. Schildoverlader."
+  ],
+  [
+    "map_title",
+    "BAKENKAART"
+  ],
+  [
+    "map_sector",
+    "SECTOR"
+  ],
+  [
+    "map_icon_base",
+    "BASIS"
+  ],
+  [
+    "map_icon_distress",
+    "NOOD"
+  ],
+  [
+    "map_icon_exit",
+    "UITGANG"
+  ],
+  [
+    "map_icon_quest",
+    "MISSIE"
+  ],
+  [
+    "map_icon_repair",
+    "REPARATIE"
+  ],
+  [
+    "map_icon_store",
+    "WINKEL"
+  ],
+  [
+    "button_nextsector",
+    "VOLGENDE SECTOR"
+  ],
+  [
+    "button_wait",
+    "WACHTEN"
+  ],
+  [
+    "button_distress_off",
+    "UIT"
+  ],
+  [
+    "button_distress_on",
+    "AAN"
+  ],
+  [
+    "map_nofuel",
+    "GEEN BRANDSTOF"
+  ],
+  [
+    "map_waiting",
+    "Wachten..."
+  ],
+  [
+    "sector_title",
+    "SECTORKAART"
+  ],
+  [
+    "sector_legend_civilian",
+    "Burger"
+  ],
+  [
+    "sector_legend_hostile",
+    "Vijandig"
+  ],
+  [
+    "sector_legend_nebula",
+    "Nevel"
+  ],
+  [
+    "sector_civilian",
+    "Onbekende burgersector"
+  ],
+  [
+    "sector_hostile",
+    "Onbekende vijandige sector"
+  ],
+  [
+    "sector_nebula",
+    "Onbekende nevelsector"
+  ],
+  [
+    "sector_unknown",
+    "Onbekende sector"
+  ],
+  [
+    "boss_jumps",
+    "Beurten tot de basis wordt vernietigd"
+  ],
+  [
+    "ipad_boss",
+    "Het vlaggenschip vernietigt de Federatiebasis als het daar drie opeenvolgende beurten blijft. Het rode draaiende vlaggenschippictogram geeft de positie ervan aan. Als de spronglijn vanaf het schip ononderbroken is, springt het die beurt naar het aangegeven baken. Reparatiestations voeren gratis gedeeltelijke reparaties uit."
+  ],
+  [
+    "final_sector_wait",
+    "Wacht op je huidige locatie."
+  ],
+  [
+    "map_current_loc",
+    "Je huidige locatie."
+  ],
+  [
+    "map_boss_loc",
+    "Rebellenvlaggenschip"
+  ],
+  [
+    "map_base_loc",
+    "Dit is de Federatiebasis."
+  ],
+  [
+    "map_exit_loc",
+    "Dit is het uitgangsbaken. Ga hierheen om naar de volgende sector te reizen."
+  ],
+  [
+    "map_rebels_loc",
+    "De Rebellen staan op het punt dit baken over te nemen!"
+  ],
+  [
+    "map_store_loc",
+    "Je hebt eerder een winkel op deze locatie gevonden."
+  ],
+  [
+    "map_repair_loc",
+    "Federatiereparatiestation. Repareert de romp en levert voorraden."
+  ],
+  [
+    "map_fleet_loc",
+    "De Rebellen hebben deze locatie in handen. Zeer gevaarlijk."
+  ],
+  [
+    "map_hostile_loc",
+    "Op deze locatie is een vijandige tegenstander achtergebleven."
+  ],
+  [
+    "map_nothing_loc",
+    "Verkende locatie. Niets interessants meer te vinden."
+  ],
+  [
+    "map_distress_loc",
+    "Noodbaken. Misschien heeft iemand hulp nodig."
+  ],
+  [
+    "map_ship_loc",
+    "Onbezocht. Mogelijk schip gedetecteerd."
+  ]
+]

@@ -1,0 +1,326 @@
+[
+  [
+    "event_LANIUS_HARVESTER_SHIP_LIST_1_text",
+    "Đối thủ cạnh tranh đã biến mất, bạn kiểm tra đống mảnh vỡ, nhưng có vẻ Lanius đã thu gom phần lớn trước khi bạn đến."
+  ],
+  [
+    "event_LANIUS_HARVESTER_SHIP_LIST_2_text",
+    "Đối thủ cạnh tranh đã biến mất, bạn tiến hành khảo sát bãi mảnh vỡ và thu gom những gì có thể."
+  ],
+  [
+    "event_LANIUS_HARVESTER_SHIP_LIST_3_text",
+    "Có vẻ bạn đã ngăn Lanius trước khi họ kịp thu gom được nhiều từ đống mảnh vỡ, và bạn rời đi với một mẻ khá lớn."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c1_choice",
+    "Thử thu gom một ít cho mình."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c1_text",
+    "Trong lúc cố luồn qua đống mảnh vỡ, bạn đến quá gần tàu Lanius — và họ bắt đầu tìm cách thu gom cả bạn!"
+  ],
+  [
+    "event_LANIUS_HARVESTER_c2_choice",
+    "(Điều Khiển Lái Cải Tiến) Bật lái tự động và thu gom mảnh vỡ một cách an toàn."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c2_text",
+    "Nhờ máy tính hỗ trợ, bạn giữ được khoảng cách an toàn với tàu Lanius và thu gom tài nguyên từ bãi mảnh vỡ mà không xảy ra xung đột."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c3_choice",
+    "(Điều Khiển Lái Nâng Cao) Bật lái tự động và thu gom mảnh vỡ một cách an toàn."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c3_text",
+    "Nhờ máy tính hỗ trợ, bạn giữ được khoảng cách an toàn với tàu Lanius và thu gom một lượng tài nguyên đáng kể từ bãi mảnh vỡ mà không xảy ra xung đột."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c4_choice",
+    "Tấn công con tàu."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c4_text",
+    "Bạn chủ động tấn công và cấp năng lượng cho vũ khí — nếu may mắn, chẳng bao lâu nữa cả bãi khoáng vật sẽ là của riêng bạn."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c5_choice",
+    "Bỏ qua con tàu."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c5_text",
+    "Bạn nạp động cơ và chuẩn bị cho lần nhảy tiếp theo. Không có lý do gì để gây thù với Lanius khi không cần thiết."
+  ],
+  [
+    "event_LANIUS_HARVESTER_text",
+    "Máy quét phát hiện một tàu Lanius trong hệ sao này: có vẻ nó đang di chuyển qua một bãi mảnh vỡ dồi dào để thu gom khoáng vật."
+  ],
+  [
+    "event_LANIUS_MANTIS_DISTRESS_END_1_text",
+    "Bọ Ngựa rít lên và phát tiếng lách cách, tức giận vì được cứu, lại tức giận với chính mình vì cần được cứu. Họ đưa cho bạn ít kim loại phế liệu đã rời khỏi thân tàu và vài tên lửa họ không còn dùng được."
+  ],
+  [
+    "event_LANIUS_MANTIS_DISTRESS_END_2_text",
+    "Tàu Bọ Ngựa đã chịu quá nhiều hư hại — không còn ai sống sót. Bạn thu gom tài nguyên có thể lấy từ xác tàu."
+  ],
+  [
+    "event_LANIUS_MANTIS_DISTRESS_c1_choice",
+    "Tấn công tàu Lanius."
+  ],
+  [
+    "event_LANIUS_MANTIS_DISTRESS_c1_text",
+    "Lanius có vẻ chưa nhận thấy bạn — nhưng rồi họ sẽ thấy thôi. Bạn lao vào trận chiến và nhắm vào tàu Lanius!"
+  ],
+  [
+    "event_LANIUS_MANTIS_DISTRESS_c2_choice",
+    "Mặc Bọ Ngựa tự lo số phận của họ."
+  ],
+  [
+    "event_LANIUS_MANTIS_DISTRESS_c2_text",
+    "Tàu Bọ Ngựa nhanh chóng bị tàu Lanius áp đảo, và bạn rời đi khi Lanius bắt đầu ăn phần còn lại."
+  ],
+  [
+    "event_LANIUS_MANTIS_DISTRESS_text",
+    "Tàu Bọ Ngựa trong hệ sao này có vẻ bị hỏng bộ phát tín hiệu cầu cứu... hẳn là do tàu Lanius đang khai thác thân tàu và các hệ thống phụ của họ! Có vẻ tàu Bọ Ngựa sẽ không trụ được lâu nữa."
+  ],
+  [
+    "event_LANIUS_NOBOARDERS_PDS_text",
+    "Ngay khi đến nơi, bạn lập tức bị bủa vây bởi cảnh hỗn loạn: Pháo Chống Tàu trên một hành tinh đang bắn vào nhiều tàu Lanius; một tàu chiến lầm tưởng rằng tàu bạn đến để hỗ trợ lực lượng phòng thủ hành tinh. Vào vị trí chiến đấu!"
+  ],
+  [
+    "event_LANIUS_PIRATE_BOARDERS_text",
+    "Hình ảnh những người thuộc loài Người gầy yếu, đói khát hiện lên trên màn hình. \"Bọn khốn kim loại đó nghĩ chúng có thể hấp thụ nửa động cơ rồi bỏ mặc chúng tôi chết ở đây sao? Hy vọng các bạn hiểu vì sao chúng tôi buộc phải cướp tàu của các bạn.\""
+  ],
+  [
+    "event_LANIUS_PIRATE_CIVILIAN_c1_choice",
+    "Tấn công hải tặc."
+  ],
+  [
+    "event_LANIUS_PIRATE_CIVILIAN_c1_text",
+    "Bạn nạp vũ khí, nhanh chóng thu hút sự chú ý của tàu hải tặc."
+  ],
+  [
+    "event_LANIUS_PIRATE_CIVILIAN_c2_choice",
+    "Tránh xung đột."
+  ],
+  [
+    "event_LANIUS_PIRATE_CIVILIAN_c2_text",
+    "Đáng tiếc, nhiệm vụ của bạn không phải là cứu tất cả những ai bị ảnh hưởng bởi cuộc chiến này hay cuộc xâm lăng của Lanius."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c1_choice",
+    "Đưa 45 phế liệu để chế tạo một thiết bị bổ trợ."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c1_text",
+    "Bạn chuyển phế liệu sang và xem những thợ thủ công bậc thầy làm việc. Họ dễ dàng định hình lại kim loại thành các bộ phận dùng được, rồi thêm nhiều vật liệu khác trên tàu mình để chế tạo thiết bị bổ trợ. Bạn cảm ơn họ và đưa nó lên tàu."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c2_choice",
+    "Đưa 50 phế liệu để chế tạo một vũ khí."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c2_text",
+    "Bạn chuyển phế liệu sang và xem những thợ thủ công bậc thầy làm việc. Họ dễ dàng định hình lại kim loại thành các bộ phận dùng được, rồi thêm nhiều vật liệu khác trên tàu mình để chế tạo vũ khí. Bạn cảm ơn họ và đưa nó lên tàu."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c3_choice",
+    "Đưa 40 phế liệu để chế tạo một bản thiết kế drone."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c3_text",
+    "Bạn chuyển phế liệu sang và xem những thợ thủ công bậc thầy làm việc. Họ dễ dàng định hình lại kim loại thành các bộ phận dùng được, rồi thêm nhiều vật liệu khác trên tàu mình để chế tạo bản thiết kế. Bạn cảm ơn họ và đưa nó lên tàu."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c4_choice",
+    "Từ chối đề nghị của họ."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c4_text",
+    "Bạn cảm ơn họ vì thông tin và chuẩn bị nhảy."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c5_c1_choice",
+    "Đưa 35 phế liệu để chế tạo một thiết bị bổ trợ."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c5_c2_choice",
+    "Đưa 40 phế liệu để chế tạo một vũ khí."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c5_c3_choice",
+    "Đưa 30 phế liệu để chế tạo một bản thiết kế drone."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c5_choice",
+    "(Thủy Thủ Lanius) Đề nghị phụ giúp quá trình chế tạo."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c5_text",
+    "Thủy thủ của bạn đề nghị phụ giúp để đẩy nhanh quá trình. Họ cho rằng có thêm người giúp thì công việc sẽ hiệu quả hơn đôi chút, nên yêu cầu ít phế liệu hơn."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_choice",
+    "Hỏi về quá trình chế tạo."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_text",
+    "Họ đáp: \"Chúng tôi hoàn toàn không biết nó hoạt động thế nào. Có vẻ họ hòa một phần cơ thể vào kim loại rồi định hình lại nó. Họ sẵn lòng trình diễn khả năng của mình nếu bạn có ít kim loại dư muốn biến thành thứ gì đó.\""
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c2_choice",
+    "Để họ tiếp tục nghiên cứu."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c2_text",
+    "Dù việc tái tạo khả năng bẩm sinh của họ sẽ có tác động không thể đong đếm đối với sản xuất thương mại, lúc này nhiệm vụ của bạn vẫn quan trọng hơn nhiều."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_text",
+    "Một tàu buôn đang ghép bến với tàu vận tải Lanius. Bạn gửi tin nhắn hỏi họ có cần giúp gì không. Hóa ra họ đang nghiên cứu khả năng định hình lại kim loại của Lanius."
+  ],
+  [
+    "event_LANIUS_SLUG_DISTRESS_END_1_text",
+    "Sên đã lợi dụng cuộc đấu súng để trốn khỏi hệ sao. Lòng biết ơn chỉ có thế thôi."
+  ],
+  [
+    "event_LANIUS_SLUG_DISTRESS_END_2_text",
+    "Sên miễn cưỡng cảm ơn bạn đã giúp đỡ, khăng khăng rằng họ đã kiểm soát được toàn bộ tình hình, rồi đòi bạn trả tiền vì họ đã giúp bạn. Một giờ sau, cuối cùng họ cũng chịu nhượng bộ và đưa bạn ít vật tư."
+  ],
+  [
+    "event_LANIUS_SLUG_DISTRESS_c1_choice",
+    "Tấn công tàu Lanius."
+  ],
+  [
+    "event_LANIUS_SLUG_DISTRESS_c2_choice",
+    "Mặc Sên tự lo số phận của họ."
+  ],
+  [
+    "event_LANIUS_SLUG_DISTRESS_c2_text",
+    "Bạn để mặc tàu Lanius và chuẩn bị nhảy đến điểm hiệu tiếp theo."
+  ],
+  [
+    "event_LANIUS_SLUG_DISTRESS_text",
+    "Tín hiệu cầu cứu trong hệ sao này phát ra từ một tàu Sên đang bị Lanius tấn công! Sên cầu xin giúp đỡ khi Lanius xé toạc các tấm vỏ tàu của họ."
+  ],
+  [
+    "event_LANIUS_SURRENDER_c1_choice",
+    "Chấp nhận đề nghị của họ."
+  ],
+  [
+    "event_LANIUS_SURRENDER_c2_choice",
+    "Chúng ta không chấp nhận lời đầu hàng của họ!"
+  ],
+  [
+    "event_LANIUS_TRADER_LIST2_1_text",
+    "Sau khi trao đổi xong, họ rời đi không nói một lời."
+  ],
+  [
+    "event_LANIUS_TRADER_c1_choice",
+    "Đồng ý trao đổi."
+  ],
+  [
+    "event_LANIUS_TRADER_c2_choice",
+    "Từ chối."
+  ],
+  [
+    "event_LANIUS_TRADER_c2_text",
+    "Họ rời đi không nói một lời."
+  ],
+  [
+    "event_LANIUS_TRADER_c3_choice",
+    "(Thủy Thủ Lanius) Hỏi về một cuộc trao đổi khác."
+  ],
+  [
+    "event_LANIUS_TRADER_c3_text",
+    "Sau một cuộc trao đổi ngắn mà bạn không hiểu, thương nhân quay lại với đề nghị thứ hai."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_1_c1_choice",
+    "Chào mừng lên tàu!"
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_1_c1_text",
+    "Người sống sót lên tàu."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_1_c2_choice",
+    "Từ chối yêu cầu của họ."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_1_text",
+    "Con tàu bạn cứu đã bị hư hại nặng trong trận chiến. Phần lớn thủy thủ đồng ý với đề nghị được đưa đến một trạm gần đó. Một người đề nghị gia nhập thủy thủ đoàn của bạn."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_2_text",
+    "Hóa ra con tàu bị tấn công là tàu khoa học. Họ cảm ơn bạn đã cứu mình và tặng bạn một phần thưởng nhỏ."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_3_text",
+    "Có vẻ thủy thủ đoàn không sống sót qua cuộc tấn công. Bạn lấy những gì có thể từ xác tàu."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_4_c1_choice",
+    "Thuyền trưởng đề nghị lắp một thiết bị lên tàu bạn."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_4_text",
+    "Họ đáp: \"May mà bạn đến kịp lúc; nếu không giờ chúng tôi đã chết rồi. Tôi là thợ đóng tàu và muốn giúp bạn như bạn đã giúp tôi.\""
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_5_text",
+    "\"Khu vực này ngày càng nguy hiểm đối với bạn bè của Liên Bang. Tôi nghĩ thủy thủ đoàn của mình có thể vá bớt hư hại trên thân tàu bạn để tỏ lòng biết ơn.\""
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_6_text",
+    "Tàu dân sự đã khôn ngoan rút lui thật nhanh trong lúc bạn đánh lạc hướng tàu thù địch."
+  ],
+  [
+    "ship_LANIUS_HARVESTER_SHIP_deadCrew_text",
+    "Không còn dấu hiệu sự sống nào trên tàu. Bạn tháo lấy những vật liệu hữu ích."
+  ],
+  [
+    "ship_LANIUS_HARVESTER_SHIP_destroyed_c1_choice",
+    "Khảo sát đống mảnh vỡ."
+  ],
+  [
+    "ship_LANIUS_HARVESTER_SHIP_destroyed_text",
+    "Con tàu phát nổ, để lại một đống phế liệu hữu ích."
+  ],
+  [
+    "ship_LANIUS_MANTIS_DISTRESS_SHIP_deadCrew_text",
+    "Không còn dấu hiệu sự sống nào trên tàu. Bạn tháo lấy những vật liệu hữu ích."
+  ],
+  [
+    "ship_LANIUS_MANTIS_DISTRESS_SHIP_destroyed_c1_choice",
+    "Liên lạc với Bọ Ngựa."
+  ],
+  [
+    "ship_LANIUS_MANTIS_DISTRESS_SHIP_destroyed_text",
+    "Con tàu phát nổ, để lại một đống phế liệu hữu ích."
+  ],
+  [
+    "ship_LANIUS_SLUG_DISTRESS_SHIP_deadCrew_text",
+    "Không còn dấu hiệu sự sống nào trên tàu. Bạn tháo lấy những vật liệu hữu ích."
+  ],
+  [
+    "ship_LANIUS_SLUG_DISTRESS_SHIP_destroyed_c1_choice",
+    "Liên lạc với Sên."
+  ],
+  [
+    "ship_LANIUS_SLUG_DISTRESS_SHIP_destroyed_text",
+    "Con tàu phát nổ, để lại một đống phế liệu hữu ích."
+  ],
+  [
+    "ship_PIRATE_CIVILIAN_LANIUS_deadCrew_text",
+    "Không còn phát hiện dấu hiệu sự sống trên tàu hải tặc. Bạn vội liên lạc với tàu dân sự."
+  ],
+  [
+    "ship_PIRATE_CIVILIAN_LANIUS_destroyed_c1_choice",
+    "Liên lạc với tàu dân sự."
+  ],
+  [
+    "ship_PIRATE_CIVILIAN_LANIUS_destroyed_text",
+    "Tàu hải tặc vỡ tan. Bạn vội liên lạc với tàu dân sự."
+  ]
+]

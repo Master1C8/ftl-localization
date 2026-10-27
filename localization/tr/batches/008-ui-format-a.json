@@ -1,0 +1,322 @@
+[
+  [
+    "bullet",
+    "-\\1"
+  ],
+  [
+    "welcome",
+    "FTL: Faster Than Light'a hoş geldiniz!\\n\\nBiraz zaman ayırıp öğreticiyi oynamanızı şiddetle öneririz. Olabildiğince kısa ve öz olması için elimizden geleni yaptık!\\n\\nUmarız oyundan keyif alırsınız.\\n\\n-- Subset Games"
+  ],
+  [
+    "welcome_demo",
+    "FTL Demosuna hoş geldiniz!\\n\\nBiraz zaman ayırıp öğreticiyi oynamanızı şiddetle öneririz. Olabildiğince kısa ve öz olması için elimizden geleni yaptık!\\n\\nUmarız oyundan keyif alırsınız.\\n\\n-- Subset Games"
+  ],
+  [
+    "version",
+    "Sürüm \\1"
+  ],
+  [
+    "demo_version",
+    "DEMO Sürümü \\1"
+  ],
+  [
+    "help_crew_text_pc_select",
+    "Mürettebatı seçmek için\\nsol tıklayın veya sürükleyin."
+  ],
+  [
+    "help_crew_text_pc_move",
+    "Seçili mürettebatı taşımak\\niçin sağ tıklayın."
+  ],
+  [
+    "help_crew_text_pc_bottom",
+    "Mürettebat bulunduğu odadaki sistemleri otomatik\\nonarır veya davetsiz misafirlerle savaşır."
+  ],
+  [
+    "help_crew_text_ipad_select",
+    "Birini seçmek için ona dokunun\\nveya birden fazla mürettebat üyesi\\nseçmek için dokunup sürükleyin."
+  ],
+  [
+    "help_crew_text_ipad_move",
+    "Seçili mürettebata gitmesini söylemek\\niçin bir odaya dokunun."
+  ],
+  [
+    "help_crew_text_ipad_bottom",
+    "Mürettebat bulunduğu odada\\notomatik onarım yapar veya savaşır."
+  ],
+  [
+    "help_pause_text_pc_2",
+    "Duraklatılmışken de\\nkomut ve emir verebilirsiniz."
+  ],
+  [
+    "help_pause_text_ipad_1",
+    "Oyunu duraklatmak için sağ alttaki\\nDuraklat düğmesine basın."
+  ],
+  [
+    "help_pause_text_ipad_2",
+    "Duraklatılmışken de\\nkomut ve emir verebilirsiniz."
+  ],
+  [
+    "help_pause_text_ipad_auto",
+    "Oyun bazı durumlarda otomatik duraklar\\n(bunu seçenekler menüsünden\\nkapatabilirsiniz)."
+  ],
+  [
+    "help_power_text_pc_add",
+    "Güç eklemek için\\nsol tıklayın."
+  ],
+  [
+    "help_power_text_pc_remove",
+    "Gücü azaltmak için\\nsağ tıklayın."
+  ],
+  [
+    "help_power_text_ipad_1",
+    "Sistem gücünü artırmak/azaltmak için\\nparmağınızı yukarı/aşağı sürükleyin."
+  ],
+  [
+    "help_power_text_ipad_2",
+    "Sistemi besleyecek kadar\\nreaktör gücü bulunmalıdır."
+  ],
+  [
+    "help_weapons_text_pc_power",
+    "Bir silaha güç vermek\\niçin sol tıklayın."
+  ],
+  [
+    "help_weapons_text_pc_activate",
+    "Etkinleştirmek için\\nyeniden sol tıklayın."
+  ],
+  [
+    "help_weapons_text_pc_target",
+    "Hedeflemek için\\ndüşman gemisine\\nsol tıklayın."
+  ],
+  [
+    "help_weapons_text_pc_bottom2",
+    "Sistem hasar alırsa ilk önce en\\nsağdaki öğenin gücü kesilir."
+  ],
+  [
+    "help_weapons_text_ipad_power",
+    "Silah\\nsistemine\\ndokunun."
+  ],
+  [
+    "help_weapons_text_ipad_activate",
+    "Silaha güç vermek için dokunun;\\netkinleştirmek için\\nyeniden dokunun."
+  ],
+  [
+    "help_weapons_text_ipad_target",
+    "Hedef odaya\\ndokunun."
+  ],
+  [
+    "help_weapons_text_ipad_autofire",
+    "Bir silaha iki kez dokunmak\\no silah için otomatik\\nateşi açar."
+  ],
+  [
+    "help_weapons_text_ipad_bottom1",
+    "Silahları/dronları sıralamak\\niçin dokunup sürükleyin."
+  ],
+  [
+    "help_weapons_text_ipad_bottom2",
+    "Sistem hasar alırsa\\nilk önce en üstteki öğenin\\ngücü kesilir."
+  ],
+  [
+    "fullscreen",
+    "Tam Ekran: \\1"
+  ],
+  [
+    "v_sync",
+    "Dikey Eşitleme: \\1"
+  ],
+  [
+    "frame_limit",
+    "Kare Sınırı: \\1"
+  ],
+  [
+    "dynamic_back",
+    "Dinamik Arka Planlar: \\1"
+  ],
+  [
+    "colorblind",
+    "Renk Körlüğü Modu: \\1"
+  ],
+  [
+    "event_choice",
+    "Olay seçeneği seçimi: \\1"
+  ],
+  [
+    "show_paths",
+    "Üzerine gelince işaret noktalarının yollarını göster: \\1"
+  ],
+  [
+    "show_paths_ipad",
+    "Dokununca işaret noktalarının yollarını göster: \\1"
+  ],
+  [
+    "achievement_popup",
+    "Başarım Bildirimleri: \\1"
+  ],
+  [
+    "window_focus",
+    "Pencere Odağına Göre Otomatik Duraklatma: \\1"
+  ],
+  [
+    "touch_autopause",
+    "Dokunma Komutunda Otomatik Duraklatma: \\1"
+  ],
+  [
+    "button_delete_profile",
+    "PROFİLİ\\nSİL"
+  ],
+  [
+    "stats_ranking",
+    "#\\1"
+  ],
+  [
+    "shipselect_type_suffix",
+    " \\1"
+  ],
+  [
+    "victory_ach_title",
+    "\\1 Zaferi"
+  ],
+  [
+    "victory_ach",
+    "\\1 gemisinin herhangi bir düzeniyle Amiral Gemisi'ni yenin"
+  ],
+  [
+    "quest_ach_title",
+    "\\1 Görevi"
+  ],
+  [
+    "quest_ach",
+    "\\1 gemisinin kilidini açan görevi tamamlayın"
+  ],
+  [
+    "achieved_with",
+    "\\1 ile kazanıldı (\\2)"
+  ],
+  [
+    "scorelist_score",
+    "PUAN      \\1"
+  ],
+  [
+    "scorelist_sector",
+    "SEKTÖR    \\1"
+  ],
+  [
+    "gameover_score",
+    "PUAN: \\1"
+  ],
+  [
+    "welcome_hangar_pc",
+    "Federasyon Hangarına hoş geldiniz!\\n\\nBurada geminizi seçebilir, ona ve mürettebatınıza ad verebilirsiniz. Şimdilik yalnızca Kerkenez'i kullanabilirsiniz, ama oynadıkça daha fazlasının kilidini açacaksınız.\\n\\nZorluk ayarını sağ üstten değiştirebilirsiniz. Yeniyseniz önce Kolay'ı denemek isteyebilirsiniz."
+  ],
+  [
+    "welcome_hangar_ipad",
+    "Federasyon Hangarına hoş geldiniz!\\n\\nBurada geminizi seçebilir, ona ve mürettebatınıza ad verebilirsiniz. Şimdilik yalnızca Kerkenez'i kullanabilirsiniz, ama oynadıkça daha fazlasının kilidini açacaksınız.\\n\\nZorluk ayarını ekranın sağ tarafından değiştirebilirsiniz. Yeniyseniz önce Kolay'ı denemek isteyebilirsiniz."
+  ],
+  [
+    "tutorial_list_open",
+    "Yeni bir geminin kilidini açtınız!\\n\\nMevcut gemilerinizi görmek ve daha fazlasını nasıl açacağınızı öğrenmek için LİSTE düğmesine tıklayın."
+  ],
+  [
+    "list_tutorial_2",
+    "Yeni bir geminin kilidini açmak için iki seçeneğiniz var:\\n\\nOyun dünyasında özel bir görev bulup tamamlayın. Bunlar genellikle 'anayurt' sektörlerinde başlar.\\n\\nYa da listedeki önceki gemiyle oyunu bitirerek sıradakini açın.\\n\\nAyrıntılar için herhangi bir geminin üzerine gelin!"
+  ],
+  [
+    "list_tutorial_2_ipad",
+    "Yeni bir geminin kilidini açmak için iki seçeneğiniz var:\\n\\nOyun dünyasında özel bir görev bulup tamamlayın. Bunlar genellikle 'anayurt' sektörlerinde başlar.\\n\\nYa da listedeki önceki gemiyle oyunu bitirerek sıradakini açın.\\n\\nAyrıntılar için herhangi bir gemiye dokunun!"
+  ],
+  [
+    "hangar_advanced_warning",
+    "ERİŞMEK İÇİN ADVANCED EDITION\\nİÇERİĞİNİ ETKİNLEŞTİRİN"
+  ],
+  [
+    "normal_text",
+    "Standart hurda ödülleri ve düşmanlar.\\n\\nPuanınıza yüzde 25 eklenir."
+  ],
+  [
+    "hard_text",
+    "Düşük hurda ödülleri ve daha zor düşmanlar.\\n\\nPuanınıza yüzde 50 eklenir."
+  ],
+  [
+    "ship_unlock_victory",
+    "\\1 gemisinin herhangi bir düzeniyle Amiral Gemisi'ni yenerek \\2 gemisinin kilidini açın"
+  ],
+  [
+    "ship_unlock_sector5",
+    "\\1 gemisinin herhangi bir düzeniyle beşinci sektöre ulaşarak \\2 gemisinin kilidini açın"
+  ],
+  [
+    "alt_unlock",
+    "Alternatif Açma Yolu: \\1"
+  ],
+  [
+    "alt_unlock_victory",
+    "\\1 gemisinin herhangi bir düzeniyle Amiral Gemisi'ni yenin"
+  ],
+  [
+    "alt_unlock_victory_locked",
+    "\\1 gemisinin herhangi bir düzeniyle Amiral Gemisi'ni yenin (kilitli)"
+  ],
+  [
+    "button_autofire_ipad",
+    "OTOMATİK\\nATEŞ"
+  ],
+  [
+    "door_close_all",
+    "TÜMÜNÜ\\nKAPAT"
+  ],
+  [
+    "door_open_all",
+    "TÜMÜNÜ\\nAÇ"
+  ],
+  [
+    "paused_text",
+    "Devam etmek için \\1 tuşuna basın"
+  ],
+  [
+    "warning_solar_flare",
+    "YILDIZ PARLAMASI\\nYAKLAŞIYOR!"
+  ],
+  [
+    "warning_ion_pulse",
+    "İYON DARBESİ\\nYAKLAŞIYOR!"
+  ],
+  [
+    "warning_pds_locked",
+    "ASB HEDEFE\\nKİLİTLENDİ!"
+  ],
+  [
+    "warning_power_surge",
+    "GÜÇ PATLAMASI\\nTESPİT EDİLDİ"
+  ],
+  [
+    "warning_intruders",
+    "DAVETSİZ MİSAFİRLER\\nTESPİT EDİLDİ"
+  ],
+  [
+    "warning_no_enemy_ship",
+    "DÜŞMAN\\nGEMİSİ\\nYOK"
+  ],
+  [
+    "warning_no_power",
+    "YETERLİ\\nGÜÇ\\nYOK"
+  ],
+  [
+    "warning_no_power_ipad",
+    "GÜÇ\\nÇOK\\nDÜŞÜK"
+  ],
+  [
+    "warning_system_broken",
+    "SİSTEM\\nBOZUK"
+  ],
+  [
+    "warning_needs_upgrade",
+    "SİSTEM\\nGELİŞTİRMESİ\\nGEREKİYOR"
+  ],
+  [
+    "warning_no_system_power",
+    "YETERLİ SİSTEM\\nGÜCÜ YOK"
+  ],
+  [
+    "warning_super_shield_mind",
+    "SÜPER\\nKALKANLAR\\nZİHİN KONTROLÜNÜ\\nENGELLİYOR"
+  ]
+]

@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "job": "review-ar-005",
+  "reviewerSession": "01a17447-1a62-7cf1-90c3-d7ec152e9e35",
+  "reviewerIdentity": "Fresh independent CLI reviewer review-ar-005, distinct from author/repair sessions; exact diff-003 delta with verified prior independent evidence retained.",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "locale": "ar",
+  "status": "clean",
+  "completedUtc": "2026-10-25T18:37:48.872313+00:00",
+  "sourceUnits": 5496,
+  "authorFullSemanticReviewedUnits": 5496,
+  "assignedClosureUnits": 2590,
+  "assignedReviewUnits": 2227,
+  "independentReviewedUnits": 2227,
+  "remainingAssignedUnits": 0,
+  "retainedUnchangedIndependentClosureUnits": 363,
+  "semanticDeltaReviewedUnits": 232,
+  "correctedReviewedUnits": 17,
+  "mandatoryRegressionReviewedUnits": 2005,
+  "readReceiptCount": 63,
+  "actualContextRootsRead": 446,
+  "allPacketContextRootsCoveredWithVerifiedPriorReads": 688,
+  "reviewedIds": "localization/ar/audit/independent-001/delta-003/reviewed-ids.txt",
+  "reviewedIdsSha256": "a7147e3096e0a4478a6e20b967889d3ff1b810c542a9ccbc917b4b9a569d8383",
+  "unreadIds": "localization/ar/audit/independent-001/delta-003/unread-ids.txt",
+  "unreadIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "evidenceDirectory": "localization/ar/audit/independent-001/delta-003",
+  "evidenceManifestSha256": "6de007eaed4b830e32b44d03d3f25cc802687d3426c00976d0805187161983d0",
+  "proposals": "localization/ar/audit/independent-001/delta-003/proposals.json",
+  "proposalCount": 0,
+  "closureRecipeFindingCount": 0,
+  "unresolvedFindings": [],
+  "sourceGlossaryArtifactClosureHashes": {
+    "localization/ar/audit/diff-003/manifest.json": "89eaaba6d25ce37f667f2ccbf461ce075ba80e696be8afcf0498c78bd9f608f0",
+    "localization/ar/audit/diff-003/review-ids.txt": "a7147e3096e0a4478a6e20b967889d3ff1b810c542a9ccbc917b4b9a569d8383",
+    "localization/ar/audit/diff-003/delta-review-rows.jsonl": "e6f59e8781d45b9ba7e80018cfb6a639023cb4a9db3bef944ca4e04940ca2d89",
+    "localization/ar/audit/diff-003/context-xml.jsonl": "288d286fa9d7c955994d1b9536e5a94ae5c7cdcbfdff8adc31517622859fa550",
+    "localization/ar/audit/diff-003/scalar-source-xml-context.jsonl": "d3f5b2d0a08652cbb4d4b282b76e098ca2fe31b7017ebb3bd14b698752f6e35c",
+    "localization/ar/generated/manifest.json": "c45139d0ae3add46e9f7ada8acf1fed0faddbde7316c6c058da295e73656b47e",
+    "localization/ar/generated/corpus.jsonl": "f4039a5c656174ae98237c952e35458445325299480be65cfba2e384eb302856",
+    "localization-assets/english.jsonl": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+    "localization-assets/platform-macos.jsonl": "076f1a1f933a915078313ccdaa75e11b2252660b4d025c3ce28b0caf9a5e7918",
+    "localization/glossary/en.json": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7",
+    "localization/glossary/locales/ar.json": "6bcd6cf0a4e3b5f00c529018cfb34fb09713c71b8b743e5ba141fe7b0f8fd5f1",
+    "localization-assets/special-scenes-supplement-001.json": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+    "localization/ar/special-scene-supplement-001.json": "52d9aa556a0a23a2e680674b246d59e6cce807560964d7e1f4b9816d399b238c",
+    "localization-assets/fields.jsonl": "aaa7a5aa9eeac98f5bcea89e68d5eb821444e8a10be536c76f75ba22ce6568ba",
+    "localization-assets/source-topology.json": "dbc138ff287a228a8a96376b73d02527b4be19a5ccc8c2040821f5a6fcd6a4a1",
+    "localization-assets/regression-catalog.json": "26bfe7303c564de558399d5a7f0513ac170888c31052a0567f4f23a4126b220a",
+    "localization/ar/special-scene-decisions.json": "b3ba2ea31cf1a7e3eecd51ca8a48cf356513b190e410c6a563406e44eeebfa7c",
+    "localization/ar/author-result.json": "a8cd1ff7374e9b6f36b7d967d1e30d8a838130d9b859d03b43d86b9907c61582",
+    "localization/ar/audit/diff-003/closure-ids.txt": "b0200da4ac4512f4d5875282d4d68319915a87bc89bf8d3ebd3754df0a4a2242",
+    "localization/ar/audit/diff-003/delta-ids.txt": "ad28b8b18afbbf3824cd49bb8ff1a924cb979634d1acd07f02c11223b6dae14e",
+    "localization/ar/audit/diff-003/changed-ids.txt": "ab8faff77d4027e9810b9d91a521741f8781af978068730817d631421013b982",
+    "localization/ar/audit/diff-003/components/mandatory-regressions-ids.txt": "0da27bbc75183a919aecb7e8a342c364c55087247958f5cd07e8e8bd1005a3fb",
+    "localization/ar/audit/semantic-final-002.json": "1f5d6eaad66fc829e558cb6c20baacaa4f4680ad288455d0c577c40a1c451b0c",
+    "localization/ar/audit/semantic-001-completion/receipt.json": "76306a02b7dc99354a907b693686233b0e0ec80279e55f399ba9bf5384eb7fa7"
+  },
+  "generatedSnapshot": "b195529970219680a12d03cf9caba9a6d4b5755262fa19d0975c257c81daa803",
+  "generatedManifest": "localization/ar/generated-runs/b195529970219680a12d03cf9caba9a6d4b5755262fa19d0975c257c81daa803/manifest.json",
+  "generatedOutputFingerprints": {
+    "corpus.jsonl": {
+      "sha256": "f4039a5c656174ae98237c952e35458445325299480be65cfba2e384eb302856",
+      "bytes": 2038267
+    },
+    "platform-macos-ar.json": {
+      "sha256": "918f470e255cef0a4edea5c74dbe7f101f9d7d60dc88fcc4adad0917739ffb89",
+      "bytes": 138
+    },
+    "source-field-replacements/data/blueprints.xml": {
+      "sha256": "2cf4ed08d74810eb6e7bcf3e9ce7c67dfdd3cc57082590480ccbe783398b9a79",
+      "bytes": 135012
+    },
+    "source-field-replacements/data/dlcBlueprints.xml": {
+      "sha256": "5795f2cbebce26d990088ee92e88b7c8a0dd624bfe63246f0d9347155f65350a",
+      "bytes": 40640
+    },
+    "source-field-replacements/data/dlcEvents.xml": {
+      "sha256": "e367b45404fbd5409cd88c8eab5e85078a0a2be5bae1b4ce8b499c18b3b942a5",
+      "bytes": 6934
+    },
+    "source-field-replacements/data/events.xml": {
+      "sha256": "2fc42eed5478d68afda285d5aa23d049f3b62d7684cd08947d5f0b29157f0ca6",
+      "bytes": 99309
+    },
+    "source-field-replacements/data/events_pirate.xml": {
+      "sha256": "0d075e976297343f74befccc260696336060909fc6a2092e46d90b80d7e7d3f2",
+      "bytes": 14504
+    },
+    "source-field-replacements/data/events_ships.xml": {
+      "sha256": "732023c8d3c03186c1f81c6eac3503be9c93f324e0a767bc700816080dabf564",
+      "bytes": 51077
+    },
+    "source-field-replacements/data/nameEvents.xml": {
+      "sha256": "95cc7de750fe1119ae3367d7dbfc327dd67c379aa051e1e400ab9934ab557d36",
+      "bytes": 10379
+    },
+    "source-field-replacements/data/names.xml": {
+      "sha256": "f4d714b3e22b9deed532f4dd4fe17acc96acae76826d061524d53d6ac489e658",
+      "bytes": 46240
+    },
+    "source-field-replacements/data/newEvents.xml": {
+      "sha256": "2837b99bc32328fabd837e8818a2ea20a3872288f247216ffdf088055da05835",
+      "bytes": 61696
+    },
+    "source-field-replacements/data/text_achievements.xml": {
+      "sha256": "d8848b478b91d432dd478b2c59b0176b22a1aaf7f539b51fd42fc03f8caeec8b",
+      "bytes": 11902
+    },
+    "source-field-replacements/data/text_blueprints.xml": {
+      "sha256": "00377aa33e0b649c743d6f86bd180bda081f89b4e8109d4b1084d7c55e8f1818",
+      "bytes": 71697
+    },
+    "source-field-replacements/data/text_events.xml": {
+      "sha256": "257ad75d2d039cc156ed52e2a539518d135e6e4f21d079ab0f2c028df4544443",
+      "bytes": 737868
+    },
+    "source-field-replacements/data/text_misc.xml": {
+      "sha256": "f626d1ba6707100b32a482898dbecfeb7ce1bafcdfe9c49666ef1c2ef2d6d3f0",
+      "bytes": 111812
+    },
+    "source-field-replacements/data/text_sectorname.xml": {
+      "sha256": "e22cbf247410f6e03557b0dda97e197a3fca3ffbf5575cd915eca54e6dd9123f",
+      "bytes": 3197
+    },
+    "source-field-replacements/data/text_tooltips.xml": {
+      "sha256": "8624ab4fe0e6c84c2339309d766d4da405d50196ce7641f55c5be190d675b7b7",
+      "bytes": 10266
+    },
+    "source-field-replacements/data/text_tutorial.xml": {
+      "sha256": "4ff49e6cd839eaba3c96875469ebbf1e12e794814d32608dc92f122ebf407606",
+      "bytes": 17072
+    },
+    "text-ar.vnrevival.xml": {
+      "sha256": "d313b19301429343752ce26bf71391919edb03d2187002076bc258673deeeffd",
+      "bytes": 1002088
+    }
+  },
+  "staticChecks": "localization/ar/audit/independent-001/delta-003/static-checks.json",
+  "staticChecksStatus": "passed; validate, decisions-check, build, verify-export; unchanged input and artifact hashes",
+  "continuationEvidence": "localization/ar/audit/independent-001/delta-003/continuation.json",
+  "historicalIndependentEvidence": "localization/ar/audit/independent-001/manifest.json",
+  "historicalFindings": "Preserved with reasons in prior proposals and correction-002 adjudication; all 17 current accepted corrections independently read and accepted.",
+  "targetChangesThisReview": 0,
+  "runtime": "not-run",
+  "fonts": "not-run",
+  "visual": "not-run",
+  "release": "not-run",
+  "knownSourceUncertainty": "TH-SOURCE-001 adjudicated: preserve pinned English and XML controls; native effect unverified, not an unresolved owner decision.",
+  "limitations": "Static Arabic text acceptance only. RTL/bidi/shaping, native locale wiring and gameplay not tested. ZIP/installer/publication/Git integration not performed by this worker.",
+  "usage": "localization/ar/audit/independent-001/delta-003/usage.json",
+  "nextAction": "Coordinator verification and canonical Git integration"
+}

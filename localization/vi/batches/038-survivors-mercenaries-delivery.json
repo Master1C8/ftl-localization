@@ -1,0 +1,338 @@
+[
+  [
+    "event_MADMAN_1_c0_clone",
+    "May thay, khoang nhân bản có thể hồi sinh thủy thủ của bạn."
+  ],
+  [
+    "event_MADMAN_1_text",
+    "Khi trở lại quỹ đạo, người đàn ông ngày càng hung bạo. Cuối cùng, anh ta tấn công thủy thủ đoàn và giết được một người trước khi bạn khống chế được anh ta."
+  ],
+  [
+    "event_MADMAN_2_text",
+    "Anh ta có vẻ khá lên rất nhiều khi trở về tàu. Có lẽ phải mất một thời gian anh ta mới thực sự khỏe lại, nhưng trong lúc đó, anh ta có vẻ vui lòng phục vụ trong thủy thủ đoàn của bạn."
+  ],
+  [
+    "event_MADMAN_3_text",
+    "Việc trở lại không gian khiến anh ta kinh hãi. Anh ta phát điên và suýt làm thủng mạn tàu bạn bằng thuốc nổ tự chế để cố \"thoát khỏi nhà tù kim loại này.\" Anh ta chết trong vụ nổ."
+  ],
+  [
+    "event_MADMAN_4_c2_choice",
+    "(Phòng Y Tế Cải Tiến) Nhanh chóng đưa anh ta đến phòng y tế."
+  ],
+  [
+    "event_MADMAN_4_c2_text",
+    "Phòng y tế cải tiến đã cứu sống được anh ta. Sau một lúc, anh ta hồi phục rõ rệt và nói: \"Tôi thực sự tưởng mình chết chắc rồi... Mấy ngày nay tôi chưa ăn gì. Bạn có phiền nếu tôi ở lại trên tàu không?\""
+  ],
+  [
+    "event_MADMAN_4_c3_choice",
+    "(Khoang Nhân Bản Cải Tiến) Nhanh chóng đăng ký anh ta vào khoang nhân bản."
+  ],
+  [
+    "event_MADMAN_4_c3_text",
+    "Phản ứng nhanh của bạn giúp Khoang Nhân Bản hồi sinh anh ta sau khi chết. Bước ra khỏi máy, anh ta nói: \"Sao tôi còn sống? Chẳng phải tôi vừa hấp hối trên một tàu con thoi sao? Công nghệ đúng là đã thay đổi nhiều.\""
+  ],
+  [
+    "event_MADMAN_4_text",
+    "Có vẻ sức khỏe của anh ta tệ hơn chúng ta tưởng ban đầu. Anh ta gục xuống trên đường lên tàu. Xem chừng anh ta không qua khỏi..."
+  ],
+  [
+    "event_MADMAN_SLUG_1_text",
+    "Bạn đưa tàu lại gần. Thủy thủ Sên rơi vào trạng thái như xuất thần trong 1 đến 2 giây rồi nhanh chóng tỉnh lại. Thủy thủ nói: \"Tâm trí người này rõ ràng bất ổn. Tốt nhất là chúng ta sẽ để họ yên.\""
+  ],
+  [
+    "event_MADMAN_SLUG_2_text",
+    "Bạn đưa tàu lại gần. Sau một lúc ngừng lại, thủy thủ Sên nói rằng người đó có tâm trí ổn định và ý định tốt. Bạn mời người đó gia nhập thủy thủ đoàn và được nhận lời đầy cảm kích."
+  ],
+  [
+    "event_MANTIS_LANDING_PARTY_LEAVE_1_text",
+    "Khi bạn cố rời đi, một đội tuần tra phát hiện ra bạn. Còi báo động rú lên quanh trại và con tàu tiến vào tấn công!"
+  ],
+  [
+    "event_MANTIS_LANDING_PARTY_LEAVE_2_text",
+    "Hẳn họ đang mải dựng trại, vì bạn đã đi đủ xa để thử nhảy mà không bị phát hiện."
+  ],
+  [
+    "event_MERCENARY_WORK_LIST_1_c1_choice",
+    "Đồng ý giải cứu cửa hàng."
+  ],
+  [
+    "event_MERCENARY_WORK_LIST_1_c1_text",
+    "Họ truyền tọa độ ụ tàu không gian."
+  ],
+  [
+    "event_MERCENARY_WORK_LIST_1_c2_choice",
+    "Từ chối."
+  ],
+  [
+    "event_MERCENARY_WORK_LIST_1_c2_text",
+    "Họ tiếc nuối chấp nhận quyết định của bạn."
+  ],
+  [
+    "event_MERCENARY_WORK_LIST_1_text",
+    "\"Một ụ tàu không gian đang bị Quân Nổi Dậy tấn công. Dù ụ tàu này... về mặt kỹ thuật... là bất hợp pháp theo luật của họ, nó rất quan trọng với việc buôn bán của chúng tôi. Chúng tôi sẽ trả bạn nhiên liệu và phế liệu nếu bạn hứa cứu họ.\""
+  ],
+  [
+    "event_MERCENARY_WORK_LIST_2_c1_choice",
+    "Chấp nhận."
+  ],
+  [
+    "event_MERCENARY_WORK_LIST_2_c1_text",
+    "\"Nhớ đừng cho họ nổ tung đấy!\" Họ lo lắng nói rồi chỉ bạn đến một mặt trăng gần đó. Bạn tìm thấy tàu hải tặc đậu ở đó. Vừa thấy bạn, họ lập tức nói: \"Tiền hay mạng!\" Hẳn họ mới vào nghề."
+  ],
+  [
+    "event_MERCENARY_WORK_LIST_2_c2_text",
+    "\"Được thôi. Nhưng tôi chẳng biết phải làm gì với họ nữa...\" Bạn chuẩn bị nhảy khỏi khu vực này."
+  ],
+  [
+    "event_MERCENARY_WORK_LIST_2_text",
+    "\"Một số bạn bè chúng tôi đã làm hải tặc trong cảnh hỗn loạn của chiến tranh gần đây. Chúng tôi muốn bạn 'thuyết phục' họ rằng đó là quyết định sai lầm bằng cách đánh cho tàu họ hư hại nặng. Chúng tôi sẽ trả hậu hĩnh, miễn là bạn không giết hết họ.\""
+  ],
+  [
+    "event_MERCENARY_WORK_START_c1_choice",
+    "Nghe đề nghị của họ."
+  ],
+  [
+    "event_MERCENARY_WORK_START_c2_choice",
+    "Từ chối."
+  ],
+  [
+    "event_MERCENARY_WORK_START_text",
+    "Một khu định cư lập tức liên lạc với bạn: \"Xin chào các lữ khách. Tàu của bạn có vẻ được trang bị để chiến đấu... Bạn có muốn làm chút việc đánh thuê không?\""
+  ],
+  [
+    "event_MERCENARY_c1_choice",
+    "Thuê lính đánh thuê cầm chân Quân Nổi Dậy."
+  ],
+  [
+    "event_MERCENARY_c1_text",
+    "Tàu đánh thuê ngụy trang dấu vết cú nhảy cho giống tàu bạn rồi nhảy theo hướng ngược lại. Điều này hẳn sẽ khiến Quân Nổi Dậy phải mò mẫm."
+  ],
+  [
+    "event_MERCENARY_c2_choice",
+    "Thuê lính đánh thuê trinh sát khu vực."
+  ],
+  [
+    "event_MERCENARY_c2_text",
+    "Bản đồ của bạn đã được cập nhật."
+  ],
+  [
+    "event_MERCENARY_c3_choice",
+    "Giao chiến với con tàu."
+  ],
+  [
+    "event_MERCENARY_c3_text",
+    "Lính đánh thuê còn tệ hơn Quân Nổi Dậy. Cách hành xử danh dự duy nhất là giao chiến với tàu đánh thuê."
+  ],
+  [
+    "event_MERCENARY_c4_choice",
+    "Bạn không cần dịch vụ của người này."
+  ],
+  [
+    "event_MERCHANT_DELIVER_BLUFF_LIST_1_c1_choice",
+    "Chấp nhận đề nghị mới."
+  ],
+  [
+    "event_MERCHANT_DELIVER_BLUFF_LIST_1_c2_choice",
+    "Rời đi."
+  ],
+  [
+    "event_MERCHANT_DELIVER_BLUFF_LIST_1_text",
+    "\"Được rồi, tôi chỉ vờ thế thôi. Tôi sẽ trả đủ giá.\""
+  ],
+  [
+    "event_MERCHANT_DELIVER_BLUFF_LIST_2_text",
+    "Thương nhân hậm hực ngắt liên lạc."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_1_c1_choice",
+    "Ghép bến với trạm và điều tra."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_1_c2_choice",
+    "Mặc kệ trạm."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_1_c3_choice",
+    "(Drone Chống Người) Dùng một Drone Chống Người để điều tra."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_1_text",
+    "Bạn tìm thấy trạm nghiên cứu nhỏ và phát hiện trạm đang phát tín hiệu cầu cứu. Kỳ lạ thay, không ai đáp lại lời gọi của bạn."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c1_choice",
+    "Chấp nhận khoản thù lao ít ỏi."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c1_text",
+    "Bạn giao linh kiện rồi nhận tiền công."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c2_choice",
+    "Từ chối và giữ lại linh kiện drone."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c3_c1_choice",
+    "Chấp nhận đề nghị mới."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c3_c2_choice",
+    "Rời đi."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c3_choice",
+    "(Điều Khiển Tâm Trí) Thuyết phục ông ta rằng ông ta đang 'không công bằng'."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c3_text",
+    "\"Tôi đang không công bằng. Bạn đã làm xong việc và linh kiện đã đến nơi nguyên vẹn. Đây là khoản tiền đã thỏa thuận.\""
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c4_choice",
+    "(Vũ Khí) Giữ im lặng nhưng cấp năng lượng cho vũ khí."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c4_text",
+    "\"Bạn có lý đấy. Bạn đã đi cả chặng đường đến đây để đáp ứng yêu cầu của chúng tôi, bất chấp... tình huống khó khăn hẳn đã khiến bạn chậm trễ đến vậy. Đây, chúng tôi còn thưởng thêm cho những bất tiện mà hẳn bạn đã phải chịu...\""
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_text",
+    "Bạn tìm thấy trạm và họ lập tức đáp lời gọi: \"Mãi mới đến! Giờ chúng tôi gần như chẳng cần mấy thứ này nữa... Tôi không trả đủ giá đâu, cầm lấy chỗ này rồi để hàng vào kho của chúng tôi.\""
+  ],
+  [
+    "event_MERCHANT_DELIVER_text",
+    "Bạn đến địa điểm thương nhân đã chỉ. Bạn cần giao linh kiện drone cho một trạm ở đây."
+  ],
+  [
+    "event_STRANDED_1_c1_choice",
+    "Mời anh ta gia nhập thủy thủ đoàn."
+  ],
+  [
+    "event_STRANDED_1_c2_choice",
+    "Đưa anh ta về với gia đình trên một hành tinh gần đó trong hệ sao này."
+  ],
+  [
+    "event_STRANDED_1_text",
+    "Bạn tìm thấy một thuộc địa có vẻ vừa bị tấn công. Khảo sát cảnh tan hoang, bạn tìm được một người sống sót duy nhất."
+  ],
+  [
+    "event_STRANDED_2_c1_choice",
+    "Đưa anh ta về tàu, hy vọng tìm được người giúp anh ta."
+  ],
+  [
+    "event_STRANDED_2_c2_choice",
+    "Để kẻ điên tiếp tục nói nhảm, không đáng mạo hiểm vì anh ta."
+  ],
+  [
+    "event_STRANDED_2_c3_choice",
+    "(Phòng Y Tế Cải Tiến) Đưa anh ta đến phòng y tế."
+  ],
+  [
+    "event_STRANDED_2_c3_text",
+    "Trong phòng y tế, hệ thống có thể phục hồi cơ thể và khắc phục một phần tổn thương não của anh ta. Khi tỉnh lại, anh ta nói: \"Tôi thấy mình gần như trở lại là tôi ngày trước... Cảm ơn bạn. Xin cho tôi phục vụ trên tàu.\""
+  ],
+  [
+    "event_STRANDED_2_c4_choice",
+    "(Phòng Y Tế Nâng Cao) Đưa anh ta đến phòng y tế."
+  ],
+  [
+    "event_STRANDED_2_c4_text",
+    "Trong phòng y tế nâng cao, hệ thống có thể xác định và giảm thiểu sang chấn do ở một mình quá lâu. Khi tỉnh lại, anh ta nói: \"Tôi không biết đền đáp bạn thế nào, tôi thấy như trẻ lại 10 tuổi... Hãy để tôi phục vụ trên tàu.\""
+  ],
+  [
+    "event_STRANDED_2_c5_choice",
+    "(Thủy Thủ Sên) \"Thưa thuyền trưởng, xin để tôi xem xét sức khỏe tinh thần của người đó.\""
+  ],
+  [
+    "event_STRANDED_2_text",
+    "Bạn tìm thấy một người đàn ông sống một mình trong hang. Nhìn xác tàu của anh ta, có vẻ anh ta đã ở đây nhiều năm. Anh ta trông khỏe mạnh, nhưng trạng thái tinh thần thì đáng lo."
+  ],
+  [
+    "event_STRANDED_BEACON_c1_choice",
+    "Xuống bề mặt để điều tra."
+  ],
+  [
+    "event_STRANDED_BEACON_c2_choice",
+    "Bỏ qua tín hiệu."
+  ],
+  [
+    "event_STRANDED_BEACON_text",
+    "Có vẻ tín hiệu cầu cứu phát ra từ bề mặt một mặt trăng gần đó. Cảm biến bắt được một dạng sống duy nhất."
+  ],
+  [
+    "event_STRANDED_CHARLIES_1_text",
+    "Anh ta nói trước khi mắc kẹt đã từng vận hành vũ khí. Anh ta vui vẻ đề nghị phục vụ một thời gian để đổi lấy việc 'rời khỏi hòn đá đó'."
+  ],
+  [
+    "event_STRANDED_CHARLIES_2_text",
+    "Anh ta nói trước khi mắc kẹt đã từng vận hành khiên. Anh ta vui vẻ đề nghị phục vụ một thời gian để đổi lấy việc 'rời khỏi hòn đá đó'."
+  ],
+  [
+    "event_STRANDED_CHARLIES_3_text",
+    "Anh ta nói trước khi mắc kẹt đã từng lái tàu. Anh ta vui vẻ đề nghị phục vụ một thời gian để đổi lấy việc 'rời khỏi hòn đá đó'."
+  ],
+  [
+    "event_STRANDED_CHARLIES_4_text",
+    "Anh ta nói trước khi mắc kẹt đã từng làm kỹ sư. Anh ta vui vẻ đề nghị phục vụ một thời gian để đổi lấy việc 'rời khỏi hòn đá đó'."
+  ],
+  [
+    "event_STRANDED_CHARLIES_5_text",
+    "Anh ta nói trước khi mắc kẹt đã từng là lính bộ binh. Anh ta vui vẻ đề nghị phục vụ một thời gian để đổi lấy việc 'rời khỏi hòn đá đó'."
+  ],
+  [
+    "event_STRANDED_CHARLIES_6_text",
+    "Anh ta nói trước khi mắc kẹt đã từng làm thợ đóng tàu. Anh ta vui vẻ đề nghị phục vụ một thời gian để đổi lấy việc 'rời khỏi hòn đá đó'."
+  ],
+  [
+    "ship_MANTIS_LANDING_PARTY_deadCrew_text",
+    "Giải quyết xong tàu tuần tra, bạn vội rời đi. Chẳng bao lâu nữa các tàu khác sẽ đuổi kịp."
+  ],
+  [
+    "ship_MANTIS_LANDING_PARTY_destroyed_text",
+    "Phá hủy xong tàu tuần tra, bạn vội rời đi. Chẳng bao lâu nữa các tàu khác sẽ đuổi kịp."
+  ],
+  [
+    "text_MERCENARY_1",
+    "Bạn tìm thấy lính đánh thuê đang nhận việc tại Điểm Hiệu này. Đôi khi, những kỹ năng đặc biệt của họ có thể hữu ích."
+  ],
+  [
+    "text_MERCENARY_2",
+    "Lính đánh thuê gọi bạn: \"Xin chào, bạn hiền! Chúng tôi đã nghe về nhiệm vụ của bạn và đến đây để cung cấp những dịch vụ đáng giá.\""
+  ],
+  [
+    "text_MERCENARY_3",
+    "Một tàu mang dấu hiệu hải tặc đang bay quanh hành tinh gần đó. Bạn nhận được lời gọi: \"Có giá xứng đáng thì chuyện gì cũng làm được.\""
+  ],
+  [
+    "text_MERCENARY_4",
+    "Thuyền trưởng tàu này quả quyết có thể cung cấp 'dịch vụ' miễn là bạn có phế liệu."
+  ],
+  [
+    "text_MERCENARY_5",
+    "Giờ đây lính đánh thuê tràn khắp thiên hà, biết rằng những dịch vụ không mấy hợp pháp của họ rất được cần đến trong thời kỳ bất ổn này. Một tàu đánh thuê đang chờ ở điểm hiệu này và gọi bạn."
+  ],
+  [
+    "text_MERCENARY_6",
+    "Một tàu gọi bạn: \"Thưa quý vị! Có vẻ bạn đang gặp chút rắc rối với Quân Nổi Dậy. Tôi muốn giúp, nhưng không kham nổi chi phí bảo dưỡng đống sắt vụn đang lái này... có lẽ chúng ta có thể thỏa thuận?\""
+  ],
+  [
+    "ship_SQUAT_PIRATE_MERCENARY_destroyed_text",
+    "Đám hải tặc tập sự đều đã chết, bạn nghĩ tốt nhất đừng trở lại khu định cư... Bạn chuẩn bị nhảy."
+  ],
+  [
+    "ship_SQUAT_PIRATE_MERCENARY_surrender_c1_choice",
+    "Tha mạng cho họ rồi trở về khu định cư."
+  ],
+  [
+    "ship_SQUAT_PIRATE_MERCENARY_surrender_c1_text",
+    "Sau khi khiến đám hải tặc từ bỏ nghề này, bạn trở về khu định cư. \"Cảm ơn bạn, họ đã về trước bạn rồi. Tôi nghĩ chúng tôi không cần thứ này nữa.\""
+  ],
+  [
+    "ship_SQUAT_PIRATE_MERCENARY_surrender_c2_choice",
+    "Quên lời hứa đi, chúng phải chết!"
+  ],
+  [
+    "ship_SQUAT_PIRATE_MERCENARY_surrender_text",
+    "Họ gọi tàu bạn: \"Bạn thắng rồi! Chúng tôi không hợp với việc này!\""
+  ]
+]

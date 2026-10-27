@@ -1,0 +1,186 @@
+[
+  [
+    "event_REBEL_AUTO_PDS_c1_choice",
+    "Felkészülünk a harcra."
+  ],
+  [
+    "event_REBEL_AUTO_PDS_c2_choice",
+    "(Egyszerű rendszerfeltörés) Megzavarjuk a hajóelhárító üteg célzását."
+  ],
+  [
+    "event_REBEL_AUTO_PDS_c2_text",
+    "Gyenge pontot veszel észre a célzóműholdakban. Legénységed egy feltörődrónt indít, amely időről időre megzavarja az ASB célbefogási jelét. Most már időnként a lázadó hajóra is tüzelnie kellene."
+  ],
+  [
+    "event_REBEL_AUTO_PDS_c3_choice",
+    "(Fejlett rendszerfeltörés) Felülbíráljuk az ASB célpontját."
+  ],
+  [
+    "event_REBEL_AUTO_PDS_c3_text",
+    "Gyenge pontot veszel észre a célzóműholdakban. Legénységed egy továbbfejlesztett feltörődrónt indít, amely felülírja az ASB célbefogását. Most már a lázadó hajóra fog tüzelni!"
+  ],
+  [
+    "event_REBEL_PDS_c1_choice",
+    "Felkészülünk a harcra."
+  ],
+  [
+    "event_REBEL_PDS_c2_choice",
+    "(Egyszerű rendszerfeltörés) Megzavarjuk a hajóelhárító üteg célzását."
+  ],
+  [
+    "event_REBEL_PDS_c2_text",
+    "Gyenge pontot veszel észre a célzóműholdakban. Legénységed egy feltörődrónt indít, amely megzavarja a hajóelhárító üteg célzómátrixát. Most már a lázadó hajóra is tüzelnie kellene."
+  ],
+  [
+    "event_REBEL_PDS_c3_choice",
+    "(Fejlett rendszerfeltörés) Felülírjuk a hajóelhárító üteg célpontját."
+  ],
+  [
+    "event_REBEL_PDS_c3_text",
+    "Gyenge pontot veszel észre a célzóműholdakban. Legénységed egy továbbfejlesztett feltörődrónt indít, amely felülírja a hajóelhárító üteg célzómátrixát. Most már a lázadó hajóra fog tüzelni!"
+  ],
+  [
+    "event_STORE_REBELSIDE_SEARCH_1_text",
+    "Egyetlen üzletet találsz, amely válaszol a hívásaidra: „Ne nyissatok széles sávú csatornát. Eladunk nektek, de nem akarjuk felhívni magunkra a figyelmet.”"
+  ],
+  [
+    "event_STORE_REBELSIDE_SEARCH_2_text",
+    "Hiába keresel baráti piacot, ám egy idő után kis sikló közeledik. Néhány készletet bocsátanak ki felétek ezzel az üzenettel: „Nem mindannyian vagyunk a lázadó flotta barátai. Tartsatok ki.”"
+  ],
+  [
+    "event_STORE_REBELSIDE_SEARCH_3_text",
+    "Úgy tűnik, rossz személynél érdeklődtél üzlet után. Megszólalnak a riasztók, és egy feléd közeledő, támadásra készülő automata lázadó hajót észlelsz."
+  ],
+  [
+    "event_STORE_REBELSIDE_c1_choice",
+    "Megnézzük, valamelyik üzlet hajlandó-e eladni nekünk."
+  ],
+  [
+    "event_STORE_REBELSIDE_c2_choice",
+    "Távozunk."
+  ],
+  [
+    "event_STORE_REBELSIDE_c2_text",
+    "Úgy döntesz, jobb nem kísérteni a szerencsét, és továbbállsz."
+  ],
+  [
+    "event_STORE_REBELSIDE_c3_choice",
+    "(Elmeirányítás) Megváltoztatjuk a bemondó véleményét."
+  ],
+  [
+    "event_STORE_REBELSIDE_c3_text",
+    "Megkeresed a közlemény forrását, és „meggyőzöd” a beszélőt, hogy vonja vissza korábbi kijelentését. Remélhetőleg lesz elég időd vásárolni, mielőtt rájön, mi is történt vele."
+  ],
+  [
+    "event_STORE_REBELSIDE_c4_choice",
+    "(Továbbfejlesztett elmeirányítás) Megváltoztatjuk a bemondó véleményét."
+  ],
+  [
+    "event_STORE_REBELSIDE_c4_text",
+    "Megkeresed a közlemény forrását, és „meggyőzöd” a beszélőt, hogy vonja vissza korábbi kijelentését. Ráadásul bocsánatkérésül ingyenes készleteket ajánl fel. Remélhetőleg lesz elég időd vásárolni, mielőtt rájön, mi is történt vele."
+  ],
+  [
+    "event_STORE_REBELSIDE_c5_choice",
+    "(Fejlett elmeirányítás) Megváltoztatjuk a bemondó véleményét."
+  ],
+  [
+    "event_STORE_REBELSIDE_c5_text",
+    "Megkeresed a közlemény forrását, és „meggyőzöd” a beszélőt, hogy vonja vissza korábbi kijelentését. Ráadásul bocsánatkérésül jelentős mennyiségű ingyenes készletet ajánl fel. Remélhetőleg lesz elég időd vásárolni, mielőtt rájön, mi is történt vele."
+  ],
+  [
+    "event_STORE_REBELSIDE_text",
+    "Egy nagy kereskedelmi állomásra bukkansz. Amint azonban közelebb érsz, figyelmeztetést küldenek a térség összes hajójának: „Ne álljatok szóba a föderációpártival. Mindenkit megbüntetünk, aki szembeszáll a lázadókkal.”"
+  ],
+  [
+    "text_PIRATE_PULSAR_TEXT_1",
+    "Az érzékelők megvadulnak, amikor egy közeli pulzárt észlelnek. Miközben az FTL-hajtómű újrakalibrálásával próbálkozol, egy kalóz lopakodik a hajódhoz, töltődő fegyverekkel. Készülj a harcra!"
+  ],
+  [
+    "text_PIRATE_PULSAR_TEXT_2",
+    "Érkezéskor egy pulzár tölti be a képernyőt. Egy kis sziluettet látsz elhaladni a csillag előtt. Mielőtt elgondolkodhatnál rajta, mi lehet az, megszólalnak a riasztók. Úgy tűnik, egy hajó tüzelési pozícióba tart!"
+  ],
+  [
+    "text_PIRATE_PULSAR_TEXT_3",
+    "Egy kis kutatóállomás kering a közeli pulzár körül. Nagyrészt elhagyatottnak tűnik, de amint szkennelési távolságba érsz, hirtelen energiajeleket észlelsz. Egy kis harci hajó indul az állomásról. Kalózok!"
+  ],
+  [
+    "text_REBEL_AUTO_PDS_TEXT_1",
+    "Amint megérkezel, több riasztó is megszólal. Egy ellenséges automata hajót észleltek, és egy hajóelhárító üteg tüzelni kezd. Ez nem sok jót ígér!"
+  ],
+  [
+    "text_REBEL_PDS_TEXT_1",
+    "Megdöbbenve fedezel fel egy lázadó előretolt bázist ezen a bolygón. Egy járőrhajó indul az elfogásodra, az érzékelők pedig jelzik, hogy egy hajóelhárító üteg tüzelésre készül. El kell tűnnünk innen!"
+  ],
+  [
+    "text_REBEL_PULSAR_TEXT_1",
+    "Egy lázadó kapitány jelenik meg a képernyőn. „Már azt hittem, örökre eldugott porfészkekben kell szolgálnunk. Most visszanyerhetem a parancsnokság kegyeit! Fegyvereket tölteni!”"
+  ],
+  [
+    "text_REBEL_PULSAR_TEXT_2",
+    "Egy kis lázadó kutatóállomás figyel egy pulzáló csillagot. Mielőtt reagálhatnál, egy lázadó hajó észrevesz, és támadni indul."
+  ],
+  [
+    "text_REBEL_PULSAR_TEXT_3",
+    "Egy ritkán használt jeladóhoz érkezel egy pulzár közelében. Hamarosan egy lázadó hajó is a közelbe ugrik. Úgy tűnik, harcolnod kell."
+  ],
+  [
+    "event_OVERRIDE_FEDERATION_BASE_ASSIST_1_text",
+    "A szektorba érkezve egy kis előőrsöt látsz, amelyet egy automata drón bombáz. Ez lehet az a föderációs bázis, amelyről beszéltek neked!"
+  ],
+  [
+    "event_OVERRIDE_FEDERATION_BASE_ASSIST_3_text",
+    "A szektorba érkezve azt látod, hogy több lázadó hajó lövi a föderációs előőrsöt. Közeledtedre azonban az előőrs beüzemeli hajóelhárító ütegét, és kiiktat két kisebb hajót. Lezúdulsz segíteni, és elintézed a kötelék vezérét."
+  ],
+  [
+    "event_OVERRIDE_FEDERATION_BASE_ASSIST_4_text",
+    "A szektorba érkezve egy kis föderációs előőrsöt látsz, amely hajóelhárító ütegével egy automata drónra tüzel. Más hajók törmelékei hevernek szerte a térségben. Úgy tűnik, a csata java már lezajlott. Közelebb mész segíteni."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_deadCrew_text",
+    "A legénység halott, így ócskavasnak bontod a hajót."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_destroyed_text",
+    "Ócskavasat gyűjtesz a roncsokból."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_escape_text",
+    "Miután végignézte köteléke pusztulását, úgy tűnik, a vezérük menekülőre fogná."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_gotaway_c1_text",
+    "A veszély elmúltával kapcsolatba lépsz a föderációs előőrssel. Így válaszolnak: „Felfedezték a helyzetünket! Vigyetek el mindent, amit tudtok, és kérünk, tegyétek ki a túlélőinket a következő állomáson.” Egy katona felajánlja, hogy veletek marad harcolni."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_gotaway_text",
+    "A lázadó hajó elugrott."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_LIST_1_text",
+    "Mielőtt ócskavasnak bontanád a felderítőt, jelentős mennyiségű adatot nyersz ki belőle a környező jeladókról."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_LIST_2_text",
+    "Rájössz, hogy a hajó beépített módszerrel figyelmezteti a lázadó flottát, ha találkozik a hajóddal. Hamis adatokat táplálsz bele a hollétetekről, amelyek egy időre lerázhatják a flottát."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_c1_choice",
+    "Megküzdünk a hajóval."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_c1_text",
+    "Bekapcsolod a fegyvereidet, amivel hamar felkelted a hajó figyelmét."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_c2_choice",
+    "Békén hagyjuk őket."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_c2_text",
+    "Bármilyen segítséget nyújthatna is a kiiktatott felderítő, nem éri meg érte megkockáztatni egy újabb lanius elleni harcot. Készülsz továbbindulni."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_text",
+    "Egy lanius hajóra bukkansz, amely épp egy lázadó automata felderítőt nyel el. Ha elijeszted a laniusokat, valószínűleg hasznát vehetnéd a felderítőnek."
+  ]
+]

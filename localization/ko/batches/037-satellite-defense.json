@@ -1,0 +1,18 @@
+[
+["event_DISTRESS_SATELLITE_DEFENSE_c1_c1_choice","멀리서 방어 시스템에 사격한다."],
+["event_DISTRESS_SATELLITE_DEFENSE_c1_c2_choice","(이온 무기) 방어 시스템을 무력화한다."],
+["event_DISTRESS_SATELLITE_DEFENSE_c1_c2_text","이온 무기로 포를 무력화해 수리팀이 고칠 시간을 벌어줍니다. 그들이 통신을 보내옵니다. \"저런 무기는 처음 보네요! 도와주셔서 감사합니다. 이 보상을 받아주세요.\""],
+["event_DISTRESS_SATELLITE_DEFENSE_c1_c3_choice","(은폐장) 은폐장을 이용해 시스템을 무력화한다."],
+["event_DISTRESS_SATELLITE_DEFENSE_c1_c3_text","함선의 은폐장으로 방어 시스템의 표적 고정을 막으려 합니다. 하지만 시스템을 안전하게 무력화하기 전에 은폐가 풀려 어쩔 수 없이 인공위성을 파괴합니다. 다친 사람은 없지만 그들은 당신의 해결 방식이 마음에 들지 않는 듯합니다."],
+["event_DISTRESS_SATELLITE_DEFENSE_c1_c4_choice","(개량 은폐장) 은폐장을 이용해 시스템을 무력화한다."],
+["event_DISTRESS_SATELLITE_DEFENSE_c1_c4_text","함선의 은폐장으로 방어 시스템의 표적 고정을 막습니다. 가까이 다가가 서둘러 시스템을 손상시키지 않고 무력화합니다. 깔끔한 작업은 아니었지만 그들은 고마워하며 보상을 줍니다."],
+["event_DISTRESS_SATELLITE_DEFENSE_c1_c5_choice","(고급 은폐장) 은폐장을 이용해 시스템을 무력화한다."],
+["event_DISTRESS_SATELLITE_DEFENSE_c1_c5_text","함선의 고급 은폐장 덕분에 문제없이 방어 시스템에 접근합니다. 가까이 다가가 시스템을 안전하게 무력화합니다. 그들은 도움에 감사를 표하며 보상을 줍니다."],
+["event_DISTRESS_SATELLITE_DEFENSE_c1_c6_choice","(엔지 선원) 조준 시스템을 원격으로 수리한다."],
+["event_DISTRESS_SATELLITE_DEFENSE_c1_c6_text","선원이 방어 AI의 오류를 원격으로 고쳐 수리팀이 다가가 작업을 마칠 수 있게 합니다. 정거장에서 감사 인사와 함께 보상을 줍니다."],
+["event_DISTRESS_SATELLITE_DEFENSE_c1_choice","돕겠다고 약속한다."],
+["event_DISTRESS_SATELLITE_DEFENSE_c1_text","가능한 방법을 생각해봅니다."],
+["event_DISTRESS_SATELLITE_DEFENSE_c2_choice","그냥 내버려 둔다."],
+["event_DISTRESS_SATELLITE_DEFENSE_c2_text","도와줄 수 없으므로 떠날 준비를 합니다."],
+["event_DISTRESS_SATELLITE_DEFENSE_text","조난 신호는 무인 행성 주위를 도는 작은 우주 정거장에서 나오고 있습니다. 인공위성 방어 시스템이 오작동해서 수리팀이 접근하면 사격을 받는다고 합니다. 그들은 시스템을 수리하거나 무력화해줄 도움을 찾고 있습니다."]
+]

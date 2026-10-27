@@ -1,0 +1,254 @@
+[
+  [
+    "event_CONTACT_PIRATE_SALESMAN_c1_choice",
+    "Ghép nối với con tàu."
+  ],
+  [
+    "event_CONTACT_PIRATE_SALESMAN_c2_choice",
+    "Có vẻ nguy hiểm, rời đi."
+  ],
+  [
+    "event_CONTACT_PIRATE_SALESMAN_c2_text",
+    "Ngay khi bạn bắt đầu cho tàu lùi lại, hải tặc để lộ vũ khí giấu kín rồi đuổi theo. Bạn sẽ phải chiến đấu với hắn để thoát!"
+  ],
+  [
+    "event_CONTACT_PIRATE_SALESMAN_c3_choice",
+    "(Sên) \"Thưa thuyền trưởng: Ta có thể ghép nối, nhưng tôi cảm thấy tốt hơn hết nên tính chuyện mua hàng...\""
+  ],
+  [
+    "event_CONTACT_PIRATE_SALESMAN_c4_choice",
+    "(Xâm Nhập) Vô hiệu hóa hệ thống vũ khí của họ trước khi ghép nối."
+  ],
+  [
+    "event_CONTACT_PIRATE_SALESMAN_c4_text",
+    "Bạn nhận được cuộc gọi ngay khi hệ thống Xâm Nhập hoàn tất: \"Ngươi đã làm gì vậy!? Không bao giờ tin được tàu Liên Bang! Đây, lấy “phí qua đường tiêu chuẩn” của ngươi đi. Đáng ra ta nên làm ăn ở nơi khác, đồ cặn bã.\""
+  ],
+  [
+    "event_CONTACT_PIRATE_SALESMAN_text",
+    "Con tàu đáp: \"Có chứ, chúng tôi có rất nhiều hàng! Lên tàu xem hàng nào!\""
+  ],
+  [
+    "event_DEMO_END_text",
+    "Chúc mừng, mô phỏng huấn luyện kết thúc tại đây! Trong bài học cuối, bạn sẽ trải nghiệm cảm giác bị một kẻ thù mạnh hơn tiêu diệt. Đây là phiên bản chưa hoàn thiện của con tàu mạnh nhất Hạm Đội Nổi Dậy, nhưng vẫn đủ sức phá hủy chiếc tàu bé mọn của bạn. Chúng tôi cũng đã tắt động cơ của bạn, nên đừng mất công cố chạy trốn."
+  ],
+  [
+    "event_DOCK_BOMB_SALESMAN_c1_choice",
+    "Mua ít tên lửa."
+  ],
+  [
+    "event_DOCK_BOMB_SALESMAN_c2_choice",
+    "Mua một bệ phóng bom."
+  ],
+  [
+    "event_DOCK_BOMB_SALESMAN_c3_choice",
+    "Mua một vũ khí tên lửa."
+  ],
+  [
+    "event_DOCK_BOMB_SALESMAN_c4_choice",
+    "Không mua gì."
+  ],
+  [
+    "event_DOCK_BOMB_SALESMAN_c4_text",
+    "\"Ồ, thật tiếc khi nghe vậy! Chúc thượng lộ bình an.\" Vừa quay lại bàn lái, một loạt vụ nổ làm rung chuyển tàu bạn. Tàu hải tặc đã cấp năng lượng cho vũ khí!"
+  ],
+  [
+    "event_DOCK_BOMB_SALESMAN_text",
+    "Một người thuộc loài Người mặc bộ đồ sang trọng đón bạn trên tàu. \"Chào mừng lên tàu của tôi! Chúng tôi chuyên đủ loại chất nổ, bạn có muốn mua loại nào không?\""
+  ],
+  [
+    "event_DOCK_DRONE_SALESMAN_c1_choice",
+    "Mua ít Linh Kiện Drone."
+  ],
+  [
+    "event_DOCK_DRONE_SALESMAN_c2_choice",
+    "Mua một bản thiết kế Drone."
+  ],
+  [
+    "event_DOCK_DRONE_SALESMAN_c3_choice",
+    "Mua một nâng cấp hệ thống Drone."
+  ],
+  [
+    "event_DOCK_DRONE_SALESMAN_c6_choice",
+    "Không mua gì."
+  ],
+  [
+    "event_DOCK_DRONE_SALESMAN_c6_text",
+    "\"Ồ, thật tiếc khi nghe vậy! Chúc thượng lộ bình an.\" Vừa quay lại bàn lái, một loạt vụ nổ làm rung chuyển tàu bạn. Tàu hải tặc đã cấp năng lượng cho vũ khí! Bạn nhận được thông điệp: \"Thuyền trưởng không nên làm mất thời gian của người khác!\""
+  ],
+  [
+    "event_DOCK_DRONE_SALESMAN_text",
+    "Một người thuộc loài Người mặc bộ đồ sang trọng đón bạn trên tàu. \"Chào mừng lên tàu của tôi! Chúng tôi chuyên đủ loại drone, bạn có muốn mua loại nào không?\""
+  ],
+  [
+    "event_EMPTY_STATION2_CLONE_1_text",
+    "Bản sao nhân bản vô cùng bối rối, nhưng bình tĩnh lại sau khi bạn cố giải thích tình hình. Không còn lựa chọn nào khác, bản sao đề nghị làm việc trên tàu bạn một thời gian."
+  ],
+  [
+    "event_EMPTY_STATION2_CLONE_2_text",
+    "Bản sao nhân bản vô cùng bối rối, nhưng có vẻ chấp nhận hoàn cảnh mới. Không còn lựa chọn nào khác, bản sao đề nghị làm việc trên tàu bạn một thời gian."
+  ],
+  [
+    "event_EMPTY_STATION2_CLONE_3_text",
+    "Bản sao nhân bản xuất hiện trong cơn điên cuồng và không chịu bình tĩnh lại. Bạn không có lựa chọn nào ngoài chiến đấu."
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_1_text",
+    "Khi đến gần, bạn thấy rõ trạm chỉ là một cái vỏ rỗng. Những vật liệu hữu ích đã bị lấy hết từ lâu."
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_2_text",
+    "Bạn thận trọng tiến đến nhưng không phát hiện nguy hiểm. Có vẻ đây từng là một trạm dừng chân nhỏ, đã bị bỏ hoang một thời gian. Bạn lấy chút nhu yếu phẩm ít ỏi tìm được."
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_3_text",
+    "Quan sát kỹ hơn cho thấy một phần lớn vỏ trạm dường như đã bị phá hủy. Bạn lấy chút nhu yếu phẩm ít ỏi tìm được."
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_4_c1_choice",
+    "(Khoang Nhân Bản) Tìm ngân hàng ADN còn nguyên."
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_4_c1_text",
+    "Dù thiết bị nhân bản không còn hoạt động, bạn phát hiện có ai đó đang chờ đến lượt được nhân bản. Bạn chuyển dữ liệu của họ sang Khoang Nhân Bản trên tàu, và sau một lúc cơ thể họ được tái tạo."
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_4_c2_choice",
+    "Tháo máy móc lấy phế liệu."
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_4_c2_text",
+    "Bạn lấy những gì có thể và chuẩn bị đi tiếp."
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_4_text",
+    "Trạm tan hoang. Bạn tìm thấy một khoang nhân bản còn nguyên một phần, nhưng có vẻ không còn thứ gì khác hoạt động."
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_5_text",
+    "Bạn ghép nối với trạm để xem bên trong. Nhưng vừa mở cửa khí, hải tặc đã xông vào. Cùng lúc đó, máy quét phát hiện một tàu hải tặc trước đó chưa được phát hiện đang tiến vào tấn công!"
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_6_text",
+    "Bạn ghép nối với trạm để xem bên trong. Nhưng vừa mở cửa khí, hải tặc đã xông vào. Cùng lúc đó, nhiều tín hiệu cảnh báo vang lên trên đài chỉ huy. Hải tặc đã kích hoạt một hệ thống phòng thủ hành tinh từ xa, và nó đang khóa mục tiêu vào tàu bạn!"
+  ],
+  [
+    "event_EMPTY_STATION2_c1_choice",
+    "Tiến đến kiểm tra trạm."
+  ],
+  [
+    "event_EMPTY_STATION2_c2_choice",
+    "Ở gần điểm hiệu."
+  ],
+  [
+    "event_EMPTY_STATION2_c2_text",
+    "Bạn quyết định việc kiểm tra không đáng mất thời gian."
+  ],
+  [
+    "event_FUELING_STATION_BLOW_1_text",
+    "Bạn tiếp nhiên liệu an toàn và rời xa trước khi trạm phát nổ."
+  ],
+  [
+    "event_FUELING_STATION_BLOW_2_text",
+    "Ngay khi bạn kết nối để tiếp nhiên liệu, trạm bốc cháy rồi nổ tung. Kho nhiên liệu của chính bạn bắt lửa, khiến bạn mất nhiên liệu quý giá và tàu bị hư hại."
+  ],
+  [
+    "event_FUELING_STATION_IGNORE_1_text",
+    "Khi bạn chuẩn bị rời hệ sao, một tàu hải tặc bất ngờ xuất hiện trên máy quét — có vẻ nó đang định dùng giàn tiếp nhiên liệu làm mồi nhử!"
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_1_c1_choice",
+    "Chấp nhận."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_1_c2_choice",
+    "Từ chối."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_1_text",
+    "Giàn tiếp nhiên liệu đưa ra một đề nghị."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_2_c1_choice",
+    "Đánh cắp."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_2_c1_text",
+    "Nếu bạn lấy nhiên liệu thì ít nhất nó sẽ không rơi vào tay Quân Nổi Dậy. Bạn phá lớp bảo vệ và tiếp cận lượng nhiên liệu dự trữ còn lại."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_2_c2_choice",
+    "Chiến tranh không biện minh cho việc từ bỏ các giá trị của mình. Bạn để nó yên."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_2_text",
+    "Giàn tự động có vẻ bị hỏng. Có lẽ bạn có thể lấy trộm toàn bộ nhiên liệu còn lại."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_3_c1_choice",
+    "Nhanh chóng ghép nối và tiếp nhiên liệu."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_3_c2_choice",
+    "Đi vòng xa khỏi trạm rồi tiếp tục hành trình."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_3_c2_text",
+    "Bạn rời xa trạm. Một lát sau, vài vụ nổ không tiếng động khiến các bồn đã mất áp suất sụp vào trong."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_3_text",
+    "Giàn tiếp nhiên liệu có vẻ trục trặc và có thể bốc cháy bất cứ lúc nào."
+  ],
+  [
+    "event_FUELING_STATION_PIRATE_LIST_1_c1_choice",
+    "Đợi họ làm xong."
+  ],
+  [
+    "event_FUELING_STATION_PIRATE_LIST_1_c1_text",
+    "Khi bạn ghép nối với giàn tiếp nhiên liệu, một vụ nổ xảy ra trong phòng động cơ! Đèn cảnh báo nhấp nháy khắp tàu khi hải tặc từ trạm tràn lên tàu bạn!"
+  ],
+  [
+    "event_FUELING_STATION_PIRATE_LIST_1_c2_choice",
+    "(Cửa Chống Nổ) Đóng kín cửa chống nổ; ghép nối với trạm thì cẩn thận chẳng bao giờ thừa."
+  ],
+  [
+    "event_FUELING_STATION_PIRATE_LIST_1_c2_text",
+    "Hải tặc ẩn trên trạm bị khóa an ninh của bạn cản lại, biến cuộc phục kích hụt thành trận đấu súng mà chúng chẳng khác nào cá trong chậu. Bạn chiếm quyền kiểm soát trạm và lấy nhiên liệu dự trữ của nó."
+  ],
+  [
+    "event_FUELING_STATION_PIRATE_LIST_1_text",
+    "Bạn ghép nối rồi ra hiệu cho nhân viên trạm nhiên liệu bắt đầu tiếp nhiên liệu."
+  ],
+  [
+    "event_FUELING_STATION_PIRATE_LIST_2_text",
+    "Trạm tiếp nhiên liệu đón bạn vào một bến ghép nối, và khi bạn gọi họ, một vụ nổ xảy ra trong phòng động cơ! Trong lúc đánh giá hư hại, bạn phát hiện một tàu hải tặc đang nhanh chóng áp sát!"
+  ],
+  [
+    "event_FUELING_STATION_c1_choice",
+    "Ghép nối với giàn tiếp nhiên liệu."
+  ],
+  [
+    "event_FUELING_STATION_c2_choice",
+    "Phớt lờ giàn tiếp nhiên liệu."
+  ],
+  [
+    "event_FUELING_STATION_text",
+    "Một giàn nhỏ quay quanh quỹ đạo gần điểm hiệu này — trông như một loại trạm tiếp nhiên liệu, đang vui vẻ quảng bá mức giá hợp lý trên đủ loại tần số và ngôn ngữ."
+  ],
+  [
+    "event_PIRATE_SALESMAN_c1_choice",
+    "Gọi con tàu."
+  ],
+  [
+    "event_PIRATE_SALESMAN_c2_choice",
+    "Tấn công hắn trước khi hắn kịp tấn công!"
+  ],
+  [
+    "event_PIRATE_SALESMAN_c3_choice",
+    "Nhanh chóng chuẩn bị nhảy đi."
+  ],
+  [
+    "event_PIRATE_SALESMAN_text",
+    "Một tàu mang dấu hiệu hải tặc nổi bật đang bay quanh một mặt trăng gần đó, phát thông điệp đơn giản nói rằng họ có thiết bị để bán."
+  ]
+]

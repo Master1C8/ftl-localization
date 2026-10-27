@@ -1,0 +1,262 @@
+[
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c1_choice",
+    "Tiến đến tháo lấy đồ trên tàu họ."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c1_text",
+    "Một đối thủ dữ dội đến thế mà lại chết nhạt nhẽo như vậy, thật gần như uổng phí. Bạn gạt ý nghĩ đó đi và lấy những gì có thể."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c1_choice",
+    "Kết liễu để hắn khỏi đau đớn."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c1_text",
+    "Cuộc đời vị thuyền trưởng lừng danh KazaaakplethKilik kết thúc như thế... Trong lúc vét sạch tàu hắn, bạn tự hỏi những bí mật nào đã theo hắn xuống mồ."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c2_choice",
+    "Nghe hắn nói."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c2_text",
+    "Trong những giây phút cuối đời, hắn tiết lộ vị trí kho bí mật. Bạn tháo lấy đồ trên tàu, tự hỏi còn bí mật nào khác đã theo hắn xuống mồ."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c3_c1_choice",
+    "Chấp nhận."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c3_c1_text",
+    "KazaaakplethKilik gia nhập thủy thủ đoàn, cung cấp tọa độ một kho hàng quân sự đánh cắp ở gần đó và truyền tọa độ của chiếc tuần dương hạm chế tạo riêng mà hắn đang thực hiện. Bạn chuyển tiếp thông tin đó cho Liên Bang, tin chắc họ có thể tận dụng nó."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c3_choice",
+    "(Phòng Y Tế Nâng Cao) Nhanh chóng dịch chuyển hắn về phòng y tế."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c3_text",
+    "Sự nhanh tay của bạn đã có kết quả: bạn cứu được hắn từ bờ vực cái chết. Khi tỉnh lại, hắn nói: \"Ta chưa từng nghĩ sẽ có ngày này, nhưng... ta sẵn lòng hiến sức mình cùng những con tàu của ta cho sự nghiệp của ngươi.\""
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c4_choice",
+    "(Khoang Nhân Bản Nâng Cao) Nhanh chóng cấu hình Khoang Nhân Bản để cứu hắn."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c4_text",
+    "Sự nhanh tay của bạn đã có kết quả: bạn ghi danh hắn vào cơ sở dữ liệu của Khoang Nhân Bản. Sau khi qua đời, hắn nhanh chóng được tái tạo trên tàu bạn. Khi tỉnh lại, hắn nói: \"Ta chưa từng nghĩ sẽ có ngày này, nhưng... ta sẵn lòng hiến sức mình cùng những con tàu của ta cho sự nghiệp của ngươi.\""
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_choice",
+    "(Máy Dịch Chuyển Thủy Thủ Đoàn) Nhanh chóng dịch chuyển thêm thủy thủ sang tìm người sống sót."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_text",
+    "Bạn tìm thấy KazaaakplethKilik đang gục trong một góc, hấp hối."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c3_c1_choice",
+    "Để hắn chết."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c3_c2_choice",
+    "Ghép tàu và thử nói chuyện với hắn."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c3_c3_choice",
+    "(Phòng Y Tế Nâng Cao) Ghép tàu và nhanh chóng đưa hắn về phòng y tế."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c3_choice",
+    "(Cảm Biến) Nhanh chóng quét tàu họ để tìm người sống sót."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c3_text",
+    "Bạn phát hiện KazaaakplethKilik đang gục trong một góc, hấp hối."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_text",
+    "Không còn phát hiện dấu hiệu sự sống trên tàu họ. Có vẻ bạn đã thắng."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_STASH_text",
+    "Bạn đến một bãi tiểu hành tinh nhỏ và phát hiện kho bí mật giữa đám mảnh vỡ. Bạn nhập các mã KazaaakplethKilik đã cho và tìm thấy một vũ khí bên trong."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_c1_choice",
+    "(Thủy thủ Bọ Ngựa) Thử liên lạc với hắn."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_c1_text",
+    "Thủy thủ Bọ Ngựa của bạn bước lên. Anh ta cùng KazaaakplethKilik thực hiện một kiểu haka ngoài hành tinh kỳ lạ. Trong khi đó, bạn nạp năng lượng cho các hệ thống chiến đấu."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_c2_choice",
+    "Chuẩn bị chiến đấu."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_text",
+    "Bạn chạm trán một tàu Bọ Ngựa trông như đã được bọc thêm hàng chục lớp giáp trong suốt quãng đời hoạt động hẳn phải đến trăm năm. Thuyền trưởng của nó là tên trộm huyền thoại KazaaakplethKilik. Thủy thủ đoàn của bạn có vẻ sợ hãi."
+  ],
+  [
+    "event_MANTIS_SUN_FIGHT_text",
+    "Ai biết được vì sao Bọ Ngựa lại mạo hiểm đến sát một mặt trời như thế. Có lẽ để thêm phần thử thách chăng?"
+  ],
+  [
+    "text_MANTIS_BOARDERS_1",
+    "Một tàu Bọ Ngựa bỏ hoang vẫn còn bốc khói trôi ngang qua. Trận chiến hẳn vừa mới xảy ra; những thủy thủ sống sót của nó dịch chuyển lên tàu bạn. Chuẩn bị chiến đấu!"
+  ],
+  [
+    "text_MANTIS_BOARDERS_2",
+    "Thế giới của bạn đột nhiên thay đổi. Bọ Ngựa đã ở trên tàu bạn."
+  ],
+  [
+    "text_MANTIS_BOARDERS_3",
+    "Bạn nghe tiếng lạch cạch chói tai và tiếng lách tách khe khẽ. Bạn với lấy súng ngắn."
+  ],
+  [
+    "text_MANTIS_FIGHT_1",
+    "Một tàu quân sự Bọ Ngựa xuất hiện trên radar cục bộ, cạnh xác một tàu chở hàng của loài Người. Chuẩn bị đối đầu với kẻ địch!"
+  ],
+  [
+    "text_MANTIS_FIGHT_10",
+    "Tàu Bọ Ngựa rất vui khi thấy bạn và khởi động các hệ thống vũ khí."
+  ],
+  [
+    "text_MANTIS_FIGHT_11",
+    "Bạn nhận ra đường nét một tàu Bọ Ngựa giữa màn đen. Giao chiến!"
+  ],
+  [
+    "text_MANTIS_FIGHT_12",
+    "Thứ gì đó màu đỏ lù lù hiện ra. Là Bọ Ngựa."
+  ],
+  [
+    "text_MANTIS_FIGHT_13",
+    "Một tàu Bọ Ngựa gọi cho bạn. \"Cuộc gọi này chỉ để đánh lạc hướng!\" Bạn nhận thấy khiên và vũ khí của chúng đã hoạt động."
+  ],
+  [
+    "text_MANTIS_FIGHT_14",
+    "Bạn thấy một loạt tia laser sượt qua cửa sổ mạn trái. Bọ Ngựa đã áp sát bạn."
+  ],
+  [
+    "text_MANTIS_FIGHT_15",
+    "Bọ Ngựa gọi cho bạn. Thuyền trưởng của chúng nói: \"Ta tuyên bố con tàu này thuộc về thị tộc của ta. Đi săn vui vẻ!\""
+  ],
+  [
+    "text_MANTIS_FIGHT_16",
+    "Một Bọ Ngựa cái xuất hiện trên màn hình. Con cái không thể nắm quyền nếu không đặc biệt hung ác. Bạn cấp điện cho vũ khí."
+  ],
+  [
+    "text_MANTIS_FIGHT_17",
+    "Một tàu Bọ Ngựa mang dấu hiệu của một bộ tộc chiến binh rời vị trí và tấn công!"
+  ],
+  [
+    "text_MANTIS_FIGHT_18",
+    "Một tàu Bọ Ngựa gọi: \"A! Con mồi ngon. Con mồi ngon! Chúng ta vinh danh ngươi bằng những vũ khí moi ruột lợi hại nhất!\" Bạn cảm thấy lời tốt đẹp này che giấu điều chẳng lành và cấp điện cho vũ khí."
+  ],
+  [
+    "text_MANTIS_FIGHT_19",
+    "Trẻ em trên Trái Đất được nghe những chuyện rùng rợn về các tàu xâm lược Bọ Ngựa đỏ như máu từng đe dọa hành tinh này — rất giống con tàu đang lao đến chỗ bạn. Bạn ra lệnh khai hỏa tùy ý!"
+  ],
+  [
+    "text_MANTIS_FIGHT_2",
+    "Một tàu trinh sát quân sự Bọ Ngựa gọi tàu bạn. \"Đồ ngoại tộc ngu xuẩn! Giống loài của ngươi đã kìm hãm sự vĩ đại của chúng ta quá lâu rồi! Ngươi sẽ hối hận vì ngày đã ủng hộ Liên Bang!\""
+  ],
+  [
+    "text_MANTIS_FIGHT_20",
+    "Một thuyền trưởng Bọ Ngựa trông còn non trẻ gọi đến. \"Ngươi, con mồi, phải biết. Cái chết của ngươi, lần giết cuối của Kaaazthwak trước trưởng thành. Kaaazthwak bày tỏ kính trọng.\" Có vẻ trong văn hóa Bọ Ngựa, sự kính trọng được thể hiện bằng laser."
+  ],
+  [
+    "text_MANTIS_FIGHT_3",
+    "Một tàu tuần dương Bọ Ngựa nhỏ liên tục phát thông điệp trên tần số băng rộng: \"Mọi tàu không thuộc Bọ Ngựa đi vào lãnh thổ của chúng ta đều sẽ bị tịch thu. Hạ khiên và đầu hàng nếu các ngươi quý mạng sống.\""
+  ],
+  [
+    "text_MANTIS_FIGHT_4",
+    "Bạn phát hiện một tiền đồn quân sự nhỏ cùng vài tàu chở hàng gần đó. Hành tinh giàu khoáng sản nằm ở nơi biệt lập này rất thích hợp cho hoạt động khai khoáng trái phép của Bọ Ngựa. Trong lúc bạn cân nhắc các lựa chọn, một con tàu cất cánh từ tiền đồn. Chuẩn bị chiến đấu."
+  ],
+  [
+    "text_MANTIS_FIGHT_5",
+    "Bạn lại phát hiện thêm một thuộc địa Bọ Ngựa không được cấp phép, không có trên bản đồ. Chúng quả thật chẳng phí chút thời gian nào để mở rộng vùng chiếm hữu. Một tàu Bọ Ngựa tiến đến chặn bạn trước khi bạn kịp nhảy đi."
+  ],
+  [
+    "text_MANTIS_FIGHT_6",
+    "Một tàu trinh sát quân sự Bọ Ngựa dường như vừa trục vớt xong xác tàu gần đó. Chúng chẳng buồn phí thời gian cảnh cáo và có vẻ muốn giao chiến."
+  ],
+  [
+    "text_MANTIS_FIGHT_7",
+    "Một phi thuyền quân sự nhỏ gọi cho bạn, và một thuyền trưởng Bọ Ngựa hiện trên máy thu. \"Tất cả thuộc địa loài Người tại đây đã bị trừng phạt vì những vi phạm của Liên Bang. Ngoan ngoãn chịu xử lý đi.\""
+  ],
+  [
+    "text_MANTIS_FIGHT_8",
+    "Một tàu Bọ Ngựa gần đó bắt đầu cơ động đầy gây hấn. Bạn chuẩn bị cho điều tồi tệ nhất."
+  ],
+  [
+    "text_MANTIS_FIGHT_9",
+    "Một tràng tiếng lách cách và ùng ục vang lên qua liên lạc từ tàu trinh sát Bọ Ngựa thù địch. Máy phiên dịch phổ quát có thể đang trục trặc, nhưng ý định của hắn quá rõ ràng."
+  ],
+  [
+    "text_NOTHING_MANTIS_1",
+    "Đến lúc này bạn gần như mặc định sẽ phải đánh với Bọ Ngựa, nhưng điểm hiệu này dường như hoàn toàn không có tàu nào khác. Bạn tranh thủ nghỉ lấy hơi và kiểm tra lại các hệ thống trên tàu."
+  ],
+  [
+    "text_NOTHING_MANTIS_2",
+    "Điểm hiệu này chỉ cho bạn một khung cảnh vũ trụ sâu thẳm và phút nghỉ ngắn ngủi giữa những trận chiến. Với một số kẻ, đây hẳn là nơi trú ẩn đáng mừng."
+  ],
+  [
+    "text_NOTHING_MANTIS_3",
+    "Một cơ sở khai khoáng Bọ Ngựa gần đó rõ ràng đang tận dụng rất nhiều lao động nô lệ Engi. Bạn thoáng cân nhắc việc giải phóng các nô lệ, nhưng lực lượng Bọ Ngựa ở đây quá đáng gờm. Bạn quyết định giữ kín mình."
+  ],
+  [
+    "text_NOTHING_MANTIS_4",
+    "Không nhiều nơi trong không gian Bọ Ngựa vắng bóng xác tàu từ các trận chiến xưa, nhưng đây là một nơi như thế. Bạn hít sâu và chuẩn bị đi tiếp."
+  ],
+  [
+    "text_NOTHING_MANTIS_5",
+    "Ở đây chẳng có gì ngoài rác vũ trụ và vài tiểu hành tinh không thể ở được."
+  ],
+  [
+    "text_NOTHING_MANTIS_6",
+    "Bạn tưởng như thấy thứ gì chuyển động trong bóng của điểm hiệu, nhưng mọi thứ vẫn đứng yên."
+  ],
+  [
+    "text_STORE_MANTIS_1",
+    "Khi đến điểm hiệu, bạn nhận được lời chào từ một Bọ Ngựa nói năng lịch thiệp: \"Xin chào, lữ khách. Thời buổi nguy hiểm quá. Có lẽ bạn đang cần đến dịch vụ của chúng tôi?\" Có vẻ ông ta là thương nhân."
+  ],
+  [
+    "text_STORE_MANTIS_2",
+    "Không biết sẽ gặp gì tại điểm hiệu này, bạn quét xung quanh. Bạn bắt được một số cảnh báo trên các kênh băng rộng, khuyên không nên gây bạo lực trong vùng giao thương được bảo vệ. Có lẽ bạn sẽ tìm được hàng hóa gần đây."
+  ],
+  [
+    "text_STORE_MANTIS_3",
+    "Thương nhân không được coi trọng trong loài Bọ Ngựa, nên ít ai theo nghề này. Bạn hơi ngạc nhiên khi nhận được quảng cáo từ một bến tàu không gian gần đó. Bạn quyết định xem họ có gì để bán."
+  ],
+  [
+    "text_STORE_MANTIS_4",
+    "Nhận ra một trạm giao thương Bọ Ngựa phía trước, bạn phát tín hiệu để việc mình đến gần không bị xem là đe dọa. Người đứng đầu gọi cho bạn: \"Có phế liệu không? Mau vào cập bến trước khi đám chiến binh thấy các vị.\""
+  ],
+  [
+    "text_STORE_MANTIS_5",
+    "Một tàu hàng Bọ Ngựa đang chật vật hướng về điểm này nâng phần khiên còn lại khi bạn nhảy đến. Bạn cấp điện cho vũ khí để thị uy, và họ miễn cưỡng đồng ý bán cho bạn một phần hàng hóa — có thu tiền."
+  ],
+  [
+    "text_STORE_MANTIS_6",
+    "Quân Nổi Dậy đã ở đây rồi! Thủy thủ đoàn chuẩn bị chịu va chạm, nhưng chẳng có gì xảy ra. Cảm biến báo rằng tàu tiếp tế không người lái của Quân Nổi Dậy đang trục trặc và bị kẹt ở chế độ bán hàng tự động — với chút phế liệu, bạn có thể tùy ý chọn mua."
+  ],
+  [
+    "ship_MANTIS_CIVILIAN_deadCrew_text",
+    "Không còn phát hiện dấu hiệu sự sống trên tàu hải tặc. Bạn vội liên lạc với tàu dân sự."
+  ],
+  [
+    "ship_MANTIS_CIVILIAN_destroyed_c1_choice",
+    "Thử liên lạc với tàu dân sự."
+  ],
+  [
+    "ship_MANTIS_CIVILIAN_destroyed_text",
+    "Tàu Bọ Ngựa vỡ tan."
+  ],
+  [
+    "ship_MANTIS_NAMED_THIEF_destroyed_text",
+    "KazaaakplethKilik chiến đấu đến cùng, và bạn nhặt nhạnh phế liệu từ xác tàu hắn. Tuy nhiên, bạn có cảm giác cái chết của hắn đã để lại một bí ẩn lớn chưa được giải đáp."
+  ]
+]

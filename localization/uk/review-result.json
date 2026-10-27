@@ -1,0 +1,153 @@
+{
+  "status": "clean",
+  "locale": "uk",
+  "game": "FTL 1.6.13 / Steam build 4710954",
+  "reviewerIdentity": "review-uk-007",
+  "reviewerSession": "01a17457-4149-7e33-961b-514acfba319f",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "authorSessionDistinct": true,
+  "sourceUnits": 5496,
+  "authorFullSemanticReviewedUnits": 5496,
+  "assignedReviewUnits": 2023,
+  "actualAssignedReviewedUnits": 2023,
+  "unreadAssignedUnits": 0,
+  "coreDeltaReviewed": 48,
+  "coreDeltaTotal": 48,
+  "mandatoryRegressionIdsRead": 2005,
+  "mandatoryRegressionTotal": 2005,
+  "supplementMandatoryIdsRead": 8,
+  "newObjectiveProposals": 0,
+  "unresolvedObjectiveProposals": 0,
+  "proposalsPath": "localization/uk/audit/independent-001/delta-004-review-007/proposals.json",
+  "sourceHashes": {
+    "localization-assets/english.jsonl": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+    "localization-assets/platform-macos.jsonl": "076f1a1f933a915078313ccdaa75e11b2252660b4d025c3ce28b0caf9a5e7918",
+    "localization-assets/special-scenes.json": "2163322f4577aaafea43bf75f7c482a21c887cc6f5194ae1de985133c1da8779",
+    "localization-assets/manifest.json": "37a1a925db520782c6680fca0c73a4c92ac446610f5683c644ebadab21753cff",
+    "localization-assets/fields.jsonl": "aaa7a5aa9eeac98f5bcea89e68d5eb821444e8a10be536c76f75ba22ce6568ba",
+    "localization-assets/source-topology.json": "dbc138ff287a228a8a96376b73d02527b4be19a5ccc8c2040821f5a6fcd6a4a1",
+    "localization-assets/regression-catalog.json": "26bfe7303c564de558399d5a7f0513ac170888c31052a0567f4f23a4126b220a"
+  },
+  "glossaryHashes": {
+    "english": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7",
+    "uk": "25b5a1e66a89e03f3388f0d78f83449ff82b14fb9a48ad261231f9995383ed96"
+  },
+  "artifactFingerprint": "0a49443f96335934fd0587e3d9c2bd3298dcb48dbfa29e80cd8216e81a7f8844",
+  "generatedManifestSha256": "c701102ed412d54567d0bd482bef93600fba77ebe15299a4b4f10894b964dad1",
+  "artifactHashes": {
+    "corpus.jsonl": {
+      "sha256": "2efc372315cb4a735e6e5e65b4e00caf97f5eb2a2acfd9878fac59ca69cbcc79",
+      "bytes": 2194419
+    },
+    "platform-macos-uk.json": {
+      "sha256": "18e93b2b8d0cc7118b8c12d9c131c8fc6b4c721b93b0774123b834b69b1708bd",
+      "bytes": 181
+    },
+    "source-field-replacements/data/blueprints.xml": {
+      "sha256": "5be88818b670db5a27c6c694528d3165c5dd3d1805e9bdc2a5e46cfde1d7d087",
+      "bytes": 135519
+    },
+    "source-field-replacements/data/dlcBlueprints.xml": {
+      "sha256": "bb449b978e9862b3fe5bcb19567716d3a5cba7f49ae880455a9df73afaaf5588",
+      "bytes": 40814
+    },
+    "source-field-replacements/data/dlcEvents.xml": {
+      "sha256": "02bc04bc54eb8e578cb1bfe16aac3c7af7011a9c1215c9dc9ec4369553756b79",
+      "bytes": 7014
+    },
+    "source-field-replacements/data/events.xml": {
+      "sha256": "4029a68b66a18e6b462c62cd2ecd3b268f4ef7d519495822a4aebe6add88f545",
+      "bytes": 99411
+    },
+    "source-field-replacements/data/events_pirate.xml": {
+      "sha256": "1ca15720f232d3229812066cf9e3ff49cb9841b9302169de7d407d6454a4d33a",
+      "bytes": 14504
+    },
+    "source-field-replacements/data/events_ships.xml": {
+      "sha256": "a59a22dc6e1b950eea64c13fe705c30b7884bf8acfe33d93703684df557d2b55",
+      "bytes": 51094
+    },
+    "source-field-replacements/data/nameEvents.xml": {
+      "sha256": "0381d6929711996460282f87685fcd5d9ce60c806fba697ff01c8e210ff4b860",
+      "bytes": 11658
+    },
+    "source-field-replacements/data/names.xml": {
+      "sha256": "f1b3b3e4e3a69fb6018a58391473b7cf68a1ba2d9e882c6eb4e415b223112dbb",
+      "bytes": 46276
+    },
+    "source-field-replacements/data/newEvents.xml": {
+      "sha256": "5d6c4a96c77ad8bfe81e6026aeff868fe90756879c026f00b7496a9addbb2b2e",
+      "bytes": 61949
+    },
+    "source-field-replacements/data/text_achievements.xml": {
+      "sha256": "fe77d5c31d8151ba8d2053963d54affcfbb838e3138c197a9a85ae918c012944",
+      "bytes": 13514
+    },
+    "source-field-replacements/data/text_blueprints.xml": {
+      "sha256": "3bfa8eeac046d5fdbb5b45e1c841139607f4f3b8ebeef4232fc44d52551cb572",
+      "bytes": 82435
+    },
+    "source-field-replacements/data/text_events.xml": {
+      "sha256": "d95f9e57f78905d16b170520e2a39afdc2f4ad3e0e4640eb2e42737dda4963d8",
+      "bytes": 866262
+    },
+    "source-field-replacements/data/text_misc.xml": {
+      "sha256": "77df9002ebdafede57c3161255bb3aa0dd884f22c7f2c7d9a0dbef044dbe5d46",
+      "bytes": 120863
+    },
+    "source-field-replacements/data/text_sectorname.xml": {
+      "sha256": "4d5d04b05dd55d65451341f5876988c429c1bae966a23a86dcdd50b973934a17",
+      "bytes": 3595
+    },
+    "source-field-replacements/data/text_tooltips.xml": {
+      "sha256": "a8610164fe33f95fc32c0fba98aa61bfb0071ee5eb3261d77e3b3544fe160d23",
+      "bytes": 11447
+    },
+    "source-field-replacements/data/text_tutorial.xml": {
+      "sha256": "0c7f3a9aa862e72ca0a6a2985d247f80e602512f26085ab0030aa48809ae9384",
+      "bytes": 19359
+    },
+    "text-uk.vnrevival.xml": {
+      "sha256": "170dfe4b0f22e777d53df0910385a08686588ec89257eba92ec98c679fb9b426",
+      "bytes": 1155749
+    }
+  },
+  "closurePath": "localization/uk/audit/diff-004/closure-ids.txt",
+  "closureSha256": "e5f87e1ad04c7b0541f85d252a528f09ec99819848d844086e380ad01ff04436",
+  "packetManifestSha256": "ea4a1d9b68b21d69bf92f9c9d4d4060516c414ddfa14d1cf3e151b1bd38b8ee9",
+  "reviewIdsSha256": "4030ac52bd0e3b8a66c7820feec4b0c36d322a8fd79e4f90643ba7cde7ac51e1",
+  "reviewRowsSha256": "aae684051257aeb82d160be04d7cac57afae056f4c7d4768d145fc500b376a2d",
+  "reviewedIds": "localization/uk/audit/independent-001/delta-004-review-007/reviewed-ids.json",
+  "reviewedIdsSha256": "5eb0efa3a808fe6f912bb2b9feee683cbf417d7aea12179657ec91a6635a40f3",
+  "evidenceDirectory": "localization/uk/audit/independent-001/delta-004-review-007",
+  "evidenceManifestSha256": "c7088473c38bb9346ea07993b38f55695296d85253d6d37cfd917131fd67f36b",
+  "coveragePath": "localization/uk/audit/independent-001/delta-004-review-007/coverage.json",
+  "closureAssessmentPath": "localization/uk/audit/independent-001/delta-004-review-007/closure-assessment.json",
+  "staticVerificationPath": "localization/uk/audit/independent-001/delta-004-review-007/static-verification.json",
+  "continuationEvidence": "localization/uk/audit/independent-001/delta-004-review-007/input-verification.json",
+  "priorAuthorActualReadReceiptsVerified": 111,
+  "priorAuthorActualUniqueIdsVerified": 5496,
+  "priorIndependentCoverage": "Retained applicable unchanged earlier full-closure/delta receipts, original attribution unchanged. Full-restart conditions absent.",
+  "supplementHashes": {
+    "shared": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+    "localeDecision": "0240771fe916c88bd44765cf69738bc8fadc83d1826124f47de7c720ac75b991"
+  },
+  "targetsChanged": false,
+  "finalStaticGate": "passed on unchanged reviewed artifact/closure/source/glossary hashes",
+  "runtime": "not-run",
+  "fonts": "not-run",
+  "visual": "not-run",
+  "textures": "not-run",
+  "release": "not-run",
+  "nativeLanguageSupport": "unverified",
+  "nextAction": "Coordinator verification and canonical Git integration",
+  "staticPackaging": "No ZIP created by this reviewer; verified generated snapshot is static text data. Any eventual ZIP must include pinned shared supplement and locale decisions. No installer/native support claim.",
+  "usage": {
+    "input": null,
+    "cachedInput": null,
+    "output": null,
+    "total": null,
+    "note": "Per-request completed-session telemetry unavailable to worker; coordinator owns accounting. No nested model calls, agents or delegation."
+  }
+}

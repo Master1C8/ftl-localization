@@ -1,0 +1,262 @@
+[
+  [
+    "event_PIRATE_BRIBER_c1_choice",
+    "Aceptar su soborno."
+  ],
+  [
+    "event_PIRATE_BRIBER_c1_text",
+    "\"Buena elección, joven. Las dos partes salimos de esta con más riqueza.\""
+  ],
+  [
+    "event_PIRATE_BRIBER_c2_choice",
+    "Intentar hacer una heroicidad. Atacar al pirata."
+  ],
+  [
+    "event_PIRATE_BRIBER_c2_text",
+    "La nave pirata deja de perseguir a su presa y fija sus armas en tu nave."
+  ],
+  [
+    "event_PIRATE_CHOICE_c1_choice",
+    "Pagar su peaje."
+  ],
+  [
+    "event_PIRATE_CHOICE_c1_text",
+    "\"Tomaste la decisión correcta, colega.\""
+  ],
+  [
+    "event_PIRATE_CHOICE_c2_choice",
+    "Rechazar su 'oferta'."
+  ],
+  [
+    "event_PIRATE_CHOICE_c2_text",
+    "\"Qué lástima... ¡Te arrepentirás de esta decisión!\""
+  ],
+  [
+    "event_PIRATE_CHOICE_text",
+    "Al completar el salto, recibes un mensaje de una nave cercana. \"¡Saludos y bienvenidos a nuestra baliza! Por una pequeña tarifa, los dejaremos seguir su camino.\""
+  ],
+  [
+    "event_PIRATE_CIVILIAN_c1_choice",
+    "Ayudar a la nave civil."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_c1_text",
+    "Activas tus armas y entablas combate con la nave pirata."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_c2_choice",
+    "No intervenir."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_c2_text",
+    "El combate las lleva fuera de tu alcance inmediato de escaneo. Al cabo de un tiempo, cesan las llamadas de auxilio."
+  ],
+  [
+    "event_PIRATE_NO_ESCAPE_c2_choice",
+    "(Sistema de hackeo) Contrarrestar el hackeo remoto."
+  ],
+  [
+    "event_PIRATE_NO_ESCAPE_c2_text",
+    "Tu sistema de hackeo contrarresta automáticamente el ataque digital y te acercas para luchar contra la nave."
+  ],
+  [
+    "event_PIRATE_NO_ESCAPE_text",
+    "En cuanto llegas, tu pantalla se llena de advertencias. Un pirata cercano parece tener herramientas avanzadas de hackeo y ha intentado desactivar tus motores. Tu tripulación apenas logra mantenerlos operativos y te lanzas al ataque."
+  ],
+  [
+    "event_PIRATE_SLAVER_RUN_1_text",
+    "Enciendes rápidamente los motores e intentas escapar. Sin embargo, parece inútil. Te alcanzan sin esfuerzo y activan sus armas."
+  ],
+  [
+    "event_PIRATE_SLAVER_RUN_2_text",
+    "Desvías toda la energía disponible a los motores y huyes. Los tomaste por sorpresa, pero parecen estar alcanzándote. Por suerte, logras mantenerte fuera de su alcance el tiempo suficiente para cargar el motor FTL."
+  ],
+  [
+    "event_PIRATE_SLAVER_RUN_3_text",
+    "Enciendes los motores e intentas escapar. Su nave, más lenta, no logra seguirte el ritmo; al final se rinde y vuelve a la baliza a esperar un blanco más fácil."
+  ],
+  [
+    "event_PIRATE_SLAVER_c1_c0_clone",
+    "Consideras brevemente crear un clon de reemplazo, pero decides respetar las leyes de la Federación sobre duplicados simultáneos."
+  ],
+  [
+    "event_PIRATE_SLAVER_c1_choice",
+    "Echar suertes y enviar a un integrante de la tripulación a los esclavistas."
+  ],
+  [
+    "event_PIRATE_SLAVER_c1_text",
+    "La persona elegida de tu tripulación se marcha sin quejarse, sabiendo que no tenías otra opción."
+  ],
+  [
+    "event_PIRATE_SLAVER_c2_choice",
+    "¡Nunca entregaremos a nadie de nuestra tripulación a los esclavistas!"
+  ],
+  [
+    "event_PIRATE_SLAVER_c3_choice",
+    "(Motores) Intentar dejar atrás a la nave esclavista."
+  ],
+  [
+    "event_PIRATE_SLAVER_text",
+    "Se te acerca una nave pirata especialmente bien armada. \"Entreguen a uno de sus tripulantes y el resto podrá irse libre y sin sufrir daño.\""
+  ],
+  [
+    "event_PIRATE_SUN_text",
+    "¡Esta baliza fue instalada demasiado cerca de una estrella supergigante de clase M! La nave se sobrecalentará poco a poco hasta que salgas de aquí... o mueras. Un pirata, aparentemente ajeno al peligro del sol, se acerca para combatir."
+  ],
+  [
+    "text_NOTHING_PIRATE_1",
+    "En cuanto llegas, una pequeña nave desactiva su camuflaje detrás de la tuya. Activas los escudos y las armas de inmediato, pero siguen su trayectoria sin inmutarse. Intentas calmar los nervios."
+  ],
+  [
+    "text_NOTHING_PIRATE_2",
+    "Una pequeña nave pirata te envía un mensaje: \"Vaya nave reluciente que tienes ahí\". Haces un disparo de advertencia frente a su proa y responden: \"¡Oye! ¡No hace falta recurrir a la violencia! Solo era un comentario...\""
+  ],
+  [
+    "text_NOTHING_PIRATE_3",
+    "Lo único dentro del alcance de escaneo es una antigua estructura minera abandonada y una estación de reabastecimiento. Parece que unos saqueadores se llevaron todo."
+  ],
+  [
+    "text_NOTHING_PIRATE_4",
+    "Al llegar, una pequeña flota de naves engi te apunta y transmite un mensaje: \"La piratería produce un impacto social negativo. No permitida\". Les aseguras que tus intenciones son honradas y te dejan pasar."
+  ],
+  [
+    "text_PIRATE_BRIBER_1",
+    "Encuentras a un pirata que persigue de cerca a una nave sin identificar. Recibes rápidamente una transmisión del pirata: \"No te metas en esta pelea y haremos que valga la pena\"."
+  ],
+  [
+    "text_PIRATE_BRIBER_2",
+    "Una nave sin identificar está muy dañada y sigue bajo el ataque de un pirata espacial. La víctima empieza a enviar un mensaje de auxilio, pero el pirata la interrumpe y ofrece compartir el botín si no intervienes."
+  ],
+  [
+    "text_PIRATE_BRIBER_3",
+    "Un misil cruza frente a tu proa al completar el salto. Tus escaneos revelan rápidamente una nave con emblemas piratas que persigue a una nave desconocida. El pirata te llama: \"Maldición, no esperábamos compañía. No te metas y podrías salir ganando\"."
+  ],
+  [
+    "text_PIRATE_CIVILIAN_1",
+    "Llegas al sistema y ves una nave pirata persiguiendo a una nave civil. Detectas mensajes de la nave civil en una frecuencia de auxilio."
+  ],
+  [
+    "text_PIRATE_CIVILIAN_2",
+    "Los escáneres indican que hay una batalla cerca. Parece que alguien está bajo el ataque de piratas espaciales."
+  ],
+  [
+    "text_PIRATE_CIVILIAN_3",
+    "Detectas dos naves, una persiguiendo a la otra... ¡Los escáneres muestran que la perseguidora es pirata!"
+  ],
+  [
+    "text_PIRATE_CIVILIAN_4",
+    "Solo hay dos naves dentro del alcance y parecen estar en combate. Una de ellas tiene los emblemas de un pirata espacial."
+  ],
+  [
+    "text_PIRATE_CIVILIAN_5",
+    "Llegas a la siguiente baliza y una pequeña lanzadera te llama de inmediato. \"¡Ayúdennos! ¡Nos atacan unos piratas!\""
+  ],
+  [
+    "text_PIRATE_CIVILIAN_6",
+    "Sales del salto y ves disparos láser al otro lado de la baliza. Parece que alguien está bajo ataque pirata."
+  ],
+  [
+    "text_START_BEACON_PIRATE_1",
+    "Hace unos años, esta región rebosaba de actividad comercial. Ahora está infestada de bandidos y saqueadores. Deberías avanzar con cuidado."
+  ],
+  [
+    "text_START_BEACON_PIRATE_2",
+    "Esta región algo aislada cayó en el caos al comenzar la rebelión. Incluso en tiempos de paz siempre estuvo plagada de piratas, pero ahora alberga un centro de operaciones de innumerables flotas piratas."
+  ],
+  [
+    "text_START_BEACON_PIRATE_3",
+    "Si los informes son ciertos, esta zona lleva bastante tiempo bajo control pirata. Algunos comerciantes aún intentan negociar con los pocos asentamientos que quedan, pero corren un gran riesgo."
+  ],
+  [
+    "text_START_BEACON_PIRATE_4",
+    "Todavía hay algunos planetas amigos de la Federación en este sector, pero sufren constantes incursiones piratas. Este es un sector peligroso, así que ten cuidado."
+  ],
+  [
+    "text_STORE_PIRATE_1",
+    "Ves unas pocas naves pequeñas en la pantalla y casi activas la selección de blancos de las armas. Sin embargo, los sensores indican que solo son comerciantes honrados. Los piratas deben de estar poniéndote los nervios de punta. Les envías un mensaje para preguntar por su mercancía."
+  ],
+  [
+    "text_STORE_PIRATE_2",
+    "Detectas un centro de actividad cerca. Una gran corporación ha instalado un depósito comercial y tiene varias naves bien armadas patrullando. Parece un lugar relativamente seguro para hacer reparaciones."
+  ],
+  [
+    "text_STORE_PIRATE_3",
+    "Recibes un mensaje automatizado de banda ancha: \"¡Bienvenidos a nuestro humilde depósito comercial y astillero! Todos son bienvenidos, ¡pero si intentan alguna jugarreta, nuestros 152 satélites de torretas automatizadas harán trizas su nave!\""
+  ],
+  [
+    "text_STORE_PIRATE_4",
+    "Una nave de transporte bien armada y un escuadrón de cazas orbitan cerca. Desconfías de ellos, pero no puedes darte el lujo de elegir."
+  ],
+  [
+    "event_AUTO_CIVILIAN_c1_choice",
+    "Ayudar a la nave civil."
+  ],
+  [
+    "event_AUTO_CIVILIAN_c1_text",
+    "Activas tus armas y entablas combate con la nave automatizada."
+  ],
+  [
+    "event_AUTO_CIVILIAN_c2_choice",
+    "No intervenir."
+  ],
+  [
+    "event_AUTO_CIVILIAN_c2_text",
+    "El combate las lleva fuera de tu alcance inmediato de escaneo."
+  ],
+  [
+    "event_AUTO_CIVILIAN_text",
+    "Encuentras una nave exploradora rebelde automatizada que dispara sus armas mientras persigue a una nave civil."
+  ],
+  [
+    "event_AUTO_DEFENSE_ITEM_CLOAK_1_text",
+    "Tu nave da un amplio rodeo por la zona y logra acercarse a la estación sin que la detecten."
+  ],
+  [
+    "event_AUTO_DEFENSE_ITEM_CLOAK_2_text",
+    "Antes de que puedas acercarte lo suficiente para escanear la estación, ¡la nave automatizada te detecta y se acerca para atacar!"
+  ],
+  [
+    "event_AUTO_DEFENSE_ITEM_c1_choice",
+    "Atacar a la nave automatizada para llegar al alijo de suministros."
+  ],
+  [
+    "event_AUTO_DEFENSE_ITEM_c2_choice",
+    "Evitar provocar a la nave."
+  ],
+  [
+    "event_AUTO_DEFENSE_ITEM_c3_choice",
+    "(Camuflaje) Intentar camuflarte y acceder al alijo."
+  ],
+  [
+    "event_AUTO_DEFENSE_ITEM_text",
+    "Una nave rebelde automatizada avanzada permanece apostada cerca de una pequeña estación espacial rebelde. Los sensores indican que esta almacena bienes militares."
+  ],
+  [
+    "event_AUTO_DEFENSE_MAP_SENSORS_1_text",
+    "Tus sensores mejorados logran acceder de forma remota a los datos del mapa local de la estación pública de radar y descargarlos."
+  ],
+  [
+    "event_AUTO_DEFENSE_MAP_SENSORS_2_text",
+    "La nave automatizada debe de estar conectada a la estación de forma remota; en cuanto intentas iniciar sesión, la nave se activa y se lanza contra ti."
+  ],
+  [
+    "event_AUTO_DEFENSE_MAP_c1_choice",
+    "Atacar a la nave automatizada para llegar a la estación de sensores."
+  ],
+  [
+    "event_AUTO_DEFENSE_MAP_c2_choice",
+    "Evitar provocar a la nave."
+  ],
+  [
+    "event_AUTO_DEFENSE_MAP_c3_choice",
+    "(Sensores) Usar los sensores para intentar acceder a los datos."
+  ],
+  [
+    "event_AUTO_DEFENSE_MAP_c4_choice",
+    "(Teletransportador) Teletransportarte directamente a la estación para intentar evitar la detección."
+  ],
+  [
+    "event_AUTO_DEFENSE_MAP_c4_text",
+    "Una vez a bordo, tu tripulación logra acceder a la información archivada del escáner de largo alcance y descargarla. Tu mapa se ha actualizado."
+  ]
+]

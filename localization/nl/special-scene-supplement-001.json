@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "locale": "nl",
+  "status": "reviewed",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "supplement": "localization-assets/special-scenes-supplement-001.json",
+  "supplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "glossarySha256": "8572f895e3cad1c4992cdfa0ffca4dfc29b2db3c51214263d61cdb682057b1c7",
+  "cases": [
+    {
+      "id": "ftl-humanitis-cult-wordplay",
+      "reviewed": true,
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[350]/text()",
+          "alias": "text_NOTHING_LANIUS_6",
+          "sourceSha256": "41e63ba201abf037150b315c397266f1c48298cc8da967732080455cbdc8ad15",
+          "target": "Je komt een burgerscheepje van mensen tegen dat de sector wil verlaten. Ze sturen je een bericht: \"Wij gaan hier weg! Een of andere sekte bazelde over de verspreiding van de ziekte Humanitis. Ze enterden ons schip met geweld en probeerden al onze luchtsluizen te openen, terwijl ze 'Word gezuiverd!' schreeuwden. Is het nergens meer veilig?\"",
+          "targetSha256": "22f4fa789ca3df5868aab79fe26406d3d72638096752573256b90543f44725f0"
+        }
+      ],
+      "understandingAndEffect": "Retain Humanitis as the cult-coined fictional disease name. Human + -itis remains visible as a foreign cult label; the immediately stated human civilian victims anchor the intended species insult. The reported accusation is not established medical fact. The cult violently boards the victims and attempts, rather than completes, opening all their airlocks.",
+      "identityAndAdapterContract": "Unchanged display field text_NOTHING_LANIUS_6; selected by NOTHING_LANIUS textList[3]. No comparison, input, lookup, control or adapter change; source XML branch/order and weighted duplicate entries retained.",
+      "positiveAcceptance": [
+        "Dutch report attributes disease rambling to the cult and explicitly identifies human victims.",
+        "enterden ons schip met geweld and probeerden al onze luchtsluizen te openen retain violent boarder/victim agency, attempted action and all-airlocks plural."
+      ],
+      "negativeAcceptance": [
+        "No claim of an actual epidemic or diagnosis.",
+        "No replacement with generic illness, reversal of boarder and victim, completed opening, or omission of all airlocks."
+      ],
+      "readContext": [
+        {
+          "key": "data/dlcEvents_anaerobic.xml#/FTL[1]/textList[3]",
+          "contextXmlSha256": "a6a31170f61c630bdfd3ea74389b742fab6af5d87883edd3f061310614818d78"
+        }
+      ],
+      "wordingChanged": false,
+      "runtimeStatus": "not-run"
+    }
+  ],
+  "knownSourceFindings": [
+    {
+      "id": "TH-SOURCE-001",
+      "status": "adjudicated-preserve-source-with-unverified-native-effect",
+      "decision": "Preserve pinned English meanings and XML modifyPursuit signs/identities. Native interpretation and reachability unverified; no text reversal or gameplay repair."
+    }
+  ],
+  "mandatoryAdditionalIds": [
+    "data/text_events.xml#/FTL[1]/text[350]/text()",
+    "data/text_events.xml#/FTL[1]/text[1585]/text()",
+    "data/text_events.xml#/FTL[1]/text[1586]/text()",
+    "data/text_events.xml#/FTL[1]/text[1587]/text()",
+    "data/text_events.xml#/FTL[1]/text[1588]/text()",
+    "data/text_events.xml#/FTL[1]/text[1589]/text()",
+    "data/text_events.xml#/FTL[1]/text[1590]/text()",
+    "data/text_events.xml#/FTL[1]/text[1591]/text()"
+  ],
+  "independentReview": "pending",
+  "runtime": "not-run"
+}

@@ -1,0 +1,262 @@
+[
+  [
+    "event_SQUAT_REFUEL_STATION_c1_text",
+    "El rebelde responde a tu amenaza: \"No sé quién eres, ¡pero nadie desafía a la flota rebelde!\" Se acercan para combatir."
+  ],
+  [
+    "event_SQUAT_REFUEL_STATION_c2_choice",
+    "Evitar el conflicto."
+  ],
+  [
+    "event_SQUAT_REFUEL_STATION_c2_text",
+    "La nave rebelde efectúa algunos disparos de advertencia, pero al final desactiva sus armas. El puesto parece haberles dado lo que exigían."
+  ],
+  [
+    "event_SQUAT_REFUEL_STATION_text",
+    "Detectas una nave exploradora rebelde que se aproxima en actitud de ataque a un pequeño puesto de reabastecimiento. Sus armas están cargadas, pero aún no disparan."
+  ],
+  [
+    "event_SQUAT_WARNING_text",
+    "Te topas con una nave exploradora de avanzada de la flota rebelde."
+  ],
+  [
+    "ship_FLASHSHIP_CONSTRUCTION_SHIP_deadCrew_c1_choice",
+    "Saquear los suministros de la nave."
+  ],
+  [
+    "ship_FLASHSHIP_CONSTRUCTION_SHIP_deadCrew_text",
+    "Ya no detectas señales de vida en la nave insignia incompleta. Esperarías que una nave de ese tamaño tuviera más medidas de seguridad, pero quizá sus sistemas informáticos aún no están terminados."
+  ],
+  [
+    "text_BOARDERS_REBEL_SHIP_1",
+    "Recibes un mensaje de una estación rebelde cercana: \"Hay que tener agallas para cruzar nuestro espacio, eso te lo reconozco\". Él se vuelve y da una orden: \"Maten a su tripulación; quiero esa nave intacta\"."
+  ],
+  [
+    "text_BOARDERS_REBEL_SHIP_2",
+    "Tus sensores advierten de una nave rebelde que se aproxima al mismo tiempo que oyes las señales inconfundibles de un teletransportador. Oyes una burla desde el interior de la nave: \"¿Todo listo para morir? ¡Yo ya tengo todo listo para recibir un ascenso!\""
+  ],
+  [
+    "text_BOARDERS_REBEL_SHIP_3",
+    "Mensaje entrante: \"Hola a quien está al mando\", dice alguien de los rebeldes que lleva uniforme de oficial. \"Qué generosidad de tu parte al entregarte. Prepárense para ser abordados. Vengan sin oponer resistencia y quizá seamos indulgentes.\""
+  ],
+  [
+    "text_BOARDERS_REBEL_SHIP_4",
+    "Recibes un mensaje en un canal de banda baja. \"Los rodeamos, igual que a los últimos de sus amigos de la Federación. Muéranse de una vez.\" ¡El enemigo se ha teletransportado a tu nave!"
+  ],
+  [
+    "text_NOTHING_REBEL_1",
+    "Entras en un sistema lleno de actividad rebelde. Los cargueros de suministros y las estaciones de reabastecimiento parecen diminutos junto a unas cuantas naves de guerra pesadas. Por suerte, nadie parece prestar atención a los cruceros pequeños. Ninguna nave te escanea ni te envía mensajes."
+  ],
+  [
+    "text_NOTHING_REBEL_2",
+    "Llegas cerca de un pequeño depósito rebelde de combustible. Escanean tu nave varias veces, así que deben de reconocerte, pero no parece haber naves listas para combatir en las cercanías. El único mensaje que recibes es el rechazo a tu solicitud para atracar en el depósito."
+  ],
+  [
+    "text_NOTHING_REBEL_3",
+    "No hay mucho de interés cerca. Un pequeño sol a lo lejos y unos cuantos planetas en órbita en el espacio cercano ofrecen poco de interés."
+  ],
+  [
+    "text_NOTHING_REBEL_4",
+    "No hay otras naves cerca de esta baliza, pero detectas un pequeño repetidor de comunicaciones. Interceptas la señal sin problemas; no está cifrada. La mayoría de las conversaciones trata sobre movimientos de tropas y flotas, nada especialmente interesante."
+  ],
+  [
+    "text_NOTHING_REBEL_5",
+    "Hay un pequeño planeta cerca con asentamientos dispersos. Una pequeña flota rebelde está en órbita, con muchas naves que van y vienen. Debe de ser un planeta 'liberado' hace poco."
+  ],
+  [
+    "text_REBEL_AUTO_1",
+    "Descubres una de las naves exploradoras autónomas de los rebeldes. La IA de la nave no pierde tiempo en atacar la tuya."
+  ],
+  [
+    "text_REBEL_AUTO_2",
+    "Tu nave recibe una llamada: \"Este es un mensaje automatizado. Es inútil resistirse a nuestra toma de control. Prepárense para morir\". Parece que esta nave rebelde está dirigida por una IA."
+  ],
+  [
+    "text_REBEL_AUTO_3",
+    "Una nave exploradora rebelde autónoma explora esta baliza. Intentas ocultarte detrás de una luna cercana, pero la nave te encuentra y comienza el ataque."
+  ],
+  [
+    "text_REBEL_AUTO_4",
+    "La IA de una pequeña nave exploradora rebelde cercana te identifica de inmediato como una amenaza y ataca."
+  ],
+  [
+    "text_REBEL_AUTO_5",
+    "Una nave rebelde se acerca para combatir. Intentas abrir comunicaciones, pero comprendes lo inútil que es al ver que la nave está dirigida por una IA."
+  ],
+  [
+    "text_REBEL_AUTO_6",
+    "Esta debe de ser una de las naves exploradoras sin tripulación de los rebeldes. Parece que no hay forma de evitar el combate."
+  ],
+  [
+    "text_REBEL_AUTO_7",
+    "Otra nave sin tripulación patrulla esta zona. Preparas la nave para el combate."
+  ],
+  [
+    "text_REBEL_AUTO_8",
+    "Una nave exploradora sin tripulación patrulla esta baliza. El combate es inevitable."
+  ],
+  [
+    "text_REBEL_AUTO_9",
+    "Una pequeña lanzadera aparece en el radar local. ¡Resulta ser una nave exploradora rebelde automatizada!"
+  ],
+  [
+    "text_START_BEACON_REBEL_1",
+    "Hace solo unos años, este sector rebosaba de actividad. Ahora más de la mitad de las balizas de salto han sido destruidas, muchos asentamientos han sido abandonados y los rebeldes patrullan constantemente."
+  ],
+  [
+    "text_START_BEACON_REBEL_2",
+    "La rebelión golpeó duramente a este sector. Los numerosos asentamientos y estaciones alienígenas de aquí están ahora vigilados por casi el mismo número de bases rebeldes, que 'mantienen la paz' con mano dura."
+  ],
+  [
+    "text_START_BEACON_REBEL_3",
+    "Una vez dispersadas las fuerzas de la Federación, los rebeldes se ensañaron con la población local. Entre los 'recaudadores de impuestos' y las bases militares, la presencia rebelde en este sector es elevada."
+  ],
+  [
+    "text_START_BEACON_REBEL_4",
+    "En otro tiempo, este era uno de los sectores más transitados. Conscientes de ello, los rebeldes han apostado aquí varias flotas. Ten cuidado."
+  ],
+  [
+    "text_START_BEACON_REBEL_5",
+    "Tendrás que extremar la cautela en este sector. Los rebeldes tienen el control absoluto y sin duda te buscan."
+  ],
+  [
+    "text_STORE_REBEL_1",
+    "Descubres una estación de reabastecimiento que usan tanto rebeldes como civiles. Transmites la identificación falsa de tu nave y, por una vez, no parecen reconocerla. Intentas adoptar un aire de habitante local mientras te preparas para atracar."
+  ],
+  [
+    "text_STORE_REBEL_2",
+    "Llegas a una pequeña estación espacial que emite transmisiones de banda ancha en canales del mercado negro. Dudas que rechacen algún negocio, sin importar las lealtades."
+  ],
+  [
+    "text_STORE_REBEL_3",
+    "Recibes anuncios genéricos de un astillero público cercano. Parece que están dispuestos a trabajar en cualquier nave, no solo en las de colores rebeldes."
+  ],
+  [
+    "event_ROCK_ATHIEST_GOOD_1_text",
+    "Tus promesas captan su atención y acepta servir contigo por un tiempo."
+  ],
+  [
+    "event_ROCK_ATHIEST_GOOD_2_text",
+    "Tu oferta parece tentarle, pero decide que no puede arriesgarse a que le mientan otra vez. Cierra las frecuencias y se marcha de un salto."
+  ],
+  [
+    "event_ROCK_ATHIEST_c1_choice",
+    "Decirle que su dios le indicó venir aquí para unirse a tu tripulación."
+  ],
+  [
+    "event_ROCK_ATHIEST_c2_choice",
+    "Prometer que compartirás las verdades que le han negado."
+  ],
+  [
+    "event_ROCK_ATHIEST_c3_choice",
+    "(Sensores mejorados) Mostrarle tu centro de datos."
+  ],
+  [
+    "event_ROCK_ATHIEST_c3_text",
+    "Los datos que has recopilado impresionan a la persona de la especie roca al mando de la nave, que acepta quedarse contigo hasta encontrar su lugar en la galaxia."
+  ],
+  [
+    "event_ROCK_ATHIEST_text",
+    "Encuentras una pequeña nave con propulsión mínima; su tripulante roca explica que el mundo natal de su especie se gobierna mediante mentiras y propaganda que mantienen a la población bajo control, y que no quiere formar parte de eso."
+  ],
+  [
+    "event_ROCK_LOOTING_LEAVE_1_text",
+    "Los roca no son conocidos por tender trampas, pero de todos modos te apresuras a marcharte."
+  ],
+  [
+    "event_ROCK_LOOTING_LEAVE_3_text",
+    "Antes de que puedas irte, llega una patrullera roca e interceptas sus comunicaciones: \"...parece que por fin los encontramos. ¡Su matanza termina ahora!\" Antes de que puedas alegar tu inocencia, se acercan para atacar."
+  ],
+  [
+    "event_ROCK_LOOTING_SLUG_1_text",
+    "Recuperas de la nave lo que puedes. No se detectan formas de vida ni naves cerca."
+  ],
+  [
+    "event_ROCK_LOOTING_SLUG_2_text",
+    "Inicias la operación de recuperación, pero al poco tiempo tu tripulación te advierte de una nave que se aproxima. Te apresuras a marcharte antes de que entre en el alcance de tiro."
+  ],
+  [
+    "event_ROCK_LOOTING_STRIP_1_text",
+    "Recuperas de la nave lo que puedes. Nadie te molesta durante la operación."
+  ],
+  [
+    "event_ROCK_LOOTING_STRIP_2_text",
+    "Una patrullera roca llega de un salto mientras recuperas materiales de la nave. Te envían un mensaje: \"¡Piratas inmundos! ¡Prepárense para morir!\" Dudas que explicar tu misión los convenza de tu necesidad."
+  ],
+  [
+    "event_ROCK_LOOTING_c1_choice",
+    "Despojar la nave de lo útil."
+  ],
+  [
+    "event_ROCK_LOOTING_c2_choice",
+    "Dejarla en paz."
+  ],
+  [
+    "event_ROCK_LOOTING_c3_choice",
+    "(Tripulante babosa) Buscar formas de vida y vigilar posibles naves mientras saqueas los restos."
+  ],
+  [
+    "event_ROCK_LOOTING_text",
+    "Encuentras un transporte roca inutilizado que flota cerca de la baliza. Consideras quitarle las piezas útiles, pero no sabes por qué está ahí."
+  ],
+  [
+    "event_ROCK_MANTIS_FREIGHTER_LIST_1_text",
+    "Las dos naves mantis están demasiado ocupadas masacrándose para percatarse de ti. Al final, la más pequeña se impone, pero debieron de quemar un fusible durante el ataque y su sistema de armas no funciona. ¡Es el momento de atacar!"
+  ],
+  [
+    "event_ROCK_MANTIS_FREIGHTER_LIST_2_text",
+    "Puede que las naves mantis tengan sus diferencias, pero cuando se trata de ti están de acuerdo. La nave más pequeña sufre un fallo de energía al acercarse para combatir, ¡pero la más grande dispara una salva y se acerca para atacar!"
+  ],
+  [
+    "event_ROCK_MANTIS_FREIGHTER_c1_choice",
+    "Esperar y luego atacar a la nave mantis que sobreviva."
+  ],
+  [
+    "event_ROCK_MANTIS_FREIGHTER_c2_choice",
+    "Ignorarlos."
+  ],
+  [
+    "event_ROCK_MANTIS_FREIGHTER_c2_text",
+    "Aquí ya hay acción de sobra: te preparas para viajar a la velocidad de la luz."
+  ],
+  [
+    "event_ROCK_MANTIS_FREIGHTER_c3_choice",
+    "(Dron reparador) Reparar la nave roca."
+  ],
+  [
+    "event_ROCK_MANTIS_FREIGHTER_c3_text",
+    "Mientras las dos naves mantis luchan, te acercas a la nave roca y envías un dron reparador por una de sus muchas brechas. La repara lo suficiente para hacer al menos un salto. ¡Te sorprende que, en lugar de saltar, se lance en un ataque suicida contra las dos naves mantis y las tres queden aniquiladas!"
+  ],
+  [
+    "event_ROCK_MANTIS_FREIGHTER_c4_choice",
+    "(Dron de reparación del casco) Reparar su casco."
+  ],
+  [
+    "event_ROCK_MANTIS_FREIGHTER_c4_text",
+    "Mientras las dos naves mantis luchan, te acercas a la nave roca y usas un dron para repararla. Una vez arregladas las brechas, el soporte vital vuelve a encenderse con un parpadeo. En cuestión de instantes, ya persiguen a una de las naves mantis. Mientras tanto, la segunda nave mantis se vuelve hacia ti."
+  ],
+  [
+    "event_ROCK_MANTIS_FREIGHTER_text",
+    "En esta baliza te recibe una escena curiosa: un carguero roca inutilizado va a la deriva mientras dos naves mantis luchan, presumiblemente por quién merece el botín."
+  ],
+  [
+    "event_ROCK_MANTIS_HUNTER_c1_choice",
+    "¡Atacar!"
+  ],
+  [
+    "event_ROCK_MANTIS_HUNTER_c1_text",
+    "Ninguna especie merece tener a un cazador mantis detrás: es hora de hacer la galaxia un poco más segura. ¡Al combate!"
+  ],
+  [
+    "event_ROCK_MANTIS_HUNTER_c2_choice",
+    "Ignorarlos."
+  ],
+  [
+    "event_ROCK_MANTIS_HUNTER_c2_text",
+    "Los mantis no se interesan por tu nave: están al acecho de la próxima nave roca que se aventure por aquí. Puedes poner en marcha los motores y saltar con calma."
+  ],
+  [
+    "event_ROCK_MANTIS_HUNTER_c3_choice",
+    "(Nave roca) Embestir a esos desgraciados."
+  ]
+]

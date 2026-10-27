@@ -1,0 +1,174 @@
+[
+  [
+    "event_REFUEL_STATION_c1_choice",
+    "Koop 6 brandstof voor 12 schroot."
+  ],
+  [
+    "event_REFUEL_STATION_c1_text",
+    "\"Bedankt voor je aankoop.\""
+  ],
+  [
+    "event_REFUEL_STATION_c2_choice",
+    "Koop 3 brandstof voor 6 schroot."
+  ],
+  [
+    "event_REFUEL_STATION_c3_choice",
+    "Koop 1 brandstof voor 2 schroot."
+  ],
+  [
+    "event_REFUEL_STATION_c4_choice",
+    "Negeer het station."
+  ],
+  [
+    "event_REFUEL_STATION_text",
+    "Bij dit baken bevindt zich een tankstation voor schepen. We kunnen hier brandstof kopen."
+  ],
+  [
+    "event_REPAIR_STATION_c1_choice",
+    "Herstel 20 schadepunten."
+  ],
+  [
+    "event_REPAIR_STATION_c1_text",
+    "\"Bedankt voor je aankoop, geen geld terug!\""
+  ],
+  [
+    "event_REPAIR_STATION_c2_choice",
+    "Herstel 10 schadepunten."
+  ],
+  [
+    "event_REPAIR_STATION_c3_choice",
+    "Herstel 5 schadepunten."
+  ],
+  [
+    "event_REPAIR_STATION_c4_choice",
+    "Negeer het station."
+  ],
+  [
+    "event_REPAIR_STATION_text",
+    "Je ziet een klein station met honderden reparatiedrones. Je ontvangt een geautomatiseerd bericht: \"We weten niet wie je bent en het kan ons ook niet schelen, maar dit is de juiste plek voor scheepsreparaties!\""
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_LIST_1_text",
+    "Je haalt het uit elkaar en neemt het als schroot mee. Niemand zal het missen."
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_LIST_2_text",
+    "Terwijl je het uit elkaar begint te halen, springt een militair Rotsmens-schip vlakbij tevoorschijn: \"Denk je dat je onze sector zomaar kunt binnenkomen om te stelen wat je wilt?! Bereid je voor om te sterven, vandalen!\""
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_c1_choice",
+    "Verwerk het tot schroot."
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_c2_choice",
+    "Laat het met rust."
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_c2_text",
+    "Beter geen risico nemen. De Rotsmensen zullen waarschijnlijk niet goed op vandalisme reageren."
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_c3_c1_choice",
+    "Ga verder."
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_c3_c1_text",
+    "Voordat je kunt reageren, vervormt de ruimte om je heen en ontstaat er een wormgat. Je begint alarm te slaan, maar je metgezel kalmeert je en geeft aan dat je recht het wormgat in moet vliegen. Met tegenzin doe je wat je metgezel zegt."
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_c3_choice",
+    "(Kristalwezen-bemanning) Activeer het opnieuw."
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_c3_text",
+    "Je kristallijne metgezel zegt: \"Het lijkt erop dat we de verlaten verbinding met de kristal-thuiswerelden hebben gevonden. Ik kan die weer activeren.\" Je metgezel zendt enkele codes naar het apparaat en het schakelt onmiddellijk in."
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_text",
+    "Een oeroud apparaat draait in de kristallen ringen van een nabije gasreus. Je kunt de aard of functie ervan niet achterhalen, maar het lijkt al heel lang uitgeschakeld te zijn. Misschien kun je er wat schroot uit halen."
+  ],
+  [
+    "event_SELL_DRONES_STATION_c1_choice",
+    "Verkoop 3 droneonderdelen voor 12 schroot."
+  ],
+  [
+    "event_SELL_DRONES_STATION_c1_text",
+    "\"Bedankt voor het zakendoen.\""
+  ],
+  [
+    "event_SELL_DRONES_STATION_c2_choice",
+    "Verkoop 6 droneonderdelen voor 24 schroot."
+  ],
+  [
+    "event_SELL_DRONES_STATION_c3_choice",
+    "Verkoop 12 droneonderdelen voor 48 schroot."
+  ],
+  [
+    "event_SELL_DRONES_STATION_c4_choice",
+    "Negeer het station."
+  ],
+  [
+    "event_SELL_DRONES_STATION_text",
+    "Je ziet een zwaar beschadigd burgerstation. Je ontvangt een bericht: \"De oorlog heeft ons hard getroffen. We hebben meer droneonderdelen nodig om onze reparaties te versnellen. Als je er over hebt, kopen we er graag wat van je.\""
+  ],
+  [
+    "event_SELL_MISSILES_STATION_c1_choice",
+    "Verkoop 5 raketten voor 15 schroot."
+  ],
+  [
+    "event_SELL_MISSILES_STATION_c1_text",
+    "\"Bedankt, dit zal enorm helpen.\""
+  ],
+  [
+    "event_SELL_MISSILES_STATION_c2_choice",
+    "Verkoop 10 raketten voor 30 schroot."
+  ],
+  [
+    "event_SELL_MISSILES_STATION_c3_choice",
+    "Verkoop 15 raketten voor 45 schroot."
+  ],
+  [
+    "event_SELL_MISSILES_STATION_c4_choice",
+    "Negeer het station."
+  ],
+  [
+    "event_SELL_MISSILES_STATION_text",
+    "Hier bevindt zich een knooppunt van de zwarte markt. Je ontvangt een bericht: \"Dit zijn gevaarlijke tijden. Als je explosieven van militaire kwaliteit over hebt, betalen we je er graag voor.\""
+  ],
+  [
+    "event_STALEMATE_SURRENDER_text",
+    "Het schip schakelt plotseling zijn wapens uit. Er volgt geen uitleg en ze reageren niet op oproepen. Ze lijken tijdens het gevecht een paar brandstofcellen uit hun opslag te zijn verloren. Je verzamelt de brandstof snel en vertrekt."
+  ],
+  [
+    "event_START_BEACON_text",
+    "Welkom in een nieuwe sector! Bereik het uitgangsbaken en spring naar de volgende sector voordat de achtervolgende Rebellen je te pakken krijgen!"
+  ],
+  [
+    "event_START_DEMO_text",
+    "Welkom bij de trainingssimulatie van de Federatie! Je staat op het punt op een zeer gevaarlijke missie te worden gestuurd met gegevens die van levensbelang zijn voor de Federatievloot. We hebben deze simulator samengesteld om je een idee te geven van wat je tijdens de echte reis kunt verwachten. Verken de sector en verzamel voorraden, maar bereik de uitgang voordat de gesimuleerde Rebellenvloot je inhaalt!"
+  ],
+  [
+    "event_START_GAME_text",
+    "De gegevens die je bij je draagt, zijn van levensbelang voor de resterende Federatievloot. Je hebt voorraden nodig voor de reis, dus verken elke sector voordat je verdergaat naar de volgende. Maar bereik de uitgang voordat de achtervolgende Rebellenvloot je kan inhalen!"
+  ],
+  [
+    "event_STORE_RESCUE_c1_choice",
+    "Kijk of je kunt helpen."
+  ],
+  [
+    "event_STORE_RESCUE_c1_text",
+    "Een klein ruimtedok lijkt iets te hebben gedaan waarmee het de Rebellen tegen zich in het harnas heeft gejaagd. De winkel daar wordt door zijn familie gerund en hij smeekt je hen te redden. Hij uploadt de coördinaten van het station naar je navigatiesysteem."
+  ],
+  [
+    "event_STORE_RESCUE_c2_choice",
+    "Negeer hun smeekbeden."
+  ],
+  [
+    "event_STORE_RESCUE_c2_text",
+    "Je blokkeert het kanaal en maakt je klaar om zo snel mogelijk te springen."
+  ],
+  [
+    "event_STORE_RESCUE_text",
+    "Zodra je in dit bevolkte gebied aankomt, vang je een noodsignaal op. Een kleine shuttle vraagt iedereen die wil luisteren om hulp bij de bescherming van de eigen familie tegen een Rebellenschip. Het is niet verrassend dat nog niemand op het verzoek heeft gereageerd."
+  ]
+]

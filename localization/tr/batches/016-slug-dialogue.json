@@ -1,0 +1,266 @@
+[
+  [
+    "ship_JELLY_STATUS_HACKING_deadCrew_text",
+    "Mürettebatları ölünce sistem korsanlığı modüllerini hızla kapatıyorsunuz ve sisteminiz normale dönüyor. Gemiyi söküp topluyorsunuz."
+  ],
+  [
+    "ship_JELLY_STATUS_HACKING_destroyed_text",
+    "Sümüklüböcek gemisi parçalanıyor ve sistem korsanlığı modülü yok oluyor. Alabildiğiniz her şeyi topluyorsunuz."
+  ],
+  [
+    "ship_JELLY_STATUS_OXYGEN_deadCrew_text",
+    "Mürettebatları ölünce sistem korsanlığı modüllerini hızla kapatıyorsunuz ve sistemleriniz normale dönüyor. Gemiyi söküp topluyorsunuz."
+  ],
+  [
+    "ship_JELLY_STATUS_OXYGEN_destroyed_text",
+    "Sümüklüböcek gemisi parçalanıyor ve sistemleriniz normale dönüyor. Alabildiğiniz her şeyi topluyorsunuz."
+  ],
+  [
+    "ship_JELLY_STATUS_SHIELDS_deadCrew_text",
+    "Mürettebatları ölünce sistem korsanlığı modüllerini hızla kapatıyorsunuz ve kalkanlarınız normale dönüyor. Gemiyi söküp topluyorsunuz."
+  ],
+  [
+    "ship_JELLY_STATUS_SHIELDS_destroyed_text",
+    "Sümüklüböcek gemisi parçalanıyor ve kalkanlarınız normale dönüyor. Alabildiğiniz her şeyi topluyorsunuz."
+  ],
+  [
+    "ship_JELLY_STATUS_WEAPONS_deadCrew_text",
+    "Mürettebatları ölünce sistem korsanlığı modüllerini hızla kapatıyorsunuz ve silah sisteminiz normale dönüyor. Gemiyi söküp topluyorsunuz."
+  ],
+  [
+    "ship_JELLY_STATUS_WEAPONS_destroyed_text",
+    "Sümüklüböcek gemisi parçalanıyor ve silah sisteminiz normale dönüyor. Alabildiğiniz her şeyi topluyorsunuz."
+  ],
+  [
+    "ship_QUEST_SLUG_PIRATE_TRAP1_surrender_c2_text",
+    "Korsan sizi takip edemeyecek kadar ağır hasarlı; Sümüklüböceklere sıçramadan önce yetişiyorsunuz. \"Ah, elbette, sssöz verdiğimiz ganimeti vermeden asssla gitmezdik.\" Kazancın hatırı sayılır bir bölümünü size aktarıp yola koyuluyorlar."
+  ],
+  [
+    "ship_SLUG_DISTRESS_MANTIS_deadCrew_text",
+    "Mantis yenilince zayıf düşmüş Sümüklüböcek gemisiyle bağlantı kuruyorsunuz. \"Gördüğünüz gibi,\" diye başlıyorlar, \"sssize çok minnettarız ama, yani, şu anda sssizi ödüllendirecek nakit varlıklarımız yok.\""
+  ],
+  [
+    "ship_SLUG_DISTRESS_MANTIS_destroyed_text",
+    "Mantis yenilince zayıf düşmüş Sümüklüböcek gemisiyle bağlantı kuruyorsunuz. \"Gördüğünüz gibi,\" diye başlıyorlar, \"sssize çok minnettarız ama, yani, şu anda sssizi ödüllendirecek nakit varlıklarımız yok.\""
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c1_choice",
+    "Kalkanlar."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c1_text",
+    "\"Pekâlâ o zaman!\" Kalkan gücünüz aniden düşüyor ve saldırıya geçiyorlar."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c2_choice",
+    "Oksijen."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c2_text",
+    "\"Nefesssiz kalmayı ssseçen bir varlık mı? Yargılamak bana düşmez...\" Yaşam desteğinize sabotaj yapılıyor ve saldırıya geçiyorlar."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c3_choice",
+    "Silahlar."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c3_text",
+    "\"Ölümü kabullenişinize neredeyssse hayran kalacağım... Neredeyssse.\" Silah sisteminiz bir sistem korsanlığı modülü algılıyor. Daha tepki vermeye fırsat bulamadan saldırıyorlar."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c4_choice",
+    "Sizi rahat bırakmaları için 35 hurda teklif edin."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c4_text",
+    "\"Gerçekten de kendimi cömert hisssediyorum...\" Hurdayı alıp gidiyorlar."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c5_choice",
+    "(Sistem Korsanlığı) Her türlü sistem korsanlığı girişimini engelleyin."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c5_text",
+    "\"Sssessizlik sssizi korumaz. Seçimi kendim yaparım... Durun. Bu neden çalışmıyor?\" Bağlantıyı kesip saldırıya geçiyorsunuz."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_text",
+    "Bir istasyonu koruyan tehlikeli görünümlü bir gemi hemen sizinle bağlantı kuruyor. \"Bugün kendimi cömert hisssediyorum. Nasıl öleceğinizi seçmenize izin vereceğim. En az hangisini ssseviyorsunuz: kalkanlar, oksijen, yoksa sssilahlar mı?\""
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LEAVING_1_text",
+    "\"Pekâlâ... Sssabırsız uzaylılar...\" Sıçramaya hazırlanıyorsunuz."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LEAVING_2_text",
+    "Ayrılmaya hazırlanırken geminizde sesler fark ediyorsunuz. Görünüşe göre sistemlerinize sızarlarken tüccar sizi oyalamaya çalışıyormuş. Sizi yok etmeye kararlı bir savaş gemisi bulutların arasından çıkmadan önce, kırmızı alarm emri vermeye zar zor fırsat buluyorsunuz!"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LIST_1_text",
+    "\"Harika. Sssize mallarımızı göstereyim. Sssabırlı uzaylılara pek rastlamam; şu yakıt da ikramımız olsssun.\""
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LIST_2_text",
+    "\"Biz konuşurken adamım, bu... alışverişi... tamamladığımız sssırada bir sorun çıkmasın diye sssilahlarınızı devre dışı bırakma cüretini gösterdi...\" Aniden birden çok silahın size kilitlendiğini saptıyorsunuz, ama kendi silahlarınız yanıt vermiyor. Oradan çıkın!"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LIST_3_text",
+    "\"Teşekkür ederim. Bir nezaket daha gösssterebilirssseniz... lütfen sssessizce ölün.\" Aniden gemide silah sesleri duyuyorsunuz. Onlar geminize girerken zaman kazanmaya çalışıyor olmalıymış!"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c1_choice",
+    "Reddedin."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c1_text",
+    "\"Pekâlâ... Öyleyssse burada bekleriz.\" Sıçramaya hazırlanmadan önce gemilerinizin arasını dikkatle açıyorsunuz."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c1_c1_choice",
+    "Sorun değil."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c1_c2_choice",
+    "Boş verin."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c1_choice",
+    "Anlaşıldı."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c1_text",
+    "\"Sssatıştan sonra hasar gören ürünlerden sorumlu değiliz. Sssigorta veya müşteri hizmetleri sunmuyoruz. Sssorun yok, değil mi?\""
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c2_text",
+    "\"Pekâlâ... Herkesss iyi fırsatların kıymetini bilmez...\""
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c3_choice",
+    "(Sümüklüböcek mürettebat) Sümüklüböceğimiz gemide birini hissediyor. Araştırın."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c3_text",
+    "Görünüşe göre birisi gemiye ışınlanırken tüccar sizi oyalamaya çalışıyormuş. Daha işini bitiremeden onu yakalıyorsunuz; ışınlanıp kaçıyor. Hemen savaşa hazırlanıyorsunuz."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_choice",
+    "Devam edin."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_text",
+    "\"İlk olarak... Takasss, kupon veya iade kabul etmiyoruz. Sssatışlar kesindir. Anlaşşşıldı mı?\""
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_choice",
+    "Malları görmek istediğinizi söyleyin."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_text",
+    "\"Acele etmeden önce, alışverişşşimizin bazı temel kurallarını açıklamalıyım. Tehlikeli zamanlar bunlar, değil mi?\""
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_text",
+    "Bir Sümüklüböcek nakliye gemisi, askerî bir refakat gemisiyle işaret noktasının yakınında bekliyor. Size ileti gönderiyorlar: \"Çok uzun sssüredir müşteri bekliyoruz. Mallarımızı görmek issster misssiniz?\""
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_REQUEST_1_text",
+    "\"Ahhh. Ticaret erbabı biri daha. Sssize 50 hurda karşılığında 10 hasarı onarmayı teklif ediyoruz.\""
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_REQUEST_2_text",
+    "Bağlantı kesilmeden hemen önce şunu duyuyorsunuz: \"Yemi yutmadılar. Mürettebatı öldürün de gemiyi sssöküp...\" Görünüşe göre buradan savaşmadan çıkamayacaksınız."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_1_c1_text",
+    "Yakıtı aktarıyorsunuz; geminizi serbest bırakıyorlar. \"Arkadaşlarınıza bizden bahsssedin!\" Seyyar istasyonları bulutların arasına süzülüyor."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_1_c2_text",
+    "\"Buna üzüldüğümü sssöylemeliyim.\" Bir düğmeye basıyor ve bir patlama gemiyi sarsıyor. 'Onarım' sırasında bomba yerleştirmiş olmalılar! Çatışmaya hazırlanın!"
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_1_text",
+    "\"Hizmetlerimizden memnun kalmanıza sssevindik. Karşılığında biraz yakıt vermeniz uygun olmaz mı dersssiniz?\""
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_2_c1_text",
+    "Hurdayı aktarıyorsunuz; geminizi serbest bırakıyorlar. \"Arkadaşlarınıza bizden bahsssedin!\" Seyyar istasyonları bulutların arasına süzülüyor."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_2_text",
+    "\"Hizmetlerimizden memnun kalmanıza sssevindik. Şimdi ödeme zamanı. İş birliğinizi sssağlamak için silah sisteminize bir sınırlayıcı takma cüretini gösssterdik.\""
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_c1_text",
+    "\"Yazık! Bugünlerde güven az bulunan bir ssermaye.\" Sıçramaya hazırlanıyorsunuz."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_text",
+    "Vardığınızda küçük bir Sümüklüböcek onarım istasyonu buluyorsunuz. \"Ssselamlar yolcu! Biraz onarıma ne dersssin? Şu hasarın bir kısmını kolayca giderebiliriz.\""
+  ],
+  [
+    "event_QUEST_SLUG_PIRATE_TRAP2_c1_c2_text",
+    "Saklanan mallara yöneldiğinizi gören Sümüklüböcek kaptan sizinle bağlantı kuruyor: \"Budala uzaylılar, kazançtan hiç anlamıyorsunuz. Sssize bol şşşans.\" Sıçrayıp gidiyor ve sizi korsanla baş başa bırakıyorlar!"
+  ],
+  [
+    "event_QUEST_SLUG_PIRATE_TRAP2_c1_text",
+    "Birden ilk gemi alevler içinde kalıyor ve kalan Sümüklüböceklerden acil bir çağrı geliyor. \"Biz değerli malları alırken korsssan gemisini oyalamanızı öneriyoruz. Yarı yarıya bölüşşşürüz.\""
+  ],
+  [
+    "event_SLUG_DISTRESS_MANTIS_SURRENDER_2_text",
+    "Sümüklüböcek kaptan sizinle bağlantı kuruyor: \"Bir hata! Sssıradan bir hata. Tabii ki ödeme yapabiliriz! Gördünüz mü? Eklentiyi çoktan ışşşınladık bile.\" Canlarını bağışlayıp gitmelerine izin veriyorsunuz."
+  ],
+  [
+    "event_SLUG_DISTRESS_MANTIS_text",
+    "Yardım çağrısı, açık uzayda bir Mantis akıncısına yakalanmış Sümüklüböcek gemisinden geliyor gibi görünüyor. Acil durum frekanslarından size ulaşıyorlar: \"Lütfen, bizi kurtarırsanız sssize her şeyimizi veririz!\""
+  ],
+  [
+    "event_SLUG_DISTRESS_RESCUE_LIST_1_text",
+    "FTL Motorunu çalıştırdığınız sırada Sümüklüböcek acilen yalvarıyor. \"Lütfen, kurnaz bir kaptan olduğunuzu görüyorum. Üssstünlük sizde. Pekâlâ. Mürettebatınıza katılırım; yeter ki beni bu kaya parçasından kurtarın!\""
+  ],
+  [
+    "event_SLUG_DISTRESS_RESCUE_c1_text",
+    "\"Sssizin bilge bir kaptan olduğunuzu görüyorum. Bu maceradan zevk alacağım.\" Slocknog hurdayı deri kıvrımlarının derinliklerinde bir yere gömüp mürettebatınıza katılıyor."
+  ],
+  [
+    "event_SLUG_DISTRESS_RESCUE_text",
+    "Yakındaki bir uyduda yaşam belirtileri saptıyorsunuz: Yüzeyinde mahsur kalmış yalnız bir Sümüklüböcek. \"Ah, bunca zamandan sssonra bilinçli bir tür. Ben Slocknog, macera peşşşinde dolaşan bir kahramanım. Beni küçük bir ücret karşılığında tutabilirsssiniz.\""
+  ],
+  [
+    "event_SLUG_DISTRESS_TRICK_text",
+    "Yardım sinyalini gönderen Sümüklüböcek gemisini bulup bağlantı kuruyorsunuz. \"Ah, evet, oksssijen üretim ünitemizde sssorunlar yaşıyoruz. Belki mürettebatınız onarıma yardım edebilir?\""
+  ],
+  [
+    "event_SLUG_DRINK_text",
+    "Bir Sümüklüböcek kaptan sizinle bağlantı kuruyor ve davet beklemeden geminize gelip yapışkan bir şeyle dolu bir matara sunuyor. \"Şimdi, pek sssaygıdeğer kaptan, lütfen ittifakımızın şşşerefine benimle bir kadeh içmelisiniz!\""
+  ],
+  [
+    "event_SLUG_SURRENDER_LIST_1_text",
+    "\"Alın! Bir sssürü yakıtımız var! Hepsini alın!\""
+  ],
+  [
+    "event_SLUG_SURRENDER_LIST_3_text",
+    "\"Alın da bizi ssserbest bırakın.\""
+  ],
+  [
+    "event_SLUG_SURRENDER_text",
+    "\"Bizi yendiniz! Canımız karşılığında depolarımızdakileri kabul eder misssiniz?\""
+  ],
+  [
+    "event_SLUG_UNLOCK_SURRENDER_c1_c2_text",
+    "Silahı nereye götürdüklerini soruyorsunuz. \"Sssize söylersek büyük ihtimalle yine öleceğiz... Neyssse.\" Size prototip bir kruvazörün seyyar inşa platformunun koordinatlarını veriyorlar."
+  ],
+  [
+    "event_SLUG_UNLOCK_SURRENDER_c1_text",
+    "\"Taşıdığımız bu yeni geliştirilen sssilahı alın... Onu verdiğimize pek sssevinmeyecekler, orası kesssin...\""
+  ],
+  [
+    "event_SLUG_UNLOCK_SURRENDER_text",
+    "\"Bizi yendiniz! Canımız karşılığında depolarımızdakileri kabul eder misssiniz?\""
+  ],
+  [
+    "text_NEBULA_SLUG_FIGHT_3",
+    "Bir Sümüklüböcek yolcu gemisi sizinle bağlantı kuruyor: \"Lütfen, değerli uzaylı hazretleri, sssilahsızız ve sssığınma talep ediyoruz.\" Dikkatle yaklaşıyorsunuz ve hemen gövdelerinden silahlar çıkıveriyor!"
+  ]
+]

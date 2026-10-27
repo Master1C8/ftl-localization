@@ -1,0 +1,182 @@
+[
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c1_choice",
+    "Přiblížit se a vybrakovat jejich loď."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c1_text",
+    "Skoro vám připadá škoda, aby tak urputný protivník zemřel tak neslavně. Hodíte to za hlavu a vezmete, co se dá."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c1_choice",
+    "Ukončit jeho trápení."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c1_text",
+    "Tak končí život proslulého kapitána KazaaakplethKilika... Při důkladném plenění jeho lodi přemýšlíte, jaká tajemství si odnesl do hrobu."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c2_choice",
+    "Vyslechnout, co chce říct."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c2_text",
+    "V posledních chvílích života prozradí polohu své tajné skrýše. Vybrakujete loď a přemýšlíte, jaká další tajemství si odnesl do hrobu."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c3_c1_choice",
+    "Přijmout."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c3_c1_text",
+    "KazaaakplethKilik se přidá k vaší posádce, nabídne souřadnice nedaleké skrýše ukradeného vojenského vybavení a odešle polohu upraveného křižníku, na kterém pracoval. Předáte ji Federaci s jistotou, že ho dokáže dobře využít."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c3_choice",
+    "(Pokr. ošetřovna) Rychle ho teleportovat zpět na ošetřovnu."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c3_text",
+    "Váš spěch se vyplatil a podaří se vám ho přivést zpět od prahu smrti. Když přijde k sobě, řekne: „Nikdy jsem si nemyslel, že tento den přijde, ale... jsem ochoten zasvětit sebe i své lodě vaší věci.“"
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c4_choice",
+    "(Pokr. klonovací komora) Rychle nastavit klonovací komoru, aby ho zachránila."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c4_text",
+    "Váš spěch se vyplatil a zaregistrujete ho do databáze klonovací komory. Poté, co zemře, je rychle znovu vytvořen na palubě vaší lodi. Když přijde k sobě, řekne: „Nikdy jsem si nemyslel, že tento den přijde, ale... jsem ochoten zasvětit sebe i své lodě vaší věci.“"
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_choice",
+    "(Teleportér) Rychle teleportovat další členy posádky a hledat přeživší."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_text",
+    "Najdete KazaaakplethKilika zhrouceného v koutě, jak umírá."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c3_c1_choice",
+    "Nechat ho zemřít."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c3_c2_choice",
+    "Připojit se a zkusit s ním promluvit."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c3_c3_choice",
+    "(Pokr. ošetřovna) Připojit se a rychle ho odnést zpět na ošetřovnu."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c3_choice",
+    "(Senzory) Rychle proskenovat jejich loď a hledat přeživší."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c3_text",
+    "Zachytíte KazaaakplethKilika zhrouceného v koutě, jak umírá."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_text",
+    "Na jejich lodi už nejsou zachyceny žádné známky života. Zdá se, že jste zvítězili."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_STASH_text",
+    "Dorazíte do malého pole asteroidů a mezi troskami objevíte tajnou skrýš. Zadáte kódy, které vám dal KazaaakplethKilik, a uvnitř najdete zbraň."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_c1_choice",
+    "(Kudlanka v posádce) Pokusit se mu zavolat."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_c1_text",
+    "Kudlanka z vaší posádky předstoupí. Spolu s KazaaakplethKilikem předvede podivný druh mimozemské haky. Vy mezitím nabíjíte bojové systémy."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_c2_choice",
+    "Připravit se na boj."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_text",
+    "Zkřížíte cestu lodi kudlanek, na kterou zřejmě během stoleté služby přibyly desítky vrstev pancéřování. Jejím kapitánem je legendární zloděj KazaaakplethKilik. Vaše posádka vypadá vyděšeně."
+  ],
+  [
+    "event_MANTIS_SUN_FIGHT_text",
+    "Kdo ví, proč se kudlanky vydávají tak blízko slunce. Možná je to větší výzva?"
+  ],
+  [
+    "event_START_BEACON_MANTIS_text",
+    "Vstoupili jste do špatně zmapované oblasti vesmíru známé jako domov kudlanek. Ujistěte se, že máte pancíř trupu v pořádku a dost paliva v nádrži, abyste oblastí proletěli."
+  ],
+  [
+    "text_MANTIS_BOARDERS_1",
+    "Kolem propluje zchátralé a stále kouřící plavidlo kudlanek. Bitva musela proběhnout nedávno; přeživší posádka se teleportuje k vám na palubu. Připravte se na boj!"
+  ],
+  [
+    "text_MANTIS_BOARDERS_2",
+    "Váš svět se zničehonic změní. Na palubě vaší lodi jsou kudlanky."
+  ],
+  [
+    "text_MANTIS_BOARDERS_3",
+    "Uslyšíte skřípavé chrastění a tiché cvakání. Sáhnete po pistoli."
+  ],
+  [
+    "text_MANTIS_CIVILIAN_1",
+    "Přes vaši obrazovku se mihne plavidlo kudlanek se zbraněmi i motory na plný výkon. Drobný bod na displeji senzorů označuje jeho kořist."
+  ],
+  [
+    "text_MANTIS_CIVILIAN_2",
+    "V dálce spatříte loď kudlanek na lovu."
+  ],
+  [
+    "text_MANTIS_CIVILIAN_3",
+    "Ozve se vám loď kudlanek bojující s civilním plavidlem. V kokpitu kolem volajícího létají jiskry, když křičí: „Nepleť se do toho, člověče! Jinak jsi další na řadě!“"
+  ],
+  [
+    "text_MANTIS_CIVILIAN_4",
+    "Místní senzory zachytí dvě lodě v prudkém boji. Zdá se, že vojenská loď kudlanek svou kořist jistě porazí."
+  ],
+  [
+    "text_MANTIS_CIVILIAN_5",
+    "Zachytíte tísňové volání civilní lodi. Pronásleduje ji loď kudlanek!"
+  ],
+  [
+    "text_MANTIS_CIVILIAN_AVOID_1",
+    "Kouřící civilní loď se s obtížemi vleče dál. Vy upřete zrak do budoucnosti."
+  ],
+  [
+    "text_MANTIS_CIVILIAN_AVOID_2",
+    "Hluk nabíhajícího pohonu FTL téměř přehluší výbuchy. Téměř."
+  ],
+  [
+    "text_MANTIS_CIVILIAN_AVOID_3",
+    "Necháte je proletět a snažíte se na to nemyslet."
+  ],
+  [
+    "text_MANTIS_FIGHT_1",
+    "Na místním radaru se objeví vojenská loď kudlanek vedle zbytků lidské nákladní lodi. Připravte se na nepřátelský střet!"
+  ],
+  [
+    "text_MANTIS_FIGHT_10",
+    "Loď kudlanek vás ráda vidí a zapne zbraňové systémy."
+  ],
+  [
+    "text_MANTIS_FIGHT_11",
+    "Proti temnotě rozeznáte obrys lodi kudlanek. Do boje!"
+  ],
+  [
+    "text_MANTIS_FIGHT_12",
+    "Vynořuje se něco červeného. Jsou to kudlanky."
+  ],
+  [
+    "text_MANTIS_FIGHT_13",
+    "Ozve se vám plavidlo kudlanek. „Tohle volání je jen na odvedení pozornosti!“ Všimnete si, že zapnuli štíty a zbraně."
+  ],
+  [
+    "text_MANTIS_FIGHT_14",
+    "Všimnete si, jak kolem průzoru prosviští příval laserových střel. Kudlanky vás napadly."
+  ],
+  [
+    "text_MANTIS_FIGHT_15",
+    "Ozvou se vám kudlanky. Jejich kapitán řekne: „Nárokuji si toto plavidlo pro svůj klan. Dobrý lov!“"
+  ]
+]

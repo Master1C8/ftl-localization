@@ -1,0 +1,186 @@
+[
+  [
+    "event_NEBULA_REBEL_CHASE_LIST_1_text",
+    "Le urmărești dârele de vapori și ajungi chiar în spatele lor, cu armele pregătite."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_LIST_2_text",
+    "Fără senzori, nu poți menține ținta fixată prea mult timp. Rebelii scapă."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_LIST_3_text",
+    "Te dezorientezi în nebuloasă și îți pierzi complet reperele. Îți ia ceva timp să revii la baliză. Probabil că flota a avut timp să se apropie de poziția ta."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c1_choice",
+    "Păstrează nava ascunsă."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c1_text",
+    "Încerci să rămâi în afara câmpului lor vizual. Te îndoiești că te-au văzut."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c2_choice",
+    "Pregătește-te să-i urmărești!"
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c3_choice",
+    "(Senzori avansați) Încearcă să-i urmărești în timp ce te apropii pentru a începe lupta."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c3_text",
+    "De îndată ce te văd, o iau la fugă. Scoți tot ce poți din senzorii defecți și reușești să-i urmărești suficient timp ca să ajungi în raza de tragere."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c4_choice",
+    "(Scanere cu rază lungă) Încearcă să-i urmărești în timp ce te apropii pentru a începe lupta."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c5_choice",
+    "(Scaner de forme de viață) Folosește semnăturile lor vitale ca să-i urmărești."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c5_text",
+    "Capacitatea augmentării tale de a le urmări semnăturile vitale în nebuloasă se dovedește utilă. Ajungi nava din urmă și te pregătești de luptă."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_text",
+    "Zărești o navă rebelă în nebuloasa din față și rămâi în afara radarului ei. Încerci să o înfrunți?"
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_1_c1_choice",
+    "Pregătește-te de luptă."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_1_c2_choice",
+    "(Motoare) Alimentează motoarele la putere maximă ca să scapi de ei."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_1_c2_text",
+    "Motoarele tale puternice îți permit să te îndepărtezi de navă și, în cele din urmă, să o pierzi în nebuloasă."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_1_text",
+    "Te strecori imediat mai adânc în nori, dar nu destul de repede. Nava rebelă te zărește și se apropie pentru a începe lupta!"
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_2_text",
+    "Oprești sistemele neesențiale și te strecori în nor. Nava nu te-a observat deloc."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_3_text",
+    "Nava te observă și pornește în urmărire. După câteva manevre rapide, reușești să scapi de urmăritori în nori. Totuși, te aștepți să fi anunțat flota despre poziția ta."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_c1_choice",
+    "Atacă nava."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_c2_choice",
+    "Încearcă să nu atragi atenția."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_c3_choice",
+    "(Camuflaj) Activează camuflajul ca să păstrezi nava ascunsă."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_c3_text",
+    "Folosești sistemul de camuflaj ca să te strecori mai adânc în nebuloasă fără să atragi atenția."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_text",
+    "Nava ta apare destul de departe de baliză. Vezi o navă rebelă așteptând în apropiere, fără îndoială postată acolo ca să te caute."
+  ],
+  [
+    "event_NEBULA_ROCK_RACIST_c1_choice",
+    "Pleacă."
+  ],
+  [
+    "event_NEBULA_ROCK_RACIST_c2_choice",
+    "Respingători?! Pregătiți armele!"
+  ],
+  [
+    "event_NEBULA_ROCK_RACIST_c3_choice",
+    "(Membru Stâncar) Oferă-te să-i conduci afară din nebuloasă."
+  ],
+  [
+    "event_NEBULA_ROCK_RACIST_c3_text",
+    "Stâncarii îți cedează fără tragere de inimă controlul cârmei lor și îi conduci spre o parte mai puțin densă a nebuloasei. Nu știu ce să creadă, dar îți transferă totuși niște provizii."
+  ],
+  [
+    "event_NEBULA_ROCK_RACIST_text",
+    "Un transport blindat al stâncarilor din apropiere pare să-și fi pierdut reperele, dar când îl contactezi, cei de la bord devin suspicioși: „Orice formă de viață ați fi, vă considerăm respingători. Nu cerem ajutor. Plecați. Acum.”"
+  ],
+  [
+    "event_NEBULA_TRADER_c1_choice",
+    "Fă un schimb."
+  ],
+  [
+    "event_NEBULA_TRADER_c2_choice",
+    "Ignoră."
+  ],
+  [
+    "event_NEBULA_TRADER_text",
+    "E greu de înțeles de ce, dar această baliză pare să fie o destinație turistică. Una dintre navele de la mica stație propune un târg."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST2_1_c1_choice",
+    "Cumpără arma."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST2_1_c1_text",
+    "Cumperi arma și îi mulțumești pentru ajutor."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST2_1_c2_choice",
+    "Refuză."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST2_1_c2_text",
+    "Îi mulțumești pentru ofertă și te pregătești să mergi mai departe."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST2_1_text",
+    "Odată «convins» să ajute, reduce prețul și descrie arma. Totuși, în cele din urmă își revine și, nedumerit, retrage reducerea. E clar că nu înțelege de ce a oferit-o de la bun început."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST2_2_text",
+    "Odată «convins» să ajute, spune degajat că oferta lui era de fapt o minciună și că plănuiau să-ți atace nava. Până când își revine, tu ți-ai pregătit deja nava pentru luptă."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST_1_text",
+    "Transferi fierul vechi și primești o armă în schimb. Să sperăm că a meritat."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST_2_c1_choice",
+    "Atacă nava!"
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST_2_c2_choice",
+    "Învață o lecție valoroasă și mergi mai departe."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST_2_text",
+    "Transferi fierul vechi, dar el nu respectă înțelegerea. „V-am spus că e un loc periculos!”"
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_c1_choice",
+    "Ignoră nava."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_c2_choice",
+    "Atacă nava."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_c3_choice",
+    "Cumpără o armă necunoscută pentru 45 de unități de fier vechi."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_c4_choice",
+    "(Control mental) Convinge-l să facă o ofertă mai bună."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_text",
+    "Un negustor de arme de pe piața neagră îți spune o poveste înflorită despre pericolele nebuloasei înainte să-și laude marfa."
+  ]
+]

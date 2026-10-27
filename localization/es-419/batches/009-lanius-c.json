@@ -1,0 +1,198 @@
+[
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c3_c2_text",
+    "«No importa. A este no molesta esta nave». Se alejan y te quedas preguntándote qué quiso decir. ¿Quizá el dispositivo de traducción aún no está perfeccionado?"
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c3_choice",
+    "Rechazar la oferta, pero preguntar por su dispositivo de traducción."
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c3_text",
+    "«Sí. Es de calidad. Nuestra nave contiene excedente. ¿Desean comprar?»"
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_text",
+    "Una persona lanius dedicada al comercio parece tener un traductor mucho mejor, ya que entiendes claramente su mensaje. «Contenido de metal más que suficiente. ¿Desea su nave intercambiar recursos por nuestro excedente de metal?»"
+  ],
+  [
+    "ship_LANIUS_CIVILIAN_deadCrew_text",
+    "Ya no se detectan señales de vida en la nave lanius. Te apresuras a contactar a la nave civil."
+  ],
+  [
+    "ship_LANIUS_CIVILIAN_destroyed_c1_choice",
+    "Contactar a la nave civil."
+  ],
+  [
+    "ship_LANIUS_CIVILIAN_destroyed_text",
+    "La nave lanius se hace pedazos. Te apresuras a contactar a la nave civil."
+  ],
+  [
+    "ship_LANIUS_ROCK_DISTRESS_SHIP_deadCrew_text",
+    "Ya no quedan señales de vida en la nave. Recuperas sus materiales útiles."
+  ],
+  [
+    "ship_LANIUS_ROCK_DISTRESS_SHIP_destroyed_c1_choice",
+    "Contactar a los roca."
+  ],
+  [
+    "ship_LANIUS_ROCK_DISTRESS_SHIP_destroyed_text",
+    "La nave explota y deja una colección de chatarra útil."
+  ],
+  [
+    "ship_LANIUS_SHIP_gotaway_text",
+    "La nave lanius escapó."
+  ],
+  [
+    "text_LANIUS_CIVILIAN_TEXT_1",
+    "En cuanto llegas recibes un mensaje: «¡Ayuda! ¡Estos malditos seres de metal se volvieron locos!» La comunicación proviene del casco de una nave parcialmente desmantelada que se encuentra entre otras naves destruidas. La violenta nave lanius responsable de esta carnicería avanza hacia los supervivientes."
+  ],
+  [
+    "text_LANIUS_CIVILIAN_TEXT_2",
+    "Escaneas la zona al llegar a este sistema. Una nave lanius persigue a toda velocidad a una nave civil desarmada. Es difícil saber si de verdad representa una amenaza, pues no está cargando sus armas."
+  ],
+  [
+    "text_LANIUS_CIVILIAN_TEXT_3",
+    "Llegas al lugar de una batalla reciente. A juzgar por los restos, unos colonos intentaron repeler a varias naves lanius pequeñas, aunque es imposible saber quién inició la agresión. Se ven algunas escaramuzas a lo lejos, pero lo que más llama la atención es una nave lanius solitaria que dispara contra una nave civil gravemente dañada."
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_1",
+    "Los sensores detectan un pequeño crucero lanius recuperando materiales de otra pequeña nave lanius. Antes de que puedas preguntarte qué los llevó a enfrentarse, la nave superviviente te detecta y se acerca para atacar."
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_10",
+    "Te topaste con una expedición minera. Por desgracia, ¡los mineros son lanius y eligieron tu nave como objetivo!"
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_2",
+    "Poco después de tu llegada, una nave lanius salta cerca de la baliza. Comienza a acercarse lentamente. Abres canales de comunicación de banda ancha para intentar establecer contacto. Sin embargo, te ignora o no puede recibir los mensajes. Cuando se acerca, das la orden de cargar las armas y ves que hace lo mismo."
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_3",
+    "Recibes un mensaje en una frecuencia de banda ancha procedente de una nave lanius que se aproxima. No parece estar dirigido a ti, pero tu traductor hace lo que puede de todos modos: «...oportunidad metálica... adquisición... por la fuerza...». Parece que te espera una pelea."
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_4",
+    "Una nave militar lanius deja de aprovechar un satélite abandonado en cuanto llegas con el salto. Bloquea todas las llamadas y activa sus armas."
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_5",
+    "La baliza está rodeada de diminutas naves lanius en las que seguramente solo cabe un ocupante. ¿Quizá son exploradores de avanzada que buscan «oportunidades metálicas»? Mientras lo piensas, una nave lanius mucho mayor se acerca para atacarte y las naves exploradoras se dispersan en todas direcciones."
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_6",
+    "Al llegar, ves una nave lanius bien armada que se prepara para desmantelar una patrullera rebelde gravemente dañada. Al notar tu llegada, los lanius se acercan con avidez para interceptar su segundo objetivo del día."
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_7",
+    "Al llegar al sistema, tu alarma de proximidad empieza a sonar estridentemente: ¡tienes una nave lanius encima! ¡Antes de que puedas comunicarte, abren fuego!"
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_8",
+    "Mientras te orientas, otra nave llega de pronto a la baliza. ¡Son los lanius y han señalado tu nave para desmantelarla!"
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_9",
+    "Al principio todo parece tranquilo, pero tus escáneres detectan una nave que se acerca a gran velocidad. ¡Los lanius detectaron tu llegada y están activando sus armas!"
+  ],
+  [
+    "text_LANIUS_SOLO_SALVAGE_TEXT_1",
+    "Encuentras una nave lanius solitaria recuperando materiales de una pequeña nave civil. No puedes saber si la atacaron o si simplemente se toparon con ella."
+  ],
+  [
+    "text_LANIUS_SOLO_SALVAGE_TEXT_2",
+    "Aquí quedan restos de una batalla feroz. Entre los cascos hay pequeñas naves lanius que desmantelan lentamente los restos. Una de ellas está lo bastante cerca como para que probablemente puedas atacarla sin alertar de inmediato a las demás."
+  ],
+  [
+    "text_LANIUS_SOLO_SALVAGE_TEXT_3",
+    "Cuando llegas a la baliza, descubres lo que debieron de ser los restos de una gran batalla. Sin embargo, ya retiraron casi todo el metal de las naves; solo quedan plásticos y otros materiales flotando en un anillo alrededor de un planeta. Una nave lanius solitaria se mueve entre los restos buscando más materiales que recuperar."
+  ],
+  [
+    "text_LANIUS_SOLO_SALVAGE_TEXT_4",
+    "Hay un pequeño cinturón de asteroides cerca de esta baliza de salto. Debe de ser rico en minerales, pues una nave lanius está acoplada a una gran roca y absorbe lentamente partes de ella. Seguramente podrías llamar su atención con facilidad."
+  ],
+  [
+    "text_LANIUS_SOLO_SALVAGE_TEXT_5",
+    "Una nave lanius desmantela lentamente lo que queda de una pequeña estación de investigación. Es difícil saber si estaba abandonada o si la atacaron los lanius."
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_1",
+    "En tu monitor aparece una imagen de una persona lanius al mando de la nave, en silencio. Le siguen imágenes de una bodega de carga bien abastecida. Llegas a la conclusión de que intentan negociar un alto al fuego."
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_2",
+    "La nave lanius te llama. Tu traductor apenas consigue soltar: «Evitar muerte... Misericordia... Penitencia...». Crees que se están rindiendo."
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_3",
+    "Recibes una llamada de la nave y, a continuación, un rudimentario dispositivo de traducción suelta: «Alto. Alto. Alto»."
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_4",
+    "Recibes una imagen de quien comanda su nave, cuya silueta se recorta contra la destrucción a bordo. Se inclina hacia delante y los apéndices metálicos que rodean su cuerpo hacen lo mismo. Parece estar pidiendo clemencia."
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_5",
+    "Tu sistema de comunicaciones recibe un video de la tripulación enemiga agitando pequeñas banderas blancas improvisadas. Parece que tomaron muy literalmente lo que investigaron sobre las costumbres de tu cultura."
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_6",
+    "Recibes un mensaje de la nave enemiga que tu traductor apenas logra interpretar: «Penitencia por metal. Ofrecer intención»."
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_7",
+    "Recibes un mensaje de una sola palabra de la nave enemiga: «Rendición». Supones que piden rendirse y no que exigen tu rendición."
+  ],
+  [
+    "text_LANIUS_TRADER_TEXT_1",
+    "Con ayuda de un traductor modificado, una nave recolectora lanius cercana te envía un mensaje: «Metal suficiente. Solicitar intercambio». Parece que algunos lanius desean relacionarse de forma amistosa con otras especies."
+  ],
+  [
+    "text_LANIUS_TRADER_TEXT_2",
+    "Se acerca una pequeña nave lanius. Te preparas para luchar, pero no parece llevar armas. Poco después te envían un mensaje, aunque tu traductor tiene problemas con el dialecto desconocido. Parece que quieren comerciar."
+  ],
+  [
+    "text_LANIUS_TRADER_TEXT_3",
+    "Al llegar, encuentras una gran nave lanius cargada de metal recién recolectado. Al parecer, ofrecen intercambiarlo por suministros que les faltan."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_1_c1_choice",
+    "¡Adelante, sube a bordo!"
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_1_c1_text",
+    "La persona superviviente sube a la nave."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_1_c2_choice",
+    "Rechazar su petición."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_1_text",
+    "La nave que salvaste sufrió graves daños en la batalla. La mayor parte de su tripulación acepta tu oferta de llevarla a una estación cercana. Una persona se ofrece a unirse a tu tripulación."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_2_text",
+    "Al parecer, la nave atacada era una nave científica. Te agradecen que los hayas salvado y ofrecen una pequeña recompensa."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_3_text",
+    "Parece que la tripulación no sobrevivió al ataque. Tomas lo que puedes de los restos de la nave."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_4_c1_choice",
+    "Quien comanda la nave ofrece instalar equipo en la tuya."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_4_text",
+    "Responden: «Qué bueno que llegaron a tiempo; si no, ya habríamos muerto. Me dedico a construir naves y quisiera ayudarlos como ustedes me ayudaron»."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_5_text",
+    "«Este sector se ha vuelto cada vez más peligroso para los amigos de la Federación. Creo que mi tripulación puede reparar parte de los daños de su casco como agradecimiento»."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_6_text",
+    "La nave civil hizo bien en retirarse rápidamente mientras distraías a la nave hostil."
+  ]
+]

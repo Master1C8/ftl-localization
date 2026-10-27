@@ -1,0 +1,562 @@
+[
+  [
+    "keycap_backspace",
+    "RETROCESO"
+  ],
+  [
+    "keycap_break",
+    "INTERR"
+  ],
+  [
+    "keycap_capslock",
+    "BLOQ MAYÚS"
+  ],
+  [
+    "keycap_clear",
+    "BORRAR"
+  ],
+  [
+    "keycap_compose",
+    "COMPOSICIÓN"
+  ],
+  [
+    "keycap_delete",
+    "SUPR"
+  ],
+  [
+    "keycap_down",
+    "ABAJO"
+  ],
+  [
+    "keycap_end",
+    "FIN"
+  ],
+  [
+    "keycap_enter",
+    "INTRO"
+  ],
+  [
+    "keycap_escape",
+    "ESC"
+  ],
+  [
+    "keycap_euro",
+    "EURO"
+  ],
+  [
+    "keycap_f1",
+    "F1"
+  ],
+  [
+    "keycap_f2",
+    "F2"
+  ],
+  [
+    "keycap_f3",
+    "F3"
+  ],
+  [
+    "keycap_f4",
+    "F4"
+  ],
+  [
+    "keycap_f5",
+    "F5"
+  ],
+  [
+    "keycap_f6",
+    "F6"
+  ],
+  [
+    "keycap_f7",
+    "F7"
+  ],
+  [
+    "keycap_f8",
+    "F8"
+  ],
+  [
+    "keycap_f9",
+    "F9"
+  ],
+  [
+    "keycap_f10",
+    "F10"
+  ],
+  [
+    "keycap_f11",
+    "F11"
+  ],
+  [
+    "keycap_f12",
+    "F12"
+  ],
+  [
+    "keycap_f13",
+    "F13"
+  ],
+  [
+    "keycap_f14",
+    "F14"
+  ],
+  [
+    "keycap_f15",
+    "F15"
+  ],
+  [
+    "keycap_help",
+    "AYUDA"
+  ],
+  [
+    "keycap_home",
+    "INICIO"
+  ],
+  [
+    "keycap_insert",
+    "INSERTAR"
+  ],
+  [
+    "keycap_kp0",
+    "NUM 0"
+  ],
+  [
+    "keycap_kp1",
+    "NUM 1"
+  ],
+  [
+    "keycap_kp2",
+    "NUM 2"
+  ],
+  [
+    "keycap_kp3",
+    "NUM 3"
+  ],
+  [
+    "keycap_kp4",
+    "NUM 4"
+  ],
+  [
+    "keycap_kp5",
+    "NUM 5"
+  ],
+  [
+    "keycap_kp6",
+    "NUM 6"
+  ],
+  [
+    "keycap_kp7",
+    "NUM 7"
+  ],
+  [
+    "keycap_kp8",
+    "NUM 8"
+  ],
+  [
+    "keycap_kp9",
+    "NUM 9"
+  ],
+  [
+    "keycap_kp_add",
+    "NUM +"
+  ],
+  [
+    "keycap_kp_decimal",
+    "NUM ."
+  ],
+  [
+    "keycap_kp_divide",
+    "NUM /"
+  ],
+  [
+    "keycap_kp_enter",
+    "NUM INTRO"
+  ],
+  [
+    "keycap_kp_equals",
+    "NUM ="
+  ],
+  [
+    "keycap_kp_multiply",
+    "NUM *"
+  ],
+  [
+    "keycap_kp_subtract",
+    "NUM -"
+  ],
+  [
+    "keycap_left",
+    "IZQUIERDA"
+  ],
+  [
+    "keycap_leftalt",
+    "ALT IZQ"
+  ],
+  [
+    "keycap_leftcontrol",
+    "CTRL IZQ"
+  ],
+  [
+    "keycap_leftmeta",
+    "META IZQ"
+  ],
+  [
+    "keycap_leftshift",
+    "MAYÚS IZQ"
+  ],
+  [
+    "keycap_leftsuper",
+    "SUPER IZQ"
+  ],
+  [
+    "keycap_menu",
+    "MENÚ"
+  ],
+  [
+    "keycap_numlock",
+    "BLOQ NUM"
+  ],
+  [
+    "keycap_pagedown",
+    "AV PÁG"
+  ],
+  [
+    "keycap_pageup",
+    "RE PÁG"
+  ],
+  [
+    "keycap_pause",
+    "PAUSA"
+  ],
+  [
+    "keycap_power",
+    "ENCENDIDO"
+  ],
+  [
+    "keycap_printscreen",
+    "IMPR PANT"
+  ],
+  [
+    "keycap_right",
+    "DERECHA"
+  ],
+  [
+    "keycap_rightalt",
+    "ALT DER"
+  ],
+  [
+    "keycap_rightcontrol",
+    "CTRL DER"
+  ],
+  [
+    "keycap_rightmeta",
+    "META DER"
+  ],
+  [
+    "keycap_rightshift",
+    "MAYÚS DER"
+  ],
+  [
+    "keycap_rightsuper",
+    "SUPER DER"
+  ],
+  [
+    "keycap_scrolllock",
+    "BLOQ DESPL"
+  ],
+  [
+    "keycap_space",
+    "ESPACIO"
+  ],
+  [
+    "keycap_sysrq",
+    "PET SIS"
+  ],
+  [
+    "keycap_tab",
+    "TAB"
+  ],
+  [
+    "keycap_undo",
+    "DESHACER"
+  ],
+  [
+    "keycap_up",
+    "ARRIBA"
+  ],
+  [
+    "stats_shipbest",
+    "MEJOR DE LA NAVE"
+  ],
+  [
+    "stats_topscores",
+    "MEJORES PUNTUACIONES"
+  ],
+  [
+    "stats_achievements",
+    "LOGROS"
+  ],
+  [
+    "stats_stats",
+    "ESTADÍSTICAS"
+  ],
+  [
+    "defeated_stat",
+    "Naves derrotadas"
+  ],
+  [
+    "beacons_stat",
+    "Balizas exploradas"
+  ],
+  [
+    "scrap_stat",
+    "Chatarra recolectada"
+  ],
+  [
+    "crew_stat",
+    "Tripulantes contratados"
+  ],
+  [
+    "most_defeated_stat",
+    "Mayor número de naves derrotadas"
+  ],
+  [
+    "most_beacons_stat",
+    "Mayor número de balizas exploradas"
+  ],
+  [
+    "most_scrap_stat",
+    "Mayor cantidad de chatarra recolectada"
+  ],
+  [
+    "most_crew_stat",
+    "Mayor número de tripulantes contratados"
+  ],
+  [
+    "total_defeated_stat",
+    "Total de naves derrotadas"
+  ],
+  [
+    "total_beacons_stat",
+    "Total de balizas exploradas"
+  ],
+  [
+    "total_scrap_stat",
+    "Total de chatarra recolectada"
+  ],
+  [
+    "total_crew_stat",
+    "Total de tripulantes contratados"
+  ],
+  [
+    "crew_evasions",
+    "Evasiones al pilotar"
+  ],
+  [
+    "crew_repairs",
+    "Reparaciones"
+  ],
+  [
+    "crew_kills",
+    "Bajas en combate"
+  ],
+  [
+    "crew_jumps",
+    "Saltos sobrevividos"
+  ],
+  [
+    "crew_masteries",
+    "Maestrías de habilidades obtenidas"
+  ],
+  [
+    "most_crew_evasions",
+    "Mayor número de evasiones al pilotar"
+  ],
+  [
+    "most_crew_repairs",
+    "Mayor número de reparaciones"
+  ],
+  [
+    "most_crew_kills",
+    "Mayor número de bajas en combate"
+  ],
+  [
+    "most_crew_jumps",
+    "Mayor número de saltos sobrevividos"
+  ],
+  [
+    "most_crew_masteries",
+    "Mayor número de maestrías obtenidas"
+  ],
+  [
+    "records_heading",
+    "Récords de partidas:"
+  ],
+  [
+    "crew_heading",
+    "Récords de tripulantes:"
+  ],
+  [
+    "stats_heading",
+    "Estadísticas de la partida:"
+  ],
+  [
+    "total_heading",
+    "Totales:"
+  ],
+  [
+    "final_score",
+    "Puntuación final"
+  ],
+  [
+    "total_games",
+    "Total de partidas jugadas"
+  ],
+  [
+    "total_victories",
+    "Total de victorias"
+  ],
+  [
+    "progression_heading",
+    "Progreso general:"
+  ],
+  [
+    "distance_heading",
+    "Recorrer distancias:"
+  ],
+  [
+    "skill_heading",
+    "Hazañas de habilidad y equipo:"
+  ],
+  [
+    "new_crew",
+    "¡Nuevo!"
+  ],
+  [
+    "new_achievement",
+    "¡Nuevo!"
+  ],
+  [
+    "new_score",
+    "¡Nuevo!"
+  ],
+  [
+    "type_a",
+    "Tipo A"
+  ],
+  [
+    "type_b",
+    "Tipo B"
+  ],
+  [
+    "type_c",
+    "Tipo C"
+  ],
+  [
+    "ach_unlocked",
+    "¡Logro desbloqueado!"
+  ],
+  [
+    "layout_unlocked",
+    "¡Distribución desbloqueada!"
+  ],
+  [
+    "ship_unlocked",
+    "¡Nave desbloqueada!"
+  ],
+  [
+    "ach_easy",
+    "Desbloqueado en FÁCIL"
+  ],
+  [
+    "ach_normal",
+    "Desbloqueado en NORMAL"
+  ],
+  [
+    "ach_hard",
+    "Desbloqueado en DIFÍCIL"
+  ],
+  [
+    "victory",
+    "Victoria"
+  ],
+  [
+    "advanced",
+    "Avanzado"
+  ],
+  [
+    "easy",
+    "Fácil"
+  ],
+  [
+    "normal",
+    "Normal"
+  ],
+  [
+    "hard",
+    "Difícil"
+  ],
+  [
+    "new_high",
+    "¡Nueva puntuación récord!"
+  ],
+  [
+    "list_tutorial",
+    "Esta es la lista de naves. Aquí puedes consultar un resumen de todos tus logros y ver tu progreso para desbloquear todas las naves jugables."
+  ],
+  [
+    "list_tutorial_2_demo",
+    "Como esta es solo la versión de demostración de FTL, no puedes desbloquear naves adicionales. Pero la versión completa tiene 10 naves jugables, cada una con varias distribuciones únicas."
+  ],
+  [
+    "hangar_frame_ship",
+    "NAVE"
+  ],
+  [
+    "hangar_frame_layout",
+    "DISTRIBUCIÓN"
+  ],
+  [
+    "hangar_frame_crew",
+    "TRIPULACIÓN"
+  ],
+  [
+    "hangar_achievements_title",
+    "Completa 2 para la distribución B"
+  ],
+  [
+    "hangar_advanced_title",
+    "Contenido de Advanced Edition"
+  ],
+  [
+    "start_button",
+    "COMENZAR"
+  ],
+  [
+    "hangar_exit_button",
+    "MENÚ PRINCIPAL"
+  ],
+  [
+    "easy_button",
+    "FÁCIL"
+  ],
+  [
+    "easy_title",
+    "Modo fácil"
+  ],
+  [
+    "easy_text",
+    "Mayores recompensas de chatarra y enemigos generados más fáciles."
+  ],
+  [
+    "normal_button",
+    "NORMAL"
+  ],
+  [
+    "normal_title",
+    "Modo normal"
+  ],
+  [
+    "hard_button",
+    "DIFÍCIL"
+  ]
+]

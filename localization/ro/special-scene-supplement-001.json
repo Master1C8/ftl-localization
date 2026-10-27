@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "locale": "ro",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "status": "reviewed",
+  "supplement": "localization-assets/special-scenes-supplement-001.json",
+  "supplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "glossarySha256": "2132b44f4bf86325104bcfbd5cac00cbd3e2fbfabb1e1a83bcfdf15c474a3910",
+  "cases": [
+    {
+      "id": "ftl-humanitis-cult-wordplay",
+      "reviewed": true,
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[350]/text()",
+          "target": "Întâlnești o navă civilă umană care se pregătește să părăsească sectorul. Îți transmite: „Noi plecăm de aici! Era un cult care bătea câmpii despre răspândirea bolii numite «umanită». Au pătruns cu forța la bordul navei noastre și au încercat să deschidă toate ecluzele, strigând: «Să fiți purificați!» Nu mai e niciun loc sigur?”"
+        }
+      ],
+      "understandingAndEffect": "umanită is a fictional cult-coined disease name: the human-species stem uman plus Romanian inflammatory-disease suffix -ită. It stays inside the civilian quotation and is not a medical assertion. The cult boards the humans, attempts all airlocks, and shouts purification; no completed opening is asserted.",
+      "identityAndAdapterContract": "Display-only whole-field replacement for text_NOTHING_LANIUS_6 at its canonical ID. The NOTHING_LANIUS textList reference order and weighting stay exact. No lookup/input comparison or XML controls change. Static XML adapter is established; native effect and rendering remain unverified.",
+      "positiveAcceptance": "Actual source/target and XML textList read: Human species remains explicit in navă civilă umană; umanită makes the species/disease insult legible; attempted forced purge and all-airlocks plural remain within the quoted report.",
+      "negativeAcceptance": "Reject a proven diagnosis, omitted human pun, the civilians boarding the cult, successful opening instead of attempted opening, or just one airlock. None is asserted by this target.",
+      "runtimeStatus": "not-run"
+    }
+  ],
+  "knownSourceFindings": [
+    {
+      "id": "TH-SOURCE-001",
+      "status": "adjudicated-preserve-source-with-unverified-native-effect",
+      "sourceEvidence": "The pinned XML uses modifyPursuit +1 for FUEL_FLEET_DISTRESS and -1 for FUEL_FLEET_DELAY; source text variants describe tracking difficulty/delay. Native engine interpretation and reachability were not run.",
+      "decision": "Keep the canonical English meaning and all original XML controls, signs and branch identities. This is a recorded source/engine uncertainty, not permission to reverse target wording or repair the game. Faithful text is not blocked solely by this known source uncertainty.",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[1585]/text()",
+        "data/text_events.xml#/FTL[1]/text[1586]/text()",
+        "data/text_events.xml#/FTL[1]/text[1587]/text()",
+        "data/text_events.xml#/FTL[1]/text[1588]/text()",
+        "data/text_events.xml#/FTL[1]/text[1589]/text()",
+        "data/text_events.xml#/FTL[1]/text[1590]/text()",
+        "data/text_events.xml#/FTL[1]/text[1591]/text()"
+      ]
+    }
+  ],
+  "mandatoryAdditionalIds": [
+    "data/text_events.xml#/FTL[1]/text[350]/text()",
+    "data/text_events.xml#/FTL[1]/text[1585]/text()",
+    "data/text_events.xml#/FTL[1]/text[1586]/text()",
+    "data/text_events.xml#/FTL[1]/text[1587]/text()",
+    "data/text_events.xml#/FTL[1]/text[1588]/text()",
+    "data/text_events.xml#/FTL[1]/text[1589]/text()",
+    "data/text_events.xml#/FTL[1]/text[1590]/text()",
+    "data/text_events.xml#/FTL[1]/text[1591]/text()"
+  ],
+  "independentReview": "pending",
+  "runtime": "not-run"
+}

@@ -1,0 +1,466 @@
+[
+  [
+    "u00094",
+    "Hoort niet zichtbaar te zijn"
+  ],
+  [
+    "u00311",
+    "Je kunt schroot uit de resten van het schip bergen."
+  ],
+  [
+    "u00312",
+    "Doodstest"
+  ],
+  [
+    "u00313",
+    "Bemanningstest"
+  ],
+  [
+    "u00314",
+    "Hoort niet zichtbaar te zijn"
+  ],
+  [
+    "u00315",
+    "We zijn in een asteroïdenveld terechtgekomen! We moeten wachten tot de FTL-aandrijving is opgeladen voordat we hier weg kunnen. Laten we hopen dat het schip het houdt."
+  ],
+  [
+    "u00316",
+    "Je schip is momenteel niet uitgerust met een dronesysteem. Je verwerkt de droneblauwdruk tot schroot."
+  ],
+  [
+    "u00317",
+    "Je stuit op een verborgen onderzoekslaboratorium van de Federatie! Ze hebben geëxperimenteerd met enkele unieke scheepsontwerpen. Je downloadt hun blauwdrukken voor later gebruik."
+  ],
+  [
+    "aug_ADV_SCANNERS_title",
+    "Langeafstandsscanners"
+  ],
+  [
+    "aug_ADV_SCANNERS_desc",
+    "Voegt extra informatie over nabijgelegen bakens toe aan de sterrenkaart."
+  ],
+  [
+    "aug_AUTO_COOLDOWN_title",
+    "Automatische herlader"
+  ],
+  [
+    "aug_AUTO_COOLDOWN_desc",
+    "De afkoeltijd tussen wapenschoten wordt met 10 procent verkort."
+  ],
+  [
+    "aug_BACKUP_DNA_title",
+    "Reserve-DNA-bank"
+  ],
+  [
+    "aug_BACKUP_DNA_desc",
+    "Je bemanning is veilig in de kloonopslag, ook als het systeem uitgeschakeld of kapot is."
+  ],
+  [
+    "aug_BATTERY_BOOSTER_title",
+    "Batterijlader"
+  ],
+  [
+    "aug_BATTERY_BOOSTER_desc",
+    "De blokkeringstijd van de noodbatterij wordt gehalveerd."
+  ],
+  [
+    "aug_CLOAK_FIRE_title",
+    "Sluipwapens"
+  ],
+  [
+    "aug_CLOAK_FIRE_desc",
+    "Voorkomt dat je wapenvuur je verhulling verstoort, zodat je tijdens de verhulling naar believen kunt schieten."
+  ],
+  [
+    "aug_CREW_STIMS_title",
+    "Mantis-feromonen"
+  ],
+  [
+    "aug_CREW_STIMS_desc",
+    "De bewegingssnelheid van je bemanning wordt met 25 procent verhoogd."
+  ],
+  [
+    "aug_CRYSTAL_SHARDS_title",
+    "Kristalwraak"
+  ],
+  [
+    "aug_CRYSTAL_SHARDS_desc",
+    "Elke keer dat je schip schade oploopt, is er 10 procent kans dat er een scherf afbreekt die op je vijand afvliegt."
+  ],
+  [
+    "aug_DEFENSE_SCRAMBLER_title",
+    "Verdedigingsverstoorder"
+  ],
+  [
+    "aug_DEFENSE_SCRAMBLER_desc",
+    "Voorkomt dat vijandelijke verdedigingsdrones doelen kunnen kiezen."
+  ],
+  [
+    "aug_DRONE_RECOVERY_title",
+    "Dronebergingsarm"
+  ],
+  [
+    "aug_DRONE_RECOVERY_desc",
+    "Drones die niet vernietigd zijn, worden bij een sprong teruggehaald, zodat hun onderdelen opnieuw kunnen worden gebruikt."
+  ],
+  [
+    "aug_DRONE_SPEED_title",
+    "Dronereactorversterker"
+  ],
+  [
+    "aug_DRONE_SPEED_desc",
+    "De bewegingssnelheid van de drones aan boord van je schip wordt met 25 procent verhoogd."
+  ],
+  [
+    "aug_ENERGY_SHIELD_title",
+    "Zoltan-schild"
+  ],
+  [
+    "aug_ENERGY_SHIELD_desc",
+    "Een onverklaarde technologie wekt dit vrijwel ondoordringbare schild op. Alleen de energie-uitbarsting van een FTL-motor is krachtig genoeg om het op te laden."
+  ],
+  [
+    "aug_EXPLOSIVE_REPLICATOR_title",
+    "Explosievenreplicator"
+  ],
+  [
+    "aug_EXPLOSIVE_REPLICATOR_desc",
+    "Wapens die raketten gebruiken hebben 50 procent kans om geen raket te verbruiken."
+  ],
+  [
+    "aug_FIRE_EXTINGUISHERS_title",
+    "Brandbestrijding"
+  ],
+  [
+    "aug_FIRE_EXTINGUISHERS_desc",
+    "Blust automatisch branden in het hele schip."
+  ],
+  [
+    "aug_FLEET_DISTRACTION_title",
+    "Afleidingsboeien"
+  ],
+  [
+    "aug_FLEET_DISTRACTION_desc",
+    "Laat aan het begin van de sector een vals signaal achter om de Rebellen 1 sprong te vertragen."
+  ],
+  [
+    "aug_FTL_BOOSTER_title",
+    "FTL-laadversterker"
+  ],
+  [
+    "aug_FTL_BOOSTER_desc",
+    "De FTL-aandrijving van het schip laadt 25 procent sneller op."
+  ],
+  [
+    "aug_FTL_JAMMER_title",
+    "FTL-stoorzender"
+  ],
+  [
+    "aug_FTL_JAMMER_desc",
+    "Verstoort de FTL-computers van vijandelijke schepen, waardoor het tweemaal zo lang duurt voordat ze kunnen springen."
+  ],
+  [
+    "aug_FTL_JUMPER_title",
+    "Geav. FTL-navigatie"
+  ],
+  [
+    "aug_FTL_JUMPER_desc",
+    "Laat het schip naar elk eerder bezocht baken springen."
+  ],
+  [
+    "aug_HACKING_STUN_title",
+    "Hackverdoving"
+  ],
+  [
+    "aug_HACKING_STUN_desc",
+    "Alle bemanningsleden in een kamer worden tijdens een hackpuls voor de duur ervan verdoofd."
+  ],
+  [
+    "aug_ION_ARMOR_title",
+    "Omgekeerd ionenveld"
+  ],
+  [
+    "aug_ION_ARMOR_desc",
+    "Beschermt je schip tegen ionschade, met 50 procent kans om die volledig teniet te doen."
+  ],
+  [
+    "aug_LIFE_SCANNER_title",
+    "Levensvormscanner"
+  ],
+  [
+    "aug_LIFE_SCANNER_desc",
+    "Detecteert de locatie van alle levensvormen, zelfs als de sensoren niet werken."
+  ],
+  [
+    "aug_NANO_MEDBAY_title",
+    "Engi-medibotverspreiding"
+  ],
+  [
+    "aug_NANO_MEDBAY_desc",
+    "Engi-nanomedibots genezen de bemanning buiten de ziekenboeg (met verminderde snelheid)."
+  ],
+  [
+    "aug_O2_MASKS_title",
+    "Noodademapparaten"
+  ],
+  [
+    "aug_O2_MASKS_desc",
+    "De bemanning loopt de helft minder schade op door zuurstofgebrek."
+  ],
+  [
+    "aug_REPAIR_ARM_title",
+    "Reparatiearm"
+  ],
+  [
+    "aug_REPAIR_ARM_desc",
+    "Repareert je romp telkens als je schroot verzamelt, maar vermindert het verzamelde schroot met 15 procent."
+  ],
+  [
+    "aug_ROCK_ARMOR_title",
+    "Rotspantser"
+  ],
+  [
+    "aug_ROCK_ARMOR_desc",
+    "Superieur romppantser biedt 15 procent kans om inkomende rompschade te voorkomen (getroffen systemen lopen nog steeds schade op)."
+  ],
+  [
+    "aug_SCRAP_COLLECTOR_title",
+    "Schrootbergingsarm"
+  ],
+  [
+    "aug_SCRAP_COLLECTOR_desc",
+    "Laat het schip uit elke bron 10 procent meer schroot verzamelen."
+  ],
+  [
+    "aug_SHIELD_RECHARGE_title",
+    "Schildlaadversterker"
+  ],
+  [
+    "aug_SHIELD_RECHARGE_desc",
+    "Verhoogt de oplaadsnelheid van de scheepsschilden met 15 procent."
+  ],
+  [
+    "aug_SLUG_GEL_title",
+    "Slug-reparatiegel"
+  ],
+  [
+    "aug_SLUG_GEL_desc",
+    "Slug-schepen scheiden een dikke gel af die alle romplekken automatisch repareert."
+  ],
+  [
+    "aug_STASIS_POD_title",
+    "Beschadigde stasecapsule"
+  ],
+  [
+    "aug_STASIS_POD_desc",
+    "Dit bizarre buitenaardse artefact lijkt nauwelijks meer te werken. Het heeft geen praktisch nut, maar misschien kan iemand het repareren."
+  ],
+  [
+    "aug_SYSTEM_CASING_title",
+    "Titanium systeembehuizing"
+  ],
+  [
+    "aug_SYSTEM_CASING_desc",
+    "Alle scheepssystemen hebben extra bepantsering die 15 procent kans biedt om schade bij een treffer te voorkomen (de romp loopt nog steeds schade op)"
+  ],
+  [
+    "aug_TELEPORT_HEAL_title",
+    "Herstellende teleportatie"
+  ],
+  [
+    "aug_TELEPORT_HEAL_desc",
+    "De bemanning wordt door teleportatie volledig genezen."
+  ],
+  [
+    "aug_WEAPON_PREIGNITE_title",
+    "Wapenvoorontsteker"
+  ],
+  [
+    "aug_WEAPON_PREIGNITE_desc",
+    "Wapens zijn direct na een FTL-sprong beschikbaar."
+  ],
+  [
+    "aug_ZOLTAN_BYPASS_title",
+    "Zoltan-schildomzeiling"
+  ],
+  [
+    "aug_ZOLTAN_BYPASS_desc",
+    "Laat teleportatie van bemanning en bommen en gedachtencontrole door superschilden heen werken."
+  ],
+  [
+    "crew_anaerobic_title",
+    "Lanius"
+  ],
+  [
+    "crew_anaerobic_short",
+    "Lanius"
+  ],
+  [
+    "crew_anaerobic_desc",
+    "Deze anaerobe wezens lijken vriendelijk genoeg."
+  ],
+  [
+    "crew_anaerobic_power_1",
+    "Onttrekt zuurstof aan kamers."
+  ],
+  [
+    "crew_anaerobic_power_2",
+    "Beweegt langzaam, maar loopt geen schade op door zuurstofgebrek."
+  ],
+  [
+    "crew_crystal_title",
+    "Kristalwezen"
+  ],
+  [
+    "crew_crystal_short",
+    "Kristalwezen"
+  ],
+  [
+    "crew_crystal_desc",
+    "Oeroude voorouders van de Rotsmensen."
+  ],
+  [
+    "crew_crystal_power_1",
+    "Afsluitingsvermogen (activeer in het bemanningsvak)"
+  ],
+  [
+    "crew_crystal_power_4",
+    "Maximale gezondheid verhoogd tot 125"
+  ],
+  [
+    "crew_crystal_power_3",
+    "Bewegingssnelheid met 20 procent verminderd"
+  ],
+  [
+    "crew_crystal_power_2",
+    "Minder schade door verstikking"
+  ],
+  [
+    "crew_energy_title",
+    "Zoltan"
+  ],
+  [
+    "crew_energy_short",
+    "Zoltan"
+  ],
+  [
+    "crew_energy_desc",
+    "De 'Zoltan' zijn bondgenoten van de 'Engi'. Hun aangeboren energie kan scheepssystemen van stroom voorzien."
+  ],
+  [
+    "crew_energy_power_3",
+    "Richt bij overlijden 15 schade aan vijandelijke bemanning aan"
+  ],
+  [
+    "crew_energy_power_1",
+    "Levert stroom aan het systeem in de kamer waar dit bemanningslid is"
+  ],
+  [
+    "crew_energy_power_2",
+    "Maximale gezondheid verlaagd tot 70"
+  ],
+  [
+    "crew_engi_title",
+    "Engi"
+  ],
+  [
+    "crew_engi_short",
+    "Engi"
+  ],
+  [
+    "crew_engi_desc",
+    "Het is onduidelijk of de 'Engi' deels organisch of geheel mechanisch zijn, maar iedereen weet dat het uitzonderlijke ingenieurs zijn."
+  ],
+  [
+    "crew_engi_power_1",
+    "Reparatiesnelheid verdubbeld"
+  ],
+  [
+    "crew_engi_power_2",
+    "Toegebrachte gevechtsschade gehalveerd"
+  ],
+  [
+    "crew_human_title",
+    "Mens"
+  ],
+  [
+    "crew_human_short",
+    "Mens"
+  ],
+  [
+    "crew_human_desc",
+    "Mensen komen veel voor en zijn oninteressant."
+  ],
+  [
+    "crew_human_power_1",
+    "Vaardigheden verbeteren iets sneller"
+  ],
+  [
+    "crew_mantis_title",
+    "Mantis"
+  ],
+  [
+    "crew_mantis_short",
+    "Mantis"
+  ],
+  [
+    "crew_mantis_desc",
+    "Door hun onverschilligheid voor individuele levens hebben de Mantis zich tot een wreed krijgersvolk ontwikkeld."
+  ],
+  [
+    "crew_mantis_power_1",
+    "Richt 1,5x schade aan in gevechten"
+  ],
+  [
+    "crew_mantis_power_3",
+    "Halve reparatiesnelheid"
+  ],
+  [
+    "crew_mantis_power_2",
+    "1,2x bewegingssnelheid"
+  ],
+  [
+    "crew_rock_title",
+    "Rotsmens"
+  ],
+  [
+    "crew_rock_short",
+    "Rotsmens"
+  ],
+  [
+    "crew_rock_desc",
+    "De 'Rotsmensen' van Vrachos IV worden zelden gezien en staan bekend om hun taaiheid."
+  ],
+  [
+    "crew_rock_power_3",
+    "Maximale gezondheid verhoogd tot 150"
+  ],
+  [
+    "crew_rock_power_1",
+    "Immuun voor vuur"
+  ],
+  [
+    "crew_rock_power_2",
+    "Bewegingssnelheid gehalveerd"
+  ],
+  [
+    "crew_slug_title",
+    "Slug"
+  ],
+  [
+    "crew_slug_short",
+    "Slug"
+  ],
+  [
+    "crew_slug_desc",
+    "Deze telepathische Slugs werden in de Galactische Federatie gemeden vanwege hun voortdurende diefstal en pogingen tot manipulatie."
+  ],
+  [
+    "crew_slug_power_2",
+    "Immuun voor gedachtencontrole."
+  ],
+  [
+    "crew_slug_power_1",
+    "Telepathische krachten onthullen kamers en levensvormen, zelfs als de sensoren uitvallen."
+  ]
+]

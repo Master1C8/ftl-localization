@@ -1,0 +1,276 @@
+{
+  "status": "author-complete",
+  "locale": "hu",
+  "sourceUnits": 5496,
+  "authoredUnits": 5496,
+  "immediatelyEditedUnits": 5451,
+  "newAuthoredUnits": 789,
+  "remainingUnits": 0,
+  "fullSemanticReviewedUnits": 5496,
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "glossarySha256": "83acdefc2d5d10b4ef6c05b0308f88258fcd6eeb9932a0d2b3d8bddaff06ba84",
+  "generatedManifest": "localization/hu/generated/manifest.json",
+  "generatedSnapshot": "6c4d0640b351bb9f1ddabec90197b297ef1c30563f928405bb852d0ce89c8c8e",
+  "semanticEvidence": "localization/hu/audit/semantic-001/semantic-report.json",
+  "diffPacket": "localization/hu/audit/diff-002/manifest.json",
+  "changedIds": "localization/hu/audit/diff-002/changed-ids.txt",
+  "closureIds": "localization/hu/audit/diff-002/closure-ids.txt",
+  "continuationEvidence": "localization/hu/preparation/continuation-close-priority-003/manifest.json",
+  "continuationEvidenceSha256": "2e3bb921b51d050ed42848006237fff1fe6b3cc8e0e6e29aa4f1be6871da98cc",
+  "unresolvedFindings": [],
+  "knownSourceFindings": [
+    {
+      "id": "TH-SOURCE-001",
+      "status": "adjudicated-preserve-source-with-unverified-native-effect",
+      "sourceEvidence": "The pinned XML uses modifyPursuit +1 for FUEL_FLEET_DISTRESS and -1 for FUEL_FLEET_DELAY; source text variants describe tracking difficulty/delay. Native engine interpretation and reachability were not run.",
+      "decision": "Keep the canonical English meaning and all original XML controls, signs and branch identities. This is a recorded source/engine uncertainty, not permission to reverse target wording or repair the game. Faithful text is not blocked solely by this known source uncertainty.",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[1585]/text()",
+        "data/text_events.xml#/FTL[1]/text[1586]/text()",
+        "data/text_events.xml#/FTL[1]/text[1587]/text()",
+        "data/text_events.xml#/FTL[1]/text[1588]/text()",
+        "data/text_events.xml#/FTL[1]/text[1589]/text()",
+        "data/text_events.xml#/FTL[1]/text[1590]/text()",
+        "data/text_events.xml#/FTL[1]/text[1591]/text()"
+      ],
+      "runtime": "not-run",
+      "disposition": "Preserve pinned English meaning, exact XML controls and source uncertainty; nonblocking for text-only review.",
+      "sourceControlEvidence": "localization-assets/special-scenes-supplement-001.json#knownSourceFindings/TH-SOURCE-001"
+    },
+    {
+      "id": "HU-SOURCE-001",
+      "status": "faithfully-retained-source-tier-question",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[655]/text()",
+        "data/text_events.xml#/FTL[1]/text[656]/text()"
+      ],
+      "sourceEvidence": "Choice says (Improved Sensors); its result says Your Advanced Sensors. Both source descriptions are preserved in Hungarian.",
+      "sourceControlEvidence": {
+        "root": "data/events.xml#/FTL[1]/eventList[35]",
+        "sourceFile": "resource-inspection/source-data/data/events.xml",
+        "sourceFileSha256": "0ec43f76b856c154586748949c6c9e150c5f399ee0cadd90a0ba5797bfbd11b8",
+        "control": "choice req=\"sensors\" lvl=\"2\" hidden=\"true\" max_group=\"0\"; result loads event_HIDDEN_FEDERATION_BASE_LIST_4_c2_text",
+        "contextEvidence": "localization/hu/preparation/continuation-close-priority-002/source-question-context.json",
+        "contextSha256": "57e4e322769b94e67a91483da6adfd959766c7044443be52f1009a3b1a87b45f"
+      },
+      "disposition": "Preserve pinned English wording distinction and exact XML requirement. Source/native tier interpretation remains for coordinator; it does not establish a target defect or authorize gameplay repair.",
+      "runtime": "not-run"
+    },
+    {
+      "id": "HU-SOURCE-002",
+      "status": "faithfully-retained-source-reward-question",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[1530]/text()",
+        "data/text_events.xml#/FTL[1]/text[1531]/text()"
+      ],
+      "sourceEvidence": "Request emergency fuel reserves leads to source response saying the one-time complimentary allowance has been consumed.",
+      "sourceControlEvidence": {
+        "root": "data/events_fuel.xml#/FTL[1]/event[10]",
+        "sourceFile": "resource-inspection/source-data/data/events_fuel.xml",
+        "sourceFileSha256": "9b72eb8052bec0ad00dbf29de0d7c6e6a1ee9c2d62aa406d802557c7f6cbe895",
+        "control": "choice[1]/event contains response event_FUEL_SELLER_DISTRESS_c1_text then autoReward level=\"LOW\">fuel_only",
+        "contextEvidence": "localization/hu/preparation/resume-priority-003/source-question-context.json",
+        "contextSha256": "9ca8c0a40be4631a77ca0728243e4e285e04785d7e6f18d65a87bfdc72cb023f"
+      },
+      "disposition": "Preserve exact English consumed meaning and unchanged reward controls. Native timing and behavior unrun; no target repair or gameplay change authorized. Nonblocking source/native question for text-only review.",
+      "runtime": "not-run"
+    },
+    {
+      "id": "HU-SOURCE-003",
+      "status": "faithfully-retained-source-tier-question",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[3158]/text()"
+      ],
+      "sourceEvidence": "(Advanced Sensors) Set sensors to maximum and scan.",
+      "sourceControlEvidence": {
+        "root": "data/newEvents.xml#/FTL[1]/event[35]",
+        "sourceFile": "resource-inspection/source-data/data/newEvents.xml",
+        "sourceFileSha256": "b79958c88a040633a07ca951c30dacddeaaf2d56751fc43fa19cfef91b4f7e16",
+        "control": "choice req=\"sensors\" lvl=\"2\" hidden=\"true\" loads HIGH_SCAN_TERRAFORMING",
+        "readEvidence": "localization/hu/preparation/ordinary-904-coordinator-wreckage-001/context.json"
+      },
+      "disposition": "Preserve source Advanced Sensors wording and exact level2 requirement. Source/native tier interpretation unrun, no gameplay repair.",
+      "runtime": "not-run"
+    },
+    {
+      "id": "HU-AUDIT-SOURCE-001",
+      "status": "preserve-source-and-controls-native-unverified",
+      "affectedSourceIds": [
+        "data/blueprints.xml#/FTL[1]/weaponBlueprint[3]/tooltip[1]/text()"
+      ],
+      "aliases": [
+        "u00014"
+      ],
+      "sourceEvidence": "Pinned ARTILLERY_BOSS_3 tooltip says small breach chance; target retains this meaning.",
+      "sourceControlEvidence": {
+        "control": "ARTILLERY_BOSS_3, NOLOC=1, breachChance=0.",
+        "roots": {
+          "data/blueprints.xml#/FTL[1]/weaponBlueprint[3]": "121db3bab1a39f0835e885f760aac28b16d591e7c9e050fea6c91c765df2f45b"
+        }
+      },
+      "disposition": "Preserve pinned English meaning and exact controls. This is a source/native question, not permission to change gameplay or a faithful target. Static text review may proceed; native integration remains an unmet separate gate.",
+      "runtime": "not-run"
+    },
+    {
+      "id": "HU-AUDIT-SOURCE-002",
+      "status": "preserve-source-and-controls-native-unverified",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[111]/text()",
+        "data/text_events.xml#/FTL[1]/text[517]/text()",
+        "data/text_events.xml#/FTL[1]/text[1328]/text()",
+        "data/text_events.xml#/FTL[1]/text[1685]/text()",
+        "data/text_events.xml#/FTL[1]/text[1687]/text()",
+        "data/text_events.xml#/FTL[1]/text[1693]/text()",
+        "data/text_events.xml#/FTL[1]/text[1914]/text()",
+        "data/text_events.xml#/FTL[1]/text[1922]/text()",
+        "data/text_events.xml#/FTL[1]/text[2017]/text()",
+        "data/text_events.xml#/FTL[1]/text[2041]/text()",
+        "data/text_events.xml#/FTL[1]/text[2045]/text()",
+        "data/text_events.xml#/FTL[1]/text[2513]/text()"
+      ],
+      "aliases": [
+        "event_LANIUS_DORMANT_INVESTIGATE_c4_choice",
+        "event_DISTRESS_STATION_DISEASE_c5_choice",
+        "event_ENGI_MONSTER_c2_choice",
+        "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c3_choice",
+        "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c4_choice",
+        "event_MANTIS_NAMED_THIEF_DEFEAT_c3_c3_choice",
+        "event_FLOATING_CARGO_SCAN_LIST_2_text",
+        "event_FLOATING_CARGO_c3_choice",
+        "event_AUTO_DEFENSE_MAP_SENSORS_1_text",
+        "event_BROKEN_REBEL_DRONE_SENSORS_1_text",
+        "event_BROKEN_REBEL_DRONE_SENSORS_2_text",
+        "event_BATTLEFIELD_SURVIVOR_c2_choice"
+      ],
+      "sourceEvidence": "Additional retained tier labels vary against numeric requirements: Advanced Piloting/Medbay/Clonebay sometimes require level2; Improved Sensors sometimes requires level3. Floating cargo calls level2 sensors Advanced. These are source wording distinctions, not target substitutions.",
+      "sourceControlEvidence": {
+        "control": "pilot lvl2; disease medbay lvl2; ENGI_MONSTER sensors lvl3; Kazaaak medbay/clonebay lvl2; FLOATING_CARGO sensors lvl2; AUTO_DEFENSE_MAP and BROKEN_REBEL_DRONE sensors lvl3; survivor medbay lvl2.",
+        "roots": {
+          "data/dlcEvents_anaerobic.xml#/FTL[1]/event[32]": "65051d5a0e04f3c2a9744d29297800bd15790d753d1487968e0b575e2d4966e0",
+          "data/events.xml#/FTL[1]/event[49]": "af583591211021eb0110205a7aeb0095ef3209a1b455498989ca5a817ee4624c",
+          "data/events_engi.xml#/FTL[1]/event[6]": "957ccf0a2d15f9078394af9b7851332ee838d60697634586fafcb7ac46e23c32",
+          "data/events_mantis.xml#/FTL[1]/event[13]": "4314fbefdfabfe9fa3fe0ff92575c8946be9389125031ebb95f2605829a479ab",
+          "data/events_pirate.xml#/FTL[1]/event[16]": "84c760233a1afff96100d9e492320b7f20ef795c09e9ea0933f7a16247ed1252",
+          "data/events_rebel.xml#/FTL[1]/event[13]": "75f17a3f7fb13392ce423b8ebc02a81fc98fa0d0f1c1de14a7bca9bec539d6d1",
+          "data/events_rebel.xml#/FTL[1]/event[17]": "023c666ccbba74f06b69b5deaa850485e7d698bef25acc48b5c77f7a5842893b",
+          "data/events_slug.xml#/FTL[1]/event[36]": "99c957f6e1c2272e2d09f633176e31df1b67c1ad5c4205df233539cb53393f0a"
+        }
+      },
+      "disposition": "Preserve pinned English meaning and exact controls. This is a source/native question, not permission to change gameplay or a faithful target. Static text review may proceed; native integration remains an unmet separate gate.",
+      "runtime": "not-run"
+    },
+    {
+      "id": "HU-AUDIT-SOURCE-003",
+      "status": "preserve-source-and-controls-native-unverified",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[1826]/text()",
+        "data/text_events.xml#/FTL[1]/text[1823]/text()"
+      ],
+      "aliases": [
+        "event_NEBULA_WEAPONS_TRADER_LIST2_1_text",
+        "event_NEBULA_WEAPONS_TRADER_LIST2_1_c1_text"
+      ],
+      "sourceEvidence": "Mind-controlled trader first lowers the price but then explicitly withdraws the discount. Target preserves both stages; do not infer a guaranteed cheaper purchase.",
+      "sourceControlEvidence": {
+        "control": "Successful mind-control purchase still deducts45scrap, same as ordinary trade; native price presentation not-run.",
+        "roots": {
+          "data/events_nebula.xml#/FTL[1]/eventList[9]": "c59910a05d38751d010df29a0145ad76fb6bd915ab79f7d3837791cae7d088a9"
+        }
+      },
+      "disposition": "Preserve pinned English meaning and exact controls. This is a source/native question, not permission to change gameplay or a faithful target. Static text review may proceed; native integration remains an unmet separate gate.",
+      "runtime": "not-run"
+    },
+    {
+      "id": "HU-AUDIT-SOURCE-004",
+      "status": "preserve-source-and-controls-native-unverified",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[1935]/text()",
+        "data/text_events.xml#/FTL[1]/text[1936]/text()"
+      ],
+      "aliases": [
+        "event_PIRATE_BRIBER_WIN_1_c1_choice",
+        "event_PIRATE_BRIBER_WIN_1_c1_text"
+      ],
+      "sourceEvidence": "Pinned choice says destroy ship and salvage; ensuing text says strip useful equipment and leave crew hoping for rescue. Target preserves both statements.",
+      "sourceControlEvidence": {
+        "control": "PIRATE_BRIBER_WIN first choice awards LOW standard; no additional explicit destruction control in this choice.",
+        "roots": {
+          "data/events_pirate.xml#/FTL[1]/eventList[8]": "4f56c89fb2a6e197cdc47b352c72b5f63bfba55e3b1af015d76870f046d3fc77"
+        }
+      },
+      "disposition": "Preserve pinned English meaning and exact controls. This is a source/native question, not permission to change gameplay or a faithful target. Static text review may proceed; native integration remains an unmet separate gate.",
+      "runtime": "not-run"
+    },
+    {
+      "id": "HU-AUDIT-SOURCE-005",
+      "status": "preserve-source-and-controls-native-unverified",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[2411]/text()"
+      ],
+      "aliases": [
+        "ship_REBEL_AUTO_CIVILIAN_deadCrew_text"
+      ],
+      "sourceEvidence": "An automated Rebel ship has a deadCrew text referring to a pirate ship and no remaining life signs. Target faithfully retains the source text; reachability unverified.",
+      "sourceControlEvidence": {
+        "control": "REBEL_AUTO_CIVILIAN auto_blueprint=SHIPS_AUTO includes this deadCrew branch.",
+        "roots": {
+          "data/events_ships.xml#/FTL[1]/ship[22]": "64d7b0cb8efc08802cea27c3b512dfa660881b2fe343b6ab3f57d3f2d264b968"
+        }
+      },
+      "disposition": "Preserve pinned English meaning and exact controls. This is a source/native question, not permission to change gameplay or a faithful target. Static text review may proceed; native integration remains an unmet separate gate.",
+      "runtime": "not-run"
+    },
+    {
+      "id": "HU-AUDIT-SOURCE-006",
+      "status": "preserve-source-and-controls-native-unverified",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[2249]/text()"
+      ],
+      "aliases": [
+        "ship_ROCK_ZOLTAN_HELP_ZOLTAN_deadCrew_text"
+      ],
+      "sourceEvidence": "Source deadCrew outcome describes injured/dying Zoltan being taken into custody. Target does not silently rewrite them all dead.",
+      "sourceControlEvidence": {
+        "control": "ROCK_ZOLTAN_HELP_ZOLTAN deadCrew branch holds this text; native timing/crew semantics not-run.",
+        "roots": {
+          "data/events_rock.xml#/FTL[1]/ship[3]": "e7067f52debdb50205402407edfd5f943c1a937db30b5d6020d6fb37233a654f"
+        }
+      },
+      "disposition": "Preserve pinned English meaning and exact controls. This is a source/native question, not permission to change gameplay or a faithful target. Static text review may proceed; native integration remains an unmet separate gate.",
+      "runtime": "not-run"
+    }
+  ],
+  "knownUnresolvedWordingFindingsInReviewedSubset": [],
+  "independentReview": "clean",
+  "runtime": "not-run",
+  "visual": "not-run",
+  "fonts": "not-run",
+  "textures": "not-run",
+  "resume": null,
+  "nextAction": "Native integration, image plans/textures, runtime and four-scene1280x720 evidence for Hungarian remain separate gates.",
+  "checkpoint": "localization/hu/checkpoint.json",
+  "boundary": "Complete authored static corpus with reproducible exports; no semantic, independent, native rendering or release acceptance inferred.",
+  "usage": {
+    "input": null,
+    "cachedInput": null,
+    "output": null,
+    "total": null,
+    "reason": "Complete per-session telemetry is dispatcher-owned; final worker counters are not exposed here."
+  },
+  "finalContinuationVerification": {
+    "path": "localization/hu/preparation/resume-priority-003/final-verification.json",
+    "sha256": "abbe9df47ed88f546cbe799788f04a0e6ee35daf225d8f3f2f3b2657c76b6344"
+  },
+  "generatedManifestSha256": "bb94c330a8abed862d1b4399a5f40a1a0a128fb9ead4041e9e9965da7bf764b1",
+  "semanticEvidenceSha256": "b8b62df000e34a1ff02c69af4722e96099b4b2caff877d6065a6df96dcf7b733",
+  "diffPacketSha256": "fa7cbe45c73bc173fcde036218fde89921118fe4034803f6b0c7d63de61ccf44",
+  "phase": "text-complete-independent-clean",
+  "finalTextGate": "localization/hu/preparation/final-text-gate-001/receipt.json",
+  "finalTextGateSha256": "f501bc00685a9042542008ef4517ce2276f31d90643ed488f31853fce713c95d",
+  "technicalPreflight": {
+    "completeUnits": 5496,
+    "status": "pass",
+    "receipt": "localization/hu/preparation/final-text-gate-001/receipt.json",
+    "sha256": "f501bc00685a9042542008ef4517ce2276f31d90643ed488f31853fce713c95d"
+  }
+}

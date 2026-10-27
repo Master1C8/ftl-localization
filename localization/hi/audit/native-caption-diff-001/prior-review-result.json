@@ -1,0 +1,696 @@
+{
+  "schemaVersion": 1,
+  "status": "clean",
+  "locale": "hi",
+  "job": "review-hi-015",
+  "reviewerIdentity": "01a1768b-e69e-7d43-ae7e-e52f6c0ecb54",
+  "authorSessionDistinct": true,
+  "authorJob": "repair-hi-013",
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "high",
+  "updatedAtUtc": "2026-10-26T04:59:00.338261+00:00",
+  "game": "FTL 1.6.13 / Steam build4710954",
+  "reviewKind": "Independent exact diff005 correction delta plus mandatory regressions; interrupted pass continued on verified frozen inputs",
+  "assignedUnits": 2079,
+  "reviewedUnits": 2079,
+  "remainingUnits": 0,
+  "newIndependentReviewedUnitsThisJob": 659,
+  "retainedCurrentPacketReadUnits": 1420,
+  "fullAssignedPassComplete": true,
+  "firstUnreadAssignedOrdinal": null,
+  "firstUnreadCorpusOrdinal": null,
+  "firstUnreadId": null,
+  "firstUnreadAlias": null,
+  "reviewedIds": "/Users/antonkrutov/Desktop/FTL/localization/hi/audit/independent-001/delta-005-review-hi-015/reviewed-ids.txt",
+  "reviewedIdsSha256": "c0fef1747b167d25d626cb7dc55b7ee85ce9c70ac8893a692c6888922b65775d",
+  "unreadIds": {
+    "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/audit/independent-001/delta-005-review-hi-015/unread-ids.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "evidenceDirectory": "/Users/antonkrutov/Desktop/FTL/localization/hi/audit/independent-001/delta-005-review-hi-015",
+  "sourceUnits": 5496,
+  "retainedAuthorFullSemanticReviewedUnits": 5496,
+  "retainedPreviousIndependentAssignedUnits": 2156,
+  "priorCoverageAccounting": "Historical full semantic/closure/delta sets overlap; never additive corpus coverage. No new full corpus audit claimed.",
+  "changedIdsTotal": 8,
+  "changedIdsActuallyRead": 8,
+  "deltaIdsTotal": 74,
+  "deltaIdsActuallyRead": 74,
+  "mandatoryRegressionIds": 2005,
+  "mandatoryRegressionsActuallyRead": 2005,
+  "mandatoryRegressionStatus": "clean: all 2005 actual source-target reads retained/completed",
+  "supplementRegressionsActuallyRead": 8,
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "platformInventorySha256": "076f1a1f933a915078313ccdaa75e11b2252660b4d025c3ce28b0caf9a5e7918",
+  "sourceGlossarySha256": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7",
+  "glossarySha256": "755d5ef86421cf373f0395c7597c82fa631e5218261a5f9f3a3b66a665a45833",
+  "packetManifestSha256": "a5237f7460cd0bd953966e722948711295c79fe0dc73024f2e86529e37015183",
+  "closureSha256": "31d4ea7d1048f420e014122ac7f86db4ddbf9f5568211ec61827134099ad8259",
+  "assignedIdsSha256": "c0fef1747b167d25d626cb7dc55b7ee85ce9c70ac8893a692c6888922b65775d",
+  "reviewRowsSha256": "d6f7c46a6d0a64e718dced02512660013423fc6c9f0b0da9bee929e2ae11e671",
+  "generatedSnapshot": "e3588db0b38ab3c37b84574f667a6e0add7baeb84f60e8e883d14dfbe35e1d30",
+  "generatedManifestSha256": "5356de4b605e300f75c61c974a53816355d978e3df7b5c70eb940b1d1c191654",
+  "proposals": {
+    "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/audit/independent-001/delta-005-review-hi-015/proposals.json",
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "unresolvedFindingCount": 0,
+  "unresolvedFindings": [],
+  "findingsConsolidation": "All 2079 assigned source-target rows actually read across two distinct reviewer continuation sessions on unchanged input. No unresolved objective target findings or new proposals. Existing accepted wording, six reasoned dismissals and three explicit known source/native findings preserved. No new full-corpus reread claimed.",
+  "knownSourceFindings": [
+    {
+      "id": "HI-SOURCE-001",
+      "sourceId": "data/blueprints.xml#/FTL[1]/weaponBlueprint[3]/tooltip[1]/text()",
+      "evidence": "localization/hi/source-findings.json",
+      "evidenceSha256": "6a6c5c4dce0856709c1242edd65ca1859922a502e1af18921674e10af568ee73",
+      "classification": "faithfully-preserved-source/native-control-uncertainty",
+      "status": "coordinator-source-observation-pending; nonblocking-author-text",
+      "disposition": "Pinned English says small breach chance while ARTILLERY_BOSS_3 breachChance=0. Hindi retains the English meaning; numeric XML controls remain exact. No gameplay repair or native interpretation inferred.",
+      "runtime": "not-run",
+      "blockingAuthor": false
+    },
+    {
+      "id": "TH-SOURCE-001",
+      "status": "adjudicated-preserve-source-with-unverified-native-effect",
+      "sourceEvidence": "The pinned XML uses modifyPursuit +1 for FUEL_FLEET_DISTRESS and -1 for FUEL_FLEET_DELAY; source text variants describe tracking difficulty/delay. Native engine interpretation and reachability were not run.",
+      "decision": "Keep the canonical English meaning and all original XML controls, signs and branch identities. This is a recorded source/engine uncertainty, not permission to reverse target wording or repair the game. Faithful text is not blocked solely by this known source uncertainty.",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[1585]/text()",
+        "data/text_events.xml#/FTL[1]/text[1586]/text()",
+        "data/text_events.xml#/FTL[1]/text[1587]/text()",
+        "data/text_events.xml#/FTL[1]/text[1588]/text()",
+        "data/text_events.xml#/FTL[1]/text[1589]/text()",
+        "data/text_events.xml#/FTL[1]/text[1590]/text()",
+        "data/text_events.xml#/FTL[1]/text[1591]/text()"
+      ],
+      "runtime": "not-run",
+      "disposition": "Preserve pinned English meaning and original +1/-1 controls; independent source/target and controls read recorded in extra-context-receipt.json."
+    },
+    {
+      "id": "HI-REVIEW-SOURCE-002",
+      "classification": "faithfully-preserved-general-tip/specific-control-exception",
+      "status": "known-source-observation; nonblocking-text",
+      "sourceId": "data/text_misc.xml#/FTL[1]/text[736]/text()",
+      "alias": "tip_laser",
+      "sourceEvidence": "The pinned generic tip says each laser shot is blocked by a single shield bubble regardless of damage. The source LASER_HEAVY_1_SP root both references tip_laser and has sp=1, while its approved equipment description describes one-layer penetration. Hindi faithfully retains the generic tip rather than adding an exception.",
+      "controlEvidence": {
+        "root": "data/blueprints.xml#/FTL[1]/weaponBlueprint[13]",
+        "file": "resource-inspection/source-data/data/blueprints.xml",
+        "fileSha256": "42e78e0c664d8f5d3ab22061f57c1bdd969998008b56f4563ec67e081571677b",
+        "tip": "tip_laser",
+        "sp": "1",
+        "evidenceFile": "localization/hi/audit/independent-001/delta-004-review-hi-012/reads/01701-01750/context-roots.json",
+        "evidenceSha256": "b801ad9bb393a12f9407be2c91c131dbffe633d9af3cf985e9e0b184e906055a"
+      },
+      "disposition": "Retain the pinned general English meaning and exact equipment controls. Specific equipment may be an exception; native selection/tooltip behavior has not been tested. No target, source, gameplay or glossary repair is proposed.",
+      "runtime": "not-run",
+      "blockingTextReview": false
+    }
+  ],
+  "preservedDismissals": [
+    "HI-IND-013",
+    "HI-IND-019",
+    "HI-IND-021",
+    "HI-IND-022",
+    "HI-AUTH-REPAIR007-010",
+    "HI-AUTH-REPAIR007-024"
+  ],
+  "receipts": [
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00001-00025/receipt.json",
+      "sha256": "b4dca9397735b456364becfec13b4aa1c1a612172613de4fe74914009930fe13",
+      "range": [
+        1,
+        25
+      ],
+      "units": 25
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00026-00045/receipt.json",
+      "sha256": "550a3f8eebca68d1c632b7fd90a865cb37102775609e0666e76958d27a177632",
+      "range": [
+        26,
+        45
+      ],
+      "units": 20
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00046-00180/receipt.json",
+      "sha256": "0863e07441a123e8730bd589b00e5c1ce8d2fb181314829a7f187556794f34f3",
+      "range": [
+        46,
+        180
+      ],
+      "units": 135
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00181-00230/receipt.json",
+      "sha256": "926ddd129ad0650169fa57ace5bfc1b43fcee8d8f7320db83b7fc5c35eb2b750",
+      "range": [
+        181,
+        230
+      ],
+      "units": 50
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00231-00280/receipt.json",
+      "sha256": "61143556bdf1deba2e6c41568e13286d96799ab6234f82d356c13e99137175ff",
+      "range": [
+        231,
+        280
+      ],
+      "units": 50
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00281-00326/receipt.json",
+      "sha256": "fba8ec6041abb228071a6c255c8d2e0958c13fe1c403624b6c8e83a72ebb5a89",
+      "range": [
+        281,
+        326
+      ],
+      "units": 46
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00327-00360/receipt.json",
+      "sha256": "bdd0d94216e43f4c7d061c973ded30fc6dcb2ce1625a8f4c94efccc99dfee192",
+      "range": [
+        327,
+        360
+      ],
+      "units": 34
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00361-00400/receipt.json",
+      "sha256": "6624b9b9b92703b2281cd1dd133e64efc4ff77dbf50c3f84a2d5329c95a74183",
+      "range": [
+        361,
+        400
+      ],
+      "units": 40
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00401-00442/receipt.json",
+      "sha256": "05d06f39b56afe468936c09f07700f5f86c4e5cb5f93ccd4fb8d9dcde14a38e3",
+      "range": [
+        401,
+        442
+      ],
+      "units": 42
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00443-00455/receipt.json",
+      "sha256": "7836f6b981bba6efdcf1f080e92eafdb4d390b848f403ab3ac42c31d423dbaaa",
+      "range": [
+        443,
+        455
+      ],
+      "units": 13
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00456-00485/receipt.json",
+      "sha256": "87294ff8dd21519dc8f57c9bb16e060e6d2f30655342ed6a60cf64d9c723747d",
+      "range": [
+        456,
+        485
+      ],
+      "units": 30
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00486-00515/receipt.json",
+      "sha256": "bf95327ad315e06f6bb282dd4bc66bf976755256ce56b3a81270c6d75e82e36b",
+      "range": [
+        486,
+        515
+      ],
+      "units": 30
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00516-00545/receipt.json",
+      "sha256": "b1ddb45178419967f316c0acc104b5fd9c82ffa1dfc0961b1ad482cfd0537237",
+      "range": [
+        516,
+        545
+      ],
+      "units": 30
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00546-00580/receipt.json",
+      "sha256": "391a6b863f91e6ef556b47c70292d43057158b6b495c5ef6570585d7cd1119f9",
+      "range": [
+        546,
+        580
+      ],
+      "units": 35
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00581-00605/receipt.json",
+      "sha256": "69586d5600b75228e4907aa36d27037fb6764fc2720aaa6918e9c35cce00b0bd",
+      "range": [
+        581,
+        605
+      ],
+      "units": 25
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00606-00635/receipt.json",
+      "sha256": "3e6b6e52d2d6bce50cd9a56786e96a0704292806871e0699e0b29ad66d712211",
+      "range": [
+        606,
+        635
+      ],
+      "units": 30
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00636-00655/receipt.json",
+      "sha256": "8ea6f79b1f1ca0cb3669814bd56ecf72a38b587a5476e45a80abee63a728b773",
+      "range": [
+        636,
+        655
+      ],
+      "units": 20
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00656-00680/receipt.json",
+      "sha256": "36c9cba1a5a4f031822ea15b9571dfa9c883a3f3cc5009c902effe9654e72e94",
+      "range": [
+        656,
+        680
+      ],
+      "units": 25
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00681-00710/receipt.json",
+      "sha256": "6758de3f24ba85eee3cfcf062231789df368c75fcf51ca7c654b37172c145c73",
+      "range": [
+        681,
+        710
+      ],
+      "units": 30
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00711-00745/receipt.json",
+      "sha256": "fc46c6114bd4f7110f9b7d005f141f28a63dbcf999066dfc081d3c7251b997ff",
+      "range": [
+        711,
+        745
+      ],
+      "units": 35
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00746-00775/receipt.json",
+      "sha256": "cedeafb2f2fcc20f129f46971e0c8c9f9f7d1ddfe94b4b9a3d869b58cdde33c9",
+      "range": [
+        746,
+        775
+      ],
+      "units": 30
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00776-00810/receipt.json",
+      "sha256": "d5805eb6e9370ab61cce9244366e10e2e24c6773d69f84c563123b4ccd2e4ff3",
+      "range": [
+        776,
+        810
+      ],
+      "units": 35
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00811-00845/receipt.json",
+      "sha256": "fdd8f0318e66ddb47371d09ec4edabb16823471cc68e071e02efb2fe697f9134",
+      "range": [
+        811,
+        845
+      ],
+      "units": 35
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00846-00880/receipt.json",
+      "sha256": "66df7b356587e53ed277494046041f1e27ae0ed3dd5e478402a8dc41f4d1b92e",
+      "range": [
+        846,
+        880
+      ],
+      "units": 35
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00881-00910/receipt.json",
+      "sha256": "1c724e1bdb931c922a54de07028b57a0a5ac695bc4afb4f5424e786a0cc7e0bf",
+      "range": [
+        881,
+        910
+      ],
+      "units": 30
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00911-00932/receipt.json",
+      "sha256": "6a0e1ae96c02fbde669ed60b47623470d3b6133679f036689c27b8d8a1c1f551",
+      "range": [
+        911,
+        932
+      ],
+      "units": 22
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00933-00933/receipt.json",
+      "sha256": "2f0c588d53be6568a27989e73042bb834347d6c41ec0207c2cebc16f8c2f943a",
+      "range": [
+        933,
+        933
+      ],
+      "units": 1
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00934-00970/receipt.json",
+      "sha256": "7be652739006e16bb6c18baec4969734ab6f11a857e2ea7e812de0ba9ed2c01e",
+      "range": [
+        934,
+        970
+      ],
+      "units": 37
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/00971-01030/receipt.json",
+      "sha256": "f4b1d553c7cbd82a3c49ea3b4071e535cde0b7bd8fa5316e0267de80629d986e",
+      "range": [
+        971,
+        1030
+      ],
+      "units": 60
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/01031-01080/receipt.json",
+      "sha256": "72582ee19a9de2b85161a7171b488e5b709b186869b8fef09ffcb4a1602c169d",
+      "range": [
+        1031,
+        1080
+      ],
+      "units": 50
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/01081-01130/receipt.json",
+      "sha256": "cb157ede900d41c7c4f119cf8eebb6294b11102127ea0d23851de17613d58f80",
+      "range": [
+        1081,
+        1130
+      ],
+      "units": 50
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/01131-01190/receipt.json",
+      "sha256": "560d3535c574ecb31ce94bfeb8deb0cfb5e3c700fb522560c6a08e2bc6c2e746",
+      "range": [
+        1131,
+        1190
+      ],
+      "units": 60
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/01191-01240/receipt.json",
+      "sha256": "808c4e0434c367e81d02eb3a62eec2a0d96f1867d69402e818818400eef5b110",
+      "range": [
+        1191,
+        1240
+      ],
+      "units": 50
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/01241-01290/receipt.json",
+      "sha256": "1958491945a3cc4e871eb283260e0e56d1a669c76a68939a7cefd03346d1c03e",
+      "range": [
+        1241,
+        1290
+      ],
+      "units": 50
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/01291-01340/receipt.json",
+      "sha256": "3a17a70ccd685d407d36791d5dc421d9166f6c1fc611c9957703a879b13162db",
+      "range": [
+        1291,
+        1340
+      ],
+      "units": 50
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/01341-01380/receipt.json",
+      "sha256": "810b523d869845daac6039bbaa30546aa854f97d6ddeb2dbad5813ae185e29f5",
+      "range": [
+        1341,
+        1380
+      ],
+      "units": 40
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-014/reads/01381-01420/receipt.json",
+      "sha256": "cd550153e8c078922c56b8236de57754f2ae2fc4d22a2d9e73e7a0ea85afc2a8",
+      "range": [
+        1381,
+        1420
+      ],
+      "units": 40
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-015/reads/01421-01470/receipt.json",
+      "sha256": "6607239f74d76a1a6850656c0000a0a685f1d52457f6d9639e9539892b586458",
+      "range": [
+        1421,
+        1470
+      ],
+      "units": 50
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-015/reads/01471-01530/receipt.json",
+      "sha256": "4f9f58d12163e34f2fb80d805b5f0d7c2380b8299b89b101914035be3088c484",
+      "range": [
+        1471,
+        1530
+      ],
+      "units": 60
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-015/reads/01531-01580/receipt.json",
+      "sha256": "2c8f9b73736d05d9025654ffa6d447e4fbd3ff918d84033c3069c2500bf328ea",
+      "range": [
+        1531,
+        1580
+      ],
+      "units": 50
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-015/reads/01581-01620/receipt.json",
+      "sha256": "ddf860a3f6879d53d2f0bae3fc5037ce524ffa0d744d639de64e21ce00cc8d90",
+      "range": [
+        1581,
+        1620
+      ],
+      "units": 40
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-015/reads/01621-01670/receipt.json",
+      "sha256": "52d16e7794c44272342c4ade8f783ed42f5715baf098b583ad6bbe60ce4700df",
+      "range": [
+        1621,
+        1670
+      ],
+      "units": 50
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-015/reads/01671-01695/receipt.json",
+      "sha256": "99e0960a53d5d2da67ec1b69000152e84e32bdd83e48d0efd18a242e8bc31cfb",
+      "range": [
+        1671,
+        1695
+      ],
+      "units": 25
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-015/reads/01696-01735/receipt.json",
+      "sha256": "1f23d70905881419d54113e7b1e5632d5e4a6b4f1e9502df859f5bd475ecdcf8",
+      "range": [
+        1696,
+        1735
+      ],
+      "units": 40
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-015/reads/01736-01770/receipt.json",
+      "sha256": "03aa40c883c15dfb9b6bb8b6a8652fc6c66de8382ea6eefe6e8151956431d41d",
+      "range": [
+        1736,
+        1770
+      ],
+      "units": 35
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-015/reads/01771-01800/receipt.json",
+      "sha256": "b7ef7a8542bf5ccf555d68a8bbc329cc3670842932e8879609feeed03efd5401",
+      "range": [
+        1771,
+        1800
+      ],
+      "units": 30
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-015/reads/01801-01860/receipt.json",
+      "sha256": "3f47516a8f1adf9c1943179dbcf21ee9ce4c07a790ad93e63be37ffa0a1bfba0",
+      "range": [
+        1801,
+        1860
+      ],
+      "units": 60
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-015/reads/01861-01890/receipt.json",
+      "sha256": "7f46bf53629bf9e10094b9c1cd492ffd1c3f9c583c6e3ba321d24344910ba0aa",
+      "range": [
+        1861,
+        1890
+      ],
+      "units": 30
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-015/reads/01891-01925/receipt.json",
+      "sha256": "62a3b8473434a1dc7d568e083f9ce05f0da14c5f105d194bee73aeeb95a29d5f",
+      "range": [
+        1891,
+        1925
+      ],
+      "units": 35
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-015/reads/01926-01945/receipt.json",
+      "sha256": "3a113e45e914fbfe93f8a5fd68f2dff01f56d39b34c73149ec2aefd30c306d74",
+      "range": [
+        1926,
+        1945
+      ],
+      "units": 20
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-015/reads/01946-01985/receipt.json",
+      "sha256": "ab56600e936ae01223b23170cc8ab259dc9f1a932a239efc48861d07021fbafd",
+      "range": [
+        1946,
+        1985
+      ],
+      "units": 40
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-015/reads/01986-02020/receipt.json",
+      "sha256": "a4d4669bb691fe88abf7a89923cfb07c61a0d57b065028668c880ef77e610e83",
+      "range": [
+        1986,
+        2020
+      ],
+      "units": 35
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-015/reads/02021-02040/receipt.json",
+      "sha256": "14cc86db7dba20cf08871c3c4a063e67633c6dd17260d02ebc78ecec0618b014",
+      "range": [
+        2021,
+        2040
+      ],
+      "units": 20
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-015/reads/02041-02060/receipt.json",
+      "sha256": "8a051c663011c111540fce2a7028fd7a270ccd769da04475f998a3816eac8209",
+      "range": [
+        2041,
+        2060
+      ],
+      "units": 20
+    },
+    {
+      "path": "localization/hi/audit/independent-001/delta-005-review-hi-015/reads/02061-02079/receipt.json",
+      "sha256": "b8f66ba9563c2000890e2d6c0a47f9bd38b5b36952a5dd3274cc49a14868573f",
+      "range": [
+        2061,
+        2079
+      ],
+      "units": 19
+    }
+  ],
+  "runtime": "not-run",
+  "visual": "not-run",
+  "fonts": "not-run",
+  "textures": "not-run",
+  "release": "not-run",
+  "nextAction": "Coordinator verification and canonical Git integration",
+  "cleanAcceptanceNextAction": "Coordinator verification and canonical Git integration",
+  "usage": {
+    "session": "01a1768b-e69e-7d43-ae7e-e52f6c0ecb54",
+    "job": "review-hi-015",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "high",
+    "input": 6988672,
+    "cachedInput": 6753920,
+    "output": 12429,
+    "reasoningOutput": 2344,
+    "total": 7001101,
+    "measurementCutoffUtc": "2026-10-26T04:57:54.122Z",
+    "kind": "measured-current-fresh-worker-session-cumulative-subtotal",
+    "source": "Bounded metadata-only current-session event_msg/token_count total_token_usage",
+    "subsetAccounting": "Cached input is part of input; reasoning is part of output; neither added twice.",
+    "dispatcherCoordinatorUsage": "unknown; outside this worker session",
+    "unmeasuredTail": "Subsequent save/verification/final-report requests and platform overhead are unmeasured; report cannot measure itself.",
+    "nestedDelegation": "none"
+  },
+  "interruptedPassContinuation": "Verified all 1420 existing current-packet read IDs and receipt content hashes; continued only assigned ordinals1421-2079, 659 new actual reads. All 494 retained evidence-chain fingerprints reverified. No source/glossary/parser/stable-ID changes or unbounded defect; full restart not indicated.",
+  "finalDeterministicGate": "passed: complete validate, decisions-check, build and verify-export on unchanged snapshot; rebuilt output hashes equal immutable snapshot and all current packet components. Static text acceptance only.",
+  "evidence": {
+    "verification.json": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/audit/independent-001/delta-005-review-hi-015/verification.json",
+      "sha256": "d911a4a9657154cd49847941bcf99586975dc649393cddc42e4b86f7aa00ad04"
+    },
+    "model-verification.json": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/audit/independent-001/delta-005-review-hi-015/model-verification.json",
+      "sha256": "0d97c77745df313ddbd8e9f9289a3161401f531b58f224933dbc33395d318c29"
+    },
+    "launch-verification.json": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/audit/independent-001/delta-005-review-hi-015/launch-verification.json",
+      "sha256": "d9e90f9b3ec54da35b29e030391522819d3a2fdb693c13bdfba8a13c5a775639"
+    },
+    "working-glossary-read.json": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/audit/independent-001/delta-005-review-hi-015/working-glossary-read.json",
+      "sha256": "54e55d18c2b2e720b8115f44145a7df20cef7d73da24afd0e9c71a4b3994400c"
+    },
+    "coverage-result.json": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/audit/independent-001/delta-005-review-hi-015/coverage-result.json",
+      "sha256": "a949f77d0a743a1f7077c17059fa2897ce21c3ca77f917e41fdf91020d8a39d5"
+    },
+    "closure-assessment.json": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/audit/independent-001/delta-005-review-hi-015/closure-assessment.json",
+      "sha256": "3d3bf3b4677f5831aa503e13d513aae40e94c6a1a6881612a8879a3d782aa605"
+    },
+    "display-recovery.json": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/audit/independent-001/delta-005-review-hi-015/display-recovery.json",
+      "sha256": "85b39053048116857865d3daf6034236ac6a4305e62e7519d939c9471533db75"
+    },
+    "final-static-result.json": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/audit/independent-001/delta-005-review-hi-015/final-static-result.json",
+      "sha256": "b80a5524ac5a5b5f63c69553b0d04b6e48d8f0e87d9cd447712944abb87942f0"
+    },
+    "artifact-inspection.json": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/audit/independent-001/delta-005-review-hi-015/artifact-inspection.json",
+      "sha256": "cd3c6eb65d1ff1710329bc6a838b1a411e24d3f78119829d099cd9ee57c74a01"
+    }
+  },
+  "closureAssessment": {
+    "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/audit/independent-001/delta-005-review-hi-015/closure-assessment.json",
+    "sha256": "3d3bf3b4677f5831aa503e13d513aae40e94c6a1a6881612a8879a3d782aa605"
+  },
+  "artifactInspection": {
+    "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/audit/independent-001/delta-005-review-hi-015/artifact-inspection.json",
+    "sha256": "cd3c6eb65d1ff1710329bc6a838b1a411e24d3f78119829d099cd9ee57c74a01"
+  },
+  "authorResult": {
+    "path": "localization/hi/author-result.json",
+    "sha256": "b71131a5a17bf7d076e7f61f4a644b1fc79caa892f3f4d5ba038a962cbed6625"
+  },
+  "retainedPreviousReview": {
+    "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/audit/independent-001/delta-005-review-hi-015/review-result-before.json",
+    "sha256": "9e7a2fb7b265fadf865b30ce289ee7f515a8b16b2287c9cb996c6dc1cdd01059"
+  }
+}

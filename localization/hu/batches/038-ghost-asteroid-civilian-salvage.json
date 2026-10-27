@@ -1,0 +1,170 @@
+[
+  [
+    "event_BOARDERS_ASTEROID_GHOST_c1_choice",
+    "Felkészülünk a harcra!"
+  ],
+  [
+    "event_BOARDERS_ASTEROID_GHOST_c2_choice",
+    "(Hajtóművek) Teljes impulzushajtással menekülünk."
+  ],
+  [
+    "event_BOARDERS_ASTEROID_GHOST_c2_text",
+    "Fejlett hajtóműveiddel gyorsan kijutottál az aszteroidamezőből, de a hajód útközben több találatot is kapott."
+  ],
+  [
+    "event_BOARDERS_ASTEROID_GHOST_c3_choice",
+    "(Kormányzás) A pilótánkkal kivezettetjük a hajót az aszteroidamezőből."
+  ],
+  [
+    "event_BOARDERS_ASTEROID_GHOST_c3_text",
+    "Pilótádnak hála sértetlenül kijutottál az aszteroidamező legveszélyesebb részéből. A fényfoszlányok azonban kiáramlanak a mezőből, és követik a hajódat!"
+  ],
+  [
+    "event_BOARDERS_ASTEROID_GHOST_text",
+    "Egy aszteroidamező közepébe ugrasz. Körülnézve más hajók több tucat roncsát látod magad körül. Halvány fényfoszlányok mozognak a roncsok között. Ahogy figyeled őket, mintha irányt változtatnának, és a hajód felé lebegnének!"
+  ],
+  [
+    "event_BOSS_STALEMATE_text",
+    "A hajó minden figyelmeztetés nélkül elugrott. Üldözésre készülsz."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_2_c1_choice",
+    "Megpróbáljuk a saját hajónkkal védeni az övéket."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_2_c2_choice",
+    "Nem kockáztatjuk a hajónkat. Sorsukra hagyjuk őket."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_2_c3_choice",
+    "(Védődrón) Védődrónnal óvjuk a hajójukat."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_2_c4_choice",
+    "(Javítódrón) Javítódrónt küldünk a pajzsaik megjavítására."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_2_c5_choice",
+    "(Teleportáló) Felajánljuk, hogy átsugározzuk őket a hajónkra."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_2_c6_choice",
+    "(Kőpáncélzat) A hajónkkal védjük az övéket, és kikísérjük őket."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_2_c6_text",
+    "Sikerül megóvnod őket a teljes pusztulástól; a védelmeden átjutó aszteroidák zömét a megerősített hajótested fogja fel. Hálából felajánlanak némi ócskavasat és üzemanyagot abból, amit az aszteroidából bányásztak."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_2_text",
+    "Így válaszolnak: „Segítség! A pajzsaink nem működnek, nem bírjuk sokáig!”"
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_LIST1_1_text",
+    "Sikerül megóvnod őket a teljes pusztulástól, de közben a hajód több találatot is kapott. Hálából felajánlanak némi ócskavasat és üzemanyagot abból, amit az aszteroidából bányásztak."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_LIST1_2_text",
+    "Minden tőled telhetőt megteszel, de egy kósza szikla eltalálja a hajójuk egyik létfontosságú szerkezeti elemét. A szemed láttára hullik darabokra. Távozás előtt begyűjtesz mindent, amit tudsz, és próbálsz nem gondolni az odaveszett legénységre."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_LIST1_3_text",
+    "Minden erőfeszítésed ellenére a civil hajó darabokra hullik a folyamatos csapásoktól. Te magad is alig tudsz kitörni az aszteroidamezőből. A hajód közben megsérül."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_LIST2_1_text",
+    "Drónod megóvja a hajójukat a széthullástól, amíg megjavítják, de az aszteroidamező elhagyásakor a hajód is megsérül. Megmentésükért hálából katonai készleteket ajánlanak fel."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_LIST2_2_text",
+    "A drón elég stabilan tartja a hajót ahhoz, hogy kijussanak az aszteroidamezőből. Térkép-koordinátákat küldenek: „Ti vagytok az a föderációs hajó, amelyet a lázadók üldöznek, ugye? Nem sokat adhatok, de hallottam, hogy van a közelben egy föderációhű bázis. Talán ott tudnak segíteni?”"
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_LIST3_1_text",
+    "Kelletlenül beleegyeznek. Miután a fedélzetre értek, látod, ahogy a hajójuk egy hatalmas sziklának csapódik. Megköszönik, de hozzáteszik: „Nem tudom, mit kezdünk a hajónk nélkül. Kapitányként kötelességemnek érzem, hogy segítsek a küldetésedben.”"
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_LIST3_2_c1_choice",
+    "Elvisszük őket a közeli bolygóra, ahonnan származnak."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_LIST3_2_text",
+    "Először visszautasítják, de miután egy újabb csapás rázza meg a hajójukat, beleegyeznek, és a hajódra sugároznak. „Köszönjük, de igazán vissza kellene térnünk a családjainkhoz... Biztosan össze tudunk szedni valami jutalmat, ha hazaviszel minket.”"
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_LIST4_1_text",
+    "Sajnálkozva elhagyod a térséget, mert nem bírod végignézni a pusztulásukat. Röviddel később újabb üzenetet kapsz: „Túléltük, de nem neked köszönhetően! Ne hidd, hogy nem tudom, a lázadók vadásznak rád. Legközelebb, amikor találkozom velük, biztosan megmondom, hol vagy!”"
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_LIST4_2_text",
+    "Tehetetlenül nézed, ahogy a hajójuk egy cirkáló méretű sziklának csapódik..."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_c1_choice",
+    "Hívjuk őket, és segítséget ajánlunk."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_text",
+    "A vészjeladót követve egy apró aszteroidaövhöz érsz. Egy kis hajót találsz, amely nehezen manőverezik a mezőben."
+  ],
+  [
+    "event_CREW_STUCK_text",
+    "Mivel a teleportálód sérült, és nem tudod megjavítani, az ellenséges hajó egyik siklójával térsz vissza a saját hajódra."
+  ],
+  [
+    "event_DEAD_CREW_DEFAULT_1_text",
+    "A hajón már nincsenek életjelek. Kiszeded belőle a hasznos anyagokat."
+  ],
+  [
+    "event_DEAD_CREW_DEFAULT_6_text",
+    "A legénység halott, így ki tudod venni az üzemanyagot a raktárból. Annyi ócskavasat is elviszel, amennyit csak bírsz."
+  ],
+  [
+    "event_DEAD_CREW_DEFAULT_8_text",
+    "Most, hogy a hajójukon már nincsenek ellenségek, átkutatod. Végül egy foglyot találsz, aki felajánlja, hogy csatlakozik a legénységedhez."
+  ],
+  [
+    "event_DEAD_CREW_DEFAULT_9_text",
+    "Fegyverrendszert találsz a hajójukon. Mivel nincs legénység, amely megállítana, telepítheted a sajátodra."
+  ],
+  [
+    "event_DEAD_CREW_SLAVER_1_c1_choice",
+    "Megköveteljük, hogy az imádkozósáska csatlakozzon a legénységünkhöz, a többieket viszont elengedjük."
+  ],
+  [
+    "event_DEAD_CREW_SLAVER_1_c1_text",
+    "Az imádkozósáskának láthatóan nincs kifogása az utasítás ellen. „Benne vagyok, ha közben megölhetünk néhány lázadót!” A többieket kiteszed egy közeli állomáson."
+  ],
+  [
+    "event_DEAD_CREW_SLAVER_1_c2_choice",
+    "Megköveteljük, hogy a kőlény csatlakozzon a legénységünkhöz, a többieket viszont elengedjük."
+  ],
+  [
+    "event_DEAD_CREW_SLAVER_1_c2_text",
+    "A kőlény hallgat, te pedig attól tartasz, baj lesz. Amikor azonban feladattal bízod meg, szó nélkül végrehajtja. Talán mégsem lesz vele gond."
+  ],
+  [
+    "event_DEAD_CREW_SLAVER_1_c3_choice",
+    "Megköveteljük, hogy az engi csatlakozzon a legénységünkhöz, a többieket viszont elengedjük."
+  ],
+  [
+    "event_DEAD_CREW_SLAVER_1_c3_text",
+    "„Megerősítés: elsődleges cél a lázadók legyőzése, a béke helyreállítása?” Bólintasz, mire így felel: „Elfogadható.” A többieket kiteszed egy közeli állomáson, és kifosztod a hajót."
+  ],
+  [
+    "event_DEAD_CREW_SLAVER_1_text",
+    "Több rabszolgát találsz a raktérben. Kérdőn néznek rád, és egyikük megkérdezi, szabadon engedik-e őket. Jól jönne még néhány legénységi tag, de nem akarod mindnyájukat arra kényszeríteni, hogy ezentúl neked dolgozzanak..."
+  ],
+  [
+    "event_DEAD_CREW_SLAVER_2_text",
+    "Úgy tűnik, a rabszolgák nem élték túl a harcot. Megégett holttesteiket a raktérben találod, de mielőtt kifosztanád a hajót, halk zajokat hallasz a falból. Letörsz egy reteszt, és egy rejtett rekeszből köhögő rabszolga esik ki. Miután összeszedte magát, felajánlja, hogy csatlakozik a legénységedhez."
+  ],
+  [
+    "event_DEAD_CREW_SLAVER_3_text",
+    "Leszkenneled a hajót, de nem észlelsz életjeleket. Úgy tűnik, a rabszolgák meghaltak a harcban. Kifosztod a hajót, és ugráshoz készülsz."
+  ],
+  [
+    "event_DESTROYED_DEFAULT_1_text",
+    "A hajó felrobban, és jelentős mennyiségű hasznos ócskavas marad utána."
+  ]
+]

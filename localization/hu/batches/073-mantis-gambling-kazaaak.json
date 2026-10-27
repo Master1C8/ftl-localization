@@ -1,0 +1,170 @@
+[
+  [
+    "event_MANTIS_GAMBLE_BLUE_1_text",
+    "A kékre festett harcost sarokba szorítják, de az utolsó pillanatban odacsap, és lefejezi ellenfelét. Felveszed a nyereményedet!"
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_2_c1_choice",
+    "Fizesd ki, amivel tartozol."
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_2_c1_text",
+    "Átadod a feltett ócskavasat, és kiszállsz, amíg még van hajód, amellyel távozhatsz."
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_2_c2_choice",
+    "(Fejlett hajtóművek) Bújj ki az adósság alól, és kapcsold be a hajtóműveket."
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_2_c2_text",
+    "Sikerül a cirkáló lőtávolán kívülre kerülnöd, mielőtt reagálhatnának. Egy kisebb hajó azonban kiválik egy járőrkötelékből, és harcba indul ellened."
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_2_text",
+    "A kék imádkozósáska biztos győztesnek tűnik, számos találatot mérve ellenfelére. A piros azonban egyetlen döntő csapással véget vet a küzdelemnek."
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_1_text",
+    "A kék imádkozósáska biztos győztesnek tűnik, számos találatot mérve ellenfelére. A piros azonban egyetlen döntő csapással véget vet a küzdelemnek. Felveszed a nyereményedet!"
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_2_c1_choice",
+    "Fizesd ki, amivel tartozol."
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_2_c1_text",
+    "Átadod a feltett ócskavasat, és kiszállsz, amíg még van hajód, amellyel távozhatsz."
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_2_c2_choice",
+    "(Fejlett hajtóművek) Bújj ki az adósság alól, és kapcsold be a hajtóműveket."
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_2_c2_text",
+    "Visszahívod az elküldésre előkészített ócskavasat, és sikerül a cirkáló lőtávolán kívülre kerülnöd, mielőtt reagálhatnának. Egy kisebb hajó azonban kiválik egy járőrkötelékből, és harcba indul ellened."
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_2_text",
+    "A kékre festett harcost sarokba szorítják, de az utolsó pillanatban odacsap, és lefejezi ellenfelét."
+  ],
+  [
+    "event_MANTIS_GAMBLE_c1_choice",
+    "Nem fogadsz szélhámosokkal. Készülj az ugrásra."
+  ],
+  [
+    "event_MANTIS_GAMBLE_c2_choice",
+    "Tegyél fel 50 ócskavasat a kékre festett harcosra."
+  ],
+  [
+    "event_MANTIS_GAMBLE_c2_text",
+    "A képernyőn figyeled, ahogy két fiatal imádkozósáskát harcba küldenek egymás ellen."
+  ],
+  [
+    "event_MANTIS_GAMBLE_c3_choice",
+    "Tegyél fel 50 ócskavasat a pirosra festett harcosra."
+  ],
+  [
+    "event_MANTIS_GAMBLE_text",
+    "Ennél a csomópontnál jelenleg egy imádkozósáska-szórakoztatóhajó tartózkodik: bordélyok és küzdőarénák helye, ahol a harcosok kiengedhetik a gőzt. Miután leszkennelik a készleteidet, jelzik, hogy részt vehetsz egy nagyszabású szerencsejátékban."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c1_choice",
+    "Menj közelebb, és foszd ki a hajójukat."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c1_text",
+    "Szinte kár, hogy egy ilyen ádáz ellenfél ennyire dicstelenül hal meg. Vállat vonsz, és elveszed, amit tudsz."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c1_choice",
+    "Vess véget a szenvedésének."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c1_text",
+    "Így ér véget a híres kapitány, KazaaakplethKilik élete... Miközben alaposan kifosztod a hajóját, azon tűnődsz, milyen titkokat vitt magával a sírba."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c2_choice",
+    "Hallgasd meg, amit mondani akar."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c2_text",
+    "Haldoklása utolsó pillanataiban elárulja titkos készlete rejtekhelyét. Kifosztod a hajót, és azon tűnődsz, milyen további titkokat vitt magával a sírba."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c3_c1_choice",
+    "Fogadd el."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c3_c1_text",
+    "KazaaakplethKilik csatlakozik a legénységedhez, megadja egy közeli, lopott katonai árukat rejtő készlet koordinátáit, és továbbítja egy egyedi cirkáló helyét is, amelyen dolgozott. Továbbküldöd a Föderációnak, biztosra véve, hogy jó hasznát veszik."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c3_choice",
+    "(Fejlett gyengélkedő) Gyorsan teleportáld vissza a gyengélkedőbe."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c3_text",
+    "Sietséged kifizetődik, és sikerül visszahoznod a halál küszöbéről. Amikor magához tér, azt mondja: „Sosem gondoltam, hogy megérem ezt a napot, de... kész vagyok magamat és a hajóimat az ügyetek szolgálatába állítani.”"
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c4_choice",
+    "(Fejlett klónozó) Gyorsan állítsd be a klónozót a megmentésére."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c4_text",
+    "Sietséged kifizetődik, és sikerül bejegyezned a klónozó adatbázisába. Miután meghal, gyorsan újjáalkotják a hajód fedélzetén. Amikor magához tér, azt mondja: „Sosem gondoltam, hogy megérem ezt a napot, de... kész vagyok magamat és a hajóimat az ügyetek szolgálatába állítani.”"
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_choice",
+    "(Teleportáló) Gyorsan teleportálj át további legénységi tagokat, és keressetek túlélőket."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_text",
+    "Egy sarokba roskadva, haldokolva találod KazaaakplethKilik kapitányt."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c3_c1_choice",
+    "Hagyd meghalni."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c3_c2_choice",
+    "Dokkolj, és próbálj beszélni vele."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c3_c3_choice",
+    "(Fejlett gyengélkedő) Dokkolj, és gyorsan vidd vissza a gyengélkedőbe."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c3_choice",
+    "(Érzékelők) Gyorsan szkenneld le a hajójukat túlélők után kutatva."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c3_text",
+    "Egy sarokba roskadva, haldokolva észleled KazaaakplethKilik kapitányt."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_text",
+    "Már nem észlelhető életjel a hajójuk fedélzetén. Úgy tűnik, győztél."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_STASH_text",
+    "Egy kis aszteroidamezőbe érkezel, és a törmelék között felfedezed a rejtett készletet. Beírod a KazaaakplethKiliktől kapott kódokat, és egy fegyvert találsz odabent."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_c1_choice",
+    "(Imádkozósáska legénységi tag) Próbálj kapcsolatba lépni vele."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_c1_text",
+    "Imádkozósáska legénységi tagod előlép. KazaaakplethKilik társaságában valamiféle furcsa, idegen hakát ad elő. Te közben feltöltöd a harci rendszereket."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_c2_choice",
+    "Készülj a harcra."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_text",
+    "Egy imádkozósáska-hajóval találkozol. Úgy tűnik, több tucat páncélréteget kapott minden bizonnyal százéves pályafutása során. Kapitánya a legendás tolvaj, KazaaakplethKilik. Legénységed rémültnek látszik."
+  ]
+]

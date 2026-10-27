@@ -1,0 +1,242 @@
+[
+  [
+    "event_LANIUS_SURRENDER_c1_choice",
+    "Aceptar su oferta."
+  ],
+  [
+    "event_LANIUS_SURRENDER_c2_choice",
+    "¡No aceptaremos su rendición!"
+  ],
+  [
+    "event_LANIUS_TRADER_LIST2_1_text",
+    "Una vez terminado el intercambio, se van sin decir nada."
+  ],
+  [
+    "event_LANIUS_TRADER_c1_choice",
+    "Aceptar el intercambio."
+  ],
+  [
+    "event_LANIUS_TRADER_c2_choice",
+    "Rechazar."
+  ],
+  [
+    "event_LANIUS_TRADER_c2_text",
+    "Se van sin decir nada."
+  ],
+  [
+    "event_LANIUS_TRADER_c3_choice",
+    "(Tripulante lanius) Pedir otro intercambio."
+  ],
+  [
+    "event_LANIUS_TRADER_c3_text",
+    "Después de una breve conversación que no entiendes, la persona comerciante regresa con una segunda propuesta."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_1_c1_choice",
+    "¡Te damos la bienvenida a bordo!"
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_1_c1_text",
+    "La persona sobreviviente sube a bordo."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_1_c2_choice",
+    "Rechazar la petición."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_1_text",
+    "La nave que salvaste sufrió graves daños en la batalla. La mayoría de la tripulación acepta tu oferta de llevarla a una estación cercana. Alguien de la tripulación se ofrece a formar parte de la tuya."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_2_text",
+    "Al parecer, la nave atacada era una nave científica. Te agradecen el rescate y te ofrecen una pequeña recompensa."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_3_text",
+    "Parece que la tripulación no sobrevivió al ataque. Tomas lo que puedes de los restos de la nave."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_4_c1_choice",
+    "La persona al mando ofrece instalar un equipo en tu nave."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_4_text",
+    "Responden: \"Qué bueno que llegaron a tiempo; de lo contrario, ya estaríamos muertos. Me dedico a construir naves y me gustaría ayudarte como tú me ayudaste\"."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_5_text",
+    "\"Este sector se ha vuelto cada vez más peligroso para los amigos de la Federación. Creo que mi tripulación puede reparar parte de los daños de tu casco en agradecimiento\"."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_6_text",
+    "La nave civil aprovechó sabiamente tu distracción de la nave hostil para retirarse a toda prisa."
+  ],
+  [
+    "ship_LANIUS_HARVESTER_SHIP_deadCrew_text",
+    "Ya no quedan señales de vida en la nave. Extraes los materiales útiles."
+  ],
+  [
+    "ship_LANIUS_HARVESTER_SHIP_destroyed_c1_choice",
+    "Investigar los escombros."
+  ],
+  [
+    "ship_LANIUS_HARVESTER_SHIP_destroyed_text",
+    "La nave explota y deja una cantidad de chatarra útil."
+  ],
+  [
+    "ship_LANIUS_MANTIS_DISTRESS_SHIP_deadCrew_text",
+    "Ya no quedan señales de vida en la nave. Extraes los materiales útiles."
+  ],
+  [
+    "ship_LANIUS_MANTIS_DISTRESS_SHIP_destroyed_c1_choice",
+    "Contactar a los mantis."
+  ],
+  [
+    "ship_LANIUS_MANTIS_DISTRESS_SHIP_destroyed_text",
+    "La nave explota y deja una cantidad de chatarra útil."
+  ],
+  [
+    "ship_LANIUS_SLUG_DISTRESS_SHIP_deadCrew_text",
+    "Ya no quedan señales de vida en la nave. Extraes los materiales útiles."
+  ],
+  [
+    "ship_LANIUS_SLUG_DISTRESS_SHIP_destroyed_c1_choice",
+    "Contactar a las babosas."
+  ],
+  [
+    "ship_LANIUS_SLUG_DISTRESS_SHIP_destroyed_text",
+    "La nave explota y deja una cantidad de chatarra útil."
+  ],
+  [
+    "ship_PIRATE_CIVILIAN_LANIUS_deadCrew_text",
+    "Ya no se detectan señales de vida en la nave pirata. Te apresuras a contactar a la nave civil."
+  ],
+  [
+    "ship_PIRATE_CIVILIAN_LANIUS_destroyed_c1_choice",
+    "Contactar a la nave civil."
+  ],
+  [
+    "ship_PIRATE_CIVILIAN_LANIUS_destroyed_text",
+    "La nave pirata se hace pedazos. Te apresuras a contactar a la nave civil."
+  ],
+  [
+    "text_LANIUS_PIRATE_CIVILIAN_TEXT_1",
+    "Descubres una instalación minera abandonada que los lanius están en proceso de 'adquirir'. Sin embargo, enseguida recibes una llamada de un transporte civil: \"¡Ayuda! ¡Intentábamos escapar antes de que llegaran los lanius y nos atraparon unos piratas!\". Ves una nave pirata solitaria abordando la nave civil."
+  ],
+  [
+    "text_LANIUS_PIRATE_CIVILIAN_TEXT_2",
+    "Una nave pirata sale de su escondite después de que tú y otra nave saltan a la zona. Los sensores indican que los piratas escanearon rápidamente tu sistema de armas antes de partir en busca de la nave civil desarmada."
+  ],
+  [
+    "text_LANIUS_PIRATE_CIVILIAN_TEXT_3",
+    "Una nave pirata dispara contra las pequeñas naves acopladas a una estación de reabastecimiento. Transmiten por un canal de banda ancha. Captas parte de la diatriba de quien está al mando: \"... los vi comerciando con esos malditos carroñeros. ¡Les enseñaré lo que pasa cuando intentan quitarle el negocio a la banda del Gigante Rojo con precios más bajos!\"."
+  ],
+  [
+    "text_LANIUS_PIRATE_FIGHT_TEXT_1",
+    "Una nave pirata parece estar amenazando a una pequeña nave de refugiados cerca de la baliza. Al verte llegar, se vuelve hacia ti. La nave civil no pierde tiempo y salta para escapar, pero eso solo parece reafirmar la determinación pirata."
+  ],
+  [
+    "text_LANIUS_PIRATE_FIGHT_TEXT_2",
+    "Una nave pirata mejorada se encuentra entre los restos de varias naves lanius. Te contacta: \"¿Esos mocosos creen que pueden entrar tan campantes a nuestro sector? Qué fastidio, ¿no? Bueno, seguro ya sabes cómo funciona esto. Vamos allá\"."
+  ],
+  [
+    "text_LANIUS_PIRATE_FIGHT_TEXT_3",
+    "Los restos de varias naves de guerra están esparcidos alrededor de la baliza. Cuando te acercas, una nave pirata irrumpe entre los cascos destruidos para atacar. Seguramente utiliza el metal para atraer a los lanius a una trampa."
+  ],
+  [
+    "text_LANIUS_PIRATE_FIGHT_TEXT_4",
+    "La nave pirata que patrulla este sector ha estado muy ocupada. Los restos de varios exploradores rebeldes y al menos una nave civil cubren la zona. \"¡Bienvenidos, bienvenidos! ¡Hay lugar para uno más!\". El pirata te saluda, demasiado confiado, mientras carga las armas y se acerca para atacar."
+  ],
+  [
+    "text_LANIUS_PIRATE_FIGHT_TEXT_5",
+    "El pirata te ve antes de que tú lo veas... ¡prepárate para luchar!"
+  ],
+  [
+    "text_LANIUS_REBEL_FIGHT_TEXT_1",
+    "Al llegar, ves varias naves rebeldes intentando disuadir a los carroñeros lanius de 'adquirir' su estación de avanzada. Una patrullera rebelde que pasa por ahí te detecta y se acerca para interceptarte."
+  ],
+  [
+    "text_LANIUS_REBEL_FIGHT_TEXT_2",
+    "Un explorador rebelde patrulla cerca de la baliza. \"¡Ja! En cuanto supe que este sector se había vuelto peligroso, sabía que intentarías escabullirte por aquí. ¡Ríndete!\"."
+  ],
+  [
+    "text_LANIUS_REBEL_FIGHT_TEXT_3",
+    "Interceptas una conversación entre una patrulla rebelde y una colonia minera humana: \"... entendemos que tengan miedo, pero todos los informes indican que esos desgraciados de metal solo atacan asentamientos abandonados. Si trasladáramos nuestras flotas por cada petición de algún rincón perdido... espera, qué es eso...\". Antes de que puedas reaccionar, el canal se corta y la nave rebelde se acerca para atacar."
+  ],
+  [
+    "text_LANIUS_REBEL_FIGHT_TEXT_4",
+    "Llegas a la baliza y ves una pequeña nave rebelde ahuyentando a unos carroñeros lanius de una nave de guerra rebelde destruida. En cuanto la nave rebelde te descubre y se acerca para atacar, las naves lanius regresan a su presa como moscas a la basura."
+  ],
+  [
+    "text_LANIUS_REBEL_FIGHT_TEXT_5",
+    "Recibes un mensaje rebelde: \"¿Quién habría pensado que la nave más buscada del cuadrante pasaría por mi estación? Prepárate para conocer a tu creador\"."
+  ],
+  [
+    "text_LANIUS_REBEL_FIGHT_TEXT_6",
+    "Llegas casi exactamente al mismo tiempo que una nave rebelde. Es difícil saber quién se sorprende más, pero no queda otra opción que luchar."
+  ],
+  [
+    "text_NOTHING_LANIUS_1",
+    "Los mapas indican que aquí hubo una pequeña escaramuza por una instalación militar en una luna cercana. Curiosamente, los escáneres no detectan restos de la batalla ni de la estación. Otra zona que los lanius dejaron completamente vacía."
+  ],
+  [
+    "text_NOTHING_LANIUS_2",
+    "Los escáneres no detectan naves ni asentamientos cercanos. No tienes manera de saber si la zona siempre estuvo deshabitada o si los lanius simplemente la borraron del mapa."
+  ],
+  [
+    "text_NOTHING_LANIUS_3",
+    "Unas naves de refugiados se preparan para el largo viaje hacia otro sector. Explican que varias naves militares lanius las rodearon y comenzaron a hackear sus motores FTL. Por suerte, los lanius se fueron tras escanear brevemente las naves civiles, aunque las dejaron bastante asustadas."
+  ],
+  [
+    "text_NOTHING_LANIUS_4",
+    "Te cruzas con una nave civil que te advierte sobre los lanius cercanos. \"Uno atacó un transporte civil y empezó a fundir su maldito casco. Pero luego pasó algo rarísimo... otra nave de metal le disparó a su compañera hasta que se retiró\". Al parecer, los lanius no se ponen de acuerdo sobre qué se puede aprovechar como chatarra."
+  ],
+  [
+    "text_NOTHING_LANIUS_5",
+    "Preguntas en un asentamiento local y te describen una flota de naves metálicas que recolectaba todo el metal abandonado y los escombros de la zona sin decir nada. Cuando se acercaron a satélites importantes, los asentamientos hicieron unos disparos de advertencia con sus ASB. Los lanius se marcharon, a pesar de que tenían potencia de fuego más que suficiente para arrasar los asentamientos."
+  ],
+  [
+    "text_NOTHING_LANIUS_6",
+    "Encuentras una nave civil humana que se prepara para abandonar el sector. Te envían un mensaje: \"¡Nos vamos de aquí! Había una secta que desvariaba sobre la propagación de una enfermedad llamada humanitis. Abordaron nuestra nave por la fuerza e intentaron abrir todas las esclusas, gritando: '¡Que sean purgados!'. ¿Ya no queda ningún lugar seguro?\"."
+  ],
+  [
+    "text_START_BEACON_LANIUS_1",
+    "Este sector quedó en gran parte abandonado después de que una serie de batallas diezmara la población local. Se dice que una extraña especie alienígena está recogiendo chatarra en la zona. Será mejor estar alerta."
+  ],
+  [
+    "text_START_BEACON_LANIUS_2",
+    "Este sector fue escenario de muchas grandes batallas entre las flotas de la Federación y los rebeldes. Curiosamente, quedan muy pocos indicios de esas batallas..."
+  ],
+  [
+    "text_START_BEACON_LANIUS_3",
+    "Hay varios informes de naves avanzadas que recuperan material de los restos y las instalaciones mineras abandonadas de este sector. ¿Será que los lanius han reaparecido?"
+  ],
+  [
+    "text_START_BEACON_LANIUS_4",
+    "La guerra arrasó este sector civil, y hace poco incluso las escasas señales de vida que quedaban comenzaron a desaparecer. Los rumores apuntan a los lanius."
+  ],
+  [
+    "text_STORE_LANIUS_1",
+    "Un gran transporte en mantenimiento te contacta: \"Hola, colega. Nos iremos de este sector en cuanto arreglen este conducto de refrigerante, y te sugiero que hagas lo mismo. No me sorprendería que esos malditos monstruos de metal vinieran a intentar fundir nuestra nave en cualquier momento. Intentamos deshacernos de parte del inventario. ¿Te interesa comprar algo?\"."
+  ],
+  [
+    "text_STORE_LANIUS_2",
+    "Al llegar, descubres varias naves lanius acopladas a lo que parece ser una estación. Te apresuras a irte, pero sientes alivio cuando te envían un mensaje en tu idioma: \"¿Comprar? ¿Vender? Comerciantes\". Al parecer, algunos comerciantes emigraron con los carroñeros."
+  ],
+  [
+    "text_STORE_LANIUS_3",
+    "Hay un depósito comercial cerca de la baliza. Una cantidad sorprendente de naves militares vigila la estación. Captas un anuncio en un canal de banda ancha: \"Piezas de nave, reparaciones, combustible, recuerdos... tenemos de todo. Visita la única tienda de este lado de Omacron 6 que no les teme a los carroñeros\"."
+  ],
+  [
+    "text_STORE_LANIUS_4",
+    "Llegas a una estación espacial vacía, sin duda abandonada por la amenaza lanius. Detectas señales de vida en el depósito de naves y ves unos letreros improvisados que dicen: \"¡Liquidación total!\"."
+  ],
+  [
+    "text_STORE_LANIUS_5",
+    "Esta baliza está llena de actividad. Parece que algunos comerciantes decidieron aprovechar que decenas de naves de refugiados usan este lugar para recargar sus motores FTL. Revisas sus mercancías."
+  ],
+  [
+    "text_STORE_LANIUS_6",
+    "Recibes un mensaje de una estación cercana: \"¡El fin se acerca! ¡Los demonios de metal han venido a absorber tu mismísima esencia! ¡Pero aún estás a tiempo de prepararte para lo peor!\". Parece que era un anuncio de un muelle espacial. Revisas sus productos."
+  ]
+]

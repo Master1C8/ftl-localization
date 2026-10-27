@@ -1,0 +1,214 @@
+[
+  [
+    "stun_chance",
+    "Șansă de asomare: \\1"
+  ],
+  [
+    "ion_damage",
+    "Daune ionice: \\1"
+  ],
+  [
+    "stun_damage",
+    "Asomare: \\1 sec"
+  ],
+  [
+    "personnel_damage",
+    "Daune echipajului: \\1"
+  ],
+  [
+    "system_damage",
+    "Daune sistemelor: \\1"
+  ],
+  [
+    "chance_of",
+    "Efect posibil: \\1"
+  ],
+  [
+    "type_desc",
+    "Tip: \\1\\n\\2"
+  ],
+  [
+    "type_missile_effect",
+    "Ignoră scuturile\\nNecesită o rachetă"
+  ],
+  [
+    "hack_potential",
+    "Oferă abilitatea de perturbare: \\1"
+  ],
+  [
+    "hack_activate",
+    "Pornește abilitatea de perturbare: \\1"
+  ],
+  [
+    "upgrade_success",
+    "Îmbunătățire pentru \\1 cu \\2"
+  ],
+  [
+    "upgrade_fail_max",
+    "Îmbunătățire imposibilă pentru \\1: nivel maxim atins"
+  ],
+  [
+    "upgrade_fail_missing",
+    "Îmbunătățire imposibilă pentru \\1: nu există la bord"
+  ],
+  [
+    "new_system_update",
+    "Avertisment: dacă adaugi un sistem nou, îți vor rămâne \\1 locuri pentru sisteme."
+  ],
+  [
+    "dead_crew",
+    "\\1 nu mai este"
+  ],
+  [
+    "traitor_crew",
+    "\\1 este acum de partea inamicului"
+  ],
+  [
+    "item_removed",
+    "Obiect eliminat: \\1"
+  ],
+  [
+    "damage_alert",
+    "Daune aduse cocii tale: \\1"
+  ],
+  [
+    "heal_alert",
+    "Puncte de cocă reparate: \\1"
+  ],
+  [
+    "fleet_delayed",
+    "Flota a fost întârziată cu \\1 salturi"
+  ],
+  [
+    "fleet_speed",
+    "Viteza de urmărire a flotei s-a dublat pentru \\1 salturi"
+  ],
+  [
+    "autofire_tooltip_on",
+    "Tragere automată activată. În mod implicit, armele continuă să tragă asupra țintei.\\n\\nAtinge de două ori când pregătești o armă pentru a-i schimba modul individual."
+  ],
+  [
+    "autofire_tooltip_off",
+    "Tragere automată dezactivată. Armele trag o singură dată asupra țintei.\\n\\nAtinge de două ori când pregătești o armă pentru a-i schimba modul individual."
+  ],
+  [
+    "health_tooltip",
+    "Sănătate: \\1/\\2"
+  ],
+  [
+    "save_stations_tooltip",
+    "Salvează pozițiile actuale ale echipajului\\nTastă rapidă: \\1"
+  ],
+  [
+    "ret_stations_tooltip",
+    "Trimite echipajul înapoi la pozițiile salvate\\nTastă rapidă: \\1"
+  ],
+  [
+    "ship_info",
+    "Deschide ecranele cu informații despre navă. Indisponibil când nava este în pericol.\\nTastă rapidă: \\1"
+  ],
+  [
+    "open_store",
+    "Redeschide magazinul din locul în care te afli.\\nTastă rapidă: \\1"
+  ],
+  [
+    "hotkey",
+    "Tastă rapidă: \\1"
+  ],
+  [
+    "jump_button",
+    "Deschide harta stelară pentru a alege destinația saltului.\\nTastă rapidă: \\1"
+  ],
+  [
+    "activate_battery",
+    "Activează Bateria de rezervă, oferind bare suplimentare de energie pentru Reactor\\nTastă rapidă: \\1"
+  ],
+  [
+    "mind_button",
+    "Transformă temporar inamicii în aliați.\\nTastă rapidă: \\1"
+  ],
+  [
+    "hack_button",
+    "Lansează drona de piratare; costă 1 componentă de dronă.\\nTastă rapidă: \\1"
+  ],
+  [
+    "open_doors",
+    "Deschide toate ușile navei.\\nTastă rapidă: \\1"
+  ],
+  [
+    "close_doors",
+    "Închide toate ușile navei.\\nTastă rapidă: \\1"
+  ],
+  [
+    "tele_ret",
+    "Aduce echipajul din încăperea-țintă inamică în încăperea teleportorului tău.\\nTastă rapidă: \\1"
+  ],
+  [
+    "tele_send",
+    "Trimite echipajul din încăperea teleportorului tău în încăperea-țintă inamică.\\nTastă rapidă: \\1"
+  ],
+  [
+    "cloak_button",
+    "Camuflează temporar nava, oprind încărcarea armelor inamice și mărind eschiva cu 60\\nTastă rapidă: \\1"
+  ],
+  [
+    "confirm_buy_clonebay",
+    "Confirmi?\\nCamera de clonare va înlocui Infirmeria."
+  ],
+  [
+    "confirm_buy_last_system",
+    "Acesta este ultimul loc pentru un sistem pe nava ta.\\nConfirmi?"
+  ],
+  [
+    "confirm_buy_medbay",
+    "Confirmi?\\nInfirmeria va înlocui Camera de clonare."
+  ],
+  [
+    "confirm_dismiss",
+    "Membrul echipajului\\nva pleca\\npentru totdeauna.\\nConfirmi?"
+  ],
+  [
+    "confirm_end_game",
+    "Confirmi?\\nÎntregul progres va fi pierdut."
+  ],
+  [
+    "confirm_leave_crew",
+    "Confirmi?\\nEchipajul tău\\neste încă la bordul\\nnavei inamice."
+  ],
+  [
+    "confirm_new_game",
+    "AVERTISMENT:\\nConfirmi că vrei să începi un joc nou? Progresul anterior va fi pierdut."
+  ],
+  [
+    "confirm_reset_keys",
+    "Resetezi toate\\nasocierile de taste?"
+  ],
+  [
+    "confirm_wipe_profile",
+    "Confirmi?\\nVei pierde\\ntoate navele deblocate,\\nrealizările\\nși statisticile."
+  ],
+  [
+    "error_manual_resolution",
+    "Din păcate, FTL nu a putut porni la rezoluția manuală cerută (\\1 x \\2). Setările video au revenit automat la modul în fereastră."
+  ],
+  [
+    "screen_changed",
+    "Ai schimbat recent setările ecranului. Sunt acceptabile?\\n\\nJocul se va închide și va reveni automat la setările anterioare în \\1"
+  ],
+  [
+    "screen_changed_seconds",
+    "\\1 sec"
+  ],
+  [
+    "beam_tutorial",
+    "Armele cu rază pot lovi mai multe încăperi. Când țintești cu una, GLISEAZĂ degetul pentru a-i desena traiectoria inițială.\\n\\nDupă ce ai desenat-o, dacă glisezi în continuare cu UN deget, unghiul se schimbă; poți folosi DOUĂ degete pentru a schimba poziția. Experimentează pentru a găsi traiectoria optimă!"
+  ],
+  [
+    "save_error",
+    "„FTL: Faster Than Light” nu poate salva progresul.\\n\\nÎnchide jocul și verifică dacă programul antivirus îl blochează.\\n\\nDacă problema persistă, scrie-ne la contact@subsetgames.com"
+  ],
+  [
+    "tooltip_autofire",
+    "Comută pentru a activa/dezactiva tragerea automată a armelor. \\nTastă rapidă: \\1\\n\\n\\2 + ȚINTIRE poate forța o armă să facă opusul setării actuale"
+  ]
+]

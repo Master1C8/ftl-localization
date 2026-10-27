@@ -1,0 +1,282 @@
+[
+  [
+    "confirm_yes",
+    "ТАК"
+  ],
+  [
+    "confirm_no",
+    "НІ"
+  ],
+  [
+    "button_cancel",
+    "СКАСУВАТИ"
+  ],
+  [
+    "button_confirm",
+    "ПІДТВЕРДИТИ"
+  ],
+  [
+    "tutorial_continue",
+    "ПРОДОВЖИТИ"
+  ],
+  [
+    "window_title",
+    "FTL: Faster Than Light"
+  ],
+  [
+    "error_resolution",
+    "Примітка: FTL потребує роздільності щонайменше 1280x720, а ваш комп'ютер, схоже, її не підтримує. Якщо ви вважаєте, що це повідомлення помилкове, зверніться до Subset Games за адресою devteam@ftlgame.com."
+  ],
+  [
+    "error_native_fullscreen",
+    "На жаль, FTL не вдалося запустити в повноекранному режимі з власною роздільністю. Ваш монітор не підтримує потрібної роздільності (1280 x 720). Налаштування відео автоматично змінено на повноекранний режим із розтягненням."
+  ],
+  [
+    "error_framebuffer_stretch",
+    "Ваша система не підтримує кадрові буфери, тож повноекранний режим із розтягненням недоступний, а розмір вікна FTL не можна буде змінювати. Налаштування відео автоматично змінено на віконний режим."
+  ],
+  [
+    "error_framebuffer",
+    "Ваша система не підтримує кадрові буфери, тож повноекранний режим із розтягненням буде недоступний, а розмір вікна FTL не можна буде змінювати."
+  ],
+  [
+    "screen_changed_1_second",
+    "1 секунда"
+  ],
+  [
+    "keep_screen",
+    "Зберегти налаштування екрана"
+  ],
+  [
+    "revert_screen",
+    "Відновити налаштування екрана й вийти"
+  ],
+  [
+    "mind_blocked_shield",
+    "Контроль розуму не діє крізь суперщити."
+  ],
+  [
+    "mind_blocked_blackout",
+    "Контроль розуму неможливий у кімнатах, де ви не можете виявити життя."
+  ],
+  [
+    "rename",
+    "Натисніть ENTER або ESCAPE, щоб підтвердити ім'я."
+  ],
+  [
+    "stations_saved",
+    "Пости збережено!"
+  ],
+  [
+    "no_stations",
+    "Немає збережених постів!"
+  ],
+  [
+    "return_stations",
+    "Повернутися на пости!"
+  ],
+  [
+    "nameless_one",
+    "Без імені"
+  ],
+  [
+    "game_center",
+    "Очікування Game Center"
+  ],
+  [
+    "game_center_slow",
+    "Якщо Game Center не відповідає, його можна вимкнути на сторінці FTL у програмі «Параметри»."
+  ],
+  [
+    "game_center_disabled",
+    "Примітка: підтримку Game Center вимкнено."
+  ],
+  [
+    "default_dead_crew",
+    "Команді бракуватиме цієї особи."
+  ],
+  [
+    "first_run_tip_pc",
+    "ПОРАДА: натисніть ESCAPE, щоб відкрити ігрове меню. Там можна почати знову чи змінити налаштування."
+  ],
+  [
+    "first_run_tip_ipad",
+    "ПОРАДА: торкніться кнопки НАЛАШТУВАННЯ у верхньому правому куті екрана, щоб відкрити ігрове меню. Там можна почати знову чи змінити налаштування."
+  ],
+  [
+    "demo_locked",
+    "Недоступно в демоверсії FTL"
+  ],
+  [
+    "tutorial_extra_crew_1",
+    "Том"
+  ],
+  [
+    "tutorial_extra_crew_2",
+    "Мона"
+  ],
+  [
+    "loading",
+    "ЗАВАНТАЖЕННЯ"
+  ],
+  [
+    "sectorname_STANDARD_SPACE",
+    "Простір Федерації"
+  ],
+  [
+    "sectorname_FINAL",
+    "Останній рубіж"
+  ],
+  [
+    "sectorname_CIVILIAN_SECTOR",
+    "Цивільний сектор"
+  ],
+  [
+    "sectorname_ENGI_SECTOR",
+    "Сектор під контролем енджі"
+  ],
+  [
+    "sectorname_ENGI_HOME",
+    "Рідні світи енджі"
+  ],
+  [
+    "sectorname_PIRATE_SECTOR",
+    "Сектор під контролем піратів"
+  ],
+  [
+    "sectorname_REBEL_SECTOR",
+    "Сектор під контролем повстанців"
+  ],
+  [
+    "sectorname_REBEL_SECTOR_MINIBOSS",
+    "Твердиня повстанців"
+  ],
+  [
+    "sectorname_MANTIS_SECTOR",
+    "Сектор під контролем богомолів"
+  ],
+  [
+    "sectorname_MANTIS_HOME",
+    "Рідні світи богомолів"
+  ],
+  [
+    "sectorname_NEBULA_SECTOR",
+    "Незвідана туманність"
+  ],
+  [
+    "sectorname_SLUG_SECTOR",
+    "Туманність під контролем слимаків"
+  ],
+  [
+    "sectorname_SLUG_HOME",
+    "Рідна туманність слимаків"
+  ],
+  [
+    "sectorname_ZOLTAN_SECTOR",
+    "Сектор під контролем золтанів"
+  ],
+  [
+    "sectorname_ZOLTAN_HOME",
+    "Рідні світи золтанів"
+  ],
+  [
+    "sectorname_ROCK_SECTOR",
+    "Сектор під контролем каменелюдів"
+  ],
+  [
+    "sectorname_ROCK_HOME",
+    "Рідні світи каменелюдів"
+  ],
+  [
+    "sectorname_CRYSTAL_HOME",
+    "Приховані світи кристалів"
+  ],
+  [
+    "sectorname_LANIUS_SECTOR",
+    "Покинутий сектор"
+  ],
+  [
+    "sectorname_short_STANDARD_SPACE",
+    "Простір Федерації"
+  ],
+  [
+    "sectorname_short_FINAL",
+    "Останній рубіж"
+  ],
+  [
+    "sectorname_short_CIVILIAN_SECTOR",
+    "Цивільний сектор"
+  ],
+  [
+    "sectorname_short_ENGI_SECTOR",
+    "Під контролем енджі"
+  ],
+  [
+    "sectorname_short_ENGI_HOME",
+    "Рідні світи енджі"
+  ],
+  [
+    "sectorname_short_PIRATE_SECTOR",
+    "Під контролем піратів"
+  ],
+  [
+    "sectorname_short_REBEL_SECTOR",
+    "Під контролем повстанців"
+  ],
+  [
+    "sectorname_short_REBEL_SECTOR_MINIBOSS",
+    "Твердиня повстанців"
+  ],
+  [
+    "sectorname_short_MANTIS_SECTOR",
+    "Під контролем богомолів"
+  ],
+  [
+    "sectorname_short_MANTIS_HOME",
+    "Рідні світи богомолів"
+  ],
+  [
+    "sectorname_short_NEBULA_SECTOR",
+    "Незвідана туманність"
+  ],
+  [
+    "sectorname_short_SLUG_SECTOR",
+    "Туманність під контролем слимаків"
+  ],
+  [
+    "sectorname_short_SLUG_HOME",
+    "Рідна туманність слимаків"
+  ],
+  [
+    "sectorname_short_ZOLTAN_SECTOR",
+    "Під контролем золтанів"
+  ],
+  [
+    "sectorname_short_ZOLTAN_HOME",
+    "Рідні світи золтанів"
+  ],
+  [
+    "sectorname_short_ROCK_SECTOR",
+    "Під контролем каменелюдів"
+  ],
+  [
+    "sectorname_short_ROCK_HOME",
+    "Рідні світи каменелюдів"
+  ],
+  [
+    "sectorname_short_CRYSTAL_HOME",
+    "Приховані світи кристалів"
+  ],
+  [
+    "sectorname_short_LANIUS_SECTOR",
+    "Покинутий сектор"
+  ],
+  [
+    "tooltip_oxygen",
+    "Кисень: поповнює запас кисню на кораблі."
+  ],
+  [
+    "tooltip_doors",
+    "Двері: дозволяють дистанційно відкривати й закривати двері."
+  ]
+]

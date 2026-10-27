@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "locale": "uk",
+  "supplement": "localization-assets/special-scenes-supplement-001.json",
+  "supplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "glossarySha256": "25b5a1e66a89e03f3388f0d78f83449ff82b14fb9a48ad261231f9995383ed96",
+  "status": "reviewed",
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "high",
+  "cases": [
+    {
+      "id": "ftl-humanitis-cult-wordplay",
+      "reviewed": true,
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[350]/text()",
+          "target": "Ви зустрічаєте цивільний корабель Людей, який готується залишити сектор. Звідти надходить повідомлення: «Ми тікаємо звідси! Якісь сектанти верзли про поширення хвороби — людиніту. Вони силоміць увірвалися на наш корабель і намагалися відкрити всі шлюзи, вигукуючи: «Очистіться!» Невже безпечних місць більше не залишилося?»"
+        }
+      ],
+      "sourceSha256": "41e63ba201abf037150b315c397266f1c48298cc8da967732080455cbdc8ad15",
+      "understandingAndEffect": "Accepted existing людиніту: Людина + disease suffix -іт, a fabricated cult accusation quoted by frightened Human civilians. The narrator does not confirm a disease. All airlocks, forceful cult boarding and attempted opening are explicit.",
+      "identityAndAdapterContract": "Display text text_NOTHING_LANIUS_6 in data/text_events.xml; referenced in NOTHING_LANIUS textList in data/dlcEvents_anaerobic.xml. No comparison key or input mapping. Preserve XML id, order, repetitions and every control; existing static byte-span adapter only. Full source paragraph, existing target and complete containing textList read now.",
+      "positiveAcceptance": [
+        "людиніту evokes the Human species and a fictional disease; accusation remains attributed to cult rambling inside reported speech.",
+        "Сектанти force their way aboard the civilian ship and намагалися відкрити всі шлюзи preserves attempt and universal plural."
+      ],
+      "negativeAcceptance": [
+        "A real diagnosis, an unqualified narrator claim of infection, generic disease without Human wordplay, reversed victims and attackers, completed opening or a single airlock would fail."
+      ],
+      "runtimeStatus": "not-run",
+      "targetChanged": false
+    }
+  ],
+  "knownSourceFindings": [
+    {
+      "id": "TH-SOURCE-001",
+      "status": "adjudicated-preserve-source-with-unverified-native-effect",
+      "decision": "Translate canonical English faithfully; do not reverse delay wording or change modifyPursuit signs/controls. Native engine behavior and reachability remain unverified."
+    }
+  ],
+  "mandatoryAdditionalIds": [
+    "data/text_events.xml#/FTL[1]/text[350]/text()",
+    "data/text_events.xml#/FTL[1]/text[1585]/text()",
+    "data/text_events.xml#/FTL[1]/text[1586]/text()",
+    "data/text_events.xml#/FTL[1]/text[1587]/text()",
+    "data/text_events.xml#/FTL[1]/text[1588]/text()",
+    "data/text_events.xml#/FTL[1]/text[1589]/text()",
+    "data/text_events.xml#/FTL[1]/text[1590]/text()",
+    "data/text_events.xml#/FTL[1]/text[1591]/text()"
+  ],
+  "runtime": "not-run",
+  "visual": "not-run"
+}

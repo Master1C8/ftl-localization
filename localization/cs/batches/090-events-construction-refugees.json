@@ -1,0 +1,202 @@
+[
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_1_text",
+    "Najdete pohřešovanou nákladní loď připojenou k povstalecké stanici. Pošlete jí zprávu na krátkém pásmu a zjistíte, že je posádka držena proti své vůli a nucena „darovat zásoby válečnému úsilí“."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_2_c1_choice",
+    "Přiblížit se a prozkoumat stanici."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_2_c2_choice",
+    "Zůstat poblíž majáku."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_2_c2_text",
+    "Rozhodnete se, že průzkum nestojí za ten čas."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_2_text",
+    "Najdete pohřešovanou nákladní loď připojenou k prázdné vesmírné stanici. Její nákladový prostor je však zřejmě prázdný a nic zjevně nenaznačuje, že by na lodi či stanici někdo byl. Všechno vypadá opuštěně."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_3_c1_choice",
+    "Dát jim požadované 4 jednotky paliva."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_3_c1_text",
+    "„Výborně, děkujeme. Tady máte trochu kovového šrotu za námahu. Dávejte tam venku pozor.“"
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_3_c2_choice",
+    "Dát jim 1 jednotku paliva."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_3_c2_text",
+    "„No, asi je to lepší než nic. Děkuji. Snad u příštího majáku najdeme stanici.“"
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_3_c3_choice",
+    "Nic jim nedávat."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_3_c3_text",
+    "„Chápu…“"
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_3_text",
+    "Najdete pohřešovanou nákladní loď vznášející se poblíž majáku. „Díky nebesům! Vznášíme se tu od chvíle, kdy jsme při útěku před pirátským přepadem spotřebovali poslední palivo.“"
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c1_choice",
+    "Nabídnout pomoc."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c1_text",
+    "„Výborně. Díky za pomoc. Jejich poslední známé souřadnice máte označené a posílám nějaké zásoby, abyste se tam snáz dostali.“"
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c2_choice",
+    "Odmítnout."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c2_text",
+    "„Chápu.“ Přenos byl ukončen."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c3_c1_c1_c0_clone",
+    "Vaše klonovací komora dotyčnou osobu z posádky samozřejmě neoživí, protože nezemřela."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c3_c1_c1_choice",
+    "Zeptat se dotyčné osoby z posádky, zda souhlasí."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c3_c1_c1_text",
+    "Jakmile lanius z vaší posádky pochopí situaci, zdá se, že se mu představa pomoci se stavbou v hlubokém vesmíru líbí. Mnohem méně nebezpečné. Na oplátku vám nabídnou nějaké zboží."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c3_c1_c2_choice",
+    "Naše posádka není na prodej."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c3_c1_c2_text",
+    "„Škoda. Co se týče platby, tady máte trochu kovového šrotu, který už nepotřebujeme, když teď máme potřebné součástky.“"
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c3_c1_text",
+    "„Úžasné! Tahle robotická věc by nám mohla ušetřit spoustu času. Mohu ji od vás koupit?“"
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c3_choice",
+    "(Lanius v posádce) Nabídnout pomoc člena posádky."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c3_text",
+    "„Zajímavé. Takže nám tenhle kovový člověk může ze šrotu vyrobit některé z těch jedinečných součástek? To by moc pomohlo.“ Lanius z vaší posádky si prohlédne plány a rychle přemění část jejich obyčejných plechů ve specializované součástky."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_text",
+    "Narazíte na rozestavěnou vesmírnou stanici. Z řídicí věže přijde zpráva: „Zdravíme. Nedávno jsme ztratili spojení s nákladní lodí, která měla dodat další stavební materiál. Pomohli byste nám zjistit, co se s ní stalo?“"
+  ],
+  [
+    "event_REBEL_BRIBE_RESULT_1_text",
+    "Civilisté jsou vděční. Nikdo z nich však zřejmě netouží být považován za přívržence Federace, a tak rychle skočí pryč."
+  ],
+  [
+    "event_REBEL_BRIBE_RESULT_2_text",
+    "Někteří civilisté dají dohromady přebytečný šrot, aby se vám pokusili odvděčit za pomoc."
+  ],
+  [
+    "event_REBEL_BRIBE_RESULT_3_text",
+    "Jedna z civilních lodí k vám tiše teleportuje bednu vojenských zásob Federace."
+  ],
+  [
+    "event_REBEL_BRIBE_RESULT_4_text",
+    "Jedna z civilních lodí vás kontaktuje a prozradí, že jsou přívrženci Federace. Přiletí odposlouchávající povstalecká loď, zničí ji a obrátí se proti vám!"
+  ],
+  [
+    "event_REBEL_CHECKPOINT_c1_choice",
+    "Postarat se o sebe, zaútočit a uniknout."
+  ],
+  [
+    "event_REBEL_CHECKPOINT_c2_c1_choice",
+    "Kontaktovat civilní lodě."
+  ],
+  [
+    "event_REBEL_CHECKPOINT_c2_choice",
+    "Podplatit povstalce, aby civilní lodě propustili."
+  ],
+  [
+    "event_REBEL_HELPERS_SUPPLIES_1_text",
+    "Kolonisté předají zásoby. Většinou jde zřejmě o vybavení pro automatizované zemědělství, ale dokážete ho využít. Při odletu dostanete zprávu: „Proto budou mít povstalci vždycky podporu!“"
+  ],
+  [
+    "event_REBEL_HELPERS_SUPPLIES_2_text",
+    "Kolonisté předají zásoby a vy je naložíte na loď. Při skoku pryč je otevřete a zjistíte, že uvnitř nejsou než vakcíny proti místní epidemii."
+  ],
+  [
+    "event_REBEL_HELPERS_SUPPLIES_3_text",
+    "Přimějete kolonisty, aby zásoby teleportovali na vaši loď. Není to nic než stavební materiál. Nu což, šrot je šrot."
+  ],
+  [
+    "event_REBEL_HELPERS_SUPPLIES_4_text",
+    "Kolonisté se svých zásob ochotně vzdají. Když se ale chystáte skočit pryč, otřese lodí výbuch. Náklad byl nastražený!"
+  ],
+  [
+    "event_REBEL_HELPERS_c1_choice",
+    "Zaútočit na povstalce."
+  ],
+  [
+    "event_REBEL_HELPERS_c2_choice",
+    "Počkat a ukrást zásoby civilistům."
+  ],
+  [
+    "event_REBEL_HELPERS_c3_choice",
+    "Nechat je být."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_PIRATE_c1_choice",
+    "Kontaktovat je."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_PIRATE_c2_choice",
+    "Ignorovat uprchlíky."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_PIRATE_text",
+    "Narazili jste na uprchlickou loď vznášející se ve vesmíru. Zdá se, že prchala před postupem povstalců a došlo jí palivo. Její nouzový maják je aktivní, ale nejste si jistí, zda je někdo na palubě."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_SLUG_c1_choice",
+    "Kontaktovat je."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_SLUG_c2_choice",
+    "Ignorovat uprchlíky."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_SLUG_text",
+    "Narazili jste na uprchlickou loď vznášející se ve vesmíru. Zdá se, že prchala před postupem povstalců a došlo jí palivo. Její nouzový maják je aktivní, ale nejste si jistí, zda je někdo na palubě."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_ZOLTAN_c1_choice",
+    "Kontaktovat je."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_ZOLTAN_c2_choice",
+    "Ignorovat uprchlíky."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_ZOLTAN_text",
+    "Narazili jste na uprchlickou loď vznášející se ve vesmíru. Zdá se, že prchala před postupem povstalců a došlo jí palivo. Její nouzový maják je aktivní, ale nejste si jistí, zda je někdo na palubě."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_c1_choice",
+    "Kontaktovat je."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_c2_choice",
+    "Ignorovat uprchlíky."
+  ]
+]

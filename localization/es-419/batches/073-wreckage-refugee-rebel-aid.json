@@ -1,0 +1,242 @@
+[
+  [
+    "event_TRADER_UPGRADES_c1_choice",
+    "Preguntar por su especialidad."
+  ],
+  [
+    "event_TRADER_UPGRADES_c2_choice",
+    "Rechazar."
+  ],
+  [
+    "event_TRADER_UPGRADES_c2_text",
+    "Les agradeces la oferta, pero te preparas para seguir adelante."
+  ],
+  [
+    "event_WRECKAGE_EVENT_c1_choice",
+    "(Sensores mejorados) Usar tus sensores para escanear los restos."
+  ],
+  [
+    "event_WRECKAGE_EVENT_c1_text",
+    "Escaneas el campo de batalla y, con la ayuda de tus sensores, logras recuperar una cantidad moderada de materiales de los restos. Te preparas para saltar."
+  ],
+  [
+    "event_WRECKAGE_EVENT_c2_choice",
+    "(Sensores avanzados) Usar tus sensores para escanear los restos."
+  ],
+  [
+    "event_WRECKAGE_EVENT_c3_choice",
+    "Investigar el campo de batalla."
+  ],
+  [
+    "event_WRECKAGE_EVENT_c4_choice",
+    "Ignorar los restos y continuar."
+  ],
+  [
+    "event_WRECKAGE_INVESTIGATE_1_text",
+    "Escaneas el campo de batalla y encuentras pocos restos. Con decepción, te preparas para saltar."
+  ],
+  [
+    "event_WRECKAGE_INVESTIGATE_5_text",
+    "Escaneas el campo de batalla y logras recuperar algunos materiales útiles de los restos."
+  ],
+  [
+    "event_WRECKAGE_INVESTIGATE_6_text",
+    "Cuando te acercas a los restos, una nave mantis irrumpe en el sistema... ya sea porque percibe una presa o para terminar el trabajo que empezaron sus compañeros."
+  ],
+  [
+    "event_WRECKAGE_INVESTIGATE_7_text",
+    "Los restos parecen corresponder a una batalla entre cazas de la Federación y cruceros rebeldes. Aunque estaban en inferioridad numérica, parece que los de la Federación lucharon con valentía. ¡Cuando comienzas un escaneo más detallado de los restos, llegan refuerzos rebeldes al sistema y apuntan a tu nave!"
+  ],
+  [
+    "event_WRECKAGE_INVESTIGATE_8_text",
+    "Cuando te acercas a los restos, llega una nave zoltan. Te confunde de inmediato con una de las naves atacantes, te acusa de una agresión hostil que viola el espacio zoltan, ¡y abre fuego!"
+  ],
+  [
+    "event_WRECKAGE_INVESTIGATE_9_text",
+    "Cuando te acercas a los restos, llega una nave babosa. Vacila un momento, como si le sorprendiera que aún quedara alguien, y luego se marcha de un salto sin decir nada. Reanudas los escaneos del sistema, pendiente de cualquier otro visitante."
+  ],
+  [
+    "event_WRECKAGE_SCANNED_1_text",
+    "Escaneas el campo de batalla y, con la ayuda de tus sensores, logras recuperar una buena cantidad de materiales de los restos. Con buenas reservas, te preparas para saltar."
+  ],
+  [
+    "event_WRECKAGE_SCANNED_2_text",
+    "¡Escaneas el campo de batalla y encuentras un prototipo de nave militar entre los escombros! La tripulación ha muerto, ¡pero su prototipo funcional de armamento sigue intacto! Lo recuperas y lo llevas a bordo."
+  ],
+  [
+    "ship_IMPOSSIBLE_PIRATE_destroyed_text",
+    "¡Imposible! ¡Se suponía que era invencible! ¡Excelente trabajo!"
+  ],
+  [
+    "ship_PIRATE_REFUGEE_deadCrew_c1_text",
+    "La nave de refugiados afirma que los piratas les seguían el rastro desde que abandonaron su mundo natal. Como gesto de buena voluntad, y al ver la eficacia con la que eliminaste a la nave enemiga, ofrecen los suministros de los que pueden prescindir."
+  ],
+  [
+    "ship_PIRATE_REFUGEE_deadCrew_text",
+    "La nave pirata, ahora sin formas de vida, permite recuperar materiales con facilidad."
+  ],
+  [
+    "ship_PIRATE_REFUGEE_destroyed_c1_choice",
+    "Contactar a la nave de refugiados."
+  ],
+  [
+    "ship_PIRATE_REFUGEE_destroyed_c1_text",
+    "La nave de refugiados te agradece la ayuda. Como gesto de buena voluntad, y al ver la eficacia con la que eliminaste a la nave enemiga, ofrecen los suministros de los que pueden prescindir."
+  ],
+  [
+    "ship_PIRATE_REFUGEE_destroyed_text",
+    "La nave pirata se desintegra y recuperas lo que puedes."
+  ],
+  [
+    "ship_QUEST_CONSTRUCTIONYARD_SHIP_destroyed_c1_choice",
+    "Contactar al carguero."
+  ],
+  [
+    "ship_QUEST_CONSTRUCTIONYARD_SHIP_destroyed_c1_text",
+    "En medio de los disparos de la batería antinave, el carguero escapó de la estación. Expulsaron algo de chatarra hacia tu nave antes de marcharse de un salto."
+  ],
+  [
+    "ship_QUEST_CONSTRUCTIONYARD_SHIP_destroyed_text",
+    "Recuperas rápidamente lo que puedes de la nave."
+  ],
+  [
+    "ship_REBEL_HELPERS_SHIP_deadCrew_text",
+    "Con la tripulación rebelde muerta, despojas su nave de equipo. Ya habían hecho su entrega a los civiles."
+  ],
+  [
+    "ship_REBEL_HELPERS_SHIP_destroyed_c1_choice",
+    "Robar los suministros de los civiles."
+  ],
+  [
+    "ship_REBEL_HELPERS_SHIP_destroyed_c2_choice",
+    "Dejar a los civiles en paz."
+  ],
+  [
+    "ship_REBEL_HELPERS_SHIP_destroyed_text",
+    "Con la nave rebelde destruida, te tomas un tiempo para recoger la poca chatarra que queda. Ya habían hecho su entrega a los civiles."
+  ],
+  [
+    "ship_ROCK_SLUG_REACTOR_SHIP_deadCrew_text",
+    "Con la tripulación roca muerta, desmantelas la nave para obtener suministros."
+  ],
+  [
+    "ship_ROCK_SLUG_REACTOR_SHIP_destroyed_c1_choice",
+    "Contactar a las babosas."
+  ],
+  [
+    "ship_ROCK_SLUG_REACTOR_SHIP_destroyed_text",
+    "Con la nave roca destruida, te tomas un tiempo para recoger la poca chatarra que queda."
+  ],
+  [
+    "ship_SLUG_REFUGEE_deadCrew_text",
+    "La nave babosa, ahora sin formas de vida, permite recuperar materiales con facilidad."
+  ],
+  [
+    "ship_SLUG_REFUGEE_destroyed_c1_choice",
+    "Contactar a la nave de refugiados."
+  ],
+  [
+    "ship_SLUG_REFUGEE_destroyed_c1_text",
+    "La nave de refugiados afirma que las babosas los acosaban desde que abandonaron su mundo natal. Como gesto de buena voluntad, y al ver la eficacia con la que eliminaste a la nave enemiga, ofrecen los suministros de los que pueden prescindir."
+  ],
+  [
+    "ship_SLUG_REFUGEE_destroyed_text",
+    "La nave babosa se desintegra y recuperas lo que puedes."
+  ],
+  [
+    "ship_ZOLTAN_REFUGEE_deadCrew_text",
+    "La nave zoltan, ahora sin formas de vida, permite recuperar materiales con facilidad."
+  ],
+  [
+    "ship_ZOLTAN_REFUGEE_destroyed_c1_choice",
+    "Contactar a la nave de refugiados."
+  ],
+  [
+    "ship_ZOLTAN_REFUGEE_destroyed_c1_text",
+    "La nave de refugiados te agradece la ayuda. Como gesto de buena voluntad, y al ver la eficacia con la que eliminaste a la nave enemiga, ofrecen los suministros de los que pueden prescindir."
+  ],
+  [
+    "ship_ZOLTAN_REFUGEE_destroyed_text",
+    "La nave zoltan se desintegra y recuperas lo que puedes."
+  ],
+  [
+    "text_EMPTY_STATION2_TEXT_1",
+    "Encuentras una pequeña estación espacial que parece abandonada."
+  ],
+  [
+    "text_EMPTY_STATION2_TEXT_2",
+    "Llegas y encuentras lo que parece una luna colonizada, pero los escaneos muestran que ha sido abandonada. También detectas una estación espacial abandonada cerca de la baliza."
+  ],
+  [
+    "text_EMPTY_STATION2_TEXT_3",
+    "Esta zona muestra señales de una batalla de hace un tiempo. Hay restos de naves dispersos, pero una estación parece intacta."
+  ],
+  [
+    "text_GENERIC_HIDE_TEXT_1",
+    "Volar detrás de una luna y permanecer a cubierto."
+  ],
+  [
+    "text_GENERIC_HIDE_TEXT_2",
+    "Apagar todos los sistemas no vitales y permanecer a cubierto."
+  ],
+  [
+    "text_GENERIC_HIDE_TEXT_3",
+    "Guardar silencio y esperar que no te detecten."
+  ],
+  [
+    "text_GENERIC_HIDE_TEXT_4",
+    "Mantenerte fuera de su camino y cargar tu motor FTL."
+  ],
+  [
+    "text_REBEL_BRIBE_TEXT_1",
+    "La perspectiva de más chatarra convence fácilmente a estos rebeldes. Liberan a las naves civiles y todos pueden irse libremente."
+  ],
+  [
+    "text_REBEL_BRIBE_TEXT_2",
+    "Como la mayoría de los rebeldes, estos solo son personas que intentan salir adelante en una galaxia dura. Toman tu chatarra y dejan que todos continúen sus viajes."
+  ],
+  [
+    "text_REBEL_BRIBE_TEXT_3",
+    "Como todos los que esperan la inspección son humanos de todos modos, los rebeldes los dejan ir. Toman tu chatarra y te dicen que sigas deprisa."
+  ],
+  [
+    "text_REBEL_BRIBE_TEXT_4",
+    "Aceptan tu soborno con entusiasmo; está claro que los revolucionarios cobran poco. Todas las naves civiles empiezan a marcharse de un salto."
+  ],
+  [
+    "text_REBEL_CHECKPOINT_TEXT_1",
+    "Parece que esta baliza alberga un control rebelde. Detienen y registran a toda nave que pasa. Acosan a los civiles y detienen a los miembros de la Federación. Los rebeldes aún no te han detectado."
+  ],
+  [
+    "text_REBEL_CHECKPOINT_TEXT_2",
+    "Otro control rebelde vigila este lugar. Varias naves civiles esperan una inspección; cualquiera podría ser leal a la Federación. Los rebeldes aún no te han detectado."
+  ],
+  [
+    "text_REBEL_CHECKPOINT_TEXT_3",
+    "Una estación espacial rebelde y un solo caza vigilan esta baliza en busca de actividad de la Federación. Varias naves civiles están atracadas, a la espera de una inspección rebelde y una posible detención si son leales a la Federación. Los rebeldes aún no te han detectado."
+  ],
+  [
+    "text_REBEL_CHECKPOINT_TEXT_4",
+    "Una flota bastante grande de naves civiles está retenida en esta baliza. Parece un control rebelde; inspeccionan a todos en busca de posibles vínculos con la Federación. Nadie te ha detectado aún."
+  ],
+  [
+    "text_REBEL_HELPERS_TEXT_1",
+    "Te topas con una nave rebelde que distribuye suministros a las colonias civiles locales. Probablemente no sean de grado militar, pero todo ayuda..."
+  ],
+  [
+    "text_REBEL_HELPERS_TEXT_2",
+    "Encuentras una nave de combate rebelde reasignada como nave de suministros de emergencia. Al parecer, los civiles locales necesitan ayuda y los rebeldes están a la altura."
+  ],
+  [
+    "text_REBEL_HELPERS_TEXT_3",
+    "Los rebeldes de este sistema realizan entregas de suministros a las estaciones espaciales locales. Estos civiles probablemente llevan meses sin suministros debido a la guerra y los necesitan desesperadamente."
+  ],
+  [
+    "text_REBEL_HELPERS_TEXT_4",
+    "En un planeta cercano hay colonos civiles leales a la causa rebelde. Parece que están recibiendo un envío de suministros. Podría ser útil."
+  ],
+  [
+    "text_REBEL_HELPERS_TEXT_5",
+    "La guerra ha interrumpido las rutas de suministros de miles de colonos, que se encuentran en una situación desesperada. Parece que en este sistema los rebeldes se compadecen y distribuyen los pocos suministros de los que pueden prescindir."
+  ]
+]

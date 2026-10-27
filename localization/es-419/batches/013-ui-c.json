@@ -1,0 +1,262 @@
+[
+  [
+    "combat_skill_tooltip",
+    "Habilidad de combate:\\n\\1"
+  ],
+  [
+    "repair_skill_tooltip",
+    "Habilidad de reparación:\\n\\1"
+  ],
+  [
+    "next_level",
+    "Siguiente nivel: \\1/\\2"
+  ],
+  [
+    "pilot_skill_infobox",
+    "\\1 al operar el pilotaje."
+  ],
+  [
+    "engines_skill_infobox",
+    "\\1 al operar los motores."
+  ],
+  [
+    "shields_skill_infobox",
+    "\\1 al operar los escudos."
+  ],
+  [
+    "weapons_skill_infobox",
+    "\\1 al operar las armas."
+  ],
+  [
+    "combat_skill_infobox",
+    "\\1"
+  ],
+  [
+    "repair_skill_infobox",
+    "\\1"
+  ],
+  [
+    "required_power",
+    "Energía necesaria: \\1"
+  ],
+  [
+    "damage_cap",
+    "Límite de daño en cadena: \\1"
+  ],
+  [
+    "speed_cap",
+    "Límite de carga en cadena: \\1 segundos"
+  ],
+  [
+    "charge_time",
+    "Tiempo de carga: \\1 segundos"
+  ],
+  [
+    "shots",
+    "Disparos por carga: \\1"
+  ],
+  [
+    "charge",
+    "Máximo de disparos acumulados: \\1"
+  ],
+  [
+    "damage_shot",
+    "Daño normal: \\1"
+  ],
+  [
+    "damage_room",
+    "Daño por sala alcanzada: \\1"
+  ],
+  [
+    "shield_piercing",
+    "Penetración de escudos: \\1"
+  ],
+  [
+    "fire_chance",
+    "Probabilidad de incendio: \\1"
+  ],
+  [
+    "breach_chance",
+    "Probabilidad de brecha: \\1"
+  ],
+  [
+    "stun_chance",
+    "Probabilidad de aturdimiento: \\1"
+  ],
+  [
+    "ion_damage",
+    "Daño iónico: \\1"
+  ],
+  [
+    "stun_damage",
+    "Aturdimiento: \\1 segundos"
+  ],
+  [
+    "personnel_damage",
+    "Daño a la tripulación: \\1"
+  ],
+  [
+    "system_damage",
+    "Daño a los sistemas: \\1"
+  ],
+  [
+    "chance_of",
+    "Efecto posible: \\1"
+  ],
+  [
+    "type_desc",
+    "Tipo: \\1\\n\\2"
+  ],
+  [
+    "type_missile_effect",
+    "Ignora escudos\\nRequiere un misil"
+  ],
+  [
+    "hack_potential",
+    "Otorga habilidad de interferencia: \\1"
+  ],
+  [
+    "hack_activate",
+    "Inicia habilidad de interferencia: \\1"
+  ],
+  [
+    "upgrade_success",
+    "Mejora aplicada: \\1 (+\\2)"
+  ],
+  [
+    "upgrade_fail_max",
+    "No se pudo mejorar \\1: nivel máximo"
+  ],
+  [
+    "upgrade_fail_missing",
+    "No se pudo mejorar \\1: no se dispone de ese sistema"
+  ],
+  [
+    "new_system_update",
+    "Advertencia: si añades un nuevo sistema, te quedarán \\1 espacios para sistemas."
+  ],
+  [
+    "dead_crew",
+    "\\1 ya no está"
+  ],
+  [
+    "traitor_crew",
+    "\\1 ahora está en el bando enemigo"
+  ],
+  [
+    "item_removed",
+    "Objeto eliminado: \\1"
+  ],
+  [
+    "damage_alert",
+    "\\1 de daño a tu casco"
+  ],
+  [
+    "heal_alert",
+    "\\1 puntos de casco reparados"
+  ],
+  [
+    "fleet_delayed",
+    "Flota retrasada \\1 saltos"
+  ],
+  [
+    "fleet_speed",
+    "Persecución de la flota duplicada durante \\1 saltos"
+  ],
+  [
+    "autofire_tooltip_on",
+    "Disparo automático activado. Por defecto, las armas seguirán disparando a su objetivo.\\n\\nToca dos veces al preparar un arma para alternar su modo individual."
+  ],
+  [
+    "autofire_tooltip_off",
+    "Disparo automático desactivado. Las armas solo dispararán una vez a su objetivo.\\n\\nToca dos veces al preparar un arma para alternar su modo individual."
+  ],
+  [
+    "health_tooltip",
+    "Salud: \\1/\\2"
+  ],
+  [
+    "save_stations_tooltip",
+    "Guardar las posiciones actuales de tu tripulación\\nTecla rápida: \\1"
+  ],
+  [
+    "ret_stations_tooltip",
+    "Devolver a la tripulación a sus posiciones guardadas\\nTecla rápida: \\1"
+  ],
+  [
+    "ship_info",
+    "Abrir las pantallas de información de la nave. No disponible si la nave está en peligro.\\nTecla rápida: \\1"
+  ],
+  [
+    "open_store",
+    "Volver a abrir la tienda de tu ubicación.\\nTecla rápida: \\1"
+  ],
+  [
+    "hotkey",
+    "Tecla rápida: \\1"
+  ],
+  [
+    "jump_button",
+    "Abrir el mapa estelar para elegir el destino del salto.\\nTecla rápida: \\1"
+  ],
+  [
+    "activate_battery",
+    "Activar la batería de respaldo para añadir barras de energía del reactor\\nTecla rápida: \\1"
+  ],
+  [
+    "mind_button",
+    "Convertir temporalmente a enemigos en aliados.\\nTecla rápida: \\1"
+  ],
+  [
+    "hack_button",
+    "Lanzar un dron de hackeo; cuesta 1 pieza de dron.\\nTecla rápida: \\1"
+  ],
+  [
+    "open_doors",
+    "Abrir todas las puertas de la nave.\\nTecla rápida: \\1"
+  ],
+  [
+    "close_doors",
+    "Cerrar todas las puertas de la nave.\\nTecla rápida: \\1"
+  ],
+  [
+    "tele_ret",
+    "Recuperar a los tripulantes de la sala enemiga seleccionada y llevarlos a tu sala de teletransportación.\\nTecla rápida: \\1"
+  ],
+  [
+    "tele_send",
+    "Enviar a los tripulantes de tu sala de teletransportación a la sala enemiga seleccionada.\\nTecla rápida: \\1"
+  ],
+  [
+    "cloak_button",
+    "Camuflar temporalmente la nave, detener la carga de las armas enemigas y aumentar la evasión en 60\\nTecla rápida: \\1"
+  ],
+  [
+    "confirm_buy_clonebay",
+    "¿Confirmar?\\nLa sala de clonación reemplazará a tu enfermería."
+  ],
+  [
+    "confirm_buy_last_system",
+    "Este es el último espacio para sistemas de tu nave.\\n¿Confirmar?"
+  ],
+  [
+    "confirm_buy_medbay",
+    "¿Confirmar?\\nLa enfermería reemplazará a tu sala de clonación."
+  ],
+  [
+    "confirm_dismiss",
+    "Quien despidas\\nse marchará\\npara siempre.\\n¿Confirmar?"
+  ],
+  [
+    "confirm_end_game",
+    "¿Confirmar?\\nSe perderá todo el progreso."
+  ],
+  [
+    "confirm_leave_crew",
+    "¿Confirmar?\\nTu tripulación\\nsigue a bordo de\\nla nave enemiga."
+  ],
+  [
+    "confirm_new_game",
+    "ADVERTENCIA:\\n¿Confirmas que quieres iniciar una nueva partida? Se perderá tu progreso anterior."
+  ]
+]

@@ -1,0 +1,222 @@
+[
+  [
+    "damage_shot",
+    "Běžné poškození: \\1"
+  ],
+  [
+    "damage_room",
+    "Poškození za zasaženou místnost: \\1"
+  ],
+  [
+    "shield_piercing",
+    "Průbojnost štítů: \\1"
+  ],
+  [
+    "fire_chance",
+    "Šance na požár: \\1"
+  ],
+  [
+    "breach_chance",
+    "Šance na průrvu: \\1"
+  ],
+  [
+    "stun_chance",
+    "Šance na omráčení: \\1"
+  ],
+  [
+    "ion_damage",
+    "Iontové poškození: \\1"
+  ],
+  [
+    "stun_damage",
+    "Omráčení: \\1 s"
+  ],
+  [
+    "personnel_damage",
+    "Poškození posádky: \\1"
+  ],
+  [
+    "system_damage",
+    "Poškození systému: \\1"
+  ],
+  [
+    "chance_of",
+    "Možný účinek: \\1"
+  ],
+  [
+    "type_desc",
+    "Typ: \\1\\n\\2"
+  ],
+  [
+    "type_missile_effect",
+    "Ignoruje štíty\\nVyžaduje raketu"
+  ],
+  [
+    "hack_potential",
+    "Umožní narušení: \\1"
+  ],
+  [
+    "hack_activate",
+    "Zahájí narušení: \\1"
+  ],
+  [
+    "upgrade_success",
+    "Podařilo se vylepšit \\1 o \\2"
+  ],
+  [
+    "upgrade_fail_max",
+    "Nepodařilo se vylepšit \\1 – již bylo dosaženo maxima"
+  ],
+  [
+    "upgrade_fail_missing",
+    "Nepodařilo se vylepšit \\1 – systém chybí"
+  ],
+  [
+    "new_system_update",
+    "Pozor: po přidání nového systému zbude tento počet slotů pro systémy: \\1."
+  ],
+  [
+    "dead_crew",
+    "\\1 už tu není"
+  ],
+  [
+    "traitor_crew",
+    "\\1 nyní stojí na straně nepřítele"
+  ],
+  [
+    "item_removed",
+    "Odebraný předmět: \\1"
+  ],
+  [
+    "damage_alert",
+    "Poškození vašeho trupu: \\1"
+  ],
+  [
+    "heal_alert",
+    "Opravené body trupu: \\1"
+  ],
+  [
+    "fleet_delayed",
+    "Počet skoků zdržení flotily: \\1"
+  ],
+  [
+    "fleet_speed",
+    "Počet skoků s dvojnásobně rychlým pronásledováním flotilou: \\1"
+  ],
+  [
+    "autofire_tooltip_on",
+    "Automatická střelba zapnuta. Zbraně budou ve výchozím stavu opakovaně střílet na svůj cíl.\\n\\nDvojím klepnutím při aktivaci zbraně přepnete její vlastní režim."
+  ],
+  [
+    "autofire_tooltip_off",
+    "Automatická střelba vypnuta. Zbraně vystřelí na svůj cíl pouze jednou.\\n\\nDvojím klepnutím při aktivaci zbraně přepnete její vlastní režim."
+  ],
+  [
+    "health_tooltip",
+    "Zdraví: \\1/\\2"
+  ],
+  [
+    "save_stations_tooltip",
+    "Uložit aktuální pozice posádky\\nKlávesa: \\1"
+  ],
+  [
+    "ret_stations_tooltip",
+    "Vrátit posádku na uložené pozice\\nKlávesa: \\1"
+  ],
+  [
+    "ship_info",
+    "Otevřít obrazovky informací o lodi. Nedostupné, když je loď v nebezpečí.\\nKlávesa: \\1"
+  ],
+  [
+    "open_store",
+    "Znovu otevřít obchod v místě, kde jste.\\nKlávesa: \\1"
+  ],
+  [
+    "hotkey",
+    "Klávesa: \\1"
+  ],
+  [
+    "jump_button",
+    "Otevře hvězdnou mapu pro výběr cíle skoku.\\nKlávesa: \\1"
+  ],
+  [
+    "activate_battery",
+    "Aktivovat záložní baterii a získat dodatečné dílky energie reaktoru\\nKlávesa: \\1"
+  ],
+  [
+    "mind_button",
+    "Dočasně změnit nepřátele ve spojence.\\nKlávesa: \\1"
+  ],
+  [
+    "hack_button",
+    "Vypustit hackerský dron; stojí 1 součástku dronu.\\nKlávesa: \\1"
+  ],
+  [
+    "open_doors",
+    "Otevřít všechny dveře na lodi.\\nKlávesa: \\1"
+  ],
+  [
+    "close_doors",
+    "Zavřít všechny dveře na lodi.\\nKlávesa: \\1"
+  ],
+  [
+    "tele_ret",
+    "Vrátit posádku z cílové nepřátelské místnosti do vaší místnosti s teleportérem.\\nKlávesa: \\1"
+  ],
+  [
+    "tele_send",
+    "Poslat posádku z vaší místnosti s teleportérem do cílové nepřátelské místnosti.\\nKlávesa: \\1"
+  ],
+  [
+    "cloak_button",
+    "Dočasně zamaskovat loď, zastavit nabíjení nepřátelských zbraní a zvýšit šanci na úhyb o 60\\nKlávesa: \\1"
+  ],
+  [
+    "confirm_buy_clonebay",
+    "Opravdu?\\nKlonovací komora nahradí vaši ošetřovnu."
+  ],
+  [
+    "confirm_buy_last_system",
+    "Toto je poslední slot pro systém na vaší lodi.\\nOpravdu pokračovat?"
+  ],
+  [
+    "confirm_buy_medbay",
+    "Opravdu?\\nOšetřovna nahradí vaši klonovací komoru."
+  ],
+  [
+    "confirm_dismiss",
+    "Tato osoba\\nz posádky odejde\\nnavždy.\\nOpravdu pokračovat?"
+  ],
+  [
+    "confirm_end_game",
+    "Opravdu?\\nVeškerý postup bude ztracen."
+  ],
+  [
+    "confirm_leave_crew",
+    "Opravdu?\\nVaše posádka\\nje stále na palubě\\nnepřátelské lodi."
+  ],
+  [
+    "confirm_new_game",
+    "VAROVÁNÍ:\\nOpravdu chcete začít novou hru? Váš předchozí postup bude ztracen."
+  ],
+  [
+    "confirm_reset_keys",
+    "Obnovit všechna\\npřiřazení kláves?"
+  ],
+  [
+    "confirm_wipe_profile",
+    "Opravdu?\\nPřijdete o\\nvšechny odemčené lodě,\\núspěchy\\na statistiky."
+  ],
+  [
+    "error_manual_resolution",
+    "FTL se bohužel nepodařilo spustit v požadovaném vlastním rozlišení (\\1 x \\2). Nastavení zobrazení se automaticky vrátilo do režimu v okně."
+  ],
+  [
+    "screen_changed",
+    "Nedávno jste změnili nastavení obrazovky. Vyhovuje vám?\\n\\nHra se ukončí a nastavení se automaticky vrátí za \\1"
+  ],
+  [
+    "screen_changed_seconds",
+    "\\1 s"
+  ]
+]

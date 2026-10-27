@@ -1,0 +1,194 @@
+[
+  [
+    "text_CRYSTAL_SHIP_SURRENDER_1",
+    "„Vzdáváme se, mimozemšťané. Nemáme chuť zemřít v boji proti vám.“"
+  ],
+  [
+    "text_CRYSTAL_SHIP_SURRENDER_2",
+    "„Porazili jste nás! Už vás, cizince, nebudu podceňovat. Prosím, nechte nás v míru odletět.“"
+  ],
+  [
+    "text_CRYSTAL_SHIP_SURRENDER_3",
+    "Zdá se, že vysílají univerzální signály kapitulace. Necháte je jít?"
+  ],
+  [
+    "text_CRYSTAL_SHIP_SURRENDER_4",
+    "Pošlou vám zprávu: „Teď vidím, že došlo k nedorozumění a další krveprolití není nutné. Odpustíte nám naši nerozvážnost?“"
+  ],
+  [
+    "text_CRYSTAL_SHIP_SURRENDER_5",
+    "„Nedokážeme vás porazit, vzdáváme se. Ať pocházíte odkudkoli, jistě i tam znají milosrdenství.“"
+  ],
+  [
+    "text_CRYSTAL_SHIP_SURRENDER_6",
+    "„Porazili jste nás! Už vás, vetřelce, nebudu podceňovat. Prosím, nechte nás v míru odletět.“"
+  ],
+  [
+    "text_CRYSTAL_SHIP_SURRENDER_7",
+    "Pošlou vám zprávu: „Teď vidím, že došlo k nedorozumění a další krveprolití už není nutné. Odpustíte nám naši nerozvážnost?“"
+  ],
+  [
+    "text_NOTHING_CRYSTAL_1",
+    "Jakmile dorazíte, všechny lodě zakotvené u nedaleké stanice se rozprchnou a odskáčou, zatímco samotná stanice zmizí pomocí jakési maskovací technologie. Cizince tu asi nemají rádi..."
+  ],
+  [
+    "text_NOTHING_CRYSTAL_2",
+    "V dosahu nejsou žádné lodě, a tak věnujete čas skenování okolí. Zdá se, že každá dosud spatřená planeta nese známky vysoce rozvinutého osídlení bez přelidnění. Musí mít velmi uspořádanou a dobře řízenou společnost."
+  ],
+  [
+    "text_NOTHING_CRYSTAL_3",
+    "Zdá se, že poblíž tohoto uzlu nikdo nežije. V tomto vysoce rozvinutém sektoru je to vzácný pohled."
+  ],
+  [
+    "text_NOTHING_CRYSTAL_4",
+    "Dorazíte poblíž civilní osady. Zdá se, že jejich domy, lodě i stanice do značné míry využívají zajímavý krystalický materiál. Přemýšlíte, jak dokážou vytvořit tolik této látky, která ve zbytku galaxie zatím nebyla objevena."
+  ],
+  [
+    "text_NOTHING_CRYSTAL_5",
+    "Kolem proletí několik obchodních lodí, ale buď ignorují vaše volání, nebo jejich počítač není navržen pro práci na stejných frekvencích..."
+  ],
+  [
+    "text_NOTHING_CRYSTAL_6",
+    "Zdá se, že několik civilních lodí evakuuje malou kolonii. Jedna vám před odskokem pošle zprávu: „Zatracení mimozemšťané! Přesně proto jsme ten dálkový maják kdysi uzavřeli!“"
+  ],
+  [
+    "text_NOTHING_CRYSTAL_7",
+    "Jakmile dorazíte, všechny lodě zakotvené u nedaleké stanice se rozprchnou a odskáčou pryč, zatímco samotná stanice zmizí pomocí jakési maskovací technologie. Cizince tu asi nemají rádi..."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_DRONE_1_c0_clone",
+    "Oběť z vaší posádky byla naštěstí dost blízko lodi, aby ji klonovací komora mohla oživit."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_DRONE_1_text",
+    "Výsadek se se zbožím vydá domů, ale při přestupu zpět na loď malý výbuch roztrhne přechodovou komoru a někoho z posádky vysaje do vesmíru!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_DRONE_2_text",
+    "Engiové neprožívají věci stejně jako ostatní druhy. Chtěli by, aby se technologie zachránila. Vaše posádka se bezpečně vrátí do přechodové komory s ovládáním dronu a vy se vzdálíte od stanice, než vybuchne."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_ENGI_1_c0_clone",
+    "Z klonovací komory vykročí klon odvážného člena posádky, po tak hrdinském činu značně plný sebevědomí."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_ENGI_1_c1_text",
+    "Zachráněný engi nabídne, že se přidá k vaší posádce."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_ENGI_1_text",
+    "Někdo z vaší posádky statečně popadne engiho a hodí ho do přechodové komory těsně předtím, než reaktor vybuchne a automatické pancéřové dveře se zabouchnou. Nezbývá vám než oplakat tuto oběť a pokračovat dál."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_ENGI_2_text",
+    "Vaše posádka se bezpečně vrátí do přechodové komory se zraněným engim a vy se vzdálíte od stanice, než vybuchne. Na engiho vaše posádka zapůsobila, a tak se k vám nabídne přidat."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_1_text",
+    "Vyšlete výsadek na průzkum, ale není tam nic než štiplavý zápach spálených součástí engiů. Tohle místo je mrtvé."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_c1_choice",
+    "Zachránit engiho!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_c2_choice",
+    "Zachránit schéma dronu."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_c3_choice",
+    "Zachraňte se!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_c3_text",
+    "Je to těžký rozkaz, ale životy vaší posádky mají přednost. Všechno pustí a vrátí se na loď bez úhony. Vzdálíte se od stanice, než vybuchne."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_text",
+    "Výsadek hlásí zraněného engiho a funkční schéma dronu. Pak někdo vykřikne. Reaktor stanice se přetěžuje a čas se jim krátí!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_c1_choice",
+    "Zachránit engiho!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_c1_text",
+    "Výsadek zamíří přímo k engimu a vrátí se s časovou rezervou. Vzdálíte se od stanice, než vybuchne. Na engiho vaše posádka zapůsobí tak silně, že se k vám nabídne přidat!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_c2_choice",
+    "Zachránit schéma dronu!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_c2_text",
+    "Engiové neprožívají věci stejně jako ostatní druhy. Chtěli by, aby se technologie zachránila. Výsadek zamíří přímo pro zboží a vrátí se s časovou rezervou. Vzdálíte se od stanice, než vybuchne."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_text",
+    "Skeny odhalí, že se reaktor stanice přetěžuje! A nejen to: na palubě je stále zraněný engi a funkční schéma dronu! Na záchranu obojího není čas..."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c1_choice",
+    "Vstoupit na stanici."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c2_choice",
+    "Ignorovat ji."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c2_text",
+    "Místo vypadá zle, nejspíš tam nebude nic užitečného. Je čas pokračovat dál."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c3_choice",
+    "(Vylepšené senzory) Provést další sken."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c4_choice",
+    "(Dálkové skenery) Provést další sken."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_text",
+    "Dorazíte k doutnající výzkumné stanici engiů, na jejíž tísňové volání nikdo neodpověděl. Nejspíš ji napadli piráti nebo kudlanky. Možná na palubě ještě někdo žije nebo tam zůstalo něco cenného."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_LIST1_1_text",
+    "Použijí slova „Potřeba = naplněna“, ale vy to považujete za poděkování. Provedou další skok na své dlouhé cestě domů."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_LIST1_2_text",
+    "Engiové jsou vděční. Nemají žádné zásoby ani zbraně nazbyt, ale pošlou vám samoteleportující rozptylovač léčebných robotů, který snad nebudou potřebovat."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_LIST1_3_text",
+    "Engiové jsou vděční. Moc zásob nemají, ale nabídnou vám k použití schéma dronu."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_LIST2_text",
+    "S takovou výbavou by se dál než pár skoků nedostali. Poskytnete jim veškerou munici a zásoby, které by měli potřebovat na cestu domů. „Míra štědrosti nepředpovězena. Syntaktická chyba blaha [hodnota příliš vysoká]. Přijměte tento dar.“"
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_c1_choice",
+    "Dát jim 25 šrotu."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_c2_choice",
+    "Dát jim 40 šrotu, 2 rakety a 2 paliva."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_c3_choice",
+    "Nedat jim nic."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_c3_text",
+    "Engiové nedokážou cítit strach, takže vám nemají za zlé, když vysvětlíte, že jim nechcete pomoci. Vydají se na cestu a vy také."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_text",
+    "Ukáže se, že plavidlo engiů je velmi špatně vybavené; vlastně jde sotva o člun. Snaží se uniknout Povstalcům a potřebují veškerou pomoc, kterou mohou získat."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_text",
+    "Tísňový signál vysílá malá loď engiů, na kterou útočí povstalecká stíhačka. Když však Povstalci spatří federační znaky, otočí se a zaútočí na vás!"
+  ]
+]

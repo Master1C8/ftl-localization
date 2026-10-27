@@ -1,0 +1,206 @@
+[
+  [
+    "event_STALEMATE_SURRENDER_text",
+    "Nava își dezactivează brusc armele. Nu oferă nicio explicație și nu răspunde la apeluri. Se pare că în timpul luptei a pierdut câteva celule de combustibil din depozit. Le aduni repede și pleci."
+  ],
+  [
+    "event_START_BEACON_text",
+    "Bun venit într-un nou sector! Ajunge la baliza de ieșire și fă saltul în următorul sector înainte să te prindă rebelii care te urmăresc!"
+  ],
+  [
+    "event_START_DEMO_text",
+    "Bun venit în simularea de antrenament a Federației! Urmează să pleci într-o misiune foarte periculoasă, transportând date vitale pentru flota Federației. Am creat acest simulator ca să-ți faci o idee despre ce te așteaptă în călătoria adevărată. Explorează sectorul, adună provizii, dar ajunge la ieșire înainte să te prindă flota rebelă simulată!"
+  ],
+  [
+    "event_START_GAME_text",
+    "Datele pe care le transporți sunt vitale pentru flota rămasă a Federației. Vei avea nevoie de provizii pentru călătorie, așa că explorează fiecare sector înainte să treci la următorul. Dar ajunge la ieșire înainte să te poată prinde flota rebelă care te urmărește!"
+  ],
+  [
+    "event_STORE_RESCUE_c1_choice",
+    "Vezi dacă îi poți ajuta."
+  ],
+  [
+    "event_STORE_RESCUE_c1_text",
+    "Se pare că un mic doc spațial a făcut ceva care i-a înfuriat pe rebeli. Magazinul de acolo este administrat de familia lui și te imploră să-i salvezi. Încarcă coordonatele stației în sistemul tău de navigație."
+  ],
+  [
+    "event_STORE_RESCUE_c2_choice",
+    "Ignoră-le rugămințile."
+  ],
+  [
+    "event_STORE_RESCUE_c2_text",
+    "Blochezi canalul și te pregătești să faci saltul cât mai curând posibil."
+  ],
+  [
+    "event_STORE_RESCUE_text",
+    "Când ajungi în această regiune populată, recepționezi imediat un semnal de ajutor. Cineva dintr-o navetă mică roagă pe oricine ascultă să-i protejeze familia de o navă rebelă. Deloc surprinzător, nimeni nu a răspuns încă cererii."
+  ],
+  [
+    "event_STRANDED_1_c1_choice",
+    "Invită-l să intre în echipajul tău."
+  ],
+  [
+    "event_STRANDED_1_c2_choice",
+    "Du-l acasă la familia lui, pe o planetă din apropiere din acest sistem."
+  ],
+  [
+    "event_STRANDED_1_text",
+    "Găsești o colonie care pare să fi fost atacată de curând. Explorând dezastrul, găsești o singură persoană supraviețuitoare."
+  ],
+  [
+    "event_STRANDED_2_c1_choice",
+    "Adu-l înapoi pe nava ta, în speranța că vei găsi ajutor pentru el."
+  ],
+  [
+    "event_STRANDED_2_c2_choice",
+    "Lasă nebunul să delireze, nu merită riscul."
+  ],
+  [
+    "event_STRANDED_2_c3_choice",
+    "(Infirmerie îmbunătățită) Du-l la Infirmerie."
+  ],
+  [
+    "event_STRANDED_2_c3_text",
+    "După ce îl duci în Infirmerie, sistemul reușește să-i refacă trupul și să repare o parte din leziunile creierului. Când se trezește, spune: „Mă simt aproape ca înainte... Mulțumesc. Vă rog, lăsați-mă să slujesc pe nava voastră.”"
+  ],
+  [
+    "event_STRANDED_2_c4_choice",
+    "(Infirmerie avansată) Du-l la Infirmerie."
+  ],
+  [
+    "event_STRANDED_2_c4_text",
+    "După ce îl duci în Infirmeria avansată, sistemul reușește să identifice și să reducă trauma provocată de singurătatea îndelungată. Când se trezește, spune: „Nu știu cum să vă răsplătesc, mă simt cu 10 ani mai tânăr... Lăsați-mă să slujesc pe nava voastră.”"
+  ],
+  [
+    "event_STRANDED_2_c5_choice",
+    "(Echipaj Limax) „Căpitane, permiteți-mi sssă-i evaluez starea mintală.”"
+  ],
+  [
+    "event_STRANDED_2_text",
+    "Găsești un bărbat care trăiește singur într-o peșteră. După aspectul navei sale naufragiate, pare să fie aici de mulți ani. Arată sănătos, dar starea lui mintală este îndoielnică."
+  ],
+  [
+    "event_STRANDED_BEACON_c1_choice",
+    "Coboară la suprafață să investighezi."
+  ],
+  [
+    "event_STRANDED_BEACON_c2_choice",
+    "Ignoră semnalul."
+  ],
+  [
+    "event_STRANDED_BEACON_text",
+    "Se pare că semnalul balizei de ajutor vine de la suprafața unei luni din apropiere. Senzorii tăi detectează o singură formă de viață."
+  ],
+  [
+    "event_STRANDED_CHARLIES_1_text",
+    "Spune că era operator de arme înainte să rămână izolat aici. Își oferă bucuros serviciile pentru o vreme, în schimbul „plecării de pe bolovanul ăla”."
+  ],
+  [
+    "event_STRANDED_CHARLIES_2_text",
+    "Spune că era operator de scuturi înainte să rămână izolat aici. Își oferă bucuros serviciile pentru o vreme, în schimbul „plecării de pe bolovanul ăla”."
+  ],
+  [
+    "event_STRANDED_CHARLIES_3_text",
+    "Spune că era pilot înainte să rămână izolat aici. Își oferă bucuros serviciile pentru o vreme, în schimbul „plecării de pe bolovanul ăla”."
+  ],
+  [
+    "event_STRANDED_CHARLIES_4_text",
+    "Spune că era inginer înainte să rămână izolat aici. Își oferă bucuros serviciile pentru o vreme, în schimbul „plecării de pe bolovanul ăla”."
+  ],
+  [
+    "event_STRANDED_CHARLIES_5_text",
+    "Spune că era infanterist înainte să rămână izolat aici. Își oferă bucuros serviciile pentru o vreme, în schimbul „plecării de pe bolovanul ăla”."
+  ],
+  [
+    "event_STRANDED_CHARLIES_6_text",
+    "Spune că era constructor de nave înainte să rămână izolat aici. Își oferă bucuros serviciile pentru o vreme, în schimbul „plecării de pe bolovanul ăla”."
+  ],
+  [
+    "event_TOO_MANY_CREW_text",
+    "Nava ta nu poate susține mai mulți membri activi ai echipajului. Îți ceri scuze și lași surplusul de personal la cel mai apropiat avanpost prietenos. Te plătesc pentru osteneală."
+  ],
+  [
+    "event_TRADER_CIV_c1_choice",
+    "Fă negoț."
+  ],
+  [
+    "event_TRADER_CIV_c2_choice",
+    "Ignoră."
+  ],
+  [
+    "event_TUTORIAL_ENEMY_c2_choice",
+    "Opțiunile speciale ALBASTRE ca aceasta sunt deblocate de anumite îmbunătățiri sau echipamente. Aproape întotdeauna sunt o alegere bună."
+  ],
+  [
+    "event_TUTORIAL_ENEMY_text",
+    "În fiecare loc nou va exista un eveniment ca acesta. La un eveniment poți avea mai multe opțiuni disponibile. În acest exemplu, o navă slabă de pirați încearcă să te distrugă."
+  ],
+  [
+    "event_TUTORIAL_MISSILE_text",
+    "Se pare că ai nevoie de mai mult ajutor ca să treci de scuturile lui! Unele evenimente pot oferi obiecte. Acesta îți oferă un lansator de rachete Artemis."
+  ],
+  [
+    "event_TUTORIAL_START_c1_c1_text",
+    "Vei călători prin sectoare periculoase ale galaxiei, cu flota rebelă pe urmele tale. Ajunge la baliza de ieșire a fiecărui sector înainte să te poată prinde rebelii."
+  ],
+  [
+    "event_TUTORIAL_START_c1_c2_choice",
+    "Începe tutorialul."
+  ],
+  [
+    "event_TUTORIAL_START_c1_text",
+    "Federația este în prezent sfâșiată de rebeli nemiloși. Nava ta transportă date vitale pentru apărarea Federației."
+  ],
+  [
+    "event_TUTORIAL_START_text",
+    "Bun venit în FTL! Ești căpitanul unei nave stelare a Federației aflate într-o misiune foarte importantă."
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_LIST_1_text",
+    "Echipajul tău se aliniază calm pentru ca cei din specia Zoltan să-și facă măsurătorile. După puțin timp, procesul se încheie. Te contactează: „Mulțumim pentru participarea la studiul nostru. Vă rugăm să acceptați aceste prăjiturele din aluat tare, precum și niște fier vechi.”"
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_LIST_3_text",
+    "Imediat ce andochezi, pirații năvălesc la bord, iar pe radar apare o navă ostilă. Îi auzi pe cei din specia Zoltan strigând în depărtare: „Suntem ținuți ostatici!”"
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_c1_choice",
+    "Participă la studiul lor."
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_c2_choice",
+    "Refuză."
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_c2_text",
+    "„Bine. Drum bun.” Te pregătești să pleci."
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_c3_choice",
+    "(Infirmerie avansată) Dă-le fișele tale medicale."
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_c3_text",
+    "„Mulțumim! Nu ne așteptam să primim o cantitate atât de însemnată de date despre sănătatea echipajului vostru în timpul călătoriilor FTL. Vă rugăm, acceptați asta pentru osteneală.”"
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_c4_c1_c1_text",
+    "Vorbește încet: „Salutări. Se pare că vă datorez ceva. Poporul meu s-a izolat cu mult timp în urmă, dar poate că este timpul să restabilim legăturile. Există o gaură de vierme ascunsă lângă lumile natale ale stâncarilor. Poate că mă puteți duce acolo, ca să vă pot răsplăti cum se cuvine?”"
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_c4_c1_text",
+    "„Uimitor! Are capacitatea de a reconstrui trupul dacă a fost avariat în timpul transportului. Priviți.” Reactivează capsula, iar tu privești cum bucățile de cristal dinăuntru se reunesc pentru a forma o structură umanoidă. Capsula se deschide prin glisare și ființa extraterestră reconstituită iese."
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_c4_choice",
+    "(Capsulă de stază avariată) Întreabă dacă o pot repara."
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_c4_text",
+    "„Interesant. N-am mai văzut niciodată un asemenea sistem criogenic. Pare să funcționeze încă...” Îl conectează la sistemul lor și îi fac mai multe teste."
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_text",
+    "Ajungi la un centru de cercetare Zoltan. Cei de acolo spun că studiază alterările genetice provocate de somnul de stază și de călătoriile FTL prelungite. Întreabă dacă echipajul tău are timp pentru câteva scanări."
+  ]
+]

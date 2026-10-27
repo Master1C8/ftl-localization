@@ -1,0 +1,262 @@
+[
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c2_choice",
+    "Rechazar."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c2_text",
+    "\"Lo entiendo.\" La transmisión se ha cortado."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c3_c1_c1_c0_clone",
+    "Evidentemente, tu sala de clonación no revive a tu tripulante, ya que no ha muerto."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c3_c1_c1_choice",
+    "Preguntar a tu tripulante si está de acuerdo."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c3_c1_c1_text",
+    "Cuando tu tripulante lanius comprende la situación, parece agradarle la idea de ayudar con la construcción en el espacio profundo. Mucho menos peligroso. Te ofrecen algunos bienes a cambio."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c3_c1_c2_choice",
+    "Nuestra tripulación no está a la venta."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c3_c1_c2_text",
+    "\"Una lástima. En cuanto al pago, aquí tienen algo de chatarra que ya no necesitamos ahora que tenemos las piezas necesarias.\""
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c3_c1_text",
+    "\"¡Asombroso! Esta cosa robótica podría ahorrarnos muchísimo tiempo. ¿Podría comprártela?\""
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c3_choice",
+    "(Tripulante lanius) Ofrecer que tu tripulante ayude."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c3_text",
+    "\"Interesante. ¿Así que este ser de metal puede ayudarnos a fabricar algunas de estas piezas especiales con chatarra? Sería una gran ayuda.\" Tu tripulante revisa los planos y convierte rápidamente algunas de sus láminas de metal básico en las piezas especializadas."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_text",
+    "Encuentras una estación espacial en construcción. Recibes un mensaje de su torre de mando: \"Saludos. Hace poco perdimos contacto con un carguero que iba a entregar más materiales de construcción. ¿Podrían ayudarnos a averiguar qué les pasó?\""
+  ],
+  [
+    "event_REBEL_BRIBE_RESULT_1_text",
+    "Los civiles están agradecidos. Sin embargo, ninguno parece querer que lo confundan con un leal a la Federación, así que se marchan rápidamente de un salto."
+  ],
+  [
+    "event_REBEL_BRIBE_RESULT_2_text",
+    "Algunos civiles reúnen su chatarra sobrante para intentar compensarte por tu ayuda."
+  ],
+  [
+    "event_REBEL_BRIBE_RESULT_3_text",
+    "Una de las naves civiles teletransporta discretamente una caja de suministros militares de la Federación."
+  ],
+  [
+    "event_REBEL_BRIBE_RESULT_4_text",
+    "Una de las naves civiles te contacta y revela que son leales a la Federación. ¡Un rebelde que escuchaba a escondidas se abalanza, destruye la nave y se vuelve para atacarte!"
+  ],
+  [
+    "event_REBEL_CHECKPOINT_c1_choice",
+    "Valerte por tu cuenta, atacar y escapar."
+  ],
+  [
+    "event_REBEL_CHECKPOINT_c2_c1_choice",
+    "Contactar a las naves civiles."
+  ],
+  [
+    "event_REBEL_CHECKPOINT_c2_choice",
+    "Sobornar a los rebeldes para que liberen a las naves civiles."
+  ],
+  [
+    "event_REBEL_HELPERS_SUPPLIES_1_text",
+    "Los colonos entregan los suministros. Parece ser principalmente equipo para la agricultura automatizada, pero puedes aprovecharlo. Al marcharte, recibes un mensaje: \"¡Por esto los rebeldes siempre tendrán apoyo!\""
+  ],
+  [
+    "event_REBEL_HELPERS_SUPPLIES_2_text",
+    "Los colonos entregan los suministros y los cargas en tu nave. Al marcharte de un salto, abres la carga y descubres que solo contiene vacunas para una plaga local."
+  ],
+  [
+    "event_REBEL_HELPERS_SUPPLIES_3_text",
+    "Haces que los colonos teletransporten los suministros a tu nave. Solo son materiales de construcción de edificios. En fin, la chatarra es chatarra."
+  ],
+  [
+    "event_REBEL_HELPERS_SUPPLIES_4_text",
+    "Los colonos entregan sus suministros de buena gana. Pero cuando vas a marcharte de un salto, una explosión sacude tu nave. ¡La carga tenía una trampa explosiva!"
+  ],
+  [
+    "event_REBEL_HELPERS_c1_choice",
+    "Atacar a los rebeldes."
+  ],
+  [
+    "event_REBEL_HELPERS_c2_choice",
+    "Esperar y robar los suministros a los civiles."
+  ],
+  [
+    "event_REBEL_HELPERS_c3_choice",
+    "Dejarlos en paz."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_PIRATE_c1_choice",
+    "Llamarlos."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_PIRATE_c2_choice",
+    "Ignorar a los refugiados."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_PIRATE_text",
+    "Encuentras una nave de refugiados a la deriva en el espacio. Parece que huía del avance rebelde y se quedó sin combustible. Su baliza de auxilio está activa, pero no sabes con certeza si hay alguien a bordo."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_SLUG_c1_choice",
+    "Llamarlos."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_SLUG_c2_choice",
+    "Ignorar a los refugiados."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_SLUG_text",
+    "Encuentras una nave de refugiados a la deriva en el espacio. Parece que huía del avance rebelde y se quedó sin combustible. Su baliza de auxilio está activa, pero no sabes con certeza si hay alguien a bordo."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_ZOLTAN_c1_choice",
+    "Llamarlos."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_ZOLTAN_c2_choice",
+    "Ignorar a los refugiados."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_ZOLTAN_text",
+    "Encuentras una nave de refugiados a la deriva en el espacio. Parece que huía del avance rebelde y se quedó sin combustible. Su baliza de auxilio está activa, pero no sabes con certeza si hay alguien a bordo."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_c1_choice",
+    "Llamarlos."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_c2_choice",
+    "Ignorar a los refugiados."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_text",
+    "Encuentras una nave de refugiados a la deriva en el espacio. Parece que huía del avance rebelde y se quedó sin combustible. Su baliza de auxilio está activa, pero no sabes con certeza si hay alguien a bordo."
+  ],
+  [
+    "event_REFUGEE_GHOST_LIST_1_text",
+    "La nave está completamente abandonada. No hay rastro de la tripulación ni de ninguna carga. Sin comprender lo ocurrido, dejas la nave fantasma y continúas."
+  ],
+  [
+    "event_REFUGEE_GHOST_LIST_2_text",
+    "La nave está completamente abandonada. Parece que se quedó sin combustible... y que la tripulación se quedó sin comida poco después. Pese a la macabra escena que queda, logras recuperar algunos suministros de la bodega de carga."
+  ],
+  [
+    "event_REFUGEE_GHOST_LIST_3_text",
+    "Parece que la nave se quedó sin combustible... y que la tripulación se quedó sin comida poco después. Pese a la macabra escena que queda, encuentras a una persona superviviente de la tripulación encerrada en el congelador, casi perfectamente conservada y aparentemente pasada por alto por la tripulación hambrienta."
+  ],
+  [
+    "event_REFUGEE_GHOST_LIST_4_c0_clone",
+    "Al volver, la persona de tu tripulación que abandonaste te espera en la nave, intentando no pensar demasiado en el destino de su encarnación anterior."
+  ],
+  [
+    "event_REFUGEE_GHOST_LIST_4_text",
+    "¡Mientras investigas la nave, te ataca su tripulación, ahora caníbal! La falta de comida les hizo perder la razón y empezaron a devorarse entre sí. Mientras te abres paso luchando para salir de la nave, alguien de tu tripulación cae ante los atacantes enloquecidos y debes abandonar a esa persona o perder toda tu nave."
+  ],
+  [
+    "event_REFUGEE_GHOST_LIST_5_text",
+    "¡Cuando te acercas a la nave, sus teletransportadores se activan de repente y tus cubiertas se llenan de refugiados ahora caníbales! La falta de comida les hizo perder la razón y empezaron a devorarse entre sí. ¡Ahora le toca a tu tripulación!"
+  ],
+  [
+    "event_REFUGEE_GHOST_c1_choice",
+    "Prepararte para abordar e investigar."
+  ],
+  [
+    "event_REFUGEE_GHOST_c2_choice",
+    "Ignorar la nave."
+  ],
+  [
+    "event_REFUGEE_GHOST_text",
+    "Encuentras una nave de refugiados a la deriva en el espacio. Parece que huía del avance rebelde y se quedó sin combustible. Su baliza de auxilio está activa, pero no sabes con certeza si hay alguien a bordo y sus comunicaciones parecen averiadas."
+  ],
+  [
+    "event_REFUGEE_HAIL_LIST_1_text",
+    "¡Cuando llamas al carguero, avanza con armas que sobresalen de su casco! ¡Es una emboscada pirata!"
+  ],
+  [
+    "event_REFUGEE_HAIL_LIST_2_text",
+    "Cuando llamas a la nave de refugiados, una nave zoltan entra de repente en el sistema de un salto... ¡Afirma que los refugiados son criminales y te acusa de escoltar fugitivos! Antes de que puedas responder, ¡corta las comunicaciones y activa sus armas!"
+  ],
+  [
+    "event_REFUGEE_HAIL_LIST_3_text",
+    "Cuando llamas a la nave de refugiados, una nave pirata entra en el sistema de un salto... ¡Usaba a la nave de refugiados como cebo!"
+  ],
+  [
+    "event_REFUGEE_HAIL_LIST_4_text",
+    "Cuando llamas a la nave de refugiados, una nave babosa entra en el sistema de un salto... ¡Cazaba a la nave de refugiados por diversión y ahora te ha encontrado a ti!"
+  ],
+  [
+    "event_REFUGEE_HAIL_LIST_PIRATE_1_text",
+    "Cuando llamas a la nave de refugiados, una nave pirata entra en el sistema de un salto... ¡Usaba a la nave de refugiados como cebo!"
+  ],
+  [
+    "event_REFUGEE_HAIL_LIST_SLUG_1_text",
+    "Cuando llamas a la nave de refugiados, una nave pirata entra en el sistema de un salto... ¡Usaba a la nave de refugiados como cebo!"
+  ],
+  [
+    "event_REFUGEE_HAIL_LIST_ZOLTAN_1_text",
+    "Cuando llamas a la nave de refugiados, una nave zoltan entra de repente en el sistema de un salto... ¡Afirma que los refugiados son criminales y te acusa de escoltar fugitivos! Antes de que puedas responder, ¡corta las comunicaciones y activa sus armas!"
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_PIRATE_c1_choice",
+    "Llamarlos."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_PIRATE_c2_choice",
+    "Ignorar a los refugiados."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_PIRATE_text",
+    "Tus sensores han detectado una nave de refugiados a la deriva por el sistema, sin duda una de las muchas que huyen del avance rebelde. No parece haberte detectado... o quizá intenta pasar inadvertida."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_SLUG_c1_choice",
+    "Llamarlos."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_SLUG_c2_choice",
+    "Ignorar a los refugiados."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_SLUG_text",
+    "Tus sensores han detectado una nave de refugiados a la deriva por el sistema, sin duda una de las muchas que huyen del avance rebelde. No parece haberte detectado... o quizá intenta pasar inadvertida."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_ZOLTAN_c1_choice",
+    "Llamarlos."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_ZOLTAN_c2_choice",
+    "Ignorar a los refugiados."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_ZOLTAN_text",
+    "Tus sensores han detectado una nave de refugiados a la deriva por el sistema, sin duda una de las muchas que huyen del avance rebelde. No parece haberte detectado... o quizá intenta pasar inadvertida."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_c1_choice",
+    "Llamarlos."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_c2_choice",
+    "Ignorar a los refugiados."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_text",
+    "Tus sensores han detectado una nave de refugiados a la deriva por el sistema, sin duda una de las muchas que huyen del avance rebelde. No parece haberte detectado... o quizá intenta pasar inadvertida."
+  ]
+]

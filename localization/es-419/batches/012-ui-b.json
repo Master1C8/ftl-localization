@@ -1,0 +1,302 @@
+[
+  [
+    "door_close_all",
+    "CERRAR\\nTODO"
+  ],
+  [
+    "door_open_all",
+    "ABRIR\\nTODO"
+  ],
+  [
+    "paused_text",
+    "Presiona \\1 para continuar"
+  ],
+  [
+    "warning_solar_flare",
+    "¡ERUPCIÓN SOLAR\\nINMINENTE!"
+  ],
+  [
+    "warning_ion_pulse",
+    "¡PULSO IÓNICO\\nINMINENTE!"
+  ],
+  [
+    "warning_pds_locked",
+    "¡BLANCO DE ASB\\nFIJADO!"
+  ],
+  [
+    "warning_power_surge",
+    "SOBRECARGA DE\\nENERGÍA DETECTADA"
+  ],
+  [
+    "warning_intruders",
+    "INTRUSOS\\nDETECTADOS"
+  ],
+  [
+    "warning_no_enemy_ship",
+    "NO HAY\\nNAVE\\nENEMIGA"
+  ],
+  [
+    "warning_no_power",
+    "NO HAY\\nENERGÍA\\nSUFICIENTE"
+  ],
+  [
+    "warning_no_power_ipad",
+    "ENERGÍA\\nDEMASIADO\\nBAJA"
+  ],
+  [
+    "warning_system_broken",
+    "SISTEMA\\nAVERIADO"
+  ],
+  [
+    "warning_needs_upgrade",
+    "REQUIERE\\nMEJORA DEL\\nSISTEMA"
+  ],
+  [
+    "warning_no_system_power",
+    "ENERGÍA DEL\\nSISTEMA INSUFICIENTE"
+  ],
+  [
+    "warning_super_shield_mind",
+    "LOS\\nSUPERESCUDOS\\nBLOQUEAN EL\\nCONTROL MENTAL"
+  ],
+  [
+    "warning_super_shield_hacking",
+    "LOS\\nSUPERESCUDOS\\nIMPIDEN EL\\nHACKEO"
+  ],
+  [
+    "warning_super_shield_teleporter",
+    "LOS\\nSUPERESCUDOS\\nIMPIDEN LA\\nTELETRANSPORTACIÓN"
+  ],
+  [
+    "warning_ftl_charging_ipad",
+    "FTL\\nCARGANDO"
+  ],
+  [
+    "warning_ftl_delayed_ipad",
+    "FTL\\nRETRASADO"
+  ],
+  [
+    "warning_ftl_imminent_ipad",
+    "SALTO\\nFTL\\nINMINENTE"
+  ],
+  [
+    "warning_boss_jump",
+    "NAVE INSIGNIA\\nSALTANDO"
+  ],
+  [
+    "combat_class",
+    "Clase: \\1"
+  ],
+  [
+    "combat_relationship",
+    "Relación: \\1"
+  ],
+  [
+    "current_evasion",
+    "Evasión actual: \\1"
+  ],
+  [
+    "current_oxygen",
+    "Oxígeno actual: \\1"
+  ],
+  [
+    "combat_friendly",
+    "Tu dron de combate:\\nAtaca repetidamente a la nave enemiga. Funciona hasta que sea destruido o saltes."
+  ],
+  [
+    "combat_enemy",
+    "Dron de combate enemigo:\\nAtaca repetidamente a tu nave. Puedes desactivarlo dañando el sistema de drones de la nave enemiga."
+  ],
+  [
+    "defense_friendly",
+    "Tu dron de defensa:\\nDerriba misiles y asteroides. Funciona hasta que sea destruido o saltes."
+  ],
+  [
+    "defense_enemy",
+    "Dron de defensa:\\nDerriba misiles y asteroides. Puedes desactivarlo dañando el sistema de drones de la nave enemiga."
+  ],
+  [
+    "defense_2_friendly",
+    "Tu dron de defensa modelo II:\\nDerriba cualquier proyectil. Funciona hasta que sea destruido o saltes."
+  ],
+  [
+    "defense_2_enemy",
+    "Dron de defensa modelo II:\\nDerriba cualquier proyectil. Puedes desactivarlo dañando el sistema de drones de la nave enemiga."
+  ],
+  [
+    "anti_combat_friendly",
+    "Tu dron anticombate:\\nDispara para aturdir y posiblemente destruir los drones de combate enemigos. Funciona hasta que sea destruido o saltes."
+  ],
+  [
+    "anti_combat_enemy",
+    "Dron anticombate enemigo:\\nDispara para aturdir y posiblemente destruir tus drones de combate. Puedes desactivarlo dañando el sistema de drones de la nave enemiga."
+  ],
+  [
+    "map_distress_beacon",
+    "BALIZA DE\\nAUXILIO"
+  ],
+  [
+    "pc_boss",
+    "La nave insignia destruirá la base de la Federación si permanece allí tres turnos consecutivos.\\n\\nEl ícono rojo giratorio de la nave insignia indica su posición. Cuando la línea de salto de la nave sea continua, saltará a la baliza indicada en ese turno.\\n\\nLas estaciones de reparación reparan parte de los daños gratis."
+  ],
+  [
+    "upgrade_reactor_power",
+    "\\1 BARRAS DE ENERGÍA"
+  ],
+  [
+    "dismiss_box_text",
+    "Arrastra a\\neste recuadro\\na quien quieras\\ndespedir."
+  ],
+  [
+    "overcapacity_crew_title",
+    "CAPACIDAD\\nEXCEDIDA"
+  ],
+  [
+    "overcapacity_crew_text",
+    "Debes despedir\\na alguien de tu tripulación\\npara continuar."
+  ],
+  [
+    "overcapacity_item_title",
+    "CAPACIDAD\\nEXCEDIDA"
+  ],
+  [
+    "overcapacity_item_text1",
+    "Este objeto\\nquedará atrás\\ncuando saltes."
+  ],
+  [
+    "overcapacity_item_text2",
+    "Arrastra y suelta\\npara cambiar objetos."
+  ],
+  [
+    "overcapacity_aug_title",
+    "CAPACIDAD\\nEXCEDIDA"
+  ],
+  [
+    "overcapacity_aug_text1",
+    "Esta mejora auxiliar\\nquedará atrás\\ncuando saltes."
+  ],
+  [
+    "overcapacity_aug_text2",
+    "Arrastra y suelta\\npara cambiar mejoras."
+  ],
+  [
+    "store_current_hull",
+    "CASCO\\nACTUAL"
+  ],
+  [
+    "sell_box_text",
+    "Arrastra equipo\\no mejoras auxiliares\\na este recuadro\\npara venderlos."
+  ],
+  [
+    "free_drone",
+    "La compra incluye gratis: \\1"
+  ],
+  [
+    "cloak",
+    "Camuflaje: \\1 segundos"
+  ],
+  [
+    "teleporter_on",
+    "\\1 s de recarga"
+  ],
+  [
+    "engine",
+    "Evasión: \\1 / FTL: \\2x"
+  ],
+  [
+    "medbay_healing",
+    "Multiplicador de curación: \\1x"
+  ],
+  [
+    "oxygen_on",
+    "Multiplicador de reposición de O2: \\1x"
+  ],
+  [
+    "hacking_duration",
+    "\\1 segundos de interferencia"
+  ],
+  [
+    "battery_power",
+    "Proporciona \\1 de energía adicional"
+  ],
+  [
+    "clone",
+    "Clonación en \\1 s"
+  ],
+  [
+    "clone_full",
+    "Clonación en \\1 s + \\2 PS/salto"
+  ],
+  [
+    "level",
+    "Nivel \\1: \\2"
+  ],
+  [
+    "manning_bonus",
+    "Operado por tripulación: \\1"
+  ],
+  [
+    "add_power",
+    "Añadir energía: \\1"
+  ],
+  [
+    "remove_power",
+    "Quitar energía: \\1"
+  ],
+  [
+    "remove_power_alt",
+    "Quitar energía: Shift + \\1"
+  ],
+  [
+    "clonebay_health",
+    "Cura \\1 PS a cada tripulante en cada salto."
+  ],
+  [
+    "pilot_skill",
+    "Evasión +\\1"
+  ],
+  [
+    "engine_skill",
+    "Evasión +\\1"
+  ],
+  [
+    "shield_skill",
+    "Recarga un \\1% más rápida"
+  ],
+  [
+    "weapon_skill",
+    "Carga un \\1% más rápida"
+  ],
+  [
+    "combat_skilled",
+    "\\1% más de daño a la tripulación"
+  ],
+  [
+    "repair_skilled",
+    "Reparación un \\1% más rápida"
+  ],
+  [
+    "health",
+    "Salud: \\1/\\2"
+  ],
+  [
+    "power_ready",
+    "Lista: haz clic para confinar la sala con la habilidad especial\\nTecla rápida: \\1"
+  ],
+  [
+    "pilot_skill_tooltip",
+    "Habilidad de pilotaje:\\n\\1"
+  ],
+  [
+    "engines_skill_tooltip",
+    "Habilidad de motores:\\n\\1"
+  ],
+  [
+    "shields_skill_tooltip",
+    "Habilidad de escudos:\\n\\1"
+  ],
+  [
+    "weapons_skill_tooltip",
+    "Habilidad de armas:\\n\\1"
+  ]
+]

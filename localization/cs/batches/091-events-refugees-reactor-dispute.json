@@ -1,0 +1,222 @@
+[
+  [
+    "event_REFUGEE_DISTRESS_text",
+    "Narazili jste na uprchlickou loď vznášející se ve vesmíru. Zdá se, že prchala před postupem povstalců a došlo jí palivo. Její nouzový maják je aktivní, ale nejste si jistí, zda je někdo na palubě."
+  ],
+  [
+    "event_REFUGEE_GHOST_LIST_1_text",
+    "Loď je zcela opuštěná. Po posádce ani nákladu není ani stopy. Zmateni opustíte loď duchů a pokračujete dál."
+  ],
+  [
+    "event_REFUGEE_GHOST_LIST_2_text",
+    "Loď je zcela opuštěná. Zdá se, že jí došlo palivo… a posádce zanedlouho poté jídlo. Navzdory hrůznému výjevu se vám z nákladového prostoru podaří získat nějaké zásoby."
+  ],
+  [
+    "event_REFUGEE_GHOST_LIST_3_text",
+    "Zdá se, že lodi došlo palivo… a posádce zanedlouho poté jídlo. Navzdory hrůznému výjevu najdete jednu přeživší osobu z posádky zavřenou v mrazáku, téměř dokonale zachovalou a zřejmě přehlédnutou hladovějící posádkou."
+  ],
+  [
+    "event_REFUGEE_GHOST_LIST_4_c0_clone",
+    "Člen posádky, kterého jste tam zanechali, na vás po návratu čeká na lodi a snaží se nepřemýšlet o osudu svého předchozího vtělení."
+  ],
+  [
+    "event_REFUGEE_GHOST_LIST_4_text",
+    "Při průzkumu lodi na vás zaútočí posádka, která se mezitím uchýlila ke kanibalismu! Nedostatek jídla je dohnal k šílenství a začali se požírat navzájem. Když se probíjíte z lodi, jedna osoba z vaší posádky padne za oběť šíleným útočníkům a vy ji musíte nechat napospas osudu, jinak přijdete o celou loď."
+  ],
+  [
+    "event_REFUGEE_GHOST_LIST_5_text",
+    "Když se přiblížíte k lodi, její teleportéry se náhle zapnou a vaše paluby zaplaví uprchlíci, kteří se mezitím uchýlili ke kanibalismu! Nedostatek jídla je dohnal k šílenství a začali se požírat navzájem. A teď je na řadě vaše posádka!"
+  ],
+  [
+    "event_REFUGEE_GHOST_c1_choice",
+    "Připravit se ke vstupu na palubu a průzkumu."
+  ],
+  [
+    "event_REFUGEE_GHOST_c2_choice",
+    "Ignorovat loď."
+  ],
+  [
+    "event_REFUGEE_GHOST_text",
+    "Narazili jste na uprchlickou loď vznášející se ve vesmíru. Zdá se, že prchala před postupem povstalců a došlo jí palivo. Její nouzový maják je aktivní, ale nejste si jistí, zda je někdo na palubě, a její komunikace zřejmě nefunguje."
+  ],
+  [
+    "event_REFUGEE_HAIL_LIST_1_text",
+    "Když nákladní loď kontaktujete, vyrazí kupředu se zbraněmi trčícími z trupu! Je to pirátská léčka!"
+  ],
+  [
+    "event_REFUGEE_HAIL_LIST_2_text",
+    "Když kontaktujete uprchlickou loď, do soustavy náhle přiskočí zoltanská loď… Tvrdí, že uprchlíci jsou zločinci, a obviní vás z doprovázení psanců! Než stihnete odpovědět, přeruší spojení a zapne zbraně!"
+  ],
+  [
+    "event_REFUGEE_HAIL_LIST_3_text",
+    "Když kontaktujete uprchlickou loď, do soustavy přiskočí pirátská loď… Používala uprchlickou loď jako návnadu!"
+  ],
+  [
+    "event_REFUGEE_HAIL_LIST_4_text",
+    "Když kontaktujete uprchlickou loď, do soustavy přiskočí slimáčí loď… Lovila uprchlickou loď pro zábavu a teď místo ní našla vás!"
+  ],
+  [
+    "event_REFUGEE_HAIL_LIST_PIRATE_1_text",
+    "Když kontaktujete uprchlickou loď, do soustavy přiskočí pirátská loď… Používala uprchlickou loď jako návnadu!"
+  ],
+  [
+    "event_REFUGEE_HAIL_LIST_SLUG_1_text",
+    "Když kontaktujete uprchlickou loď, do soustavy přiskočí pirátská loď… Používala uprchlickou loď jako návnadu!"
+  ],
+  [
+    "event_REFUGEE_HAIL_LIST_ZOLTAN_1_text",
+    "Když kontaktujete uprchlickou loď, do soustavy náhle přiskočí zoltanská loď… Tvrdí, že uprchlíci jsou zločinci, a obviní vás z doprovázení psanců! Než stihnete odpovědět, přeruší spojení a zapne zbraně!"
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_PIRATE_c1_choice",
+    "Kontaktovat je."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_PIRATE_c2_choice",
+    "Ignorovat uprchlíky."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_PIRATE_text",
+    "Vaše senzory zachytily uprchlickou loď proplouvající soustavou, nepochybně jednu z mnoha prchajících před postupem povstalců. Zdá se, že vás nezaznamenala… nebo se snaží neupoutat pozornost."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_SLUG_c1_choice",
+    "Kontaktovat je."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_SLUG_c2_choice",
+    "Ignorovat uprchlíky."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_SLUG_text",
+    "Vaše senzory zachytily uprchlickou loď proplouvající soustavou, nepochybně jednu z mnoha prchajících před postupem povstalců. Zdá se, že vás nezaznamenala… nebo se snaží neupoutat pozornost."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_ZOLTAN_c1_choice",
+    "Kontaktovat je."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_ZOLTAN_c2_choice",
+    "Ignorovat uprchlíky."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_ZOLTAN_text",
+    "Vaše senzory zachytily uprchlickou loď proplouvající soustavou, nepochybně jednu z mnoha prchajících před postupem povstalců. Zdá se, že vás nezaznamenala… nebo se snaží neupoutat pozornost."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_c1_choice",
+    "Kontaktovat je."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_c2_choice",
+    "Ignorovat uprchlíky."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_text",
+    "Vaše senzory zachytily uprchlickou loď proplouvající soustavou, nepochybně jednu z mnoha prchajících před postupem povstalců. Zdá se, že vás nezaznamenala… nebo se snaží neupoutat pozornost."
+  ],
+  [
+    "event_REFUGEE_TRADER_c1_choice",
+    "Obchodovat s nimi."
+  ],
+  [
+    "event_REFUGEE_TRADER_c2_choice",
+    "Zdvořile odmítnout."
+  ],
+  [
+    "event_REFUGEE_TRADER_text",
+    "Posádce plavidla se uleví, když se ozvete! Docházejí jim zásoby. Navrhnou obchod."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_NEBULA_c1_choice",
+    "Přiblížit se."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_NEBULA_c2_choice",
+    "Ignorovat je."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_NEBULA_text",
+    "Nedaleko zaznamenáte několik lodí pracujících na plný výkon, ale přes hustou mlhovinu nic nevidíte."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_c1_c1_choice",
+    "Nabídnout zaplacení dluhu skalňáků."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_c1_c1_text",
+    "Zaplatíte dluh. Kapitánovi skalňáků stále zřejmě vadí, že slimáci dostali „nezasloužený“ šrot, ale alespoň zůstane zachován klid."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_c1_c2_choice",
+    "Požadovat, aby loď skalňáků zaplatila dohodnutou cenu."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_c1_c3_choice",
+    "Máte důležitější věci na práci, nechat je být."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_c1_choice",
+    "Kontaktovat je a zjistit, co se děje."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_c1_text",
+    "Kapitán slimáků vysvětlí, že vylepšili reaktor lodi skalňáků a teď ty „tupé balvaní hlavy“ odmítají zaplatit za odvedenou práci. Kapitán skalňáků tvrdí, že „slizké koule“ odvedly špatnou práci, která za dohodnutou cenu nestojí."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_c2_choice",
+    "Nechat je být."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_text",
+    "Najdete slimáčí křižník a loď skalňáků ve vzájemném patu, oba se zapnutými zbraněmi a připravené k boji. Mohli byste zasáhnout, než se to vymkne kontrole."
+  ],
+  [
+    "event_ROCK_SLUG_COMMAND_1_text",
+    "Kapitána skalňáků to zjevně rozzlobilo víc, než jste čekali. Přeruší veškeré spojení a obrátí se proti vám, protože hájíte „slizké koule“."
+  ],
+  [
+    "event_ROCK_SLUG_COMMAND_2_text",
+    "Za vydatného reptání kapitán skalňáků souhlasí, že cenu zaplatí."
+  ],
+  [
+    "event_ROCK_SLUG_COMMAND_3_text",
+    "Z lodi skalňáků vyšlehne obrovský výbuch, roztrhá jí trup a vyšle trosky na nevyhnutelnou kolizní dráhu s vaší lodí. Zdá se, že vylepšení reaktoru přece jen bylo odfláknuté, a slimáci využili příležitosti ke skoku pryč."
+  ],
+  [
+    "event_ROCK_SLUG_GRATEFUL_1_text",
+    "Slimáci vám poděkují za pomoc a skočí pryč. Jejich skutečná vděčnost je sporná, ale alespoň se můžete vrátit ke své misi."
+  ],
+  [
+    "event_ROCK_SLUG_GRATEFUL_2_text",
+    "Kapitán slimáků vám za pomoc nabídne vylepšení reaktoru zdarma. Trocha energie navíc nikdy neuškodí!"
+  ],
+  [
+    "event_ROCK_SLUG_GRATEFUL_3_c1_choice",
+    "Souhlasit s cenou."
+  ],
+  [
+    "event_ROCK_SLUG_GRATEFUL_3_c1_text",
+    "Pustíte jejich tým na palubu a ten po chvíli dokončí práci."
+  ],
+  [
+    "event_ROCK_SLUG_GRATEFUL_3_c2_choice",
+    "Odmítnout nabídku."
+  ],
+  [
+    "event_ROCK_SLUG_GRATEFUL_3_c2_text",
+    "Přerušíte spojení a připravíte se pokračovat dál."
+  ],
+  [
+    "event_ROCK_SLUG_GRATEFUL_3_text",
+    "Kapitán slimáků vám z vděčnosti za pomoc nabídne vylepšení reaktoru vaší lodi… za „spravedlivou“ cenu."
+  ],
+  [
+    "event_ROGUE_REBEL_SEARCH_1_text",
+    "Nějakou dobu pátráte po okolí, ale vaše skenery nenajdou po povstalecké lodi ani stopu. Připravíte se pokračovat dál."
+  ],
+  [
+    "event_ROGUE_REBEL_SEARCH_2_text",
+    "Po krátkém pátrání najdete povstaleckou loď. Snad ji bude stejně snadné porazit v boji, jako ji bylo najít."
+  ]
+]

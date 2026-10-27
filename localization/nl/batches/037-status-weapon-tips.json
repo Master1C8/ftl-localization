@@ -1,0 +1,402 @@
+[
+  [
+    "hacked",
+    "Gehackt: tijdelijk verstoord en deuren vergrendeld"
+  ],
+  [
+    "artillery_off",
+    "UIT: straal laadt niet op"
+  ],
+  [
+    "doors_off",
+    "UIT: deuren niet te bedienen"
+  ],
+  [
+    "pilot_off",
+    "UIT: GEEN ONTWIJKING!"
+  ],
+  [
+    "sensors_off",
+    "UIT: beperkt zicht"
+  ],
+  [
+    "engine_off",
+    "UIT: GEEN ONTWIJKING!"
+  ],
+  [
+    "medbay_off",
+    "UIT: bemanning niet te genezen"
+  ],
+  [
+    "weapons_off",
+    "UIT: wapens niet beschikbaar"
+  ],
+  [
+    "drones_off",
+    "UIT: drones niet actief"
+  ],
+  [
+    "oxygen_off",
+    "UIT: ZUURSTOF LOOPT TERUG!"
+  ],
+  [
+    "clone_off",
+    "UIT: dode bemanningsleden sterven definitief"
+  ],
+  [
+    "shields_off",
+    "UIT: SCHILDEN UITGEVALLEN!"
+  ],
+  [
+    "clonebay_damaged",
+    " (Na reparatie geneest hij meer)"
+  ],
+  [
+    "combat_0",
+    "Verhoogt de schade die bemanning aanricht"
+  ],
+  [
+    "repair_0",
+    "Verhoogt de reparatiesnelheid"
+  ],
+  [
+    "cloning",
+    "Klonen..."
+  ],
+  [
+    "power_not_ready",
+    "Niet klaar: Afsluiting laadt op (zie lading links van portret)"
+  ],
+  [
+    "crew_skills",
+    "Bemanningsvaardigheden"
+  ],
+  [
+    "boost_power_speed",
+    "Ketenbonus: sneller opladen"
+  ],
+  [
+    "boost_power_damage",
+    "Ketenbonus: meer schade"
+  ],
+  [
+    "requires_missiles",
+    "Vereist een raket"
+  ],
+  [
+    "double_damage",
+    "2x schade in ruimtes zonder systeem."
+  ],
+  [
+    "chance_of_separator",
+    ", "
+  ],
+  [
+    "chance_of_fire",
+    "Brand"
+  ],
+  [
+    "chance_of_breach",
+    "Romplek"
+  ],
+  [
+    "chance_of_stun",
+    "Verdoving"
+  ],
+  [
+    "chance_low",
+    "Laag"
+  ],
+  [
+    "chance_medium",
+    "Gem."
+  ],
+  [
+    "chance_high",
+    "Hoog"
+  ],
+  [
+    "type_beam",
+    "Straal"
+  ],
+  [
+    "type_bomb",
+    "Teleporterende bom"
+  ],
+  [
+    "type_laser",
+    "Laser"
+  ],
+  [
+    "type_laser_chain",
+    "Ketenlaser"
+  ],
+  [
+    "type_laser_charge",
+    "Laadlaser"
+  ],
+  [
+    "type_missile",
+    "Raket"
+  ],
+  [
+    "type_crystal",
+    "Fysiek projectiel"
+  ],
+  [
+    "type_burst",
+    "Schervensalvo"
+  ],
+  [
+    "type_burst_chain",
+    "Ketenschervensalvo"
+  ],
+  [
+    "type_burst_charge",
+    "Laadschervensalvo"
+  ],
+  [
+    "type_ion",
+    "Ion"
+  ],
+  [
+    "type_ion_chain",
+    "Ketenion"
+  ],
+  [
+    "type_ion_charge",
+    "Laadion"
+  ],
+  [
+    "type_ion_effect",
+    "Onttrekt energie en blokkeert systemen"
+  ],
+  [
+    "type_bomb_effect",
+    "Negeert schilden"
+  ],
+  [
+    "type_burst_effect",
+    "Richt op een gebied"
+  ],
+  [
+    "type_charge_effect",
+    "Meerdere keren opladen"
+  ],
+  [
+    "type_chain_effect",
+    "Verbetert bij opeenvolgende schoten"
+  ],
+  [
+    "drone_required",
+    "Vereist een droneonderdeel om in te zetten"
+  ],
+  [
+    "tip_drone_generic",
+    "Tip: Om een drone te gebruiken moet je één droneonderdeel uitgeven om hem te activeren. Daarna heeft hij voortdurend energie nodig (net als wapens)."
+  ],
+  [
+    "tip_drone_warning",
+    "Waarschuwing: Je hebt geen Dronebesturing. Je kunt die in een winkel kopen."
+  ],
+  [
+    "tip_drone_drag",
+    "Tip: Zit momenteel in het vrachtruim. Sleep deze drone naar een vrij vak van de Dronebesturing om hem uit te rusten."
+  ],
+  [
+    "tip_weapon_drag",
+    "Tip: Zit momenteel in het vrachtruim. Sleep dit wapen naar een vrij vak van de Wapenbesturing om het uit te rusten."
+  ],
+  [
+    "tip_beams",
+    "Tip: Voor elke schildbalk van de vijand wordt de schade van een straal met één verminderd. Een straal die drie schade aanricht, doet tegen twee schildbalken bijvoorbeeld één schade in elke ruimte die hij raakt."
+  ],
+  [
+    "tip_missiles",
+    "Tip: Raketten negeren alle vijandelijke schilden, maar kosten één raket per lancering. Vijandelijke verdedigingsdrones schieten inkomende raketten neer."
+  ],
+  [
+    "tip_bombs",
+    "Tip: Bommen teleporteren langs schilden en verdedigingsdrones om rechtstreeks op het schip te landen. Net als raketten kosten ze één raket per lancering. Ze beschadigen de romp nooit, maar kunnen bemanning en systemen effectief uitschakelen. Je kunt ze zelfs op indringers aan boord van je eigen schip afvuren."
+  ],
+  [
+    "tip_ion",
+    "Tip: Elk punt ionschade verwijdert één stroombalk uit het getroffen systeem en blokkeert het vervolgens 5 seconden, zodat het geen energie kan krijgen. Als een ionenwapen de schilden raakt, wordt de schade automatisch op het schildsysteem toegepast."
+  ],
+  [
+    "tip_laser",
+    "Tip: Elk laserschot wordt door één schildlaag tegengehouden, ongeacht de schade van de laser."
+  ],
+  [
+    "tip_hull",
+    "Tip: Rompwapens richten dubbele schade aan als ze een ruimte zonder systeem of subsysteem raken."
+  ],
+  [
+    "tip_charge",
+    "Tip: Laadwapens kunnen meerdere keren worden opgeladen voor meer vuurkracht. Je kunt tijd besparen en het wapen voortijdig afvuren, maar dan staan er minder schoten klaar."
+  ],
+  [
+    "tip_chain_laser",
+    "Tip: Ketenlasers verkorten hun afkoeltijd telkens als ze vuren. Aan de groene lampjes op het wapen kun je zien hoe vaak het heeft gevuurd."
+  ],
+  [
+    "tip_chain_ion",
+    "Tip: Het Ketenionenwapen doet steeds meer schade naarmate het vaker vuurt. Aan de groene lampjes op het wapen kun je zien hoe vaak het heeft gevuurd."
+  ],
+  [
+    "tip_flak",
+    "Tip: Schervenwapens richten op een gebied in plaats van op één ruimte. Tegenover dit verlies aan nauwkeurigheid staan meer vuurkracht en snelheid dan bij vergelijkbare lasers."
+  ],
+  [
+    "tip_crystal",
+    "Tip: Kristalwapens doorboren één schildlaag. Alleen schilden van niveau 2 en hoger kunnen ze tegenhouden."
+  ],
+  [
+    "tip_combat",
+    "Tip: Gevechtsdrones kosten bij elke nieuwe vijand 1 droneonderdeel om in te zetten. Ze vallen de vijand aan zolang ze energie krijgen."
+  ],
+  [
+    "tip_defense",
+    "Tip: Verdedigingsdrones kosten op elke nieuwe locatie 1 droneonderdeel om in te zetten. Ze verdedigen je schip zolang ze energie krijgen."
+  ],
+  [
+    "tip_boarding",
+    "Tip: Enterdrones kosten bij elke nieuwe vijand 1 droneonderdeel om in te zetten. Ze enteren het vijandelijke schip en vallen aan zolang ze energie krijgen."
+  ],
+  [
+    "tip_crew",
+    "Tip: Bemanningsdrones kosten 1 drone om in te zetten, maar hoeven pas opnieuw ingezet te worden als ze vernietigd zijn. Ze blijven op het schip en helpen je bemanning zolang ze energie krijgen."
+  ],
+  [
+    "tip_repair_bomb",
+    "Tip: Bommen missen nooit als je op je eigen schip richt. Deze bom repareert het systeem waarop je richt dus gegarandeerd volledig."
+  ],
+  [
+    "tip_heal_bomb",
+    "Tip: Vergeet niet dat bommen het vijandelijke schip kunnen missen. Reken er dus niet op dat deze bom je enterploeg gegarandeerd geneest!"
+  ],
+  [
+    "tip_fire_beam",
+    "Tip: Deze Brandstraal doet geen rompschade en kan dus geen enkele schildlaag doorboren."
+  ],
+  [
+    "tip_crew_beam",
+    "Tip: Deze Anti-biostraal doet geen rompschade en kan dus geen enkele schildlaag doorboren. Hij beschadigt ook geen drones!"
+  ],
+  [
+    "hack_no_system",
+    "Geen; je moet een systeem hacken."
+  ],
+  [
+    "hack_oxygen",
+    "Onttrek tijdelijk zuurstof aan het vijandelijke schip."
+  ],
+  [
+    "hack_doors",
+    "Maak tijdelijk van alle vijandelijke deuren pantserdeuren die in jouw voordeel werken."
+  ],
+  [
+    "hack_shields",
+    "Onttrek tijdelijk energie aan de vijandelijke schilden."
+  ],
+  [
+    "hack_pilot",
+    "Verlaag de ontwijkingskans van het vijandelijke schip tijdelijk tot 0."
+  ],
+  [
+    "hack_engines",
+    "Verlaag de ontwijkingskans van het vijandelijke schip tijdelijk tot 0."
+  ],
+  [
+    "hack_sensors",
+    "Schakel de vijandelijke sensoren tijdelijk uit."
+  ],
+  [
+    "hack_medbay",
+    "Laat de ziekenboeg vijandelijke bemanning tijdelijk verwonden in plaats van genezen."
+  ],
+  [
+    "hack_weapons",
+    "Onttrek tijdelijk lading aan vijandelijke wapens."
+  ],
+  [
+    "hack_drones",
+    "Leg vijandelijke drones tijdelijk stil, met een kans om ze te vernietigen."
+  ],
+  [
+    "hack_teleporter",
+    "Neem tijdelijk de vijandelijke teleporter over en stuur bemanning terug naar het vijandelijke schip."
+  ],
+  [
+    "hack_cloaking",
+    "Schakel de verhulling van de vijand tijdelijk uit."
+  ],
+  [
+    "hack_artillery",
+    "Laat de lading van de vijandelijke artillerie tijdelijk teruglopen."
+  ],
+  [
+    "hack_battery",
+    "Verminder de reactorenergie van de vijand tijdelijk met twee."
+  ],
+  [
+    "hack_clonebay",
+    "Schakel de kloonruimte tijdelijk uit en dood potentiële klonen."
+  ],
+  [
+    "hack_mind",
+    "Bevrijd iedereen wiens gedachten momenteel worden bestuurd en neem tijdelijk de gedachten van een vijandelijke eenheid over."
+  ],
+  [
+    "hack_hacking",
+    "Onderbreek de vijandelijke hacking en schakel die tijdelijk uit."
+  ],
+  [
+    "hack_oxygen_player",
+    "SYSTEEM GEHACKT: ZUURSTOF LOOPT SNEL TERUG."
+  ],
+  [
+    "hack_doors_player",
+    "SYSTEEM GEHACKT: DEUREN HINDEREN BEMANNING."
+  ],
+  [
+    "hack_shields_player",
+    "SYSTEEM GEHACKT: SCHILDEN VERLIEZEN ENERGIE."
+  ],
+  [
+    "hack_pilot_player",
+    "SYSTEEM GEHACKT: ONTWIJKINGSKANS GEDAALD TOT 0."
+  ],
+  [
+    "hack_engines_player",
+    "SYSTEEM GEHACKT: ONTWIJKINGSKANS GEDAALD TOT 0."
+  ],
+  [
+    "hack_sensors_player",
+    "SYSTEEM GEHACKT: SENSOREN WERKEN NIET."
+  ],
+  [
+    "hack_medbay_player",
+    "SYSTEEM GEHACKT: ZIEKENBOEG VERWONDT BEMANNING!"
+  ],
+  [
+    "hack_weapons_player",
+    "SYSTEEM GEHACKT: WAPENS VERLIEZEN LADING."
+  ],
+  [
+    "hack_drones_player",
+    "SYSTEEM GEHACKT: DRONES VERDOOFD; KUNNEN ONTPLOFFEN."
+  ],
+  [
+    "hack_teleporter_player",
+    "SYSTEEM GEHACKT: EIGEN BEMANNING GEDWONGEN TERUGGETELEPORTEERD."
+  ],
+  [
+    "hack_cloaking_player",
+    "SYSTEEM GEHACKT: VERHULLING ONDERBROKEN."
+  ],
+  [
+    "hack_artillery_player",
+    "SYSTEEM GEHACKT: ARTILLERIE VERLIEST SNEL LADING."
+  ]
+]

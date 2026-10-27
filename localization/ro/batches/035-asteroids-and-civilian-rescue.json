@@ -1,0 +1,186 @@
+[
+  [
+    "event_ASTEROID_EXPLORE_RESULTS_1_text",
+    "O scurtă explorare nu scoate la iveală nimic interesant."
+  ],
+  [
+    "event_ASTEROID_EXPLORE_RESULTS_2_text",
+    "Scanările dezvăluie mai mulți asteroizi cu o compoziție utilă. Extragi niște combustibil."
+  ],
+  [
+    "event_ASTEROID_EXPLORE_RESULTS_3_text",
+    "Descoperi rămășițele unei nave încastrate într-un asteroid. Mai are câteva rachete funcționale."
+  ],
+  [
+    "event_ASTEROID_EXPLORE_RESULTS_4_text",
+    "Dai peste o exploatare minieră abandonată. Au rămas în urmă câteva drone miniere care ar putea fi adaptate pentru alte utilizări."
+  ],
+  [
+    "event_ASTEROID_EXPLORE_RESULTS_5_text",
+    "Câmpul de asteroizi s-a dovedit mai periculos decât te așteptai. Câțiva asteroizi au reușit să treacă de apărarea navei tale."
+  ],
+  [
+    "event_ASTEROID_EXPLORE_RESULTS_6_text",
+    "O navă de pirați ascunsă în spatele unuia dintre asteroizii mai mari te atacă!"
+  ],
+  [
+    "event_ASTEROID_EXPLORE_c1_choice",
+    "Explorează câmpul de asteroizi."
+  ],
+  [
+    "event_ASTEROID_EXPLORE_c2_choice",
+    "E prea periculos. Vom aștepta doar să se încarce propulsorul FTL."
+  ],
+  [
+    "event_ASTEROID_EXPLORE_c3_choice",
+    "(Braț de recuperare a fierului vechi) Încearcă să exploatezi asteroizii."
+  ],
+  [
+    "event_ASTEROID_EXPLORE_c3_text",
+    "Extragi cu grijă cât mai mult material utilizabil din asteroizii cei mai apropiați, în timp ce aștepți să se încarce propulsorul FTL."
+  ],
+  [
+    "event_ASTEROID_EXPLORE_text",
+    "Scanările dezvăluie un câmp mare de asteroizi în apropiere. Scanerele cu rază scurtă ar putea descoperi materiale utile cât timp așteptăm să se reîncarce propulsorul FTL."
+  ],
+  [
+    "event_AUGMENT_FULL_text",
+    "Nava ta are deja această augmentare, iar efectul ei nu se poate cumula. O dezmembrezi pentru fier vechi."
+  ],
+  [
+    "event_AUTO_ASTEROID_text",
+    "Ajungi într-o centură de asteroizi și descoperi că aici a fost staționată o navă rebelă automată de recunoaștere. Pregătește-te de luptă!"
+  ],
+  [
+    "event_AUTO_SUN_text",
+    "Ajungi la baliză și te afli periculos de aproape de o stea. O navă rebelă automată, imună la căldură, se apropie pentru a te înfrunta."
+  ],
+  [
+    "event_BOARDERS_ASTEROID_GHOST_c1_choice",
+    "Pregătește-te de luptă!"
+  ],
+  [
+    "event_BOARDERS_ASTEROID_GHOST_c2_choice",
+    "(Motoare) Activează propulsia cu impuls la putere maximă pentru a scăpa."
+  ],
+  [
+    "event_BOARDERS_ASTEROID_GHOST_c2_text",
+    "Cu motoarele tale avansate ai reușit să ieși rapid din câmpul de asteroizi, dar nava ta a fost lovită de mai multe ori la ieșire."
+  ],
+  [
+    "event_BOARDERS_ASTEROID_GHOST_c3_choice",
+    "(Pilotaj) Cere pilotului să scoată nava din câmpul de asteroizi prin manevre."
+  ],
+  [
+    "event_BOARDERS_ASTEROID_GHOST_c3_text",
+    "Datorită manevrelor pilotului, nava ta a scăpat nevătămată din partea cea mai periculoasă a câmpului de asteroizi. Însă șuvițele de lumină se revarsă din câmp, urmărindu-ți nava!"
+  ],
+  [
+    "event_BOARDERS_ASTEROID_GHOST_text",
+    "Efectuezi un salt în mijlocul unui câmp de asteroizi. Privind în jur, descoperi că te înconjoară zeci de epave ale altor nave. Printre ele se văd mișcându-se șuvițe firave de lumină. În timp ce le privești, par să-și schimbe traiectoria și să plutească spre nava ta!"
+  ],
+  [
+    "event_BOSS_STALEMATE_text",
+    "Nava a efectuat un salt și a plecat fără avertisment. Te pregătești s-o urmărești."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_2_c1_choice",
+    "Încearcă să le protejezi nava cu a ta."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_2_c2_choice",
+    "Nu ne riscăm nava. Lasă-i în voia sorții."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_2_c3_choice",
+    "(Dronă defensivă) Folosește o dronă defensivă pentru a le proteja nava."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_2_c4_choice",
+    "(Dronă de reparații) Trimite o dronă de reparații să le repare scuturile."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_2_c5_choice",
+    "(Teleportor) Oferă-te să-i teleportezi la bordul navei tale."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_2_c6_choice",
+    "(Blindaj de stâncar) Protejează-le nava cu a ta și escortează-i afară."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_2_c6_text",
+    "Reușești să-i ferești de distrugerea totală, coca ta îmbunătățită încasând cea mai mare parte a loviturilor asteroizilor care trec de apărare. Drept mulțumire, îți oferă o parte din fierul vechi și combustibilul pe care le extrăgeau din asteroid."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_2_text",
+    "Îți răspund: „Ajutor! Scuturile noastre nu funcționează și nu vom rezista mult!”"
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_LIST1_1_text",
+    "Reușești să-i ferești de distrugerea totală, dar nava ta a fost lovită de mai multe ori în acest timp. Drept mulțumire, îți oferă o parte din fierul vechi și combustibilul pe care le extrăgeau din asteroid."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_LIST1_2_text",
+    "Faci tot ce poți, dar o piatră rătăcită lovește o structură esențială a navei lor. Aceasta se dezintegrează sub ochii tăi. Recuperezi tot ce poți înainte să pleci și încerci să nu te gândești la echipajul pierdut."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_LIST1_3_text",
+    "În ciuda tuturor eforturilor tale, nava civilă se dezintegrează sub bombardamentul neîncetat. Abia reușești să ieși și tu din câmpul de asteroizi. Nava suferă unele avarii în acest timp."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_LIST2_1_text",
+    "Drona ta reușește să împiedice dezintegrarea navei lor cât timp o repară, dar suferi unele avarii în încercarea de a părăsi câmpul de asteroizi. Îți oferă câteva provizii militare drept mulțumire că i-ai salvat."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_LIST2_2_text",
+    "Drona menține nava suficient de stabilă pentru ca ei să scape din câmpul de asteroizi. Îți trimit coordonate pe hartă și un mesaj: „Sunteți nava aceea a Federației pe care o urmăresc rebelii, nu-i așa? Nu pot oferi prea multe, dar am auzit că în apropiere există o bază loială Federației. Poate că vă pot ajuta cei de acolo?”"
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_LIST3_1_text",
+    "Acceptă fără tragere de inimă. După ce ajung la bord, privești cum nava lor se izbește de o stâncă masivă. Îți mulțumesc, dar spun: „Nu știu ce vom face fără nava noastră. În calitate de căpitan, simt că am datoria să vă ajut în misiune.”"
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_LIST3_2_c1_choice",
+    "Du-i pe planeta din apropiere, de unde provin."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_LIST3_2_text",
+    "La început refuză, dar după ce încă o lovitură le zguduie nava, acceptă și se teleportează la bordul navei tale. Îți spun: „Vă mulțumim, dar chiar ar trebui să ne întoarcem la familiile noastre... Sigur putem strânge o recompensă dacă ne duceți acasă.”"
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_LIST4_1_text",
+    "Părăsești zona cu regret, neputând privi cum sunt distruși. La scurt timp primești un al doilea mesaj: „Am supraviețuit, dar nu datorită vouă! Să nu credeți că nu știu că rebelii vă vânează. Voi avea grijă să le spun unde sunteți data viitoare când îi văd!”"
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_LIST4_2_text",
+    "Privești fără să poți face nimic cum nava lor se izbește de o stâncă de mărimea unui crucișător..."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_c1_choice",
+    "Apelează-i pentru a le oferi ajutor."
+  ],
+  [
+    "event_CIVILIAN_ASTEROIDS_BEACON_text",
+    "Urmezi baliza de ajutor până la o centură minusculă de asteroizi. Găsești o navă mică ce se chinuie să manevreze prin câmp."
+  ],
+  [
+    "event_CREW_STUCK_text",
+    "Cu teleportorul avariat și fără nicio posibilitate de a-l repara, iei una dintre navetele navei inamice pentru a te întoarce pe nava ta."
+  ],
+  [
+    "event_DEAD_CREW_DEFAULT_1_text",
+    "Nu a mai rămas niciun semn de viață la bordul navei. Recuperezi materialele utile din ea."
+  ],
+  [
+    "event_DEAD_CREW_DEFAULT_6_text",
+    "Acum că echipajul este mort, poți scoate combustibilul din depozit. Iei și tot fierul vechi pe care îl poți căra."
+  ],
+  [
+    "event_DEAD_CREW_DEFAULT_8_text",
+    "Acum că nava lor a fost golită de inamici, o cercetezi. În cele din urmă găsești o ființă ținută prizonieră, care se oferă să se alăture echipajului tău."
+  ],
+  [
+    "event_DEAD_CREW_DEFAULT_9_text",
+    "Găsești un sistem de arme pe nava lor. Cum nu mai există echipaj care să te oprească, îl poți instala pe nava ta."
+  ]
+]

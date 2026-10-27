@@ -1,0 +1,402 @@
+[
+  [
+    "oxygen",
+    "sistemul de oxigen"
+  ],
+  [
+    "doors",
+    "uși"
+  ],
+  [
+    "shields",
+    "scuturi"
+  ],
+  [
+    "pilot",
+    "pilotaj"
+  ],
+  [
+    "engines",
+    "motoare"
+  ],
+  [
+    "sensors",
+    "senzori"
+  ],
+  [
+    "medbay",
+    "infirmerie"
+  ],
+  [
+    "weapons",
+    "arme"
+  ],
+  [
+    "drones",
+    "sistemul de control al dronelor"
+  ],
+  [
+    "teleporter",
+    "teleportor"
+  ],
+  [
+    "cloaking",
+    "camuflaj"
+  ],
+  [
+    "artillery",
+    "artilerie"
+  ],
+  [
+    "battery",
+    "bateria de rezervă"
+  ],
+  [
+    "clonebay",
+    "camera de clonare"
+  ],
+  [
+    "mind",
+    "controlul mental"
+  ],
+  [
+    "hacking",
+    "sistemul de piratare"
+  ],
+  [
+    "reactor",
+    "reactor"
+  ],
+  [
+    "oxygen_installed",
+    "Sistem de oxigen instalat"
+  ],
+  [
+    "doors_installed",
+    "Subsistem de uși instalat"
+  ],
+  [
+    "shields_installed",
+    "Sistem de scuturi instalat"
+  ],
+  [
+    "pilot_installed",
+    "Subsistem de pilotaj instalat"
+  ],
+  [
+    "engines_installed",
+    "Motoare instalate"
+  ],
+  [
+    "sensors_installed",
+    "Subsistem de senzori instalat"
+  ],
+  [
+    "medbay_installed",
+    "Infirmerie instalată"
+  ],
+  [
+    "weapons_installed",
+    "Sistem de arme instalat"
+  ],
+  [
+    "drones_installed",
+    "Sistem de control al dronelor instalat"
+  ],
+  [
+    "teleporter_installed",
+    "Teleportor instalat"
+  ],
+  [
+    "cloaking_installed",
+    "Sistem de camuflaj instalat"
+  ],
+  [
+    "artillery_installed",
+    "Artilerie instalată"
+  ],
+  [
+    "battery_installed",
+    "Baterie de rezervă instalată"
+  ],
+  [
+    "clonebay_installed",
+    "Cameră de clonare instalată"
+  ],
+  [
+    "mind_installed",
+    "Sistem de control mental instalat"
+  ],
+  [
+    "hacking_installed",
+    "Sistem de piratare instalat"
+  ],
+  [
+    "reactor_installed",
+    "Reactor instalat"
+  ],
+  [
+    "new_system_last",
+    "Atenție: Dacă adaugi un sistem nou, nava va fi plină și nu va mai avea loc pentru altele."
+  ],
+  [
+    "new_system_penultimate",
+    "Atenție: Dacă adaugi un sistem nou, vei mai avea 1 loc pentru sisteme."
+  ],
+  [
+    "new_system_clonebay",
+    "Atenție: Acceptarea unei camere de clonare îți va înlocui infirmeria."
+  ],
+  [
+    "new_system_medbay",
+    "Atenție: Acceptarea unei infirmerii îți va înlocui camera de clonare."
+  ],
+  [
+    "new_system_full",
+    "Atenție: Nu mai ai loc pentru alte sisteme."
+  ],
+  [
+    "new_system_owned",
+    "Atenție: Ai deja sistemul oferit."
+  ],
+  [
+    "intruder_alert",
+    "Intruși la bord"
+  ],
+  [
+    "heal_1_alert",
+    "1 punct de cocă reparat"
+  ],
+  [
+    "fleet_delayed_1",
+    "Flota a fost întârziată cu 1 salt"
+  ],
+  [
+    "fleet_speed_1",
+    "Viteza urmăririi flotei este dublată pentru 1 salt"
+  ],
+  [
+    "gameover_title_gameover",
+    "JOC ÎNCHEIAT"
+  ],
+  [
+    "gameover_title_victory",
+    "VICTORIE!"
+  ],
+  [
+    "gameover_button_stats",
+    "STATISTICI"
+  ],
+  [
+    "gameover_button_restart",
+    "REÎNCEPE"
+  ],
+  [
+    "gameover_button_hangar",
+    "HANGAR"
+  ],
+  [
+    "gameover_button_mainmenu",
+    "MENIUL PRINCIPAL"
+  ],
+  [
+    "gameover_button_quit",
+    "IEȘI"
+  ],
+  [
+    "gameover_win",
+    "Felicitări! Ai învins Nava-amiral rebelă și ai asigurat victoria Federației!"
+  ],
+  [
+    "gameover_win_demo",
+    "Felicitări! Ai învins «Piratul imposibil» și ai încheiat versiunea demonstrativă!"
+  ],
+  [
+    "gameover_crew",
+    "Toți membrii echipajului au murit. Nava ta va continua să plutească în derivă pentru eternitate. Sau până când o vor distruge jefuitorii."
+  ],
+  [
+    "gameover_blowup",
+    "O ultimă explozie îți pecetluiește soarta, în timp ce nava ta este sfâșiată."
+  ],
+  [
+    "gameover_fedbase",
+    "Nava-amiral rebelă a distrus Baza Federației. Totul este pierdut, ei au câștigat."
+  ],
+  [
+    "gameover_tutorial",
+    "Cumva, ai murit în timpul exercițiului introductiv de antrenament. Poți încerca din nou, dar asta nu prevestește nimic bun pentru misiunea ta."
+  ],
+  [
+    "crewlist_comma",
+    ", "
+  ],
+  [
+    "crewlist_and",
+    " și "
+  ],
+  [
+    "thank_ship",
+    "Datorită efortului vitejesc al navei:"
+  ],
+  [
+    "thank_crew",
+    "Și al echipajului său victorios:"
+  ],
+  [
+    "credit_victory",
+    "Nava-amiral a rebelilor a fost distrusă, aruncându-le flota în haos și asigurând victoria Federației"
+  ],
+  [
+    "game_from",
+    "Un joc de la:"
+  ],
+  [
+    "subset_games",
+    "subset games"
+  ],
+  [
+    "created_by",
+    "Creat de:"
+  ],
+  [
+    "matthew_justin",
+    "Matthew Davis și Justin Ma"
+  ],
+  [
+    "addition_code",
+    "Programare suplimentară:"
+  ],
+  [
+    "andrew_church",
+    "Andrew Church"
+  ],
+  [
+    "music_by",
+    "Muzică și sunet de:"
+  ],
+  [
+    "ben_prunty",
+    "Ben Prunty"
+  ],
+  [
+    "writing_by",
+    "Cu texte de:"
+  ],
+  [
+    "tom_jubert",
+    "Tom Jubert"
+  ],
+  [
+    "guest_writer",
+    "Autor invitat special pentru Advanced Edition:"
+  ],
+  [
+    "chris_a",
+    "Chris Avellone"
+  ],
+  [
+    "additional_art",
+    "Grafică și design suplimentare:"
+  ],
+  [
+    "bryan_ma",
+    "Bryan Ma"
+  ],
+  [
+    "editing",
+    "Redactare și design suplimentare:"
+  ],
+  [
+    "alison_w",
+    "Alison Waller"
+  ],
+  [
+    "additional_testing",
+    "Testare suplimentară, sfaturi și sprijin neprețuit:"
+  ],
+  [
+    "family_friends",
+    "Alison, Maria, Bryan, Matthieu, Collin, Anton, Ethan, Andy, Xia Tai Yi, părinții noștri și mulți alții"
+  ],
+  [
+    "credits_loc_riotloc",
+    "Localizare de Riotloc"
+  ],
+  [
+    "credits_loc_project",
+    "Coordonarea proiectului"
+  ],
+  [
+    "credits_loc_project_names",
+    "Vladimir Konoplitsky, Alexander Skakovsky"
+  ],
+  [
+    "credits_loc_fr",
+    "Versiunea franceză"
+  ],
+  [
+    "credits_loc_fr_names",
+    "Eric Holweck, Bérangère Holweck, Guillaume Pelletier"
+  ],
+  [
+    "credits_loc_it",
+    "Versiunea italiană"
+  ],
+  [
+    "credits_loc_it_names",
+    "Alain Dellepiane, Fabio Bortolotti, Lorenzo Bertolucci, Matteo Scarabelli"
+  ],
+  [
+    "credits_loc_de",
+    "Versiunea germană"
+  ],
+  [
+    "credits_loc_de_names",
+    "Ulrich Onken, Constanze Vogl, Roland Strube"
+  ],
+  [
+    "credits_loc_es",
+    "Versiunea spaniolă"
+  ],
+  [
+    "credits_loc_es_names",
+    "Alba Calvo, Ramón Méndez, Juan Ramón Acedo, Fernando Moreiras"
+  ],
+  [
+    "credits_loc_pl",
+    "Versiunea poloneză"
+  ],
+  [
+    "credits_loc_pl_names",
+    "Andrzej Wróblewski, Marcin Serkies, Maciej Kowalik"
+  ],
+  [
+    "credits_loc_pt_BR",
+    "Versiunea portugheză braziliană"
+  ],
+  [
+    "credits_loc_pt_BR_names",
+    "Bruno Dias, Caio Uliana, Diego Perez, Thierry Banhete"
+  ],
+  [
+    "credits_loc_ru",
+    "Versiunea rusă"
+  ],
+  [
+    "credits_loc_ru_names",
+    "Alexander Skakovsky, Vladimir Emyshev, Mikhail Shvyryaev, Dmitry Usov, Irina Nechaeva"
+  ],
+  [
+    "credits_loc_ja",
+    "Localizare japoneză:"
+  ],
+  [
+    "credits_loc_ja_84",
+    "8-4, Ltd."
+  ],
+  [
+    "credits_loc_ja_names",
+    "Kimitaka Ogawa, Hiroyuki Matsushita, Dermot Creegan, Graeme Howard, John Ricciardi"
+  ]
+]

@@ -1,0 +1,262 @@
+[
+  [
+    "event_ZOLTAN_FREE_MAP_text",
+    "Los zoltan apostados cerca de esta baliza te reciben con gusto. Mientras te dan una visita guiada formal por su nave, ves algunas cartas estelares locales y memorizas los detalles."
+  ],
+  [
+    "event_ZOLTAN_LIFERAFT_HIRE_1_text",
+    "Responde con altivez: \"¿Pretendes que trabaje a tus órdenes después de semejante muestra de... destreza? No, debo rechazarlo\"."
+  ],
+  [
+    "event_ZOLTAN_LIFERAFT_HIRE_2_text",
+    "Responde con resignación: \"Supongo que no tengo adónde ir sin una nave. Acepto tu oferta\"."
+  ],
+  [
+    "event_ZOLTAN_LIFERAFT_c1_choice",
+    "Entablar combate con los piratas."
+  ],
+  [
+    "event_ZOLTAN_LIFERAFT_c2_choice",
+    "Marcharte."
+  ],
+  [
+    "event_ZOLTAN_LIFERAFT_c2_text",
+    "Te niegas a recuperar su nave, pero aun así ofreces dejarlo en la próxima estación. Al zoltan no le agrada, pero de todos modos te indica una base estelar cercana."
+  ],
+  [
+    "event_ZOLTAN_LIFERAFT_text",
+    "Recoges una balsa salvavidas zoltan que flota en el espacio. Su ocupante te pide que recuperes su nave de los piratas que la tomaron hace poco. \"Estoy seguro de que está claro\", concluye, \"que no debes destruir mi nave en el proceso\"."
+  ],
+  [
+    "event_ZOLTAN_MANTIS_text",
+    "Captas la última transmisión de un carguero zoltan que se está despedazando: \"Los mantis, están aquí, por favor...\" ¡Te interrumpen disparos desde la amura de babor!"
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_CHECK_1_text",
+    "Una inspección más detallada revela señales de habitantes en la superficie, pero nada más de especial interés."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_CHECK_2_text",
+    "Envías una lanzadera a explorar un prometedor sistema de cuevas y descubres señales de una batalla, ¡y un arma que aún funciona!"
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_CHECK_3_text",
+    "Un escaneo profundo de la superficie revela un sistema de cuevas que se extiende por kilómetros y lo que parece un montón de chatarra de alguna construcción de gran envergadura."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_CHECK_4_c1_choice",
+    "Intentar detonar algunos explosivos para abrirte paso por la superficie. [ Misiles: -1 ]"
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_CHECK_4_c2_choice",
+    "Los explosivos son demasiado valiosos para desperdiciarlos en excavaciones. Salgamos de aquí."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_CHECK_4_text",
+    "Parece que un equipo podría atravesar la frágil capa de la superficie lunar hasta una caverna oculta."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_EXPLOSION_1_text",
+    "Una parte de la capa superficial queda destruida en una impresionante exhibición y revela kilómetros de cuevas. No tienes tiempo de explorarlas por completo, pero encuentras restos de una antigua base subterránea que podrían ser útiles."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_EXPLOSION_2_text",
+    "Los explosivos se colocan por control remoto, pero la detonación no consigue nada. Qué desperdicio."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_EXPLOSION_3_text",
+    "Tus explosivos revelan que la 'cueva' es en realidad una base secreta en una red de búnkeres justo bajo la superficie. Todos sus ocupantes están muertos; está claro que algunos mantis pasaron por aquí hace poco. Parece que los zoltan investigaban armamento avanzado para naves. Te llevas uno de sus mejores ejemplares a tu nave."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_c1_choice",
+    "Investigar."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_c2_choice",
+    "Dejarlo en paz."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_c2_text",
+    "Intentas no obsesionarte con la luna en el escáner de popa mientras fijas las coordenadas del próximo salto."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_c3_c1_text",
+    "Tu dron descubre una enorme red de cuevas y señales de excavación. En lo profundo encuentras a un científico zoltan que aún trabaja arduamente. Te cuenta que todos sus colegas murieron hace mucho. Decides no hacer preguntas y le ofreces unirse a tu tripulación."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_c3_choice",
+    "(Dron de abordaje) Enviar un dron a examinar la superficie."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_c3_text",
+    "Los escaneos iniciales indican una red de cuevas a poca profundidad. Lanzas un dron de abordaje que atraviesa la superficie hasta la caverna que hay debajo."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_text",
+    "Algo te resulta extraño en una luna a lo lejos."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c1_choice",
+    "Intervenir: establecer el primer contacto con los alienígenas primitivos."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c1_text",
+    "Los habitantes locales, una especie de lagartos arborícolas peludos y de un solo ojo, empiezan a cantar al verte. De pronto, el cielo se ilumina con disparos láser: ¡los zoltan han abierto fuego contra tu nave! Corres de vuelta a la lanzadera y te unes al combate."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c2_choice",
+    "Proteger el modo de vida de los alienígenas: atacar a la nave rebelde."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c2_text",
+    "Se debería dejar que estas criaturas se desarrollen a su propio ritmo. Apuntas todas las armas a la nave rebelde e inicias la secuencia de disparo."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c3_choice",
+    "Marcharte."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c3_text",
+    "No quieres alertar a los rebeldes de tu presencia ni enfurecer a los zoltan en su territorio. La mejor solución es irte."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_text",
+    "Interceptas su frecuencia y oyes a quien comanda la nave rebelde gritar: \"¡Liberamos este planeta en nombre del nuevo gobierno galáctico! ¡No se dejará a estos alienígenas en la ignorancia, donde no pueden ser útiles!\""
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_text",
+    "Llegas al planeta primitivo del que oíste hablar en la cantina y te sorprende ver una nave zoltan enfrentada a una nave de asalto rebelde."
+  ],
+  [
+    "event_ZOLTAN_RIFT_FIGHT_c1_choice",
+    "Mantis."
+  ],
+  [
+    "event_ZOLTAN_RIFT_FIGHT_c1_text",
+    "\"Te gusta el desafío. ¡Así sea!\" ¡Se forma un agujero de gusano y una nave mantis confusa y furiosa sale disparada hacia ti!"
+  ],
+  [
+    "event_ZOLTAN_RIFT_FIGHT_c2_choice",
+    "Babosa."
+  ],
+  [
+    "event_ZOLTAN_RIFT_FIGHT_c2_text",
+    "\"Que no te engañe un vientre blando, Federación.\" ¡Detectas un agujero de gusano abriéndose y, segundos después, una nave babosa ataca desde la otra dirección!"
+  ],
+  [
+    "event_ZOLTAN_RIFT_FIGHT_c3_choice",
+    "Roca."
+  ],
+  [
+    "event_ZOLTAN_RIFT_FIGHT_c3_text",
+    "\"Un enemigo curtido para quien se ha curtido en combate.\" Detectas un agujero de gusano abriéndose y aparece una nave roca con las armas disparando. Parece que estaban en combate cuando fueron arrojados a través del espacio-tiempo."
+  ],
+  [
+    "event_ZOLTAN_RIFT_FIGHT_text",
+    "Llegas a una zona tranquila del espacio zoltan y encuentras a un anciano sabio zoltan que ha logrado dominar el poder de una grieta espacial, pero parece haber enloquecido por completo a causa de ese poder. \"Elige tu perdición\", exige. Todo forma parte del trabajo de cada día."
+  ],
+  [
+    "event_ZOLTAN_RIFT_SUCCESS_text",
+    "Al ver que lograste la victoria, el sabio zoltan entra en cólera. Las grietas amenazan con desgarrar el espacio hasta que, en lugar de eso, el zoltan implosiona y envía hacia ti una onda de chatarra y materiales recuperables arrastrados hasta aquí desde mundos lejanos."
+  ],
+  [
+    "event_ZOLTAN_SCIENCE_DOCK_LIST_1_text",
+    "Les permites acercarse, ¡pero te toman por sorpresa cuando abren fuego!"
+  ],
+  [
+    "event_ZOLTAN_SCIENCE_DOCK_LIST_2_text",
+    "\"Hemos estudiado las relaciones entre las especies y concluido que la 'Federación' aún tiene potencial para aportar un saldo positivo a la galaxia. Por favor, acepten este regalo para ayudarles en su viaje.\""
+  ],
+  [
+    "event_ZOLTAN_SCIENCE_DOCK_c1_choice",
+    "Atracar con ellos."
+  ],
+  [
+    "event_ZOLTAN_SCIENCE_DOCK_c2_choice",
+    "Pedirles que mantengan la distancia."
+  ],
+  [
+    "event_ZOLTAN_SCIENCE_DOCK_c2_text",
+    "Se marchan sin decir nada."
+  ],
+  [
+    "event_ZOLTAN_SCIENCE_DOCK_text",
+    "Lo que parece una nave científica zoltan solicita permiso para atracar."
+  ],
+  [
+    "event_ZOLTAN_SURRENDER_c1_choice",
+    "Aceptar su oferta."
+  ],
+  [
+    "event_ZOLTAN_SURRENDER_c2_choice",
+    "¡No aceptaremos su rendición!"
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_SUCCESS_1_text",
+    "Entras en una tienda de suministros para naves. Está bien equipada y funciona en autoservicio. Introduces un pedido en una terminal, depositas chatarra y el artículo sale por un conducto cercano."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_SUCCESS_2_c1_text",
+    "Oyes a un grupo hablar de un planeta recién descubierto con el que aún no se ha establecido el primer contacto y anotas su ubicación."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_SUCCESS_2_text",
+    "Entras en la cantina en busca de rumores. Las conversaciones van desde los microbios para distribuir cultivos hasta los placeres de los cruceros recreativos babosa."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_TALK_1_text",
+    "No ven a muchos de tu especie por aquí y desentonas como una babosa marina casvagariana en un estofado plutoniano de camarones. ¡Logras volver a la nave con un grupo de guardias zoltan detrás!"
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_TALK_2_text",
+    "Se hacen pasar por comerciantes y logran superar la seguridad de la esclusa, ¡pero solo es cuestión de tiempo antes de que alguien descubra que sus tarjetas de identificación son falsas!"
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_c1_choice",
+    "Intentar convencerlos de que te dejen entrar."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_c2_choice",
+    "(Teletransportador) Teletransportarte directamente a la cubierta civil."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_c2_text",
+    "Te rematerializas en un rincón oscuro del vestíbulo principal y logras llevar a cabo tus investigaciones en paz."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_c3_choice",
+    "(Tripulante zoltan) Presentar su documentación oficial y pagar la tarifa de entrada."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_c3_text",
+    "Escanean la identificación que acredita a tu tripulante como parte de la ciudadanía oficial, cobran la tarifa y te dejan pasar."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_c4_choice",
+    "Marcharte."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_c4_text",
+    "No tienes los documentos, bueno, las pulseras de identidad con conexión neuronal, necesarios para entrar, así que será mejor no intentarlo."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_text",
+    "Llegas a un centro zoltan de comercio y suministros: todo lo que necesita quien viaja con cansancio, siempre que tenga la documentación adecuada."
+  ],
+  [
+    "text_NOTHING_ZOLTAN_1",
+    "Aquí hay algunos asteroides ricos en minerales que los zoltan no han explotado, pero no tienes nada del equipo necesario para extraerlos."
+  ],
+  [
+    "text_NOTHING_ZOLTAN_2",
+    "Debes admitirlo: el espacio zoltan es un lugar hermoso y tranquilo. Sin embargo, tu prioridad es reactivar el motor FTL y terminar tu misión, no hacer turismo."
+  ],
+  [
+    "text_NOTHING_ZOLTAN_3",
+    "Un campo de asteroides disperso entra en la atmósfera de un planeta cercano: un espectáculo de fuegos artificiales a escala galáctica. Poco puedes hacer salvo disfrutar del ambiente y programar el siguiente salto."
+  ],
+  [
+    "text_NOTHING_ZOLTAN_4",
+    "Te topas con unas naves militares zoltan en ejercicios de combate. Sus escudos de energía son impresionantes, pero notas lo rápido que las armas de rayos e iónicas los derriban."
+  ]
+]

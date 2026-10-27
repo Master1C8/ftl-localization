@@ -1,0 +1,258 @@
+[
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_KILL_1_text",
+    "Tên biệt kích Bọ Ngựa không tỏ chút sợ hãi khi cửa trong của khoang khí khóa kín, chuẩn bị giao hắn cho chân không vũ trụ. Bạn nhấn công tắc, và hắn biến mất, bị cuốn ra màn đêm bao la."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_KILL_2_text",
+    "Bạn tháo lấy đồ trên tàu Engi trước khi chuẩn bị xử lý tên Bọ Ngựa. Tuy nhiên, tên biệt kích lập tức hiểu ra ý định của bạn và tấn công!"
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_RELEASE_1_text",
+    "Bạn giúp sửa cho tàu Engi hoạt động trở lại nhưng lấy đi một phần vật tư trên đó. Hắn lên đường mà không nói thêm lời nào."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_RELEASE_2_text",
+    "Hắn coi lòng khoan dung của bạn là dấu hiệu yếu đuối và lắp một quả bom hẹn giờ nhỏ trước khi bỏ đi trên tàu Engi."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_TALK_1_text",
+    "Không rõ hai Bọ Ngựa đã làm gì sau cánh cửa khóa kín, nhưng khi họ bước ra, tên biệt kích sẵn lòng cung cấp dữ liệu đo đạc từ xa về khu vực này. Sau đó hắn rời đi trên tàu Engi. Bản đồ của bạn đã được cập nhật."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_TALK_2_text",
+    "Sau một lúc nói chuyện riêng với tên biệt kích, thủy thủ của bạn báo rằng hắn muốn gia nhập thủy thủ đoàn. Dù ngạc nhiên trước việc tên biệt kích sẵn sàng đổi phe, bạn vẫn tin vào nhận định của thủy thủ mình về hắn."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c1_choice",
+    "Thả hắn."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c2_choice",
+    "Giết hắn."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c3_choice",
+    "(Thủy thủ Bọ Ngựa) Thẩm vấn hắn."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c4_c1_text",
+    "Bạn tìm thấy vũ khí trong một khoang hàng bí mật và quyết định sửa con tàu vừa đủ để tên Bọ Ngựa rời đi."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c4_choice",
+    "(Điều Khiển Tâm Trí) Thẩm vấn hắn."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c4_text",
+    "Thiết bị điều khiển tâm trí giúp bạn nhanh chóng biết được câu chuyện của hắn mà không gặp sự kháng cự nào. Có vẻ đội đổ bộ định đánh cắp một vũ khí mà tàu Engi đang vận chuyển. Tuy nhiên, cả đội đã bị drone tiêu diệt."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_text",
+    "Bạn bắt gặp một xác tàu Engi với một dấu hiệu sự sống bên trong; hóa ra đó là kẻ sống sót duy nhất của đội đổ bộ Bọ Ngựa đã tiêu diệt thủy thủ đoàn con tàu. Hắn không còn sức chiến đấu và được đưa lên tàu bạn."
+  ],
+  [
+    "event_MANTIS_CIVILIAN_c1_choice",
+    "Hỗ trợ tàu dân sự."
+  ],
+  [
+    "event_MANTIS_CIVILIAN_c1_text",
+    "Bạn cau mày, cấp điện cho vũ khí và chuẩn bị giao chiến với tàu Bọ Ngựa. Hôm nay thì đừng hòng."
+  ],
+  [
+    "event_MANTIS_CIVILIAN_c2_choice",
+    "Đứng ngoài cuộc."
+  ],
+  [
+    "event_MANTIS_CREW_LIST_1_c0_clone",
+    "Tên Bọ Ngựa sững sờ khi thấy thủy thủ mình vừa sát hại bước ra khỏi Khoang Nhân Bản."
+  ],
+  [
+    "event_MANTIS_CREW_LIST_1_text",
+    "Tên Bọ Ngựa bên trong đang NỔI ĐIÊN. Hắn chém đôi người gần nhất chỉ bằng một cú vung tay. Giết nó trước khi có thêm ai bị thương."
+  ],
+  [
+    "event_MANTIS_CREW_LIST_2_text",
+    "Bọ Ngựa bên trong coi bạn là sứ giả của vị thần từ bi và đòi gia nhập thủy thủ đoàn."
+  ],
+  [
+    "event_MANTIS_CREW_LIST_3_text",
+    "Một người đàn ông lao ra khỏi khoang cứu sinh, gào thét rồi cào cấu tìm đường vào một góc. Một kẻ hiếm hoi sống sót sau khi bị Bọ Ngựa giam cầm. Khi bình tĩnh lại, người sống sót đề nghị gia nhập thủy thủ đoàn một thời gian."
+  ],
+  [
+    "event_MANTIS_CREW_c1_choice",
+    "Vứt khoang cứu sinh ra ngoài."
+  ],
+  [
+    "event_MANTIS_CREW_c1_text",
+    "Bạn tống khoang cứu sinh trở lại ngoài cửa khoang khí. Bạn đâu có ngu."
+  ],
+  [
+    "event_MANTIS_CREW_c2_choice",
+    "Cạy nó ra."
+  ],
+  [
+    "event_MANTIS_CREW_text",
+    "Bạn phát hiện và vớt một khoang thoát hiểm trôi nổi gần đó. Bạn cân nhắc thả nó lại vào không gian khi biết đó là khoang của Bọ Ngựa."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_AVOID_1_text",
+    "Bạn tắt các hệ thống không thiết yếu và chờ Động Cơ FTL nạp năng lượng. Hoặc chúng không muốn đánh, hoặc chúng chưa nhận ra tàu bạn; khả năng sau có vẻ cao hơn."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_AVOID_2_text",
+    "Trước khi bạn kịp lẻn đi, tàu Bọ Ngựa nhận ra bạn và cấp điện cho vũ khí."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_AVOID_3_text",
+    "Bạn tắt các hệ thống không thiết yếu để cố tránh bị chú ý. Chúng có vẻ sắp rời đi thì bất ngờ quay lại, hướng thẳng về phía bạn với vũ khí đã được cấp điện."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_CLOAK_1_text",
+    "Bạn nhanh chóng cho tàu tàng hình và ra khỏi phạm vi quét tức thời. Có vẻ bạn đã thoát đi mà không bị phát hiện."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_CLOAK_2_text",
+    "Bạn tàng hình và tắt các hệ thống không thiết yếu. Một lát sau, tàu Bọ Ngựa nhảy đi, chắc hẳn để tìm con mồi."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_CLOAK_3_text",
+    "Bạn nhanh chóng cho tàu tàng hình, nhưng vẫn chưa đủ nhanh. Chúng phát hiện ra bạn và tiến đến giao chiến."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_c1_choice",
+    "Tấn công con tàu."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_c2_choice",
+    "Cố tiếp tục ẩn mình."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_c3_choice",
+    "(Tàng Hình) Tàng hình để giữ kín vị trí."
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_1_text",
+    "Kẻ sơn màu xanh bị dồn vào góc, nhưng vào giây cuối cùng hắn vung đòn phản kích, chém đứt đầu đối thủ. Bạn nhận tiền thắng cược!"
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_2_c1_choice",
+    "Trả khoản đã thua."
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_2_c1_text",
+    "Bạn chuyển số phế liệu đã đặt cược rồi rút lui khi vẫn còn tàu để rời đi."
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_2_c2_choice",
+    "(Động Cơ Nâng Cao) Quỵt nợ và cấp điện cho động cơ."
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_2_c2_text",
+    "Bạn ra khỏi tầm bắn của tàu tuần dương trước khi chúng kịp phản ứng. Tuy nhiên, một tàu nhỏ hơn tách khỏi đội tuần tra và tiến đến giao chiến."
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_2_text",
+    "Bọ Ngựa màu xanh có vẻ chắc thắng, liên tiếp đánh trúng đối thủ. Tuy nhiên, kẻ màu đỏ kết thúc trận đấu chỉ bằng một cú chém quyết định."
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_1_text",
+    "Bọ Ngựa màu xanh có vẻ chắc thắng, liên tiếp đánh trúng đối thủ. Tuy nhiên, kẻ màu đỏ kết thúc trận đấu chỉ bằng một cú chém quyết định. Bạn nhận tiền thắng cược!"
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_2_c1_choice",
+    "Trả khoản đã thua."
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_2_c1_text",
+    "Bạn chuyển số phế liệu đã đặt cược rồi rút lui khi vẫn còn tàu để rời đi."
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_2_c2_choice",
+    "(Động Cơ Nâng Cao) Quỵt nợ và cấp điện cho động cơ."
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_2_c2_text",
+    "Bạn thu lại số phế liệu định chuyển và ra khỏi tầm bắn của tàu tuần dương trước khi chúng kịp phản ứng. Tuy nhiên, một tàu nhỏ hơn tách khỏi đội tuần tra và tiến đến giao chiến."
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_2_text",
+    "Kẻ sơn màu xanh bị dồn vào góc, nhưng vào giây cuối cùng hắn vung đòn phản kích, chém đứt đầu đối thủ."
+  ],
+  [
+    "event_MANTIS_GAMBLE_c1_choice",
+    "Bạn không đánh bạc với bọn lừa đảo. Chuẩn bị nhảy."
+  ],
+  [
+    "event_MANTIS_GAMBLE_c2_choice",
+    "Cược 50 phế liệu vào chiến binh sơn màu xanh."
+  ],
+  [
+    "event_MANTIS_GAMBLE_c2_text",
+    "Bạn theo dõi qua màn hình khi hai Bọ Ngựa non bị đưa ra đấu với nhau."
+  ],
+  [
+    "event_MANTIS_GAMBLE_c3_choice",
+    "Cược 50 phế liệu vào chiến binh sơn màu đỏ."
+  ],
+  [
+    "event_MANTIS_GAMBLE_text",
+    "Điểm này hiện là nơi đậu của một tàu giải trí Bọ Ngựa: nơi có nhà thổ và đấu trường cho các chiến binh xả hơi. Sau khi quét kho hàng của bạn, chúng cho biết bạn đủ điều kiện tham gia một cuộc đỏ đen lớn."
+  ],
+  [
+    "text_MANTIS_CIVILIAN_1",
+    "Một tàu Bọ Ngựa lướt vụt qua màn hình quan sát của bạn, vũ khí và động cơ chạy hết công suất. Một đốm nhỏ trên màn hình cảm biến đánh dấu con mồi của nó."
+  ],
+  [
+    "text_MANTIS_CIVILIAN_2",
+    "Bạn trông thấy một tàu Bọ Ngựa đang săn mồi ở đằng xa."
+  ],
+  [
+    "text_MANTIS_CIVILIAN_3",
+    "Một tàu Bọ Ngựa đang giao chiến với tàu dân sự gọi cho bạn. Tia lửa bắn khắp buồng lái khi hắn hét: \"Đừng xen vào, đồ loài Người! Không thì đến lượt ngươi!\""
+  ],
+  [
+    "text_MANTIS_CIVILIAN_4",
+    "Cảm biến tại đây phát hiện hai tàu đang giao chiến dữ dội. Có vẻ tàu quân sự Bọ Ngựa chắc chắn sẽ hạ được con mồi."
+  ],
+  [
+    "text_MANTIS_CIVILIAN_5",
+    "Bạn nhận được lời cầu cứu từ một tàu dân sự. Nó đang bị tàu Bọ Ngựa truy đuổi!"
+  ],
+  [
+    "text_MANTIS_CIVILIAN_AVOID_1",
+    "Tàu dân sự vừa bốc khói vừa chật vật bay tiếp. Bạn hướng mắt về tương lai."
+  ],
+  [
+    "text_MANTIS_CIVILIAN_AVOID_2",
+    "Tiếng Động Cơ FTL khởi động gần như át hẳn những tiếng nổ. Gần như thôi."
+  ],
+  [
+    "text_MANTIS_CIVILIAN_AVOID_3",
+    "Bạn để họ đi qua và cố không nghĩ đến chuyện đó."
+  ],
+  [
+    "text_MANTIS_FIGHT_CHOICE_1",
+    "Bạn bắt gặp một cảnh hiếm thấy: một tàu Bọ Ngựa dường như chưa nhận ra bạn."
+  ],
+  [
+    "text_MANTIS_FIGHT_CHOICE_2",
+    "Hiếm khi nào bạn thấy Bọ Ngựa trước khi chúng thấy bạn như lần này."
+  ],
+  [
+    "text_MANTIS_FIGHT_CHOICE_3",
+    "Khi thấy chiến hạm Bọ Ngựa đang phục kích tại tọa độ dự định của bạn, thủy thủ đoàn thở phào vì tàu đã nhảy lệch khỏi đó một quãng."
+  ],
+  [
+    "text_MANTIS_FIGHT_CHOICE_4",
+    "Bạn nghe lỏm liên lạc của Bọ Ngựa: \"Sai, ta giết được nhiều kẻ thuộc loài Người hơn!\" Bạn nuốt nước bọt đánh ực, nhưng may thay chúng vẫn chưa thấy bạn."
+  ],
+  [
+    "text_MANTIS_FIGHT_CHOICE_5",
+    "Bạn nghe lỏm liên lạc của Bọ Ngựa: \"Tên bên phải bắt đầu thối rồi. Hạ hắn xuống. Cắt ngón tay hắn đi. Tống hắn ra cửa khoang khí.\" Chắc chắn chúng chẳng có vẻ thân thiện..."
+  ],
+  [
+    "text_MANTIS_FIGHT_CHOICE_6",
+    "Bạn nghe lỏm liên lạc của Bọ Ngựa: \"Đồng ý. Tàu tiếp theo đến lượt ngươi. Đi săn vui vẻ.\" Chúng vẫn chưa thấy bạn."
+  ]
+]

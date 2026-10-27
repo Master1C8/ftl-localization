@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "status": "clean",
+  "locale": "el",
+  "job": "review-el-remaining-20261026",
+  "actualLaunchJob": "review_el_remaining",
+  "reviewerIdentity": "Independent continuation reviewer / session 01a17755-991b-7022-938e-bad466e80ea3 / gpt-6.1-sol high. Retains distinct earlier review-el-priority-004 session 01a175e6-56eb-7e32-b6fa-2ca4fd6de5f2 and original independent history; author repair-el-003 is separate.",
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "high",
+  "updatedAt": "2026-10-26T08:40:21.205056+00:00",
+  "sourceUnits": 5496,
+  "authorFullSemanticReviewedUnits": 5496,
+  "assignedClosureUnits": 2275,
+  "assignmentKind": "exact-correction-delta-plus-mandatory-regressions",
+  "currentClosureUnits": 3393,
+  "independentReviewedUnits": 2275,
+  "independentRemainingUnits": 0,
+  "mandatoryRegressionReviewedUnits": 2005,
+  "mandatoryRegressionUnits": 2005,
+  "changedIdsReviewedUnits": 44,
+  "changedIdsUnits": 44,
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "glossarySha256": "8e08bad585c56633382122e96cb34698c85b51701c5240f46b44e21a698863a0",
+  "sourceGlossarySha256": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7",
+  "artifactManifest": "localization/el/generated-runs/52a4de61339ae86bc97e2c914f8986a3879f4a9ff9485c08041a742d9fc1121f/manifest.json",
+  "artifactManifestSha256": "3d731069a0c328ae79a8ad60dbd6db91ff11202908999a4118a1c88603da20a5",
+  "artifactCorpusSha256": "d4f57c15d7b8d049b463d98593e256e4a2580f0f926997bf7c5b8a3c9cc7122d",
+  "closureManifestSha256": "8e47e6c3c0573d2027abaf53fb6468ab51dba89636e322650cd9d866b0cfab96",
+  "closureIdsSha256": "8d03d728ddb103905b1bfd2b5893daf74baeb0e6c95f6bc926efe92cb46dbab2",
+  "deltaIdsSha256": "99ff7b10bb79a9febe434e3d67b5f82279357b3567d612baa59a804f0d9ace99",
+  "reviewRowsSha256": "7a747a1f0ab24768a09fb59a3ac46937dcf4b8351bb6aedbd6940add905fcc2a",
+  "reviewedIds": "localization/el/audit/independent-001/delta-002/reviewed-ids.txt",
+  "reviewedIdsSha256": "99ff7b10bb79a9febe434e3d67b5f82279357b3567d612baa59a804f0d9ace99",
+  "unreadIds": "localization/el/audit/independent-001/delta-002/unread-ids.txt",
+  "unreadIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "evidenceDirectory": "localization/el/audit/independent-001/delta-002",
+  "receiptManifestSha256": "6c6ac4f014d28051cf4b4444855a3fe4899876c434706d75f3509055997b56d3",
+  "proposals": "localization/el/audit/independent-001/delta-002/proposals.json",
+  "proposalsSha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "proposalCount": 0,
+  "unresolvedFindings": [],
+  "knownSourceFindings": [
+    {
+      "id": "EL-SOURCE-001",
+      "affectedSourceIds": [
+        "data/blueprints.xml#/FTL[1]/weaponBlueprint[3]/tooltip[1]/text()"
+      ],
+      "sourceEvidence": "Tooltip describes small breach chance while weapon XML sets zero.",
+      "controlEvidence": "ARTILLERY_BOSS_3: <breachChance>0</breachChance>; target faithfully retains small chance.",
+      "disposition": "Preserve pinned English meaning and exact XML controls. Nonblocking for independent text review under the owner-approved text-only scope; no silent English/gameplay repair.",
+      "evidence": "localization/el/preparation/known-source-findings-009.json",
+      "evidenceSha256": "4b8963f48f7065a1d7c34b1917d0fb122c3e117902e5bf04036df45c5a3c45d6",
+      "runtime": "not-run"
+    },
+    {
+      "id": "EL-SOURCE-002",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[43]/text()"
+      ],
+      "sourceEvidence": "English says taking down wing leader before the XML loads a hostile ship.",
+      "controlEvidence": "OVERRIDE_FEDERATION_BASE_ASSIST third event loads REBEL_FEDERATION_PDS hostile=true and PDS target=enemy; target retains neutral εξουδετερώνοντας rather than inventing timing/gameplay repair.",
+      "disposition": "Preserve pinned English meaning and exact XML controls. Nonblocking for independent text review under the owner-approved text-only scope; no silent English/gameplay repair.",
+      "evidence": "localization/el/preparation/known-source-findings-009.json",
+      "evidenceSha256": "4b8963f48f7065a1d7c34b1917d0fb122c3e117902e5bf04036df45c5a3c45d6",
+      "runtime": "not-run"
+    },
+    {
+      "id": "EL-SOURCE-003",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[205]/text()",
+        "data/text_events.xml#/FTL[1]/text[765]/text()",
+        "data/text_events.xml#/FTL[1]/text[2465]/text()"
+      ],
+      "sourceEvidence": "Pinned English begins direct quotations without a closing quotation mark in these complete display fields.",
+      "controlEvidence": "Scalar display fields and all original quote states/branches preserved; no parser control changed.",
+      "disposition": "Preserve pinned English meaning and exact XML controls. Nonblocking for independent text review under the owner-approved text-only scope; no silent English/gameplay repair.",
+      "evidence": "localization/el/preparation/known-source-findings-009.json",
+      "evidenceSha256": "4b8963f48f7065a1d7c34b1917d0fb122c3e117902e5bf04036df45c5a3c45d6",
+      "runtime": "not-run"
+    },
+    {
+      "id": "EL-SOURCE-004",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[863]/text()"
+      ],
+      "sourceEvidence": "The station investigation text calls the interior a ship.",
+      "controlEvidence": "STATION_SICK_DRONE_LIST event 3: drone-based station investigation, reward and consumed drone part retained; source onboard-the-ship wording remains.",
+      "disposition": "Preserve pinned English meaning and exact XML controls. Nonblocking for independent text review under the owner-approved text-only scope; no silent English/gameplay repair.",
+      "evidence": "localization/el/preparation/known-source-findings-009.json",
+      "evidenceSha256": "4b8963f48f7065a1d7c34b1917d0fb122c3e117902e5bf04036df45c5a3c45d6",
+      "runtime": "not-run"
+    },
+    {
+      "id": "EL-SOURCE-005",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[1531]/text()",
+        "data/text_events.xml#/FTL[1]/text[1536]/text()"
+      ],
+      "sourceEvidence": "Automated seller says allowance has been consumed in a branch that still grants an emergency fuel reward.",
+      "controlEvidence": "FUEL_SELLER_DISTRESS c1 contains autoReward LOW fuel_only; wording and control both retained.",
+      "disposition": "Preserve pinned English meaning and exact XML controls. Nonblocking for independent text review under the owner-approved text-only scope; no silent English/gameplay repair.",
+      "evidence": "localization/el/preparation/known-source-findings-009.json",
+      "evidenceSha256": "4b8963f48f7065a1d7c34b1917d0fb122c3e117902e5bf04036df45c5a3c45d6",
+      "runtime": "not-run"
+    },
+    {
+      "id": "EL-SOURCE-006",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[1935]/text()",
+        "data/text_events.xml#/FTL[1]/text[1936]/text()",
+        "data/text_events.xml#/FTL[1]/text[1939]/text()"
+      ],
+      "sourceEvidence": "Choice says destroy the rescued scout, while its outcome strips the ship and leaves crew hoping for help.",
+      "controlEvidence": "PIRATE_BRIBER_WIN first event c1 and following text are preserved without changing choice or outcome.",
+      "disposition": "Preserve pinned English meaning and exact XML controls. Nonblocking for independent text review under the owner-approved text-only scope; no silent English/gameplay repair.",
+      "evidence": "localization/el/preparation/known-source-findings-009.json",
+      "evidenceSha256": "4b8963f48f7065a1d7c34b1917d0fb122c3e117902e5bf04036df45c5a3c45d6",
+      "runtime": "not-run"
+    },
+    {
+      "id": "EL-SOURCE-007",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[2249]/text()"
+      ],
+      "sourceEvidence": "deadCrew outcome describes injured and dying Zoltan being captured.",
+      "controlEvidence": "ROCK_ZOLTAN_HELP_ZOLTAN deadCrew grants HIGH standard; preserve custody wording and exact outcome binding.",
+      "disposition": "Preserve pinned English meaning and exact XML controls. Nonblocking for independent text review under the owner-approved text-only scope; no silent English/gameplay repair.",
+      "evidence": "localization/el/preparation/known-source-findings-009.json",
+      "evidenceSha256": "4b8963f48f7065a1d7c34b1917d0fb122c3e117902e5bf04036df45c5a3c45d6",
+      "runtime": "not-run"
+    },
+    {
+      "id": "EL-SOURCE-008",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[2411]/text()"
+      ],
+      "sourceEvidence": "Automated ship deadCrew branch describes no life signs on a pirate ship.",
+      "controlEvidence": "REBEL_AUTO_CIVILIAN auto_blueprint=SHIPS_AUTO has deadCrew text and SAVE_CIVILIAN_LIST continuation; both preserved.",
+      "disposition": "Preserve pinned English meaning and exact XML controls. Nonblocking for independent text review under the owner-approved text-only scope; no silent English/gameplay repair.",
+      "evidence": "localization/el/preparation/known-source-findings-009.json",
+      "evidenceSha256": "4b8963f48f7065a1d7c34b1917d0fb122c3e117902e5bf04036df45c5a3c45d6",
+      "runtime": "not-run"
+    },
+    {
+      "id": "TH-SOURCE-001",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[1585]/text()",
+        "data/text_events.xml#/FTL[1]/text[1586]/text()",
+        "data/text_events.xml#/FTL[1]/text[1587]/text()",
+        "data/text_events.xml#/FTL[1]/text[1588]/text()",
+        "data/text_events.xml#/FTL[1]/text[1589]/text()",
+        "data/text_events.xml#/FTL[1]/text[1590]/text()",
+        "data/text_events.xml#/FTL[1]/text[1591]/text()"
+      ],
+      "sourceEvidence": "The pinned XML uses modifyPursuit +1 for FUEL_FLEET_DISTRESS and -1 for FUEL_FLEET_DELAY; source text variants describe tracking difficulty/delay. Native engine interpretation and reachability were not run.",
+      "controlEvidence": "The pinned XML uses modifyPursuit +1 for FUEL_FLEET_DISTRESS and -1 for FUEL_FLEET_DELAY; source text variants describe tracking difficulty/delay. Native engine interpretation and reachability were not run.",
+      "disposition": "Keep the canonical English meaning and all original XML controls, signs and branch identities. This is a recorded source/engine uncertainty, not permission to reverse target wording or repair the game. Faithful text is not blocked solely by this known source uncertainty.",
+      "evidence": "localization/el/preparation/known-source-findings-009.json",
+      "evidenceSha256": "4b8963f48f7065a1d7c34b1917d0fb122c3e117902e5bf04036df45c5a3c45d6",
+      "runtime": "not-run"
+    },
+    {
+      "id": "EL-INDEPENDENT-SOURCE-001",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[1227]/text()"
+      ],
+      "sourceEvidence": "\"To minimize their impact on our people, we would like you to give them your flight path out of our sector. We would like to remain civil and are willing to pay you in 'scrap' for the increased danger it poses.",
+      "sourceSha256": "e04d44635a4e3ec06e17fe089e29d830ddbd025cb7c94b3d970df3d0134226f8",
+      "controlEvidence": "resource-inspection/source-data/data/text_events.xml:1244, text name=event_CRYSTAL_REQUEST_c1_text, opens a double quotation mark but closes the XML text field without a closing quotation mark. Parser field and branch are intact; target preserves the source quotation state.",
+      "sourceFileSha256": "a2b406e681a3ec85fc842b2c5aba9c6bd50e0b901b8c445926f627f0adfef03f",
+      "disposition": "Preserve pinned English and authored target; source quotation anomaly is visible to coordinator but does not block independent text review by itself. No source or target repair requested.",
+      "runtime": "not-run"
+    },
+    {
+      "id": "EL-INDEPENDENT-SOURCE-002",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[1624]/text()"
+      ],
+      "sourceEvidence": "A nearby settlement sends a small ship in your direction. It keeps its distance and hails you, \"We can give you fuel for a price. Just don't even think of doing anything rash. We've got a teleporter at our base and a squad ready to defend us.",
+      "sourceSha256": "99c14892fa65975d960542bd2a4add19165bcfbc7a82ad5dcd97393fa79d6218",
+      "controlEvidence": "resource-inspection/source-data/data/text_events.xml:1645 text_FUEL_TRADER_TEXT_LIST_3 opens a quote after hails you but has no closing quote before </text>. Target faithfully retains the quotation state.",
+      "sourceFileSha256": "a2b406e681a3ec85fc842b2c5aba9c6bd50e0b901b8c445926f627f0adfef03f",
+      "disposition": "Preserve pinned English and current target; source punctuation uncertainty remains visible, no target fix requested and no text-review blocker by itself.",
+      "runtime": "not-run",
+      "reviewJob": "review-el-002"
+    },
+    {
+      "id": "EL-INDEPENDENT-SOURCE-003",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[994]/text()"
+      ],
+      "sourceEvidence": "The ship emitting the distress beacon messages you, \"Sorry to bother you, but we're out of fuel and can't get out of this barren sector. Could you help us out?",
+      "sourceSha256": "5ede0b1d466af61ec41e5ee1e9adc808bc4141566824a79a560cb60d2ff65bb1",
+      "controlEvidence": "resource-inspection/source-data/data/text_events.xml:1007 text_FRIENDLY_BEACON_5 opens a quotation but closes the XML text field without a closing quotation mark. Current target preserves that quotation state; scalar XML and branch remain intact.",
+      "sourceFileSha256": "a2b406e681a3ec85fc842b2c5aba9c6bd50e0b901b8c445926f627f0adfef03f",
+      "disposition": "Preserve pinned English meaning and exact controls. Source punctuation anomaly remains explicit; nonblocking for text-only review by itself. No target or source repair requested.",
+      "runtime": "not-run",
+      "reviewJob": "review-el-004"
+    }
+  ],
+  "passComplete": true,
+  "independentAcceptance": "clean: exact unchanged diff-002 delta 2275/2275, all 2005 mandatory regressions, all 44 changed fields; retained prior independent and complete author semantic evidence verified. Static text editorial acceptance only.",
+  "closureRecipe": {
+    "mechanicalReproduction": "passed: read-only current selector reproduced exactly 44 changes, 3393 closure, 244 new closure, 2275 exact delta; all 588 immutable component hashes verified.",
+    "semanticDependencyCompleteness": "Clean: containing exchanges, nearest incoming consumers, outgoing text-free bridges, source/old/new repetitions and bounded engine-agency, friend, male-human and weak-recipient families retained and reviewed with all mandatory regressions. All 797 current literal context roots have verified actual independent or exact unchanged original context receipts. No missing dependency or full-restart event found.",
+    "retainedEvidence": "Original3149 independent reads preserved;3116 unchanged target receipts applicable. Unchanged51 dynamic assemblies retained; no changed template/binding."
+  },
+  "preflight": {
+    "validate": "passed",
+    "decisions-check": "passed",
+    "build": "passed: current adapter private build is byte-identical to canonical manifest and all 19 outputs",
+    "verify-export": "passed",
+    "inputFingerprint": "52a4de61339ae86bc97e2c914f8986a3879f4a9ff9485c08041a742d9fc1121f",
+    "logsDirectory": "localization/el/audit/independent-001/delta-002",
+    "executionBoundary": "All build writes within audit/independent-001/delta-002/final-static/el; canonical authored inputs, generated selection and technical-status untouched.",
+    "evidence": "localization/el/audit/independent-001/delta-002/final-static-gates.json"
+  },
+  "nextClosureOrdinal": null,
+  "nextDeltaOrdinal": null,
+  "nextSourceIndex": null,
+  "nextId": null,
+  "nextAlias": null,
+  "nextAction": "Coordinator verify final receipts, create requested final static package if required, and commit/integrate through canonical main. No further Greek target correction or delta read is required on these unchanged hashes. Native/rendering/installation/release checks remain not-run.",
+  "runtime": "not-run",
+  "visual": "not-run",
+  "fonts": "not-run",
+  "textures": "excluded",
+  "installation": "not-run",
+  "release": "not-run",
+  "usage": {
+    "input": null,
+    "cachedInput": null,
+    "output": null,
+    "total": null,
+    "reviewerSession": "01a17755-991b-7022-938e-bad466e80ea3",
+    "reason": "Parent coordinator will collect actual nonoverlapping session telemetry; no estimates or zero substitution."
+  },
+  "modelVerification": "localization/el/audit/independent-001/delta-002/continuation-verification-20261026.json",
+  "continuation": {
+    "previousPacket": "diff-001",
+    "previousActuallyReadUnits": 3149,
+    "unchangedPriorTargetReadsRetained": 3116,
+    "newActualDeltaReads": 2275,
+    "sameFrozenInput": true,
+    "fullRestartRequired": false,
+    "previousResultPreserved": "localization/el/audit/independent-001/delta-002/intake-review-result.json",
+    "verifiedPreviouslyUnreportedDeltaReads": 340,
+    "currentSessionActualDeltaReads": 1185,
+    "priorDeltaReadsVerified": 1090,
+    "priorFullIndependentClosureUnits": 3149,
+    "currentUnionIndependentClosureUnits": 3393
+  },
+  "actualContextRootsReviewed": 314,
+  "applicableContextRootsReviewed": 797,
+  "applicableContextEvidence": "localization/el/audit/independent-001/delta-002/applicable-context-evidence.json",
+  "applicableContextEvidenceSha256": "17348533e2bb6b68793a24d0a69b188b3e91b5c61fe13c7ea06264f286268158",
+  "finalStaticGateEvidence": "localization/el/audit/independent-001/delta-002/final-static-gates.json",
+  "finalStaticGateEvidenceSha256": "057513528cb2a6522fa17092eb2afecbf4c3bf52dc9987b46810a706bcc77132"
+}

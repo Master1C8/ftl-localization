@@ -1,0 +1,66 @@
+[
+  [
+    "text_STORE_CRYSTAL_1",
+    "Dorazíte do oblasti plné krystalínských lodí a stanic. Hned se vám ozve někdo z obchodníků: „Jste zvenčí, že? To je skvělá příležitost pro nás oba! Máte něco, co byste chtěli prodat nebo vyměnit?“"
+  ],
+  [
+    "text_STORE_CRYSTAL_2",
+    "„Á! Zdravím, mimozemšťané,“ pronese obtloustlá krystalická bytost na obrazovce. „Doufám už dlouho, že na někoho z vás narazím. Sbírám mimozemské artefakty a věřím, že byste mohli mít nějaké vybavení na výměnu!“"
+  ],
+  [
+    "text_STORE_CRYSTAL_3",
+    "Dorazíte do obchodního střediska a najdete obchod ochotný navázat s vámi spojení. „S vaším druhem dosud nemám obchodní zkušenosti, ale třeba bychom se mohli dohodnout na nějaké výměně.“"
+  ],
+  [
+    "text_STORE_CRYSTAL_4",
+    "Zachytíte vysílání, ale zdá se značně zkreslené. Nakonec pochopíte, že jde o reklamu na obchod s vybavením. „Omluva,“ řekne prodavač, když se vám ho konečně podaří dostat na obrazovku. „Dlouhý čas od použití univerzální překladač ne nutný. Prosím, kupovat, kupovat!“"
+  ],
+  [
+    "text_STORE_CRYSTAL_5",
+    "Dorazíte do obchodního střediska a najdete obchod ochotný navázat s vámi spojení. „S vaším druhem dosud nemám obchodní zkušenosti, ale třeba bychom mohli domluvit tak druh výměny?“"
+  ],
+  [
+    "text_STORE_CRYSTAL_6",
+    "Zachytíte vysílání, ale zdá se značně zkreslené. Nakonec pochopíte, že jde o reklamu na obchod s vybavením. „Omluva,“ řekne prodavač, když se vám ho konečně podaří dostat na obrazovku. „Dlouhý čas od použití univerzální překladač nutný. Prosím, kupovat, kupovat!“"
+  ],
+  [
+    "event_ENGI_SEX_SHIP_DONE_text",
+    "Zřejmě jste přerušili jakési „splynutí“ dvou lodí, které z dílů jedna druhé stavěly nové plavidlo. Engi ve skutečnosti nebyli nepřátelští, jejich zaměřovací počítače jen ještě nedokončily kalibraci. Teď už s tím nic nenaděláte. Pozůstatky necháte přeživší lodi."
+  ],
+  [
+    "event_ENGI_SEX_c1_choice",
+    "Pokusit se lodím pomoci tím, že je od sebe odtrhnete."
+  ],
+  [
+    "event_ENGI_SEX_c1_text",
+    "K vašemu překvapení jedno z plavidel engi zaútočí! Jedna loď se oddělí, kupodivu stále docela neporušená, a zahájí palbu. Zdá se, že vás z nějakého důvodu vyhodnotila jako nepřítele!"
+  ],
+  [
+    "event_ENGI_SEX_c2_choice",
+    "Nevšímat si poškozených plavidel."
+  ],
+  [
+    "event_ENGI_SEX_c3_c1_text",
+    "Rozhodnete se nechat obě lodě engi... jejich „záležitostem“. Po vyptávání engi z vaší posádky však přece jen posbíráte z okolí, co se dá ze šrotu zachránit, i když si při tom připadáte trochu nepatřičně."
+  ],
+  [
+    "event_ENGI_SEX_c3_choice",
+    "(Posádka engi) Nechat engi z vaší posádky kontaktovat plavidlo a posoudit škody."
+  ],
+  [
+    "event_ENGI_SEX_c3_text",
+    "Engi z vaší posádky odmítne. Trhanou směsí přídavných a podstatných jmen, doplněnou několika názornými hologramy, vysvětlí, že lodě... jedna druhou využívají k tomu, aby ve volném překladu „dosáhly spojení“. Z nějakého důvodu zní toto splynutí lodní hmoty trapně a důvěrně."
+  ],
+  [
+    "event_ENGI_SEX_text",
+    "To, co vypadalo jako jediná poškozená loď, jsou ve skutečnosti dvě lodě, které do sebe narazily... Všude se míhají komunikační signály a jsou patrné škody; těžko říct, co se stalo. Ta plavidla vypadají jako... lodě engi? Zdá se, že je náraz zaklínil do sebe a nemohou se vyprostit."
+  ],
+  [
+    "ship_ENGI_SEX_SHIP_deadCrew_text",
+    "Po vyřazení lodi se vám zbývající loď engi horečně ozývá a vysvětluje situaci."
+  ],
+  [
+    "ship_ENGI_SEX_SHIP_destroyed_text",
+    "Po zničení lodi se vám zbývající loď engi horečně ozývá a vysvětluje situaci."
+  ]
+]

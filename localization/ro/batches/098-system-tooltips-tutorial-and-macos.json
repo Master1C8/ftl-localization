@@ -1,0 +1,278 @@
+[
+  [
+    "tooltip_oxygen",
+    "Oxigen: Reface rezerva de oxigen a navei."
+  ],
+  [
+    "tooltip_doors",
+    "Uși: Permite deschiderea/închiderea ușilor de la distanță."
+  ],
+  [
+    "tooltip_doors_touch",
+    "Uși: Permite deschiderea/închiderea ușilor de la distanță. Pe nava ta, atinge ușile individual sau trage peste mai multe pentru a le deschide ori închide."
+  ],
+  [
+    "tooltip_shields",
+    "Scuturi: Menține scuturile care blochează proiectilele. Deservirea de către echipaj mărește viteza de reîncărcare a scuturilor."
+  ],
+  [
+    "tooltip_pilot",
+    "Pilotaj: Necesită un membru al echipajului pentru eschivă în luptă sau salt."
+  ],
+  [
+    "tooltip_engines",
+    "Motoare: Încarcă propulsorul FTL și asigură eschiva. Deservirea de către echipaj mărește șansa de eschivă."
+  ],
+  [
+    "tooltip_sensors",
+    "Senzori: Permite vizualizarea tuturor încăperilor și a informațiilor despre navele inamice."
+  ],
+  [
+    "tooltip_medbay",
+    "Infirmerie: Vindecă membrii echipajului aflați în infirmerie"
+  ],
+  [
+    "tooltip_weapons",
+    "Arme: Fă clic pe o armă pentru a o încărca și a trage. Deservirea de către echipaj reduce timpul de încărcare."
+  ],
+  [
+    "tooltip_weapons_touch",
+    "Arme: Atinge o armă pentru a o încărca și a trage. Deservirea de către echipaj reduce timpul de încărcare."
+  ],
+  [
+    "tooltip_drones",
+    "Drone: Alimentează roboți automați pentru atac și apărare."
+  ],
+  [
+    "tooltip_teleporter",
+    "Teleportor: Trimite membrii echipajului din camera teleportorului să abordeze nave inamice."
+  ],
+  [
+    "tooltip_cloaking",
+    "Camuflaj: Dispari parțial într-o altă dimensiune, obținând +60 la eschivă și oprind temporar încărcarea și țintirea armelor inamice."
+  ],
+  [
+    "tooltip_artillery",
+    "Artilerie: Trage automat o rază care provoacă 1 unitate de daune și străpunge toate scuturile."
+  ],
+  [
+    "tooltip_powerTotal",
+    "Reactor: Energie nefolosită a reactorului, disponibilă pentru alimentarea sistemelor tale."
+  ],
+  [
+    "tooltip_battery",
+    "Baterie: Activeaz-o pentru a mări temporar energia disponibilă a reactorului."
+  ],
+  [
+    "tooltip_clonebay",
+    "Cameră de clonare: Clonează automat orice membru mort al echipajului."
+  ],
+  [
+    "tooltip_mind",
+    "Control mental: Transformă temporar inamicii în aliați."
+  ],
+  [
+    "tooltip_hacking",
+    "Piratare: Blochează încăperea unui sistem, perturbând periodic sistemul și asomând echipajul."
+  ],
+  [
+    "tooltip_oxygen_enemy",
+    "Oxigen: Reface rezerva de oxigen a navei inamice."
+  ],
+  [
+    "tooltip_doors_enemy",
+    "Uși: Alimentează ușile blindate inamice, întârziind deplasarea echipei de abordaj."
+  ],
+  [
+    "tooltip_shields_enemy",
+    "Scuturi: Alimentează scuturile inamice care blochează proiectilele."
+  ],
+  [
+    "tooltip_pilot_enemy",
+    "Pilotaj: Dacă este funcțional și deservit de un membru al echipajului, inamicul îți poate evita focurile."
+  ],
+  [
+    "tooltip_engines_enemy",
+    "Motoare: Încarcă propulsorul FTL inamic și asigură eschiva."
+  ],
+  [
+    "tooltip_sensors_enemy",
+    "Senzori: Fără funcționalitate pentru inamic."
+  ],
+  [
+    "tooltip_medbay_enemy",
+    "Infirmerie: Vindecă membrii echipajului inamic."
+  ],
+  [
+    "tooltip_weapons_enemy",
+    "Arme: Alimentează armele inamicului."
+  ],
+  [
+    "tooltip_weapons_touch_enemy",
+    "Arme: Alimentează armele inamicului. Distruge sistemul pentru a le opri focul."
+  ],
+  [
+    "tooltip_drones_enemy",
+    "Drone: Alimentează dronele inamicului. Distruge sistemul pentru a le opri."
+  ],
+  [
+    "tooltip_teleporter_enemy",
+    "Teleportor: Inamicul îl folosește pentru a teleporta intruși pe nava ta."
+  ],
+  [
+    "tooltip_cloaking_enemy",
+    "Camuflaj: Cât timp este folosit, armele tale nu se pot încărca, iar eschiva inamicului crește cu 60."
+  ],
+  [
+    "tooltip_artillery_enemy",
+    "Artilerie: Alimentează o singură armă puternică."
+  ],
+  [
+    "tooltip_battery_enemy",
+    "Baterie: Oferă temporar energie inamicului."
+  ],
+  [
+    "tooltip_clonebay_enemy",
+    "Cameră de clonare: Va clona automat orice membru al echipajului pe care îl ucizi, readucându-l la viață ca să lupte din nou!"
+  ],
+  [
+    "tooltip_mind_enemy",
+    "Control mental: Poate prelua temporar controlul echipajului tău. Distruge sistemul pentru a împiedica acest lucru."
+  ],
+  [
+    "tooltip_hacking_enemy",
+    "Piratare: Lansează o dronă de piratare care poate dezactiva temporar un sistem."
+  ],
+  [
+    "tooltip_hull",
+    "Integritatea actuală a cocii. Dacă scade la zero, nava este distrusă."
+  ],
+  [
+    "tooltip_droneCount",
+    "Numărul componentelor de dronă. Folosirea unei drone consumă o componentă de dronă."
+  ],
+  [
+    "tooltip_fuelCount",
+    "Cantitatea de combustibil. Fiecare salt consumă o unitate de combustibil."
+  ],
+  [
+    "tooltip_missileCount",
+    "Numărul rachetelor. Unele arme consumă o rachetă când trag."
+  ],
+  [
+    "tooltip_scrapCount",
+    "Cantitatea actuală de fier vechi"
+  ],
+  [
+    "tooltip_FTLButton",
+    "Deschide harta stelară pentru a alege destinația saltului."
+  ],
+  [
+    "tooltip_jump_noPiloting",
+    "Sistemul tău de pilotaj trebuie să fie funcțional pentru a efectua un salt."
+  ],
+  [
+    "tooltip_jump_noCrew",
+    "Trebuie să ai un membru al echipajului la sistemul de pilotaj pentru a efectua un salt."
+  ],
+  [
+    "tooltip_jump_noEngines",
+    "Sistemul tău de motoare trebuie să fie funcțional pentru a efectua un salt."
+  ],
+  [
+    "tooltip_jump_noFuel",
+    "Nu poți efectua un salt când nu mai ai combustibil."
+  ],
+  [
+    "tooltip_shieldDisplay",
+    "Starea actuală a scuturilor."
+  ],
+  [
+    "tooltip_evadeDisplay",
+    "Eschivă: Șansa procentuală ca focurile care se apropie să-ți rateze nava. Este determinată de nivelul de energie al motoarelor."
+  ],
+  [
+    "tooltip_oxygenDisplay",
+    "Oxigen: Nivelul mediu de oxigen din navă. Majoritatea membrilor echipajului au nevoie de oxigen pentru a trăi. Sistemul de oxigen îl va reface dacă este alimentat."
+  ],
+  [
+    "tooltip_energyShieldDisplay",
+    "Scut energetic Zoltan: Va bloca complet daunele primite de la orice tip de armă."
+  ],
+  [
+    "tooltip_asteroids",
+    "Te afli într-un câmp de asteroizi. Asteroizii îți vor lovi periodic nava."
+  ],
+  [
+    "tooltip_sun",
+    "Te afli prea aproape de o stea. Erupțiile solare vor incendia nava. Scuturile vor reduce efectul."
+  ],
+  [
+    "tooltip_nebula",
+    "Te afli într-o nebuloasă. Senzorii tăi nu vor funcționa, dar flota rebelă va înainta mai încet spre tine."
+  ],
+  [
+    "tooltip_storm",
+    "În această parte a nebuloasei are loc o furtună de plasmă. Reactorul principal poate funcționa doar la jumătate din capacitate."
+  ],
+  [
+    "tooltip_pulsar",
+    "Te afli în apropierea unui pulsar. Unde periodice de energie electromagnetică îți vor perturba sistemele."
+  ],
+  [
+    "tooltip_PDS_FLEET",
+    "Bateriile antinavă ale flotei te țintesc."
+  ],
+  [
+    "tooltip_PDS_PLAYER",
+    "O baterie antinavă de pe planetă te țintește."
+  ],
+  [
+    "tooltip_PDS_ENEMY",
+    "O baterie antinavă de pe planetă îți țintește inamicii."
+  ],
+  [
+    "tooltip_PDS_ALL",
+    "O baterie antinavă de pe planetă trage asupra tuturor navelor din zonă."
+  ],
+  [
+    "tooltip_map_wait",
+    "Așteaptă sosirea ajutoarelor."
+  ],
+  [
+    "tooltip_map_distress",
+    "Activarea balizei de ajutor ar putea mări șansele să te găsească cineva, dar nu se știe cine te va găsi primul."
+  ],
+  [
+    "tooltip_rename",
+    "Fă clic pentru a redenumi"
+  ],
+  [
+    "tooltip_subsystems",
+    "Subsistemele sunt alimentate gratuit cât timp sunt funcționale."
+  ],
+  [
+    "tutorial_SHIP_INTRO_1",
+    "Nava ta, Vânturelul, este elementul central al ecranului obișnuit de joc."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_6",
+    "Acum că motoarele sunt reparate și incendiile stinse, ar trebui să facem un salt FTL la următoarea destinație. Dacă nu ai un pilot la post în acest moment, ar fi bine să trimiți un membru al echipajului la cârmă."
+  ],
+  [
+    "tutorial_UPGRADES_1_2_PC",
+    "Fă CLIC STÂNGA pe sistemul de arme pentru a-l îmbunătăți. Apoi fă clic pe ACCEPTĂ pentru a închide ecranul de îmbunătățiri."
+  ],
+  [
+    "MACOSX_INIT_ERROR_TEXT",
+    "%s nu a putut porni."
+  ],
+  [
+    "MACOSX_ERROR_TITLE",
+    "Eroare"
+  ],
+  [
+    "MACOSX_FRIENDLY_ERROR_TITLE",
+    "Ne pare rău!"
+  ]
+]

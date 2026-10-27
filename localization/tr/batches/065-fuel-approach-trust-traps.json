@@ -1,0 +1,21 @@
+[
+ ["event_FUEL_APPROACH_ACCEPT_LIST_1_text", "Geminize yaklaşıp biraz yakıt boşaltıyorlar: \"Bir daha yakıtsız kalmamaya çalışın. Tehlikeli zamanlar bunlar; karşınıza kimin çıkabileceğini kim bilir.\""],
+ ["event_FUEL_APPROACH_ACCEPT_LIST_2_c1_choice", "Seve seve ticaret yapın."],
+ ["event_FUEL_APPROACH_ACCEPT_LIST_2_c2_choice", "Saygıyla reddedin."],
+ ["event_FUEL_APPROACH_ACCEPT_LIST_2_text", "Yaklaşıp geminize yanaşıyorlar. Gemiye gelince bir teklif sunuyorlar."],
+ ["event_FUEL_APPROACH_ACCEPT_LIST_3_text", "Gemileri sizinkinin yanına gelirken kaptanları devam ediyor: \"Evet, elbette yardım edeceğiz... Sizi o güzel geminizden kurtarmaya yardım edeceğiz!\" Sensörler gizli bir ışınlayıcının etkinleştirildiğini tespit ediyor. Gemimize baskın yapıldı!"],
+ ["event_FUEL_APPROACH_ACCEPT_LIST_4_text", "Yaklaşırken silahlarına güç verildiğini tespit ediyorsunuz. Görünüşe göre niyetleri düşmanca!"],
+ ["event_FUEL_APPROACH_DECLINE_LIST_1_text", "\"Size zarar vermek istemediğimize emin olabilirsiniz. Bakın, bir nakliye aracıyla biraz yakıt göndereceğiz.\" Küçük bir gemi yanaşıp tam dedikleri gibi biraz yakıt boşaltıyor. Ayrılırken şöyle diyorlar: \"Tedbiri elden bırakma dostum.\""],
+ ["event_FUEL_APPROACH_DECLINE_LIST_2_text", "\"Bu günlerde kimse kimseye güvenmiyor...\" Gemi atlayıp uzaklaşıyor."],
+ ["event_FUEL_APPROACH_DECLINE_LIST_3_text", "Şöyle yanıt veriyorlar: \"Mesafemizi mi koruyalım? Bakalım bizi durdurabilecek misiniz!\" Silahlarına güç verip ilerliyorlar."],
+ ["event_FUEL_APPROACH_SCAN_LIST_1_text", "Sensörler gemilerinde hafif silahlar dâhil hiçbir askerî sınıf silah bulunmadığını gösteriyor. Yanaşmalarına izin veriyorsunuz. Size biraz yakıt verip şöyle diyorlar: \"Birbirimizin niyetinden böylesine kuşkulanmak zorunda olmadığımız zamanları hatırlıyorum... Kendinize iyi bakın.\""],
+ ["event_FUEL_APPROACH_SCAN_LIST_2_c1_choice", "Silahlara güç verip savaşmaya hazırlanın."],
+ ["event_FUEL_APPROACH_SCAN_LIST_2_c2_choice", "(Gizlenme) Gizlenin ve size kilitlenmeye fırsat bulamadan tarama menzilinden çıkın."],
+ ["event_FUEL_APPROACH_SCAN_LIST_2_c2_text", "Son derece gelişmiş gizlenme sisteminiz sayesinde, henüz ateş menzili dışında olduklarından kolayca menzilden çıkabiliyorsunuz. Sonunda gemi atlayıp uzaklaşıyor."],
+ ["event_FUEL_APPROACH_SCAN_LIST_2_text", "Sensörler silahlı mürettebat ve bu büyüklükte bir araç için yasal olandan çok daha fazla silah tespit ediyor. Bu kesinlikle bir tuzak."],
+ ["event_FUEL_APPROACH_c1_choice", "Tekliflerini nezaketle kabul edin."],
+ ["event_FUEL_APPROACH_c2_choice", "Mesafelerini korumalarını isteyin."],
+ ["event_FUEL_APPROACH_c3_choice", "(İleri Düzey Sensörler) Yanıt vermeden önce sensörlerinizle ayrıntılı bir tarama yapın."],
+ ["event_FUEL_APPROACH_c4_choice", "(Uzun Menzilli Tarayıcılar) Yanıt vermeden önce ayrıntılı bir tarama yapın."],
+ ["event_FUEL_APPROACH_text", "Bir gemi yaklaşıyor. Size sesleniyorlar: \"Yakıta mı ihtiyacınız var? Yardım etmek için yanaşmaya hazırlanacağız.\""]
+]

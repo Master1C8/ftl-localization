@@ -1,0 +1,242 @@
+[
+  [
+    "ftl_charging",
+    "בטעינה"
+  ],
+  [
+    "ftl_ready",
+    "מוכן!"
+  ],
+  [
+    "button_store",
+    "חנות"
+  ],
+  [
+    "button_options",
+    "אפשרויות"
+  ],
+  [
+    "button_pause",
+    "השהיה"
+  ],
+  [
+    "button_autofire",
+    "ירי אוטומטי"
+  ],
+  [
+    "button_lockdown",
+    "איטום"
+  ],
+  [
+    "weapons_label",
+    "כלי נשק"
+  ],
+  [
+    "drones_label",
+    "רחפנים"
+  ],
+  [
+    "subsystems_label",
+    "תת־מערכות"
+  ],
+  [
+    "miss",
+    "החטאה"
+  ],
+  [
+    "resist",
+    "נבלם"
+  ],
+  [
+    "paused",
+    "מושהה"
+  ],
+  [
+    "auto_paused",
+    "הושהה אוטומטית"
+  ],
+  [
+    "auto_paused_text",
+    "המשחק יימשך לאחר השלמת הפעולה"
+  ],
+  [
+    "paused_crew",
+    "בחירת צוות"
+  ],
+  [
+    "paused_crew_text",
+    "גררו כדי לבחור כמה אנשי צוות"
+  ],
+  [
+    "paused_door",
+    "בקרת דלתות"
+  ],
+  [
+    "paused_door_text",
+    "הקישו או גררו כדי לפתוח ולסגור דלתות"
+  ],
+  [
+    "paused_hacking",
+    "פריצה"
+  ],
+  [
+    "paused_hacking_text",
+    "הקישו על חדר כדי לשלוח רחפן פריצה"
+  ],
+  [
+    "paused_mind",
+    "שליטה מוחית"
+  ],
+  [
+    "paused_mind_text",
+    "הקישו על אויב כדי להעביר את האויב זמנית לצדכם"
+  ],
+  [
+    "paused_room",
+    "בחירת חדר"
+  ],
+  [
+    "paused_room_text",
+    "הקישו על חדר כדי לבחור יעד"
+  ],
+  [
+    "paused_targeting",
+    "כיוון"
+  ],
+  [
+    "paused_targeting_text",
+    "הקישו על חדר כדי לבחור מטרה"
+  ],
+  [
+    "paused_targeting_text_beam",
+    "הקישו וגררו כדי לבחור את אזור המטרה"
+  ],
+  [
+    "paused_teleport",
+    "שיגור"
+  ],
+  [
+    "paused_teleport_text_in",
+    "הקישו על חדר בספינת האויב כדי להחזיר אנשי צוות שבתוכו"
+  ],
+  [
+    "paused_teleport_text_out",
+    "הקישו על חדר בספינת האויב כדי לשלוח את חוליית הפשיטה שלכם"
+  ],
+  [
+    "warning_warning",
+    "אזהרה!"
+  ],
+  [
+    "warning_in_danger",
+    "בסכנה"
+  ],
+  [
+    "warning_environment_danger",
+    "סכנה!"
+  ],
+  [
+    "warning_pds_allies",
+    "בעלי ברית!"
+  ],
+  [
+    "warning_oxygen",
+    "מעט חמצן!"
+  ],
+  [
+    "warning_clone_off_1",
+    "תא השיבוט כבוי"
+  ],
+  [
+    "warning_clone_off_2",
+    "אנשי הצוות גוססים!"
+  ],
+  [
+    "warning_engine",
+    "מנועים במצב קריטי"
+  ],
+  [
+    "warning_hull_75",
+    "גוף הספינה ב־75%"
+  ],
+  [
+    "warning_hull_50",
+    "גוף הספינה ב־50%"
+  ],
+  [
+    "warning_hull_25",
+    "גוף הספינה במצב קריטי"
+  ],
+  [
+    "warning_shields",
+    "מגנים במצב קריטי"
+  ],
+  [
+    "warning_no_missiles",
+    "אין טילים"
+  ],
+  [
+    "warning_no_drones",
+    "אין רחפנים"
+  ],
+  [
+    "warning_ftl_charging",
+    "על־אור האויב בטעינה"
+  ],
+  [
+    "warning_ftl_delayed",
+    "על־אור האויב מעוכב"
+  ],
+  [
+    "warning_ftl_imminent",
+    "קפיצה קרובה"
+  ],
+  [
+    "target_window",
+    "מטרה"
+  ],
+  [
+    "neutral",
+    "ניטרלי"
+  ],
+  [
+    "hostile",
+    "עוין"
+  ],
+  [
+    "engines_hacked",
+    "המנועים נפרצו"
+  ],
+  [
+    "pilot_hacked",
+    "ההיגוי נפרץ"
+  ],
+  [
+    "oxygen_hacked",
+    "מערכת החמצן נפרצה"
+  ],
+  [
+    "ion_intruder",
+    "רחפן חדירה יוני"
+  ],
+  [
+    "crew_repair_drone",
+    "רחפן תיקון"
+  ],
+  [
+    "anti_person_drone",
+    "רחפן נגד כוח אדם"
+  ],
+  [
+    "boarder_drone",
+    "רחפן פשיטה"
+  ],
+  [
+    "hacking_tooltip",
+    "אי אפשר לכוון אליו. רחפן פריצה."
+  ],
+  [
+    "repair_tooltip",
+    "אי אפשר לכוון אליו. רחפן תיקון ספינה."
+  ]
+]

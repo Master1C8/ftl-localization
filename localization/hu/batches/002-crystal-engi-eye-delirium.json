@@ -1,0 +1,130 @@
+[
+  [
+    "text_STORE_CRYSTAL_1",
+    "Kristálylény hajóktól és állomásoktól nyüzsgő területre érkezel. Egy kereskedő rögtön üzen: „Kívülről jöttetek, ugye? Ez mindkettőnknek remek lehetőség! Van valami, amit eladnátok vagy elcserélnétek?”"
+  ],
+  [
+    "text_STORE_CRYSTAL_2",
+    "„Á! Üdv, idegenek!” – szól egy gömbölyded kristálylény a videóképernyőn. „Reméltem, hogy összefutok valamelyikőtökkel. Idegen tárgyakat gyűjtök, és abban bíztam, hogy van nálatok elcserélhető felszerelés!”"
+  ],
+  [
+    "text_STORE_CRYSTAL_3",
+    "Egy kereskedelmi lerakathoz érkezel, ahol találsz egy boltot, amely hajlandó kapcsolatba lépni veled. „Nem mondhatnám, hogy kereskedtem már a fajtátokkal, de talán meg tudunk egyezni valamilyen cserében.”"
+  ],
+  [
+    "text_STORE_CRYSTAL_4",
+    "Bejövő adást fogsz, de igencsak torznak tűnik. Végül rájössz, hogy egy felszerelésboltot hirdet. „Bocsánat” – mondja az eladó, amikor végre megjelenik a videóképernyőn. „Régóta óta használ egyetemes fordító nem szükséges. Kérem, vesz, vesz!”"
+  ],
+  [
+    "text_STORE_CRYSTAL_5",
+    "Egy kereskedelmi lerakathoz érkezel, ahol találsz egy boltot, amely hajlandó kapcsolatba lépni veled. „Nem mondhatnám, hogy kereskedtem már a fajtátokkal, de talán meg tudunk egyezni valamilyen cserében?”"
+  ],
+  [
+    "text_STORE_CRYSTAL_6",
+    "Bejövő adást fogsz, de igencsak torznak tűnik. Végül rájössz, hogy egy felszerelésboltot hirdet. „Bocsánat” – mondja az eladó, amikor végre megjelenik a videóképernyőn. „Régóta óta használ egyetemes fordító szükséges. Kérem, vesz, vesz!”"
+  ],
+  [
+    "event_ENGI_SEX_SHIP_DONE_text",
+    "Úgy fest, két hajó afféle „egyesülését” szakítottad félbe: egymás alkatrészeiből építettek új hajót. Az engik valójában nem voltak ellenségesek, csak a célzószámítógépeik még nem fejezték be az átállást. Ezen már nem lehet segíteni. A maradványokat meghagyod a túlélő hajónak."
+  ],
+  [
+    "event_ENGI_SEX_c1_choice",
+    "Próbálj segíteni a hajóknak azzal, hogy szétfeszíted őket."
+  ],
+  [
+    "event_ENGI_SEX_c1_text",
+    "Meglepetésedre az egyik engi hajó támad! Az egyik hajó leválik a másikról, meglepően épen, és tüzet nyit. Úgy tűnik, valamiért ellenségnek azonosított!"
+  ],
+  [
+    "event_ENGI_SEX_c2_choice",
+    "Hagyd figyelmen kívül a sérült hajókat."
+  ],
+  [
+    "event_ENGI_SEX_c3_c1_text",
+    "Úgy döntesz, magára hagyod a két engi hajót... a „dolgukkal”. Engi legénységi tagod kifaggatása után azért begyűjtöd a környéken fellelhető ócskavasat, bár kissé piszkosnak érzed magad miatta."
+  ],
+  [
+    "event_ENGI_SEX_c3_choice",
+    "(Engi legénység) Kérd meg engi legénységi tagodat, hogy hívja a hajót és mérje fel a károkat."
+  ],
+  [
+    "event_ENGI_SEX_c3_text",
+    "Engi legénységi tagod megtagadja a kérést. Akadozó melléknevekkel és főnevekkel, majd némi mozgó hologramos szemléltetéssel elmagyarázza, hogy a hajók... egymást használják arra, hogy – szabad fordításban – „egyesüljenek”. Valamiért a hajóanyag ezen egyesítése kínosan személyes dolognak hangzik."
+  ],
+  [
+    "event_ENGI_SEX_text",
+    "Ami egyetlen sérült hajónak látszott, valójában két egymásba csapódott hajó... Csak úgy röpködnek a kommunikációs jelek, minden csupa sérülés, és nehéz megállapítani, mi történt. A hajók talán... engik? Úgy tűnik, az ütközéstől összegabalyodtak, és nem tudnak szabadulni."
+  ],
+  [
+    "ship_ENGI_SEX_SHIP_deadCrew_text",
+    "Miután harcképtelenné tetted a hajót, a megmaradt engi hajó kétségbeesetten hív, és elmagyarázza a helyzetet."
+  ],
+  [
+    "ship_ENGI_SEX_SHIP_destroyed_text",
+    "Miután elpusztítottad a hajót, a megmaradt engi hajó kétségbeesetten hív, és elmagyarázza a helyzetet."
+  ],
+  [
+    "text_ZOLTAN_FIGHT_1",
+    "Egy zoltán hajó kapcsolatba lép veled. „A nap természete forgási. A láz lesoványodott. Az ok pedig–” Valami csúnya mélyűri elbutulást kaptak el. Mielőtt még elgondolkodhatnál azon, hogy segítséget keress nekik, tüzet nyitnak."
+  ],
+  [
+    "text_ZOLTAN_FIGHT_2",
+    "Meglep, amikor egy álló zoltán hajó tüzet nyit. Úgy tűnik, még a „megvilágosodottak” között is akadnak agresszív verekedők."
+  ],
+  [
+    "text_ZOLTAN_FIGHT_3",
+    "Üzenetet kapsz: „Ez tiltott terület. Szolgáltassa be hajóját feldolgozásra.” Csak egy őrhajó van ennél a magányos jeladónál. Úgy döntesz, kiharcolod a kijutást."
+  ],
+  [
+    "text_ZOLTAN_FIGHT_4",
+    "Több zoltán civil hajóra bukkansz, amelyek kalózok ellen védekeznek. Sajnos az egyik félreérti a szándékaidat, és támadásba lendül! Minden kommunikációt elutasítanak; nincs más választásod, harcolnod kell."
+  ],
+  [
+    "text_ZOLTAN_FIGHT_5",
+    "A zoltán űr sok más vidékéhez hasonlóan e szektor lakói is alaposan felkészültek a galaktikus háborúra. Úgy látszik, az itteni katonaság felhagyott az idegenekkel való egyezkedéssel, és inkább azonnal támad, amint meglátja őket!"
+  ],
+  [
+    "text_ZOLTAN_FIGHT_6",
+    "Egy zoltán hajó várakozik ennél a jeladónál. Azonosítást kérnek, de a rendszer napjának sugárzása zavarja a kommunikációdat. Hallgatásodat ellenséges jelnek veszik, és támadásba lendülnek."
+  ],
+  [
+    "text_ZOLTAN_FIGHT_7",
+    "A területen járőröző zoltán hajó hív: „Ez tiltott terület. A titoktartás létfontosságú.” Energiát adnak a fegyvereiknek."
+  ],
+  [
+    "event_NEBULA_ZOLTAN_EYE_LIST_1_text",
+    "Ahogy közelebb érsz, egy ősi idegen hang szól hozzád: „Küldetésed nagy csatákat és súlyos veszteségeket hozott neked. Ez segít enyhíteni a fájdalmat.” Néhány perc múlva valaki jelenti, hogy orvosi felszerelés jelent meg a hajón!"
+  ],
+  [
+    "event_NEBULA_ZOLTAN_EYE_LIST_2_text",
+    "Megközelíted a bolygót és vársz, de nem történik semmi. A zoltánok hívnak: „És az eljövendő időkben, akihez a monolit nem szól, annak nincs jövője, és nélkülözésben kell maradnia.”"
+  ],
+  [
+    "event_NEBULA_ZOLTAN_EYE_LIST_3_text",
+    "Óvatosan megközelíted a bolygót, igyekezve megakadályozni, hogy hajód darabokra hulljon a bolygó körül. A monolit, bármi legyen is, bizonyára érzékeli ezt, mert egyszer csak annyi ócskavasad lesz, hogy a sérülések kijavítása után is marad belőle!"
+  ],
+  [
+    "event_NEBULA_ZOLTAN_EYE_LIST_4_c0_clone",
+    "Ellenőrzöd a klónozót, de tétlenül áll. Bármi történt is legénységi tagoddal, úgy tűnik, visszafordíthatatlan."
+  ],
+  [
+    "event_NEBULA_ZOLTAN_EYE_LIST_4_text",
+    "Ahogy közelebb érsz, színek kaleidoszkópja tölti be a képernyőt, a legénység egyik tagja pedig rohamosan fiatalodni kezd, míg végül eltűnik a semmiben. Reméljük, túllépett a fizikai léten, és nem pusztán kilökték belőle."
+  ],
+  [
+    "event_NEBULA_ZOLTAN_EYE_c1_choice",
+    "Vidd közelebb a hajót."
+  ],
+  [
+    "event_NEBULA_ZOLTAN_EYE_c2_choice",
+    "Távozz."
+  ],
+  [
+    "event_NEBULA_ZOLTAN_EYE_c2_text",
+    "Az a küldetésed, hogy megmentsd a Föderációt, nem az, hogy új csodákat fedezz fel szerte a galaxisban. Ugrásra készülsz."
+  ],
+  [
+    "event_NEBULA_ZOLTAN_EYE_text",
+    "A ködben egy, az űrben sodródó kóbor bolygót észlelsz. Felszínén hatalmas monolit áll, amely még ilyen távolságból is szabad szemmel látható. Egy zoltán vén hív a bolygóról. „Szerencséből vagy szándékkal, de felfedezted a Nagy Szemet. Tekints a mélyébe, és nyerd el méltó jussodat.”"
+  ]
+]

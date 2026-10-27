@@ -1,0 +1,302 @@
+[
+  [
+    "event_NEBULA_SLUG_DOORS_c2_choice",
+    "(Hệ Thống Xâm Nhập) Chống lại vụ xâm nhập từ xa."
+  ],
+  [
+    "event_NEBULA_SLUG_DOORS_c2_text",
+    "Hệ thống xâm nhập của bạn tự động chống lại đòn tấn công kỹ thuật số và bạn tiến vào giao chiến với con tàu."
+  ],
+  [
+    "event_NEBULA_SLUG_DOORS_text",
+    "Trong thiên hà, hiếm có thú dữ nào hung tợn hơn một người Sên bị dồn vào chân tường. Con tàu đang chật vật, được trang bị vũ khí gây cháy, dùng một công cụ xâm nhập từ xa để cố vô hiệu hóa hệ thống cửa của bạn — họ định thiêu sống bạn!"
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_REQUEST_1_c1_choice",
+    "Chấp nhận."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_REQUEST_1_c1_text",
+    "Bạn thực hiện giao dịch và chăm chú theo dõi máy móc của họ vá thân tàu. Tuy nhiên, mọi thứ có vẻ ổn. Khi họ làm xong, bạn chuẩn bị nhảy đi."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_REQUEST_1_c2_choice",
+    "Từ chối."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_REQUEST_1_c2_text",
+    "\"Tiếc thật. Tạm biệt, lữ khách.\" Trạm di động của họ lẩn vào những đám mây."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT1_1_c1_choice",
+    "Yêu cầu giải thích."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT1_1_text",
+    "Bạn tiến đến trạm tự động và chỉ một lát sau, họ sửa được 10 điểm hư hại thân tàu. Bạn vừa định cảm ơn thì phát hiện mình không thể tách khỏi trạm."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT1_2_text",
+    "Bạn ghép nối với trạm, hy vọng sẽ nhanh chóng xong việc, nhưng máy móc tự động cứ thong thả làm. Khi quá trình cuối cùng cũng kết thúc, bạn nhận ra chỉ có một điểm hư hại được sửa."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT1_3_text",
+    "Khi bạn ghép nối với trạm, các số đo trở nên hỗn loạn. Một xung điện từ lan khắp tàu và động cơ tắt ngấm. Bạn trở thành mục tiêu bất động khi một con tàu lộ diện rồi lặng lẽ tiến vào tấn công!"
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_1_c1_choice",
+    "Đưa họ 15 nhiên liệu như họ đòi."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_1_c2_choice",
+    "Thật vô lý!"
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_2_c1_choice",
+    "Đưa họ 50 phế liệu như họ đòi."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_2_c2_choice",
+    "Ra khỏi đây thôi!"
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_2_c2_text",
+    "Bạn bật động cơ đẩy và cưỡng ép tách khỏi trạm. Một con tàu nhanh chóng tiến đến giao chiến. Bạn phải thoát khỏi đây thật nhanh; có lẽ không kịp đưa vũ khí trở lại hoạt động hoàn toàn!"
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_c1_choice",
+    "Không, cảm ơn."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_c2_choice",
+    "Được thôi."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_c3_choice",
+    "Hỏi xem họ có muốn được trả công không."
+  ],
+  [
+    "event_NEBULA_SLUG_MANTIS_text",
+    "Tàu tấn công Bọ Ngựa ở đây có vẻ đang săn Sên ngay trên sân nhà của họ — một thử thách danh dự hiếm gặp dành cho những thủy thủ đoàn Bọ Ngựa hùng mạnh nhất. Sẵn sàng vũ khí!"
+  ],
+  [
+    "event_NEBULA_SLUG_MEDBAY_c2_choice",
+    "(Phòng Y Tế Cải Tiến) Thử cấp thêm một ít năng lượng cho hệ thống."
+  ],
+  [
+    "event_NEBULA_SLUG_MEDBAY_c2_text",
+    "Lo sợ trận chiến sắp nổ ra, bạn cố hết sức để phòng y tế hoạt động trở lại. Đèn trong phòng chập chờn sáng lên, và bạn quay sang đối mặt với những kẻ xâm nhập."
+  ],
+  [
+    "event_NEBULA_SLUG_MEDBAY_c3_choice",
+    "(Hệ Thống Xâm Nhập) Chống lại vụ xâm nhập từ xa."
+  ],
+  [
+    "event_NEBULA_SLUG_MEDBAY_c3_text",
+    "Bạn khắc phục được tác hại từ vệ tinh xâm nhập từ xa của họ, nhưng việc đó ngốn toàn bộ khả năng của hệ thống xâm nhập. Đến lúc hạ kẻ thù theo cách truyền thống."
+  ],
+  [
+    "event_NEBULA_SLUG_MEDBAY_text",
+    "Một tàu Sên gọi bạn: \"Chúng tôi phát hiện bức xạ đáng lo ngại từ khu y tế của bạn, có lẽ bạn nên kiểm tra?\" Vừa dứt liên lạc, hệ thống của bạn tắt ngấm và thủy thủ của họ dịch chuyển lên tàu từ một trạm gần đó. Trông họ không giống kỹ sư."
+  ],
+  [
+    "event_NEBULA_SLUG_OXYGEN_c2_choice",
+    "(Ôxy Cải Tiến) Thử cấp thêm một ít năng lượng cho hệ thống."
+  ],
+  [
+    "event_NEBULA_SLUG_OXYGEN_c2_text",
+    "May thay, hệ thống phụ đã được cải tiến của bạn có thể chống lại vụ xâm nhập đủ để hệ thống duy trì sự sống còn hoạt động cầm chừng. Ít nhất như vậy hẳn sẽ giữ được mạng bạn..."
+  ],
+  [
+    "event_NEBULA_SLUG_OXYGEN_c3_choice",
+    "(Hệ Thống Xâm Nhập) Chống lại vụ xâm nhập từ xa."
+  ],
+  [
+    "event_NEBULA_SLUG_OXYGEN_c3_text",
+    "Hệ thống xâm nhập của bạn tự động chống lại đòn tấn công kỹ thuật số và bạn tiến vào giao chiến với con tàu."
+  ],
+  [
+    "event_NEBULA_SLUG_OXYGEN_text",
+    "Đám Sên ở đây dùng một chiến thuật mà bạn từng hy vọng sẽ không bao giờ gặp: họ dùng vệ tinh xâm nhập từ xa để phá hệ thống sản xuất ôxy của bạn, rồi nạp năng lượng cho vũ khí gây cháy — bạn sắp chết ngạt!"
+  ],
+  [
+    "event_NEBULA_SLUG_PIRATE_c1_choice",
+    "Tấn công!"
+  ],
+  [
+    "event_NEBULA_SLUG_PIRATE_c2_choice",
+    "Giữ khoảng cách và hy vọng họ chưa thấy bạn."
+  ],
+  [
+    "event_NEBULA_SLUG_PIRATE_text",
+    "Bạn ngạc nhiên khi thấy một con tàu không mang dấu hiệu của người Sên mắc kẹt tận nơi này và tiến đến giúp đỡ. Khi thấy phù hiệu hải tặc trên thân tàu, bạn lập tức nghĩ lại."
+  ],
+  [
+    "event_QUEST_SLUG_PIRATE_TRAP2_c1_c1_choice",
+    "Giao chiến với hải tặc."
+  ],
+  [
+    "event_QUEST_SLUG_PIRATE_TRAP2_c1_c1_text",
+    "Có thể kiếm lời ở đây. Đám Sên biết điều đó. Bạn quay sang hải tặc và chặn hắn ngay trước khi hắn tới được kho hàng!"
+  ],
+  [
+    "event_QUEST_SLUG_PIRATE_TRAP2_c1_c2_choice",
+    "Tiến về kho hàng."
+  ],
+  [
+    "event_QUEST_SLUG_PIRATE_TRAP2_text",
+    "Bạn đuổi kịp hai tàu Sên và họ đã bắt đầu cuộc đột kích! Một tàu đang cận chiến với hải tặc, tàu còn lại dường như đang tiến về một kho hàng nhỏ trong không gian mà hải tặc đang bảo vệ."
+  ],
+  [
+    "event_QUEST_SLUG_PIRATE_TRAP_c1_choice",
+    "Nghe lén tần số liên lạc của họ."
+  ],
+  [
+    "event_QUEST_SLUG_PIRATE_TRAP_c1_text",
+    "Bạn nghe lén cuộc trò chuyện và biết họ đang định đột kích một tàu hải tặc khét tiếng, có lẽ giàu có, trong vùng. Cả hai nhảy đi và bạn ghi lại tọa độ mục tiêu của họ."
+  ],
+  [
+    "event_QUEST_SLUG_PIRATE_TRAP_c2_choice",
+    "Phớt lờ họ."
+  ],
+  [
+    "event_QUEST_SLUG_PIRATE_TRAP_c2_text",
+    "Bạn không quan tâm đến bất cứ thứ gì mà đám Sên có thể đem ra làm ăn. Đến lúc đi tiếp."
+  ],
+  [
+    "event_QUEST_SLUG_PIRATE_TRAP_text",
+    "Bạn đến nơi và thấy hai tàu Sên trong tầm liên lạc. Họ không thấy bạn."
+  ],
+  [
+    "event_SLUG_DISTRESS_MANTIS_SURRENDER_1_text",
+    "Có vẻ họ không chịu nổi thêm bao nhiêu hư hại nữa. Sau vài phát bắn, tàu của họ vỡ tan và bạn tiến vào cướp lấy những gì còn lại."
+  ],
+  [
+    "event_SLUG_DISTRESS_MANTIS_c1_choice",
+    "Tấn công tàu Bọ Ngựa."
+  ],
+  [
+    "event_SLUG_DISTRESS_MANTIS_c1_text",
+    "Bạn khóa mục tiêu vào tàu Bọ Ngựa và giao chiến."
+  ],
+  [
+    "event_SLUG_DISTRESS_MANTIS_c2_choice",
+    "Tấn công tàu Sên."
+  ],
+  [
+    "event_SLUG_DISTRESS_MANTIS_c2_text",
+    "Bạn tiến đến hoàn tất việc mà đám Bọ Ngựa đã bắt đầu."
+  ],
+  [
+    "event_SLUG_DISTRESS_MANTIS_c3_choice",
+    "Trong mọi loài của thiên hà, hai loài này thật xứng với nhau. Bạn cấp năng lượng cho động cơ nhảy."
+  ],
+  [
+    "event_SLUG_DISTRESS_PILOTING_SWEAR_1_text",
+    "\"Chà, tôi không nghĩ bạn lại chịu làm thật...\" Hắn quay sang cấp phó: \"Có vẻ tôi nợ bạn ít phế liệu rồi.\" Lạ thay, họ cứ thế để bạn đi qua."
+  ],
+  [
+    "event_SLUG_DISTRESS_PILOTING_SWEAR_2_text",
+    "Lời nói chẳng mất gì, nhất là những lời này. Bạn cam đoan lòng trung thành với người Sên và hắn chào đón bạn vào hàng ngũ: \"...và cuối cùng, xin giới thiệu Giám Sát Viên Đế Quốc Sên mới của bạn. Anh ấy sẽ bảo đảm bạn trung thành với sự nghiệp.\" Một người Sên trông chán chường dịch chuyển sang."
+  ],
+  [
+    "event_SLUG_DISTRESS_PILOTING_c1_choice",
+    "Thề trung thành."
+  ],
+  [
+    "event_SLUG_DISTRESS_PILOTING_c2_choice",
+    "Không bao giờ!"
+  ],
+  [
+    "event_SLUG_DISTRESS_PILOTING_c2_text",
+    "Người Sên chẳng ấn tượng với vẻ can đảm phô trương của bạn và tiến vào tấn công. Dựng khiên lên, bạn đang là mục tiêu bất động vì động cơ đẩy trục trặc!"
+  ],
+  [
+    "event_SLUG_DISTRESS_PILOTING_c3_choice",
+    "(Điều Khiển Lái Cải Tiến) Giành lại quyền điều khiển từ hắn."
+  ],
+  [
+    "event_SLUG_DISTRESS_PILOTING_c3_text",
+    "Bạn nhanh chóng đấu lại dây qua mô-đun điều khiển phụ. Khi nhận ra bạn khó lòng chịu đáp ứng yêu sách của họ, họ tiến vào tấn công."
+  ],
+  [
+    "event_SLUG_DISTRESS_PILOTING_c4_choice",
+    "(Hệ Thống Xâm Nhập) Chống lại vụ xâm nhập từ xa."
+  ],
+  [
+    "event_SLUG_DISTRESS_PILOTING_c4_text",
+    "Hệ thống xâm nhập của bạn tự động chống lại đòn tấn công kỹ thuật số và bạn tiến vào giao chiến với con tàu."
+  ],
+  [
+    "event_SLUG_DISTRESS_PILOTING_text",
+    "Tín hiệu cầu cứu phát ra từ một điểm hiệu nhảy đã bị can thiệp. Một tàu Sên nhảy đến và thông báo rằng hắn đã xâm nhập hệ thống động cơ của bạn. \"Dĩ nhiên, nếu các bạn, một trong số ít tàu còn lại của Liên Bang, thề trung thành với Đế Quốc Sên, các bạn sẽ được tự do đi tiếp.\""
+  ],
+  [
+    "event_SLUG_DISTRESS_RESCUE_LIST_1_c1_choice",
+    "Cứu anh ta."
+  ],
+  [
+    "event_SLUG_DISTRESS_RESCUE_LIST_1_c1_text",
+    "Khi thấy tàu con hướng về phía mình, người Sên cảm ơn bạn có vẻ chân thành. Anh ta sẵn lòng gia nhập thủy thủ đoàn của bạn."
+  ],
+  [
+    "event_SLUG_DISTRESS_RESCUE_LIST_1_c2_choice",
+    "Bỏ mặc anh ta."
+  ],
+  [
+    "event_SLUG_DISTRESS_RESCUE_LIST_1_c2_text",
+    "Bạn ngắt liên lạc và tiếp tục chuẩn bị nhảy. Nếu người Sên này quả là anh hùng, anh ta sẽ tự tìm được cách rời mặt trăng đó."
+  ],
+  [
+    "event_SLUG_DISTRESS_RESCUE_c1_choice",
+    "Thuê Slocknog."
+  ],
+  [
+    "event_SLUG_DISTRESS_RESCUE_c2_choice",
+    "Phớt lờ Slocknog."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_AVOID_1_text",
+    "Bạn không muốn chọc giận đám Sên ngay trên lãnh thổ của họ. Bạn để họ yên."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_AVOID_2_text",
+    "Bạn không muốn chọc giận đám Sên ngay trên lãnh thổ của họ. Bạn để họ yên."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_AVOID_3_text",
+    "Sau khi đám Sên lên tàu, bạn ngạc nhiên thấy tàu Người Đá bỗng hoạt động trở lại và đánh tan tác con tàu kia. Họ nhắn bạn: \"Thảm hại. Các ngươi hoặc là lũ hèn nhát, hoặc là đồng minh của đám Sên. Dù thế nào, các ngươi cũng không đáng sống.\""
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_FIGHT_1_text",
+    "Bạn nạp năng lượng cho vũ khí và đám Sên lập tức rút lui. Khi bạn quay lại tàu chở hàng, người Đá đã sửa xong những hư hại nặng nhất và nhảy đi mà không nói thêm lời nào."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_FIGHT_2_text",
+    "Bạn nạp năng lượng cho vũ khí và đám Sên nhanh chóng đổi hướng để đón đợt xông tới của bạn."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_RESULT_1_text",
+    "Có vẻ tàu Người Đá đã rời đi trong lúc bạn chiến đấu. Bạn khó tưởng tượng họ còn có thể vô ơn hơn với sự giúp đỡ của mình."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_RESULT_2_text",
+    "Sau trận chiến, tàu Người Đá gọi bạn. Thuyền trưởng của họ chỉ nói \"Cảm ơn\" rồi nhảy đi. Xét danh tiếng của người Đá, vậy đã là rất nhã nhặn rồi."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_RESULT_3_text",
+    "Có vẻ tàu Người Đá đã bị bỏ hoang từ lâu. Bạn tháo lấy những gì có thể từ nó."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_c1_choice",
+    "Giao chiến với tàu Sên."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_c2_choice",
+    "Phớt lờ họ."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_text",
+    "Bạn đến nơi và thấy một tàu Sên đang đổ bộ lên một tàu chở hàng Người Đá mất khả năng hoạt động."
+  ]
+]

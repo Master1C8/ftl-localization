@@ -1,0 +1,174 @@
+[
+  [
+    "text_BOARDERS_TEXT_5",
+    "Po příletu si všimnete malé povstalecké základny poblíž majáku. Sotva stihnete vyštěknout rozkaz, už se na vaši loď teleportuje malý tým. Museli vás očekávat..."
+  ],
+  [
+    "event_BOARDERS_SUN_text",
+    "Po příletu se ocitnete nebezpečně blízko hvězdy. Z pirátské lodi přijde zpráva: „Těší mě, že jste dorazili. Naše loď je poškozená a začínali jsme si zoufat... Doufám, že vám nebude vadit, když si vezmeme tu vaši.“ Na naší lodi zjištěni nepřátelé!"
+  ],
+  [
+    "event_FLOATING_CARGO_LIST_1_text",
+    "Zdá se, že jsou plné vojenských zásob! Vezmete všechno, co můžete využít, a zbytek vyhodíte do vesmíru."
+  ],
+  [
+    "event_FLOATING_CARGO_LIST_2_text",
+    "Náklad tvořilo hlavně spotřební zboží a oblečení, nic zvlášť užitečného. Podaří se vám získat trochu šrotu."
+  ],
+  [
+    "event_FLOATING_CARGO_LIST_3_text",
+    "Jakmile dopravíte náklad na loď, z jedné bedny vyskočí pirát: „Uff... Už mi tam začínalo být těsno. A jo! Připravte se na smrt!“ Hned po tomto bojovém pokřiku se lodí rozezní praskot otevíraných beden..."
+  ],
+  [
+    "event_FLOATING_CARGO_LIST_4_text",
+    "Dopravíte náklad na palubu. Než ho stihnete otevřít, z úkrytu vyrazí pirátská loď a zaútočí. Ve stejnou chvíli se rozletí bedny. Vetřelci na palubě!"
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_1_text",
+    "Zdá se, že náklad neobsahuje nic zvlášť zajímavého. Ze zničené lodi získáte trochu šrotu."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_2_text",
+    "Vaše pokročilé senzory dokážou proniknout ochrannou bariérou a prozkoumat náklad. Zdá se, že je plný vojenských zásob! Vezmete všechno, co můžete využít."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_c1_choice",
+    "Zničit bedny, aby se obětí nestala jiná loď."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_c1_text",
+    "Vypálíte na bedny, rozbijete je a rozptýlíte piráty do prázdného vesmíru. Zničehonic se objeví pirátská loď se zprávou: „Za to zaplatíte!“"
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_c2_choice",
+    "Nechat to být a připravit se ke skoku."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_text",
+    "Vaše pokročilé senzory zachytí uvnitř nákladu slabé známky života. Bytosti uvnitř jsou podle všeho ozbrojené. Vypadá to na připravenou pirátskou léčku."
+  ],
+  [
+    "event_FLOATING_CARGO_c1_choice",
+    "Dopravit ho na palubu."
+  ],
+  [
+    "event_FLOATING_CARGO_c2_choice",
+    "Nechat ho být, vypadá to podezřele."
+  ],
+  [
+    "event_FLOATING_CARGO_c2_text",
+    "Necháte náklad být a připravíte se ke skoku."
+  ],
+  [
+    "event_FLOATING_CARGO_c3_choice",
+    "(Pokročilé senzory) Provést podrobné skenování beden."
+  ],
+  [
+    "event_FLOATING_CARGO_c4_choice",
+    "(Dálkové skenery) Provést podrobné skenování beden."
+  ],
+  [
+    "event_FLOATING_CARGO_text",
+    "Nedaleko majáku objevíte zničenou nákladní loď. Její neporušený náklad je rozptýlený kolem."
+  ],
+  [
+    "ship_JELLY_PIRATE_WITHBOARDERS_gotaway_text",
+    "Pirát odskočil hledat slabší cíle."
+  ],
+  [
+    "ship_JELLY_STATUS_HACKING_deadCrew_text",
+    "Když je jejich posádka mrtvá, rychle vypnete hackovací modul a váš systém se vrátí do normálu. Z lodi vymontujete, co se dá."
+  ],
+  [
+    "ship_JELLY_STATUS_HACKING_destroyed_text",
+    "Slimáčí loď se rozpadne a její hackovací modul je zničen. Posbíráte, co můžete."
+  ],
+  [
+    "ship_JELLY_STATUS_OXYGEN_deadCrew_text",
+    "Když je jejich posádka mrtvá, rychle vypnete hackovací modul a vaše systémy se vrátí do normálu. Z lodi vymontujete, co se dá."
+  ],
+  [
+    "ship_JELLY_STATUS_OXYGEN_destroyed_text",
+    "Slimáčí loď se rozpadne a vaše systémy se vrátí do normálu. Posbíráte, co můžete."
+  ],
+  [
+    "ship_JELLY_STATUS_SHIELDS_deadCrew_text",
+    "Když je jejich posádka mrtvá, rychle vypnete hackovací modul a vaše štíty se vrátí do normálu. Z lodi vymontujete, co se dá."
+  ],
+  [
+    "ship_JELLY_STATUS_SHIELDS_destroyed_text",
+    "Slimáčí loď se rozpadne a vaše štíty se vrátí do normálu. Posbíráte, co můžete."
+  ],
+  [
+    "ship_JELLY_STATUS_WEAPONS_deadCrew_text",
+    "Když je jejich posádka mrtvá, rychle vypnete hackovací modul a vaše řízení zbraní se vrátí do normálu. Z lodi vymontujete, co se dá."
+  ],
+  [
+    "ship_JELLY_STATUS_WEAPONS_destroyed_text",
+    "Slimáčí loď se rozpadne a vaše řízení zbraní se vrátí do normálu. Posbíráte, co můžete."
+  ],
+  [
+    "ship_QUEST_SLUG_PIRATE_TRAP1_surrender_c2_text",
+    "Pirát je příliš poškozený, než aby vás mohl pronásledovat, a slimáky dostihnete dřív, než odskočí. „Ach, jissstě, nikdy bychom neodletěli bez předání ssslíbené kořisti.“ Převedou vám slušný díl zisku a vyrazí dál."
+  ],
+  [
+    "ship_SLUG_DISTRESS_MANTIS_deadCrew_text",
+    "Po porážce kudlanek kontaktujete oslabenou slimáčí loď. „Víte,“ začnou, „jssme vám velmi vděční, ale, totiž, zrovna nemáme k dissspozici likvidní prostředky, abychom vásss mohli odměnit.“"
+  ],
+  [
+    "ship_SLUG_DISTRESS_MANTIS_destroyed_text",
+    "Po porážce kudlanek kontaktujete oslabenou slimáčí loď. „Víte,“ začnou, „jsssme vám velmi vděční, ale, totiž, zrovna nemáme k dissspozici likvidní prostředky, abychom vás mohli odměnit.“"
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c1_choice",
+    "Štíty."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c1_text",
+    "„Tak tedy výborně!“ Výkon vašich štítů náhle klesne a oni vyrazí do útoku."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c2_choice",
+    "Kyslík."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c2_text",
+    "„Bytost, která si zvolí udušššení? Nepřísssluší mi ssoudit...“ Sabotují vám podporu života a přibližují se k útoku."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c3_choice",
+    "Zbraně."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c3_text",
+    "„Vaše sssmíření se smrtí je skoro obdivuhodné... Ssskoro.“ Vaše řízení zbraní zaznamená hackovací modul. Sotva stačíte zareagovat, už útočí."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c4_choice",
+    "Nabídnout 35 šrotu, aby vás nechali být."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c4_text",
+    "„Dnesss mám vážně štědrou náladu...“ Vezmou šrot a odletí."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c5_choice",
+    "(Hackování) Odrazit jakýkoli pokus o hacknutí."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c5_text",
+    "„Ticho vásss neochrání. Vyberu sssi... Počkat. Proč to nefunguje?“ Přerušíte spojení a přiblížíte se k útoku."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_text",
+    "Ihned vás kontaktuje nebezpečně vyhlížející loď hlídající stanici. „Dnesss mám štědrou náladu. Dovolím vám vybrat si vlassstní smrt. Co máte nejméně rádi: štíty, kyssslík, nebo zbraně?“"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LEAVING_1_text",
+    "„Tak dobrá... Netrpěliví mimozemšššťané...“ Připravujete se ke skoku."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LEAVING_2_text",
+    "Připravujete se k odletu, ale zaslechnete na své lodi zvuky. Zdá se, že vás obchodník zdržoval, zatímco se vám nabourávali do systémů. Sotva stihnete vyhlásit bojový poplach, z mraků vyletí vojenská loď odhodlaná vás zničit!"
+  ]
+]

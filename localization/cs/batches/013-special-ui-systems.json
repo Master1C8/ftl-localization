@@ -1,0 +1,222 @@
+[
+  [
+    "upgrade_reactor_power",
+    "DÍLKY ENERGIE: \\1"
+  ],
+  [
+    "dismiss_box_text",
+    "Přetažením osoby\\nz posádky\\ndo tohoto pole\\nji propustíte."
+  ],
+  [
+    "overcapacity_crew_title",
+    "NAD\\nKAPACITU"
+  ],
+  [
+    "overcapacity_crew_text",
+    "Pro pokračování\\nmusíte někoho\\nz posádky propustit."
+  ],
+  [
+    "overcapacity_item_title",
+    "NAD\\nKAPACITU"
+  ],
+  [
+    "overcapacity_item_text1",
+    "Tento předmět\\nzůstane při skoku\\nna místě."
+  ],
+  [
+    "overcapacity_item_text2",
+    "Přetažením\\nvyměníte předměty."
+  ],
+  [
+    "overcapacity_aug_title",
+    "NAD\\nKAPACITU"
+  ],
+  [
+    "overcapacity_aug_text1",
+    "Toto rozšíření\\nzůstane při skoku\\nna místě."
+  ],
+  [
+    "overcapacity_aug_text2",
+    "Přetažením\\nvyměníte rozšíření."
+  ],
+  [
+    "store_current_hull",
+    "AKTUÁLNÍ\\nTRUP"
+  ],
+  [
+    "sell_box_text",
+    "Přetažením vybavení\\nnebo rozšíření\\ndo tohoto pole\\nje prodáte."
+  ],
+  [
+    "free_drone",
+    "K nákupu zdarma: \\1"
+  ],
+  [
+    "cloak",
+    "Maskování: \\1 s"
+  ],
+  [
+    "teleporter_on",
+    "Doba obnovy: \\1 s"
+  ],
+  [
+    "engine",
+    "Úhyb: \\1 / FTL: \\2x"
+  ],
+  [
+    "medbay_healing",
+    "Zrychlení léčení: \\1x"
+  ],
+  [
+    "oxygen_on",
+    "Zrychlení doplňování O2: \\1x"
+  ],
+  [
+    "hacking_duration",
+    "Narušení na \\1 s"
+  ],
+  [
+    "battery_power",
+    "Dodatečná energie: \\1"
+  ],
+  [
+    "clone",
+    "Klonování: \\1 s"
+  ],
+  [
+    "clone_full",
+    "Klonování: \\1 s + \\2 b. zdraví/skok"
+  ],
+  [
+    "level",
+    "Úroveň \\1: \\2"
+  ],
+  [
+    "manning_bonus",
+    "S obsluhou: \\1"
+  ],
+  [
+    "add_power",
+    "Přidat energii: \\1"
+  ],
+  [
+    "remove_power",
+    "Ubrat energii: \\1"
+  ],
+  [
+    "remove_power_alt",
+    "Ubrat energii: Shift + \\1"
+  ],
+  [
+    "clonebay_health",
+    "Při každém skoku všem členům posádky obnoví \\1 b. zdraví."
+  ],
+  [
+    "pilot_skill",
+    "Šance na úhyb +\\1"
+  ],
+  [
+    "engine_skill",
+    "Šance na úhyb +\\1"
+  ],
+  [
+    "shield_skill",
+    "Dobíjení o \\1 % rychlejší"
+  ],
+  [
+    "weapon_skill",
+    "Nabíjení o \\1 % rychlejší"
+  ],
+  [
+    "combat_skilled",
+    "Poškození způsobované posádkou o \\1 % vyšší"
+  ],
+  [
+    "repair_skilled",
+    "Opravy o \\1 % rychlejší"
+  ],
+  [
+    "health",
+    "Zdraví: \\1/\\2"
+  ],
+  [
+    "power_ready",
+    "Připraveno: kliknutím uzamknete místnost zvláštní schopností\\nKlávesa: \\1"
+  ],
+  [
+    "pilot_skill_tooltip",
+    "Dovednost pilotáže:\\n\\1"
+  ],
+  [
+    "engines_skill_tooltip",
+    "Dovednost motorů:\\n\\1"
+  ],
+  [
+    "shields_skill_tooltip",
+    "Dovednost štítů:\\n\\1"
+  ],
+  [
+    "weapons_skill_tooltip",
+    "Dovednost zbraní:\\n\\1"
+  ],
+  [
+    "combat_skill_tooltip",
+    "Bojová dovednost:\\n\\1"
+  ],
+  [
+    "repair_skill_tooltip",
+    "Dovednost oprav:\\n\\1"
+  ],
+  [
+    "next_level",
+    "Další úroveň: \\1/\\2"
+  ],
+  [
+    "pilot_skill_infobox",
+    "\\1 při obsluze pilotáže."
+  ],
+  [
+    "engines_skill_infobox",
+    "\\1 při obsluze motorů."
+  ],
+  [
+    "shields_skill_infobox",
+    "\\1 při obsluze štítů."
+  ],
+  [
+    "weapons_skill_infobox",
+    "\\1 při obsluze zbraní."
+  ],
+  [
+    "combat_skill_infobox",
+    "\\1"
+  ],
+  [
+    "repair_skill_infobox",
+    "\\1"
+  ],
+  [
+    "required_power",
+    "Požadovaná energie: \\1"
+  ],
+  [
+    "damage_cap",
+    "Limit řetězeného poškození: \\1"
+  ],
+  [
+    "speed_cap",
+    "Limit řetězeného nabíjení: \\1 s"
+  ],
+  [
+    "charge_time",
+    "Doba nabíjení: \\1 s"
+  ],
+  [
+    "shots",
+    "Střel na nabití: \\1"
+  ],
+  [
+    "charge",
+    "Maximum uložených střel: \\1"
+  ]
+]

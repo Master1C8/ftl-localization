@@ -1,0 +1,122 @@
+[
+  [
+    "event_MERCENARY_c4_choice",
+    "אין צורך בשירותיו."
+  ],
+  [
+    "event_MERCHANT_DELIVER_BLUFF_LIST_1_c1_choice",
+    "לקבל את ההצעה החדשה."
+  ],
+  [
+    "event_MERCHANT_DELIVER_BLUFF_LIST_1_c2_choice",
+    "לעזוב."
+  ],
+  [
+    "event_MERCHANT_DELIVER_BLUFF_LIST_1_text",
+    "\"בסדר, זה היה בלוף. אשלם את המחיר המלא.\""
+  ],
+  [
+    "event_MERCHANT_DELIVER_BLUFF_LIST_2_text",
+    "הסוחר מנתק את הקשר בזעף."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_1_c1_choice",
+    "לעגון בתחנה ולבדוק."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_1_c2_choice",
+    "להניח לה."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_1_c3_choice",
+    "(רחפן נגד כוח אדם) להשתמש ברחפן נגד כוח אדם כדי לבדוק."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_1_text",
+    "מוצאים את תחנת המחקר הקטנה ומגלים שהיא משדרת אות מצוקה. באופן מוזר, אין תשובה לקריאות הקשר."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c1_choice",
+    "לקבל את התשלום הזעום."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c1_text",
+    "החלקים נמסרים והתשלום מתקבל."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c2_choice",
+    "לסרב ולשמור את החלקים לרחפנים."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c3_c1_choice",
+    "לקבל את ההצעה החדשה."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c3_c2_choice",
+    "לעזוב."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c3_choice",
+    "(שליטה מוחית) לשכנע אותו שהוא 'לא הוגן'."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c3_text",
+    "\"זה לא הוגן מצידי. העבודה בוצעה והחלקים הגיעו לכאן בשלום. הנה הסכום שסוכם.\""
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c4_choice",
+    "(נשק) לשתוק, אבל להזרים חשמל לכלי הנשק."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c4_text",
+    "\"יש בזה היגיון. עשיתם את כל הדרך לכאן כדי למלא את בקשתנו, למרות מה שבוודאי היה... מצב קשה שגרם לעיכוב כזה. הנה, אפילו נוסיף תשר על כל אי־הנעימות שבוודאי נגרמה...\""
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_text",
+    "מוצאים את התחנה, ומתקבלת מיד תשובה לקריאות הקשר: \"סוף סוף! עכשיו כבר כמעט אין לנו שימוש בהם... לא אשלם מחיר מלא. קחו את זה והשאירו את המטען במחסנים שלנו.\""
+  ],
+  [
+    "event_MERCHANT_DELIVER_text",
+    "מגיעים למיקום שמסר הסוחר. כאן אמורים למסור חלקים לרחפנים לתחנה."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_CARGO_LIST_1_text",
+    "המטען מכיל מזון וציוד רפואי, שום דבר שדרוש כרגע. יעד המשלוח נרשם למקרה שיוחלט למסור את המטען תמורת תשלום."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_CARGO_LIST_2_text",
+    "בפנים נמצא אבטיפוס של נשק. מתקינים אותו במהירות בספינה."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_CARGO_LIST_3_text",
+    "ארגזי המטען הכילו ציוד צבאי כללי. לוקחים את מה שאפשר להשתמש בו."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_DELIVER_text",
+    "מוצאים את התחנה שהזמינה את המטען. לאחר מסירתו מתקבלת התשובה: \"אם נתעלם מהאיחור של כמה ימים, אנחנו באמת מעריכים את מסירת החומרים שלנו. ברור לנו עד כמה המגזר הזה מסוכן בימים אלה. קבלו את זה כתשלום.\""
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_1_c1_choice",
+    "לקחת את המטען ולצאת ליעדו המקורי בחיפוש אחר פרס."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_1_c2_choice",
+    "לקחת את המטען לשימוש עצמי."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_1_text",
+    "מוצאים את שרידי הספינה. נראה שנגרם לה נזק חיצוני חמור, אבל אי אפשר לזהות את הסיבה. רוב המטען שלה נראה שלם. מצליחים לפענח את היעד שאליו התכוונה להגיע."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_2_c1_choice",
+    "להבטיח למסור את המטען ולשאול אם יש מי שמעוניין להצטרף לצוות."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_2_c1_text",
+    "לאחר עלייתם לספינה, הם מעלים למחשב את יעד המשלוח. אחד מהם נענה להצעה להצטרף; את השאר מורידים בתחנה סמוכה."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_2_c2_choice",
+    "לקחת את המטען, אבל להוריד אותם בתחנה סמוכה."
+  ]
+]

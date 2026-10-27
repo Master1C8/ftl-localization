@@ -1,0 +1,426 @@
+[
+  [
+    "sectorname_FINAL",
+    "La última resistencia"
+  ],
+  [
+    "sectorname_CIVILIAN_SECTOR",
+    "Sector civil"
+  ],
+  [
+    "sectorname_ENGI_SECTOR",
+    "Sector controlado por los engi"
+  ],
+  [
+    "sectorname_ENGI_HOME",
+    "Mundos natales engi"
+  ],
+  [
+    "sectorname_PIRATE_SECTOR",
+    "Sector controlado por piratas"
+  ],
+  [
+    "sectorname_REBEL_SECTOR",
+    "Sector controlado por los rebeldes"
+  ],
+  [
+    "sectorname_REBEL_SECTOR_MINIBOSS",
+    "Bastión rebelde"
+  ],
+  [
+    "sectorname_MANTIS_SECTOR",
+    "Sector controlado por los mantis"
+  ],
+  [
+    "sectorname_MANTIS_HOME",
+    "Mundos natales mantis"
+  ],
+  [
+    "sectorname_NEBULA_SECTOR",
+    "Nebulosa inexplorada"
+  ],
+  [
+    "sectorname_SLUG_SECTOR",
+    "Nebulosa controlada por las babosas"
+  ],
+  [
+    "sectorname_SLUG_HOME",
+    "Nebulosa natal de las babosas"
+  ],
+  [
+    "sectorname_ZOLTAN_SECTOR",
+    "Sector controlado por los zoltan"
+  ],
+  [
+    "sectorname_ZOLTAN_HOME",
+    "Mundos natales zoltan"
+  ],
+  [
+    "sectorname_ROCK_SECTOR",
+    "Sector controlado por la especie roca"
+  ],
+  [
+    "sectorname_ROCK_HOME",
+    "Mundos natales de la especie roca"
+  ],
+  [
+    "sectorname_CRYSTAL_HOME",
+    "Mundos cristalinos ocultos"
+  ],
+  [
+    "sectorname_LANIUS_SECTOR",
+    "Sector abandonado"
+  ],
+  [
+    "sectorname_short_STANDARD_SPACE",
+    "Espacio de la Federación"
+  ],
+  [
+    "sectorname_short_FINAL",
+    "La última resistencia"
+  ],
+  [
+    "sectorname_short_CIVILIAN_SECTOR",
+    "Sector civil"
+  ],
+  [
+    "sectorname_short_ENGI_SECTOR",
+    "Control engi"
+  ],
+  [
+    "sectorname_short_ENGI_HOME",
+    "Mundos natales engi"
+  ],
+  [
+    "sectorname_short_PIRATE_SECTOR",
+    "Control pirata"
+  ],
+  [
+    "sectorname_short_REBEL_SECTOR",
+    "Control rebelde"
+  ],
+  [
+    "sectorname_short_REBEL_SECTOR_MINIBOSS",
+    "Bastión rebelde"
+  ],
+  [
+    "sectorname_short_MANTIS_SECTOR",
+    "Control mantis"
+  ],
+  [
+    "sectorname_short_MANTIS_HOME",
+    "Mundos natales mantis"
+  ],
+  [
+    "sectorname_short_NEBULA_SECTOR",
+    "Nebulosa inexplorada"
+  ],
+  [
+    "sectorname_short_SLUG_SECTOR",
+    "Nebulosa controlada por las babosas"
+  ],
+  [
+    "sectorname_short_SLUG_HOME",
+    "Nebulosa natal de las babosas"
+  ],
+  [
+    "sectorname_short_ZOLTAN_SECTOR",
+    "Control zoltan"
+  ],
+  [
+    "sectorname_short_ZOLTAN_HOME",
+    "Mundos natales zoltan"
+  ],
+  [
+    "sectorname_short_ROCK_SECTOR",
+    "Control roca"
+  ],
+  [
+    "sectorname_short_ROCK_HOME",
+    "Mundos natales de la especie roca"
+  ],
+  [
+    "sectorname_short_CRYSTAL_HOME",
+    "Mundos cristalinos ocultos"
+  ],
+  [
+    "sectorname_short_LANIUS_SECTOR",
+    "Sector abandonado"
+  ],
+  [
+    "tooltip_oxygen",
+    "Oxígeno: repone el suministro de oxígeno de la nave."
+  ],
+  [
+    "tooltip_doors",
+    "Puertas: permite abrir y cerrar las puertas de forma remota."
+  ],
+  [
+    "tooltip_doors_touch",
+    "Puertas: permite abrir y cerrar las puertas de forma remota. En tu nave, toca puertas individuales o arrastra sobre varias para abrirlas o cerrarlas."
+  ],
+  [
+    "tooltip_shields",
+    "Escudos: mantiene los escudos que bloquean proyectiles. La operación por un tripulante aumenta su velocidad de recarga."
+  ],
+  [
+    "tooltip_pilot",
+    "Pilotaje: requiere un tripulante para evadir en combate o saltar."
+  ],
+  [
+    "tooltip_engines",
+    "Motores: carga el motor FTL y permite la evasión. La operación por un tripulante aumenta la probabilidad de esquivar."
+  ],
+  [
+    "tooltip_sensors",
+    "Sensores: permite ver todas las salas e información de las naves enemigas."
+  ],
+  [
+    "tooltip_medbay",
+    "Enfermería: cura a los tripulantes que hay dentro de la enfermería"
+  ],
+  [
+    "tooltip_weapons",
+    "Armas: haz clic en un arma para cargarla y disparar. La operación por un tripulante reduce el tiempo de carga."
+  ],
+  [
+    "tooltip_weapons_touch",
+    "Armas: toca un arma para cargarla y disparar. La operación por un tripulante reduce el tiempo de carga."
+  ],
+  [
+    "tooltip_drones",
+    "Drones: suministra energía a robots automatizados de ataque y defensa."
+  ],
+  [
+    "tooltip_teleporter",
+    "Teletransportador: envía a los tripulantes de la sala del teletransportador a abordar naves enemigas."
+  ],
+  [
+    "tooltip_cloaking",
+    "Camuflaje: desaparece parcialmente en otra dimensión, otorga +60 a la evasión y detiene temporalmente la carga y el apuntado de las armas enemigas."
+  ],
+  [
+    "tooltip_artillery",
+    "Artillería: dispara automáticamente un rayo de 1 punto de daño que atraviesa todos los escudos."
+  ],
+  [
+    "tooltip_powerTotal",
+    "Reactor: energía del reactor sin usar disponible para alimentar tus sistemas."
+  ],
+  [
+    "tooltip_battery",
+    "Batería: actívala para aumentar temporalmente la energía disponible del reactor."
+  ],
+  [
+    "tooltip_clonebay",
+    "Sala de clonación: clona automáticamente a cualquier tripulante que haya muerto."
+  ],
+  [
+    "tooltip_mind",
+    "Control mental: convierte temporalmente a los enemigos en aliados."
+  ],
+  [
+    "tooltip_hacking",
+    "Hackeo: bloquea una sala de sistema e interfiere periódicamente con el sistema y aturde a la tripulación."
+  ],
+  [
+    "tooltip_oxygen_enemy",
+    "Oxígeno: repone el suministro de oxígeno de la nave enemiga."
+  ],
+  [
+    "tooltip_doors_enemy",
+    "Puertas: alimenta las puertas blindadas enemigas, lo que retrasa a los intrusos."
+  ],
+  [
+    "tooltip_shields_enemy",
+    "Escudos: alimenta los escudos enemigos que bloquean proyectiles."
+  ],
+  [
+    "tooltip_pilot_enemy",
+    "Pilotaje: si funciona y tiene un tripulante, el enemigo puede esquivar tus disparos."
+  ],
+  [
+    "tooltip_engines_enemy",
+    "Motores: carga el motor FTL enemigo y permite la evasión."
+  ],
+  [
+    "tooltip_sensors_enemy",
+    "Sensores: no tienen funcionalidad para el enemigo."
+  ],
+  [
+    "tooltip_medbay_enemy",
+    "Enfermería: cura a los tripulantes enemigos."
+  ],
+  [
+    "tooltip_weapons_enemy",
+    "Armas: alimenta las armas enemigas."
+  ],
+  [
+    "tooltip_weapons_touch_enemy",
+    "Armas: alimenta las armas enemigas. Destruye el sistema para que dejen de disparar."
+  ],
+  [
+    "tooltip_drones_enemy",
+    "Drones: alimenta los drones enemigos. Destruye el sistema para desactivarlos."
+  ],
+  [
+    "tooltip_teleporter_enemy",
+    "Teletransportador: el enemigo lo usa para teletransportar intrusos a tu nave."
+  ],
+  [
+    "tooltip_cloaking_enemy",
+    "Camuflaje: mientras se usa, tus armas no pueden cargarse y la evasión enemiga aumenta en 60."
+  ],
+  [
+    "tooltip_artillery_enemy",
+    "Artillería: alimenta una sola arma poderosa."
+  ],
+  [
+    "tooltip_battery_enemy",
+    "Batería: otorga energía temporal al enemigo."
+  ],
+  [
+    "tooltip_clonebay_enemy",
+    "Sala de clonación: clonará automáticamente a cualquier tripulante que mates, ¡devolviéndole la vida para que vuelva a luchar!"
+  ],
+  [
+    "tooltip_mind_enemy",
+    "Control mental: puede tomar temporalmente el control de tu tripulación. Destrúyelo para impedirlo."
+  ],
+  [
+    "tooltip_hacking_enemy",
+    "Hackeo: lanza un dron de hackeo que puede desactivar temporalmente un sistema."
+  ],
+  [
+    "tooltip_hull",
+    "Integridad actual del casco. Si llega a cero, la nave es destruida."
+  ],
+  [
+    "tooltip_droneCount",
+    "Número de piezas de dron. Usar un dron consume una pieza de dron."
+  ],
+  [
+    "tooltip_fuelCount",
+    "Cantidad de combustible. Cada salto consume una unidad."
+  ],
+  [
+    "tooltip_missileCount",
+    "Número de misiles. Algunas armas consumen un misil al disparar."
+  ],
+  [
+    "tooltip_scrapCount",
+    "Total actual de chatarra"
+  ],
+  [
+    "tooltip_FTLButton",
+    "Abre el mapa estelar para elegir el destino del salto."
+  ],
+  [
+    "tooltip_jump_noPiloting",
+    "Tu sistema de pilotaje debe funcionar para saltar."
+  ],
+  [
+    "tooltip_jump_noCrew",
+    "Debes tener un tripulante en el sistema de pilotaje para saltar."
+  ],
+  [
+    "tooltip_jump_noEngines",
+    "Tu sistema de motores debe funcionar para saltar."
+  ],
+  [
+    "tooltip_jump_noFuel",
+    "No puedes saltar sin combustible."
+  ],
+  [
+    "tooltip_shieldDisplay",
+    "Estado actual de los escudos."
+  ],
+  [
+    "tooltip_evadeDisplay",
+    "Evasión: porcentaje de probabilidad de que los disparos entrantes fallen contra tu nave. Depende del nivel de energía de los motores."
+  ],
+  [
+    "tooltip_oxygenDisplay",
+    "Oxígeno: nivel medio de oxígeno de tu nave. La mayoría de los tripulantes necesita oxígeno para vivir. Tu sistema de oxígeno lo repondrá si tiene energía."
+  ],
+  [
+    "tooltip_energyShieldDisplay",
+    "Escudo de energía zoltan: bloqueará por completo el daño entrante de cualquier tipo de arma."
+  ],
+  [
+    "tooltip_asteroids",
+    "Estás en un campo de asteroides. Los asteroides golpearán tu nave periódicamente."
+  ],
+  [
+    "tooltip_sun",
+    "Estás demasiado cerca de una estrella. Las erupciones solares incendiarán la nave. Los escudos reducirán el efecto."
+  ],
+  [
+    "tooltip_nebula",
+    "Estás dentro de una nebulosa. Tus sensores no funcionarán, pero la flota rebelde avanzará más lentamente hacia ti."
+  ],
+  [
+    "tooltip_storm",
+    "Esta zona de la nebulosa experimenta una tormenta de plasma. Tu reactor principal solo puede funcionar a media capacidad."
+  ],
+  [
+    "tooltip_pulsar",
+    "Estás cerca de un púlsar. Oleadas periódicas de energía electromagnética interferirán con tus sistemas."
+  ],
+  [
+    "tooltip_PDS_FLEET",
+    "Las baterías antinave de la flota te están apuntando."
+  ],
+  [
+    "tooltip_PDS_PLAYER",
+    "Una batería antinave del planeta te está apuntando."
+  ],
+  [
+    "tooltip_PDS_ENEMY",
+    "Una batería antinave del planeta está apuntando a tus enemigos."
+  ],
+  [
+    "tooltip_PDS_ALL",
+    "Una batería antinave del planeta está disparando a todas las naves de la zona."
+  ],
+  [
+    "tooltip_map_wait",
+    "Espera a que llegue ayuda."
+  ],
+  [
+    "tooltip_map_distress",
+    "Activar o desactivar la baliza de auxilio puede aumentar la probabilidad de que te encuentren, pero no se sabe quién te encontrará primero."
+  ],
+  [
+    "tooltip_rename",
+    "Haz clic para renombrar"
+  ],
+  [
+    "tooltip_subsystems",
+    "Los subsistemas reciben energía gratis mientras funcionen."
+  ],
+  [
+    "tutorial_SHIP_INTRO_1",
+    "Tu nave, el Cernícalo, es el centro de la vista habitual del juego."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_6",
+    "Ahora que tus motores están reparados y los incendios apagados, deberíamos hacer un salto FTL al siguiente lugar. Si no tienes a nadie pilotando ahora, probablemente deberías enviar un tripulante al timón."
+  ],
+  [
+    "tutorial_UPGRADES_1_2_PC",
+    "Haz CLIC IZQUIERDO en tu sistema de armas para mejorarlo. Luego haz clic en ACEPTAR para cerrar las mejoras."
+  ],
+  [
+    "MACOSX_INIT_ERROR_TEXT",
+    "%s no pudo iniciarse."
+  ],
+  [
+    "MACOSX_ERROR_TITLE",
+    "Error"
+  ],
+  [
+    "MACOSX_FRIENDLY_ERROR_TITLE",
+    "¡Lo sentimos!"
+  ]
+]

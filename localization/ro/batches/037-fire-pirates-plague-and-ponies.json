@@ -1,0 +1,262 @@
+[
+  [
+    "event_DISTRESS_STATION_FIRE_CREW_1_c0_clone",
+    "Clona membrului pierdut al echipajului iese clătinându-se din Camera de clonare, cu un respect proaspăt dobândit pentru flăcări."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_CREW_1_text",
+    "Îți trimiți echipajul în stație. Din păcate, imediat ce intră, focul străpunge învelișul de protecție al celulelor de combustibil ale stației. Încerci rapid să andochezi și să-ți recuperezi echipajul, dar nu înainte ca un suflet nefericit să piară în infern."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_CREW_2_text",
+    "Echipajul tău ține cu vitejie focul în frâu suficient timp pentru ca o parte dintre oamenii de știință să scape, dar lupta pare pierdută dinainte. În scurt timp ordoni retragerea. Puținii oameni de știință pe care au reușit să-i salveze sunt îndurerați, dar recunoscători. Îi vei lăsa la următoarea stație."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_RESCUE_1_text",
+    "Localizezi cea mai mare concentrație de forme de viață și aduci nava lângă stație. Înainte să poți începe evacuarea supraviețuitorilor, o explozie uriașă sfâșie stația. Nava ta este aruncată departe, iar câteva resturi îți străpung coca. Privești fără să poți face nimic cum ultimii supraviețuitori pier în prăbușirea stației."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_RESCUE_2_text",
+    "Te apropii de stație și tai o deschizătură în coca ei. Reușești să salvezi câțiva supraviețuitori, dar mult mai mulți pier. O persoană salvată se oferă să intre în echipajul tău, iar pe ceilalți îi lași la o stație din apropiere."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c1_choice",
+    "Trimite echipajul cu o navetă să ajute la stingerea incendiului."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c2_choice",
+    "Andochează și încearcă să-i salvezi pe supraviețuitori."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c3_choice",
+    "Pleacă."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c3_text",
+    "Întrerupi cu răceală comunicațiile și te pregătești să pleci. Echipajul tău pare supărat, dar îl asiguri că nu se putea face nimic."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c4_c1_choice",
+    "Contactează supraviețuitorii."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c4_c1_text",
+    "Acum că cea mai mare parte a incendiului este sub control, oamenii de știință pot ajuta la punerea stației în siguranță. Îți oferă mulțumiri sincere și o recompensă generoasă."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c4_choice",
+    "(Echipaj Stâncar) Trimite ființa stâncară din echipaj înăuntru."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c4_text",
+    "Ființa stâncară din trupele tale se năpustește prin ecluză direct în foc. N-ai mai văzut o ființă atât de masivă mișcându-se atât de repede. Împrăștie cât mai mult agent de stingere în mijlocul vâlvătăii și, în cele din urmă, flăcările încep să se domolească."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c5_c1_text",
+    "Îți oferă mulțumiri sincere; stația ar fi fost cu siguranță distrusă fără ajutorul tău. Îți transferă o mică recompensă și, în plus, o schemă de dronă."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c5_choice",
+    "(Dronă de reparații) Trimite drona de reparații în foc."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c5_text",
+    "Trimiți drona de reparații înăuntru, iar aceasta stinge metodic flăcările. După ce face ceva progrese, restul echipajului tău ajută la punerea stației în siguranță."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_text",
+    "Găsești sursa apelului de ajutor: o mică stație de cercetare. Se pare că un incendiu mic din laborator a scăpat de sub control și amenință să distrugă stația. Sistemul lor de stingere a incendiilor nu răspunde."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_LOOT_1_text",
+    "Hotărăști că piratul nu merită salvat și tragi câteva salve în coca navei sale, provocând depresurizarea și dezmembrarea ei. Te apropii pentru a jefui rămășițele."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_LOOT_2_text",
+    "Hotărăști că piratul nu merită salvat și tragi câteva salve în coca navei sale. Înainte să poți recupera fierul vechi din rămășițe, pe radar apare o altă navă de pirați. Poate că ți-au văzut fapta sau poate vor să pună mâna pe pradă, dar, oricare ar fi motivul, își încarcă armele!"
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_SHOOT_1_text",
+    "Tragi câteva focuri cu grijă, dar scoți la iveală în stâncă un filon de minerale care reacționează violent cu arma ta. O undă de șoc te aruncă înapoi, iar resturile îți izbesc coca. Când recapeți controlul, descoperi că din navă n-a mai rămas mare lucru."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_SHOOT_2_text",
+    "Tragi câteva salve în stâncă, iar aceasta începe să se cutremure și să se sfărâme. Fără scuturi, nava de pirați suferă lovituri grele, dar în cele din urmă se eliberează. Pirații îți mulțumesc pentru ajutor."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c1_choice",
+    "Încearcă să eliberezi nava trăgând în stânci."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c2_choice",
+    "Distruge și jefuiește nava. Sunt doar niște pirați."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c3_choice",
+    "(Armă cu rază) Taie cu grijă stânca pentru a elibera nava."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c3_text",
+    "Folosești raza pentru a face câteva tăieturi precise în asteroid. Nava pornește scurt propulsoarele, iar stânca se sfărâmă în jurul ei. Cei de la bord îți mulțumesc și îți oferă o parte din resursele pe care le-au adunat."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c4_choice",
+    "(Dronă cu rază) Pune drona să taie stânca pentru a elibera nava."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c4_text",
+    "Programezi drona să lucreze cu grijă în jurul navei captive. În scurt timp, îi permite navei să alunece cu ușurință din închisoarea sa. Cei de la bord îți mulțumesc și îți oferă o parte din resursele pe care le-au adunat."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_text",
+    "Ajungi la baliza de ajutor de lângă o mică centură de asteroizi și găsești o navă cu însemne de pirați, parțial strivită între două stânci mari. Probabil exploata ilegal centura fără echipament adecvat."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_SLUG_1_text",
+    "Privirea ființei limax din echipajul tău devine sticloasă în timp ce cei doi telepați se concentrează. Nu poți decât să te întrebi ce se întâmplă. După puțin timp, camaradul tău scoate un geamăt de durere și se prăbușește pe podea, fără să mai poată reacționa. Nights răspunde: „Ha! E nevoie de mai mult ca să mă învingi! Sssă înceapă adevărata luptă!”"
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_SLUG_2_text",
+    "Privirea ființei limax din echipajul tău devine sticloasă în timp ce cei doi telepați se concentrează. Nu ai cum să ajuți, dar după puțin timp camaradul tău își revine din amețeală și pare să fi câștigat."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_c1_choice",
+    "Acceptă-i provocarea."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_c2_choice",
+    "Refuză."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_c3_choice",
+    "(Echipaj Limax) Angajează-te într-un duel al minții."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_choice",
+    "Nu."
+  ],
+  [
+    "event_DONOR_MANTIS_CHASE2_c1_text",
+    "„Iar VOI! Știți cât mă vor costa reparațiile astea? E timpul să scot artileria grea.”"
+  ],
+  [
+    "event_DONOR_MANTIS_CHASE2_text",
+    "Ajungi din urmă nava Mantis care a scăpat mai devreme, doar ca să vezi cum își transferă echipajul pe o navă și mai mare!"
+  ],
+  [
+    "event_DONOR_MANTIS_CHASE_text",
+    "O navă Mantis cu aspect impresionant te contactează imediat: „Nava voastră ar fi o pradă grozavă. Pregătiți-vă de luptă!”"
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_1_text",
+    "Peste tot în jurul tău plutește duhoarea morții și a putreziciunii. Citirile semnelor de viață trebuie să fi fost eronate, fiindcă te îndoiești serios că ar putea exista ceva viu aici. Te întorci repede la navă."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_2_text",
+    "Cadavre umane sunt împrăștiate prin toată stația. Găsești sursa semnalului: singura persoană rămasă în viață, care s-a încuiat într-o debara. Te retragi rapid la navă, luând-o cu tine, și speri că își va reveni suficient pentru a fi de vreun folos."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_c1_text",
+    "Persoana din echipaj insistă să o lași în urmă, ca să nu pună în pericol restul echipajului. Știind că are dreptate, te grăbești înapoi la navă."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_c1_c0_clone",
+    "Oprești formarea clonei membrului echipajului, știind că boala l-ar urma și în viața următoare."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_c2_choice",
+    "(Infirmerie îmbunătățită) Încearcă să vindeci boala."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_c2_text",
+    "Complexul tău medical avansat reușește să izoleze cauza problemei și să administreze un antidot. A fost cât pe ce."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_text",
+    "Peste tot în jurul tău plutește duhoarea morții și a putreziciunii. Deodată, cineva din echipaj se apleacă și începe să vomite violent. Un soi de boală trebuie să fi nimicit populația stației. Te retragi la navă, dar se pare că persoana din echipaj nu va supraviețui."
+  ],
+  [
+    "event_DONOR_PLAGUE_c1_choice",
+    "Urcă la bordul stației și caută supraviețuitori."
+  ],
+  [
+    "event_DONOR_PLAGUE_c2_choice",
+    "Recuperează fier vechi din resturi."
+  ],
+  [
+    "event_DONOR_PLAGUE_c2_text",
+    "În timp ce aștepți să se încarce Propulsorul FTL, ocolești marginea stației și aduni niște fier vechi."
+  ],
+  [
+    "event_DONOR_PLAGUE_text",
+    "Ajungi lângă o stație spațială avariată și dărăpănată. Pare abandonată, dar detectezi semne slabe de viață la bord."
+  ],
+  [
+    "event_DONOR_PONY_PEACE_1_text",
+    "Niciuna dintre încercările tale de a comunica nu pare să funcționeze: creaturile doar te privesc în tăcere. Când te pregătești să pleci, unul dintre animale se apropie în galop ușor și te împinge cu putere, îndepărtându-te de navă. Pare că vrea să-l urmezi. În cele din urmă, te călăuzesc spre locul unde s-a prăbușit o veche navă Engi. Înăuntru reușești să găsești și să reactivezi o ființă Engi!"
+  ],
+  [
+    "event_DONOR_PONY_PEACE_2_text",
+    "Încerci să comunici în toate felurile posibile, dar creaturile stau pur și simplu acolo, judecându-te în tăcere cu ochii lor mari și inexpresivi. Te pregătești să pleci."
+  ],
+  [
+    "event_DONOR_PONY_SELL_1_text",
+    "Creaturile aparent docile devin repede violente când îți dezvălui intențiile ostile. Șarja lor bine organizată te obligă să scoți armele și să te retragi în grabă și dezordine la navetă."
+  ],
+  [
+    "event_DONOR_PONY_SELL_2_c0_clone",
+    "Clona persoanei din echipaj călcate în picioare este deja pregătită când te întorci la navă."
+  ],
+  [
+    "event_DONOR_PONY_SELL_2_text",
+    "Creaturile aparent docile devin repede violente când îți arăți intențiile ostile. Se năpustesc cu o forță înspăimântătoare, călcând în picioare pe cineva din echipaj înainte să ai timp să reacționezi. Îți croiești drum prin luptă înapoi la navetă și te pregătești de salt."
+  ],
+  [
+    "event_DONOR_PONY_c1_c1_choice",
+    "Încearcă să comunici pașnic."
+  ],
+  [
+    "event_DONOR_PONY_c1_c2_choice",
+    "Adu câteva creaturi la bord pentru a le vinde."
+  ],
+  [
+    "event_DONOR_PONY_c1_c3_choice",
+    "Pleacă."
+  ],
+  [
+    "event_DONOR_PONY_c1_c3_text",
+    "Nu este momentul pentru exobiologie. Te întorci la navă."
+  ],
+  [
+    "event_DONOR_PONY_c1_c4_c1_text",
+    "Urmezi indicațiile lor și descoperi o navă Engi străveche. Găsești înăuntru o ființă Engi dezactivată și redirecționezi energie de la navetă pentru a o readuce la viață. După un timp, repornește, se reconstruiește și se oferă să intre în echipajul tău."
+  ],
+  [
+    "event_DONOR_PONY_c1_c4_choice",
+    "(Echipaj Limax) Încearcă să comunici telepatic."
+  ],
+  [
+    "event_DONOR_PONY_c1_c4_text",
+    "După o clipă, echipajul tău îți spune că acestea sunt ființe simple, care se bucură de o viață pașnică. Totuși, nu este prima dată când o navă aterizează aici. Îți indică în apropiere locul unde s-a prăbușit o navă."
+  ],
+  [
+    "event_DONOR_PONY_c1_choice",
+    "Investighează."
+  ],
+  [
+    "event_DONOR_PONY_c1_text",
+    "Aterizezi cu o mică navetă pe o câmpie enormă, ai cărei singuri locuitori sunt niște animale mici, viu colorate, cu șase picioare, asemănătoare cailor. Oare pe ele le-au detectat scanerele?"
+  ],
+  [
+    "event_DONOR_PONY_c2_choice",
+    "Ignoră semnalul."
+  ],
+  [
+    "event_DONOR_PONY_c2_text",
+    "Ignori citirile și te pregătești să mergi mai departe."
+  ],
+  [
+    "event_DONOR_PONY_text",
+    "Scanerele indică forme de viață inteligente pe o planetă din apropiere. În baza de date nu se găsește nimic care să le corespundă."
+  ]
+]

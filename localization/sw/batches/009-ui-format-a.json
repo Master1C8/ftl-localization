@@ -1,0 +1,362 @@
+[
+  [
+    "bullet",
+    "-\\1"
+  ],
+  [
+    "welcome",
+    "Karibu kwenye FTL: Faster Than Light!\\n\\nTunakupendekezea sana utenge muda mfupi kucheza mafunzo. Tumejitahidi kuyafanya mafupi na ya moja kwa moja kadiri iwezekanavyo!\\n\\nTunatumaini utaufurahia mchezo.\\n\\n-- Subset Games"
+  ],
+  [
+    "welcome_demo",
+    "Karibu kwenye toleo la majaribio la FTL!\\n\\nTunakupendekezea sana utenge muda mfupi kucheza mafunzo. Tumejitahidi kuyafanya mafupi na ya moja kwa moja kadiri iwezekanavyo!\\n\\nTunatumaini utaufurahia mchezo.\\n\\n-- Subset Games"
+  ],
+  [
+    "version",
+    "Toleo \\1"
+  ],
+  [
+    "demo_version",
+    "Toleo la MAJARIBIO \\1"
+  ],
+  [
+    "help_crew_text_pc_select",
+    "Bofya kushoto au buruta\\nkuchagua wahudumu."
+  ],
+  [
+    "help_crew_text_pc_move",
+    "Bofya kulia kuwasogeza\\nwahudumu waliochaguliwa."
+  ],
+  [
+    "help_crew_text_pc_bottom",
+    "Wahudumu watakarabati mifumo au kupigana\\nna wavamizi kiotomatiki katika chumba walichomo."
+  ],
+  [
+    "help_crew_text_ipad_select",
+    "Gusa mhudumu ili kumchagua\\nau gusa na uburute kuchagua\\nwahudumu kadhaa."
+  ],
+  [
+    "help_crew_text_ipad_move",
+    "Gusa chumba ili kuwaambia wahudumu\\nwaliochaguliwa wahamie humo."
+  ],
+  [
+    "help_crew_text_ipad_bottom",
+    "Wahudumu watakarabati au kupigana\\nkiotomatiki katika chumba walichomo."
+  ],
+  [
+    "help_pause_text_pc_2",
+    "Bado unaweza kutoa amri\\nmchezo ukiwa umesitishwa."
+  ],
+  [
+    "help_pause_text_ipad_1",
+    "Bonyeza kitufe cha Kusitisha kilicho chini\\nkulia ili kuusitisha mchezo."
+  ],
+  [
+    "help_pause_text_ipad_2",
+    "Bado unaweza kutoa amri\\nmchezo ukiwa umesitishwa."
+  ],
+  [
+    "help_pause_text_ipad_auto",
+    "Mchezo utajisitisha kiotomatiki\\nkatika hali fulani (unaweza kuzima\\nhili kwenye menyu ya machaguo)."
+  ],
+  [
+    "help_power_text_pc_add",
+    "Bofya kushoto\\nkuongeza umeme."
+  ],
+  [
+    "help_power_text_pc_remove",
+    "Bofya kulia\\nkupunguza umeme."
+  ],
+  [
+    "help_power_text_ipad_1",
+    "Buruta kidole juu/chini ili\\nkuongeza/kupunguza umeme wa mfumo."
+  ],
+  [
+    "help_power_text_ipad_2",
+    "Lazima reakta iwe na umeme wa\\nkutosha kuupatia mfumo umeme."
+  ],
+  [
+    "help_weapons_text_pc_power",
+    "Bofya kushoto\\nkuipatia silaha umeme."
+  ],
+  [
+    "help_weapons_text_pc_activate",
+    "Bofya kushoto tena\\nili kuitayarisha kufyatua."
+  ],
+  [
+    "help_weapons_text_pc_target",
+    "Bofya kushoto kwenye\\nmeli ya adui\\nili kuilenga."
+  ],
+  [
+    "help_weapons_text_pc_bottom2",
+    "Mfumo ukiharibika, kifaa kilicho kulia\\nzaidi ndicho kitakachokosa umeme kwanza."
+  ],
+  [
+    "help_weapons_text_ipad_power",
+    "Gusa\\nmfumo wa\\nsilaha."
+  ],
+  [
+    "help_weapons_text_ipad_activate",
+    "Gusa silaha kuipatia\\numeme, kisha iguse\\ntena kuitayarisha kufyatua."
+  ],
+  [
+    "help_weapons_text_ipad_target",
+    "Gusa chumba\\nkinacholengwa."
+  ],
+  [
+    "help_weapons_text_ipad_autofire",
+    "Kugusa silaha mara mbili\\nkutawezesha ufyatuaji\\notomatiki wa silaha hiyo."
+  ],
+  [
+    "help_weapons_text_ipad_bottom1",
+    "Gusa na uburute kupanga upya\\nsilaha/droni."
+  ],
+  [
+    "help_weapons_text_ipad_bottom2",
+    "Mfumo ukiharibika,\\nkifaa cha juu zaidi ndicho\\nkitakachokosa umeme kwanza."
+  ],
+  [
+    "fullscreen",
+    "Skrini Nzima: \\1"
+  ],
+  [
+    "v_sync",
+    "Usawazishaji Wima: \\1"
+  ],
+  [
+    "frame_limit",
+    "Kikomo cha Fremu: \\1"
+  ],
+  [
+    "dynamic_back",
+    "Mandharinyuma Yanayobadilika: \\1"
+  ],
+  [
+    "colorblind",
+    "Hali ya Uoni Hafifu wa Rangi: \\1"
+  ],
+  [
+    "event_choice",
+    "Uteuzi wa chaguo la tukio: \\1"
+  ],
+  [
+    "show_paths",
+    "Onyesha njia za vinara kielekezi kinapoelea juu: \\1"
+  ],
+  [
+    "show_paths_ipad",
+    "Onyesha njia za vinara unapogusa: \\1"
+  ],
+  [
+    "achievement_popup",
+    "Arifa Ibukizi za Mafanikio: \\1"
+  ],
+  [
+    "window_focus",
+    "Kujisitisha Dirisha Linapoacha Kuwa Amilifu: \\1"
+  ],
+  [
+    "touch_autopause",
+    "Kujisitisha Unapotoa Amri kwa Kugusa: \\1"
+  ],
+  [
+    "button_delete_profile",
+    "FUTA\\nWASIFU"
+  ],
+  [
+    "stats_ranking",
+    "#\\1"
+  ],
+  [
+    "shipselect_type_suffix",
+    " \\1"
+  ],
+  [
+    "victory_ach_title",
+    "Ushindi wa \\1"
+  ],
+  [
+    "victory_ach",
+    "Shinda Meli Kuu kwa mpangilio wowote wa \\1"
+  ],
+  [
+    "quest_ach_title",
+    "Jitihada za \\1"
+  ],
+  [
+    "quest_ach",
+    "Kamilisha jitihada za kufungua \\1"
+  ],
+  [
+    "achieved_with",
+    "Limefikiwa kwa \\1 (\\2)"
+  ],
+  [
+    "scorelist_score",
+    "ALAMA     \\1"
+  ],
+  [
+    "scorelist_sector",
+    "SEKTA    \\1"
+  ],
+  [
+    "gameover_score",
+    "ALAMA: \\1"
+  ],
+  [
+    "welcome_hangar_pc",
+    "Karibu kwenye Banda la Meli la Shirikisho!\\n\\nHapa utaweza kuchagua meli yako, kuipa jina na kuwapa majina wahudumu wako. Kwa sasa Kestrel pekee ndiyo inapatikana kwako, lakini utafungua nyingine unapoendelea kucheza.\\n\\nUnaweza kubadilisha kiwango cha ugumu upande wa juu kulia. Ikiwa wewe ni mpya, labda ujaribu kwanza kiwango cha Rahisi."
+  ],
+  [
+    "welcome_hangar_ipad",
+    "Karibu kwenye Banda la Meli la Shirikisho!\\n\\nHapa utaweza kuchagua meli yako, kuipa jina na kuwapa majina wahudumu wako. Kwa sasa Kestrel pekee ndiyo inapatikana kwako, lakini utafungua nyingine unapoendelea kucheza.\\n\\nUnaweza kubadilisha kiwango cha ugumu upande wa kulia wa skrini. Ikiwa wewe ni mpya, labda ujaribu kwanza kiwango cha Rahisi."
+  ],
+  [
+    "tutorial_list_open",
+    "Umefungua meli mpya!\\n\\nBofya kitufe cha ORODHA ili kuona meli zako za sasa na kujua jinsi ya kufungua nyingine."
+  ],
+  [
+    "list_tutorial_2",
+    "Ili kufungua meli mpya, una njia mbili:\\n\\nTafuta na ukamilishe jitihada maalumu ndani ya ulimwengu wa mchezo. Mara nyingi zitaanza katika sekta za 'sayari za asili'.\\n\\nVinginevyo, shinda mchezo kwa meli iliyotangulia kwenye orodha ili kufungua inayofuata.\\n\\nElea kwa kielekezi juu ya meli yoyote upate maelezo zaidi!"
+  ],
+  [
+    "list_tutorial_2_ipad",
+    "Ili kufungua meli mpya, una njia mbili:\\n\\nTafuta na ukamilishe jitihada maalumu ndani ya ulimwengu wa mchezo. Mara nyingi zitaanza katika sekta za 'sayari za asili'.\\n\\nVinginevyo, shinda mchezo kwa meli iliyotangulia kwenye orodha ili kufungua inayofuata.\\n\\nGusa meli yoyote upate maelezo zaidi!"
+  ],
+  [
+    "hangar_advanced_warning",
+    "WEZESHA MAUDHUI YA TOLEO\\nLILILOPANULIWA ILI UFIKIE"
+  ],
+  [
+    "normal_text",
+    "Zawadi za kawaida za vyuma chakavu na maadui wa kawaida.\\n\\nAlama zako zinaongezwa kwa asilimia 25."
+  ],
+  [
+    "hard_text",
+    "Zawadi chache za vyuma chakavu na maadui wagumu zaidi.\\n\\nAlama zako zinaongezwa kwa asilimia 50."
+  ],
+  [
+    "ship_unlock_victory",
+    "Shinda Meli Kuu kwa mpangilio wowote wa \\1 ili kufungua \\2"
+  ],
+  [
+    "ship_unlock_sector5",
+    "Fika Sekta ya tano kwa mpangilio wowote wa \\1 ili kufungua \\2"
+  ],
+  [
+    "alt_unlock",
+    "Njia Mbadala ya Kufungua: \\1"
+  ],
+  [
+    "alt_unlock_victory",
+    "Shinda Meli Kuu kwa mpangilio wowote wa \\1"
+  ],
+  [
+    "alt_unlock_victory_locked",
+    "Shinda Meli Kuu kwa mpangilio wowote wa \\1 (imefungwa)"
+  ],
+  [
+    "button_autofire_ipad",
+    "FYATUA\\nKIOTOMATIKI"
+  ],
+  [
+    "door_close_all",
+    "FUNGA\\nYOTE"
+  ],
+  [
+    "door_open_all",
+    "FUNGUA\\nYOTE"
+  ],
+  [
+    "paused_text",
+    "Bonyeza \\1 ili kuendelea"
+  ],
+  [
+    "warning_solar_flare",
+    "MLIPUKO WA JUA\\nUNAKARIBIA!"
+  ],
+  [
+    "warning_ion_pulse",
+    "MPIGO WA IONI\\nUNAKARIBIA!"
+  ],
+  [
+    "warning_pds_locked",
+    "SHABAHA YA ASB\\nIMELENGWA!"
+  ],
+  [
+    "warning_power_surge",
+    "MLIPUKO WA NGUVU\\nUMEGUNDULIWA"
+  ],
+  [
+    "warning_intruders",
+    "WAVAMIZI\\nWAMEGUNDULIWA"
+  ],
+  [
+    "warning_no_enemy_ship",
+    "HAKUNA\\nMELI YA\\nADUI"
+  ],
+  [
+    "warning_no_power",
+    "HAKUNA\\nUMEME WA\\nKUTOSHA"
+  ],
+  [
+    "warning_no_power_ipad",
+    "UMEME\\nNI MDOGO\\nMNO"
+  ],
+  [
+    "warning_system_broken",
+    "MFUMO\\nUMEHARIBIKA"
+  ],
+  [
+    "warning_needs_upgrade",
+    "INAHITAJI\\nUBORESHAJI WA\\nMFUMO"
+  ],
+  [
+    "warning_no_system_power",
+    "UMEME WA MFUMO\\nHAUTOSHI"
+  ],
+  [
+    "warning_super_shield_mind",
+    "NGAO\\nKUU\\nZINAZUIA UDHIBITI\\nWA AKILI"
+  ],
+  [
+    "warning_super_shield_hacking",
+    "NGAO\\nKUU\\nZINAZUIA\\nUDUKUZI"
+  ],
+  [
+    "warning_super_shield_teleporter",
+    "NGAO\\nKUU\\nZINAZUIA\\nUSAFIRISHAJI WA PAPO HAPO"
+  ],
+  [
+    "warning_ftl_charging_ipad",
+    "FTL\\nINACHAJI"
+  ],
+  [
+    "warning_ftl_delayed_ipad",
+    "FTL\\nIMECHELEWESHWA"
+  ],
+  [
+    "warning_ftl_imminent_ipad",
+    "MRUKO\\nWA FTL\\nUNAKARIBIA"
+  ],
+  [
+    "warning_boss_jump",
+    "MELI KUU\\nINARUKA"
+  ],
+  [
+    "combat_class",
+    "Aina: \\1"
+  ],
+  [
+    "combat_relationship",
+    "Uhusiano: \\1"
+  ],
+  [
+    "current_evasion",
+    "Ukwepaji wa Sasa: \\1"
+  ],
+  [
+    "current_oxygen",
+    "Oksijeni ya Sasa: \\1"
+  ]
+]

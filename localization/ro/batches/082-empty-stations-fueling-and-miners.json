@@ -1,0 +1,182 @@
+[
+  [
+    "event_EMPTY_STATION2_LIST_1_text",
+    "Pe măsură ce te apropii, devine clar că stația nu este decât o carcasă goală. Materialele utile au fost luate de mult."
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_2_text",
+    "Te apropii cu prudență, dar nu detectezi niciun pericol. Pare să fi fost un mic popas abandonat cu ceva timp în urmă. Iei puținele provizii pe care le găsești."
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_3_text",
+    "La o inspecție mai atentă, se pare că o mare parte din coca ei este distrusă. Iei puținele provizii pe care le găsești."
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_4_c1_choice",
+    "(Cameră de clonare) Caută o bancă ADN care a rămas intactă."
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_4_c1_text",
+    "Deși instalațiile de clonare nu mai funcționează, descoperi o persoană aflată la rând pentru clonare. Transferi datele acelei persoane în Camera ta de clonare și, după o vreme, corpul îi este reconstituit."
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_4_c2_choice",
+    "Recuperează fierul vechi din mașinării."
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_4_c2_text",
+    "Iei ce poți și te pregătești să mergi mai departe."
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_4_text",
+    "Stația este în dezordine. Găsești o cameră de clonare parțial intactă, dar nimic altceva nu pare să funcționeze."
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_5_text",
+    "Andochezi la stație ca să arunci o privire înăuntru. Însă abia deschizi ecluza, că pirații năvălesc la bord. Între timp, scanerele detectează o navă de pirați neobservată până atunci, care se apropie să atace!"
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_6_text",
+    "Andochezi la stație ca să arunci o privire înăuntru. Însă abia deschizi ecluza, că pirații năvălesc la bord. Între timp, pe punte se declanșează mai multe semnale de avertizare. Pirații au activat de la distanță un sistem de apărare planetară, care îți fixează nava ca țintă!"
+  ],
+  [
+    "event_EMPTY_STATION2_c1_choice",
+    "Apropie-te ca să examinezi stația."
+  ],
+  [
+    "event_EMPTY_STATION2_c2_choice",
+    "Rămâi lângă baliză."
+  ],
+  [
+    "event_EMPTY_STATION2_c2_text",
+    "Hotărăști că nu merită timpul necesar pentru examinare."
+  ],
+  [
+    "event_FUELING_STATION_BLOW_1_text",
+    "Reușești să realimentezi în siguranță și să te îndepărtezi înainte ca stația să explodeze."
+  ],
+  [
+    "event_FUELING_STATION_BLOW_2_text",
+    "Chiar când te conectezi pentru realimentare, stația ia foc și explodează. Propria rezervă de combustibil se aprinde, făcându-te să pierzi combustibil prețios și avariind nava."
+  ],
+  [
+    "event_FUELING_STATION_IGNORE_1_text",
+    "În timp ce te pregătești să părăsești sistemul, o navă de pirați apare brusc pe scanere; se pare că încerca să folosească platforma drept momeală!"
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_1_c1_choice",
+    "Acceptă oferta."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_1_c2_choice",
+    "Respinge oferta."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_1_text",
+    "Platforma face o ofertă."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_2_c1_choice",
+    "Fură combustibilul."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_2_c1_text",
+    "Dacă iei combustibilul, măcar nu va cădea în mâinile rebelilor. Forțezi învelișul de protecție și accesezi ce a rămas din rezervele de combustibil."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_2_c2_choice",
+    "Războiul nu justifică renunțarea la principii. Lași platforma în pace."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_2_text",
+    "Platforma automată pare avariată. Probabil poți fura tot combustibilul rămas."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_3_c1_choice",
+    "Andochează repede și realimentează."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_3_c2_choice",
+    "Ocolește stația de departe și continuă drumul."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_3_c2_text",
+    "Te îndepărtezi de stație. După puțin timp, câteva explozii tăcute provoacă implozia rezervoarelor depresurizate."
+  ],
+  [
+    "event_FUELING_STATION_NORMAL_LIST_3_text",
+    "Platforma pare defectă și ar putea lua foc în orice clipă."
+  ],
+  [
+    "event_FUELING_STATION_PIRATE_LIST_1_c1_choice",
+    "Așteaptă să termine."
+  ],
+  [
+    "event_FUELING_STATION_PIRATE_LIST_1_c1_text",
+    "Când andochezi la platforma de realimentare, o explozie răsună din sala motoarelor! Luminile de avertizare pâlpâie în navă, iar pirații de pe stație năvălesc la bord!"
+  ],
+  [
+    "event_FUELING_STATION_PIRATE_LIST_1_c2_choice",
+    "(Uși blindate) Sigilează ușile blindate; nu strică niciodată un plus de prudență la andocare."
+  ],
+  [
+    "event_FUELING_STATION_PIRATE_LIST_1_c2_text",
+    "Pirații ascunși pe stație sunt opriți de încuietorile tale de securitate, transformând tentativa de ambuscadă într-un schimb de focuri în care sunt prinși ca peștii în butoi. Preiei controlul stației și îi iei rezervele de combustibil."
+  ],
+  [
+    "event_FUELING_STATION_PIRATE_LIST_1_text",
+    "Andochezi și îi semnalizezi personalului stației de combustibil să înceapă realimentarea."
+  ],
+  [
+    "event_FUELING_STATION_PIRATE_LIST_2_text",
+    "Stația de realimentare te primește într-unul dintre locurile de andocare și, când îi apelezi, o explozie răsună din sala motoarelor! În timp ce evaluezi daunele, detectezi o navă de pirați care se apropie rapid!"
+  ],
+  [
+    "event_FUELING_STATION_c1_choice",
+    "Andochează la platforma de realimentare."
+  ],
+  [
+    "event_FUELING_STATION_c2_choice",
+    "Ignoră platforma de realimentare."
+  ],
+  [
+    "event_FUELING_STATION_text",
+    "O mică platformă orbitează lângă această baliză; pare o stație de combustibil de vreun fel și transmite vesel prețuri rezonabile pe o gamă largă de frecvențe și în numeroase limbi."
+  ],
+  [
+    "event_HELP_MINERS_1_1_text",
+    "Îți mulțumesc pentru generozitate și oferă niște fier vechi în schimb."
+  ],
+  [
+    "event_HELP_MINERS_1_2_text",
+    "Îți mulțumesc și se oferă să-și pună inginerii să repare o parte din coca navei tale."
+  ],
+  [
+    "event_HELP_MINERS_1_3_text",
+    "Îți mulțumesc și se oferă să-și pună inginerii să încerce să-ți îmbunătățească reactorul."
+  ],
+  [
+    "event_HELP_MINERS_2_1_text",
+    "„Uau. Asta ne va ajuta considerabil în eforturile noastre. Să văd ce pot găsi să vă ofer.” Îți livrează niște fier vechi și își pun echipa să încerce să repare o parte din cocă."
+  ],
+  [
+    "event_HELP_MINERS_2_2_text",
+    "„Uau. Asta ne va ajuta considerabil în eforturile noastre.” Se oferă să-și pună inginerii să-ți repare nava și să-ți îmbunătățească reactorul."
+  ],
+  [
+    "event_HELP_MINERS_2_3_text",
+    "„Uau. Asta ne va ajuta considerabil în eforturile noastre. Ce aș putea să vă ofer pentru osteneală...” După o vreme, livrează o augmentare de instalat pe nava ta."
+  ],
+  [
+    "event_HELP_MINERS_c1_c1_choice",
+    "Dă-le cele 5 rachete cerute."
+  ],
+  [
+    "event_HELP_MINERS_c1_c2_choice",
+    "Dă-le 15 rachete."
+  ],
+  [
+    "event_HELP_MINERS_c1_c3_choice",
+    "Refuză."
+  ]
+]

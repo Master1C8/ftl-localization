@@ -1,0 +1,290 @@
+[
+  [
+    "event_CRYSTAL_FED_LIST_1_text",
+    "\"¡Gracias! Oímos que saltaste a un sector desconocido y pensamos que sería un lugar lo bastante seguro para escondernos de los rebeldes. ¡Nos equivocamos!\". Te transfieren materiales sobrantes por las molestias."
+  ],
+  [
+    "event_CRYSTAL_FED_LIST_2_text",
+    "La nave está maltrecha y parece a punto de desintegrarse. Te apresuras a rescatar a los sobrevivientes, pero parece que solo una persona lo logró. Ofrece unirse a tu tripulación en agradecimiento."
+  ],
+  [
+    "event_CRYSTAL_FED_c1_choice",
+    "Salvar la nave de la Federación."
+  ],
+  [
+    "event_CRYSTAL_FED_c1_text",
+    "No parece que la nave de la Federación pueda resistir mucho más. Te acercas e interceptas la nave de los cristal."
+  ],
+  [
+    "event_CRYSTAL_FED_c2_choice",
+    "Prepararse para partir."
+  ],
+  [
+    "event_CRYSTAL_FED_c2_text",
+    "Mientras la nave de la Federación distrae a la guardia, puedes continuar tu misión."
+  ],
+  [
+    "event_CRYSTAL_FED_text",
+    "Parece que hay un combate cerca. ¡Una patrullera fronteriza de los cristal persigue a una pequeña nave de la Federación!"
+  ],
+  [
+    "event_CRYSTAL_HELP_DIG_c1_c1_choice",
+    "Dejar atrás a tu tripulante."
+  ],
+  [
+    "event_CRYSTAL_HELP_DIG_c1_c1_text",
+    "Tu compromiso es salvar a la Federación y defender los principios que tanto se esforzó por mantener. Tu tripulante se quedará y cumplirá la promesa; tú aún tienes una galaxia que salvar. Te dan suministros por las molestias."
+  ],
+  [
+    "event_CRYSTAL_HELP_DIG_c1_c2_choice",
+    "Retirar a tu tripulante."
+  ],
+  [
+    "event_CRYSTAL_HELP_DIG_c1_c2_text",
+    "El capitán cristal te contacta con urgencia: \"¡¿Qué significa esto?! Si no querías ayudarnos, bastaba con negarte, pero ESTO... ¡es un insulto!\". Orienta su enorme nave hacia la tuya y te preparas para luchar por tu vida."
+  ],
+  [
+    "event_CRYSTAL_HELP_DIG_c1_c3_c3_text",
+    "Pasa otro ciclo mientras la flota rebelde se acerca cada vez más. Vuelves a contactar al capitán. \"Tú, que capitaneas la nave y eres de otra especie, nos has impresionado mucho con tu conocimiento de nuestras costumbres. Tu tripulante ya está de regreso, junto con una muestra de nuestro respeto\"."
+  ],
+  [
+    "event_CRYSTAL_HELP_DIG_c1_c3_choice",
+    "Esperar."
+  ],
+  [
+    "event_CRYSTAL_HELP_DIG_c1_c3_text",
+    "Asumiste un compromiso, y eso todavía significa algo. Esperas un ciclo de salto y luego preguntas al capitán cristal por el estado de la operación. \"Respetamos tu fortaleza. La operación tomará un ciclo más\"."
+  ],
+  [
+    "event_CRYSTAL_HELP_DIG_c1_choice",
+    "Enviar a alguien de tu tripulación a ayudar."
+  ],
+  [
+    "event_CRYSTAL_HELP_DIG_c1_text",
+    "Haces lo que te piden y envías a alguien de tu tripulación al planeta para ayudar. Tu tripulante descubre una enorme excavación de los cristal y pronto queda claro que la tarea tomará días, no horas."
+  ],
+  [
+    "event_CRYSTAL_HELP_DIG_c2_choice",
+    "Negarse."
+  ],
+  [
+    "event_CRYSTAL_HELP_DIG_c2_text",
+    "\"Lo entendemos. Dependen de las máquinas para tantas cosas. Su especie es blanda y débil; apenas habríamos notado su presencia. Buen viaje\"."
+  ],
+  [
+    "event_CRYSTAL_HELP_DIG_text",
+    "Una gran nave de los cristal flota aquí. Te contactan: \"¡¿Alienígenas?! Qué curioso. Solicitamos su ayuda. Tenemos gente sepultada en un planeta cercano y debemos desenterrarla\"."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_ACCEPT_1_c0_clone",
+    "Aceptas sus disculpas y decides que es mejor no mencionar que tu sala de clonación está reviviendo a la persona de tu tripulación que perdiste."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_ACCEPT_1_text",
+    "Poco después, la persona del equipo científico regresa: \"Debemos... lamentar... que cometimos un grave error de cálculo. Sus cuerpos son mucho más frágiles de lo que esperábamos y tu acompañante ya no... funciona. Nos disculpamos y ofrecemos una excelente arma de grado militar como consuelo\"."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_ACCEPT_2_text",
+    "Llevan a tu tripulante a bordo de la estación y le obligan a someterse a unos escaneos y pruebas rápidos. \"¡Gracias por esta oportunidad! Esperamos aprender mucho sobre su especie\". Te transfieren suministros como pago."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_ACCEPT_3_text",
+    "Los grandes seres cristalinos escoltan a tu tripulante hasta la estación y le ayudan con cuidado a entrar en una cámara de escaneo. Unos segundos después, te informan que ya trazaron todo su genoma y tienen todo lo necesario. Te dan un esquema como compensación."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_REFUSE_1_text",
+    "\"Entiendo. Qué lástima. Quizá los próximos alienígenas que conozcamos tengan algo de respeto por el avance de la ciencia\"."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_REFUSE_3_text",
+    "\"Entiendo. Qué lástima. Sin embargo, no podemos dejar pasar esta oportunidad. ¡Sométanse y recibirán un trato razonablemente bueno!\". Una nave militar acoplada cerca se separa y se lanza hacia ti."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_c1_choice",
+    "Permitir que hagan pruebas a alguien de tu tripulación."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_c2_choice",
+    "Negarse."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_c3_choice",
+    "(Tripulante roca) Enviar a tu tripulante roca."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_c3_text",
+    "\"¡Ah, qué gusto verte, pariente de otra rama evolutiva! ¡Esto es maravilloso! Tenemos incontables registros históricos de tu especie, pero nos falta información de los últimos cientos de años. Podemos aprender tanto de estos escaneos... ¡Debemos analizarlos cuanto antes! Por favor, toma esto\"."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_c4_choice",
+    "(Banco de ADN de respaldo) Enviar los datos de tu tripulación."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_c4_text",
+    "\"¿Qué es esto? ¿Perfiles genéticos y personales completos almacenados digitalmente? No creí que fuera posible... Esto ayudará enormemente a nuestra investigación. Por favor, toma esto a cambio de tu ayuda\"."
+  ],
+  [
+    "event_CRYSTAL_HUMAN_TESTS_text",
+    "Llegas cerca de lo que parece una instalación de investigación de los cristal. Alguien del equipo científico te envía enseguida un mensaje: \"¡Ah! ¡Ustedes son esos alienígenas! Por favor, he oído tanto de ustedes y tengo mucha curiosidad por su fisiología. ¿Nos permitirían hacer unas pruebas sencillas?\"."
+  ],
+  [
+    "event_CRYSTAL_HUNTER_text",
+    "Los fragmentos de cristal pasan junto a tu nave en cuanto saltas. Escaneas la zona para encontrar al atacante y descubres una nave de los cristal con varios humanos en la bodega. ¡Debe de estar cazando a las naves intrusas!"
+  ],
+  [
+    "event_CRYSTAL_MANTIS_CRYSTAL_c1_choice",
+    "Atacar a los mantis."
+  ],
+  [
+    "event_CRYSTAL_MANTIS_CRYSTAL_c1_text",
+    "Activas los motores de impulso y te colocas entre los mantis y su presa, con las armas cargándose. Parece que tienes toda su atención."
+  ],
+  [
+    "event_CRYSTAL_MANTIS_CRYSTAL_c2_choice",
+    "Ignorarlos."
+  ],
+  [
+    "event_CRYSTAL_MANTIS_CRYSTAL_c2_text",
+    "Intentas evitar llamar la atención y te preparas rápidamente para saltar."
+  ],
+  [
+    "event_CRYSTAL_MANTIS_CRYSTAL_text",
+    "Descubres varias naves civiles huyendo de la zona. Se oyen disparos y encuentras al atacante: ¡una nave mantis está atacando a una de las naves más pequeñas!"
+  ],
+  [
+    "event_CRYSTAL_PIRATE_CRYSTAL_c1_choice",
+    "Atacar a la nave pirata."
+  ],
+  [
+    "event_CRYSTAL_PIRATE_CRYSTAL_c1_text",
+    "Alcanzas a la nave pirata antes de que pueda atacar a la nave civil. Cuando detecta la verdadera amenaza, se vuelve para enfrentarte."
+  ],
+  [
+    "event_CRYSTAL_PIRATE_CRYSTAL_c2_choice",
+    "Ignorarlos."
+  ],
+  [
+    "event_CRYSTAL_PIRATE_CRYSTAL_c2_text",
+    "Supones que la nave de los cristal puede defenderse sola. Ya tienes suficientes problemas propios."
+  ],
+  [
+    "event_CRYSTAL_PIRATE_CRYSTAL_text",
+    "Una nave pirata aparece tras un salto justo después de que llegas a la baliza. Debió de venir detrás cuando se reactivó la baliza de largo alcance. Está a punto de lanzarse contra un pequeño transporte de los cristal, con las armas listas."
+  ],
+  [
+    "event_CRYSTAL_REBEL_CRYSTAL2_c1_choice",
+    "Enfrentarse a la nave rebelde."
+  ],
+  [
+    "event_CRYSTAL_REBEL_CRYSTAL2_c1_text",
+    "¡Antes de que puedas intervenir, la nave de los cristal consigue un impacto directo y aniquila a la nave rebelde! Te contactan: \"¡Tú eres como esos otros alienígenas! ¡Tú los trajiste aquí!\". ¡Entonces apuntan sus cañones hacia ti!"
+  ],
+  [
+    "event_CRYSTAL_REBEL_CRYSTAL2_c2_choice",
+    "Dejarlos en paz."
+  ],
+  [
+    "event_CRYSTAL_REBEL_CRYSTAL2_c2_text",
+    "Es mejor aprovechar las pocas ocasiones en que los rebeldes no te están disparando. Te preparas para saltar."
+  ],
+  [
+    "event_CRYSTAL_REBEL_CRYSTAL2_text",
+    "Te recibe una imagen desagradable: una nave rebelde de avanzada dispara contra una nave de los cristal a lo lejos."
+  ],
+  [
+    "event_CRYSTAL_REBEL_CRYSTAL_c1_choice",
+    "Atacar a la nave rebelde."
+  ],
+  [
+    "event_CRYSTAL_REBEL_CRYSTAL_c1_text",
+    "Informas a la nave de los cristal de tus intenciones y te acercas para interceptar a la nave rebelde."
+  ],
+  [
+    "event_CRYSTAL_REBEL_CRYSTAL_c2_choice",
+    "Atacar a la nave de los cristal."
+  ],
+  [
+    "event_CRYSTAL_REBEL_CRYSTAL_c2_text",
+    "Te acercas para interceptar a la nave de los cristal. En cuanto la nave rebelde te escanea, aprovecha para saltar. Sospechas que informarán a la flota de tu posición, pero ese es el menor de tus problemas ahora."
+  ],
+  [
+    "event_CRYSTAL_REBEL_CRYSTAL_c3_choice",
+    "Ignorarlos."
+  ],
+  [
+    "event_CRYSTAL_REBEL_CRYSTAL_c3_text",
+    "Con las dos naves en pleno combate, pasas sin que te detecten."
+  ],
+  [
+    "event_CRYSTAL_REBEL_CRYSTAL_text",
+    "Los fragmentos de cristal cruzan la pantalla en cuanto llegas. Al revisar los escáneres, ¡parece que una nave de los cristal combate contra una rebelde!"
+  ],
+  [
+    "event_CRYSTAL_REBEL_text",
+    "En cuanto llegas, una nave rebelde aparece tras un salto detrás de ti. Deben de estar pisándote los talones."
+  ],
+  [
+    "event_CRYSTAL_REQUEST_LIST_1_text",
+    "Como no pueden interpretarlos, los seres cristalinos suponen que tus datos tendrán algún significado para los rebeldes. Eso debería hacer que la flota perseguidora dé un buen paseo antes de retomar el rumbo correcto."
+  ],
+  [
+    "event_CRYSTAL_REQUEST_LIST_2_text",
+    "Les basta mirar tu telemetría falsa para darse cuenta de lo que hiciste. Al parecer, no se toman bien las mentiras: ¡atacan de inmediato!"
+  ],
+  [
+    "event_CRYSTAL_REQUEST_c1_c1_choice",
+    "Darles tus planes de vuelo."
+  ],
+  [
+    "event_CRYSTAL_REQUEST_c1_c1_text",
+    "Nunca fue tu intención traer a los rebeldes hasta aquí y, francamente, la chatarra te vendría bien. La nave de los cristal salta de inmediato para informar a los rebeldes. ¡Ahora tendrás que dejar atrás a la flota!"
+  ],
+  [
+    "event_CRYSTAL_REQUEST_c1_c2_choice",
+    "Aceptar la chatarra, pero darles planes de vuelo falsos."
+  ],
+  [
+    "event_CRYSTAL_REQUEST_c1_c3_choice",
+    "(Boyas de distracción) Aceptar la chatarra, pero darles planes de vuelo falsificados."
+  ],
+  [
+    "event_CRYSTAL_REQUEST_c1_c3_text",
+    "Tu boya de distracción te permite crear un plan de vuelo muy convincente. Lo aceptan como verdadero y te dan la chatarra. El engaño quizá no sea la táctica más honorable, pero mantenerte por delante de la flota es tu máxima prioridad."
+  ],
+  [
+    "event_CRYSTAL_REQUEST_c1_c4_choice",
+    "Negarse."
+  ],
+  [
+    "event_CRYSTAL_REQUEST_c1_c4_text",
+    "Te disculpas por los problemas que les causaste, pero explicas que no tienes otra opción. Parecen entenderlo y cortan la comunicación para preparar sus defensas."
+  ],
+  [
+    "event_CRYSTAL_REQUEST_c1_text",
+    "\"Para reducir el daño que causan a nuestro pueblo, queremos que les entregues tu ruta de salida de nuestro sector. Preferimos mantener la cordialidad y estamos dispuestos a pagarte con 'chatarra' por el peligro adicional que eso supone\"."
+  ],
+  [
+    "event_CRYSTAL_REQUEST_text",
+    "Al llegar, ves una nave de los cristal cerca que mantiene su distancia. Te envían un mensaje: \"Los 'rebeldes' que intentan cazarte a TI causan estragos por donde pasan\"."
+  ],
+  [
+    "event_CRYSTAL_SAVED_1_text",
+    "Contactas a la nave de los cristal y oyes: \"Parece que trajiste la guerra a nuestra puerta. Espero que no te sorprenda demasiado que no te recibamos con los brazos abiertos. Debería matarte con mis propias manos...\". Cortan las comunicaciones."
+  ],
+  [
+    "event_CRYSTAL_SAVED_2_text",
+    "La nave de los cristal te envía un mensaje: \"¡Tú abriste nuestro sector al exterior! Malditos, esos 'rebeldes' suyos acaban de arrasar mi hogar. ¡Déjennos en paz!\". Saltan rápidamente para alejarse."
+  ],
+  [
+    "event_CRYSTAL_SAVED_3_text",
+    "Contactas a la otra nave: \"Gracias por tu ayuda. Alegra saber que no todos los extranjeros son tan bárbaros. Toma esto como recompensa\"."
+  ],
+  [
+    "event_CRYSTAL_SAVED_4_text",
+    "La nave de los cristal te contacta: \"Qué bueno que llegaste cuando lo hiciste. Agradecemos la ayuda. Por favor, toma esto por tu apoyo\"."
+  ],
+  [
+    "event_CRYSTAL_SAVED_5_text",
+    "La nave de los cristal te envía un mensaje: \"Gracias. No estábamos preparados para la ferocidad con la que luchan los alienígenas. Te daremos una de nuestras armas si piensas ayudar a nuestra especie en el futuro\"."
+  ]
+]

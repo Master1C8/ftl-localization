@@ -1,0 +1,202 @@
+[
+  [
+    "event_DONOR_PONY_PEACE_1_text",
+    "Žádný pokus o dorozumění zřejmě nefunguje. Jen na vás mlčky hledí. Když se chystáte odejít, jeden z tvorů přicválá a důrazně vás odstrčí směrem od lodi. Zdá se, že chce, abyste ho následovali. Nakonec vás dovedou k místu havárie staré engijské lodi. Uvnitř najdete engiho a podaří se vám ho znovu aktivovat!"
+  ],
+  [
+    "event_DONOR_PONY_PEACE_2_text",
+    "Zkoušíte se dorozumět všemi možnými způsoby, ale oni jen stojí a mlčky si vás měří velkýma očima bez výrazu. Připravujete se k odchodu."
+  ],
+  [
+    "event_DONOR_PONY_SELL_1_text",
+    "Zdánlivě krotcí tvorové rychle zdivočí, když odhalíte své nepřátelské úmysly. Jejich dobře organizovaný nápor vás donutí tasit zbraně a ve spěchu a zmatku ustoupit k raketoplánu."
+  ],
+  [
+    "event_DONOR_PONY_SELL_2_c0_clone",
+    "Když se vrátíte na loď, klon ušlapané oběti z vaší posádky už je připravený."
+  ],
+  [
+    "event_DONOR_PONY_SELL_2_text",
+    "Zdánlivě krotcí tvorové rychle zdivočí, když dáte najevo své nepřátelské úmysly. Vyrazí s děsivou silou a ušlapou někoho z vaší posádky dřív, než stihnete zareagovat. Probojujete se zpět k raketoplánu a připravíte se ke skoku."
+  ],
+  [
+    "event_DONOR_PONY_c1_c1_choice",
+    "Pokusit se o mírumilovné dorozumění."
+  ],
+  [
+    "event_DONOR_PONY_c1_c2_choice",
+    "Vzít několik tvorů na palubu a prodat je."
+  ],
+  [
+    "event_DONOR_PONY_c1_c3_choice",
+    "Odejít."
+  ],
+  [
+    "event_DONOR_PONY_c1_c3_text",
+    "Na exobiologii teď není čas. Vrátíte se na loď."
+  ],
+  [
+    "event_DONOR_PONY_c1_c4_c1_text",
+    "Řídíte se jejich pokyny a objevíte prastarou engijskou loď. Uvnitř najdete deaktivovaného engiho a přivedete k němu energii z raketoplánu, abyste ho oživili. Po chvíli se restartuje, opraví se a nabídne, že se přidá k vaší posádce."
+  ],
+  [
+    "event_DONOR_PONY_c1_c4_choice",
+    "(Slimák v posádce) Pokusit se o telepatickou komunikaci."
+  ],
+  [
+    "event_DONOR_PONY_c1_c4_text",
+    "Po chvíli vám váš slimák oznámí, že jde o prosté bytosti, které si užívají poklidný život. Loď tu však nepřistála poprvé. Prozradí vám, že nedaleko je místo havárie."
+  ],
+  [
+    "event_DONOR_PONY_c1_choice",
+    "Prozkoumat to."
+  ],
+  [
+    "event_DONOR_PONY_c1_text",
+    "Přistanete malým raketoplánem na rozlehlé pláni. Jedinými obyvateli jsou malá, pestře zbarvená šestinohá zvířata podobná koním. Mohla to být ona, co zachytily vaše skeny?"
+  ],
+  [
+    "event_DONOR_PONY_c2_choice",
+    "Nevšímat si toho."
+  ],
+  [
+    "event_DONOR_PONY_c2_text",
+    "Nevěnujete údajům pozornost a připravíte se k odletu."
+  ],
+  [
+    "event_DONOR_PONY_text",
+    "Skenery ukazují inteligentní formy života na nedaleké planetě. V databázi pro ně nelze najít žádnou shodu."
+  ],
+  [
+    "event_DUMMY_text",
+    "Zástupná událost"
+  ],
+  [
+    "event_EQUIP_FULL_text",
+    "Vaše loď je plně vybavená a nemá už místo v nákladovém prostoru. Nezbývá než předmět rozebrat na šrot."
+  ],
+  [
+    "event_ESCORT_BEACON_c1_choice",
+    "Dovést je do cíle."
+  ],
+  [
+    "event_ESCORT_BEACON_c1_text",
+    "„Vezměte si trochu šrotu jako zálohu. Budeme sledovat stopy vašich skoků. Opravdu nám moc pomáháte.“"
+  ],
+  [
+    "event_ESCORT_BEACON_c2_choice",
+    "Odmítnout."
+  ],
+  [
+    "event_ESCORT_BEACON_c2_text",
+    "„Dobrá... Jestli tím směrem nemáte cestu, asi se nedá nic dělat. Počkáme na další loď.“"
+  ],
+  [
+    "event_ESCORT_BEACON_c3_choice",
+    "(Pokr. navigace FTL) Nechat navigační software vypočítat trasu a nahrát pokyny do jejich lodi."
+  ],
+  [
+    "event_ESCORT_BEACON_c3_text",
+    "„Přijímáme vaše vysílání... Páni, možnost řetězení skoků u téhle třídy lodi je pro mě novinka. Dostaneme se zpátky jediným skokem! Moc děkujeme, prosím, přijměte tohle.“"
+  ],
+  [
+    "event_ESCORT_BEACON_text",
+    "Na místě tísňového volání se vám ozve civilní loď: „Děkujeme, že jste odpověděli na náš maják. Naše navigace FTL se zbláznila a nedokážeme naplánovat trasu do nejbližšího depa, kde by ji opravili. Dovedete nás tam?“"
+  ],
+  [
+    "event_FAMILY_RETURN_1_text",
+    "Rodina zřejmě vlastní jeden z nejcennějších těžařských podniků v sektoru. Za bezpečný návrat syna vám otec rodiny nabídne značnou odměnu."
+  ],
+  [
+    "event_FAMILY_RETURN_2_text",
+    "Rodina zachráněné osoby žije skromně, přesto vám dokáže nabídnout odměnu za váš ušlechtilý čin."
+  ],
+  [
+    "event_FAMILY_RETURN_3_text",
+    "Rodina přeživšího má z návratu syna obrovskou radost a za odměnu zařídí opravu trupu vaší lodi."
+  ],
+  [
+    "event_FEDERATION_BASE_ASSIST_1_text",
+    "Po příletu do sektoru spatříte malou základnu pod palbou automatického dronu. To musí být ta federační základna, o které vám říkali!"
+  ],
+  [
+    "event_FEDERATION_PLANET_SIGNAL_LIST_1_text",
+    "Najdete tajnou federační základnu. Bohužel jí došly zásoby, ale ochotně vám poví o jiné tajné základně a předají vám souřadnice."
+  ],
+  [
+    "event_FEDERATION_PLANET_SIGNAL_LIST_2_text",
+    "Najdete skrytou federační základnu. Ozvou se vám: „Rychle! Právě přišla zpráva ze sesterské základny. Povstalci ji odhalili a útočí na ni! Jestli jste stále věrní Federaci, leťte je zachránit!“"
+  ],
+  [
+    "event_FEDERATION_PLANET_SIGNAL_LIST_3_text",
+    "Najdete tajnou federační základnu... ale zdá se, že povstalci ji našli před vámi. Je prázdná a v obytných prostorách jsou vidět slabé skvrny od krve. Najdete vysílač šifrovaného signálu a před odletem ho vypnete."
+  ],
+  [
+    "event_FEDERATION_PLANET_SIGNAL_LIST_4_text",
+    "Najdete malou skrýš zásob, nepochybně zanechaných pro lodě věrné Federaci, které se dostaly do potíží. Vezmete si vše potřebné a část necháte pro ostatní."
+  ],
+  [
+    "event_FEDERATION_PLANET_SIGNAL_LIST_5_text",
+    "Když se přiblížíte ke zdroji signálu, přijde zpráva na povstaleckém kanálu: „Bylo mi jasné, že na tenhle signál nějaké federační rybky chytíme. Připravte se na náš výsadek, špíno!“"
+  ],
+  [
+    "event_FEDERATION_PLANET_SIGNAL_c1_choice",
+    "Vyslat průzkumný tým."
+  ],
+  [
+    "event_FEDERATION_PLANET_SIGNAL_c2_choice",
+    "Mohla by to být past. Pokračovat dál."
+  ],
+  [
+    "event_FEDERATION_PLANET_SIGNAL_text",
+    "Z blízké planety se vysílá šifrovaný signál Federace."
+  ],
+  [
+    "event_FINISH_BEACON_NEBULA_text",
+    "Tento dálkový maják je téměř skrytý v mlhovině. Jakmile se nabije FTL pohon, můžete skočit do dalšího sektoru."
+  ],
+  [
+    "event_FINISH_BEACON_text",
+    "Dorazili jste k dálkovému majáku. Jakmile se nabije FTL pohon, můžete skočit do dalšího sektoru."
+  ],
+  [
+    "event_FLEET_EASY_BEACON_DLC_text",
+    "Našli jste výstupní maják, ale povstalci tu byli první! Musíte přežít dost dlouho, abyste mohli skočit do dalšího sektoru."
+  ],
+  [
+    "event_FLEET_EASY_BEACON_text",
+    "Našli jste výstupní maják, ale povstalci tu byli první! Musíte přežít dost dlouho, abyste mohli skočit do dalšího sektoru."
+  ],
+  [
+    "event_FLEET_EASY_DLC_text",
+    "Povstalecká flotila vás našla a blízká průzkumná loď se obrací k útoku. Křižníky v dálce po vás střílejí!"
+  ],
+  [
+    "event_FLEET_EASY_text",
+    "Povstalecká flotila vás našla a blízká průzkumná loď se obrací k útoku. Křižníky v dálce po vás střílejí!"
+  ],
+  [
+    "event_FLEET_HARD_text",
+    "Povstalecká flotila vás našla a blízká průzkumná loď se obrací k útoku. Musíte uniknout, než její křižníky zahájí palbu!"
+  ],
+  [
+    "event_FRIENDLY_BEACON_c1_choice",
+    "Dát jim palivo."
+  ],
+  [
+    "event_FRIENDLY_BEACON_c1_text",
+    "Dáte jim palivo."
+  ],
+  [
+    "event_FRIENDLY_BEACON_c2_choice",
+    "Omluvit se, popřát jim štěstí a pokračovat dál."
+  ],
+  [
+    "event_FRIENDLY_BEACON_c2_text",
+    "„Chápeme... Jestli potkáte někoho důvěryhodného, pošlete nám prosím pomoc.“"
+  ],
+  [
+    "event_FUEL_ESCAPE_ASTEROIDS_text",
+    "Během čekání se vám podařilo vyletět z pole asteroidů pouze pomocí impulzních motorů."
+  ]
+]

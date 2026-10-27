@@ -1,0 +1,246 @@
+[
+  [
+    "credits_loc_es",
+    "स्पेनी संस्करण"
+  ],
+  [
+    "credits_loc_es_names",
+    "Alba Calvo, Ramón Méndez, Juan Ramón Acedo, Fernando Moreiras"
+  ],
+  [
+    "credits_loc_pl",
+    "पोलिश संस्करण"
+  ],
+  [
+    "credits_loc_pl_names",
+    "Andrzej Wróblewski, Marcin Serkies, Maciej Kowalik"
+  ],
+  [
+    "credits_loc_pt_BR",
+    "ब्राज़ीली पुर्तगाली संस्करण"
+  ],
+  [
+    "credits_loc_pt_BR_names",
+    "Bruno Dias, Caio Uliana, Diego Perez, Thierry Banhete"
+  ],
+  [
+    "credits_loc_ru",
+    "रूसी संस्करण"
+  ],
+  [
+    "credits_loc_ru_names",
+    "Alexander Skakovsky, Vladimir Emyshev, Mikhail Shvyryaev, Dmitry Usov, Irina Nechaeva"
+  ],
+  [
+    "credits_loc_ja",
+    "जापानी स्थानीयकरण:"
+  ],
+  [
+    "credits_loc_ja_84",
+    "8-4, Ltd."
+  ],
+  [
+    "credits_loc_ja_names",
+    "Kimitaka Ogawa, Hiroyuki Matsushita, Dermot Creegan, Graeme Howard, John Ricciardi"
+  ],
+  [
+    "kickstarter",
+    "हमारे सभी बेहद उदार Kickstarter समर्थकों को धन्यवाद, विशेष धन्यवाद इनको:"
+  ],
+  [
+    "third_party",
+    "FTL में निम्न तृतीय पक्ष लाइब्रेरी इस्तेमाल होती हैं"
+  ],
+  [
+    "folder",
+    "(अधिक जानकारी के लिए साथ दिया गया लाइसेंस फ़ोल्डर या readme देखें)"
+  ],
+  [
+    "freetype",
+    "The FreeType Project (c) 1996-2002, 2006; David Turner, Robert Wilhelm और Werner Lemberg"
+  ],
+  [
+    "bass",
+    "BASS ध्वनि लाइब्रेरी (c) 1999-2012 Un4seen Developments Ltd"
+  ],
+  [
+    "rapidxml",
+    "RapidXML (c) 2006, 2007 Marcin Kalicinski"
+  ],
+  [
+    "font_halflife",
+    "'Half-Life 1 + 2' फ़ॉन्ट freakyfonts.de की अनुमति से इस्तेमाल किए गए हैं"
+  ],
+  [
+    "font_dotgothic",
+    "'DotGothic' फ़ॉन्ट Fontworks Inc. के लाइसेंस के तहत इस्तेमाल किया गया है"
+  ],
+  [
+    "touch_skip",
+    "श्रेय छोड़ने के लिए उँगली दबाए रखें।"
+  ],
+  [
+    "death_tooltip",
+    "जान जा रही है"
+  ],
+  [
+    "open_options",
+    "सेटिंग मेनू खोलें"
+  ],
+  [
+    "mind_controlled_tooltip",
+    "मन नियंत्रण में"
+  ],
+  [
+    "rearrange",
+    "क्रम बदलने के लिए क्लिक करके खींचें"
+  ],
+  [
+    "pulse_button_broken",
+    "नष्ट हो चुकी प्रणाली में बाधा नहीं डाल सकते"
+  ],
+  [
+    "powered_deployed",
+    "तैनात (ऊर्जा प्राप्त): सक्रिय है और अपना काम कर रहा है।"
+  ],
+  [
+    "unpowered_deployed",
+    "तैनात (ऊर्जा रहित): सक्रिय नहीं है, लेकिन ड्रोन पुर्जा ख़र्च किए बिना फिर ऊर्जा दी जा सकती है।"
+  ],
+  [
+    "undeployed",
+    "तैनात नहीं: पहली बार ऊर्जा देने पर एक ड्रोन पुर्जा ख़र्च होगा।"
+  ],
+  [
+    "rebuilding",
+    "अप्रत्याशित विनाश के बाद ड्रोन का पुनर्निर्माण जारी है।"
+  ],
+  [
+    "weapon_autofire_off",
+    "तैयार करने के लिए एक बार टैप करें। तैयार करके लगातार प्रहार के लिए स्वचालित प्रहार चालू करने को दो बार टैप करें।"
+  ],
+  [
+    "weapon_autofire_on",
+    "स्वचालित प्रहार के साथ तैयार करने के लिए एक बार टैप करें। स्वचालित प्रहार बंद रखकर एक प्रहार के लिए तैयार करने को दो बार टैप करें।"
+  ],
+  [
+    "confirm_yes",
+    "हाँ"
+  ],
+  [
+    "confirm_no",
+    "नहीं"
+  ],
+  [
+    "button_cancel",
+    "रद्द करें"
+  ],
+  [
+    "button_confirm",
+    "पुष्टि करें"
+  ],
+  [
+    "tutorial_continue",
+    "जारी रखें"
+  ],
+  [
+    "window_title",
+    "FTL: Faster Than Light"
+  ],
+  [
+    "error_resolution",
+    "ध्यान दें: FTL के लिए कम-से-कम 1280x720 या उससे अधिक रिज़ॉल्यूशन चाहिए और लगता है कि आपका कंप्यूटर इसे समर्थन नहीं देता। अगर आपको लगता है कि यह संदेश ग़लती से मिला है, तो कृपया Subset Games से devteam@ftlgame.com पर संपर्क करें।"
+  ],
+  [
+    "error_native_fullscreen",
+    "अफ़सोस, FTL मूल पूर्णपटल मोड में शुरू नहीं हो सका। आपका मॉनिटर ज़रूरी रिज़ॉल्यूशन (1280 x 720) को समर्थन नहीं देता। वीडियो सेटिंग अपने आप फैलाए गए पूर्णपटल मोड पर वापस कर दी गई है।"
+  ],
+  [
+    "error_framebuffer_stretch",
+    "आपका तंत्र फ़्रेमबफ़र को समर्थन नहीं देता, इसलिए फैलाया गया पूर्णपटल मोड उपलब्ध नहीं है और FTL की विंडो का आकार नहीं बदला जा सकेगा। वीडियो सेटिंग अपने आप विंडो वाले मोड पर वापस कर दी गई है।"
+  ],
+  [
+    "error_framebuffer",
+    "आपका तंत्र फ़्रेमबफ़र को समर्थन नहीं देता, इसलिए फैलाया गया पूर्णपटल मोड उपलब्ध नहीं होगा और FTL की विंडो का आकार नहीं बदला जा सकेगा।"
+  ],
+  [
+    "screen_changed_1_second",
+    "1 सेकंड"
+  ],
+  [
+    "keep_screen",
+    "पटल की सेटिंग रखें"
+  ],
+  [
+    "revert_screen",
+    "पटल की सेटिंग वापस करके बाहर निकलें"
+  ],
+  [
+    "mind_blocked_shield",
+    "सुपर ढालों के पार मन नियंत्रित नहीं कर सकते।"
+  ],
+  [
+    "mind_blocked_blackout",
+    "जिन कमरों में जीवन का पता नहीं लगा सकते, वहाँ मन नियंत्रित नहीं कर सकते।"
+  ],
+  [
+    "rename",
+    "नाम की पुष्टि करने के लिए ENTER या ESCAPE दबाएँ।"
+  ],
+  [
+    "stations_saved",
+    "तैनाती स्थान सहेज लिए गए!"
+  ],
+  [
+    "no_stations",
+    "कोई तैनाती स्थान सहेजा नहीं गया!"
+  ],
+  [
+    "return_stations",
+    "तैनाती स्थानों पर लौटें!"
+  ],
+  [
+    "nameless_one",
+    "बेनाम"
+  ],
+  [
+    "game_center",
+    "Game Center का इंतज़ार"
+  ],
+  [
+    "game_center_slow",
+    "अगर Game Center जवाब नहीं दे रहा है, तो आप सेटिंग ऐप के FTL पृष्ठ में उसे निष्क्रिय कर सकते हैं।"
+  ],
+  [
+    "game_center_disabled",
+    "ध्यान दें: Game Center समर्थन निष्क्रिय है।"
+  ],
+  [
+    "default_dead_crew",
+    "आपके कर्मी की कमी खलेगी।"
+  ],
+  [
+    "first_run_tip_pc",
+    "सुझाव: खेल के भीतर मेनू खोलने के लिए ESCAPE दबाएँ। वहाँ से आप फिर शुरू कर सकते हैं या विकल्प बदल सकते हैं।"
+  ],
+  [
+    "first_run_tip_ipad",
+    "सुझाव: खेल के भीतर मेनू खोलने के लिए पटल के ऊपर दाएँ कोने में विकल्प बटन पर टैप करें। वहाँ से आप फिर शुरू कर सकते हैं या विकल्प बदल सकते हैं।"
+  ],
+  [
+    "demo_locked",
+    "FTL डेमो में उपलब्ध नहीं"
+  ],
+  [
+    "tutorial_extra_crew_1",
+    "टॉम"
+  ],
+  [
+    "tutorial_extra_crew_2",
+    "मोना"
+  ],
+  [
+    "loading",
+    "लोड हो रहा है"
+  ]
+]

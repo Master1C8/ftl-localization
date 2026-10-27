@@ -1,0 +1,258 @@
+[
+  [
+    "weapon_LASER_HEAVY_1_SP_title",
+    "Laser Berat Penembus Mark I"
+  ],
+  [
+    "weapon_LASER_HEAVY_1_SP_short",
+    "Penembus Berat I"
+  ],
+  [
+    "weapon_LASER_HEAVY_1_SP_desc",
+    "Laser berat dapat menimbulkan kehancuran lebih besar daripada laser rentetan yang lebih kecil. Versi hasil modifikasi ini menembus 1 perisai."
+  ],
+  [
+    "weapon_LASER_HEAVY_1_SP_tooltip",
+    "Melepaskan 1 tembakan yang memberikan 2 kerusakan dengan peluang kecil menimbulkan kebakaran dan kebocoran lambung. Mengabaikan 1 perisai."
+  ],
+  [
+    "weapon_LASER_HEAVY_2_title",
+    "Laser Berat Mark II"
+  ],
+  [
+    "weapon_LASER_HEAVY_2_short",
+    "Laser Berat II"
+  ],
+  [
+    "weapon_LASER_HEAVY_2_desc",
+    "Laser berat ini melepaskan dua tembakan secara berurutan dengan cepat, masing-masing memberikan 2 kerusakan."
+  ],
+  [
+    "weapon_LASER_HEAVY_2_tooltip",
+    "Menembakkan 2 laser berat, masing-masing 2 kerusakan dengan peluang kecil menimbulkan kebakaran dan kebocoran lambung."
+  ],
+  [
+    "weapon_LASER_HULL_1_title",
+    "Laser Penghancur Lambung"
+  ],
+  [
+    "weapon_LASER_HULL_1_short",
+    "Laser Lambung I"
+  ],
+  [
+    "weapon_LASER_HULL_1_desc",
+    "Laser kuat yang dirancang untuk memaksimalkan kerusakan lambung."
+  ],
+  [
+    "weapon_LASER_HULL_1_tooltip",
+    "Menembakkan 2 laser, masing-masing 1 kerusakan dan 2x kerusakan di ruangan tanpa sistem."
+  ],
+  [
+    "weapon_LASER_HULL_2_title",
+    "Laser Penghancur Lambung Mark II"
+  ],
+  [
+    "weapon_LASER_HULL_2_short",
+    "Laser Lambung II"
+  ],
+  [
+    "weapon_LASER_HULL_2_desc",
+    "Versi kuat dari Penghancur Lambung Mark I ini melepaskan lebih banyak proyektil per tembakan."
+  ],
+  [
+    "weapon_LASER_HULL_2_tooltip",
+    "Menembakkan 3 laser, masing-masing 1 kerusakan dan 2x kerusakan di ruangan tanpa sistem."
+  ],
+  [
+    "weapon_MISSILES_1_title",
+    "Rudal Leto"
+  ],
+  [
+    "weapon_MISSILES_1_short",
+    "Leto"
+  ],
+  [
+    "weapon_MISSILES_1_desc",
+    "Peluncur ini usang dan lemah, tetapi masih bisa efektif."
+  ],
+  [
+    "weapon_MISSILES_1_tooltip",
+    "Menembakkan 1 rudal; memberikan 1 kerusakan; menembus semua perisai."
+  ],
+  [
+    "weapon_MISSILES_2_title",
+    "Rudal Artemis"
+  ],
+  [
+    "weapon_MISSILES_2_short",
+    "Artemis"
+  ],
+  [
+    "weapon_MISSILES_2_desc",
+    "Peluncur rudal standar pada sebagian besar kapal Federasi."
+  ],
+  [
+    "weapon_MISSILES_2_tooltip",
+    "Menembakkan 1 rudal; memberikan 2 kerusakan; menembus semua perisai."
+  ],
+  [
+    "weapon_MISSILES_2_PLAYER_title",
+    "Rudal Artemis"
+  ],
+  [
+    "weapon_MISSILES_2_PLAYER_short",
+    "Artemis"
+  ],
+  [
+    "weapon_MISSILES_2_PLAYER_desc",
+    "Peluncur rudal standar pada sebagian besar kapal Federasi."
+  ],
+  [
+    "weapon_MISSILES_2_PLAYER_tooltip",
+    "Menembakkan 1 rudal; memberikan 2 kerusakan; menembus semua perisai."
+  ],
+  [
+    "weapon_MISSILES_3_title",
+    "Rudal Hermes"
+  ],
+  [
+    "weapon_MISSILES_3_short",
+    "Hermes"
+  ],
+  [
+    "weapon_MISSILES_3_desc",
+    "Rudal standar yang kuat."
+  ],
+  [
+    "weapon_MISSILES_3_tooltip",
+    "Menembakkan 1 rudal; memberikan 3 kerusakan; menembus semua perisai."
+  ],
+  [
+    "weapon_MISSILES_BREACH_title",
+    "Rudal Pelubang"
+  ],
+  [
+    "weapon_MISSILES_BREACH_short",
+    "Pelubang"
+  ],
+  [
+    "weapon_MISSILES_BREACH_desc",
+    "Rudal ini dirancang untuk menimbulkan kehancuran maksimum pada pelindung lambung kapal."
+  ],
+  [
+    "weapon_MISSILES_BREACH_tooltip",
+    "Menembakkan 1 rudal; 4 kerusakan; menembus semua perisai; peluang tinggi menimbulkan kebocoran lambung."
+  ],
+  [
+    "weapon_MISSILES_BURST_title",
+    "Rudal Pegasus"
+  ],
+  [
+    "weapon_MISSILES_BURST_short",
+    "Pegasus"
+  ],
+  [
+    "weapon_MISSILES_BURST_desc",
+    "Rancangan rudal yang kreatif menghasilkan dua proyektil dengan biaya satu rudal!"
+  ],
+  [
+    "weapon_MISSILES_BURST_tooltip",
+    "Menembakkan 2 rudal; masing-masing 2 kerusakan; menembus semua perisai."
+  ],
+  [
+    "weapon_MISSILES_HULL_title",
+    "Rudal Lambung"
+  ],
+  [
+    "weapon_MISSILES_HULL_short",
+    "R. Lambung"
+  ],
+  [
+    "weapon_MISSILES_HULL_desc",
+    "Kerusakan lambung tinggi dengan peluang cukup besar menimbulkan kebocoran lambung."
+  ],
+  [
+    "weapon_MISSILES_HULL_tooltip",
+    "Menembakkan 1 rudal; 2 kerusakan; 2x kerusakan di ruangan tanpa sistem."
+  ],
+  [
+    "weapon_MISSILE_CHARGEGUN_title",
+    "Rudal Kawanan"
+  ],
+  [
+    "weapon_MISSILE_CHARGEGUN_short",
+    "Kawanan"
+  ],
+  [
+    "weapon_MISSILE_CHARGEGUN_flavorType",
+    "Rudal Ledakan dengan Pengumpulan Tembakan"
+  ],
+  [
+    "weapon_MISSILE_CHARGEGUN_desc",
+    "Jika diberi waktu untuk bersiap, peluncur 'Kawanan' dapat menggandakan hulu ledaknya."
+  ],
+  [
+    "weapon_MISSILE_CHARGEGUN_tooltip",
+    "Mengumpulkan hingga 3 rudal penembus perisai. Namun, selalu hanya menghabiskan satu rudal dari persediaan."
+  ],
+  [
+    "weapon_SHOTGUN_title",
+    "Meriam Flak Mark I"
+  ],
+  [
+    "weapon_SHOTGUN_short",
+    "Flak I"
+  ],
+  [
+    "weapon_SHOTGUN_flavorType",
+    "Semburan Proyektil Fisik"
+  ],
+  [
+    "weapon_SHOTGUN_desc",
+    "Menembakkan semburan serpihan ke area acak, memberikan hingga 3 kerusakan. Bagus untuk meruntuhkan perisai, tetapi sulit dibidik."
+  ],
+  [
+    "weapon_SHOTGUN_tooltip",
+    "Menembakkan semburan serpihan ke area acak, memberikan hingga 3 kerusakan."
+  ],
+  [
+    "weapon_SHOTGUN_2_title",
+    "Meriam Flak Mark II"
+  ],
+  [
+    "weapon_SHOTGUN_2_short",
+    "Flak II"
+  ],
+  [
+    "weapon_SHOTGUN_2_flavorType",
+    "Semburan Proyektil Fisik"
+  ],
+  [
+    "weapon_SHOTGUN_2_desc",
+    "Menembakkan semburan serpihan ke area acak, memberikan hingga 7 kerusakan. Bagus untuk meruntuhkan perisai, tetapi sulit dibidik."
+  ],
+  [
+    "weapon_SHOTGUN_2_tooltip",
+    "Menembakkan semburan serpihan ke area acak, memberikan hingga 7 kerusakan."
+  ],
+  [
+    "weapon_SHOTGUN_PLAYER_title",
+    "Meriam Flak Lanjutan"
+  ],
+  [
+    "weapon_SHOTGUN_PLAYER_short",
+    "Flak Lanj."
+  ],
+  [
+    "weapon_SHOTGUN_PLAYER_flavorType",
+    "Semburan Proyektil Fisik"
+  ],
+  [
+    "weapon_SHOTGUN_PLAYER_desc",
+    "Menembakkan semburan serpihan ke area acak, memberikan hingga 3 kerusakan. Bagus untuk meruntuhkan perisai, tetapi sulit dibidik."
+  ],
+  [
+    "weapon_SHOTGUN_PLAYER_tooltip",
+    "Menembakkan semburan serpihan ke area acak, memberikan hingga 3 kerusakan."
+  ]
+]

@@ -1,0 +1,181 @@
+{
+  "status": "clean",
+  "locale": "es-419",
+  "game": "FTL 1.6.13 / Steam build 4710954; base + Advanced Edition",
+  "reviewerIdentity": "01a1757f-6644-7260-89a9-8554df9506bc",
+  "jobId": "review-es-419-010",
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "high",
+  "sourceUnits": 5496,
+  "authorFullSemanticReadUnits": 5496,
+  "reviewCycle": "diff-002 exact correction delta plus mandatory regressions",
+  "assignedReviewUnits": 2174,
+  "reviewedDeltaUnits": 2174,
+  "retainedCurrentDeltaActualReads": 900,
+  "newActualReadUnits": 1274,
+  "remainingDeltaUnits": 0,
+  "fullCurrentClosureUnits": 3306,
+  "previousClosureUnits": 3154,
+  "reviewedClosureUnits": 3306,
+  "closureCoverageBasis": "Verified prior3154 closure reads plus current corrected/new dependencies and mandatory reads; overlapping IDs counted once. Not3306 fresh reads in this job.",
+  "mandatoryRegressionUnits": 2005,
+  "mandatoryRegressionReviewedUnits": 2005,
+  "mandatoryRegressions": "clean on unchanged hashes; all eight supplemental IDs included",
+  "editorialDeltaUnits": 184,
+  "editorialDeltaReviewedUnits": 184,
+  "correctedUnits": 42,
+  "correctedUnitsReviewed": 42,
+  "openObjectiveProposals": 0,
+  "proposals": "localization/es-419/audit/independent-001/delta-002/proposals.json",
+  "proposalsSha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "priorFindings": "Prior proposals, accepted corrections and reasoned dismissals preserved unchanged; current42 corrections independently accepted. See review-notes.json.",
+  "authoredTargetsChanged": false,
+  "artifactChanged": false,
+  "inputFingerprint": "744914bb3683b1f78abc2188c052ea52c48408807782f6a7a5b4cb1059c1538d",
+  "sourceGlossaryArtifactClosureHashes": {
+    "localization-assets/english.jsonl": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+    "localization-assets/platform-macos.jsonl": "076f1a1f933a915078313ccdaa75e11b2252660b4d025c3ce28b0caf9a5e7918",
+    "localization-assets/fields.jsonl": "aaa7a5aa9eeac98f5bcea89e68d5eb821444e8a10be536c76f75ba22ce6568ba",
+    "localization-assets/source-topology.json": "dbc138ff287a228a8a96376b73d02527b4be19a5ccc8c2040821f5a6fcd6a4a1",
+    "localization/multilingual.json": "7ec7754dacaac00a39c9df8a63fbda74ddb63e6e17a3cfd10b5e5b93b3d7cf34",
+    "localization/PROCESS.md": "50423d5e1065b12f7b0729579f737b0347cff339cc13fbf8884824e13028f047",
+    "tools/localize_locale.py": "3f1c88c6062437ce5f11282cc81b2f13e97cb5d03c45df9858b3a3d10c99a47c",
+    "tools/localize_text.py": "4f87828626fc3021a785d2c83d8c6a4676e618726707a6a46718e6b49ba3c600",
+    "tools/extract_assets.py": "5bff63f19a4090c188c478d10153c62988a7a5e42151aef03d6265fec613f2e8",
+    "localization/es-419/closure-recipe-002.json": "8bc6b91a71dcd528acd13d15b5b3c8206949b31df31f03c0c8d0008daf54272b",
+    "localization/es-419/generate-diff-002.py": "c95c403c933c4f1638af7243dd098f0a4e3d14aef4cca93ff72a280b6aac5fa1",
+    "/Users/antonkrutov/.codex/instructions/game-localization-audit-workflow.md": "d48c07764d092293837d679bf9ccdba082c5d7b665b7db43d0e23e080e3af4b6",
+    "localization/es-419/author-result.json": "b3d52b1bc9c0dfed99304d77d9454cd83f01d927f923f6e031b723e23df9b9f2",
+    "localization/es-419/audit/diff-002/manifest.json": "461a5c71671a1b2e3d8721e3e4b764b0fd3fe461b206487d9ed23af20e3d5b6d",
+    "localization/es-419/audit/diff-002/delta-review-rows.jsonl": "5ab09809670307203b5f3795c29f7aca2e1b4c98873272e8673526fcaede24ab",
+    "localization/es-419/audit/diff-002/closure-ids.txt": "f406c8e91cd157012bfbb69ad37c73327f51c4b376f7dfa6d8a46e043f848214",
+    "localization/es-419/audit/diff-002/previous-closure-ids.txt": "c83ea58ae433c0ea0af624df09da255e5bd9815f76bfacd1540d11bf303b0f69",
+    "localization/es-419/generated/manifest.json": "e17035f088fd8d1abb7df541560f64750d510c8b7bb4c707b17165f6be336e25",
+    "localization/glossary/en.json": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7",
+    "localization/glossary/locales/es-419.json": "69a48742a26d07f8eea5d65f2581fa1a6b73d79d93a17565cf16b89ac43c300e",
+    "localization-assets/regression-catalog.json": "26bfe7303c564de558399d5a7f0513ac170888c31052a0567f4f23a4126b220a",
+    "localization-assets/special-scenes-supplement-001.json": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+    "localization/es-419/special-scene-supplement-001.json": "24bc38e5a17146cfddf9af03c700e7ab812dcc1f74da2e2c4b5c58a550871e97",
+    "localization/es-419/special-scene-decisions.json": "ea75419606113537a6e023eb4e0e5889b3a9cea850113483a0b986ba83ef9449",
+    "localization/es-419/audit/correction-002/semantic-continuity.json": "8f2b727b4f6d0289490aa8610f9678f675b988aee73d7c40d4f685819558caf7",
+    "localization/es-419/audit/correction-002/technical-evidence.json": "bdbe58a4026ebfddcd0d710b0afac1940d530c45332f8f02f70391535d228868"
+  },
+  "artifactHashes": {
+    "corpus.jsonl": {
+      "sha256": "c9ab9309f4a20869f091c6cea89a0cabb346c65fe2174ba528dee0c8bf1a5d24",
+      "bytes": 1854484
+    },
+    "platform-macos-es-419.json": {
+      "sha256": "8b20936a7143191eb001943b11c8f3d83ba5b132b3bdd2ee8aa9661c3e04d4d8",
+      "bytes": 140
+    },
+    "source-field-replacements/data/blueprints.xml": {
+      "sha256": "ab2d4e0e32f818aa51ec9f751d542959bb6ccb06a324dfd29f9ecf48a042e676",
+      "bytes": 134385
+    },
+    "source-field-replacements/data/dlcBlueprints.xml": {
+      "sha256": "410d1bff730673e8eb120d3090fa0d320c459808715e5025805945269402aeb5",
+      "bytes": 40539
+    },
+    "source-field-replacements/data/dlcEvents.xml": {
+      "sha256": "00826807239c72f1193d3d9fc1cd2f187a386049310a23777ab6b4d51f11fdec",
+      "bytes": 6759
+    },
+    "source-field-replacements/data/events.xml": {
+      "sha256": "7f783d13221a221fa275a2370dba4d844b69b660a716fabd12593f702da3d5c1",
+      "bytes": 99195
+    },
+    "source-field-replacements/data/events_pirate.xml": {
+      "sha256": "cd20b30cbb44d36647c6b973d1185ca39592500d5c2f73ca5f927f2e108db641",
+      "bytes": 14487
+    },
+    "source-field-replacements/data/events_ships.xml": {
+      "sha256": "30d15cab2f7ef87675c75992293909040b8ecdd43f6a9dd784a03aca861dbf46",
+      "bytes": 51068
+    },
+    "source-field-replacements/data/nameEvents.xml": {
+      "sha256": "530a62922a1cc9f5867aa23f68fc5fbc75fbfaf50aeace92b7b031243566470c",
+      "bytes": 8567
+    },
+    "source-field-replacements/data/names.xml": {
+      "sha256": "231cc8aff5ccc114051e8b7b093e111d2e4e18c503c9b56d7a1969f3ca5c2425",
+      "bytes": 45941
+    },
+    "source-field-replacements/data/newEvents.xml": {
+      "sha256": "038c0d2e81e5c772ddd1961153879df75ac7eebaea170768cde821e85c406e65",
+      "bytes": 61510
+    },
+    "source-field-replacements/data/text_achievements.xml": {
+      "sha256": "c6b56caf32d9729316dd14e45f474b3ce3193f2a6459f9c938faaf0144d80464",
+      "bytes": 9643
+    },
+    "source-field-replacements/data/text_blueprints.xml": {
+      "sha256": "4532ea96ab304e533293c8e3d70a3b0958f47bb79bfa34565739b70bb089f686",
+      "bytes": 59568
+    },
+    "source-field-replacements/data/text_events.xml": {
+      "sha256": "cb6d3c3dd471ccd535a2cdfe2a980d2cc017c921d76ce766a6c70ff0ee8ed435",
+      "bytes": 592602
+    },
+    "source-field-replacements/data/text_misc.xml": {
+      "sha256": "d4b33968a41298251cf8e47f5d2802c5052328a6a7e7777ab3f4481d54a3d51a",
+      "bytes": 96650
+    },
+    "source-field-replacements/data/text_sectorname.xml": {
+      "sha256": "1e9c6f988ff4e9896235bd1294bd9d8b68252b0589d559b1269d15818275be12",
+      "bytes": 2850
+    },
+    "source-field-replacements/data/text_tooltips.xml": {
+      "sha256": "c7e4eac4c34bbef2aed5c09335c2b7cd224313bec8f5aeb9422f673718fcd965",
+      "bytes": 8200
+    },
+    "source-field-replacements/data/text_tutorial.xml": {
+      "sha256": "0cb23545c0621371afda82574aa90f9694c19c1ef9b20ca36e684b811c5f0134",
+      "bytes": 12997
+    },
+    "text-es-419.vnrevival.xml": {
+      "sha256": "bb3ce3a6934964f6b79624ed763ca30cdbbe117e08663c068695177c29f3dee1",
+      "bytes": 841488
+    }
+  },
+  "reviewedIds": "localization/es-419/audit/independent-001/delta-002/continuations/review-es-419-010/reviewed-ids.txt",
+  "reviewedIdsSha256": "fb6565700c911abc271017e676cc1e718f0947f2f4ca1ba47adedca1ca26510e",
+  "pendingIds": "localization/es-419/audit/independent-001/delta-002/continuations/review-es-419-010/pending-ids.txt",
+  "pendingIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "evidenceDirectory": "localization/es-419/audit/independent-001/delta-002/continuations/review-es-419-010",
+  "evidenceManifest": "localization/es-419/audit/independent-001/delta-002/continuations/review-es-419-010/manifest.json",
+  "evidenceManifestSha256": "c00b9e6ff0d5c657a32ce7ab767ff9bb5ce725ac1cfb47971dad373e11ed60ca",
+  "coverage": "localization/es-419/audit/independent-001/delta-002/continuations/review-es-419-010/coverage.json",
+  "nextUnread": null,
+  "assemblyCombinationsActuallyRead": 51,
+  "assemblyEvidence": "localization/es-419/audit/independent-001/delta-002/assembly-context-read.json",
+  "assemblyCanonicalCoverageContribution": 0,
+  "technical": "Final shared validate, decisions-check, build and verify-export all passed. Manifest remained byte-identical; frozen packet reproduced; source/glossary/author/receipt hashes verified. Structural checks are separate from actual independent source-target reading.",
+  "finalStaticGate": "localization/es-419/audit/independent-001/delta-002/continuations/review-es-419-010/final-static-gate.json",
+  "runtime": "not-run",
+  "visual": "not-run",
+  "fonts": "not-run",
+  "textures": "not-run",
+  "installation": "not-run",
+  "release": "not-run",
+  "staticZip": "Not created by reviewer; coordinator packaging pending. Static generated snapshot is available.",
+  "sourceUncertainties": "TH-SOURCE-001 adjudicated preserve-source; native engine and iPad button/art bindings unverified. No unresolved objective text finding or owner decision.",
+  "usage": {
+    "session": "01a1757f-6644-7260-89a9-8554df9506bc",
+    "measurementCutoff": "2026-10-26T00:04:40.298Z",
+    "cumulative": {
+      "input_tokens": 6398017,
+      "cached_input_tokens": 6185472,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 15984,
+      "reasoning_output_tokens": 4159,
+      "total_tokens": 6414001
+    },
+    "firstExposedCounterTimestamp": "2026-10-25T23:57:32.852Z",
+    "basis": "Fresh worker cumulative actual request counters through cutoff; includes preparation, verification, actual semantic/context reads, scripts and accounting. No delegation or other model processes. Cached input is a subset of input; reasoning is a subset of output. Parent coordinator usage excluded and owned by dispatcher. Tail after cutoff and platform overhead unmeasured.",
+    "coordinatorAttribution": "Parent sole coordinator owns its own telemetry. No subagents or extra model processes were launched here.",
+    "unmeasuredTail": "Saving, final verification and report after cutoff plus platform overhead are unmeasured."
+  },
+  "stopReason": "Assigned independent review complete; no further model read is required on unchanged accepted inputs.",
+  "nextAction": "Coordinator verification and canonical Git integration"
+}

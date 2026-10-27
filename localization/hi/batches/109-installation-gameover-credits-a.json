@@ -1,0 +1,262 @@
+[
+  [
+    "weapons_installed",
+    "हथियार प्रणाली लग गई"
+  ],
+  [
+    "drones_installed",
+    "ड्रोन प्रणाली लग गई"
+  ],
+  [
+    "teleporter_installed",
+    "टेलीपोर्टर लग गया"
+  ],
+  [
+    "cloaking_installed",
+    "छद्मावरण प्रणाली लग गई"
+  ],
+  [
+    "artillery_installed",
+    "तोपख़ाना लग गया"
+  ],
+  [
+    "battery_installed",
+    "बैकअप बैटरी लग गई"
+  ],
+  [
+    "clonebay_installed",
+    "क्लोन कक्ष लग गया"
+  ],
+  [
+    "mind_installed",
+    "मन नियंत्रण प्रणाली लग गई"
+  ],
+  [
+    "hacking_installed",
+    "हैकिंग प्रणाली लग गई"
+  ],
+  [
+    "reactor_installed",
+    "रिएक्टर लग गया"
+  ],
+  [
+    "new_system_last",
+    "चेतावनी: नई प्रणाली जोड़ने पर आपका यान भर जाएगा और उसमें कोई और प्रणाली नहीं आ सकेगी।"
+  ],
+  [
+    "new_system_penultimate",
+    "चेतावनी: नई प्रणाली जोड़ने पर आपके पास प्रणाली का 1 खाँचा बचेगा।"
+  ],
+  [
+    "new_system_clonebay",
+    "चेतावनी: क्लोन कक्ष स्वीकार करने पर वह आपके चिकित्साकक्ष की जगह ले लेगा।"
+  ],
+  [
+    "new_system_medbay",
+    "चेतावनी: चिकित्साकक्ष स्वीकार करने पर वह आपके क्लोन कक्ष की जगह ले लेगा।"
+  ],
+  [
+    "new_system_full",
+    "चेतावनी: आप और प्रणालियाँ नहीं रख सकते।"
+  ],
+  [
+    "new_system_owned",
+    "चेतावनी: प्रस्तावित प्रणाली आपके पास पहले से है।"
+  ],
+  [
+    "intruder_alert",
+    "यान पर घुसपैठिए"
+  ],
+  [
+    "heal_1_alert",
+    "ढाँचे का 1 अंक ठीक हुआ"
+  ],
+  [
+    "fleet_delayed_1",
+    "बेड़े को 1 छलाँग की देरी"
+  ],
+  [
+    "fleet_speed_1",
+    "1 छलाँग के लिए बेड़े के पीछा करने की गति दोगुनी"
+  ],
+  [
+    "gameover_title_gameover",
+    "खेल समाप्त"
+  ],
+  [
+    "gameover_title_victory",
+    "जीत!"
+  ],
+  [
+    "gameover_button_stats",
+    "आँकड़े"
+  ],
+  [
+    "gameover_button_restart",
+    "फिर शुरू करें"
+  ],
+  [
+    "gameover_button_hangar",
+    "हैंगर"
+  ],
+  [
+    "gameover_button_mainmenu",
+    "मुख्य मेनू"
+  ],
+  [
+    "gameover_button_quit",
+    "बाहर निकलें"
+  ],
+  [
+    "gameover_win",
+    "बधाई! आपने विद्रोही ध्वजपोत को हराकर महासंघ की जीत सुनिश्चित कर दी है!"
+  ],
+  [
+    "gameover_win_demo",
+    "बधाई! आपने ‘असंभव डाकू’ को हराकर डेमो पूरा कर लिया है!"
+  ],
+  [
+    "gameover_crew",
+    "सभी कर्मियों की मृत्यु हो गई है। आपका यान हमेशा के लिए बहता रहेगा। या तब तक, जब तक लुटेरे उसे नष्ट न कर दें।"
+  ],
+  [
+    "gameover_blowup",
+    "एक आख़िरी धमाका आपकी नियति तय करता है और आपके यान के टुकड़े हो जाते हैं।"
+  ],
+  [
+    "gameover_fedbase",
+    "विद्रोही ध्वजपोत ने महासंघ का अड्डा नष्ट कर दिया है। सब खो गया, वे जीत गए हैं।"
+  ],
+  [
+    "gameover_tutorial",
+    "किसी तरह शुरुआती प्रशिक्षण अभ्यास में ही आपकी मृत्यु हो गई। फिर से कोशिश ज़रूर करें, लेकिन यह आपके अभियान के लिए अच्छा संकेत नहीं है।"
+  ],
+  [
+    "crewlist_comma",
+    ", "
+  ],
+  [
+    "crewlist_and",
+    " और "
+  ],
+  [
+    "thank_ship",
+    "जिनके बहादुर प्रयासों से यह संभव हुआ:"
+  ],
+  [
+    "thank_crew",
+    "और उसके सफल कर्मीदल के प्रयासों से:"
+  ],
+  [
+    "credit_victory",
+    "विद्रोहियों का ध्वजपोत नष्ट हो गया, जिससे उनके बेड़े में अफ़रातफ़री फैल गई और महासंघ की जीत सुनिश्चित हो गई"
+  ],
+  [
+    "game_from",
+    "यह खेल प्रस्तुत करते हैं:"
+  ],
+  [
+    "subset_games",
+    "subset games"
+  ],
+  [
+    "created_by",
+    "रचनाकार:"
+  ],
+  [
+    "matthew_justin",
+    "Matthew Davis और Justin Ma"
+  ],
+  [
+    "addition_code",
+    "अतिरिक्त प्रोग्रामिंग:"
+  ],
+  [
+    "andrew_church",
+    "Andrew Church"
+  ],
+  [
+    "music_by",
+    "संगीत और ध्वनि:"
+  ],
+  [
+    "ben_prunty",
+    "Ben Prunty"
+  ],
+  [
+    "writing_by",
+    "लेखन में योगदान:"
+  ],
+  [
+    "tom_jubert",
+    "Tom Jubert"
+  ],
+  [
+    "guest_writer",
+    "एडवांस्ड एडिशन के विशेष अतिथि लेखक:"
+  ],
+  [
+    "chris_a",
+    "Chris Avellone"
+  ],
+  [
+    "additional_art",
+    "अतिरिक्त कला और डिज़ाइन:"
+  ],
+  [
+    "bryan_ma",
+    "Bryan Ma"
+  ],
+  [
+    "editing",
+    "अतिरिक्त संपादन और डिज़ाइन:"
+  ],
+  [
+    "alison_w",
+    "Alison Waller"
+  ],
+  [
+    "additional_testing",
+    "अतिरिक्त परीक्षण, सलाह और अनमोल सहयोग:"
+  ],
+  [
+    "family_friends",
+    "Alison, Maria, Bryan, Matthieu, Collin, Anton, Ethan, Andy, Xia Tai Yi, हमारे माता-पिता और कई अन्य"
+  ],
+  [
+    "credits_loc_riotloc",
+    "स्थानीयकरण: Riotloc"
+  ],
+  [
+    "credits_loc_project",
+    "परियोजना समन्वय"
+  ],
+  [
+    "credits_loc_project_names",
+    "Vladimir Konoplitsky, Alexander Skakovsky"
+  ],
+  [
+    "credits_loc_fr",
+    "फ़्रेंच संस्करण"
+  ],
+  [
+    "credits_loc_fr_names",
+    "Eric Holweck, Bérangère Holweck, Guillaume Pelletier"
+  ],
+  [
+    "credits_loc_it",
+    "इतालवी संस्करण"
+  ],
+  [
+    "credits_loc_it_names",
+    "Alain Dellepiane, Fabio Bortolotti, Lorenzo Bertolucci, Matteo Scarabelli"
+  ],
+  [
+    "credits_loc_de",
+    "जर्मन संस्करण"
+  ],
+  [
+    "credits_loc_de_names",
+    "Ulrich Onken, Constanze Vogl, Roland Strube"
+  ]
+]

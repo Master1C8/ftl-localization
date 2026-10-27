@@ -1,0 +1,122 @@
+[
+  [
+    "event_SLUG_DISTRESS_QUESTION_FALSE_text",
+    "\"Sssai... rồi.\" Hơn nữa, ta đã lợi dụng sự thiếu nhạy bén của ngươi để dịch chuyển lên tàu và trộm đồ của ngươi!"
+  ],
+  [
+    "event_SLUG_DISTRESS_QUESTION_LIST_1_c1_c1_choice",
+    "Năm."
+  ],
+  [
+    "event_SLUG_DISTRESS_QUESTION_LIST_1_c1_c2_choice",
+    "Sáu."
+  ],
+  [
+    "event_SLUG_DISTRESS_QUESTION_LIST_1_c1_c3_choice",
+    "Bảy."
+  ],
+  [
+    "event_SLUG_DISTRESS_QUESTION_LIST_1_c1_c4_choice",
+    "Mười một."
+  ],
+  [
+    "event_SLUG_DISTRESS_QUESTION_LIST_1_c1_choice",
+    "Điều tra."
+  ],
+  [
+    "event_SLUG_DISTRESS_QUESTION_LIST_1_c1_text",
+    "Khi bạn tiến lại gần, một cá thể Sên mắc kẹt trên bề mặt mặt trăng liên lạc với bạn. \"Ta sssẽ gia nhập thủy thủ đoàn của ngươi, ta nói vậy đấy, nếu ngươi trả lời được câu hỏi đơn giản này. Có bao nhiêu mặt trăng đang quay quanh đây?\""
+  ],
+  [
+    "event_SLUG_DISTRESS_QUESTION_LIST_1_text",
+    "Bạn vất vả lần theo tín hiệu cầu cứu tới một trong năm mặt trăng của một hành tinh ẩn trong tinh vân."
+  ],
+  [
+    "event_SLUG_DISTRESS_QUESTION_LIST_2_text",
+    "Bạn vất vả lần theo tín hiệu cầu cứu tới một trong sáu mặt trăng của một hành tinh ẩn trong tinh vân."
+  ],
+  [
+    "event_SLUG_DISTRESS_QUESTION_LIST_3_text",
+    "Bạn vất vả lần theo tín hiệu cầu cứu tới một trong bảy mặt trăng của một hành tinh ẩn trong tinh vân."
+  ],
+  [
+    "event_SLUG_DISTRESS_QUESTION_LIST_4_text",
+    "Bạn vất vả lần theo tín hiệu cầu cứu tới một trong mười một mặt trăng của một hành tinh ẩn trong tinh vân."
+  ],
+  [
+    "event_SLUG_DISTRESS_QUESTION_TRUE_text",
+    "\"Đúng rồi... Ngươi khiến ta sssửng sssốt đấy. Loài Người, phải không? Phải... chúng ta có thể làm cộng sự.\" Cá thể Sên dịch chuyển lên tàu và gia nhập thủy thủ đoàn!"
+  ],
+  [
+    "event_SLUG_DISTRESS_QUESTION_c1_choice",
+    "Tiếp tục."
+  ],
+  [
+    "event_SLUG_DISTRESS_QUESTION_text",
+    "Bạn đến gần nguồn phát tín hiệu cầu cứu."
+  ],
+  [
+    "text_STORE_CRYSTAL_1",
+    "Bạn đến một vùng tấp nập tàu và trạm Pha Lê. Một thương nhân nhanh chóng nhắn cho bạn: \"Các bạn từ bên ngoài tới, phải không? Đây là cơ hội tuyệt vời cho cả hai bên! Các bạn có thứ gì muốn bán hay trao đổi không?\""
+  ],
+  [
+    "text_STORE_CRYSTAL_2",
+    "\"A! Xin chào các bạn ngoài hành tinh\", một sinh vật Pha Lê mập tròn nói trên màn hình liên lạc. \"Tôi vẫn mong gặp được một người trong số các bạn. Tôi sưu tầm cổ vật ngoài hành tinh và hy vọng các bạn có trang bị để trao đổi!\""
+  ],
+  [
+    "text_STORE_CRYSTAL_3",
+    "Bạn đến một kho giao thương và tìm thấy một cửa hàng sẵn lòng liên lạc với bạn. \"Tôi chưa từng giao dịch với giống loài của các bạn, nhưng có lẽ chúng ta có thể thỏa thuận trao đổi thứ gì đó.\""
+  ],
+  [
+    "text_STORE_CRYSTAL_4",
+    "Bạn nhận được một tín hiệu truyền tới, nhưng dường như nó bị méo mó nặng. Cuối cùng bạn nhận ra đó là quảng cáo cho một cửa hàng trang bị. Khi bạn rốt cuộc cũng kết nối được hình ảnh, người bán nói: \"Xin lỗi. Lâu lắm từ dùng máy dịch phổ quát không cần thiết. Xin, mua, mua!\""
+  ],
+  [
+    "text_STORE_CRYSTAL_5",
+    "Bạn đến một kho giao thương và tìm thấy một cửa hàng sẵn lòng liên lạc với bạn. \"Tôi chưa từng giao dịch với giống loài của các bạn, nhưng có lẽ chúng ta có thể thỏa thuận trao đổi thứ vậy nào đó?\""
+  ],
+  [
+    "text_STORE_CRYSTAL_6",
+    "Bạn nhận được một tín hiệu truyền tới, nhưng dường như nó bị méo mó nặng. Cuối cùng bạn nhận ra đó là quảng cáo cho một cửa hàng trang bị. Khi bạn rốt cuộc cũng kết nối được hình ảnh, người bán nói: \"Xin lỗi. Lâu lắm từ dùng máy dịch phổ quát cần thiết. Xin, mua, mua!\""
+  ],
+  [
+    "event_ENGI_SEX_SHIP_DONE_text",
+    "Hóa ra bạn đã làm gián đoạn một việc tương tự như \"hợp nhất\" giữa hai con tàu đang dùng các bộ phận của nhau để tạo ra một con tàu mới. Các Engi thực ra không có ý thù địch; máy tính ngắm bắn của họ chưa điều chỉnh xong. Giờ cũng chẳng thể làm gì được nữa. Bạn để lại những mảnh xác cho con tàu còn sống sót."
+  ],
+  [
+    "event_ENGI_SEX_c1_choice",
+    "Thử giúp hai con tàu bằng cách gỡ chúng ra khỏi nhau."
+  ],
+  [
+    "event_ENGI_SEX_c1_text",
+    "Bạn bất ngờ khi một con tàu Engi tấn công! Nó tách ra, đáng ngạc nhiên là vẫn còn khá nguyên vẹn, rồi khai hỏa — có vẻ vì lý do nào đó nó đã nhận diện bạn là kẻ địch!"
+  ],
+  [
+    "event_ENGI_SEX_c2_choice",
+    "Bỏ qua những con tàu bị hư hại."
+  ],
+  [
+    "event_ENGI_SEX_c3_c1_text",
+    "Bạn quyết định để hai con tàu Engi... làm \"việc riêng\". Tuy nhiên, sau khi hỏi thủy thủ Engi của mình, bạn cũng thu gom được những bộ phận phế liệu có thể lấy ở xung quanh, dù việc đó khiến bạn thấy hơi nhơ nhớp."
+  ],
+  [
+    "event_ENGI_SEX_c3_choice",
+    "(Thủy Thủ Engi) Nhờ thủy thủ Engi gọi con tàu và đánh giá thiệt hại."
+  ],
+  [
+    "event_ENGI_SEX_c3_text",
+    "Thủy thủ Engi của bạn từ chối. Bằng những tính từ và danh từ ngập ngừng, rồi thêm vài hình ảnh ba chiều chuyển động để minh họa, Engi giải thích rằng hai con tàu đang... dùng nhau để, dịch thoáng ra là, \"hợp làm một\". Không hiểu sao việc hợp nhất vật chất của các con tàu này nghe có vẻ ngượng ngùng và riêng tư."
+  ],
+  [
+    "event_ENGI_SEX_text",
+    "Thứ trông như một con tàu hư hại hóa ra là hai con tàu đã đâm vào nhau... tín hiệu liên lạc dồn dập giữa cảnh hư hại khiến bạn khó biết chuyện gì đã xảy ra. Những con tàu này có vẻ là... tàu Engi? Trông chúng như bị mắc chặt vào nhau sau cú va chạm và không thể tự thoát ra."
+  ],
+  [
+    "ship_ENGI_SEX_SHIP_deadCrew_text",
+    "Khi con tàu bị vô hiệu hóa, con tàu Engi còn lại cuống quýt gọi bạn và giải thích tình hình."
+  ],
+  [
+    "ship_ENGI_SEX_SHIP_destroyed_text",
+    "Khi con tàu bị phá hủy, con tàu Engi còn lại cuống quýt gọi bạn và giải thích tình hình."
+  ]
+]

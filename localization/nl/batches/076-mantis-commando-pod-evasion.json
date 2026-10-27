@@ -1,0 +1,134 @@
+[
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_KILL_1_text",
+    "De Mantis-commando toont geen angst wanneer de binnendeuren van de luchtsluis worden afgesloten en de ruimte op hem wacht. Je drukt op de schakelaar en dan is hij weg, naar buiten gesleurd in de grote duisternis."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_KILL_2_text",
+    "Je haalt het Engi-schip leeg voordat je je klaarmaakt om met de Mantis af te rekenen. De commando doorziet je bedoelingen echter meteen en valt aan!"
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_RELEASE_1_text",
+    "Je helpt het Engi-schip weer werkend te krijgen, maar neemt wat van hun voorraden mee. Hij vertrekt zonder nog iets te zeggen."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_RELEASE_2_text",
+    "Hij ziet je genade als een teken van zwakte en maakt een klein tijdexplosief klaar voordat hij er met het Engi-vaartuig vandoor gaat."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_TALK_1_text",
+    "Het is niet duidelijk wat er achter de gesloten deur tussen de twee Mantis gebeurt, maar wanneer ze naar buiten komen, is de commando bereid telemetrie over de lokale sector te geven. Daarna vertrekt hij op het Engi-schip. Je kaart is bijgewerkt."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_TALK_2_text",
+    "Nadat je bemanningslid kort alleen met de commando is geweest, krijg je te horen dat hij zich bij de bemanning wil aansluiten. Hoewel je verbaasd bent over zijn bereidheid van kant te wisselen, vertrouw je op het oordeel van je bemanningslid over hem."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c1_choice",
+    "Laat hem vrij."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c2_choice",
+    "Dood hem."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c3_choice",
+    "(Mantis-bemanning) Ondervraag hem."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c4_c1_text",
+    "Je vindt het wapen in een verborgen opslagruim en besluit het schip genoeg op te lappen om de Mantis te laten vertrekken."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c4_choice",
+    "(Gedachtencontrole) Ondervraag hem."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c4_text",
+    "Met je gedachtencontroleapparaat krijg je snel en zonder weerstand zijn verhaal te horen. De enterploeg probeerde blijkbaar een wapen te stelen dat het Engi-schip vervoerde. Hun team werd echter door drones uitgeroeid."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_text",
+    "Je stuit op een Engi-wrak met één levensteken aan boord. Het blijkt de enige overlevende te zijn van de Mantis-enterploeg die de scheepsbemanning heeft uitgeroeid. Hij is niet in staat te vechten en wordt aan boord gebracht."
+  ],
+  [
+    "event_MANTIS_CIVILIAN_c1_choice",
+    "Help het burgerschip."
+  ],
+  [
+    "event_MANTIS_CIVILIAN_c1_text",
+    "Je fronst, schakelt de wapens in en maakt je klaar om het gevecht met het Mantis-schip aan te gaan. Vandaag niet."
+  ],
+  [
+    "event_MANTIS_CIVILIAN_c2_choice",
+    "Bemoei je er niet mee."
+  ],
+  [
+    "event_MANTIS_CREW_LIST_1_c0_clone",
+    "De Mantis is geschokt wanneer het bemanningslid dat hij net heeft afgeslacht uit de kloonruimte stapt."
+  ],
+  [
+    "event_MANTIS_CREW_LIST_1_text",
+    "De Mantis binnenin is WOEDEND. Hij hakt degene die het dichtstbij staat met één haal in tweeën. Dood hem voordat er nog iemand gewond raakt."
+  ],
+  [
+    "event_MANTIS_CREW_LIST_2_text",
+    "De Mantis binnenin ziet je als een boodschapper van de god van genade en eist zich bij je bemanning te mogen aansluiten."
+  ],
+  [
+    "event_MANTIS_CREW_LIST_3_text",
+    "Een man stormt schreeuwend uit de reddingscapsule en werkt zich krabbend naar een hoek. Een zeldzame overlevende van Mantis-gevangenschap. Zodra hij gekalmeerd is, biedt hij aan zich een tijdlang bij je bemanning aan te sluiten."
+  ],
+  [
+    "event_MANTIS_CREW_c1_choice",
+    "Werp de capsule uit."
+  ],
+  [
+    "event_MANTIS_CREW_c1_text",
+    "Je stuurt de capsule door de luchtsluis terug naar buiten. Je bent niet gek."
+  ],
+  [
+    "event_MANTIS_CREW_c2_choice",
+    "Wrik hem open."
+  ],
+  [
+    "event_MANTIS_CREW_text",
+    "Je detecteert een reddingscapsule die vlakbij drijft en haalt die aan boord. Wanneer je ontdekt dat hij van de Mantis is, overweeg je hem terug de ruimte in te sturen."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_AVOID_1_text",
+    "Je schakelt niet-essentiële systemen uit en wacht tot de FTL-aandrijving is opgeladen. Ze willen niet vechten of hebben je schip niet opgemerkt; dat laatste is waarschijnlijker."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_AVOID_2_text",
+    "Voordat je de kans krijgt weg te sluipen, merkt het Mantis-schip je op en schakelt zijn wapens in."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_AVOID_3_text",
+    "Je schakelt niet-essentiële systemen uit om onopgemerkt te blijven. Ze lijken te willen vertrekken, maar draaien plotseling bij en zetten met ingeschakelde wapens koers naar je."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_CLOAK_1_text",
+    "Je verhult het schip snel en gaat buiten het directe scanbereik. Je lijkt onopgemerkt te zijn weggekomen."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_CLOAK_2_text",
+    "Je verhult je schip en schakelt niet-essentiële systemen uit. Na korte tijd springt het Mantis-schip weg, ongetwijfeld op zoek naar een prooi."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_CLOAK_3_text",
+    "Je verhult het schip snel, maar niet snel genoeg. Ze merken je op en gaan tot de aanval over."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_c1_choice",
+    "Val het schip aan."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_c2_choice",
+    "Probeer verborgen te blijven."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_c3_choice",
+    "(Verhulling) Verhul je schip om verborgen te blijven."
+  ]
+]

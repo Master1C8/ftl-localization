@@ -1,0 +1,66 @@
+[
+  [
+    "text_STORE_CRYSTAL_1",
+    "Llegas a una zona llena de naves y estaciones cristalinas. Alguien que se dedica al comercio te envía un mensaje de inmediato: «Vienes de afuera, ¿verdad? ¡Esta es una gran oportunidad para las dos partes! ¿Tienes algo que quieras vender o intercambiar?»"
+  ],
+  [
+    "text_STORE_CRYSTAL_2",
+    "«¡Ah! Hola, alienígenas», dice un corpulento ser cristalino en la pantalla de video. «Esperaba encontrarme con alguno de ustedes. ¡Colecciono artefactos alienígenas y esperaba que tuvieran equipo para intercambiar!»"
+  ],
+  [
+    "text_STORE_CRYSTAL_3",
+    "Llegas a un centro de comercio y encuentras una tienda dispuesta a comunicarse contigo. «No puedo decir que haya comerciado antes con los de tu especie, pero quizá podamos acordar algún tipo de intercambio»."
+  ],
+  [
+    "text_STORE_CRYSTAL_4",
+    "Recibes una transmisión, pero parece muy distorsionada. Finalmente te das cuenta de que es un anuncio de una tienda de equipo. «Disculpas», dice el vendedor cuando por fin logras verlo en la pantalla de video. «Mucho tiempo desde usar traductor universal no necesario. ¡Por favor, comprar, comprar!»"
+  ],
+  [
+    "text_STORE_CRYSTAL_5",
+    "Llegas a un centro de comercio y encuentras una tienda dispuesta a comunicarse contigo. «No puedo decir que haya comerciado antes con los de tu especie, pero ¿quizá podamos acordar algún tipo de intercambio?»"
+  ],
+  [
+    "text_STORE_CRYSTAL_6",
+    "Recibes una transmisión, pero parece muy distorsionada. Finalmente te das cuenta de que es un anuncio de una tienda de equipo. «Disculpas», dice el vendedor cuando por fin logras verlo en la pantalla de video. «Mucho tiempo desde usar traductor universal necesario. ¡Por favor, comprar, comprar!»"
+  ],
+  [
+    "event_ENGI_SEX_SHIP_DONE_text",
+    "Al parecer, interrumpiste el equivalente a una «consolidación» de dos naves que usaban piezas de ambas para construir una nueva. En realidad, los engi no eran hostiles: sus computadoras de selección de blancos no habían terminado de ajustarse. Ya no hay nada que hacer. Dejas los restos para la nave que sobrevivió."
+  ],
+  [
+    "event_ENGI_SEX_c1_choice",
+    "Intentar ayudar a las naves a separarse."
+  ],
+  [
+    "event_ENGI_SEX_c1_text",
+    "¡Para tu sorpresa, una de las naves engi ataca! Una nave se separa, sorprendentemente casi intacta, y abre fuego. ¡Parece que, de algún modo, te identificó como una amenaza!"
+  ],
+  [
+    "event_ENGI_SEX_c2_choice",
+    "Ignorar las naves dañadas."
+  ],
+  [
+    "event_ENGI_SEX_c3_c1_text",
+    "Decides dejar que las dos naves engi sigan... con sus «asuntos». Sin embargo, tras interrogar a tu tripulante engi, logras recuperar del perímetro toda la chatarra que puedes, aunque hacerlo te hace sentir un poco indecente."
+  ],
+  [
+    "event_ENGI_SEX_c3_choice",
+    "(Tripulante engi) Pedirle a tu tripulante engi que se comunique con la nave y evalúe los daños."
+  ],
+  [
+    "event_ENGI_SEX_c3_text",
+    "Tu tripulante engi se niega. Con un uso entrecortado de adjetivos y sustantivos, seguido de algunas ayudas holográficas animadas, te explica que las naves están... usándose mutuamente para, en una traducción aproximada, «alcanzar una unión». Por alguna razón, esta consolidación de materia de naves suena íntima y vergonzosa."
+  ],
+  [
+    "event_ENGI_SEX_text",
+    "Lo que parecía una sola nave dañada resulta ser dos naves que chocaron entre sí... Hay una ráfaga de señales de comunicación y muchos daños, y es difícil determinar qué ocurrió. Las naves parecen ser... ¿engi? Aparentemente quedaron enganchadas por el impacto y no pueden liberarse."
+  ],
+  [
+    "ship_ENGI_SEX_SHIP_deadCrew_text",
+    "Una vez neutralizada la nave, la otra nave engi te llama desesperadamente y te explica la situación."
+  ],
+  [
+    "ship_ENGI_SEX_SHIP_destroyed_text",
+    "Una vez destruida la nave, la otra nave engi te llama desesperadamente y te explica la situación."
+  ]
+]

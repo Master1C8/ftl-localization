@@ -1,0 +1,182 @@
+[
+  [
+    "event_OVERRIDE_FEDERATION_BASE_ASSIST_1_text",
+    "Po příletu do sektoru spatříte malou základnu pod palbou automatického dronu. To musí být ta federační základna, o které vám říkali!"
+  ],
+  [
+    "event_OVERRIDE_FEDERATION_BASE_ASSIST_3_text",
+    "Po příletu do sektoru spatříte federační základnu pod palbou několika povstaleckých lodí. Než se však přiblížíte, podaří se jí zprovoznit protilodní baterii a vyřadit dvě menší lodě. Vrhnete se jí na pomoc a pustíte se do velitele letky."
+  ],
+  [
+    "event_OVERRIDE_FEDERATION_BASE_ASSIST_4_text",
+    "Po příletu do sektoru spatříte malou federační základnu, která pálí z protilodní baterie na automatický dron. V okolí se vznášejí trosky dalších lodí. Zdá se, že nejhorší část bitvy už skončila. Přilétáte na pomoc."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_deadCrew_text",
+    "Posádka je mrtvá a vy rozeberete loď na šrot."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_destroyed_text",
+    "Z trosek získáte šrot."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_escape_text",
+    "Velitelská loď přihlížela zkáze své letky a teď to vypadá, že se chystá obrátit a utéct."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_gotaway_c1_text",
+    "Když je hrozba zažehnána, spojíte se s federační základnou. Odpoví: „Nepřítel odhalil naši polohu! Vezměte všechno, co můžete, a prosím, vysaďte naše přeživší na další stanici.“ Někdo z vojáků se nabídne, že u vás zůstane a bude dál bojovat."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_gotaway_text",
+    "Povstalecká loď odletěla skokem."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_LIST_1_text",
+    "Než průzkumnou loď rozeberete na šrot, podaří se vám z ní získat značné množství údajů o okolních majácích."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_LIST_2_text",
+    "Zjistíte, že loď má zabudovaný systém, který povstalecké flotile hlásí kontakt s vaší lodí. Podstrčíte mu falešné údaje o své poloze, které by vám měly flotilu na nějakou dobu setřást z pat."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_c1_choice",
+    "Bojovat s lodí."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_c1_text",
+    "Zapnete zbraně a rychle tím upoutáte pozornost lodi."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_c2_choice",
+    "Nechat je být."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_c2_text",
+    "Ať už by vám vyřazená průzkumná loď mohla jakkoli pomoci, za riziko dalšího boje s lanii to nestojí. Připravujete se k odletu."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_text",
+    "Narazíte na laniuskou loď, která právě pohlcuje automatickou povstaleckou průzkumnou loď. Pokud lanie zaženete, mohli byste ji nejspíš nějak využít."
+  ],
+  [
+    "event_LANIUS_BOARDERS_PDS_LIST_1_text",
+    "Po vaší potyčce boje utichnou a ozve se vám planetární obrana. „Mrzí nás, že jste se do toho boje připletli, ať už jste kdokoli. Ať těch potvor sestřelíme sebevíc, pořád přilétají další. Můžeme vám dát loď do pořádku.“"
+  ],
+  [
+    "event_LANIUS_BOARDERS_PDS_LIST_2_text",
+    "S pomocí protilodní baterie dorazíte útočníka, ale v dálce stále zuří bitva. Nejlepší bude odletět, než vás znovu vtáhne do boje."
+  ],
+  [
+    "event_LANIUS_DEAD_CREW_1_text",
+    "Na lodi už nejsou žádné známky života. Odvezete z ní využitelný materiál."
+  ],
+  [
+    "event_LANIUS_DEAD_CREW_6_text",
+    "Po likvidaci laniů můžete ze skladu odnést palivo. Vezmete také všechen šrot, který zvládnete pobrat."
+  ],
+  [
+    "event_LANIUS_DEAD_CREW_7_text",
+    "Teď, když už na laniuské lodi nezůstali žádní nepřátelé, ji prohledáte. Nakonec najdete vězněnou osobu, která nabídne, že se přidá k vaší posádce."
+  ],
+  [
+    "event_LANIUS_DEAD_CREW_8_text",
+    "Na jejich lodi najdete schéma dronu. Posádka už vám v tom nezabrání, a tak jej můžete nainstalovat na svou loď."
+  ],
+  [
+    "event_LANIUS_DESTROYED_1_text",
+    "Loď exploduje a zůstane po ní hromada využitelného šrotu."
+  ],
+  [
+    "event_LANIUS_DESTROYED_4_text",
+    "Loď exploduje a odhalí svůj náklad nezpracovaného kovu. Posbíráte značné množství šrotu."
+  ],
+  [
+    "event_LANIUS_DISTRESS_EMPTY_text",
+    "Na místo tísňového signálu přilétáte připraveni k boji, ale na první pohled je tu naprosté prázdno. Signál vysílá malá plastová družice obíhající kolem měsíce. Opakující se zpráva popisuje, jak osadníci tuto oblast nedávno opustili kvůli hrozbě laniů. Žádné další stopy osídlení v okolí nenajdete."
+  ],
+  [
+    "event_LANIUS_DISTRESS_TOOLATE_text",
+    "Po příletu k majáku se rychle snažíte najít zdroj tísňového volání. Během pátrání signál náhle utichne. Teprve pak si všimnete malé flotily sběračských lodí, které nedaleko pohlcují trosky po velké bitvě. Vrtá vám hlavou, odkud tísňový signál přicházel, ale rozhodnete se neriskovat střet s flotilou kvůli pátrání."
+  ],
+  [
+    "event_LANIUS_DISTRESS_TRAP_text",
+    "Přilétáte pozdě. Ať už z této soustavy vysílalo tísňový signál cokoli, přilákalo to kromě vás i laniuskou loď. Původní cíl už laniové pohltili a nyní obracejí pozornost k vám."
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_c1_choice",
+    "Skenovat loď a hledat známky života."
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_c1_text",
+    "Frekvence vašeho skenování probudí laniuskou posádku z hibernace. A ta má pořádný hlad po surovinách!"
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_c2_choice",
+    "Zapnout zbraně a připravit útok."
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_c3_choice",
+    "Prozkoumat plavidlo."
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_text",
+    "Zachytili jste laniuské plavidlo, které volně driftuje tímto sektorem. Trup není poškozený a loď se zdá být vypnutá."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c1_choice",
+    "Nevšímat si plavidla."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c2_choice",
+    "(Lanius v posádce) Vyslat člena posádky druhu lanius vyrabovat loď kvůli surovinám."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c2_text",
+    "Lanius z vaší posádky dokáže získat nějaké zásoby bez probuzení hibernující posádky."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c3_choice",
+    "Opatrně manévrovat kolem lodi a odebrat z trupu co nejvíc materiálu."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c4_choice",
+    "(Pokročilá pilotáž) Zapnout autopilota a bezpečně z lodi odebrat materiál."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c4_text",
+    "Počítač sladí vaši rotaci a rychlost s cílovou lodí. Využijete toho a posbíráte všechen zbylý šrot, který dokážete získat bez probuzení laniuské posádky. Úlovek je výborný!"
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_text",
+    "Plavidlo se zdá být v klidovém stavu. Na palubě nejspíš jsou laniové, ale možná hibernují, dokud se loď nedostane do dosahu nových surovin."
+  ],
+  [
+    "event_LANIUS_DORMANT_PILOT_1_text",
+    "Přibližujete se k plavidlu, ale vaše pilotní schopnosti nestačí na to, co máte v úmyslu. Laniuská loď se zapne a lační po surovinách!"
+  ],
+  [
+    "event_LANIUS_DORMANT_PILOT_2_text",
+    "Neohrabaně odeberete část plátování trupu, pak ale musíte ustoupit, abyste neriskovali srážku."
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_1_text",
+    "Zapnete zbraně a laniuská loď udělá totéž! Připravte se k boji."
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_2_c1_choice",
+    "Prozkoumat plavidlo."
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_2_c2_choice",
+    "Zničit ji a rozebrat na šrot."
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_2_c2_text",
+    "Jakmile na jejich plavidlo zaměříte zbraně, probudí se... Posádka musela hibernovat a probudilo ji nebezpečí!"
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_2_text",
+    "Zapnete zbraně, ale žádná reakce nepřichází."
+  ]
+]

@@ -1,0 +1,178 @@
+[
+  [
+    "name_Translator",
+    "Překladač"
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_ASK_1_c1_choice",
+    "Dát jim 30 šrotu."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_ASK_1_c1_text",
+    "Vypustíte materiál ven přechodovou komorou a laniové ho rychle sesbírají a začnou tavit. Jsou vám za pomoc vděční a pošlou vám lodní rozšíření."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_ASK_1_c2_choice",
+    "Odletět."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_ASK_1_text",
+    "Z dlouhé zprávy dokáže překladač vychrlit jen „kritické... muset... kov...“ Nezbývá vám než usuzovat, že zoufale potřebují šrot."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_ASK_2_text",
+    "Začnete lodi vysílat zprávu, ale ta v obraně rychle zapne zbraně. Zdá se plně funkční a připravená se porvat!"
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_LEAVE_1_text",
+    "Připravíte se skočit co nejdřív. Nechcete tu být, jestli tenhle maják vyřadí z provozu."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_LEAVE_4_text",
+    "Chystáte se ke skoku, ale překvapí vás, když se loď laniů od majáku odpojí a vyrazí k vám. Zdá se plně provozuschopná!"
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_SCRAP_1_text",
+    "Vypustíte materiál ven přechodovou komorou a laniové ho rychle sesbírají a začnou tavit. Jsou vám za pomoc vděční a pošlou vám lodní rozšíření."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_SCRAP_2_text",
+    "Vypustíte šrot ven přechodovou komorou a oni ho dychtivě sesbírají. Zanedlouho zablikají jejich impulzní motory a zapnou zbraně. Jejich touhu po kovu jste zřejmě neukojili!"
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c1_choice",
+    "Zeptat se, jestli potřebují pomoc."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c2_choice",
+    "Poslat jim 30 šrotu."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c3_choice",
+    "Odletět."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c4_c1_choice",
+    "Dát jim 30 šrotu."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c4_c1_text",
+    "Vypustíte materiál ven přechodovou komorou a laniové ho rychle sesbírají a začnou tavit. Jsou vám za pomoc vděční a pošlou vám lodní rozšíření."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c4_c2_choice",
+    "Dát jim 6 raket."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c4_c3_choice",
+    "Dát jim 6 součástek dronů."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c4_c4_choice",
+    "Odmítnout."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c4_choice",
+    "(Lanius v posádce) Zeptat se, jestli potřebují pomoc."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c4_text",
+    "Po chvíli se dozvíte, že utrpěli poškození a kvůli nedostatku kovu nemohou loď opravit. Nabízejí část lodního vybavení výměnou za šrot nebo jiný užitečný materiál."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c5_choice",
+    "(Dron pro opravu trupu) Poslat na pomoc dron."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c5_text",
+    "Jakmile se dron přiblíží, popadne ho lanius v jakémsi manévrovacím zařízení pro pohyb ve volném vesmíru a hned ho začne rozebírat na kov. Chystáte se k boji, ale zdá se, že jsou za tento čin docela vděční. Kov začnou používat k opravám klíčových částí lodi. Z toho, co se dá z překladače pochopit, se k vám zřejmě chce přidat někdo z jejich posádky."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_text",
+    "Zaznamenáte poškozené plavidlo připojené ke skokovému majáku. Zdá se, že laniové pohlcují kov z majáku a riskují tím jeho zničení i to, že zde uvíznou."
+  ],
+  [
+    "event_LANIUS_CIVILIAN_c1_choice",
+    "Zaútočit na loď laniů."
+  ],
+  [
+    "event_LANIUS_CIVILIAN_c1_text",
+    "Nabijete zbraně, čímž rychle upoutáte pozornost lodi laniů."
+  ],
+  [
+    "event_LANIUS_CIVILIAN_c2_choice",
+    "Vyhnout se střetu."
+  ],
+  [
+    "event_LANIUS_CIVILIAN_c2_text",
+    "Vaším posláním bohužel není zachránit každého, koho postihla tato válka nebo invaze laniů."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_LANIUS_1_text",
+    "Po rozhovoru, jemuž váš překladač nerozumí, nepřátelská loď vypne zbraně. Dozvíte se, že se laniovi z vaší posádky podařilo připomenout jejich spis, v němž slibují nechat majetek rozumných mimozemských bytostí na pokoji. Pokud je to mezi tímto druhem rozšířené pravidlo, zdá se, že s ním mnozí nesouhlasí. Teď, když je bezpečno, se pokusíte kontaktovat civilní loď."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_LANIUS_2_text",
+    "Loď odmítá veškeré volání, dokonce i od vlastního druhu. Zřejmě se zcela vymkla kontrole. Než stihnete zareagovat, začne zaměřovat vaši loď. Připravte se k boji."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_c1_choice",
+    "Bojovat s lodí laniů."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_c1_text",
+    "Vyrazíte lodi do cesty. Laniové rozpoznají větší hrozbu a připraví se k boji."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_c2_choice",
+    "Vyhnout se střetu."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_c2_text",
+    "Posádce se zřejmě nelíbí nechat civilisty napospas takovému osudu, ale snažíte se ji přesvědčit, že jde o vyšší dobro. O vlastních pochybnostech ovšem nemluvíte."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_c3_choice",
+    "(Lanius v posádce) Nechat posádku pokárat osobu velící jejich lodi."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_text",
+    "Ihned po příletu k majáku provedete sken blízkého okolí. Signál zřejmě vychází z malého civilního plavidla, na které střílí loď laniů. Ne všichni laniové se spokojí s pouhým sběrem vraků po dřívějších bitvách."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_LIST_1_text",
+    "Ze všech sil se snažíte vysvětlit, že blížící se povstalecká flotila má bezpočet automatických lodí, které pro ni provádějí průzkum. Buď ale selhal překladač, nebo je to prostě nezajímá. Přeruší spojení a dál pohlcují lodě."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_LIST_2_text",
+    "Ze všech sil se snažíte vysvětlit, že blížící se povstalecká flotila má bezpočet automatických lodí, které pro ni provádějí průzkum. Nevíte jistě, zda vás pochopili špatně, ale vašemu návrhu se zřejmě vysmívají. Většina lodí pokračuje v dosavadní činnosti, jedna však vyráží bojovat s vámi."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_LIST_3_text",
+    "Ze všech sil se snažíte vysvětlit, že blížící se povstalecká flotila má bezpočet automatických lodí, které pro ni provádějí průzkum. Poděkují vám za tip a připraví se skočit směrem, odkud jste přiletěli. Snad to flotilu zdrží. Ze zbytků povstalecké stanice vytěžíte šrot."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_c1_choice",
+    "Pokusit se je využít ke zdržení povstalců."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_c2_choice",
+    "Nechat je na pokoji."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_c2_text",
+    "Rozhodnete se, že bude lepší nechat je být."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_c3_choice",
+    "(Lanius v posádce) Pokusit se je využít ke zdržení povstalců."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_c3_text",
+    "Lanius z vaší posádky jim poví o blížící se flotile i o množství automatických lodí, které před ní provádějí průzkum. Poděkují vám za tip a připraví se skočit směrem, odkud jste přiletěli. Snad to flotilu zdrží. Ze zbytků povstalecké stanice vytěžíte šrot."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_text",
+    "Všimnete si několika lodí laniů, které pohlcují předsunutou povstaleckou základnu i její automatické průzkumné lodě. Nevypadají agresivně. Možná by se jejich touha po kovu dala nějak využít?"
+  ]
+]

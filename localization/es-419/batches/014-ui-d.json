@@ -1,0 +1,230 @@
+[
+  [
+    "confirm_reset_keys",
+    "¿Restablecer todas las\\nasignaciones de teclas?"
+  ],
+  [
+    "confirm_wipe_profile",
+    "¿Confirmar?\\nPerderás todas\\nlas naves desbloqueadas,\\nlos logros\\ny las estadísticas."
+  ],
+  [
+    "error_manual_resolution",
+    "Lo sentimos, FTL no pudo iniciarse con la resolución manual solicitada (\\1 x \\2). La configuración de video se restableció automáticamente al modo de ventana."
+  ],
+  [
+    "screen_changed",
+    "Cambiaste recientemente la configuración de pantalla. ¿Quieres conservarla?\\n\\nEl juego se cerrará y revertirá los cambios en \\1"
+  ],
+  [
+    "screen_changed_seconds",
+    "\\1 segundos"
+  ],
+  [
+    "beam_tutorial",
+    "Las armas de rayos pueden alcanzar varias salas. Al apuntar, ARRASTRA el dedo para dibujar la trayectoria inicial.\\n\\nUna vez dibujada, puedes seguir arrastrando UN dedo para cambiar el ángulo o usar DOS dedos para cambiar la posición. ¡Experimenta para encontrar la mejor trayectoria!"
+  ],
+  [
+    "save_error",
+    "«FTL: Faster Than Light» no puede guardar el progreso.\\n\\nCierra el juego y comprueba si tu antivirus lo está bloqueando.\\n\\nSi el problema persiste, escríbenos a contact@subsetgames.com"
+  ],
+  [
+    "tooltip_autofire",
+    "Alternar para activar o desactivar el disparo automático de las armas. \\nTecla rápida: \\1\\n\\n\\2 + APUNTAR permite que un arma haga lo contrario de la configuración actual"
+  ],
+  [
+    "tutorial_SHIP_INTRO_2",
+    "Los íconos circulares de la parte inferior de la pantalla son los sistemas principales de tu nave. \\n\\nLos sistemas usan energía del reactor, señalado por la flecha."
+  ],
+  [
+    "tutorial_SHIP_INTRO_3",
+    "Estos son los subsistemas de tu nave. \\n\\nA diferencia de los sistemas, no requieren energía del reactor."
+  ],
+  [
+    "tutorial_SHIP_INTRO_4_PC",
+    "Pasa el cursor sobre el ícono de cualquier sistema para obtener más información sobre él. \\n\\nSe iluminará la sala correspondiente a cada sistema."
+  ],
+  [
+    "tutorial_SHIP_INTRO_5",
+    "El indicador del casco, el nivel de los escudos y tus recursos actuales están en la esquina superior izquierda. \\n\\nSi el indicador del casco llega a cero, tu nave explotará."
+  ],
+  [
+    "tutorial_POWER_SYSTEM_1",
+    "Deberíamos partir, pero parece que tus motores están sin energía. \\n\\nLas casillas VERDES de los sistemas tienen energía. ¡Las casillas BLANCAS no tienen energía y no aportan ningún beneficio al Cernícalo!"
+  ],
+  [
+    "tutorial_POWER_SYSTEM_2_PC",
+    "Haz CLIC IZQUIERDO en el ícono del sistema de motores para transferir energía de tu REACTOR a tus MOTORES. \\n\\nProcura mantener tus sistemas vitales con toda la energía que necesitan. ¡Haz CLIC DERECHO para quitar energía a un sistema si quieres redirigirla!"
+  ],
+  [
+    "tutorial_POWER_SYSTEM_2_IPAD",
+    "DESLIZA HACIA ARRIBA sobre el sistema de motores para transferir energía de tu REACTOR a tus MOTORES. \\n\\nProcura mantener tus sistemas vitales con toda la energía que necesitan. ¡DESLIZA HACIA ABAJO para quitar energía a un sistema si quieres redirigirla!"
+  ],
+  [
+    "tutorial_IPAD_TOOLTIPS_IPAD",
+    "DESLIZA HACIA LA DERECHA sobre un sistema para abrir su panel de información, como indica la flecha de información. \\n\\nAsí verás una descripción más detallada de su función y estado."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_1",
+    "¡Oh, no! ¡Tu sala de motores recibió 2 de daño! El ícono de su sistema se volvió rojo para indicar que está averiado. \\n\\nTu casco también recibió 2 de daño."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_2_PC",
+    "¡Tu tripulación no puede reparar el casco de la nave, pero sí los motores! \\n\\nSelecciona tripulantes con CLIC IZQUIERDO. Para seleccionar varios, haz clic izquierdo y arrastra. \\n\\nSelecciona algunos tripulantes para continuar."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_2_IPAD",
+    "¡Tu tripulación no puede reparar el casco de la nave, pero sí los motores! \\n\\nTOCA a quien quieras seleccionar o ARRASTRA sobre varios tripulantes para seleccionarlos. \\n\\nSelecciona algunos tripulantes para continuar."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_3_PC",
+    "Con tripulantes seleccionados, haz CLIC DERECHO en una sala para enviarlos allí. \\n\\nPrueba enviar a tus tripulantes a la sala de motores."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_3_IPAD",
+    "Con tripulantes seleccionados, TOCA una sala para enviarlos allí. \\n\\nPrueba enviar a tus tripulantes a la sala de motores."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_4",
+    "Los tripulantes reparan sistemas, apagan incendios, cierran brechas y combaten a los intrusos automáticamente en su sala. \\n\\nEl combate, la falta de oxígeno y el fuego dañan a la tripulación."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_5",
+    "¡Excelente, tus motores ya están reparados! \\n\\nObserva que los sistemas reparados intentan recuperar automáticamente el nivel de energía que tenían antes."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_5_5",
+    "Los tripulantes pueden operar algunos sistemas para otorgarles una pequeña bonificación. Operarán automáticamente cualquier sistema funcional de su sala. \\n\\nLa silueta sobre las barras de energía indica si alguien está operando el sistema."
+  ],
+  [
+    "tutorial_FIRE_IPAD_1_IPAD",
+    "¡Oh, no! ¡Hay un incendio en tu esclusa de estribor! Podrías enviar tripulantes para apagarlo, pero aprovechemos la esclusa. \\n\\nTOCA el sistema de puertas de abajo a la derecha para controlar las puertas de la nave."
+  ],
+  [
+    "tutorial_FIRE_IPAD_2_IPAD",
+    "TOCA una puerta para abrirla o cerrarla. ARRASTRA sobre las puertas para abrir o cerrar varias rápidamente. \\n\\nPrueba abrir ahora las PUERTAS de la esclusa."
+  ],
+  [
+    "tutorial_FIRE_PC_1_PC",
+    "¡Oh, no! ¡Hay un incendio en tu esclusa de estribor! Podrías enviar tripulantes para apagarlo, pero aprovechemos la esclusa. \\n\\nAbre una de las PUERTAS de la esclusa con CLIC IZQUIERDO."
+  ],
+  [
+    "tutorial_FIRE_END",
+    "Abrir las puertas permite vaciar de oxígeno secciones de tu nave y apagar incendios. \\n\\nLas salas se vuelven rosas a medida que pierden oxígeno. Tu sistema de oxígeno volverá a llenar lentamente la nave cuando ya no haya fugas."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_7_PC",
+    "Cada salto consume 1 de combustible. Sin combustible quedarás a la deriva y no podrás saltar. Para saltar también necesitas un tripulante en el sistema de pilotaje y energía en el sistema de motores. \\n\\nHaz clic en el botón SALTAR para continuar."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_7_IPAD",
+    "Cada salto consume 1 de combustible. Sin combustible quedarás a la deriva y no podrás saltar. Para saltar también necesitas un tripulante en el sistema de pilotaje y energía en el sistema de motores. \\n\\nToca el botón SALTAR para continuar."
+  ],
+  [
+    "tutorial_STAR_MAP_1_PC",
+    "Este es el mapa de balizas. Una nave marca tu ubicación actual. \\n\\nPasa el cursor sobre un lugar para obtener más información. \\n\\nHaz CLIC IZQUIERDO en un nodo conectado para viajar allí ahora."
+  ],
+  [
+    "tutorial_STAR_MAP_1_IPAD",
+    "Este es el mapa de balizas. Una nave marca tu ubicación actual. \\n\\nTOCA un lugar para obtener más información. \\n\\nSelecciona un lugar adyacente y toca SALTAR para viajar allí ahora."
+  ],
+  [
+    "tutorial_COMBAT_0_PC",
+    "¡Comienza el combate! Puedes usar la BARRA ESPACIADORA o el BOTÓN CENTRAL DEL RATÓN para pausar el juego cuando quieras y planear tu estrategia, dar órdenes o redistribuir energía. \\n\\nPrueba pausar el juego ahora."
+  ],
+  [
+    "tutorial_COMBAT_0_IPAD",
+    "¡Comienza el combate! Toca el BOTÓN DE PAUSA para pausar el juego cuando quieras y planear tu estrategia, dar órdenes o redistribuir energía. \\n\\nPrueba pausar el juego ahora."
+  ],
+  [
+    "tutorial_COMBAT_IPAD_0_IPAD",
+    "Notarás que la vista se centra en una nave a la vez. TOCA cualquiera de las dos naves para centrar la vista en ella y ampliarla. \\n\\n¡Cuando quieras, TOCA tu sistema de armas para prepararte para disparar!"
+  ],
+  [
+    "tutorial_COMBAT_1_PC",
+    "Debes darle energía a tu arma para luchar. La cantidad necesaria se muestra en el recuadro del arma, señalado abajo. \\n\\nHaz CLIC IZQUIERDO en él para darle energía; el arma se volverá BLANCA. El CLIC DERECHO le quita energía."
+  ],
+  [
+    "tutorial_COMBAT_1_IPAD",
+    "Debes darle energía a tu arma para luchar. La cantidad necesaria se muestra en el recuadro del arma. \\n\\nTÓCALO para darle energía; el arma se volverá BLANCA. Tocar APAGAR le quita energía."
+  ],
+  [
+    "tutorial_COMBAT_2_PC",
+    "Haz CLIC IZQUIERDO en un arma con energía para prepararla y luego haz CLIC IZQUIERDO en una sala enemiga para apuntar a ella. También puedes usar las teclas rápidas 1-4 para acceder a tus armas. \\n\\nEl arma disparará cuando esté lista. Asegúrate de quitar la pausa con la BARRA ESPACIADORA o el BOTÓN CENTRAL DEL RATÓN."
+  ],
+  [
+    "tutorial_COMBAT_2_IPAD",
+    "El arma ya tiene energía. TÓCALA de nuevo para prepararla y luego TOCA una sala enemiga para apuntar a ella. \\n\\nEl arma disparará cuando esté lista. Asegúrate de quitar la pausa con el botón de abajo a la derecha."
+  ],
+  [
+    "tutorial_COMBAT_3",
+    "¡Oh, no! Tu láser de 2 disparos no puede atravesar los escudos de nivel 2 de la nave pirata, pero, por suerte, tampoco pueden atravesar los tuyos. \\n\\n(Nota: cada 2 barras con energía en tu sistema de escudos te otorgan 1 escudo más)."
+  ],
+  [
+    "tutorial_COMBAT_4",
+    "El Artemisa se equipó automáticamente en un espacio de arma disponible. Dispararlo consume tus reservas de misiles, pero los misiles atraviesan todos los escudos enemigos. \\n\\nUsa el misil para dañar el sistema de ESCUDOS enemigo y así tus láseres también podrán atravesarlo."
+  ],
+  [
+    "tutorial_COMBAT_4_5",
+    "Notarás que, cuando los sistemas enemigos sufren DAÑOS o quedan DESTRUIDOS, sus íconos se vuelven NARANJAS o ROJOS, respectivamente. \\n\\nAtacar repetidamente un sistema ROJO no le causará más daño al sistema, pero sí al CASCO enemigo. Reduce su casco a cero para hacer que explote."
+  ],
+  [
+    "tutorial_COMBAT_4_6_PC",
+    "Si necesitas recordar qué significa cada ícono de sistema enemigo, puedes pasar el cursor sobre los símbolos verdes de la parte inferior del recuadro del objetivo. \\n\\nElige tus blancos con cuidado; las armas y los escudos suelen ser buenas opciones. ¡Ahora derrota a la nave pirata!"
+  ],
+  [
+    "tutorial_COMBAT_4_6_IPAD",
+    "Si necesitas recordar qué significa cada ícono de sistema enemigo, puedes MANTENER EL DEDO sobre los símbolos verdes de la parte inferior del recuadro del objetivo. \\n\\nElige tus blancos con cuidado; las armas y los escudos suelen ser buenas opciones."
+  ],
+  [
+    "tutorial_INVENTORY_1_PC",
+    "Las armas o los drones se añaden a tu bodega si ya no queda espacio en su sistema correspondiente. \\n\\nHaz CLIC IZQUIERDO en el botón de información de la nave para que podamos equipar tu nueva arma."
+  ],
+  [
+    "tutorial_INVENTORY_1_IPAD",
+    "Las armas o los drones se añaden a tu bodega si ya no queda espacio en su sistema correspondiente. \\n\\nTOCA el botón de información de la nave para que podamos equipar tu nueva arma."
+  ],
+  [
+    "tutorial_INVENTORY_2_PC",
+    "Esta es tu pantalla de equipo. Puedes ver información más detallada sobre tus armas, drones o mejoras auxiliares pasando el cursor sobre ellos. \\n\\nHaz clic y arrastra tu nuevo rayo alabarda sobre el Artemisa para intercambiarlos. Luego presiona ACEPTAR."
+  ],
+  [
+    "tutorial_INVENTORY_2_IPAD",
+    "Esta es tu pantalla de equipo. Puedes ver información más detallada sobre tus armas, drones o mejoras auxiliares tocándolos. \\n\\nToca y arrastra tu nuevo rayo alabarda sobre el Artemisa para intercambiarlos. Luego toca ACEPTAR."
+  ],
+  [
+    "tutorial_COMBAT_5",
+    "Ups, tu sistema de armas, con energía máxima de 2, no tiene suficientes mejoras para usar tu nueva arma, que necesita 3 de energía. \\n\\nVuelve a abrir la pantalla de la nave para que podamos solucionarlo."
+  ],
+  [
+    "tutorial_UPGRADES_1",
+    "Esta es la pantalla de mejoras. Puedes ver información detallada sobre tus sistemas y mejorarlos gastando CHATARRA. \\n\\nTambién puedes mejorar tu REACTOR en la parte inferior del menú, algo importante para mantener todo con suficiente energía."
+  ],
+  [
+    "tutorial_UPGRADES_1_2_IPAD",
+    "TOCA tu sistema de armas para seleccionarlo y luego toca el botón MEJORAR de la derecha para gastar chatarra y mejorar el sistema. \\n\\nCuando termines, toca ACEPTAR para cerrar la pantalla de mejoras."
+  ],
+  [
+    "tutorial_UPGRADES_2_PC",
+    "Ahora dale energía a tu nueva arma. \\n\\nQuizá debas quitarle energía a tu otra arma para tener suficiente. El CLIC DERECHO quita energía a las armas."
+  ],
+  [
+    "tutorial_UPGRADES_2_IPAD",
+    "Ahora dale energía a tu nueva arma. \\n\\nQuizá debas quitarle energía a tu otra arma para tener suficiente. Toca APAGAR para quitar energía a las armas."
+  ],
+  [
+    "tutorial_UPGRADES_3_PC",
+    "Último consejo: puedes reordenar las armas en la barra del sistema de armas haciendo clic y arrastrándolas. \\n\\nSi tu sistema de armas sufre daños, este orden determina cómo pierden energía: de derecha a izquierda."
+  ],
+  [
+    "tutorial_UPGRADES_3_IPAD",
+    "Último consejo: puedes reordenar las armas en la barra del sistema de armas tocándolas y arrastrándolas. \\n\\nSi tu sistema de armas sufre daños, este orden determina cómo pierden energía: de arriba abajo."
+  ],
+  [
+    "tutorial_DONE_1_PC",
+    "Eso es todo por lo básico. Buena suerte allá afuera. \\n\\nPresiona CONTINUAR para salir de este tutorial."
+  ],
+  [
+    "tutorial_DONE_1_IPAD",
+    "Eso es todo por lo básico. Buena suerte allá afuera. \\n\\nToca CONTINUAR para salir de este tutorial."
+  ]
+]

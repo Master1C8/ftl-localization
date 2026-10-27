@@ -1,0 +1,302 @@
+[
+  [
+    "event_ROCK_CRYSTAL_BEACON_LIST_1_text",
+    "Lo desmantelas y te lo llevas como chatarra. Nadie lo extrañará."
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_LIST_2_text",
+    "Cuando empiezas a desmantelarlo, una nave militar roca aparece cerca tras un salto: \"¿Creen que pueden entrar a nuestro sector y robar lo que se les antoje? ¡Prepárense para morir, vándalos!\"."
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_c1_choice",
+    "Desmantelarlo para obtener chatarra."
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_c2_choice",
+    "Dejarlo en paz."
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_c2_text",
+    "Mejor no arriesgarse. Es poco probable que los roca se tomen bien el vandalismo."
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_c3_c1_choice",
+    "Continuar."
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_c3_c1_text",
+    "Antes de que puedas reaccionar, el espacio a tu alrededor se distorsiona y se forma un agujero de gusano. Empiezas a dar la alarma, pero tu acompañante te calma e indica que debes entrar directamente en el agujero de gusano. Sigues sus indicaciones a regañadientes."
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_c3_choice",
+    "(Tripulante cristal) Reactivarlo."
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_c3_text",
+    "Tu acompañante cristal dice: \"Parece que encontramos el enlace abandonado a los mundos natales de los cristal. Puedo reactivarlo\". Transmite unos códigos al dispositivo y este se enciende de inmediato."
+  ],
+  [
+    "event_ROCK_CRYSTAL_BEACON_text",
+    "Un dispositivo antiguo orbita entre los anillos de cristal de un gigante gaseoso cercano. No puedes determinar qué es ni para qué sirve, pero parece llevar muchísimo tiempo desactivado. Quizá puedas sacar algo de chatarra de él."
+  ],
+  [
+    "event_SATELLITE_DEFENSE_BORING_1_text",
+    "Disparas varias salvas desde lejos y queda claro que el sistema de defensa no puede competir con tus armas. Sin embargo, la estación no parece contenta con tu 'solución'. Recuperas lo que puedes y saltas antes de que haya problemas."
+  ],
+  [
+    "event_SATELLITE_DEFENSE_BORING_2_text",
+    "Disparas varias salvas, pero no logras atravesar los escudos del sistema de defensa. Sus armas, en cambio, atraviesan los tuyos sin problemas, y sufres daños menores antes de escapar. La estación tendrá que buscar ayuda en otra parte."
+  ],
+  [
+    "event_SELL_DRONES_STATION_c1_choice",
+    "Vender 3 piezas de dron por 12 de chatarra."
+  ],
+  [
+    "event_SELL_DRONES_STATION_c1_text",
+    "\"Gracias por hacer negocios con nosotros\"."
+  ],
+  [
+    "event_SELL_DRONES_STATION_c2_choice",
+    "Vender 6 piezas de dron por 24 de chatarra."
+  ],
+  [
+    "event_SELL_DRONES_STATION_c3_choice",
+    "Vender 12 piezas de dron por 48 de chatarra."
+  ],
+  [
+    "event_SELL_DRONES_STATION_c4_choice",
+    "Ignorar la estación."
+  ],
+  [
+    "event_SELL_DRONES_STATION_text",
+    "Ves una estación espacial civil con graves daños. Recibes un mensaje: \"La guerra nos golpeó muy duro. Necesitamos más piezas de dron para acelerar las reparaciones. Te compraremos algunas si te sobran\"."
+  ],
+  [
+    "event_SELL_MISSILES_STATION_c1_choice",
+    "Vender 5 misiles por 15 de chatarra."
+  ],
+  [
+    "event_SELL_MISSILES_STATION_c1_text",
+    "\"Gracias, esto nos ayudará mucho\"."
+  ],
+  [
+    "event_SELL_MISSILES_STATION_c2_choice",
+    "Vender 10 misiles por 30 de chatarra."
+  ],
+  [
+    "event_SELL_MISSILES_STATION_c3_choice",
+    "Vender 15 misiles por 45 de chatarra."
+  ],
+  [
+    "event_SELL_MISSILES_STATION_c4_choice",
+    "Ignorar la estación."
+  ],
+  [
+    "event_SELL_MISSILES_STATION_text",
+    "Aquí hay un centro de mercado negro. Recibes un mensaje: \"Son tiempos peligrosos. Si te sobran explosivos de grado militar, con gusto te pagaremos por ellos\"."
+  ],
+  [
+    "event_STALEMATE_SURRENDER_text",
+    "La nave desactiva sus armas de repente. No ofrece explicaciones ni responde a tus llamadas. Parece que durante el combate perdió algunas celdas de combustible de su almacén. Las recoges rápidamente y te marchas."
+  ],
+  [
+    "event_START_BEACON_text",
+    "¡Llegaste a un nuevo sector! ¡Alcanza la baliza de salida y salta al siguiente sector antes de que los rebeldes que te persiguen te atrapen!"
+  ],
+  [
+    "event_START_DEMO_text",
+    "¡Te damos la bienvenida a la simulación de entrenamiento de la Federación! Estás por emprender una misión muy peligrosa con datos vitales para la flota de la Federación. Creamos este simulador para que sepas qué esperar en el viaje real. Explora el sector y reúne suministros, ¡pero llega a la salida antes de que la flota rebelde simulada te alcance!"
+  ],
+  [
+    "event_START_GAME_text",
+    "Los datos que transportas son vitales para lo que queda de la flota de la Federación. Necesitarás suministros para el viaje, así que asegúrate de explorar cada sector antes de pasar al siguiente. ¡Pero llega a la salida antes de que la flota rebelde que te persigue te alcance!"
+  ],
+  [
+    "event_STORE_RESCUE_c1_choice",
+    "Ver si puedes ayudarlos."
+  ],
+  [
+    "event_STORE_RESCUE_c1_text",
+    "Parece que un pequeño muelle espacial hizo algo para enfurecer a los rebeldes. Su familia administra la tienda del lugar y él te suplica que la rescates. Carga las coordenadas de la estación en tu sistema de navegación."
+  ],
+  [
+    "event_STORE_RESCUE_c2_choice",
+    "Ignorar sus súplicas."
+  ],
+  [
+    "event_STORE_RESCUE_c2_text",
+    "Bloqueas el canal y te preparas para saltar cuanto antes."
+  ],
+  [
+    "event_STORE_RESCUE_text",
+    "Al llegar a esta región poblada, captas de inmediato una señal de socorro. Desde una pequeña lanzadera piden ayuda a quien quiera escuchar para proteger a su familia de una nave rebelde. Como era de esperar, nadie ha respondido aún."
+  ],
+  [
+    "event_STRANDED_1_c1_choice",
+    "Invitarlo a unirse a tu tripulación."
+  ],
+  [
+    "event_STRANDED_1_c2_choice",
+    "Llevarlo con su familia a un planeta cercano de este sistema."
+  ],
+  [
+    "event_STRANDED_1_text",
+    "Encuentras una colonia que parece haber sufrido un ataque reciente. Al explorar la devastación, encuentras a un único sobreviviente."
+  ],
+  [
+    "event_STRANDED_2_c1_choice",
+    "Llevarlo a tu nave con la esperanza de conseguirle ayuda."
+  ],
+  [
+    "event_STRANDED_2_c2_choice",
+    "Dejar al loco con sus delirios; no vale la pena arriesgarse."
+  ],
+  [
+    "event_STRANDED_2_c3_choice",
+    "(Enfermería mejorada) Llevarlo a tu enfermería."
+  ],
+  [
+    "event_STRANDED_2_c3_text",
+    "Una vez en la enfermería, el sistema logra recuperar su cuerpo y revertir parte del daño cerebral. Al despertar, dice: \"Casi me siento como antes... Gracias. Por favor, déjame servir en tu nave\"."
+  ],
+  [
+    "event_STRANDED_2_c4_choice",
+    "(Enfermería avanzada) Llevarlo a tu enfermería."
+  ],
+  [
+    "event_STRANDED_2_c4_text",
+    "Una vez en la enfermería avanzada, el sistema logra identificar y reducir el trauma de haber pasado tanto tiempo solo. Al despertar, dice: \"No sé cómo pagarte. Me siento 10 años más joven... Déjame servir en tu nave\"."
+  ],
+  [
+    "event_STRANDED_2_c5_choice",
+    "(Tripulante babosa) \"Permítame evaluar sssu essstado mental\"."
+  ],
+  [
+    "event_STRANDED_2_text",
+    "Encuentras a un hombre que vive solo en una cueva. Por el estado de su nave destrozada, parece que lleva aquí muchos años. Se ve sano, pero su estado mental es dudoso."
+  ],
+  [
+    "event_STRANDED_BEACON_c1_choice",
+    "Bajar a la superficie para investigar."
+  ],
+  [
+    "event_STRANDED_BEACON_c2_choice",
+    "Ignorar la señal."
+  ],
+  [
+    "event_STRANDED_BEACON_text",
+    "Parece que la señal de la baliza de auxilio proviene de la superficie de una luna cercana. Tus sensores detectan una sola forma de vida."
+  ],
+  [
+    "event_STRANDED_CHARLIES_1_text",
+    "Dice que era operador de armas antes de quedar varado. Ofrece con gusto sus servicios durante un tiempo a cambio de 'salir de esa roca'."
+  ],
+  [
+    "event_STRANDED_CHARLIES_2_text",
+    "Dice que era operador de escudos antes de quedar varado. Ofrece con gusto sus servicios durante un tiempo a cambio de 'salir de esa roca'."
+  ],
+  [
+    "event_STRANDED_CHARLIES_3_text",
+    "Dice que era piloto antes de quedar varado. Ofrece con gusto sus servicios durante un tiempo a cambio de 'salir de esa roca'."
+  ],
+  [
+    "event_STRANDED_CHARLIES_4_text",
+    "Dice que era ingeniero antes de quedar varado. Ofrece con gusto sus servicios durante un tiempo a cambio de 'salir de esa roca'."
+  ],
+  [
+    "event_STRANDED_CHARLIES_5_text",
+    "Dice que era soldado de infantería antes de quedar varado. Ofrece con gusto sus servicios durante un tiempo a cambio de 'salir de esa roca'."
+  ],
+  [
+    "event_STRANDED_CHARLIES_6_text",
+    "Dice que era constructor de naves antes de quedar varado. Ofrece con gusto sus servicios durante un tiempo a cambio de 'salir de esa roca'."
+  ],
+  [
+    "event_TOO_MANY_CREW_text",
+    "Tu nave no puede mantener a más tripulantes activos. Te disculpas y dejas a la tripulación adicional en el puesto amigo más cercano. Te pagan por las molestias."
+  ],
+  [
+    "event_TRADER_CIV_c1_choice",
+    "Comerciar."
+  ],
+  [
+    "event_TRADER_CIV_c2_choice",
+    "Ignorar."
+  ],
+  [
+    "event_TUTORIAL_ENEMY_c2_choice",
+    "Las opciones especiales AZULES como esta se desbloquean al tener ciertas mejoras o equipos. Casi siempre son una buena elección."
+  ],
+  [
+    "event_TUTORIAL_ENEMY_text",
+    "Cada lugar nuevo tendrá un evento como este. En un evento puedes tener varias opciones disponibles. En este ejemplo, una débil nave pirata intenta destruirte."
+  ],
+  [
+    "event_TUTORIAL_MISSILE_text",
+    "¡Parece que necesitas más ayuda para atravesar sus escudos! Algunos eventos pueden darte objetos. Este te proporciona un lanzamisiles Artemisa."
+  ],
+  [
+    "event_TUTORIAL_START_c1_c1_text",
+    "Viajarás por sectores peligrosos de la galaxia con la flota rebelde pisándote los talones. Llega a la baliza de salida de cada sector antes de que los rebeldes te atrapen."
+  ],
+  [
+    "event_TUTORIAL_START_c1_c2_choice",
+    "Iniciar tutorial."
+  ],
+  [
+    "event_TUTORIAL_START_c1_text",
+    "La Federación está siendo destrozada por despiadados rebeldes. Tu nave transporta datos vitales para su defensa."
+  ],
+  [
+    "event_TUTORIAL_START_text",
+    "¡Te damos la bienvenida a FTL! Estás al mando de una nave estelar de la Federación en una misión muy importante."
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_LIST_1_text",
+    "Tu tripulación forma una fila tranquilamente para que los zoltan tomen sus mediciones. El proceso termina al poco tiempo. Te contactan: \"Gracias por participar en nuestro estudio. Acepta estos pequeños pastelitos de masa firme y algo de chatarra\"."
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_LIST_3_text",
+    "En cuanto te acoplas, unos piratas irrumpen a bordo y una nave hostil aparece en el radar. Oyes a los zoltan gritar a lo lejos: \"¡Nos tienen de rehenes!\"."
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_c1_choice",
+    "Participar en su estudio."
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_c2_choice",
+    "Rechazar."
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_c2_text",
+    "\"Está bien. Buen viaje\". Te preparas para partir."
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_c3_choice",
+    "(Enfermería avanzada) Darles tus registros médicos."
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_c3_text",
+    "\"¡Gracias! No esperábamos recibir tantos datos sobre la salud de tu tripulación durante los viajes FTL. Por favor, acepta esto por las molestias\"."
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_c4_c1_c1_text",
+    "Habla despacio: \"Saludos. Parece que estoy en deuda contigo. Mi pueblo se aisló hace mucho tiempo, pero quizá sea hora de restablecer el contacto. Hay un agujero de gusano oculto cerca de los mundos natales roca. ¿Podrías llevarme allí para que pueda recompensarte como es debido?\"."
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_c4_c1_text",
+    "\"¡Increíble! Puede reconstruir el cuerpo si sufrió daños durante el traslado. Mira\". Reactivan la cápsula y ves cómo los trozos de cristal del interior se reorganizan hasta formar una estructura humanoide. La cápsula se abre y el ser alienígena sale tras su reconstrucción."
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_c4_choice",
+    "(Cápsula de estasis dañada) Preguntar si pueden repararla."
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_c4_text",
+    "\"Interesante. Nunca había visto un sistema criogénico así. Parece que aún funciona...\". Lo conectan a su sistema y realizan varias pruebas."
+  ],
+  [
+    "event_ZOLTAN_CREW_STUDY_text",
+    "Llegas a una instalación de investigación zoltan. Dicen que estudian la distorsión genética causada por el sueño en estasis y los viajes FTL prolongados. Preguntan si tu tripulación tiene tiempo para someterse a unos escaneos."
+  ]
+]

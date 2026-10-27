@@ -1,0 +1,290 @@
+[
+  [
+    "event_CRYSTAL_SCRAP_EXCITED_LIST_1_text",
+    "\"Muy bien, un pago en especie. Tengo estos explosivos que imitan la habilidad innata de nuestra especie. Quizá te interesen\"."
+  ],
+  [
+    "event_CRYSTAL_SCRAP_EXCITED_LIST_2_text",
+    "\"Muy bien, un pago en especie. Tengo un arma de nave de sobra por aquí. ¿Quizá puedas aprovecharla?\"."
+  ],
+  [
+    "event_CRYSTAL_SCRAP_EXCITED_c1_c1_choice",
+    "Aceptar."
+  ],
+  [
+    "event_CRYSTAL_SCRAP_EXCITED_c1_c1_text",
+    "\"Ni siquiera recogeré mis pertenencias. Solo permíteme dejarle un mensaje a mi familia\". El ser cristalino se une a tu tripulación."
+  ],
+  [
+    "event_CRYSTAL_SCRAP_EXCITED_c1_c2_choice",
+    "Pedir otro pago."
+  ],
+  [
+    "event_CRYSTAL_SCRAP_EXCITED_c1_choice",
+    "Ofrecer 35 de chatarra."
+  ],
+  [
+    "event_CRYSTAL_SCRAP_EXCITED_c1_text",
+    "\"¡Por todos los cielos! ¿Eso es... un estabilizador de empuje roca del siglo XXV? ¿Qué quieres a cambio? Espera, tengo una propuesta mejor. Anhelo conocer la galaxia. Propongo ir contigo. ¿Qué dices?\"."
+  ],
+  [
+    "event_CRYSTAL_SCRAP_EXCITED_c2_choice",
+    "Rechazar su oferta."
+  ],
+  [
+    "event_CRYSTAL_SCRAP_EXCITED_c2_text",
+    "La chatarra es invaluable sin importar en qué parte de la galaxia estés. Conservas tus bienes y te preparas para saltar."
+  ],
+  [
+    "event_CRYSTAL_SCRAP_EXCITED_text",
+    "Recibes una señal de un repetidor privado en un planeta habitado cercano. \"¡¿Eres la nave alienígena de la que tanto hablan?! ¡Sí, eres tú! Por favor, colecciono artefactos alienígenas; seguro que lo que para ti es chatarra, para mí no tiene precio\"."
+  ],
+  [
+    "event_CRYSTAL_SHIP_SURRENDER_1_text",
+    "\"Gracias. Te juzgamos mal y no olvidaremos tu bondad\". Se marchan sin decir nada más."
+  ],
+  [
+    "event_CRYSTAL_SHIP_SURRENDER_2_text",
+    "Responden: \"Bien. Me alegra saber que todavía hay quienes valoran la vida por toda la galaxia\". Cortan la comunicación abruptamente y se preparan para saltar."
+  ],
+  [
+    "event_CRYSTAL_SHIP_SURRENDER_3_text",
+    "\"Gracias. Espero que nuestra agresión inicial no impida un futuro acuerdo entre nuestros pueblos\". Te transfieren algunos bienes como compensación."
+  ],
+  [
+    "event_CRYSTAL_SHIP_SURRENDER_4_text",
+    "\"Bien. Yo tampoco veo necesidad de derramar sangre\". Sueltan una caja de carga hacia ti. \"Toma esto como trofeo por habernos superado claramente\"."
+  ],
+  [
+    "event_CRYSTAL_SHIP_SURRENDER_5_text",
+    "Te agradecen que les hayas perdonado la vida. Su extrema agresividad se convierte rápidamente en una tranquila aceptación. No sabes si se burlan de ti cuando afirman con sequedad que 'tu especie tiene talento para la guerra'."
+  ],
+  [
+    "event_CRYSTAL_SHIP_SURRENDER_6_text",
+    "\"Queremos disculparnos por nuestra xenofobia. Demostraste que los alienígenas pueden ser compasivos, algo que no consta en nuestros registros históricos. Por favor, toma esto\"."
+  ],
+  [
+    "event_CRYSTAL_SHIP_SURRENDER_7_c1_choice",
+    "Sí."
+  ],
+  [
+    "event_CRYSTAL_SHIP_SURRENDER_7_c1_text",
+    "\"¡Excelente!\". Mientras sube sus escasas pertenencias a bordo, te preguntas cómo un ser hecho de cristal puede moverse con tanta ligereza y entusiasmo."
+  ],
+  [
+    "event_CRYSTAL_SHIP_SURRENDER_7_c2_choice",
+    "No."
+  ],
+  [
+    "event_CRYSTAL_SHIP_SURRENDER_7_c2_text",
+    "\"Lo entiendo. Intentamos matarte, después de todo...\". Te transfieren algunos materiales antes de partir."
+  ],
+  [
+    "event_CRYSTAL_SHIP_SURRENDER_7_text",
+    "Lo que parece ser un joven soldado se abre paso hasta la pantalla: \"¿Alguien con habilidad y compasión al mando? Siempre quise explorar más allá de nuestro sector restringido... Por favor, ¿me permites unirme a tu tripulación?\"."
+  ],
+  [
+    "event_CRYSTAL_UNLOCK_text",
+    "Llegas a las coordenadas y encuentras un enorme crucero de los cristal acoplado a una pequeña estación de reparación. Organizas el envío de la nave a la base de la Federación mientras la estación mejora tu casco."
+  ],
+  [
+    "event_START_BEACON_CRYSTAL_c1_text",
+    "\"Cumpliste tu promesa y yo cumpliré la mía. Las coordenadas de mi antigua nave ya se enviaron a tu sistema de navegación\"."
+  ],
+  [
+    "event_START_BEACON_CRYSTAL_text",
+    "Llegas a un sector que no aparece en ningún mapa estelar. Extrañas naves cristalinas salpican el horizonte. Tu acompañante habla: \"Aquí estamos, en mi sector natal. Hace mucho que nadie de fuera pone un pie aquí. Me pregunto cómo te recibirán\"."
+  ],
+  [
+    "text_BOARDERS_CRYSTAL_1",
+    "Detectas una nave de los cristal fuertemente armada que escolta una especie de nave prisión. Los escáneres indican que lleva varias formas de vida no cristalinas. ¡Deben de estar capturando a todos los intrusos de su espacio! Antes de que puedas reaccionar, oyes el sonido inconfundible de un teletransportador activándose."
+  ],
+  [
+    "text_BOARDERS_CRYSTAL_2",
+    "Llegas cerca de un pequeño asentamiento y una única nave de guardia se acerca para interceptarte. Intentas contactarla, pero rechaza todas las llamadas. De pronto, oyes láseres rebotando dentro de tu nave. ¡Te abordaron!"
+  ],
+  [
+    "text_BOARDERS_CRYSTAL_3",
+    "Captas una conversación de una nave cercana: \"Sí... Aquí hay unos especímenes interesantes. Intenten capturarlos vivos esta vez; se puede ganar mucho dinero con los alienígenas\". Los escáneres indican que acaban de usar un teletransportador remoto."
+  ],
+  [
+    "text_CRYSTAL_FIGHT_1",
+    "Llegas cerca de una flota de naves de los cristal, civiles o mercantes a juzgar por su aspecto. Te detienes para escanear una, pero reaccionan de inmediato y envían una escolta para repelerte. ¡Prepárate para combatir!"
+  ],
+  [
+    "text_CRYSTAL_FIGHT_2",
+    "Llegas a la baliza y te recibe de inmediato un mensaje automático o algún tipo de advertencia. El traductor no logra determinar su propósito, pero a los pocos instantes suena una alarma y aparece una nave hostil tras un salto."
+  ],
+  [
+    "text_CRYSTAL_FIGHT_3",
+    "Recibes un mensaje: \"Ja. Parece otra nave inútil llena de alienígenas. ¡Prepárense para conocer a su creador!\". Se detectan armas apuntándote."
+  ],
+  [
+    "text_CRYSTAL_FIGHT_4",
+    "Una nave de los cristal te envía un mensaje: \"He oído que nuestro aislamiento por fin terminó. Como combatiente, ¡debo exigir poner a prueba mis habilidades contra ti!\". Antes de que puedas responder, se acercan para atacar."
+  ],
+  [
+    "text_CRYSTAL_FIGHT_5",
+    "Llegas a un sector concurrido. Al principio nadie presta atención a tu nave alienígena, pero pronto registras varias señales de escaneo. ¡Sientes que no te quieren aquí apenas segundos antes de detectar armas enemigas apuntándote!"
+  ],
+  [
+    "text_CRYSTAL_FIGHT_6",
+    "Saltas junto a un nodo con mucho tráfico, pero pronto todas las naves cercanas te detectan y mantienen su distancia, sin saber de qué lado estás. Tras un incómodo momento de tensión, una nave militar se separa del resto y se lanza hacia ti."
+  ],
+  [
+    "text_CRYSTAL_FIGHT_7",
+    "Una ráfaga de sonidos ásperos y chasquidos se transmite por el comunicador. El traductor universal entiende poco, pero las palabras 'alienígenas', 'permitido' y 'no' se oyen con bastante claridad. ¡Tendrás que demostrar en combate tu derecho a estar aquí!"
+  ],
+  [
+    "text_CRYSTAL_SHIP_SURRENDER_1",
+    "\"Nos rendimos, alienígenas. No deseamos morir luchando contra ustedes\"."
+  ],
+  [
+    "text_CRYSTAL_SHIP_SURRENDER_2",
+    "\"¡Nos superaron! No volveré a subestimarlos, forasteros. Por favor, déjennos ir en paz\"."
+  ],
+  [
+    "text_CRYSTAL_SHIP_SURRENDER_3",
+    "Parece que transmiten las señales universales de rendición. ¿Los dejarás ir?"
+  ],
+  [
+    "text_CRYSTAL_SHIP_SURRENDER_4",
+    "Te envían un mensaje: \"Ahora veo que hubo un malentendido y no hace falta derramar más sangre. ¿Perdonarás nuestra falta de prudencia?\"."
+  ],
+  [
+    "text_CRYSTAL_SHIP_SURRENDER_5",
+    "\"No podemos vencerte, nos rendimos. Seguramente existe la misericordia en el lugar del que vienes\"."
+  ],
+  [
+    "text_CRYSTAL_SHIP_SURRENDER_6",
+    "\"¡Nos superaron! No volveré a subestimarlos, invasores. Por favor, déjennos ir en paz\"."
+  ],
+  [
+    "text_CRYSTAL_SHIP_SURRENDER_7",
+    "Te envían un mensaje: \"Ahora veo que hubo un malentendido y ya no hace falta derramar más sangre. ¿Perdonarás nuestra falta de prudencia?\"."
+  ],
+  [
+    "text_NOTHING_CRYSTAL_1",
+    "En cuanto llegas, todas las naves acopladas a una estación cercana se dispersan y saltan, mientras la estación usa algún tipo de tecnología de camuflaje para desaparecer. No deben de apreciar a los forasteros aquí..."
+  ],
+  [
+    "text_NOTHING_CRYSTAL_2",
+    "No hay naves al alcance, así que aprovechas para escanear la zona. Todos los planetas que has visto hasta ahora parecen tener asentamientos muy desarrollados sin sobrepoblación. Deben de tener una sociedad muy estructurada y bien regulada."
+  ],
+  [
+    "text_NOTHING_CRYSTAL_3",
+    "Parece que nadie vive cerca de este nodo, algo poco común en un sector tan desarrollado."
+  ],
+  [
+    "text_NOTHING_CRYSTAL_4",
+    "Llegas cerca de un asentamiento civil. Parece que sus viviendas, naves y estaciones dependen en gran medida de un intrigante material cristalino. Te preguntas cómo producen tanta cantidad de esta sustancia, aún desconocida en el resto de la galaxia."
+  ],
+  [
+    "text_NOTHING_CRYSTAL_5",
+    "Unas naves mercantes pasan cerca, pero ignoran tus llamadas o sus computadoras no están diseñadas para operar en las mismas frecuencias..."
+  ],
+  [
+    "text_NOTHING_CRYSTAL_6",
+    "Varias naves civiles parecen estar evacuando una pequeña colonia. Una te envía un mensaje antes de saltar: \"¡Malditos alienígenas! ¡Por esto cerramos aquella baliza de largo alcance en primer lugar!\"."
+  ],
+  [
+    "text_NOTHING_CRYSTAL_7",
+    "En cuanto llegas, todas las naves acopladas a una estación cercana se dispersan y saltan para alejarse, mientras la estación usa algún tipo de tecnología de camuflaje para desaparecer. No deben de apreciar a los forasteros aquí..."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_DRONE_1_c0_clone",
+    "Por suerte, tu tripulante estaba lo bastante cerca de la nave para que la sala de clonación pudiera revivir a esa persona."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_DRONE_1_text",
+    "Tu equipo regresa con los bienes, pero, mientras vuelve a bordo, una pequeña explosión revienta la esclusa y la succión arrastra al espacio a alguien de la tripulación."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_DRONE_2_text",
+    "Los engi no sienten las cosas igual que las demás especies. Querrían que se salvara la tecnología. Tu tripulación regresa a salvo a la esclusa con el control de drones y te alejas de la estación antes de que explote."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_ENGI_1_c0_clone",
+    "El clon de tu valiente tripulante sale de la sala de clonación a grandes pasos, con el ego bastante inflado después de semejante acto heroico."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_ENGI_1_c1_text",
+    "El ser engi a quien salvaste ofrece unirse a tu tripulación."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_ENGI_1_text",
+    "Alguien de tu tripulación toma valientemente al ser engi y lo lanza dentro de la esclusa justo antes de que el reactor explote y las puertas blindadas automáticas se cierren de golpe. No tienes más opción que lamentar su sacrificio y seguir adelante."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_ENGI_2_text",
+    "Tu tripulación regresa a salvo a la esclusa con el ser engi que tiene heridas y te alejas de la estación antes de que explote. El ser engi siente tal admiración por tu tripulación que se ofrece a unirse a ti."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_1_text",
+    "Envías un equipo a investigar, pero no encuentra nada salvo el hedor ácido de piezas engi quemadas. Este lugar está muerto."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_c1_choice",
+    "¡Salvar al ser engi!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_c2_choice",
+    "Salvar el esquema de dron."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_c3_choice",
+    "¡Salvarse!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_c3_text",
+    "Es una orden difícil, pero la vida de tu tripulación es la prioridad. Dejan todo y regresan a la nave sin heridas. Te alejas de la estación antes de que explote."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_text",
+    "Tu equipo informa que hay un ser engi con heridas y un esquema de dron funcional. Entonces alguien grita. ¡El reactor de la estación se sobrecarga y se les acaba el tiempo!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_c1_choice",
+    "¡Salvar al ser engi!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_c1_text",
+    "Tu equipo va directo hacia el ser engi y regresa con tiempo de sobra. Te alejas de la estación antes de que explote. ¡El ser engi siente tal admiración por tu tripulación que se ofrece a unirse a ti!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_c2_choice",
+    "¡Salvar el esquema de dron!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_c2_text",
+    "Los engi no sienten las cosas igual que las demás especies. Querrían que se salvara la tecnología. Tu equipo va directo a recuperar los bienes y regresa con tiempo de sobra. Te alejas de la estación antes de que explote."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_text",
+    "¡Los escáneres revelan que el reactor de la estación se sobrecarga! ¡Además, todavía hay un ser engi con heridas y un esquema de dron funcional a bordo! No hay tiempo para salvar ambos..."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c1_choice",
+    "Abordar la estación."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c2_choice",
+    "Ignorarla."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c2_text",
+    "El lugar se ve en mal estado; probablemente no quede nada útil. Es hora de seguir adelante."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c3_choice",
+    "(Sensores mejorados) Volver a escanear."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c4_choice",
+    "(Escáneres de largo alcance) Volver a escanear."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_text",
+    "Llegas a una estación de investigación engi que aún humea. Nadie respondió a su llamada de socorro; probablemente la atacaron piratas o mantis. Quizá quede alguien con vida o algo de valor a bordo."
+  ]
+]

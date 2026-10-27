@@ -1,0 +1,234 @@
+[
+  [
+    "event_LANIUS_DISTRESS_TOOLATE_text",
+    "Când ajungi la baliză, încerci imediat să localizezi sursa apelului de ajutor. În timp ce cauți, semnalul se stinge. Abia atunci observi mica flotă de nave de recuperare care absorb resturile unei mari bătălii din apropiere. Nu poți să nu te întrebi de unde venea semnalul de ajutor, dar hotărăști să nu riști să faci presiuni asupra flotei."
+  ],
+  [
+    "event_LANIUS_DISTRESS_TRAP_text",
+    "Ai ajuns prea târziu: orice ar fi emis semnalul de ajutor din acest sistem a atras atât o navă Lanius, cât și nava ta. După ce și-au consumat ținta inițială, cei din specia Lanius își îndreaptă atenția spre nava ta."
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_c1_choice",
+    "Scanează nava în căutarea formelor de viață."
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_c1_text",
+    "În timp ce scanezi nava, frecvențele scanării trezesc echipajul Lanius din hibernare, iar acum le e foame de materii prime!"
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_c2_choice",
+    "Alimentează armele pentru a ataca."
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_c3_choice",
+    "Investighează nava."
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_text",
+    "Ai detectat o navă Lanius care plutește în derivă în acest sector. Coca nu are avarii, iar nava pare să fie oprită."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c1_choice",
+    "Ignoră nava."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c2_choice",
+    "(Echipaj Lanius) Trimite pe cineva din echipajul Lanius să jefuiască resursele navei."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c2_text",
+    "Membrul echipajului tău reușește să recupereze câteva resurse fără să trezească echipajul aflat în hibernare."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c3_choice",
+    "Manevrează cu grijă în jurul navei și desprinde de pe cocă toate materialele pe care le poți lua."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c4_choice",
+    "(Pilotaj avansat) Activează pilotul automat pentru a dezmembra nava în siguranță."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c4_text",
+    "Computerul egalează rotația și viteza navei-țintă, iar tu profiți de ocazie pentru a aduna tot fierul vechi rămas pe care îl poți lua fără să trezești echipajul Lanius. Obții o pradă excelentă!"
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_text",
+    "Nava pare inactivă. Probabil că la bord se află membri ai speciei Lanius, dar s-ar putea să hiberneze până când nava ajunge în apropierea unor noi materiale."
+  ],
+  [
+    "event_LANIUS_DORMANT_PILOT_1_text",
+    "Pe măsură ce te apropii de navă în derivă, îndemânarea ta la pilotaj nu se ridică la înălțimea intențiilor: nava Lanius pornește, înfometată de materii prime!"
+  ],
+  [
+    "event_LANIUS_DORMANT_PILOT_2_text",
+    "Reușești cu stângăcie să desprinzi câteva plăci de pe cocă, apoi trebuie să te retragi pentru a nu risca o coliziune."
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_1_text",
+    "Îți alimentezi armele, iar nava Lanius răspunde făcând același lucru! Pregătește-te de luptă."
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_2_c1_choice",
+    "Investighează nava."
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_2_c2_choice",
+    "Distruge-o și recuperează fierul vechi."
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_2_c2_text",
+    "Imediat ce fixezi armele pe nava lor, aceasta se trezește... Trebuie să fi fost în hibernare, iar pericolul i-a trezit!"
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_2_text",
+    "Îți alimentezi armele, dar nu primești nicio reacție."
+  ],
+  [
+    "event_LANIUS_ESCAPE_1_text",
+    "Nava Lanius începe să-și pregătească propulsorul FTL pentru un salt. Se pare că nu mai vor să lupte."
+  ],
+  [
+    "event_LANIUS_ESCAPE_2_text",
+    "Scanerele arată că nava Lanius se pregătește de salt. Nu-i lăsa să scape!"
+  ],
+  [
+    "event_LANIUS_FIGHT_ASTEROID_text",
+    "Se pare că această baliză a fost amplasată într-un câmp de asteroizi pentru a oferi acces la o așezare minieră. Însă mai mulți recuperatori Lanius au dezmembrat deja jumătate din așezare. Escorta lor militară se apropie să te alunge."
+  ],
+  [
+    "event_LANIUS_FIGHT_PULSAR_text",
+    "Lângă un pulsar pare să se afle un fel de stație de cercetare, deși e greu de spus, fiindcă o parte din ea a fost topită. Nava Lanius care lucra la ea se apropie să te intercepteze, fără să fie deloc conștientă de amenințarea impulsurilor electromagnetice."
+  ],
+  [
+    "event_LANIUS_FREE_STUFF_text",
+    "Dai peste o navă Lanius grav avariată. Efectuează un salt și pleacă imediat ce te vede. Cercetând zona, descoperi mai multe nave rebele automate distruse. Trebuie să fi fost o luptă pe cinste. Recuperezi fierul vechi din ce a rămas."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_END_text",
+    "Se pare că pe cei din specia Lanius nu i-au interesat rezervele de combustibil ale stației, așa că a mai rămas destul. Iei cât încape în nava ta și te pregătești de salt spre următoarea baliză."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_1_text",
+    "Panoul de bord al navei tale se umple brusc de avertismente: o breșă în cocă! Pe platformă se aflau membri ai speciei Lanius, iar acum sunt la bordul navei tale. Un crucișător ascuns iese la iveală!"
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_2_text",
+    "Ceea ce părea un scurt răgaz se transformă într-o capcană Lanius... Primul avertisment este o explozie în sala motoarelor, urmată la scurt timp de detectarea unei nave Lanius în raza senzorilor!"
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_c2_choice",
+    "(Senzori îmbunătățiți) Efectuează încă o scanare la sensibilitate maximă."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_c2_text",
+    "Efectuezi o scanare suplimentară, mai precisă, și descoperi combustibil nerevendicat pe una dintre platformele auxiliare de realimentare."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_c3_choice",
+    "(Senzori avansați) Efectuează încă o scanare la sensibilitate maximă."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_c3_text",
+    "Efectuezi o scanare suplimentară, mai precisă, și descoperi combustibil și componente de dronă nerevendicate pe una dintre platformele auxiliare de realimentare."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_text",
+    "Nimeni nu răspunde apelurilor tale. Efectuezi câteva scanări și descoperi că stația a fost abandonată recent, fără îndoială din cauza amenințării Lanius. Îi golești rezervele de combustibil înainte să pleci."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c1_choice",
+    "Apelează platforma și încearcă să comunici."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c1_text",
+    "Sistemul de comunicații scoate un scrâșnet, iar transmisia se întrerupe brusc. Platforma începe dintr-odată să se miște, dovedindu-se a fi o navă Lanius!"
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_c1_choice",
+    "Semnalizează că vrei să realimentezi."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_c2_choice",
+    "(Uși blindate) Asigură ușile blindate: e mai sigur așa cât timp nava e andocată."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_c2_text",
+    "Ușile întărite te salvează de o tentativă de ambuscadă a celor din specia Lanius, care se îngrămădesc în jurul ușilor și al cocii, încercând să-ți consume nava. Cu sânge rece, îi elimini unul câte unul cu bateria ta de arme, apoi preiei controlul stației și îi iei rezervele de combustibil."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_choice",
+    "Andochează la platformă."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_text",
+    "Nava ta intră într-unul dintre locurile de andocare ale stației de realimentare, iar tu te bucuri de un răgaz."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c3_choice",
+    "Ignoră platforma."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c3_text",
+    "Lași platforma în pace și te pregătești de salt."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_text",
+    "Detectezi o platformă de realimentare lângă baliză, dar semnalul transmis este distorsionat și nu poți desluși mesajul."
+  ],
+  [
+    "event_LANIUS_HARVESTER_SHIP_LIST_1_text",
+    "Acum că nu mai ai concurență, cercetezi resturile, dar se pare că cei din specia Lanius au adunat o mare parte din ele înainte de sosirea ta."
+  ],
+  [
+    "event_LANIUS_HARVESTER_SHIP_LIST_2_text",
+    "Acum că nu mai ai concurență, începi să cercetezi câmpul și recuperezi tot ce poți."
+  ],
+  [
+    "event_LANIUS_HARVESTER_SHIP_LIST_3_text",
+    "Se pare că i-ai întrerupt pe cei din specia Lanius înainte să apuce să recupereze prea mult din resturi, așa că pleci cu o pradă bună."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c1_choice",
+    "Încearcă să recuperezi ceva și pentru tine."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c1_text",
+    "În timp ce încerci să manevrezi printre resturi, te apropii prea mult de nava Lanius, iar cei de la bord încearcă să te valorifice și pe tine ca fier vechi!"
+  ],
+  [
+    "event_LANIUS_HARVESTER_c2_choice",
+    "(Pilotaj îmbunătățit) Activează pilotul automat și recuperează resturile în siguranță."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c2_text",
+    "Cu ajutorul computerului, reușești să păstrezi o distanță confortabilă față de nava Lanius și poți aduna resurse din câmpul de resturi fără conflict."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c3_choice",
+    "(Pilotaj avansat) Activează pilotul automat și recuperează resturile în siguranță."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c3_text",
+    "Cu ajutorul computerului, reușești să păstrezi o distanță confortabilă față de nava Lanius și aduni o cantitate considerabilă de resurse din câmpul de resturi fără conflict."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c4_choice",
+    "Atacă nava."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c4_text",
+    "Treci la ofensivă și îți alimentezi armele. Cu puțin noroc, în curând vei avea câmpul de minerale numai pentru tine."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c5_choice",
+    "Ignoră nava."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c5_text",
+    "Îți încarci propulsorul și te pregătești pentru următorul salt. Nu are rost să-i provoci pe cei din specia Lanius dacă nu e nevoie."
+  ],
+  [
+    "event_LANIUS_HARVESTER_text",
+    "Scanările tale au detectat o navă Lanius în acest sistem: pare să navigheze printr-un câmp bogat în resturi, recuperând mineralele."
+  ]
+]

@@ -1,0 +1,242 @@
+[
+  [
+    "event_DISTRESS_TRAPPED_MINER_LOOT_1_text",
+    "Bạn quyết định hải tặc không đáng cứu và bắn vài loạt vào thân tàu họ, khiến tàu mất áp suất rồi vỡ tan. Bạn tiến đến cướp lấy những gì còn lại."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_LOOT_2_text",
+    "Bạn quyết định hải tặc không đáng cứu và bắn vài loạt vào thân tàu họ. Trước khi bạn kịp thu gom xác tàu, một tàu hải tặc khác xuất hiện trên radar. Có lẽ họ đã thấy việc bạn làm, hoặc muốn giành chiến lợi phẩm cho mình, nhưng dù vì lý do gì thì họ cũng đang nạp vũ khí!"
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_SHOOT_1_text",
+    "Bạn cẩn thận bắn vài phát, nhưng làm lộ một mảng khoáng vật trong đá phản ứng dữ dội với vũ khí. Sóng xung kích đẩy bạn lùi lại trong khi mảnh vỡ dội vào thân tàu. Khi lấy lại được quyền điều khiển, bạn thấy con tàu kia chẳng còn lại bao nhiêu."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_SHOOT_2_text",
+    "Bạn bắn vài loạt vào tảng đá, khiến nó rung chuyển rồi vỡ ra. Không có khiên, tàu hải tặc bị va đập nặng nhưng cuối cùng cũng thoát được. Họ cảm ơn bạn đã hỗ trợ."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c1_choice",
+    "Thử bắn vào đá để giải thoát con tàu."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c2_choice",
+    "Phá hủy và cướp con tàu. Họ chỉ là hải tặc thôi."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c3_choice",
+    "(Vũ Khí Tia) Cẩn thận cắt đá để giải thoát con tàu."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c3_text",
+    "Bạn dùng tia tạo vài đường cắt chính xác trên tiểu hành tinh. Con tàu tăng lực đẩy trong thoáng chốc, làm đá vỡ vụn. Họ cảm ơn và tặng bạn một ít tài nguyên đã thu được."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c4_choice",
+    "(Drone Tia) Cho drone cắt đá để giải thoát con tàu."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c4_text",
+    "Bạn lập trình drone làm việc cẩn thận quanh con tàu mắc kẹt. Chỉ một lát sau, nó giúp con tàu dễ dàng thoát khỏi chiếc lồng. Họ cảm ơn và tặng bạn một ít tài nguyên đã thu được."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_text",
+    "Bạn đến điểm phát tín hiệu cầu cứu gần một vành đai tiểu hành tinh nhỏ và thấy một con tàu mang dấu hiệu hải tặc bị nghiền ép một phần giữa hai tảng đá lớn. Hẳn nó đã khai mỏ trái phép trong vành đai mà không có thiết bị phù hợp."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_SLUG_1_text",
+    "Mắt thủy thủ Sên của bạn trở nên đờ đẫn khi hai nhà ngoại cảm tập trung. Bạn chỉ có thể tự hỏi chuyện gì đang diễn ra. Một lát sau, đồng đội của bạn rên đau rồi đổ gục xuống sàn, choáng váng. Nights đáp: \"Ha! Phải hơn thế mới đánh bại được ta! Hãy để trận chiến thực sự bắt đầu!\""
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_SLUG_2_text",
+    "Mắt thủy thủ Sên của bạn trở nên đờ đẫn khi hai nhà ngoại cảm tập trung. Bạn bất lực không thể giúp, nhưng một lát sau, đồng đội của bạn rũ bỏ cơn choáng và có vẻ đã chiến thắng."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_c1_choice",
+    "Chấp nhận lời thách đấu của hắn."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_c2_choice",
+    "Từ chối."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_c3_choice",
+    "(Thủy Thủ Sên) Tham gia một cuộc đấu bằng tâm trí."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_choice",
+    "Không."
+  ],
+  [
+    "event_DONOR_MANTIS_CHASE2_c1_text",
+    "\"Lại là NGƯƠI nữa sao! Ngươi biết sửa chữa thế này tốn của ta bao nhiêu không? Đến lúc đem pháo lớn ra rồi.\""
+  ],
+  [
+    "event_DONOR_MANTIS_CHASE2_text",
+    "Bạn đuổi kịp tàu Bọ Ngựa đã trốn thoát trước đó, để rồi thấy họ đang chuyển thủy thủ đoàn sang một con tàu còn lớn hơn!"
+  ],
+  [
+    "event_DONOR_MANTIS_CHASE_text",
+    "Một tàu Bọ Ngựa trông đầy ấn tượng lập tức gọi bạn: \"Tàu ngươi sẽ là chiến lợi phẩm tuyệt vời đấy. Chuẩn bị chiến đấu!\""
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_1_text",
+    "Xung quanh bạn nồng nặc mùi chết chóc và phân hủy. Số liệu dấu hiệu sự sống hẳn đã bị lỗi, vì bạn thực sự nghi ngờ liệu có thứ gì sống được ở đây. Bạn nhanh chóng trở về tàu."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_2_text",
+    "Thi thể loài Người nằm rải rác khắp trạm. Bạn tìm thấy nguồn tín hiệu: một người sống sót đơn độc tự khóa mình trong tủ chứa đồ. Bạn nhanh chóng đưa người ấy cùng rút về tàu, hy vọng họ hồi phục đủ để giúp được việc gì đó."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_c1_text",
+    "Thủy thủ của bạn khăng khăng muốn ở lại, không muốn gây nguy hiểm cho những người khác. Biết điều đó là đúng, bạn vội trở về tàu."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_c1_c0_clone",
+    "Bạn ngăn bản sao của thủy thủ hình thành, vì biết căn bệnh sẽ theo sang cả đời sống tiếp theo."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_c2_choice",
+    "(Phòng Y Tế Cải Tiến) Thử chữa bệnh."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_c2_text",
+    "Khu y tế tiên tiến của bạn xác định được nguyên nhân và cho dùng thuốc giải. Suýt nữa thì không kịp."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_text",
+    "Xung quanh bạn nồng nặc mùi chết chóc và phân hủy. Bỗng một thủy thủ gập người và bắt đầu nôn khan dữ dội. Hẳn một căn bệnh nào đó đã quét sạch trạm này. Bạn rút về tàu, nhưng có vẻ thủy thủ ấy sẽ không qua khỏi."
+  ],
+  [
+    "event_DONOR_PLAGUE_c1_choice",
+    "Lên trạm tìm người sống sót."
+  ],
+  [
+    "event_DONOR_PLAGUE_c2_choice",
+    "Thu gom một ít phế liệu từ mảnh vỡ."
+  ],
+  [
+    "event_DONOR_PLAGUE_c2_text",
+    "Trong lúc chờ Động Cơ FTL nạp xong, bạn men theo rìa trạm và thu gom ít phế liệu."
+  ],
+  [
+    "event_DONOR_PLAGUE_text",
+    "Bạn đến gần một trạm không gian hư hại và đổ nát. Trạm có vẻ bị bỏ hoang, nhưng bạn phát hiện dấu hiệu sự sống yếu ớt bên trong."
+  ],
+  [
+    "event_DONOR_PONY_PEACE_1_text",
+    "Mọi nỗ lực giao tiếp dường như đều vô ích: chúng chỉ lặng lẽ nhìn bạn. Khi bạn chuẩn bị rời đi, một con chạy nước kiệu đến rồi thúc mạnh, đẩy bạn ra xa tàu. Có vẻ nó muốn bạn đi theo. Cuối cùng, chúng dẫn bạn đến nơi một tàu Engi cũ rơi xuống. Bên trong, bạn tìm thấy và kích hoạt lại được một Engi!"
+  ],
+  [
+    "event_DONOR_PONY_PEACE_2_text",
+    "Bạn thử giao tiếp bằng mọi cách có thể, nhưng chúng chỉ đứng đó, lặng lẽ phán xét bạn bằng đôi mắt lớn vô cảm. Bạn chuẩn bị rời đi."
+  ],
+  [
+    "event_DONOR_PONY_SELL_1_text",
+    "Những sinh vật tưởng như hiền lành nhanh chóng trở nên hung dữ khi bạn để lộ ý định thù địch. Chúng lao tới thành đàn có tổ chức, buộc bạn rút vũ khí và vội vã tháo chạy hỗn loạn về tàu con thoi."
+  ],
+  [
+    "event_DONOR_PONY_SELL_2_c0_clone",
+    "Bản sao của thủy thủ bị giẫm đạp đã sẵn sàng khi bạn về đến tàu."
+  ],
+  [
+    "event_DONOR_PONY_SELL_2_text",
+    "Những sinh vật tưởng như hiền lành nhanh chóng trở nên hung dữ khi bạn thể hiện ý định thù địch. Chúng lao tới thành đàn với sức mạnh kinh hoàng, giẫm chết một thủy thủ trước khi bạn kịp phản ứng. Bạn vừa đánh vừa rút về tàu con thoi rồi chuẩn bị nhảy."
+  ],
+  [
+    "event_DONOR_PONY_c1_c1_choice",
+    "Thử giao tiếp hòa bình."
+  ],
+  [
+    "event_DONOR_PONY_c1_c2_choice",
+    "Đưa vài sinh vật lên tàu để bán."
+  ],
+  [
+    "event_DONOR_PONY_c1_c3_choice",
+    "Rời đi."
+  ],
+  [
+    "event_DONOR_PONY_c1_c3_text",
+    "Đây không phải lúc nghiên cứu sinh học ngoài hành tinh. Bạn trở về tàu."
+  ],
+  [
+    "event_DONOR_PONY_c1_c4_c1_text",
+    "Bạn đi theo chỉ dẫn của chúng và phát hiện một tàu Engi cổ. Bạn tìm thấy một Engi đã ngừng hoạt động bên trong, rồi chuyển nguồn điện từ tàu con thoi để hồi sinh Engi ấy. Một lúc sau, Engi khởi động lại, tự tái tạo và đề nghị gia nhập thủy thủ đoàn."
+  ],
+  [
+    "event_DONOR_PONY_c1_c4_choice",
+    "(Thủy Thủ Sên) Thử giao tiếp bằng ngoại cảm."
+  ],
+  [
+    "event_DONOR_PONY_c1_c4_text",
+    "Một lát sau, thủy thủ báo rằng đây là những sinh vật đơn giản, thích cuộc sống yên bình. Tuy nhiên, đây không phải lần đầu có tàu hạ cánh tại đây. Chúng cho bạn biết một địa điểm rơi tàu gần đó."
+  ],
+  [
+    "event_DONOR_PONY_c1_choice",
+    "Điều tra."
+  ],
+  [
+    "event_DONOR_PONY_c1_text",
+    "Bạn cho một tàu con thoi nhỏ hạ cánh xuống đồng cỏ mênh mông, chỉ có những con vật nhỏ giống ngựa, màu sắc sặc sỡ và có sáu chân sinh sống. Liệu chúng có phải thứ máy quét đã phát hiện không?"
+  ],
+  [
+    "event_DONOR_PONY_c2_choice",
+    "Bỏ qua."
+  ],
+  [
+    "event_DONOR_PONY_c2_text",
+    "Bạn bỏ qua số liệu quét và chuẩn bị tiếp tục hành trình."
+  ],
+  [
+    "event_DONOR_PONY_text",
+    "Máy quét cho thấy có dạng sống thông minh trên một hành tinh gần đó. Không tìm được đối tượng nào khớp với chúng trong cơ sở dữ liệu."
+  ],
+  [
+    "event_DUMMY_text",
+    "Mẫu thế chỗ"
+  ],
+  [
+    "event_EQUIP_FULL_text",
+    "Tàu bạn đã được trang bị đầy đủ và không còn chỗ trong khoang hàng. Bạn buộc phải tháo vật phẩm ra lấy phế liệu."
+  ],
+  [
+    "event_ESCORT_BEACON_c1_choice",
+    "Dẫn họ đến nơi cần đến."
+  ],
+  [
+    "event_ESCORT_BEACON_c1_text",
+    "\"Hãy nhận ít phế liệu này làm tiền trả trước. Chúng tôi sẽ theo dấu nhảy của bạn. Bạn thực sự đã giúp chúng tôi rất nhiều.\""
+  ],
+  [
+    "event_ESCORT_BEACON_c2_choice",
+    "Từ chối."
+  ],
+  [
+    "event_ESCORT_BEACON_c2_text",
+    "\"Được rồi... Nếu bạn không đi hướng đó thì chắc cũng đành chịu. Chúng tôi sẽ chờ con tàu tiếp theo đến.\""
+  ],
+  [
+    "event_ESCORT_BEACON_c3_choice",
+    "(Điều Hướng FTL Nâng Cao) Cho phần mềm điều hướng tính toán và tải chỉ dẫn tuyến đường lên tàu họ."
+  ],
+  [
+    "event_ESCORT_BEACON_c3_text",
+    "\"Chúng tôi đang nhận tín hiệu của bạn... Chà, tôi không biết loại tàu này có thể nhảy nối chuỗi. Chúng tôi sẽ về được chỉ trong một lần nhảy! Cảm ơn rất nhiều, xin hãy nhận lấy cái này.\""
+  ],
+  [
+    "event_ESCORT_BEACON_text",
+    "Khi bạn đến nơi phát tín hiệu cầu cứu, một tàu dân sự gọi bạn: \"Cảm ơn đã đáp lại tín hiệu của chúng tôi. Hệ thống điều hướng FTL bị trục trặc nên chúng tôi không thể lập tuyến đến kho gần nhất để sửa. Bạn dẫn chúng tôi đến đó được không?\""
+  ],
+  [
+    "event_FAMILY_RETURN_1_text",
+    "Hóa ra gia đình này sở hữu một trong những doanh nghiệp khai mỏ giá trị nhất khu vực. Để cảm ơn bạn đã đưa con trai ông về an toàn, người đứng đầu gia đình tặng bạn một phần thưởng lớn."
+  ],
+  [
+    "event_FAMILY_RETURN_2_text",
+    "Gia đình người sống sót không khá giả, nhưng vẫn xoay xở tặng bạn một phần thưởng vì nghĩa cử của bạn."
+  ],
+  [
+    "event_FAMILY_RETURN_3_text",
+    "Mừng khôn xiết khi con trai trở về, gia đình người sống sót thu xếp sửa thân tàu bạn để đền đáp."
+  ]
+]

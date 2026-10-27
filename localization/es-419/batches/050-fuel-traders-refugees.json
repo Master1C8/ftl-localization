@@ -1,0 +1,262 @@
+[
+  [
+    "event_FUEL_OFF_ROCK_WRECK_c1_c1_choice",
+    "¡Informen!"
+  ],
+  [
+    "event_FUEL_OFF_ROCK_WRECK_c1_choice",
+    "Enviar un equipo de exploración."
+  ],
+  [
+    "event_FUEL_OFF_ROCK_WRECK_c1_text",
+    "Quizá quede combustible utilizable a bordo; un pequeño equipo de exploración aborda la nave."
+  ],
+  [
+    "event_FUEL_OFF_ROCK_WRECK_c2_choice",
+    "Dejar que pase a la deriva."
+  ],
+  [
+    "event_FUEL_OFF_ROCK_WRECK_c2_text",
+    "A los roca no les gusta que los alienígenas rebusquen entre sus pertenencias, por deterioradas que parezcan, y tú no corres riesgos en territorio roca."
+  ],
+  [
+    "event_FUEL_OFF_ROCK_WRECK_c3_choice",
+    "(Escáner de formas de vida) Realizar escaneos adicionales."
+  ],
+  [
+    "event_FUEL_OFF_ROCK_WRECK_c3_text",
+    "La nave parece carecer por completo de vida. Tu tripulación encuentra algunas celdas de combustible utilizables tras una breve búsqueda."
+  ],
+  [
+    "event_FUEL_OFF_ROCK_WRECK_text",
+    "Mientras esperas la salvación o la muerte, te llama la atención un mar de escombros que pasa flotando frente a la ventanilla de estribor. Los fragmentos que pasan son cada vez más grandes, hasta que aparece la popa de una fragata roca, destripada en alguna guerra lejana."
+  ],
+  [
+    "event_FUEL_ON_REBEL_WARNING_text",
+    "Se acerca una nave que responde a tu señal de auxilio. Por desgracia, resulta ser una nave exploradora rebelde automatizada. Invierte el empuje de inmediato tras escanear tu nave."
+  ],
+  [
+    "event_FUEL_ON_SLUG_CHUCKLE_LIST_1_c1_text",
+    "Todo parece seguro, ¡pero de repente desaparecen varios suministros! De algún modo debió de colocar un teletransportador portátil en tu bodega de carga. Antes de que puedas reaccionar, su nave ya está muy lejos."
+  ],
+  [
+    "event_FUEL_ON_SLUG_CHUCKLE_LIST_1_text",
+    "Dudas de que sea de fiar, pero no te queda otra que aceptar el trato. Sin embargo, completas el intercambio sin incidentes."
+  ],
+  [
+    "event_FUEL_ON_SLUG_CHUCKLE_c1_choice",
+    "Pagar 15 de chatarra por 5 de combustible."
+  ],
+  [
+    "event_FUEL_ON_SLUG_CHUCKLE_c2_choice",
+    "Ignorar la oferta."
+  ],
+  [
+    "event_FUEL_ON_SLUG_CHUCKLE_c2_text",
+    "Sabes que no conviene hacer negocios con una babosa que parece saber algo que tú no sabes. Se marcha de un salto con otra risita."
+  ],
+  [
+    "event_FUEL_ON_SLUG_CHUCKLE_c3_choice",
+    "(Tripulante babosa) Pedirle a tu tripulante babosa que haga la compra."
+  ],
+  [
+    "event_FUEL_ON_SLUG_CHUCKLE_c3_text",
+    "En cuanto ve a tu tripulante, la babosa deja de reírse sin parar. El intercambio parece transcurrir sin problemas, aunque te preguntas qué batallas mentales se estarán librando telepáticamente entre ambas babosas."
+  ],
+  [
+    "event_FUEL_ON_SLUG_CHUCKLE_text",
+    "Una nave babosa mal armada pasa y ofrece ayuda. Su capitán parece reírse para sus adentros, quizá por los precios que cobra."
+  ],
+  [
+    "event_FUEL_ON_SLUG_OVERPRICED_c1_choice",
+    "Comprar 5 de combustible por 50 de chatarra."
+  ],
+  [
+    "event_FUEL_ON_SLUG_OVERPRICED_c1_text",
+    "El comerciante parece sorprendido. Te da la impresión de que es la primera vez que alguien le paga esos precios."
+  ],
+  [
+    "event_FUEL_ON_SLUG_OVERPRICED_c2_choice",
+    "Comprar 10 de combustible por 95 de chatarra. (¡MEJOR OFERTA!)"
+  ],
+  [
+    "event_FUEL_ON_SLUG_OVERPRICED_c3_choice",
+    "Negociar."
+  ],
+  [
+    "event_FUEL_ON_SLUG_OVERPRICED_c3_text",
+    "Ofreces un precio más razonable, ¡pero la babosa se indigna! ¡Se acerca para atacar!"
+  ],
+  [
+    "event_FUEL_ON_SLUG_OVERPRICED_text",
+    "Un depósito móvil de combustible babosa entra en el alcance de escaneo. \"Mis precios son justos, pero pido una cosa: ¡no me insultes regateando!\" Revisas su lista de precios."
+  ],
+  [
+    "event_FUEL_SELLER_DISTRESS_c1_choice",
+    "Solicitar reservas de combustible de emergencia."
+  ],
+  [
+    "event_FUEL_SELLER_DISTRESS_c1_text",
+    "\"Esta nave ha registrado que su asignación gratuita de combustible de emergencia de una sola vez ya se ha consumido.\""
+  ],
+  [
+    "event_FUEL_SELLER_DISTRESS_c2_choice",
+    "Comprar 5 de combustible por 20 de chatarra."
+  ],
+  [
+    "event_FUEL_SELLER_DISTRESS_c2_text",
+    "\"Reabastecimiento automatizado completado.\""
+  ],
+  [
+    "event_FUEL_SELLER_DISTRESS_c3_choice",
+    "Comprar 2 de combustible por 8 de chatarra."
+  ],
+  [
+    "event_FUEL_SELLER_DISTRESS_c4_choice",
+    "Atacar a la nave automatizada."
+  ],
+  [
+    "event_FUEL_SELLER_DISTRESS_text",
+    "Llega una pequeña nave con un mensaje: \"Esta nave automatizada proporcionará servicios de reabastecimiento una vez completado un intercambio monetario. Solo hay cantidades gratuitas de combustible disponibles en caso de emergencia\"."
+  ],
+  [
+    "event_FUEL_TRADER_DISTRESS_c1_choice",
+    "Aceptar el intercambio con gusto."
+  ],
+  [
+    "event_FUEL_TRADER_DISTRESS_c2_choice",
+    "Rechazar la oferta con respeto."
+  ],
+  [
+    "event_FUEL_TRADER_PT2_1_c1_choice",
+    "Aceptar la oferta."
+  ],
+  [
+    "event_FUEL_TRADER_PT2_1_text",
+    "Responden: \"En vista de su necesidad, ¿les parece aceptable este intercambio?\""
+  ],
+  [
+    "event_FUEL_TRADER_PT2_1_c2_choice",
+    "Volver a rechazar."
+  ],
+  [
+    "event_FUEL_TRADER_PT2_2_c2_choice",
+    "Volver a rechazar."
+  ],
+  [
+    "event_FUEL_TRADER_PT2_2_c2_text",
+    "Quien comanda la nave se desconecta del canal y, sin decir nada más, su nave se prepara para marcharse de un salto."
+  ],
+  [
+    "event_FUEL_TRADER_PT2_2_text",
+    "\"No hago esto por caridad, ¿sabes?\", dice quien comanda la nave. \"Esta es la única otra forma en que me desprenderé de mi combustible.\""
+  ],
+  [
+    "event_FUEL_TRADER_PT2_3_text",
+    "Antes de marcharse de un salto, quien comanda la nave dice: \"Lo siento, pero no podemos ayudar de ninguna otra forma\"."
+  ],
+  [
+    "event_FUEL_TRADER_PT3_1_text",
+    "Se compadecen de ti y te ofrecen algo de combustible gratis."
+  ],
+  [
+    "event_FUEL_TRADER_PT3_2_text",
+    "Dan por terminada la conversación y se preparan para marcharse de un salto."
+  ],
+  [
+    "event_FUEL_TRADER_c1_choice",
+    "Aceptar el intercambio con gusto."
+  ],
+  [
+    "event_FUEL_TRADER_c2_choice",
+    "Rechazar la oferta con respeto."
+  ],
+  [
+    "event_NO_FUEL_FLEET_DLC_text",
+    "Quien pilota tu nave esquiva hábilmente el fuego de artillería de la flota que los rodea mientras intentas aclarar cuál es tu plan exactamente... Uno de los muchos cazas que se aproximan entra en el alcance de las armas y tus escáneres detectan que tiene combustible de sobra. Quizá aún puedas salir de esta."
+  ],
+  [
+    "event_NO_FUEL_FLEET_text",
+    "La flota rebelde te ha alcanzado. Detectas importantes reservas de combustible en uno de sus cazas más cercanos y te acercas para atacar. Quizá aún puedas salir de esta."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_1_text",
+    "Una nave de refugiados que huye del avance rebelde entra en el sistema tras captar tu baliza de auxilio. Aunque no tiene mucho combustible de sobra, reconoce que formas parte de la Federación y ofrece compartir contigo lo que le queda."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_c1_choice",
+    "Cambiar algo de chatarra por combustible."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_c1_text",
+    "Los refugiados te agradecen las piezas y te entregan con gusto el combustible que tanto necesitas. Te desean suerte en tu misión y declaran su apoyo a la Federación."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_c2_c1_choice",
+    "Aceptar."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_c2_c2_choice",
+    "Rechazar."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_c2_choice",
+    "(Tripulante engi) Negociar un intercambio mejor."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_c2_text",
+    "Tu tripulante engi analiza los escaneos de los extensos daños en su casco y calcula el posible costo de reparación. Los refugiados refunfuñan y protestan, pero al final admiten que necesitan reparaciones más que combustible de sobra y ofrecen un intercambio mejor."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_c3_choice",
+    "Rechazar su oferta."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_c4_choice",
+    "Los refugiados indefensos son blancos fáciles. Atacarlos."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_c4_text",
+    "Los refugiados entran en pánico y se rinden en cuanto activas tus armas. Entregan su combustible y los pocos suministros que les quedan a cambio de sus vidas."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_text",
+    "Una nave de refugiados que huye del avance rebelde entra en el sistema tras captar tu baliza de auxilio. Aunque no tiene mucho combustible de sobra, su casco parece dañado: necesita chatarra con urgencia y está dispuesta a cambiar combustible por ella."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_FRIENDLY_text",
+    "Una nave de refugiados que huye del avance rebelde entra en el sistema. Su tripulación parece sorprendida de verte sin poder avanzar y admite que te seguía desde lejos con la esperanza de que la guiaras al espacio de la Federación. Aunque no tiene mucho combustible de sobra, reconoce que formas parte de la Federación y ofrece compartir contigo lo que le queda."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_PIRATE_ACCEPT_1_text",
+    "La nave de refugiados realiza el intercambio y te desea suerte en tu misión."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_PIRATE_ACCEPT_2_text",
+    "Tras intercambiar suministros, la nave de repente activa sus sistemas y ataca: ¡es una nave pirata!"
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_PIRATE_REJECT_1_text",
+    "Los refugiados se disculpan, pero necesitan su combustible. Te desean suerte y luego desaparecen del sistema."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_PIRATE_REJECT_2_text",
+    "Pese a notar tu reticencia, la nave de refugiados te cede una pequeña cantidad de combustible. Te advierte que abandones el sector lo más rápido posible antes de que caiga en manos rebeldes; luego salta y desaparece con rumbo desconocido."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_PIRATE_REJECT_3_text",
+    "La nave de refugiados interpreta tu reticencia como debilidad y de repente se eriza de armas: ¡es una nave pirata que cree haber encontrado una presa fácil!"
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_PIRATE_c1_choice",
+    "Ofrecer algunos misiles a cambio de combustible."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_PIRATE_c2_choice",
+    "Rechazar su oferta."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_PIRATE_text",
+    "Una nave de refugiados que huye del avance rebelde entra en el sistema tras captar tu baliza de auxilio. Aunque no tiene mucho combustible de sobra, necesita armamento con urgencia y está dispuesta a cambiar combustible por armas."
+  ]
+]

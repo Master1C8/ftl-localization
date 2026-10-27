@@ -1,0 +1,163 @@
+{
+  "status": "clean",
+  "locale": "vi",
+  "game": "FTL 1.6.13 / Steam build 4710954; base + Advanced Edition",
+  "reviewerIdentity": {
+    "job": "review-vi-004",
+    "cliSession": "01a173e3-efb5-7701-a08d-bf47fb37f06e",
+    "distinctFromAuthorJob": "repair-vi-003; author-vi-001"
+  },
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "sourceUnits": 5496,
+  "authorSemanticReadUnitsVerified": 5496,
+  "assignedDeltaUnits": 84,
+  "actualDeltaReadUnits": 84,
+  "assignedClosureUnits": 2083,
+  "independentReviewedUnits": 2083,
+  "retainedUnchangedIndependentUnits": 1999,
+  "assignedPassComplete": true,
+  "mandatoryRegressionUnits": 2005,
+  "mandatoryRegressionReadUnits": 2005,
+  "mandatoryRegressionStatus": "clean: 1999 unchanged receipts verified and six corrected mandatory fields actually read",
+  "specialSceneGroupsRead": 13,
+  "specialSceneGroupEvidence": "Retained complete independent-001 actual reads and verified hashes; unrelated groups not reread",
+  "supplementMandatoryReadUnits": 8,
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "platformInventorySha256": "076f1a1f933a915078313ccdaa75e11b2252660b4d025c3ce28b0caf9a5e7918",
+  "sourceGlossarySha256": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7",
+  "glossarySha256": "c07044a75c1192d0875d2b80ae0ee751e2c19b84d641841ce4a13ced02c7685a",
+  "artifactFingerprint": "0cd6d1ec28dfefbafb5613bf166419d3e1451f7ac92a4cd7c04c29993dc582d8",
+  "artifactManifestSha256": "98414d25bdd482dd64373f76946c4cecb0d7515c6dc5c81be5c15f14ac04bd73",
+  "artifactOutputFingerprints": {
+    "corpus.jsonl": {
+      "sha256": "500e982c9ebd5073f03adff4c53d3e3fd44c9d31eaa7e093e67a0e562ed8e282",
+      "bytes": 1959195
+    },
+    "platform-macos-vi.json": {
+      "sha256": "38eaf458dc43e751eab3afedc4f46aa8dfb9e6ebb19618def4503d2506aac834",
+      "bytes": 149
+    },
+    "source-field-replacements/data/blueprints.xml": {
+      "sha256": "ab59035d05e66e3585967cadac0022726742a0f422720c94baaa41ac4cf7c083",
+      "bytes": 134547
+    },
+    "source-field-replacements/data/dlcBlueprints.xml": {
+      "sha256": "bbdf9f6d28dfe10d8ce7f4c8f77cc788ead32022378f692e15e1e16c98037d03",
+      "bytes": 40594
+    },
+    "source-field-replacements/data/dlcEvents.xml": {
+      "sha256": "c70639a6af9d4842b3616d251cc6ca17c4598f5c1e0859609ffca13b3f34a386",
+      "bytes": 6829
+    },
+    "source-field-replacements/data/events.xml": {
+      "sha256": "8b54b4d4c81eeec7c9edce59e93bd4afce3a8004309f6ce7eed83fade8068d96",
+      "bytes": 99245
+    },
+    "source-field-replacements/data/events_pirate.xml": {
+      "sha256": "cd20b30cbb44d36647c6b973d1185ca39592500d5c2f73ca5f927f2e108db641",
+      "bytes": 14487
+    },
+    "source-field-replacements/data/events_ships.xml": {
+      "sha256": "151849ea2ccd1f136f28edaaf78994c772c6b3501f94e6a2b28f5d7f4cd54d73",
+      "bytes": 51080
+    },
+    "source-field-replacements/data/nameEvents.xml": {
+      "sha256": "fe7a98ad8fa4b2dc0c4b9555655df5d4b6628d57d73bf1efce45150e8197e1ae",
+      "bytes": 9711
+    },
+    "source-field-replacements/data/names.xml": {
+      "sha256": "231cc8aff5ccc114051e8b7b093e111d2e4e18c503c9b56d7a1969f3ca5c2425",
+      "bytes": 45941
+    },
+    "source-field-replacements/data/newEvents.xml": {
+      "sha256": "fe55abdf5230c819c14cce5f61f2553cb2e028690096b5a2ab61da34b1370f3c",
+      "bytes": 61639
+    },
+    "source-field-replacements/data/text_achievements.xml": {
+      "sha256": "722ca17e8bec1c5fb7d45eef9ccb36e26f004dd2345dcb451ab17c9007e5a737",
+      "bytes": 11079
+    },
+    "source-field-replacements/data/text_blueprints.xml": {
+      "sha256": "634a0ce20c0da30fc33e1064cd25e0b8af0dc9abfed133b26a5d133b8a730d9f",
+      "bytes": 65078
+    },
+    "source-field-replacements/data/text_events.xml": {
+      "sha256": "10a3131a6eda9395d14eed0cd0f1e9b8262985a20be274a5f34cf6c885cebc9f",
+      "bytes": 680532
+    },
+    "source-field-replacements/data/text_misc.xml": {
+      "sha256": "d82af54824aa2cdc1993aafe39491f25560bf83f6f029bdb4ae13faaa57d23cf",
+      "bytes": 102446
+    },
+    "source-field-replacements/data/text_sectorname.xml": {
+      "sha256": "d7443b20610adddc1ec3a58ad016e5c767779abde890f2fddcc8e1482d98ed2f",
+      "bytes": 3041
+    },
+    "source-field-replacements/data/text_tooltips.xml": {
+      "sha256": "32e053de030e2272f301455d255ebdf8bce31e2628f1012899efdd176b8d34e4",
+      "bytes": 8843
+    },
+    "source-field-replacements/data/text_tutorial.xml": {
+      "sha256": "505649ea726603d9bf91dac08127a086485b8bdeada3295bdcd0adb847396c6c",
+      "bytes": 14282
+    },
+    "text-vi.vnrevival.xml": {
+      "sha256": "74406b89f07f6ff3f022e8517bdf2da7f120086fcf81e3e517d56d2ee02c13cc",
+      "bytes": 923575
+    }
+  },
+  "closureSha256": "881f11e21b17482cffb12d5e08ad02bf7643980075de3537e82cddbecb97d31b",
+  "reviewRowsSha256": "ad0175efcfe24425a0b524cad964b253edf4912c5bfb55995cd03814cd400df2",
+  "deltaReviewRowsSha256": "a0fd193ebc7204aab3558fdec5448c5333c4a95710f810f76f7d481c7ddefabb",
+  "deltaIdsSha256": "4655c52e665bdaab1adae0bcef7d0308e0b4bb68f7f9abc4137acbeda7416c73",
+  "diffPacketManifestSha256": "a7ddc58e5208019b158368e4b90e137b10bf4b5c6b68afd31e13900878e26de0",
+  "supplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+  "localeSupplementDecisionsSha256": "5ac308f7d30c645dafafc7adef3e048ae6bf6dff738d715022f28bd5b1ca0f2f",
+  "reviewedIdsPath": "localization/vi/audit/independent-001/delta-002/effective-reviewed-ids.txt",
+  "reviewedIdsSha256": "881f11e21b17482cffb12d5e08ad02bf7643980075de3537e82cddbecb97d31b",
+  "deltaReviewedIdsPath": "localization/vi/audit/independent-001/delta-002/delta-reviewed-ids.txt",
+  "evidenceDirectory": "localization/vi/audit/independent-001/delta-002",
+  "evidenceManifest": "localization/vi/audit/independent-001/delta-002/manifest.json",
+  "evidenceManifestSha256": "050a721f9c715e062b87e988cae34dad0b805b9b5cf4accf0f292b7eddda3a26",
+  "previousEvidenceDirectory": "localization/vi/audit/independent-001",
+  "previousReviewResult": "localization/vi/audit/independent-001/delta-002/prior-review-result.json",
+  "proposals": "localization/vi/audit/independent-001/delta-002/proposals.json",
+  "proposalsSha256": "934782e837fdec5aa32d0e9f4bc68e02dd9c590b1fb47c550d38e3288c9d7f00",
+  "objectiveFindingGroups": 0,
+  "objectiveFindingUnits": 0,
+  "resolvedFindings": "VI-IND-001: all six ASB terminology proposals applied by author and independently accepted on unchanged final hashes. Prior ten author corrections and dismissed valid variants retained with reasons.",
+  "staticGate": "passed validate/decisions-check/build/verify-export plus exact packet reproduction on unchanged hashes",
+  "knownSourceUncertainty": [
+    {
+      "id": "TH-SOURCE-001",
+      "status": "adjudicated-preserve-source-with-unverified-native-effect",
+      "note": "Preserve pinned English and modifyPursuit controls/signs. Not an unresolved wording or owner-decision finding; runtime not-run."
+    }
+  ],
+  "runtime": "not-run",
+  "visual": "not-run",
+  "fonts": "not-run",
+  "nativeWiring": "unverified",
+  "release": "not-run",
+  "publication": "not-run",
+  "usage": {
+    "session": "01a173e3-efb5-7701-a08d-bf47fb37f06e",
+    "job": "review-vi-004",
+    "scope": "Worker review session only. No delegation or orchestration; parent coordinator usage unknown here. Reporting tail after cutoff unmeasured.",
+    "timestamp": "2026-10-25T16:32:34.911Z",
+    "cumulative": {
+      "input_tokens": 2776730,
+      "cached_input_tokens": 2639104,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 8803,
+      "reasoning_output_tokens": 1386,
+      "total_tokens": 2785533
+    }
+  },
+  "coordinatorUsage": "Unknown here; parent owns orchestration accounting.",
+  "nextAction": "Coordinator verification and canonical Git integration",
+  "remainingAssignedRows": 0,
+  "resumePoint": "No unread assigned delta unit remains. Static independent editorial review clean.",
+  "updatedAt": "2026-10-25T16:34:03.470618+00:00"
+}

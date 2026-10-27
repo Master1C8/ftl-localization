@@ -1,0 +1,166 @@
+[
+  [
+    "event_PIRATE_ASTEROID_c1_choice",
+    "Draai om en vecht."
+  ],
+  [
+    "event_PIRATE_ASTEROID_text",
+    "In dit asteroïdenveld lag een piratenschip op de loer. Het komt onmiddellijk op je af om aan te vallen."
+  ],
+  [
+    "event_PIRATE_BRIBER_WIN_1_c1_choice",
+    "Vernietig het schip en berg het materiaal."
+  ],
+  [
+    "event_PIRATE_BRIBER_WIN_1_c1_text",
+    "Je haalt alles wat bruikbaar is uit het schip en laat de bemanning achter, die alleen nog kan hopen dat er hulp komt."
+  ],
+  [
+    "event_PIRATE_BRIBER_WIN_1_c2_choice",
+    "Gebruik het feit dat je hun leven hebt gered om ze ertoe te bewegen de achtervolgende vloot te vertragen."
+  ],
+  [
+    "event_PIRATE_BRIBER_WIN_1_c2_text",
+    "Hopelijk levert dat je meer tijd op om de volgende sector te bereiken."
+  ],
+  [
+    "event_PIRATE_BRIBER_WIN_1_text",
+    "Bij nadere inspectie besef je dat het aangevallen schip een Rebellenverkenner was! Het is te zwaar beschadigd om veel weerstand te bieden."
+  ],
+  [
+    "event_PIRATE_BRIBER_WIN_2_text",
+    "Je was te laat. Tijdens je gevecht met de piraat is de bemanning door een romplek zonder zuurstof komen te zitten. Je bergt wat je kunt."
+  ],
+  [
+    "event_PIRATE_BRIBER_WIN_3_text",
+    "Het slachtoffer van de piraat springt snel weg voordat je de kans krijgt contact te leggen."
+  ],
+  [
+    "event_PIRATE_BRIBER_WIN_4_text",
+    "\"Bedankt voor de hulp! Ik ben een wapenhandelaar die normaal alleen met Rebellen zaken doet, maar gezien de omstandigheden maak ik een uitzondering.\""
+  ],
+  [
+    "event_PIRATE_BRIBER_WIN_5_text",
+    "\"De hemel zij dank dat jullie verschenen! We hebben niet veel als beloning te bieden, maar onze technicus zou bekwaam genoeg moeten zijn om jullie schip na dat akelige gevecht wat op te lappen.\""
+  ],
+  [
+    "event_PIRATE_BRIBER_c1_choice",
+    "Neem hun smeergeld aan."
+  ],
+  [
+    "event_PIRATE_BRIBER_c1_text",
+    "\"Goede keus, jongen. We zijn er allebei rijker van geworden.\""
+  ],
+  [
+    "event_PIRATE_BRIBER_c2_choice",
+    "Probeer de held uit te hangen. Val de piraat aan."
+  ],
+  [
+    "event_PIRATE_BRIBER_c2_text",
+    "Het piratenschip staakt de achtervolging en richt zijn wapens op jouw schip."
+  ],
+  [
+    "event_PIRATE_CHOICE_c1_choice",
+    "Betaal hun tol."
+  ],
+  [
+    "event_PIRATE_CHOICE_c1_text",
+    "\"Je hebt de juiste beslissing genomen, vriend.\""
+  ],
+  [
+    "event_PIRATE_CHOICE_c2_choice",
+    "Wijs hun 'aanbod' af."
+  ],
+  [
+    "event_PIRATE_CHOICE_c2_text",
+    "\"Jammer... Je zult spijt krijgen van deze beslissing!\""
+  ],
+  [
+    "event_PIRATE_CHOICE_text",
+    "Zodra je sprong voltooid is, ontvang je een bericht van een nabijgelegen schip. \"Gegroet en welkom bij ons baken! Tegen een kleine vergoeding laten we je je weg vervolgen.\""
+  ],
+  [
+    "event_PIRATE_CIVILIAN_c1_choice",
+    "Help het burgerschip."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_c1_text",
+    "Je schakelt je wapens in en gaat het gevecht met het piratenschip aan."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_c2_choice",
+    "Bemoei je er niet mee."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_c2_text",
+    "Door het gevecht raken ze buiten je directe scanbereik. Na een tijdje houden de noodoproepen op."
+  ],
+  [
+    "event_PIRATE_NO_ESCAPE_c2_choice",
+    "(Hacksysteem) Sla de hack op afstand af."
+  ],
+  [
+    "event_PIRATE_NO_ESCAPE_c2_text",
+    "Je hacksysteem slaat de digitale aanval automatisch af en je nadert om met het schip te vechten."
+  ],
+  [
+    "event_PIRATE_NO_ESCAPE_text",
+    "Zodra je aankomt, licht je scherm op met waarschuwingen. Een piraat in de buurt lijkt geavanceerde hackgereedschappen te hebben en heeft geprobeerd je motoren uit te schakelen. Je bemanning weet ze nog net werkend te houden en je gaat tot de aanval over."
+  ],
+  [
+    "event_PIRATE_SLAVER_RUN_1_text",
+    "Je start snel je motoren en probeert te ontsnappen. Maar het lijkt vergeefs. Ze halen je moeiteloos in en schakelen hun wapens in."
+  ],
+  [
+    "event_PIRATE_SLAVER_RUN_2_text",
+    "Je leidt alle beschikbare stroom naar je motoren en vlucht. Je hebt ze verrast, maar ze lijken op je in te lopen. Gelukkig kun je lang genoeg buiten bereik blijven om de FTL-aandrijving op te laden."
+  ],
+  [
+    "event_PIRATE_SLAVER_RUN_3_text",
+    "Je start de motoren en probeert te ontsnappen. Hun tragere schip kan je niet bijhouden. Uiteindelijk geeft het op en keert het terug naar het baken om op een gemakkelijker doelwit te wachten."
+  ],
+  [
+    "event_PIRATE_SLAVER_c1_c0_clone",
+    "Je overweegt even een vervanger te klonen, maar besluit de wetten van de Federatie over gelijktijdig bestaande duplicaten te respecteren."
+  ],
+  [
+    "event_PIRATE_SLAVER_c1_choice",
+    "Laat strootjes trekken en stuur een bemanningslid naar de slavenhandelaren."
+  ],
+  [
+    "event_PIRATE_SLAVER_c1_text",
+    "Het gekozen bemanningslid vertrekt zonder klagen, wetend dat je geen keus had."
+  ],
+  [
+    "event_PIRATE_SLAVER_c2_choice",
+    "We zullen nooit een bemanningslid aan slavenhandelaren uitleveren!"
+  ],
+  [
+    "event_PIRATE_SLAVER_c3_choice",
+    "(Motoren) Probeer het slavenschip af te schudden."
+  ],
+  [
+    "event_PIRATE_SLAVER_text",
+    "Een bijzonder goed bewapend piratenschip nadert je. \"Lever een van je bemanningsleden uit, dan kan de rest ongedeerd vertrekken.\""
+  ],
+  [
+    "event_PIRATE_SUN_text",
+    "Dit baken is te dicht bij een superreus van klasse M geplaatst! Het schip zal steeds verder oververhit raken tot je hier weg bent... of sterft. Een piraat, blijkbaar onbewust van het gevaar van de zon, nadert om het gevecht aan te gaan."
+  ],
+  [
+    "text_NOTHING_PIRATE_1",
+    "Zodra je aankomt, heft een klein schip achter het jouwe zijn verhulling op. Je schakelt onmiddellijk de schilden en wapens in, maar het vervolgt onverstoorbaar zijn koers. Je probeert je zenuwen tot bedaren te brengen."
+  ],
+  [
+    "text_NOTHING_PIRATE_2",
+    "Een klein piratenschip stuurt je een bericht: \"Dat is een mooi glimmend schip dat je daar hebt.\" Je vuurt een waarschuwingsschot voor hun boeg langs en ze antwoorden: \"Hé! Geweld is nergens voor nodig! Het was maar een opmerking...\""
+  ],
+  [
+    "text_NOTHING_PIRATE_3",
+    "Binnen scanbereik bevinden zich alleen een oude verlaten mijnbouwinstallatie en een bevoorradingsstation. Plunderaars lijken er alles te hebben weggehaald."
+  ],
+  [
+    "text_NOTHING_PIRATE_4",
+    "Bij je aankomst word je door een kleine vloot Engi-schepen onder schot genomen met het bericht: \"Piraterij heeft negatieve maatschappelijke gevolgen. Niet toegestaan.\" Je verzekert hen van je eerlijke bedoelingen en ze laten je passeren."
+  ]
+]

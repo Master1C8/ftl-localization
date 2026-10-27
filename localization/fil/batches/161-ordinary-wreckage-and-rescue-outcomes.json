@@ -1,0 +1,122 @@
+[
+  [
+    "event_TRADER_UPGRADES_LIST_4_text",
+    "Nag-alok silang pahusayin ang subsistema mo ng mga Sensor kapalit ng kaunting iskrap."
+  ],
+  [
+    "event_TRADER_UPGRADES_LIST_5_text",
+    "Nag-alok silang pahusayin ang reactor mo kapalit ng kaunting iskrap."
+  ],
+  [
+    "event_TRADER_UPGRADES_c1_choice",
+    "Magtanong tungkol sa larangan ng kadalubhasaan nila."
+  ],
+  [
+    "event_TRADER_UPGRADES_c2_choice",
+    "Tumanggi."
+  ],
+  [
+    "event_TRADER_UPGRADES_c2_text",
+    "Nagpasalamat ka sa alok nila ngunit naghanda nang magpatuloy."
+  ],
+  [
+    "event_WRECKAGE_EVENT_c1_choice",
+    "(Pinahusay na mga Sensor) Gamitin ang mga Sensor mo upang i-scan ang mga labi."
+  ],
+  [
+    "event_WRECKAGE_EVENT_c1_text",
+    "Ini-scan mo ang pinaglabanan, at sa tulong ng mga Sensor mo ay nakakuha ka ng katamtamang dami ng materyales mula sa mga labi. Naghanda kang tumalon."
+  ],
+  [
+    "event_WRECKAGE_EVENT_c2_choice",
+    "(Mga Makabagong Sensor) Gamitin ang mga Sensor mo upang i-scan ang mga labi."
+  ],
+  [
+    "event_WRECKAGE_EVENT_c3_choice",
+    "Imbestigahan ang pinaglabanan."
+  ],
+  [
+    "event_WRECKAGE_EVENT_c4_choice",
+    "Huwag pansinin ang mga labi at magpatuloy."
+  ],
+  [
+    "event_WRECKAGE_INVESTIGATE_1_text",
+    "Ini-scan mo ang pinaglabanan at kakaunting labi lang ang nakita. Nadismaya kang naghanda upang tumalon."
+  ],
+  [
+    "event_WRECKAGE_INVESTIGATE_5_text",
+    "Ini-scan mo ang pinaglabanan at nakakuha ng ilang kapaki-pakinabang na materyales mula sa mga labi."
+  ],
+  [
+    "event_WRECKAGE_INVESTIGATE_6_text",
+    "Habang papalapit ka sa mga labi, rumagasa sa sistema ang isang barko ng mga Mantis... maaaring nakadama ng biktima — o upang tapusin ang sinimulan ng mga kasama nito."
+  ],
+  [
+    "event_WRECKAGE_INVESTIGATE_7_text",
+    "Mukhang mula sa labanan ng mga barkong panlaban ng Pederasyon at mga kruser ng mga Rebelde ang mga labi. Bagaman mas kaunti sila, mukhang buong tapang na lumaban ang Pederasyon. Sa pagsisimula mo ng mas detalyadong pag-scan sa mga labi, dumating sa sistema ang mga tulong na puwersa ng mga Rebelde at tinutukan ang barko mo!"
+  ],
+  [
+    "event_WRECKAGE_INVESTIGATE_8_text",
+    "Habang papalapit ka sa mga labi, dumating ang isang barko ng mga Zoltan. Agad ka nitong napagkamalang isa sa mga sumalakay, idineklarang mga mapanalakay kayong kalabang lumalabag sa kalawakan ng mga Zoltan, at nagpaputok!"
+  ],
+  [
+    "event_WRECKAGE_INVESTIGATE_9_text",
+    "Habang papalapit ka sa mga labi, dumating ang isang barko ng mga Slug. Nag-atubili ito sandali, na tila nagulat na may natitira pa, at saka tumalon palayo nang walang sinabi. Ipinagpatuloy mo ang pag-scan sa sistema, nag-iingat sa iba pang bisita."
+  ],
+  [
+    "event_WRECKAGE_SCANNED_1_text",
+    "Ini-scan mo ang pinaglabanan, at sa tulong ng mga Sensor mo ay nakakuha ka ng maraming materyales mula sa mga labi. Sapat ang suplay, naghanda kang tumalon."
+  ],
+  [
+    "event_WRECKAGE_SCANNED_2_text",
+    "Ini-scan mo ang pinaglabanan at nakakita ng isang prototipong barkong militar sa mga labi! Patay na ang mga tripulante, ngunit buo pa ang gumagana nilang prototipong hanay ng mga sandata! Kinuha mo ito at dinala sa barko."
+  ],
+  [
+    "ship_IMPOSSIBLE_PIRATE_destroyed_text",
+    "Imposible! Hindi siya dapat kayang talunin! Napakahusay ng ginawa mo!"
+  ],
+  [
+    "ship_PIRATE_REFUGEE_deadCrew_c1_text",
+    "Sinabi ng mga sakay ng barko ng mga lumikas na sinusundan ng mga pirata ang bakas nila mula nang umalis sila sa inang daigdig. Bilang pagpapakita ng mabuting loob (at dahil nakita nilang epektibo mong pinuksa ang barko ng kalaban), inalok nila ang anumang suplay na kaya nilang ibigay."
+  ],
+  [
+    "ship_PIRATE_REFUGEE_deadCrew_text",
+    "Madaling makuha ang mga mapapakinabangan sa barkong pirata na wala nang mga nilalang na may buhay."
+  ],
+  [
+    "ship_PIRATE_REFUGEE_destroyed_c1_choice",
+    "Makipag-ugnayan sa barko ng mga lumikas."
+  ],
+  [
+    "ship_PIRATE_REFUGEE_destroyed_c1_text",
+    "Nagpasalamat ang mga sakay ng barko ng mga lumikas sa tulong mo. Bilang pagpapakita ng mabuting loob (at dahil nakita nilang epektibo mong pinuksa ang barko ng kalaban), inalok nila ang anumang suplay na kaya nilang ibigay."
+  ],
+  [
+    "ship_PIRATE_REFUGEE_destroyed_text",
+    "Nagkawatak-watak ang barkong pirata at kinuha mo ang anumang mapapakinabangan."
+  ],
+  [
+    "ship_QUEST_CONSTRUCTIONYARD_SHIP_destroyed_c1_choice",
+    "Makipag-ugnayan sa barkong pangkargamento."
+  ],
+  [
+    "ship_QUEST_CONSTRUCTIONYARD_SHIP_destroyed_c1_text",
+    "Sa gitna ng mga putok mula sa Bateryang Panlaban sa Barko, nakatakas mula sa istasyon ang barkong pangkargamento. Nagtapon sila ng kaunting iskrap patungo sa barko mo bago tumalon palayo."
+  ],
+  [
+    "ship_QUEST_CONSTRUCTIONYARD_SHIP_destroyed_text",
+    "Mabilis mong kinuha ang anumang mapapakinabangan sa barko."
+  ],
+  [
+    "ship_REBEL_HELPERS_SHIP_deadCrew_text",
+    "Nang mamatay ang mga tripulanteng Rebelde, binaklas mo ang barko nila para sa kagamitan. Naihatid na nila ang mga suplay sa mga sibilyan."
+  ],
+  [
+    "ship_REBEL_HELPERS_SHIP_destroyed_c1_choice",
+    "Nakawin ang mga suplay ng mga sibilyan."
+  ],
+  [
+    "ship_REBEL_HELPERS_SHIP_destroyed_c2_choice",
+    "Huwag pakialaman ang mga sibilyan."
+  ]
+]

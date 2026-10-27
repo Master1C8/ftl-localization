@@ -1,0 +1,402 @@
+[
+  [
+    "event_HIGH_SCAN_TERRAFORMING_3_c2_choice",
+    "Hagyd őket dolgozni."
+  ],
+  [
+    "event_HIGH_SCAN_TERRAFORMING_3_text",
+    "A bolygó teljes átvizsgálása egy egyszerű penészt mutat ki egyetlen életformaként. A terraformálók szerint terveiket csak az értelmes élet akadályozza; megkezdhetik a munkát."
+  ],
+  [
+    "event_NORMAL_SCAN_TERRAFORMING_1_text",
+    "Úgy tűnik, az érzékelőid nem erősebbek a terraformálók érzékelőinél. Elnézést kérsz, és folytatod az utadat."
+  ],
+  [
+    "event_NORMAL_SCAN_TERRAFORMING_2_text",
+    "Rájössz, hogy ha pontosan a megfelelő frekvenciára hangolod az érzékelőid visszacsatoló jelét, áthatolhatsz a légkörön, és teljes átvizsgálást végezhetsz!"
+  ],
+  [
+    "event_PIRATE_SALESMAN_c1_choice",
+    "Hívd a hajót."
+  ],
+  [
+    "event_PIRATE_SALESMAN_c2_choice",
+    "Támadd meg, mielőtt ő támadhatna!"
+  ],
+  [
+    "event_PIRATE_SALESMAN_c3_choice",
+    "Gyorsan készülj fel az elugrásra."
+  ],
+  [
+    "event_PIRATE_SALESMAN_text",
+    "Egy feltűnő kalózjelzéseket viselő hajó kering egy közeli hold körül. Egyszerű üzenetben hirdeti, hogy eladó felszerelése van."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_1_c1_choice",
+    "Támadd meg a lázadókat, hogy segíts nekik elmenekülni."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_1_c1_text",
+    "Támadásra indulsz az őket fenyegető lázadó hajó ellen. A szkennerek célbefogást észlelnek egy közeli hajóelhárító üteg felől. Mindjárt elszabadul a pokol!"
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_1_c2_choice",
+    "Távozz."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_1_c2_text",
+    "Elnézést kérsz, de nem éri meg megkockáztatni egy lázadó állomás megtámadását."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_1_text",
+    "Az eltűnt teherhajót egy lázadó állomáshoz dokkolva találod. Keskenysávú üzenetet küldesz nekik, és megtudod, hogy akaratuk ellenére tartják ott őket. Arra kényszerítik őket, hogy „ajánlják fel készleteiket a háborús erőfeszítések támogatására”."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_2_c1_choice",
+    "Közelítsd meg és vizsgáld meg az állomást."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_2_c2_choice",
+    "Maradj a jeladó közelében."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_2_c2_text",
+    "Úgy döntesz, nem éri meg időt szánni a vizsgálatra."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_2_text",
+    "Az eltűnt teherhajót egy üres űrállomáshoz dokkolva találod. A raktere azonban üresnek tűnik, és semmi nyilvánvaló jele, hogy bárki volna a hajón vagy az állomáson. Minden elhagyatottnak látszik."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_3_c1_choice",
+    "Add oda nekik a kért 4 egység üzemanyagot."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_3_c1_text",
+    "„Remek, köszönjük. Itt van némi ócskavas a fáradozásodért. Légy óvatos odakint.”"
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_3_c2_choice",
+    "Adj nekik 1 egység üzemanyagot."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_3_c2_text",
+    "„Nos, azt hiszem, ez is jobb a semminél. Köszönjük. Remélhetőleg találunk egy állomást a következő jeladónál.”"
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_3_c3_choice",
+    "Ne adj nekik semmit."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_3_c3_text",
+    "„Értem...”"
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_LIST_3_text",
+    "Az eltűnt teherhajót a jeladó közelében sodródva találod. „Hála az égnek! Azóta sodródunk itt, hogy az utolsó üzemanyagunkat is elhasználtuk egy kalózrajtaütés előli menekülésre.”"
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c1_choice",
+    "Ajánld fel a segítségedet."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c1_text",
+    "„Remek. Köszönöm a segítséget. Bejelöltem az utolsó ismert koordinátáikat, és átküldtem némi ellátmányt, hogy könnyebben odajuss.”"
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c2_choice",
+    "Utasítsd vissza."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c2_text",
+    "„Megértem.” Az adás megszakad."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c3_c1_c1_c0_clone",
+    "A klónozód természetesen nem hozza vissza a legénységi tagodat, hiszen nem halt meg."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c3_c1_c1_choice",
+    "Kérdezd meg a legénységi tagodat, hogy beleegyezik-e."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c3_c1_c1_text",
+    "Amikor lanius legénységi tagod megérti a helyzetet, úgy tűnik, tetszik neki az ötlet, hogy a mélyűrben végzett építkezésben segítsen. Az sokkal kevésbé veszélyes. Cserébe árukat ajánlanak fel neked."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c3_c1_c2_choice",
+    "A legénységünk nem eladó."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c3_c1_c2_text",
+    "„Kár. Fizetségként itt van némi ócskavas, amelyre már nincs szükségünk, most, hogy megvannak a szükséges alkatrészek.”"
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c3_c1_text",
+    "„Elképesztő! Ez a robotszerű valami rengeteg időt spórolhatna meg nekünk. Megvehetném tőled?”"
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c3_choice",
+    "(Lanius legénységi tag) Ajánld fel a legénységi tagod segítségét."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c3_text",
+    "„Érdekes. Szóval ez a fémember segíthet ócskavasból elkészíteni néhány ilyen különleges alkatrészt? Az óriási segítség volna.” A legénységi tagod átnézi a tervrajzokat, és néhány egyszerű fémlemezüket gyorsan a szükséges különleges alkatrészekké alakítja."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_text",
+    "Egy épülő űrállomásra bukkansz. Üzenetet kapsz az irányítótoronyból: „Üdvözlet! Nemrég elveszítettük a kapcsolatot egy teherhajóval, amely további építőanyagot szállított volna. Segítenél kideríteni, mi történt velük?”"
+  ],
+  [
+    "event_REBEL_BRIBE_RESULT_1_text",
+    "A civilek hálásak. Úgy tűnik azonban, egyikük sem szeretné, ha a Föderáció híveinek néznék őket, ezért gyorsan elugranak."
+  ],
+  [
+    "event_REBEL_BRIBE_RESULT_2_text",
+    "Néhány civil összeadja a fölösleges ócskavasát, hogy megpróbálja viszonozni a segítségedet."
+  ],
+  [
+    "event_REBEL_BRIBE_RESULT_3_text",
+    "Az egyik civil hajó csendben átteleportál egy ládányi föderációs katonai ellátmányt."
+  ],
+  [
+    "event_REBEL_BRIBE_RESULT_4_text",
+    "Az egyik civil hajó kapcsolatba lép veled, és elárulják, hogy a Föderáció hívei. Egy hallgatózó lázadó lecsap, megsemmisíti a hajót, majd ellened fordul!"
+  ],
+  [
+    "event_REBEL_CHECKPOINT_c1_choice",
+    "Gondoskodj magadról: támadj, és menekülj el."
+  ],
+  [
+    "event_REBEL_CHECKPOINT_c2_c1_choice",
+    "Lépj kapcsolatba a civil hajókkal."
+  ],
+  [
+    "event_REBEL_CHECKPOINT_c2_choice",
+    "Vesztegesd meg a lázadókat, hogy engedjék el a civil hajókat."
+  ],
+  [
+    "event_REBEL_HELPERS_SUPPLIES_1_text",
+    "A telepesek átadják a készleteket. Úgy tűnik, többnyire automatizált gazdálkodáshoz szánt felszerelés, de hasznát veheted. Távozáskor üzenet érkezik: „Ezért lesz mindig támogatottsága a lázadóknak!”"
+  ],
+  [
+    "event_REBEL_HELPERS_SUPPLIES_2_text",
+    "A telepesek átadják a készleteket, és felrakod őket a hajódra. Elugrás közben kibontod a rakományt, és kiderül, hogy csupán egy helyi járvány elleni védőoltásokat tartalmaz."
+  ],
+  [
+    "event_REBEL_HELPERS_SUPPLIES_3_text",
+    "Ráveszed a telepeseket, hogy teleportálják a készleteket a hajódra. Csupán építőanyag az egész. Sebaj, az ócskavas az ócskavas."
+  ],
+  [
+    "event_REBEL_HELPERS_SUPPLIES_4_text",
+    "A telepesek készségesen átadják a készleteiket. Ám amikor elugranál, robbanás rázza meg a hajódat. A rakományt robbanócsapdával szerelték fel!"
+  ],
+  [
+    "event_REBEL_HELPERS_c1_choice",
+    "Támadd meg a lázadókat."
+  ],
+  [
+    "event_REBEL_HELPERS_c2_choice",
+    "Várj, és lopd el a készleteket a civilektől."
+  ],
+  [
+    "event_REBEL_HELPERS_c3_choice",
+    "Hagyd őket békén."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_PIRATE_c1_choice",
+    "Hívd őket."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_PIRATE_c2_choice",
+    "Hagyd figyelmen kívül a menekülteket."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_PIRATE_text",
+    "Egy űrben sodródó menekülthajóval találkozol. Úgy tűnik, az előrenyomuló lázadók elől menekült, és kifogyott az üzemanyagból. A vészjeladója működik, de nem tudod biztosan, van-e valaki a fedélzetén."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_SLUG_c1_choice",
+    "Hívd őket."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_SLUG_c2_choice",
+    "Hagyd figyelmen kívül a menekülteket."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_SLUG_text",
+    "Egy űrben sodródó menekülthajóval találkozol. Úgy tűnik, az előrenyomuló lázadók elől menekült, és kifogyott az üzemanyagból. A vészjeladója működik, de nem tudod biztosan, van-e valaki a fedélzetén."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_ZOLTAN_c1_choice",
+    "Hívd őket."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_ZOLTAN_c2_choice",
+    "Hagyd figyelmen kívül a menekülteket."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_ZOLTAN_text",
+    "Egy űrben sodródó menekülthajóval találkozol. Úgy tűnik, az előrenyomuló lázadók elől menekült, és kifogyott az üzemanyagból. A vészjeladója működik, de nem tudod biztosan, van-e valaki a fedélzetén."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_c1_choice",
+    "Hívd őket."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_c2_choice",
+    "Hagyd figyelmen kívül a menekülteket."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_text",
+    "Egy űrben sodródó menekülthajóval találkozol. Úgy tűnik, az előrenyomuló lázadók elől menekült, és kifogyott az üzemanyagból. A vészjeladója működik, de nem tudod biztosan, van-e valaki a fedélzetén."
+  ],
+  [
+    "event_REFUGEE_GHOST_LIST_1_text",
+    "A hajó teljesen elhagyatott. Sem a legénységnek, sem rakománynak nincs nyoma. Értetlenül hagyod el a szellemhajót, és folytatod az utadat."
+  ],
+  [
+    "event_REFUGEE_GHOST_LIST_2_text",
+    "A hajó teljesen elhagyatott. Úgy tűnik, kifogyott az üzemanyagból... a legénység pedig nem sokkal később az élelemből. A hátramaradt borzalmas látvány ellenére sikerül némi ellátmányt összeszedned a raktérből."
+  ],
+  [
+    "event_REFUGEE_GHOST_LIST_3_text",
+    "Úgy tűnik, a hajó kifogyott az üzemanyagból... a legénység pedig nem sokkal később az élelemből. A hátramaradt borzalmas látvány ellenére egy életben maradt legénységi tagra bukkansz a fagyasztóba zárva, szinte tökéletesen megőrzött állapotban. Az éhező legénység nyilván nem vette észre."
+  ],
+  [
+    "event_REFUGEE_GHOST_LIST_4_c0_clone",
+    "Amikor visszatérsz, a hátrahagyott legénységi tagod már a hajón vár. Igyekszik nem sokat gondolni előző megtestesülésének sorsára."
+  ],
+  [
+    "event_REFUGEE_GHOST_LIST_4_text",
+    "Miközben átvizsgálod a hajót, a már kannibállá vált legénység rád támad! Az élelemhiány őrületbe kergette őket, és egymást kezdték felfalni. Ahogy kijutást harcolsz ki a hajóról, a legénységed egyik tagja az őrjöngő támadók áldozatául esik. Kénytelen vagy hátrahagyni, különben az egész hajódat elveszítenéd."
+  ],
+  [
+    "event_REFUGEE_GHOST_LIST_5_text",
+    "Ahogy megközelíted a hajót, annak teleportálói hirtelen bekapcsolnak. A fedélzeteidet már kannibállá vált menekültek özönlik el! Az élelemhiány őrületbe kergette őket, és egymást kezdték felfalni. Most pedig a te legénységed következik!"
+  ],
+  [
+    "event_REFUGEE_GHOST_c1_choice",
+    "Készülj fel az átszállásra és a vizsgálatra."
+  ],
+  [
+    "event_REFUGEE_GHOST_c2_choice",
+    "Hagyd figyelmen kívül a hajót."
+  ],
+  [
+    "event_REFUGEE_GHOST_text",
+    "Egy űrben sodródó menekülthajóval találkozol. Úgy tűnik, az előrenyomuló lázadók elől menekült, és kifogyott az üzemanyagból. A vészjeladója működik, de nem tudod biztosan, van-e valaki a fedélzetén, és a kommunikációja is működésképtelennek tűnik."
+  ],
+  [
+    "event_REFUGEE_HAIL_LIST_1_text",
+    "Amint hívod a teherhajót, az megindul feléd, és fegyverek merednek elő a burkolatából! Kalózcsapda!"
+  ],
+  [
+    "event_REFUGEE_HAIL_LIST_2_text",
+    "Amint hívod a menekülthajót, egy zoltán hajó ugrik hirtelen a rendszerbe. Azt állítja, hogy a menekültek bűnözők, téged pedig szökevények kísérésével vádol! Mielőtt válaszolhatnál, megszakítja a kapcsolatot, és energiát ad a fegyvereinek!"
+  ],
+  [
+    "event_REFUGEE_HAIL_LIST_3_text",
+    "Amint hívod a menekülthajót, egy kalózhajó ugrik a rendszerbe. A menekülthajót használta csalinak!"
+  ],
+  [
+    "event_REFUGEE_HAIL_LIST_4_text",
+    "Amint hívod a menekülthajót, egy csigahajó ugrik a rendszerbe. Szórakozásból vadászott a menekülthajóra, most azonban helyette téged találtak meg!"
+  ],
+  [
+    "event_REFUGEE_HAIL_LIST_PIRATE_1_text",
+    "Amint hívod a menekülthajót, egy kalózhajó ugrik a rendszerbe. A menekülthajót használta csalinak!"
+  ],
+  [
+    "event_REFUGEE_HAIL_LIST_SLUG_1_text",
+    "Amint hívod a menekülthajót, egy kalózhajó ugrik a rendszerbe. A menekülthajót használta csalinak!"
+  ],
+  [
+    "event_REFUGEE_HAIL_LIST_ZOLTAN_1_text",
+    "Amint hívod a menekülthajót, egy zoltán hajó ugrik hirtelen a rendszerbe. Azt állítja, hogy a menekültek bűnözők, téged pedig szökevények kísérésével vádol! Mielőtt válaszolhatnál, megszakítja a kapcsolatot, és energiát ad a fegyvereinek!"
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_PIRATE_c1_choice",
+    "Hívd őket."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_PIRATE_c2_choice",
+    "Hagyd figyelmen kívül a menekülteket."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_PIRATE_text",
+    "Az érzékelőid egy, a rendszeren át sodródó menekülthajót fognak be. Kétségtelenül egy a lázadók előrenyomulása elől menekülő sok hajó közül. Úgy tűnik, nem vett észre... vagy megpróbál észrevétlen maradni."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_SLUG_c1_choice",
+    "Hívd őket."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_SLUG_c2_choice",
+    "Hagyd figyelmen kívül a menekülteket."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_SLUG_text",
+    "Az érzékelőid egy, a rendszeren át sodródó menekülthajót fognak be. Kétségtelenül egy a lázadók előrenyomulása elől menekülő sok hajó közül. Úgy tűnik, nem vett észre... vagy megpróbál észrevétlen maradni."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_ZOLTAN_c1_choice",
+    "Hívd őket."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_ZOLTAN_c2_choice",
+    "Hagyd figyelmen kívül a menekülteket."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_ZOLTAN_text",
+    "Az érzékelőid egy, a rendszeren át sodródó menekülthajót fognak be. Kétségtelenül egy a lázadók előrenyomulása elől menekülő sok hajó közül. Úgy tűnik, nem vett észre... vagy megpróbál észrevétlen maradni."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_c1_choice",
+    "Hívd őket."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_c2_choice",
+    "Hagyd figyelmen kívül a menekülteket."
+  ],
+  [
+    "event_REFUGEE_NO_DISTRESS_text",
+    "Az érzékelőid egy, a rendszeren át sodródó menekülthajót fognak be. Kétségtelenül egy a lázadók előrenyomulása elől menekülő sok hajó közül. Úgy tűnik, nem vett észre... vagy megpróbál észrevétlen maradni."
+  ],
+  [
+    "event_REFUGEE_TRADER_c1_choice",
+    "Kereskedj velük."
+  ],
+  [
+    "event_REFUGEE_TRADER_c2_choice",
+    "Udvariasan utasítsd vissza."
+  ],
+  [
+    "event_REFUGEE_TRADER_text",
+    "A hajó utasai megkönnyebbülnek, amikor jelentkezel! Fogytán vannak a készleteik. Cserét javasolnak."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_NEBULA_c1_choice",
+    "Menj közelebb."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_NEBULA_c2_choice",
+    "Hagyd őket figyelmen kívül."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_NEBULA_text",
+    "Több, maximális energián működő hajót észlelsz a közelben, de a sűrű ködön át semmit sem látsz."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_c1_c1_choice",
+    "Ajánld fel, hogy kifizeted a kőlények adósságát."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_c1_c1_text",
+    "Kifizeted az adósságot. A kőlény kapitányt még mindig bosszantja, hogy a csigák megkapják a „meg nem érdemelt” ócskavasukat, de legalább békés marad a helyzet."
+  ],
+  [
+    "event_ROCK_SLUG_ARGUMENT_c1_c2_choice",
+    "Követeld, hogy a kőlény hajó fizesse ki a megállapodás szerinti árat."
+  ]
+]

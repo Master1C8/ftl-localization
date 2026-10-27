@@ -1,0 +1,122 @@
+[
+  [
+    "text_BOSS_SCOUT_RESCUE_1",
+    "Dumaan ang mga putok sa mga bintana ng iyong barko, kasunod ang isang tagamanman ng mga Rebelde na humahabol sa napinsalang kruser. Lalapit ba tayo upang lumaban?"
+  ],
+  [
+    "text_BOSS_SCOUT_RESCUE_2",
+    "Mukhang may maliit na kolonya ng Pederasyon na inaatake ng isang tagamanman sa unahan ng mga Rebelde. Poprotektahan mo ba sila?"
+  ],
+  [
+    "text_BOSS_SCOUT_RESCUE_3",
+    "Hinahabol ng isang iskwadron ng mga pambomba ng mga Rebelde ang ilang malalaking barkong pangtransportasyon. May isang pambombang nakalusot sa putok ng depensa at nakahandang maghasik ng lagim sa mga dambuhala ngunit madaling mapinsalang barkong pangtransportasyon. May oras ka pang sumulong at pabagsakin ito!"
+  ],
+  [
+    "text_BOSS_SCOUT_RESCUE_4",
+    "Nagngangalit ang labanan sa malapit sa pagitan ng maliliit na barkong panlaban; mukhang pinag-aagawan ang isang istasyon sa kalawakan. Mukhang mabilis na nawawalan ng mga barko ang Pederasyon. Tutulungan ba natin sila?"
+  ],
+  [
+    "text_BOSS_SCOUT_RESCUE_5",
+    "May barkong sibilyang nagpapadala ng kahilingan para sa tulong sa isang ligtas na channel ng Pederasyon. Ginugulo sila ng mga tagamanman ng mga Rebelde. Tutugon ka ba?"
+  ],
+  [
+    "event_CRYSTAL_AUTO_text",
+    "Malamang na nagpadala ang mga Rebelde ng kanilang mga awtomatikong tagamanman upang hanapin ka. May isang tumalon papasok at agad lumapit upang umatake."
+  ],
+  [
+    "event_CRYSTAL_CACHE_BREAK_1_text",
+    "Pinaputok mo ang lahat ng mayroon ka, ngunit nanatiling matibay ang harang na kristal. Makalipas ang ilang panahon, sumuko ka at nagpatuloy."
+  ],
+  [
+    "event_CRYSTAL_CACHE_BREAK_3_c1_choice",
+    "Siyasatin ang nakatagong imbakan."
+  ],
+  [
+    "event_CRYSTAL_CACHE_BREAK_3_text",
+    "Sa kabila ng napakaliit na pag-asa, isang suwerteng putok ang tumama sa dati nang lamat sa kristal, na nagpalaki rito bilang bitak na patuloy na lumaki hanggang sa matanggal ang isang buong bahagi ng harang!"
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_1_text",
+    "Pagdating sa ilalim ng bunganga, natuklasan ng iyong pangkat ang matagal nang nakalimutang imbakan ng mga sandata. Hindi na gumagana ang karamihan sa kagamitan, ngunit hindi lahat!"
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_2_text",
+    "Sinalubong sa bunganga ang iyong ipinadalang pangkat ng mga may-ari ng imbakan, na hindi man lamang natuwa. Dinampot mo ang anumang kaya mong kunin at tumakbo pabalik sa barko, ngunit nakapag-teleport na sila sa loob nito bago ka pa makabalik!"
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_c1_c0_clone",
+    "Mabuti na lamang, kayang buhayin muli ng iyong silid ng pag-clone ang iyong tripulante."
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_c1_choice",
+    "Umalis na ngayon!"
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_c1_text",
+    "Itinodo mo ang mga makinang impulse at nakawala ka sa balon ng grabidad. Napiga ang iyong tripulante, kasama ng mga nakaimbak na suplay, hanggang sa kasinlaki na lamang ng bola ng tenis - ngunit nanatili kang buo."
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_c2_choice",
+    "Pasabugin ang lahat ng iyong reserbang gatong upang makatakas kasama ang iyong tripulante at ang kargamento."
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_c2_text",
+    "Bumulusok ka sa gitna ng pagbaluktot at sinundo ang iyong tripulante at ang kargamento. Pagkatapos ay ibinuga mo ang iyong gatong ng FTL at sinindihan ito, na nagpadala ng alon ng puwersang nagtulak sa iyong barko nang lampas sa hangganan ng singularidad na hindi na matatakasan. Muntik na iyon."
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_c3_choice",
+    "(Pinahusay na Teleporter) I-teleport pabalik sa barko ang iyong tripulante."
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_c3_text",
+    "Itinodo mo ang mga makina upang makatakas sa balon ng grabidad habang sinusubukang ma-lock ng teleporter ang iyong tripulante sa kabila ng matinding panggugulo. Naibalik mo siya sa barko sa huling sandali bago lamunin ng singularidad ang buong lugar."
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_c4_choice",
+    "(Mas Mahuhusay na Makina) Iligtas ang iyong tripulante at ang kargamento."
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_c4_text",
+    "Bumulusok ka sa gitna ng pagbaluktot at sinundo ang iyong tripulante at ang kargamento. Naiahon ng iyong mga nangungunang makinang impulse ang barko mula sa balon ng grabidad sa huling sandali bago malamon ang buong barko. Muntik na iyon."
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_text",
+    "Nagpadala ka ng isang tripulante pababa upang tingnan ang imbakan. Namatay ang komunikasyon, at di-nagtagal ay may natukoy na napakalakas na grabidad sa asteroid. Malamang na nakapagpagana ka ng isang uri ng bitag na singularidad! Kailangan na nating umalis bago tayo mahigop!"
+  ],
+  [
+    "event_CRYSTAL_CACHE_c1_choice",
+    "Subukang butasin ito gamit ang mga sandatang mayroon ka."
+  ],
+  [
+    "event_CRYSTAL_CACHE_c2_c1_choice",
+    "Siyasatin ang nakatagong imbakan."
+  ],
+  [
+    "event_CRYSTAL_CACHE_c2_choice",
+    "(Mga Misil na Pambutas) Gumamit ng Misil na Pambutas."
+  ],
+  [
+    "event_CRYSTAL_CACHE_c2_text",
+    "Natanggal at nabasag ng iyong mga pampasabog na Pambutas ang isang napakalaking piraso ng kristal, na nag-iwan ng sapat na espasyo upang makababa at makapagsiyasat ang iyong ipinadalang pangkat."
+  ],
+  [
+    "event_CRYSTAL_CACHE_c3_choice",
+    "(Tripulanteng Crystal) Ipaayos sa iyong Nilalang na Kristal ang pagkakalibrate ng iyong mga sandata."
+  ],
+  [
+    "event_CRYSTAL_CACHE_c3_text",
+    "Naiangkop ng iyong tripulanteng Crystal ang dalas ng pagsabog ng mga sandata upang tumugma sa pagyanig ng ganitong uri ng kristal, at halos walang naipakitang paglaban ang harang."
+  ],
+  [
+    "event_CRYSTAL_CACHE_text",
+    "Ipinakita ng kakaibang mga balik-senyas ng radar mula sa napakalaking asteroid na umiikot dito ang isang uri ng nakatagong imbakan ng mga Crystal. Isinara ng makapal na sapin ng kristal ang isang malalim na bunganga upang panatilihing ligtas ang anumang nasa loob - kailangan ng napakalakas na mga sandata upang mabutas ito."
+  ],
+  [
+    "event_CRYSTAL_CHATTY_LIST_1_text",
+    "Mahaba kayong nag-usap tungkol sa mga bagay na hindi naman gaanong kawili-wili. \"Aba, salamat. O tingnan ninyo, isa pang barkong alien! Iniisip ko kung kasimbait ninyo sila.\" Nang makita ang mga marka ng mga Rebelde, nagduda kang palakaibigan sila. Namataan ka nila at lumapit upang umatake habang tumalon palayo ang sibilyang Crystal."
+  ],
+  [
+    "event_CRYSTAL_CHATTY_LIST_2_text",
+    "Mahaba kayong nag-usap tungkol sa mga bagay na hindi naman gaanong kawili-wili. \"Aba, salamat! Hindi ko alam kung may silbi ito sa inyo, pero may mga suplay kaming maiaalok. Baka magamit ninyo sa inyong paglalakbay!\""
+  ]
+]

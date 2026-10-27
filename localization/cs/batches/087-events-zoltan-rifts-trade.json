@@ -1,0 +1,202 @@
+[
+  [
+    "event_ZOLTAN_ODD_MOON_c3_choice",
+    "(Výsadkový dron) Poslat drona prozkoumat povrch."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_c3_text",
+    "První skeny ukazují síť jeskyní nehluboko pod zemí. Vypustíte výsadkového drona, který prorazí povrch do jeskyně pod ním."
+  ],
+  [
+    "event_ZOLTAN_ODD_MOON_text",
+    "Na vzdáleném měsíci vám něco připadá zvláštní."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c1_choice",
+    "Zasáhnout a navázat první kontakt s primitivními mimozemšťany."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c1_text",
+    "Místní obyvatelé, chlupatí jednoocí stromoví ještěři, začnou při pohledu na vás skandovat. Náhle oblohu rozzáří laserová palba: zoltané zahájili palbu na vaši loď! Pospícháte zpět k raketoplánu a přidáte se k boji."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c2_choice",
+    "Chránit způsob života mimozemšťanů a napadnout povstaleckou loď."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c2_text",
+    "Těmto tvorům by měl být ponechán vývoj vlastním tempem. Namíříte všechny zbraně na povstaleckou loď a zahájíte palebnou sekvenci."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c3_choice",
+    "Odletět."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c3_text",
+    "Nechcete upozornit povstalce na svou přítomnost ani rozhněvat zoltany na jejich území. Nejlepší řešení je odletět."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_text",
+    "Napojíte se na jejich frekvenci a uslyšíte povstaleckého kapitána křičet: „Osvobozujeme tuto planetu jménem nové galaktické vlády! Tito mimozemšťané nezůstanou v nevědomosti, kde nemohou být užiteční!“"
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_text",
+    "Dorazíte k primitivní planetě, o které jste slyšeli v kantýně, a překvapí vás pohled na zoltanskou loď stojící proti povstaleckému útočnému plavidlu."
+  ],
+  [
+    "event_ZOLTAN_RIFT_FIGHT_c1_choice",
+    "Kudlanky."
+  ],
+  [
+    "event_ZOLTAN_RIFT_FIGHT_c1_text",
+    "„Máte rádi výzvy. Budiž!“ Vytvoří se červí díra a vyřítí se z ní proti vám loď zmatených a rozzlobených kudlanek!"
+  ],
+  [
+    "event_ZOLTAN_RIFT_FIGHT_c2_choice",
+    "Slimáci."
+  ],
+  [
+    "event_ZOLTAN_RIFT_FIGHT_c2_text",
+    "„Nenechte se, Federace, zmást měkkým podbřiškem.“ Zaznamenáte otevírající se červí díru a za pár sekund na vás z opačného směru útočí slimáčí loď!"
+  ],
+  [
+    "event_ZOLTAN_RIFT_FIGHT_c3_choice",
+    "Skalňáci."
+  ],
+  [
+    "event_ZOLTAN_RIFT_FIGHT_c3_text",
+    "„Otrlému veteránovi zatvrzelého protivníka.“ Zaznamenáte otevírající se červí díru a objeví se loď skalňáků s planoucími děly. Zřejmě zrovna bojovali, když byli vrženi napříč časoprostorem."
+  ],
+  [
+    "event_ZOLTAN_RIFT_FIGHT_text",
+    "V klidné části zoltanského prostoru narazíte na prastarého zoltanského mudrce, kterému se podařilo ovládnout sílu prostorové trhliny. Zdá se však, že ho ta moc připravila o všechen rozum. „Zvolte si svou zkázu,“ žádá. Zkrátka další běžný pracovní den."
+  ],
+  [
+    "event_ZOLTAN_RIFT_SUCCESS_text",
+    "Když zoltanský mudrc spatří vaše vítězství, propadne zuřivosti. Trhliny hrozí rozervat prostor, ale místo toho se zoltan zhroutí sám do sebe a vyšle k vám tlakovou vlnu šrotu a materiálu zavlečeného sem ze vzdálených světů."
+  ],
+  [
+    "event_ZOLTAN_SCIENCE_DOCK_LIST_1_text",
+    "Dovolíte jim přiblížit se, ale zaskočí vás, když zahájí palbu!"
+  ],
+  [
+    "event_ZOLTAN_SCIENCE_DOCK_LIST_2_text",
+    "„Zkoumali jsme vztahy mezi druhy a dospěli k závěru, že ‚Federace‘ stále může být pro galaxii v souhrnu přínosem. Přijměte prosím tento dar na podporu své cesty.“"
+  ],
+  [
+    "event_ZOLTAN_SCIENCE_DOCK_c1_choice",
+    "Spojit se s jejich lodí."
+  ],
+  [
+    "event_ZOLTAN_SCIENCE_DOCK_c2_choice",
+    "Požádat je, aby si drželi odstup."
+  ],
+  [
+    "event_ZOLTAN_SCIENCE_DOCK_c2_text",
+    "Beze slova odletí."
+  ],
+  [
+    "event_ZOLTAN_SCIENCE_DOCK_text",
+    "Plavidlo, které vypadá jako zoltanská vědecká loď, žádá o povolení připojit se k vám."
+  ],
+  [
+    "event_ZOLTAN_SURRENDER_c1_choice",
+    "Přijmout jejich nabídku."
+  ],
+  [
+    "event_ZOLTAN_SURRENDER_c2_choice",
+    "Kapitulaci nepřijmeme!"
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_SUCCESS_1_text",
+    "Vydáte se do obchodu s lodními potřebami. Je dobře vybavený a samoobslužný. Do terminálu zadáte objednávku, vložíte šrot a zboží vyjede z blízké výdejní šachty."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_SUCCESS_2_c1_text",
+    "Zaslechnete skupinku, která mluví o nově objevené planetě, kde ještě nedošlo k prvnímu kontaktu, a poznamenáte si její polohu."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_SUCCESS_2_text",
+    "Vydáte se do kantýny pro novinky. Hovory v kantýně se točí kolem všeho od mikrobů k rozvozu úrody až po radosti slimáčích zábavních plaveb."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_TALK_1_text",
+    "V těchto končinách mnoho příslušníků vašeho druhu nevídají a vy vyčníváte jako kasvagarský mořský slimák v plutonském krevetovém ragú. Vrátíte se na loď se skupinou zoltanských stráží v patách!"
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_TALK_2_text",
+    "Vydáváte se za obchodníky a podaří se vám obejít ostrahu přechodové komory. Je ale jen otázkou času, než někdo zjistí, že vaše průkazy jsou padělky!"
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_c1_choice",
+    "Pokusit se dostat dovnitř domluvou."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_c2_choice",
+    "(Teleportér) Přenést se přímo na civilní palubu."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_c2_text",
+    "Zhmotníte se v temném koutě hlavní haly a můžete v klidu provést svůj průzkum."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_c3_choice",
+    "(Zoltan v posádce) Předložit jeho úřední doklady a zaplatit vstupní poplatek."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_c3_text",
+    "Naskenují průkaz, který potvrzuje řádné občanství zoltana z vaší posádky, vyberou poplatek a pustí vás dál."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_c4_choice",
+    "Odejít."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_c4_text",
+    "Nemáte papíry, tedy identifikační náramky s nervovým propojením, nutné pro vstup, takže bude lepší se o něj nepokoušet."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_text",
+    "Dorazíte k zoltanskému obchodnímu a zásobovacímu uzlu. Má všechno, co unavený cestovatel potřebuje, pokud má správné doklady."
+  ],
+  [
+    "text_NOTHING_ZOLTAN_1",
+    "Je tu několik asteroidů bohatých na nerosty, které zoltané ponechali ladem, ale vy nemáte potřebné těžební vybavení."
+  ],
+  [
+    "text_NOTHING_ZOLTAN_2",
+    "Musíte uznat, že zoltanský prostor je opravdu krásné a poklidné místo. Vaší prioritou je však znovu zapnout pohon FTL a dokončit misi, ne prohlížet památky."
+  ],
+  [
+    "text_NOTHING_ZOLTAN_3",
+    "Řídké pole asteroidů vstupuje do atmosféry nedaleké planety: ohňostroj v galaktickém měřítku. Nezbývá než nasát atmosféru a naprogramovat další skok."
+  ],
+  [
+    "text_NOTHING_ZOLTAN_4",
+    "Narazíte na několik zoltanských vojenských plavidel při bojovém výcviku. Jejich energetické štíty jsou působivé, ale všimnete si, jak rychle je paprskové a iontové zbraně vyřazují."
+  ],
+  [
+    "text_NOTHING_ZOLTAN_5",
+    "Nestihnete kontaktovat zoltanskou loď čekající u tohoto majáku, než skočí pryč. Je to opatrný druh."
+  ],
+  [
+    "text_NOTHING_ZOLTAN_6",
+    "U tohoto majáku stojí zoltanské loděnice. Obdivujete podívanou na stovky zářících zoltanů provádějících jemné práce na vnějšku mohutné transportní lodi."
+  ],
+  [
+    "text_NOTHING_ZOLTAN_7",
+    "Zpráva vysílaná z blízké planety oznamuje, že je zde prastarý zoltanský klášter otevřený návštěvníkům. Nejspíš jen past na turisty, přesto je škoda, že na návštěvu nemáte čas."
+  ],
+  [
+    "text_START_BEACON_ZOLTAN_1",
+    "Vstoupili jste na zoltanské území. Tento druh není známý rozdáváním věcí zdarma, ale můžete si být jisti, že vás spravedlivě vyslechne."
+  ],
+  [
+    "text_START_BEACON_ZOLTAN_2",
+    "Zoltané hlídají své hranice, ale když se prokážete jako loď Federace, pustí vás dál. Snad nebudou tak zdvořilí i k povstalcům."
+  ],
+  [
+    "text_START_BEACON_ZOLTAN_3",
+    "Dorazíte do zoltanského prostoru. Podle toho, co jste slyšeli, předvídali nadcházející válku a připravili se udržet své hranice."
+  ]
+]

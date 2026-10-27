@@ -1,0 +1,202 @@
+[
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_c2_choice",
+    "Las-o în pace și pregătește saltul."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_text",
+    "Senzorii avansați detectează semne slabe de viață în încărcătură. Formele de viață par înarmate. Asta arată a ambuscadă pregătită de pirați."
+  ],
+  [
+    "event_FLOATING_CARGO_c1_choice",
+    "Adu-o la bord."
+  ],
+  [
+    "event_FLOATING_CARGO_c2_choice",
+    "Las-o în pace, pare suspect."
+  ],
+  [
+    "event_FLOATING_CARGO_c2_text",
+    "Lași încărcătura în pace și pregătești saltul."
+  ],
+  [
+    "event_FLOATING_CARGO_c3_choice",
+    "(Senzori avansați) Scanează în detaliu lăzile."
+  ],
+  [
+    "event_FLOATING_CARGO_c4_choice",
+    "(Scanere cu rază lungă) Scanează în detaliu lăzile."
+  ],
+  [
+    "event_FLOATING_CARGO_text",
+    "Nu departe de baliză, detectezi o navă de marfă distrusă, cu încărcătura împrăștiată în apropiere, intactă."
+  ],
+  [
+    "ship_JELLY_PIRATE_WITHBOARDERS_gotaway_text",
+    "Nava de pirați a scăpat printr-un salt, în căutarea unor ținte mai slabe."
+  ],
+  [
+    "ship_JELLY_STATUS_HACKING_deadCrew_text",
+    "Cu echipajul lor mort, le oprești repede modulul de piratare, iar sistemul tău revine la normal. Dezmembrezi nava."
+  ],
+  [
+    "ship_JELLY_STATUS_HACKING_destroyed_text",
+    "Nava limacșilor se dezintegrează, iar modulul lor de piratare este distrus. Aduni ce poți."
+  ],
+  [
+    "ship_JELLY_STATUS_OXYGEN_deadCrew_text",
+    "Cu echipajul lor mort, le oprești repede modulul de piratare, iar sistemele tale revin la normal. Dezmembrezi nava."
+  ],
+  [
+    "ship_JELLY_STATUS_OXYGEN_destroyed_text",
+    "Nava limacșilor se dezintegrează, iar sistemele tale revin la normal. Aduni ce poți."
+  ],
+  [
+    "ship_JELLY_STATUS_SHIELDS_deadCrew_text",
+    "Cu echipajul lor mort, le oprești repede modulul de piratare, iar scuturile tale revin la normal. Dezmembrezi nava."
+  ],
+  [
+    "ship_JELLY_STATUS_SHIELDS_destroyed_text",
+    "Nava limacșilor se dezintegrează, iar scuturile tale revin la normal. Aduni ce poți."
+  ],
+  [
+    "ship_JELLY_STATUS_WEAPONS_deadCrew_text",
+    "Cu echipajul lor mort, le oprești repede modulul de piratare, iar sistemul tău de arme revine la normal. Dezmembrezi nava."
+  ],
+  [
+    "ship_JELLY_STATUS_WEAPONS_destroyed_text",
+    "Nava limacșilor se dezintegrează, iar sistemul tău de arme revine la normal. Aduni ce poți."
+  ],
+  [
+    "ship_QUEST_SLUG_PIRATE_TRAP1_surrender_c2_text",
+    "Nava de pirați este prea avariată ca să te urmărească, iar tu îi ajungi pe limacși înainte să sară. „Ah, bineînțelesss, n-am pleca niciodată fără să oferim prada convenită.” Îți transferă o parte considerabilă din câștiguri și pleacă."
+  ],
+  [
+    "ship_SLUG_DISTRESS_MANTIS_deadCrew_text",
+    "După înfrângerea celor din specia Mantis, contactezi nava slăbită a limacșilor. „Vedeți voi”, încep ei, „vă sssuntem foarte recunoscători, dar, adică, momentan nu dissspunem de lichidități pentru a vă răsplăti.”"
+  ],
+  [
+    "ship_SLUG_DISTRESS_MANTIS_destroyed_text",
+    "După înfrângerea celor din specia Mantis, contactezi nava slăbită a limacșilor. „Vedeți voi”, încep ei, „vă sssuntem foarte recunoscători, dar, adică, momentan nu dissspunem de lichidități pentru a vă răsplăti.”"
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c1_choice",
+    "Scuturile."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c1_text",
+    "„Prea bine, atunci!” Energia scuturilor tale scade brusc, iar ei se năpustesc asupra ta."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c2_choice",
+    "Oxigenul."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c2_text",
+    "„O ființă care ar alege sssufocarea? Cine sunt eu să judec...” Sistemul tău de susținere a vieții este sabotat, iar ei se apropie pentru a ataca."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c3_choice",
+    "Armele."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c3_text",
+    "„Felul în care acceptați moartea essste aproape admirabil... Aproape.” Sistemul tău de arme detectează un modul de piratare. Abia ai timp să reacționezi înainte să atace."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c4_choice",
+    "Oferă 35 de unități de fier vechi ca să te lase în pace."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c4_text",
+    "„Chiar mă sssimt într-o dispoziție generoasă...” Iau fierul vechi și pleacă."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c5_choice",
+    "(Sistem de piratare) Contracarează orice tentativă de piratare."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c5_text",
+    "„Tăcerea nu vă va sssalva. Voi alege eu... Stați. De ce nu merge?” Întrerupi transmisia și te apropii pentru a ataca."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_text",
+    "O navă cu aspect periculos, care păzește o stație, te contactează imediat. „Azi sssunt într-o dispoziție generoasă. Vă voi lăsa să vă alegeți moartea. Ce vă place cel mai puțin: scuturile, oxigenul sau armele?”"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LEAVING_1_text",
+    "„Prea bine... Extrateressstri nerăbdători...” Pregătești saltul."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LEAVING_2_text",
+    "Te pregătești de plecare, dar observi zgomote în navă. Se pare că persoana care făcea negoț încerca să te țină pe loc în timp ce îți piratau sistemele. Abia ai timp să ordoni alerta roșie înainte ca o navă militară să străbată norii, hotărâtă să te distrugă!"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LIST_1_text",
+    "„Minunat. Dați-mi voie să vă arăt marfa. Nu întâlnesssc des extratereștri răbdători, luați și acest combustibil gratuit.”"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LIST_2_text",
+    "„În timpul dissscuției noastre, omul meu și-a permis să vă dezactiveze armele pentru a preveni orice complicații la încheierea... tranzacției noassstre...” Detectezi brusc mai multe arme fixate asupra ta, dar propriile arme nu răspund. Pleacă de acolo!"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LIST_3_text",
+    "„Mulțumesssc. Dacă ați putea să-mi mai faceți o favoare... vă rog să muriți în liniște.” Deodată auzi împușcături la bord. Probabil că el trăgea de timp în vreme ce îți abordau nava!"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c1_choice",
+    "Refuză."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c1_text",
+    "„Ei bine... Atunci vom sssta aici și vom aștepta.” Mărești cu precauție distanța dintre nave înainte să pregătești saltul."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c1_c1_choice",
+    "Nicio problemă."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c1_c2_choice",
+    "Las-o baltă."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c1_choice",
+    "Am înțeles."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c1_text",
+    "„Nu ne asssumăm răspunderea pentru produsele avariate după vânzare. Nu oferim asigurare sau asistență pentru clienți. Nicio problemă?”"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c2_text",
+    "„Bine... Nu toată lumea apreciază ofertele avantajoassse...”"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c3_choice",
+    "(Membru Limax) Limaxul nostru simte pe cineva la bordul navei. Investighează."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c3_text",
+    "Se pare că persoana care făcea negoț încerca să te țină pe loc în timp ce cineva se teleporta la bord. Îl prinzi înainte să termine, iar el se teleportează departe. Te pregătești imediat de luptă."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_choice",
+    "Continuă."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_text",
+    "„Mai întâi... Nu acceptăm ssschimburi, cupoane sau rambursări. Cumpărăturile sssunt definitive. Înțelegeți?”"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_choice",
+    "Cere să vezi marfa."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_text",
+    "„Înainte sssă ne pripim, trebuie să explic câteva reguli de bază ale tranzacției noastre. Sssunt vremuri periculoase, nu?”"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_text",
+    "O navă de transport a limacșilor staționează lângă baliză, cu o navă militară de escortă. Îți transmite: „De o veșnicie așteptăm sssă vină un client. Vreți să ne vedeți marfa?”"
+  ]
+]

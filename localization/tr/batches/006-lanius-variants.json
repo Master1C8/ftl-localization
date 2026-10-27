@@ -1,0 +1,182 @@
+[
+  [
+    "ship_LANIUS_CIVILIAN_deadCrew_text",
+    "Lanius gemisinde artık yaşam belirtisi tespit edilmiyor. Sivil gemiyle iletişim kurmak için acele ediyorsunuz."
+  ],
+  [
+    "ship_LANIUS_CIVILIAN_destroyed_c1_choice",
+    "Sivil gemiyle iletişim kurun."
+  ],
+  [
+    "ship_LANIUS_CIVILIAN_destroyed_text",
+    "Lanius aracı parçalanıyor. Sivil gemiyle iletişim kurmak için acele ediyorsunuz."
+  ],
+  [
+    "ship_LANIUS_ROCK_DISTRESS_SHIP_deadCrew_text",
+    "Gemide artık yaşam belirtisi kalmadı. İşe yarar malzemelerini söküp alıyorsunuz."
+  ],
+  [
+    "ship_LANIUS_ROCK_DISTRESS_SHIP_destroyed_c1_choice",
+    "Kaya İnsanlarıyla iletişim kurun."
+  ],
+  [
+    "ship_LANIUS_ROCK_DISTRESS_SHIP_destroyed_text",
+    "Gemi patlıyor ve arkasında bir yığın işe yarar hurda malzeme bırakıyor."
+  ],
+  [
+    "ship_LANIUS_SHIP_gotaway_text",
+    "Lanius gemisi kaçtı."
+  ],
+  [
+    "text_LANIUS_CIVILIAN_TEXT_1",
+    "Varır varmaz bir mesaj alıyorsunuz: \"Yardım edin! Bu metal piçler çıldırdı!\" İleti, başka birçok yok edilmiş geminin arasında duran, kısmen sökülmüş bir geminin gövdesinden geliyor. Bu kıyımdan sorumlu saldırgan Lanius gemisi, hayatta kalanların üzerine ilerliyor."
+  ],
+  [
+    "text_LANIUS_CIVILIAN_TEXT_2",
+    "Sisteme vardıktan sonra bölgeyi tarıyorsunuz. Bir Lanius gemisi, silahsız bir sivil gemiyi hızla kovalıyor. Silahları şarj olmadığı için gerçekten tehdit oluşturup oluşturmadığını söylemek zor."
+  ],
+  [
+    "text_LANIUS_CIVILIAN_TEXT_3",
+    "Yakın zamanda bir savaşın yaşandığı yere varıyorsunuz. Enkaza bakılırsa bazı yerleşimciler birkaç küçük Lanius gemisine karşı savaşmış, ancak saldırıyı kimin başlattığını söylemek imkânsız. Uzakta birkaç çatışma görülüyor, ama daha önemlisi, tek bir Lanius gemisi ağır hasarlı bir sivil araca ateş ediyor."
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_1",
+    "Sensörler, başka bir küçük Lanius gemisinin enkazını toplayan küçük bir Lanius kruvazörü gösteriyor. Birbirlerine neden saldırdıklarını düşünmeye fırsat bulamadan, sağ kalan gemi sizi fark edip saldırıya geçiyor."
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_10",
+    "Bir maden arama seferine rastladınız. Ne yazık ki madenciler Laniuslar ve hedef olarak geminizi seçtiler!"
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_2",
+    "Varışınızdan kısa süre sonra bir Lanius gemisi işaret noktasının yakınına atlıyor. Yavaşça size doğru ilerlemeye başlıyor. Bağlantı kurmak için geniş bant iletişim kanallarını açıyorsunuz. Ancak ya sizi görmezden geliyor ya da mesajları alamıyor. Yaklaştıklarında silahları şarj etme emri veriyorsunuz ve onların da aynısını yaptığını görüyorsunuz."
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_3",
+    "Yaklaşan bir Lanius gemisinden geniş bant frekansında bir mesaj alıyorsunuz. Size yönelik görünmüyor, ama çeviriciniz yine de elinden geleni yapıyor: \"... metalik fırsat... edinim... zorla...\" Görünüşe göre sizi bir çatışma bekliyor."
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_4",
+    "Askerî bir Lanius aracı, siz atlar atlamaz terk edilmiş bir uyduyu başka amaçla kullanma işini bırakıyor. Bütün çağrıları engelleyip silahlarına güç veriyor."
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_5",
+    "İşaret noktasının çevresi, kesinlikle yalnızca tek yolcu alabilecek kadar küçük çok sayıda Lanius aracıyla dolu. Belki 'metalik fırsatlar' arayan bir tür öncü keşif birimidirler? Siz bunu düşünürken çok daha büyük bir Lanius aracı savaşmak için yaklaşıyor ve keşif gemileri dört bir yana dağılıyor."
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_6",
+    "Vardığınızda iyi silahlanmış bir Lanius aracının ağır hasarlı bir Asi devriye gemisini sökmeye hazırlandığını görüyorsunuz. Geldiğinizi fark eden Lanius, günün ikinci hedefinin önünü kesmek için açgözlülükle ilerliyor."
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_7",
+    "Sisteme varırken yakınlık alarmınız çığlık atmaya başlıyor: Bir Lanius gemisi tam dibinizde! Çağrı yapmaya fırsat bulamadan ateş açıyorlar!"
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_8",
+    "Yönünüzü belirlemeye çalışırken işaret noktasına aniden başka bir gemi geliyor. Laniuslar; geminizi sökülecek hurda olarak işaretlemişler!"
+  ],
+  [
+    "text_LANIUS_FIGHT_TEXT_9",
+    "Başta her yer sakin görünüyor, ardından tarayıcılarınız hızla yaklaşan bir gemi algılıyor. Laniuslar geldiğinizi tespit etmiş ve silahlarına güç veriyor!"
+  ],
+  [
+    "text_LANIUS_SOLO_SALVAGE_TEXT_1",
+    "Küçük bir sivil aracı söken tek bir Lanius gemisine rastlıyorsunuz. Araca saldırdılar mı, yoksa tesadüfen mi buldular, anlayamıyorsunuz."
+  ],
+  [
+    "text_LANIUS_SOLO_SALVAGE_TEXT_2",
+    "Burada şiddetli bir savaşın kalıntıları var. Harabelerin arasına dağılmış küçük Lanius araçları enkazları yavaş yavaş söküyor. Gemilerden biri yeterince yakında; muhtemelen diğerlerini hemen haberdar etmeden ona saldırabilirsiniz."
+  ],
+  [
+    "text_LANIUS_SOLO_SALVAGE_TEXT_3",
+    "İşaret noktasına vardığınızda büyük bir savaşın kalıntıları olduğunu düşündüğünüz bir yer buluyorsunuz. Ancak gemilerdeki metalin büyük çoğunluğu sökülmüş; bir gezegenin çevresinde halka hâlinde yalnızca çeşitli plastikler ve diğer malzemeler yüzüyor. Tek bir Lanius gemisi, toplayacak daha fazla malzeme arayarak enkazın arasında dolaşıyor."
+  ],
+  [
+    "text_LANIUS_SOLO_SALVAGE_TEXT_4",
+    "Bu atlama işaret noktasının yakınında küçük bir asteroit kuşağı var. Maden bakımından zengin olmalı, çünkü bir Lanius gemisi büyük bir kayaya kenetlenmiş, yavaşça parçalarını emiyor. Muhtemelen dikkatlerini kolayca çekebilirsiniz."
+  ],
+  [
+    "text_LANIUS_SOLO_SALVAGE_TEXT_5",
+    "Bir Lanius gemisi küçük bir araştırma istasyonundan geriye kalanları yavaşça söküyor. İstasyon terk mi edilmiş, yoksa Lanius saldırısına mı uğramış, söylemek zor."
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_1",
+    "Ekranınızda sessiz bir Lanius kaptanının görüntüsü beliriyor. Ardından tıka basa dolu kargo bölmelerinin görüntüleri geliyor. Ateşkes için pazarlık etmeye çalıştıkları sonucuna varıyorsunuz."
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_2",
+    "Lanius gemisi sizi çağırıyor. Çeviriciniz zorlanarak \"Ölümü önle... Merhametli... Pişman...\" diye kekeliyor. Teslim olduklarını düşünüyorsunuz."
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_3",
+    "Gemiden bir çağrı alıyorsunuz; ardından ilkel bir çeviri cihazı \"Dur. Dur. Dur.\" diye tekrarlıyor."
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_4",
+    "Gemilerindeki yıkımın önünde siluet hâlinde duran kaptanlarının görüntüsünü alıyorsunuz. Öne eğiliyor; bedenindeki metal uzantılar da aynı hareketi yapıyor. Merhamet diliyor gibi görünüyor."
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_5",
+    "İletişim sisteminize düşman gemisinin mürettebatının küçük, derme çatma beyaz bayraklar salladığı bir görüntü geliyor. Görünüşe göre kültürünüzün geleneklerine dair araştırmalarını kelimesi kelimesine uygulamışlar."
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_6",
+    "Düşman gemisinden, çeviricinizin yorumlamakta zorlandığı bir mesaj alıyorsunuz: \"Metal için pişmanlık. Sunma niyeti.\""
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_7",
+    "Düşman gemisinden tek kelimelik bir mesaj alıyorsunuz: \"Teslimiyet.\" Sizin teslim olmanızı istemek yerine kendilerinin teslim olmak istediğini varsayıyorsunuz."
+  ],
+  [
+    "text_LANIUS_TRADER_TEXT_1",
+    "Yakınlardaki bir Lanius hurdacı gemisi, değiştirilmiş bir çeviricinin yardımıyla mesaj gönderiyor: \"Metal yeterli. Takas talebi.\" Görünüşe göre diğer türlerle dostça etkileşim kurmak isteyen Laniuslar da var."
+  ],
+  [
+    "text_LANIUS_TRADER_TEXT_2",
+    "Küçük bir Lanius aracı yaklaşıyor. Çatışmaya hazırlanıyorsunuz, ancak silah taşımıyor gibiler. Kısa bir süre sonra mesaj gönderiyorlar, ama çeviriciniz bu yabancı lehçeyle zorlanıyor. Görünüşe göre ticaret yapmak istiyorlar."
+  ],
+  [
+    "text_LANIUS_TRADER_TEXT_3",
+    "Vardığınızda yeni toplanmış metalle yüklü büyük bir Lanius aracı buluyorsunuz. Anlaşılan eksiklerini gidermek için malzeme takası teklif ediyorlar."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_1_c1_choice",
+    "Gemiye hoş geldiniz!"
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_1_c1_text",
+    "Hayatta kalan kişi gemiye biniyor."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_1_c2_choice",
+    "İsteğini reddedin."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_1_text",
+    "Kurtardığınız gemi savaşta ağır hasar almış. Mürettebatın çoğu yakındaki bir istasyona bırakılma teklifinizi kabul ediyor. İçlerinden biri mürettebatınıza katılmayı teklif ediyor."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_2_text",
+    "Görünüşe göre saldırıya uğrayan bir bilim gemisiymiş. Onları kurtardığınız için teşekkür edip küçük bir ödül sunuyorlar."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_3_text",
+    "Mürettebat saldırıdan sağ çıkamamış gibi görünüyor. Geminin kalıntılarından alabildiğiniz her şeyi alıyorsunuz."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_4_c1_choice",
+    "Kaptan geminize bir ekipman takmayı teklif ediyor."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_4_text",
+    "Yanıt veriyorlar: \"Tam zamanında gelmeniz iyi oldu; yoksa şimdi ölmüştük. Ben bir gemi ustasıyım ve bana yardım ettiğiniz gibi size yardım etmek istiyorum.\""
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_5_text",
+    "\"Bu sektör Federasyon dostları için gittikçe daha tehlikeli oluyor. Mürettebatımın teşekkür olarak gövde hasarınızın bir kısmını onarabileceğini düşünüyorum.\""
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_6_text",
+    "Siz düşman gemisini oyalarken sivil gemi akıllıca davranıp hızla geri çekilmiş."
+  ]
+]

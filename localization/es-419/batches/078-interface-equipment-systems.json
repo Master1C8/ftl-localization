@@ -1,0 +1,562 @@
+[
+  [
+    "map_pds_loc",
+    "Se detectan baterías antinave en la superficie de los planetas de este sistema."
+  ],
+  [
+    "upgrade_frame_systems",
+    "SISTEMAS"
+  ],
+  [
+    "upgrade_frame_subsystems",
+    "SUBSISTEMAS"
+  ],
+  [
+    "upgrade_frame_reactor",
+    "REACTOR"
+  ],
+  [
+    "button_accept",
+    "ACEPTAR"
+  ],
+  [
+    "button_undo",
+    "DESHACER"
+  ],
+  [
+    "button_upgrade",
+    "MEJORAR"
+  ],
+  [
+    "upgrade_max",
+    "MÁX"
+  ],
+  [
+    "crewbox_dismiss",
+    "DESPEDIR"
+  ],
+  [
+    "rename_note",
+    "Nota: haz clic en el nombre de cualquier tripulante para cambiarlo."
+  ],
+  [
+    "equipment_frame_weapons",
+    "ARMAS"
+  ],
+  [
+    "equipment_frame_drones",
+    "DRONES"
+  ],
+  [
+    "equipment_frame_cargo",
+    "CARGA"
+  ],
+  [
+    "equipment_frame_augments",
+    "MEJORAS AUXILIARES"
+  ],
+  [
+    "equipment_no_system",
+    "SISTEMA NO INSTALADO"
+  ],
+  [
+    "dismiss_box_title",
+    "DESPIDO"
+  ],
+  [
+    "store_tab_buy",
+    "COMPRAR"
+  ],
+  [
+    "store_tab_sell",
+    "VENDER"
+  ],
+  [
+    "store_tab_page1",
+    "PÁGINA 1"
+  ],
+  [
+    "store_tab_page2",
+    "PÁGINA 2"
+  ],
+  [
+    "store_title_items",
+    "ARTÍCULOS"
+  ],
+  [
+    "store_title_repair",
+    "REPARACIÓN"
+  ],
+  [
+    "store_title_augments",
+    "MEJORAS AUXILIARES"
+  ],
+  [
+    "store_title_crew",
+    "CONTRATAR TRIPULACIÓN"
+  ],
+  [
+    "store_title_drones",
+    "DRONES"
+  ],
+  [
+    "store_title_systems",
+    "SISTEMAS"
+  ],
+  [
+    "store_title_weapons",
+    "ARMAS"
+  ],
+  [
+    "button_buy",
+    "COMPRAR"
+  ],
+  [
+    "button_sell",
+    "VENDER"
+  ],
+  [
+    "repair_all_button",
+    "REPARAR TODO"
+  ],
+  [
+    "repair_all_title",
+    "Reparar todo el casco"
+  ],
+  [
+    "repair_all_desc",
+    "Compra una reparación para restaurar la integridad de tu casco al máximo."
+  ],
+  [
+    "repair_one_button",
+    "REPARAR 1"
+  ],
+  [
+    "repair_one_title",
+    "Reparar parte del casco"
+  ],
+  [
+    "repair_one_desc",
+    "Compra una reparación para restaurar un punto de integridad del casco."
+  ],
+  [
+    "repair_max",
+    "MÁX"
+  ],
+  [
+    "sell_box_title",
+    "VENDER ARTÍCULO"
+  ],
+  [
+    "sell_value",
+    "VALOR DE VENTA"
+  ],
+  [
+    "max_augments",
+    "Tu nave solo puede llevar 3 mejoras auxiliares."
+  ],
+  [
+    "have_augment",
+    "Ya tienes esta mejora auxiliar y su efecto no se puede acumular."
+  ],
+  [
+    "max_crew",
+    "¡Tu nave está llena y no puede llevar más tripulantes!"
+  ],
+  [
+    "max_drones",
+    "¡La bodega de tu nave está llena y no puede llevar más drones!"
+  ],
+  [
+    "max_weapons",
+    "¡La bodega de tu nave está llena y no puede llevar más armas!"
+  ],
+  [
+    "system_drones",
+    "Suministra energía a los drones de la nave."
+  ],
+  [
+    "sys_full",
+    "Has alcanzado el límite de sistemas"
+  ],
+  [
+    "artillery_1",
+    "50 segundos de recarga"
+  ],
+  [
+    "artillery_2",
+    "40 segundos de recarga"
+  ],
+  [
+    "artillery_3",
+    "30 segundos de recarga"
+  ],
+  [
+    "artillery_4",
+    "20 segundos de recarga"
+  ],
+  [
+    "door_1",
+    "Puertas normales"
+  ],
+  [
+    "door_2",
+    "Puertas blindadas"
+  ],
+  [
+    "door_3",
+    "Puertas blindadas mejoradas"
+  ],
+  [
+    "door_4",
+    "Superpuertas blindadas"
+  ],
+  [
+    "pilot_1",
+    "Necesita alguien que pilote para funcionar"
+  ],
+  [
+    "pilot_2",
+    "Automático: 50 por ciento de evasión"
+  ],
+  [
+    "pilot_3",
+    "Automático: 80 por ciento de evasión"
+  ],
+  [
+    "sensor_1",
+    "Ver el interior de tu nave"
+  ],
+  [
+    "sensor_2",
+    "Ver el interior enemigo"
+  ],
+  [
+    "sensor_3",
+    "Ver la carga de las armas enemigas"
+  ],
+  [
+    "sensor_4",
+    "Ver el uso de energía enemigo"
+  ],
+  [
+    "system_power",
+    "Más energía del sistema"
+  ],
+  [
+    "shields_0",
+    "Una barrera de escudo"
+  ],
+  [
+    "shields_1",
+    "Dos barreras de escudo"
+  ],
+  [
+    "shields_2",
+    "Tres barreras de escudo"
+  ],
+  [
+    "shields_3",
+    "Cuatro barreras de escudo"
+  ],
+  [
+    "mind_1",
+    "Controlar la mente de una persona"
+  ],
+  [
+    "mind_2",
+    "Aumenta la salud y el daño"
+  ],
+  [
+    "mind_3",
+    "Incrementa el aumento"
+  ],
+  [
+    "upgrade_reactor",
+    "Reactor"
+  ],
+  [
+    "reactor_desc",
+    "Proporciona energía a todos los sistemas de la nave. Cada barra de energía te permite enviar una unidad de energía a un sistema. Los subsistemas no necesitan energía del reactor."
+  ],
+  [
+    "reactor_desc_short",
+    "Proporciona energía a todos los sistemas de la nave."
+  ],
+  [
+    "weak_warning",
+    "Sistema débil: se requiere chatarra adicional para las primeras mejoras"
+  ],
+  [
+    "nano_warning",
+    "Nota: requiere una enfermería con energía para funcionar."
+  ],
+  [
+    "status",
+    "Estado:"
+  ],
+  [
+    "subsystem_manned",
+    "+1 nivel del sistema"
+  ],
+  [
+    "full_powered",
+    "Con toda la energía"
+  ],
+  [
+    "full_functional",
+    "Totalmente funcional"
+  ],
+  [
+    "partial_powered",
+    "Con energía parcial"
+  ],
+  [
+    "partial_functional",
+    "Parcialmente funcional"
+  ],
+  [
+    "unpowered",
+    "Sin energía"
+  ],
+  [
+    "unmanned",
+    "Sin tripulante al mando"
+  ],
+  [
+    "zoltan",
+    "Energía adicional zoltan"
+  ],
+  [
+    "zoltan_rearrange_weapon",
+    "Energía adicional zoltan: siempre alimenta el arma de la primera ranura; haz clic y arrastra para reordenar las armas"
+  ],
+  [
+    "zoltan_rearrange_drone",
+    "Energía adicional zoltan: siempre alimenta el dron de la primera ranura; haz clic y arrastra para reordenar los drones"
+  ],
+  [
+    "destroyed",
+    "Destruido"
+  ],
+  [
+    "damaged",
+    "Dañado"
+  ],
+  [
+    "temp_disabled",
+    "Desactivado temporalmente por el enemigo o la ubicación"
+  ],
+  [
+    "ioned",
+    "Bloqueado por efecto iónico"
+  ],
+  [
+    "on_fire",
+    "En llamas"
+  ],
+  [
+    "sabotaged",
+    "Bajo sabotaje"
+  ],
+  [
+    "hacked",
+    "Hackeado: sufre una interferencia temporal y las puertas quedan bloqueadas"
+  ],
+  [
+    "artillery_off",
+    "DESACTIVADO: el rayo no se carga"
+  ],
+  [
+    "doors_off",
+    "DESACTIVADO: no se pueden manipular las puertas"
+  ],
+  [
+    "pilot_off",
+    "DESACTIVADO: ¡SIN EVASIÓN!"
+  ],
+  [
+    "sensors_off",
+    "DESACTIVADO: visión limitada"
+  ],
+  [
+    "engine_off",
+    "DESACTIVADO: ¡SIN EVASIÓN!"
+  ],
+  [
+    "medbay_off",
+    "DESACTIVADO: no puede curar a la tripulación"
+  ],
+  [
+    "weapons_off",
+    "DESACTIVADO: armas no disponibles"
+  ],
+  [
+    "drones_off",
+    "DESACTIVADO: drones inoperativos"
+  ],
+  [
+    "oxygen_off",
+    "DESACTIVADO: ¡EL OXÍGENO SE AGOTA!"
+  ],
+  [
+    "clone_off",
+    "DESACTIVADO: los tripulantes muertos morirán para siempre"
+  ],
+  [
+    "shields_off",
+    "DESACTIVADO: ¡ESCUDOS CAÍDOS!"
+  ],
+  [
+    "clonebay_damaged",
+    " (Si se repara, curará más)"
+  ],
+  [
+    "combat_0",
+    "Aumenta el daño de la tripulación"
+  ],
+  [
+    "repair_0",
+    "Aumenta la velocidad de reparación"
+  ],
+  [
+    "cloning",
+    "Clonando..."
+  ],
+  [
+    "power_not_ready",
+    "No disponible: la habilidad de confinamiento se está cargando; mira la carga a la izquierda del retrato"
+  ],
+  [
+    "crew_skills",
+    "Habilidades de la tripulación"
+  ],
+  [
+    "boost_power_speed",
+    "Potencia en cadena: carga más rápida"
+  ],
+  [
+    "boost_power_damage",
+    "Potencia en cadena: más daño"
+  ],
+  [
+    "requires_missiles",
+    "Requiere un misil"
+  ],
+  [
+    "double_damage",
+    "Daño x2 en salas sin sistemas."
+  ],
+  [
+    "chance_of_separator",
+    ", "
+  ],
+  [
+    "chance_of_fire",
+    "Fuego"
+  ],
+  [
+    "chance_of_breach",
+    "Brecha"
+  ],
+  [
+    "chance_of_stun",
+    "Aturdimiento"
+  ],
+  [
+    "chance_low",
+    "Baja"
+  ],
+  [
+    "chance_medium",
+    "Media"
+  ],
+  [
+    "chance_high",
+    "Alta"
+  ],
+  [
+    "type_beam",
+    "Rayo"
+  ],
+  [
+    "type_bomb",
+    "Bomba teletransportada"
+  ],
+  [
+    "type_laser",
+    "Láser"
+  ],
+  [
+    "type_laser_chain",
+    "Láser en cadena"
+  ],
+  [
+    "type_laser_charge",
+    "Láser de carga"
+  ],
+  [
+    "type_missile",
+    "Misil"
+  ],
+  [
+    "type_crystal",
+    "Proyectil físico"
+  ],
+  [
+    "type_burst",
+    "Explosión"
+  ],
+  [
+    "type_burst_chain",
+    "Explosión en cadena"
+  ],
+  [
+    "type_burst_charge",
+    "Explosión de carga"
+  ],
+  [
+    "type_ion",
+    "Iónico"
+  ],
+  [
+    "type_ion_chain",
+    "Iónico en cadena"
+  ],
+  [
+    "type_ion_charge",
+    "Iónico de carga"
+  ],
+  [
+    "type_ion_effect",
+    "Agota y bloquea sistemas"
+  ],
+  [
+    "type_bomb_effect",
+    "Ignora los escudos"
+  ],
+  [
+    "type_burst_effect",
+    "Apuntado con efecto de área"
+  ],
+  [
+    "type_charge_effect",
+    "Cargar varias veces"
+  ],
+  [
+    "type_chain_effect",
+    "Mejora con disparos consecutivos"
+  ],
+  [
+    "drone_required",
+    "Requiere una pieza de dron para desplegarse"
+  ],
+  [
+    "tip_drone_generic",
+    "Consejo: para usarlo, se gasta una pieza de dron al activarlo y luego necesita energía constante, como las armas."
+  ],
+  [
+    "tip_drone_warning",
+    "Advertencia: no tienes un sistema de drones. Puedes comprar uno en una tienda."
+  ]
+]

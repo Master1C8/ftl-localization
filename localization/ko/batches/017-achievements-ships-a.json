@@ -1,0 +1,322 @@
+[
+  [
+    "ACH_SLUG_BIO_name",
+    "분해 광선"
+  ],
+  [
+    "ACH_SLUG_BIO_desc",
+    "슬러그 순양함으로 대생체 빔을 한 번 발사해 적 선원 3명을 처치하십시오."
+  ],
+  [
+    "ACH_FED_PATIENCE_name",
+    "인내의 달인"
+  ],
+  [
+    "ACH_FED_PATIENCE_desc",
+    "선체 피해를 받지 않고 함포 빔만으로 적 함선을 파괴하십시오."
+  ],
+  [
+    "ACH_FED_DIPLOMACY_name",
+    "외교 면책 특권"
+  ],
+  [
+    "ACH_FED_DIPLOMACY_desc",
+    "연방 순양함으로 5구역까지 선원을 이용하는 파란색 특수 사건 선택지 4개를 선택하십시오."
+  ],
+  [
+    "ACH_FED_UPGRADE_name",
+    "함포의 달인"
+  ],
+  [
+    "ACH_FED_UPGRADE_desc",
+    "연방 순양함으로 무기 제어실을 업그레이드하지 않고 5구역에 도달하십시오."
+  ],
+  [
+    "ACH_CRYSTAL_SHARD_name",
+    "달콤한 복수"
+  ],
+  [
+    "ACH_CRYSTAL_SHARD_desc",
+    "크리스탈의 복수 보조 장비에서 나오는 파편으로 적 함선을 파괴하십시오. 이 장비는 크리스탈 순양함 전용입니다."
+  ],
+  [
+    "ACH_CRYSTAL_LOCKDOWN_name",
+    "탈출 불가"
+  ],
+  [
+    "ACH_CRYSTAL_LOCKDOWN_desc",
+    "크리스탈 순양함으로 크리스탈 종족의 능력이나 봉쇄 폭탄을 사용해 적 선원 4명을 한 방에 가두십시오."
+  ],
+  [
+    "ACH_CRYSTAL_CLASH_name",
+    "거인들의 격돌"
+  ],
+  [
+    "ACH_CRYSTAL_CLASH_desc",
+    "크리스탈 순양함으로 록 함선 10척을 파괴하십시오. 해적 함선도 포함됩니다."
+  ],
+  [
+    "ACH_LANIUS_ADVANCED_name",
+    "첨단 기술의 달인"
+  ],
+  [
+    "ACH_LANIUS_ADVANCED_desc",
+    "해킹, 정신 지배, 배터리를 동시에 가동하십시오."
+  ],
+  [
+    "ACH_LANIUS_SCRAP_name",
+    "스크랩 수집광"
+  ],
+  [
+    "ACH_LANIUS_SCRAP_desc",
+    "함선 창고에 스크랩을 600 이상 보유하십시오."
+  ],
+  [
+    "ACH_LANIUS_OXYGEN_name",
+    "선내 감압"
+  ],
+  [
+    "ACH_LANIUS_OXYGEN_desc",
+    "함선의 전체 산소 농도가 20퍼센트를 넘지 않은 상태로 8구역에 도달하십시오. 첫 도약 이후부터 집계됩니다."
+  ],
+  [
+    "ship_PLAYER_SHIP_ANAEROBIC_name",
+    "크루오스"
+  ],
+  [
+    "ship_PLAYER_SHIP_ANAEROBIC_class",
+    "라니우스 순양함"
+  ],
+  [
+    "ship_PLAYER_SHIP_ANAEROBIC_desc",
+    "칼날처럼 날카로운 구조물이 돋아난 라니우스 함선은 장관을 이룹니다. 이 순양함은 연방의 다른 종족도 탑승할 수 있도록 개조되었습니다."
+  ],
+  [
+    "ship_PLAYER_SHIP_ANAEROBIC_unlock",
+    "가치 있는 함대로 라니우스를 유인하십시오. 케스트럴 순양함 외에 함선 4척을 해금하면 이 함선이 해금됩니다."
+  ],
+  [
+    "ship_PLAYER_SHIP_ANAEROBIC_2_name",
+    "슈라이크"
+  ],
+  [
+    "ship_PLAYER_SHIP_ANAEROBIC_2_class",
+    "라니우스 순양함"
+  ],
+  [
+    "ship_PLAYER_SHIP_ANAEROBIC_2_desc",
+    "라니우스는 종족 특유의 능력 덕분에 좁은 공간에서 무서운 전투력을 발휘합니다. 정신 지배 시스템까지 갖춘 이 함선은 만만하게 볼 상대가 아닙니다."
+  ],
+  [
+    "ship_PLAYER_SHIP_ANAEROBIC_2_unlock",
+    "라니우스 순양함 업적 3개 중 2개를 달성하면 이 함선이 해금됩니다."
+  ],
+  [
+    "ship_PLAYER_SHIP_CIRCLE_name",
+    "토러스"
+  ],
+  [
+    "ship_PLAYER_SHIP_CIRCLE_class",
+    "엔지 순양함"
+  ],
+  [
+    "ship_PLAYER_SHIP_CIRCLE_desc",
+    "고철 더미를 대충 이어 붙인 것처럼 보이지만, 드론과 이온 무기를 활용하도록 잘 설계된 함선입니다."
+  ],
+  [
+    "ship_PLAYER_SHIP_CIRCLE_unlock",
+    "케스트럴의 아무 배치로나 5구역에 도달하면 이 엔지 함선이 해금됩니다."
+  ],
+  [
+    "ship_PLAYER_SHIP_CRYSTAL_name",
+    "브라베"
+  ],
+  [
+    "ship_PLAYER_SHIP_CRYSTAL_class",
+    "크리스탈 순양함"
+  ],
+  [
+    "ship_PLAYER_SHIP_CRYSTAL_desc",
+    "이 강력한 함선은 사라진 크리스탈 종족의 비밀 기술로 움직입니다."
+  ],
+  [
+    "ship_PLAYER_SHIP_CRYSTAL_unlock",
+    "은하계의 잊힌 구역으로 가서 이 강력한 함선을 찾으십시오."
+  ],
+  [
+    "ship_PLAYER_SHIP_CRYSTAL_2_name",
+    "카넬리언"
+  ],
+  [
+    "ship_PLAYER_SHIP_CRYSTAL_2_class",
+    "크리스탈 순양함"
+  ],
+  [
+    "ship_PLAYER_SHIP_CRYSTAL_2_desc",
+    "크리스탈은 종족 고유의 능력 덕분에 함선 강습에 매우 능숙합니다. 이 함선은 그런 강습대를 위해 설계되었습니다."
+  ],
+  [
+    "ship_PLAYER_SHIP_CRYSTAL_2_unlock",
+    "이 순양함의 업적 3개 중 2개를 달성하면 이 함선이 해금됩니다."
+  ],
+  [
+    "ship_PLAYER_SHIP_ENERGY_name",
+    "애드주디케이터"
+  ],
+  [
+    "ship_PLAYER_SHIP_ENERGY_class",
+    "졸탄 순양함"
+  ],
+  [
+    "ship_PLAYER_SHIP_ENERGY_desc",
+    "졸탄의 첨단 보호막 기술 덕분에 매 전투에서 우위를 점할 수 있는 함선입니다."
+  ],
+  [
+    "ship_PLAYER_SHIP_ENERGY_unlock",
+    "외교가 통할 때도 있다는 사실을 졸탄에게 배우십시오."
+  ],
+  [
+    "ship_PLAYER_SHIP_ENERGY_2_name",
+    "뇌터"
+  ],
+  [
+    "ship_PLAYER_SHIP_ENERGY_2_class",
+    "졸탄 순양함"
+  ],
+  [
+    "ship_PLAYER_SHIP_ENERGY_2_desc",
+    "이 함선은 성능이 낮은 보호막 시스템으로 시작하므로 슈퍼 보호막에 의존해야 합니다."
+  ],
+  [
+    "ship_PLAYER_SHIP_ENERGY_2_unlock",
+    "졸탄 순양함 업적 3개 중 2개를 달성하면 이 함선이 해금됩니다."
+  ],
+  [
+    "ship_PLAYER_SHIP_ENERGY_3_name",
+    "체렌코프"
+  ],
+  [
+    "ship_PLAYER_SHIP_ENERGY_3_class",
+    "졸탄 순양함"
+  ],
+  [
+    "ship_PLAYER_SHIP_ENERGY_3_desc",
+    "이 함선의 설계자는 쓸 만한 반응로에 돈을 들이고 싶지 않았습니다. 대신 졸탄 선원과 예비 배터리에 의존합니다."
+  ],
+  [
+    "ship_PLAYER_SHIP_ENERGY_3_unlock",
+    "어드밴스드 에디션 콘텐츠를 활성화한 상태에서 졸탄 순양함 B형으로 8구역에 도달하면 이 함선이 해금됩니다."
+  ],
+  [
+    "ship_PLAYER_SHIP_ENGI_2_name",
+    "보텍스"
+  ],
+  [
+    "ship_PLAYER_SHIP_ENGI_2_class",
+    "엔지 순양함"
+  ],
+  [
+    "ship_PLAYER_SHIP_ENGI_2_desc",
+    "선원이 턱없이 부족한 이 함선은 드론에 의존해 운항합니다."
+  ],
+  [
+    "ship_PLAYER_SHIP_ENGI_2_unlock",
+    "엔지 순양함 업적 3개 중 2개를 달성하면 이 함선이 해금됩니다."
+  ],
+  [
+    "ship_PLAYER_SHIP_ENGI_3_name",
+    "테트라곤"
+  ],
+  [
+    "ship_PLAYER_SHIP_ENGI_3_class",
+    "엔지 순양함"
+  ],
+  [
+    "ship_PLAYER_SHIP_ENGI_3_desc",
+    "엔지는 갑자기 확산된 해킹 기술에 빠르게 적응했습니다. 이 함선은 그 연구의 결과물입니다."
+  ],
+  [
+    "ship_PLAYER_SHIP_ENGI_3_unlock",
+    "어드밴스드 에디션 콘텐츠를 활성화한 상태에서 엔지 순양함 B형으로 8구역에 도달하면 이 함선이 해금됩니다."
+  ],
+  [
+    "ship_PLAYER_SHIP_FED_name",
+    "오스프리"
+  ],
+  [
+    "ship_PLAYER_SHIP_FED_class",
+    "연방 순양함"
+  ],
+  [
+    "ship_PLAYER_SHIP_FED_desc",
+    "이 함선에는 연방의 최신 기술인 보호막 관통 첨단 빔 무기가 장착되어 있습니다."
+  ],
+  [
+    "ship_PLAYER_SHIP_FED_unlock",
+    "반군 요새에서 첨단 함선을 건조하고 있다는 소문이 들립니다..."
+  ],
+  [
+    "ship_PLAYER_SHIP_FED_2_name",
+    "니소스"
+  ],
+  [
+    "ship_PLAYER_SHIP_FED_2_class",
+    "연방 순양함"
+  ],
+  [
+    "ship_PLAYER_SHIP_FED_2_desc",
+    "이 함선은 함포 출력이 더 높은 상태로 시작하므로 빔에 크게 의존하게 됩니다."
+  ],
+  [
+    "ship_PLAYER_SHIP_FED_2_unlock",
+    "연방 순양함 업적 3개 중 2개를 달성하면 이 함선이 해금됩니다."
+  ],
+  [
+    "ship_PLAYER_SHIP_FED_3_name",
+    "프레가티다이"
+  ],
+  [
+    "ship_PLAYER_SHIP_FED_3_class",
+    "연방 순양함"
+  ],
+  [
+    "ship_PLAYER_SHIP_FED_3_desc",
+    "파편 함포와 개량된 복제실을 갖춘 이 함선에는 죽음을 무릅쓰는 보병 중에서도 가장 무모한 이들만이 자원합니다."
+  ],
+  [
+    "ship_PLAYER_SHIP_FED_3_unlock",
+    "어드밴스드 에디션 콘텐츠를 활성화한 상태에서 연방 순양함 B형으로 8구역에 도달하면 이 함선이 해금됩니다."
+  ],
+  [
+    "ship_PLAYER_SHIP_JELLY_name",
+    "맨 오브 워"
+  ],
+  [
+    "ship_PLAYER_SHIP_JELLY_class",
+    "슬러그 순양함"
+  ],
+  [
+    "ship_PLAYER_SHIP_JELLY_desc",
+    "성운 내 운용을 위해 설계된 이 순양함에는 센서가 없습니다. 대신 슬러그의 기만술과 교활함에 의존합니다."
+  ],
+  [
+    "ship_PLAYER_SHIP_JELLY_unlock",
+    "슬러그 함선 중 어딘가는 이 첨단 순양함에 대해 알고 있을 것입니다. 정보를 알려 주도록 '설득'할 수 있을지도 모릅니다."
+  ],
+  [
+    "ship_PLAYER_SHIP_JELLY_2_name",
+    "스톰워커"
+  ],
+  [
+    "ship_PLAYER_SHIP_JELLY_2_class",
+    "슬러그 순양함"
+  ],
+  [
+    "ship_PLAYER_SHIP_JELLY_2_desc",
+    "의료 시설이 없는 이 강습 함선은 선원들을 살리기 위해 폭발물을 신중하게 관리해야 합니다."
+  ],
+  [
+    "ship_PLAYER_SHIP_JELLY_2_unlock",
+    "슬러그 순양함 업적 3개 중 2개를 달성하면 이 함선이 해금됩니다."
+  ]
+]

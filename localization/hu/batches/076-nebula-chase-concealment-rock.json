@@ -1,0 +1,126 @@
+[
+  [
+    "event_NEBULA_REBEL_CHASE_LIST_1_text",
+    "Követed a páracsíkjukat, és tüzelésre kész fegyverekkel mögéjük siklasz."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_LIST_2_text",
+    "Érzékelők nélkül nem tudod sokáig megtartani a célbefogást. A lázadók meglógnak."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_LIST_3_text",
+    "Eltévedsz a ködben, és teljesen elveszted a tájékozódásodat. Időbe telik visszajutni a jeladóhoz. Valószínűleg a flottának is volt ideje közelebb nyomulni hozzád."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c1_choice",
+    "Maradj rejtve."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c1_text",
+    "Igyekszel a látóterükön kívül maradni. Kétled, hogy megláttak."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c2_choice",
+    "Készülj az üldözésükre!"
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c3_choice",
+    "(Fejlett érzékelők) Próbáld követni a nyomukat, miközben harcba indulsz."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c3_text",
+    "Amint meglátnak, menekülőre fogják. Kipréselsz mindent a hibásan működő érzékelőkből, és elég sokáig tudod követni őket ahhoz, hogy lőtávolba érj."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c4_choice",
+    "(Nagy hatótávú szkenner) Próbáld követni a nyomukat, miközben harcba indulsz."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c5_choice",
+    "(Életforma-szkenner) Kövesd őket az életjeleiket használva."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c5_text",
+    "Hasznosnak bizonyul, hogy hajókiegészítőd a ködben is képes követni az életjeleiket. Utoléred a hajót, és felkészülsz a harcra."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_text",
+    "Megpillantasz egy lázadó hajót az előtted húzódó ködben, és nem jelensz meg a radarjukon. Megpróbálsz harcba szállni velük?"
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_1_c1_choice",
+    "Készülj a harcra."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_1_c2_choice",
+    "(Hajtóművek) Adj teljes energiát a hajtóműveknek, hogy lehagyd őket."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_1_c2_text",
+    "Erős hajtóműveiddel eltávolodsz a hajótól, és végül lerázod a ködben."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_1_text",
+    "Azonnal beljebb osontok a felhők közé, de nem elég gyorsan. A lázadó észrevesz, és harcba indul ellened!"
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_2_text",
+    "Lekapcsolod a nem létfontosságú rendszereket, és besurransz a felhőbe. A hajó egyáltalán nem vett észre."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_3_text",
+    "A hajó észrevesz, és üldözőbe vesz. Néhány gyors manőverrel sikerül leráznod üldözőidet a felhők között. Arra számítasz azonban, hogy értesítették a flottát a helyzetedről."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_c1_choice",
+    "Támadd meg a hajót."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_c2_choice",
+    "Próbálj rejtve maradni."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_c3_choice",
+    "(Álcázás) Álcázd magad, hogy rejtve maradj."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_c3_text",
+    "Álcázórendszereddel észrevétlenül beljebb osontok a ködbe."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_text",
+    "Hajód meglehetősen messze bukkan fel a jeladótól. Egy közelben várakozó lázadó hajót látsz; kétségkívül a felkutatásodra állomásoztatták oda."
+  ],
+  [
+    "event_NEBULA_ROCK_RACIST_c1_choice",
+    "Távozz."
+  ],
+  [
+    "event_NEBULA_ROCK_RACIST_c2_choice",
+    "Visszataszító?! Fegyvereket élesíteni!"
+  ],
+  [
+    "event_NEBULA_ROCK_RACIST_c3_choice",
+    "(Kőlény legénységi tag) Ajánld fel, hogy kivezeted őket a ködből."
+  ],
+  [
+    "event_NEBULA_ROCK_RACIST_c3_text",
+    "A kőlények kelletlenül átadják neked a kormányuk vezérlését, te pedig a köd egy ritkább részébe irányítod őket. Nem tudják, mit gondoljanak, de azért átküldenek némi ellátmányt."
+  ],
+  [
+    "event_NEBULA_ROCK_RACIST_text",
+    "Egy közeli páncélozott kőlény szállítóhajó láthatóan eltévedt, de amikor megszólítod őket, gyanakvóvá válnak: „Bármilyen életforma is vagy, visszataszítónak találunk. Nem kérünk segítséget. Távozz. Most.”"
+  ],
+  [
+    "event_NEBULA_TRADER_c1_choice",
+    "Üzletelj."
+  ],
+  [
+    "event_NEBULA_TRADER_c2_choice",
+    "Ne foglalkozz vele."
+  ],
+  [
+    "event_NEBULA_TRADER_text",
+    "Nehéz megérteni, miért, de ez a jeladó láthatóan turistacélpont. A kis állomás egyik hajója üzletet ajánl."
+  ]
+]

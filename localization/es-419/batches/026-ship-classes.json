@@ -1,0 +1,446 @@
+[
+  [
+    "item_drones_title",
+    "Pieza de dron"
+  ],
+  [
+    "item_drones_desc",
+    "Permite desplegar los esquemas de drones que hayas encontrado. Cada despliegue cuesta una pieza de dron."
+  ],
+  [
+    "item_fuel_title",
+    "Combustible FTL"
+  ],
+  [
+    "item_fuel_desc",
+    "Alimenta tu motor FTL. Un salto por unidad de combustible."
+  ],
+  [
+    "item_missiles_title",
+    "Misil"
+  ],
+  [
+    "item_missiles_desc",
+    "Munición multipropósito para cualquier arma de misiles."
+  ],
+  [
+    "ship_ANAEROBIC_BOMBER_class",
+    "Bombardero lanius"
+  ],
+  [
+    "ship_ANAEROBIC_SCOUT_class",
+    "Explorador lanius"
+  ],
+  [
+    "ship_AUTO_ASSAULT_class",
+    "Asalto automático"
+  ],
+  [
+    "ship_AUTO_ASSAULT_DLC_class",
+    "Hackeador automático"
+  ],
+  [
+    "ship_AUTO_BASIC_class",
+    "Explorador automático"
+  ],
+  [
+    "ship_AUTO_BASIC_DLC_class",
+    "Sondeador automático"
+  ],
+  [
+    "ship_BOSS_1_class",
+    "Nave insignia rebelde"
+  ],
+  [
+    "ship_BOSS_1_EASY_class",
+    "Nave insignia rebelde"
+  ],
+  [
+    "ship_BOSS_1_EASY_DLC_class",
+    "Nave insignia rebelde"
+  ],
+  [
+    "ship_BOSS_1_HARD_class",
+    "Nave insignia rebelde"
+  ],
+  [
+    "ship_BOSS_1_HARD_DLC_class",
+    "Nave insignia rebelde"
+  ],
+  [
+    "ship_BOSS_1_NORMAL_class",
+    "Nave insignia rebelde"
+  ],
+  [
+    "ship_BOSS_1_NORMAL_DLC_class",
+    "Nave insignia rebelde"
+  ],
+  [
+    "ship_BOSS_2_class",
+    "Nave insignia rebelde"
+  ],
+  [
+    "ship_BOSS_2_EASY_class",
+    "Nave insignia rebelde"
+  ],
+  [
+    "ship_BOSS_2_EASY_DLC_class",
+    "Nave insignia rebelde"
+  ],
+  [
+    "ship_BOSS_2_HARD_class",
+    "Nave insignia rebelde"
+  ],
+  [
+    "ship_BOSS_2_HARD_DLC_class",
+    "Nave insignia rebelde"
+  ],
+  [
+    "ship_BOSS_2_NORMAL_class",
+    "Nave insignia rebelde"
+  ],
+  [
+    "ship_BOSS_2_NORMAL_DLC_class",
+    "Nave insignia rebelde"
+  ],
+  [
+    "ship_BOSS_3_class",
+    "Nave insignia rebelde"
+  ],
+  [
+    "ship_BOSS_3_EASY_class",
+    "Nave insignia rebelde"
+  ],
+  [
+    "ship_BOSS_3_EASY_DLC_class",
+    "Nave insignia rebelde"
+  ],
+  [
+    "ship_BOSS_3_HARD_class",
+    "Nave insignia rebelde"
+  ],
+  [
+    "ship_BOSS_3_HARD_DLC_class",
+    "Nave insignia rebelde"
+  ],
+  [
+    "ship_BOSS_3_NORMAL_class",
+    "Nave insignia rebelde"
+  ],
+  [
+    "ship_BOSS_3_NORMAL_DLC_class",
+    "Nave insignia rebelde"
+  ],
+  [
+    "ship_BOSS_DEMO_class",
+    "Nave insignia en construcción"
+  ],
+  [
+    "ship_BOSS_SPECIAL_class",
+    "Nave insignia en construcción"
+  ],
+  [
+    "ship_CRYSTAL_BOMBER_class",
+    "Bombardero cristal"
+  ],
+  [
+    "ship_CRYSTAL_BOMBER_DLC_class",
+    "Instigador cristal"
+  ],
+  [
+    "ship_CRYSTAL_SCOUT_class",
+    "Explorador cristal"
+  ],
+  [
+    "ship_CRYSTAL_SCOUT_DLC_class",
+    "Batidor cristal"
+  ],
+  [
+    "ship_DEFAULT_class",
+    "Portadrones rebelde"
+  ],
+  [
+    "ship_ENGI_BOMBER_class",
+    "Bombardero engi"
+  ],
+  [
+    "ship_ENGI_BOMBER_DLC_class",
+    "Nave de hackeo engi"
+  ],
+  [
+    "ship_ENGI_SCOUT_class",
+    "Explorador engi"
+  ],
+  [
+    "ship_ENGI_SCOUT_DLC_class",
+    "Batidor engi"
+  ],
+  [
+    "ship_FED_BOMBER_class",
+    "Bombardero de la Federación"
+  ],
+  [
+    "ship_FED_BOMBER_DLC_class",
+    "Nave de hackeo de la Federación"
+  ],
+  [
+    "ship_FED_BOMBER_PIRATE_class",
+    "Bombardero pirata"
+  ],
+  [
+    "ship_FED_BOMBER_PIRATE_DLC_class",
+    "Nave de hackeo pirata"
+  ],
+  [
+    "ship_FED_SCOUT_class",
+    "Explorador de la Federación"
+  ],
+  [
+    "ship_FED_SCOUT_DLC_class",
+    "Batidor de la Federación"
+  ],
+  [
+    "ship_FED_SCOUT_PIRATE_class",
+    "Explorador pirata"
+  ],
+  [
+    "ship_FED_SCOUT_PIRATE_DLC_class",
+    "Batidor pirata"
+  ],
+  [
+    "ship_IMPOSSIBLE_PIRATE_class",
+    "Pirata imposible"
+  ],
+  [
+    "ship_JELLY_BUTTON_class",
+    "Interceptor babosa"
+  ],
+  [
+    "ship_JELLY_BUTTON_DLC_class",
+    "Explorador babosa"
+  ],
+  [
+    "ship_JELLY_BUTTON_PIRATE_class",
+    "Interceptor pirata"
+  ],
+  [
+    "ship_JELLY_BUTTON_PIRATE_DLC_class",
+    "Explorador pirata"
+  ],
+  [
+    "ship_JELLY_CROISSANT_class",
+    "Crucero ligero babosa"
+  ],
+  [
+    "ship_JELLY_CROISSANT_DLC_class",
+    "Sondeador ligero babosa"
+  ],
+  [
+    "ship_JELLY_CROISSANT_PIRATE_class",
+    "Crucero ligero pirata"
+  ],
+  [
+    "ship_JELLY_CROISSANT_PIRATE_DLC_class",
+    "Sondeador ligero pirata"
+  ],
+  [
+    "ship_JELLY_TRUFFLE_class",
+    "Nave de asalto babosa"
+  ],
+  [
+    "ship_JELLY_TRUFFLE_DLC_class",
+    "Instigador babosa"
+  ],
+  [
+    "ship_JELLY_TRUFFLE_PIRATE_class",
+    "Nave de asalto pirata"
+  ],
+  [
+    "ship_JELLY_TRUFFLE_PIRATE_DLC_class",
+    "Instigador pirata"
+  ],
+  [
+    "ship_LONG_ELITE_HARD_class",
+    "Nave de élite rebelde"
+  ],
+  [
+    "ship_LONG_ELITE_MED_class",
+    "Nave de élite rebelde"
+  ],
+  [
+    "ship_MANTIS_BOMBER_class",
+    "Bombardero mantis"
+  ],
+  [
+    "ship_MANTIS_BOMBER_DLC_class",
+    "Agresor mantis"
+  ],
+  [
+    "ship_MANTIS_BOMBER_PIRATE_class",
+    "Bombardero pirata"
+  ],
+  [
+    "ship_MANTIS_BOMBER_PIRATE_DLC_class",
+    "Agresor pirata"
+  ],
+  [
+    "ship_MANTIS_FIGHTER_class",
+    "Caza mantis"
+  ],
+  [
+    "ship_MANTIS_FIGHTER_DLC_class",
+    "Nave de asalto mantis"
+  ],
+  [
+    "ship_MANTIS_FIGHTER_PIRATE_class",
+    "Caza pirata"
+  ],
+  [
+    "ship_MANTIS_FIGHTER_PIRATE_DLC_class",
+    "Nave de asalto pirata"
+  ],
+  [
+    "ship_MANTIS_SCOUT_class",
+    "Explorador mantis"
+  ],
+  [
+    "ship_MANTIS_SCOUT_DLC_class",
+    "Interceptor mantis"
+  ],
+  [
+    "ship_MANTIS_SCOUT_PIRATE_class",
+    "Explorador pirata"
+  ],
+  [
+    "ship_MANTIS_SCOUT_PIRATE_DLC_class",
+    "Interceptor pirata"
+  ],
+  [
+    "ship_REBEL_FAT_class",
+    "Portadrones rebelde"
+  ],
+  [
+    "ship_REBEL_FAT_DLC_class",
+    "Disruptor rebelde"
+  ],
+  [
+    "ship_REBEL_FAT_PIRATE_class",
+    "Portadrones pirata"
+  ],
+  [
+    "ship_REBEL_FAT_PIRATE_DLC_class",
+    "Disruptor pirata"
+  ],
+  [
+    "ship_REBEL_SKINNY_class",
+    "Caza rebelde"
+  ],
+  [
+    "ship_REBEL_SKINNY_DLC_class",
+    "Invasor rebelde"
+  ],
+  [
+    "ship_REBEL_SKINNY_ELITE_class",
+    "Caza de élite"
+  ],
+  [
+    "ship_REBEL_SKINNY_ELITE_DLC_class",
+    "Nave de asalto de élite"
+  ],
+  [
+    "ship_REBEL_SKINNY_PIRATE_class",
+    "Caza pirata"
+  ],
+  [
+    "ship_REBEL_SKINNY_PIRATE_DLC_class",
+    "Invasor pirata"
+  ],
+  [
+    "ship_REBEL_TRANSPORT_class",
+    "Transporte rebelde"
+  ],
+  [
+    "ship_ROCK_ASSAULT_class",
+    "Nave de asalto roca"
+  ],
+  [
+    "ship_ROCK_ASSAULT_DLC_class",
+    "Agresor roca"
+  ],
+  [
+    "ship_ROCK_ASSAULT_ELITE_class",
+    "Nave de asalto roca"
+  ],
+  [
+    "ship_ROCK_FIGHT_class",
+    "Caza roca"
+  ],
+  [
+    "ship_ROCK_FIGHT_DLC_class",
+    "Interceptor roca"
+  ],
+  [
+    "ship_ROCK_FIGHT_PIRATE_class",
+    "Caza pirata"
+  ],
+  [
+    "ship_ROCK_FIGHT_PIRATE_DLC_class",
+    "Interceptor pirata"
+  ],
+  [
+    "ship_ROCK_SCOUT_class",
+    "Explorador roca"
+  ],
+  [
+    "ship_ROCK_SCOUT_DLC_class",
+    "Investigador roca"
+  ],
+  [
+    "ship_ROCK_SCOUT_PIRATE_class",
+    "Explorador pirata"
+  ],
+  [
+    "ship_ROCK_SCOUT_PIRATE_DLC_class",
+    "Investigador pirata"
+  ],
+  [
+    "ship_TUTORIAL_PIRATE_class",
+    "Pirata"
+  ],
+  [
+    "ship_ZOLTAN_BOMBER_class",
+    "Bombardero de energía"
+  ],
+  [
+    "ship_ZOLTAN_BOMBER_DLC_class",
+    "Nave de hackeo de energía"
+  ],
+  [
+    "ship_ZOLTAN_BOMBER_PIRATE_class",
+    "Bombardero pirata"
+  ],
+  [
+    "ship_ZOLTAN_BOMBER_PIRATE_DLC_class",
+    "Nave de hackeo pirata"
+  ],
+  [
+    "ship_ZOLTAN_FIGHTER_class",
+    "Caza de energía"
+  ],
+  [
+    "ship_ZOLTAN_FIGHTER_DLC_class",
+    "Instigador de energía"
+  ],
+  [
+    "ship_ZOLTAN_FIGHTER_PIRATE_class",
+    "Caza pirata"
+  ],
+  [
+    "ship_ZOLTAN_FIGHTER_PIRATE_DLC_class",
+    "Instigador pirata"
+  ],
+  [
+    "ship_ZOLTAN_PEACE_class",
+    "Caza de energía"
+  ]
+]

@@ -1,0 +1,210 @@
+[
+  [
+    "event_FUEL_ON_SLUG_OVERPRICED_c1_choice",
+    "Koupit 5 paliva za 50 šrotu."
+  ],
+  [
+    "event_FUEL_ON_SLUG_OVERPRICED_c1_text",
+    "Obchodník vypadá zaskočeně. Máte dojem, že je to poprvé, co mu někdo tyto ceny skutečně zaplatil."
+  ],
+  [
+    "event_FUEL_ON_SLUG_OVERPRICED_c2_choice",
+    "Koupit 10 paliva za 95 šrotu. (NEJLEPŠÍ NABÍDKA!)"
+  ],
+  [
+    "event_FUEL_ON_SLUG_OVERPRICED_c3_choice",
+    "Vyjednávat."
+  ],
+  [
+    "event_FUEL_ON_SLUG_OVERPRICED_c3_text",
+    "Nabídnete rozumnější cenu, ale slimáka to rozzuří! Vyrazí do útoku!"
+  ],
+  [
+    "event_FUEL_ON_SLUG_OVERPRICED_text",
+    "Do dosahu skenerů vpluje mobilní palivový sklad slimáků. „Moje ceny jsssou férové, ale žádám jediné: neurážejte mě sssmlouváním!“ Prohlédnete si jeho ceník."
+  ],
+  [
+    "event_FUEL_SELLER_DISTRESS_c1_choice",
+    "Požádat o nouzový příděl paliva."
+  ],
+  [
+    "event_FUEL_SELLER_DISTRESS_c1_text",
+    "„Tato loď zaznamenala, že váš jednorázový bezplatný nouzový příděl paliva byl vyčerpán.“"
+  ],
+  [
+    "event_FUEL_SELLER_DISTRESS_c2_choice",
+    "Koupit 5 paliva za 20 šrotu."
+  ],
+  [
+    "event_FUEL_SELLER_DISTRESS_c2_text",
+    "„Automatické doplnění paliva dokončeno.“"
+  ],
+  [
+    "event_FUEL_SELLER_DISTRESS_c3_choice",
+    "Koupit 2 paliva za 8 šrotu."
+  ],
+  [
+    "event_FUEL_SELLER_DISTRESS_c4_choice",
+    "Zaútočit na automatickou loď."
+  ],
+  [
+    "event_FUEL_SELLER_DISTRESS_text",
+    "Přiletí malá loď se zprávou: „Tato automatická loď poskytne služby doplnění paliva po dokončení platby. Bezplatné palivo je dostupné pouze v nouzi.“"
+  ],
+  [
+    "event_FUEL_TRADER_DISTRESS_c1_choice",
+    "S radostí obchodovat."
+  ],
+  [
+    "event_FUEL_TRADER_DISTRESS_c2_choice",
+    "Zdvořile odmítnout."
+  ],
+  [
+    "event_FUEL_TRADER_PT2_1_c1_choice",
+    "Přijmout nabídku."
+  ],
+  [
+    "event_FUEL_TRADER_PT2_1_text",
+    "Odpoví: „Když vidíme, že jste v nouzi, byl by pro vás přijatelný tento obchod?“"
+  ],
+  [
+    "event_FUEL_TRADER_PT2_1_c2_choice",
+    "Znovu odmítnout."
+  ],
+  [
+    "event_FUEL_TRADER_PT2_2_c2_choice",
+    "Znovu odmítnout."
+  ],
+  [
+    "event_FUEL_TRADER_PT2_2_c2_text",
+    "Jejich kapitán ukončí spojení a loď se bez dalšího slova připraví k odskoku."
+  ],
+  [
+    "event_FUEL_TRADER_PT2_2_text",
+    "„Víte, já to nedělám pro charitu,“ řekne jejich kapitán. „Tohle je jediná další možnost, jak se se svým palivem rozloučím.“"
+  ],
+  [
+    "event_FUEL_TRADER_PT2_3_text",
+    "Než odskáčou pryč, jejich kapitán řekne: „Je mi líto, ale jinak vám pomoci nemůžeme.“"
+  ],
+  [
+    "event_FUEL_TRADER_PT3_1_text",
+    "Slitují se nad vámi a nabídnou vám trochu paliva zdarma."
+  ],
+  [
+    "event_FUEL_TRADER_PT3_2_text",
+    "Ukončí rozhovor a připraví se k odskoku."
+  ],
+  [
+    "event_FUEL_TRADER_c1_choice",
+    "S radostí obchodovat."
+  ],
+  [
+    "event_FUEL_TRADER_c2_choice",
+    "Zdvořile odmítnout."
+  ],
+  [
+    "event_NO_FUEL_FLEET_DLC_text",
+    "Osoba u kormidla obratně uhýbá dělostřelecké palbě okolní flotily, zatímco se snažíte vymyslet, jaký vlastně máte plán... Jedna z mnoha blížících se stíhaček se dostane na dostřel a skenery zjistí, že má přebytečné palivo. Třeba to ještě zvládnete."
+  ],
+  [
+    "event_NO_FUEL_FLEET_text",
+    "Povstalecká flotila vás dostihla. V jedné z bližších stíhaček zachytíte značné zásoby paliva a vyrazíte do útoku. Třeba to ještě zvládnete."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_1_text",
+    "Do soustavy přiletí loď uprchlíků prchajících před povstaleckým postupem. Zachytila váš nouzový maják. Přestože nemá mnoho paliva nazbyt, pozná, že patříte k Federaci, a nabídne vám podíl ze zbývajícího paliva."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_c1_choice",
+    "Vyměnit trochu šrotu za palivo."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_c1_text",
+    "Uprchlíci vám poděkují za díly a ochotně předají tolik potřebné palivo. Popřejí vám štěstí na misi a vyjádří podporu Federaci."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_c2_c1_choice",
+    "Přijmout."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_c2_c2_choice",
+    "Odmítnout."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_c2_choice",
+    "(Engi v posádce) Vyjednat výhodnější obchod."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_c2_text",
+    "Váš engi analyzuje skeny rozsáhlého poškození jejich trupu a vypočítá možné náklady na opravy. Uprchlíci brblají a protestují, ale nakonec připustí, že opravy potřebují víc než přebytečné palivo, a nabídnou výhodnější obchod."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_c3_choice",
+    "Odmítnout jejich nabídku."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_c4_choice",
+    "Bezbranní uprchlíci jsou snadný cíl. Zaútočit na ně."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_c4_text",
+    "Jakmile zapnete zbraně, zpanikaření uprchlíci se okamžitě vzdají. Výměnou za život vám předají palivo a těch pár dalších zásob, které jim zbývají."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_DAMAGED_text",
+    "Do soustavy přiletí loď uprchlíků prchajících před povstaleckým postupem. Zachytila váš nouzový maják. Nemá sice mnoho paliva nazbyt, ale její trup vypadá poškozeně. Nutně potřebuje šrot a je ochotná za něj palivo vyměnit."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_FRIENDLY_text",
+    "Do soustavy přiletí loď uprchlíků prchajících před povstaleckým postupem. Zřejmě ji překvapí, že jste uvízli, a přizná, že vás z dálky sledovala v naději, že ji zavedete do federačního prostoru. Přestože nemá mnoho paliva nazbyt, pozná, že patříte k Federaci, a nabídne vám podíl ze zbývajícího paliva."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_PIRATE_ACCEPT_1_text",
+    "Loď uprchlíků provede výměnu a popřeje vám štěstí na misi."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_PIRATE_ACCEPT_2_text",
+    "Po výměně zásob loď náhle zapne systémy a zaútočí. Je to pirátská loď!"
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_PIRATE_REJECT_1_text",
+    "Uprchlíci se omluví, ale své palivo potřebují. Popřejí vám štěstí a pak zmizí ze soustavy."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_PIRATE_REJECT_2_text",
+    "Uprchlíci vycítí vaše váhání, přesto vám dají malé množství paliva. Varují vás, abyste sektor co nejrychleji opustili, než ho obsadí Povstalci. Pak odskáčou a zmizí neznámo kam."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_PIRATE_REJECT_3_text",
+    "Loď uprchlíků si vaše váhání vyloží jako slabost a náhle se naježí zbraněmi. Je to pirátská loď a myslí si, že našla snadnou kořist!"
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_PIRATE_c1_choice",
+    "Nabídnout rakety výměnou za palivo."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_PIRATE_c2_choice",
+    "Odmítnout jejich nabídku."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_PIRATE_text",
+    "Do soustavy přiletí loď uprchlíků prchajících před povstaleckým postupem. Zachytila váš nouzový maják. Přestože nemá mnoho paliva nazbyt, nutně potřebuje výzbroj a je ochotná za ni obchodovat."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_REFUSE_1_text",
+    "Loď uprchlíků ukončí spojení a bez dalšího slova odskáče ze soustavy. Galaktická obdoba toho, když se k vám někdo otočí zády."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_REFUSE_2_c1_choice",
+    "Přijmout."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_REFUSE_2_c2_choice",
+    "Znovu odmítnout jejich nabídku."
+  ],
+  [
+    "event_NO_FUEL_REFUGEE_REFUSE_2_text",
+    "Vaše odmítnutí přivede uprchlíky k zoufalství. Jejich trup je zřejmě ještě poškozenější, než se zprvu zdálo. Téměř prosí a nabídnou výhodnější obchod než předtím."
+  ]
+]

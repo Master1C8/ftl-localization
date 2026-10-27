@@ -1,0 +1,178 @@
+[
+  [
+    "name_Translator",
+    "Phiên Dịch"
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_ASK_1_c1_choice",
+    "Cho họ 30 phế liệu."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_ASK_1_c1_text",
+    "Bạn thả vật liệu ra ngoài cửa khóa khí; các Lanius nhanh chóng thu lấy rồi bắt đầu nung chảy. Biết ơn sự giúp đỡ của bạn, họ gửi sang một thiết bị bổ trợ tàu."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_ASK_1_c2_choice",
+    "Rời đi."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_ASK_1_text",
+    "Sau một thông điệp dài, máy dịch chỉ bật ra được: \"nguy cấp... phải... kim loại...\" Bạn chỉ có thể đoán rằng họ đang rất cần phế liệu."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_ASK_2_text",
+    "Bạn bắt đầu gửi lời nhắn cho con tàu, nhưng nó nhanh chóng cấp điện cho vũ khí để phòng thủ. Có vẻ nó vẫn hoạt động hoàn toàn bình thường và đang muốn gây chiến!"
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_LEAVE_1_text",
+    "Bạn chuẩn bị nhảy sớm nhất có thể. Bạn không muốn còn ở đây nếu họ làm hỏng điểm hiệu này."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_LEAVE_4_text",
+    "Bạn chuẩn bị nhảy nhưng bất ngờ khi con tàu Lanius rời điểm hiệu và tiến về phía bạn. Có vẻ nó vẫn hoạt động hoàn toàn bình thường!"
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_SCRAP_1_text",
+    "Bạn thả vật liệu ra ngoài cửa khóa khí; các Lanius nhanh chóng thu lấy rồi bắt đầu nung chảy. Biết ơn sự giúp đỡ của bạn, họ gửi sang một thiết bị bổ trợ tàu."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_SCRAP_2_text",
+    "Bạn thả phế liệu ra ngoài cửa khóa khí, và họ tham lam thu lấy. Ngay sau đó, động cơ đẩy của họ chập chờn bật lên, rồi họ cấp điện cho vũ khí. Có vẻ bạn vẫn chưa thỏa mãn được cơn khát kim loại của họ!"
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c1_choice",
+    "Hỏi xem họ có cần giúp đỡ không."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c2_choice",
+    "Gửi cho họ 30 phế liệu."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c3_choice",
+    "Rời đi."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c4_c1_choice",
+    "Cho họ 30 phế liệu."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c4_c1_text",
+    "Bạn thả vật liệu ra ngoài cửa khóa khí; các Lanius nhanh chóng thu lấy rồi bắt đầu nung chảy. Biết ơn sự giúp đỡ của bạn, họ gửi sang một thiết bị bổ trợ tàu."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c4_c2_choice",
+    "Cho họ 6 tên lửa."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c4_c3_choice",
+    "Cho họ 6 linh kiện drone."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c4_c4_choice",
+    "Từ chối."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c4_choice",
+    "(Thủy Thủ Lanius) Hỏi xem họ có cần giúp đỡ không."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c4_text",
+    "Sau một lúc, bạn được biết tàu của họ bị hư hại và không thể sửa chữa vì thiếu kim loại. Họ đề nghị đổi một món trang bị trên tàu lấy phế liệu hoặc vật liệu hữu dụng khác."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c5_choice",
+    "(Drone Sửa Thân Tàu) Gửi một drone sang giúp."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_c5_text",
+    "Ngay khi drone đến gần, một Lanius dùng một loại thiết bị cơ động ngoài không gian tóm lấy nó và lập tức tháo ra lấy kim loại. Bạn chuẩn bị giao chiến, nhưng có vẻ họ lại rất biết ơn hành động này. Họ bắt đầu dùng kim loại sửa các bộ phận trọng yếu của tàu. Theo những gì bạn hiểu được qua máy dịch, dường như một thành viên thủy thủ đoàn của họ muốn gia nhập tàu bạn."
+  ],
+  [
+    "event_LANIUS_BEACON_EATER_text",
+    "Bạn phát hiện một con tàu hư hại đang ghép vào điểm hiệu nhảy. Có vẻ các Lanius đang hấp thụ kim loại từ điểm hiệu, có nguy cơ phá hủy nó và khiến chính họ mắc kẹt."
+  ],
+  [
+    "event_LANIUS_CIVILIAN_c1_choice",
+    "Tấn công tàu Lanius."
+  ],
+  [
+    "event_LANIUS_CIVILIAN_c1_text",
+    "Bạn nạp vũ khí, nhanh chóng thu hút sự chú ý của con tàu Lanius."
+  ],
+  [
+    "event_LANIUS_CIVILIAN_c2_choice",
+    "Tránh cuộc xung đột."
+  ],
+  [
+    "event_LANIUS_CIVILIAN_c2_text",
+    "Đáng tiếc, nhiệm vụ của bạn không phải là cứu tất cả những ai chịu ảnh hưởng của cuộc chiến này hay cuộc xâm lăng của Lanius."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_LANIUS_1_text",
+    "Sau một cuộc trao đổi mà máy dịch của bạn không hiểu nổi, tàu địch ngắt điện vũ khí. Bạn được biết thủy thủ của mình đã nhắc họ nhớ thành công về văn bản hứa không đụng tới tài sản của các sinh vật ngoài hành tinh có tri giác. Nếu đó là quy tắc phổ biến của loài này thì có vẻ nhiều cá thể không tán thành nó. Giờ đã an toàn, bạn thử gọi con tàu dân sự."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_LANIUS_2_text",
+    "Con tàu từ chối mọi cuộc gọi, kể cả từ đồng loại. Có vẻ nó đã hoàn toàn bất tuân mọi quy tắc. Bạn chưa kịp phản ứng thì nó đã bắt đầu nhắm vào tàu bạn. Chuẩn bị chiến đấu."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_c1_choice",
+    "Giao chiến với tàu Lanius."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_c1_text",
+    "Bạn tiến tới đánh chặn con tàu. Phát hiện mối đe dọa lớn hơn, các Lanius chuẩn bị chiến đấu."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_c2_choice",
+    "Tránh cuộc xung đột."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_c2_text",
+    "Thủy thủ đoàn có vẻ không vui khi bỏ mặc dân thường chịu số phận như vậy, nhưng bạn cố thuyết phục họ vì lợi ích lớn hơn. Tuy nhiên, bạn không nói ra những day dứt của chính mình."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_c3_choice",
+    "(Thủy Thủ Lanius) Nhờ thủy thủ của bạn khiển trách thuyền trưởng của họ."
+  ],
+  [
+    "event_LANIUS_DISTRESS_FIGHT_text",
+    "Ngay khi đến điểm hiệu, bạn thực hiện một lần quét tầm ngắn. Tín hiệu dường như phát ra từ một tàu dân sự nhỏ đang bị tàu Lanius bắn phá. Không phải Lanius nào cũng bằng lòng với việc chỉ thu gom xác tàu từ các trận chiến trước."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_LIST_1_text",
+    "Bạn cố hết sức truyền đạt rằng hạm đội Nổi Dậy đang đến có vô số tàu tự động đi trinh sát cho họ. Tuy nhiên, hoặc thiết bị dịch đã thất bại, hoặc các Lanius đơn giản là không quan tâm. Họ ngắt kênh liên lạc rồi tiếp tục hấp thụ những con tàu."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_LIST_2_text",
+    "Bạn cố hết sức truyền đạt rằng hạm đội Nổi Dậy đang đến có vô số tàu tự động đi trinh sát cho họ. Bạn không chắc họ có hiểu lầm không, nhưng dường như họ cười nhạo đề xuất của bạn. Hầu hết các tàu tiếp tục công việc, nhưng một chiếc tiến tới giao chiến với bạn."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_LIST_3_text",
+    "Bạn cố hết sức truyền đạt rằng hạm đội Nổi Dậy đang đến có vô số tàu tự động đi trinh sát cho họ. Các Lanius cảm ơn bạn về thông tin rồi chuẩn bị nhảy về hướng bạn vừa tới. Hy vọng việc đó sẽ làm chậm hạm đội. Bạn thu gom phế liệu từ những gì còn lại của trạm Nổi Dậy."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_c1_choice",
+    "Thử lợi dụng họ để làm chậm Quân Nổi Dậy."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_c2_choice",
+    "Để họ yên."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_c2_text",
+    "Bạn quyết định tốt hơn hết là để họ yên."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_c3_choice",
+    "(Thủy Thủ Lanius) Thử lợi dụng họ để làm chậm Quân Nổi Dậy."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_c3_text",
+    "Thủy thủ của bạn kể cho họ về hạm đội đang đến và số lượng tàu tự động được dùng để trinh sát phía trước. Họ cảm ơn bạn về thông tin rồi chuẩn bị nhảy về hướng bạn vừa tới. Hy vọng việc đó sẽ làm chậm hạm đội. Bạn thu gom phế liệu từ những gì còn lại của trạm Nổi Dậy."
+  ],
+  [
+    "event_LANIUS_GROUP_AUTO_text",
+    "Bạn thấy một số tàu Lanius đang hấp thụ một căn cứ tiền phương Nổi Dậy cùng các tàu trinh sát tự động. Họ có vẻ không hung hăng. Có lẽ ham muốn kim loại của họ sẽ có ích?"
+  ]
+]

@@ -1,0 +1,254 @@
+[
+  [
+    "tooltip_oxygen",
+    "Zuurstof: vult de zuurstofvoorraad van het schip aan."
+  ],
+  [
+    "tooltip_doors",
+    "Deuren: maakt het openen en sluiten van deuren op afstand mogelijk."
+  ],
+  [
+    "tooltip_doors_touch",
+    "Deuren: maakt het openen en sluiten van deuren op afstand mogelijk. Tik op afzonderlijke deuren in je schip of sleep over meerdere deuren om ze te openen of te sluiten."
+  ],
+  [
+    "tooltip_shields",
+    "Schilden: houdt schilden in stand die projectielen tegenhouden. Bemanning verhoogt de oplaadsnelheid van de schilden."
+  ],
+  [
+    "tooltip_pilot",
+    "Besturing: vereist een bemanningslid om in gevechten te ontwijken of te springen."
+  ],
+  [
+    "tooltip_engines",
+    "Motoren: laadt de FTL-aandrijving op en maakt ontwijken mogelijk. Bemanning verhoogt de ontwijkingskans."
+  ],
+  [
+    "tooltip_sensors",
+    "Sensoren: biedt zicht op alle kamers en informatie over vijandelijke schepen."
+  ],
+  [
+    "tooltip_medbay",
+    "Ziekenboeg: geneest bemanningsleden in de ziekenboeg"
+  ],
+  [
+    "tooltip_weapons",
+    "Wapens: klik op een wapen om het op te laden en af te vuren. Bemanning verkort de oplaadtijd."
+  ],
+  [
+    "tooltip_weapons_touch",
+    "Wapens: tik op een wapen om het op te laden en af te vuren. Bemanning verkort de oplaadtijd."
+  ],
+  [
+    "tooltip_drones",
+    "Drones: voorziet automatische robots voor aanval en verdediging van stroom."
+  ],
+  [
+    "tooltip_teleporter",
+    "Teleporter: stuur bemanningsleden uit de teleporterruimte om vijandelijke schepen te enteren."
+  ],
+  [
+    "tooltip_cloaking",
+    "Verhulling: verdwijn gedeeltelijk naar een andere dimensie, met +60 ontwijkingskans. Het opladen en richten van vijandelijke wapens wordt tijdelijk gestopt."
+  ],
+  [
+    "tooltip_artillery",
+    "Artillerie: vuurt automatisch een straal af die 1 schade aanricht en alle schilden doorboort."
+  ],
+  [
+    "tooltip_powerTotal",
+    "Reactor: ongebruikte reactorenergie die beschikbaar is om je systemen van stroom te voorzien."
+  ],
+  [
+    "tooltip_battery",
+    "Batterij: activeer om tijdelijk meer reactorstroom beschikbaar te maken."
+  ],
+  [
+    "tooltip_clonebay",
+    "Kloonruimte: kloont elk gestorven bemanningslid automatisch."
+  ],
+  [
+    "tooltip_mind",
+    "Gedachtencontrole: verander vijanden tijdelijk in bondgenoten."
+  ],
+  [
+    "tooltip_hacking",
+    "Hacken: sluit een systeemkamer af, verstoort het systeem periodiek en verdooft de bemanning."
+  ],
+  [
+    "tooltip_oxygen_enemy",
+    "Zuurstof: vult de zuurstofvoorraad van het vijandelijke schip aan."
+  ],
+  [
+    "tooltip_doors_enemy",
+    "Deuren: voedt vijandelijke pantserdeuren, die enterende bemanning vertragen."
+  ],
+  [
+    "tooltip_shields_enemy",
+    "Schilden: voedt de schilden van de vijand die projectielen tegenhouden."
+  ],
+  [
+    "tooltip_pilot_enemy",
+    "Besturing: als dit systeem werkt en er een bemanningslid aanwezig is, kan de vijand je schoten ontwijken."
+  ],
+  [
+    "tooltip_engines_enemy",
+    "Motoren: laadt de vijandelijke FTL-aandrijving op en maakt ontwijken mogelijk."
+  ],
+  [
+    "tooltip_sensors_enemy",
+    "Sensoren: heeft geen functie voor de vijand."
+  ],
+  [
+    "tooltip_medbay_enemy",
+    "Ziekenboeg: geneest vijandelijke bemanningsleden."
+  ],
+  [
+    "tooltip_weapons_enemy",
+    "Wapens: voorziet de wapens van de vijand van stroom."
+  ],
+  [
+    "tooltip_weapons_touch_enemy",
+    "Wapens: voorziet de wapens van de vijand van stroom. Vernietig het systeem om te voorkomen dat ze vuren."
+  ],
+  [
+    "tooltip_drones_enemy",
+    "Drones: voorziet de drones van de vijand van stroom. Vernietig het systeem om ze uit te schakelen."
+  ],
+  [
+    "tooltip_teleporter_enemy",
+    "Teleporter: hiermee teleporteert de vijand indringers naar je schip."
+  ],
+  [
+    "tooltip_cloaking_enemy",
+    "Verhulling: tijdens gebruik kunnen je wapens niet opladen en wordt de ontwijkingskans van de vijand met 60 verhoogd."
+  ],
+  [
+    "tooltip_artillery_enemy",
+    "Artillerie: voorziet één krachtig wapen van stroom."
+  ],
+  [
+    "tooltip_battery_enemy",
+    "Batterij: geeft de vijand tijdelijk stroom."
+  ],
+  [
+    "tooltip_clonebay_enemy",
+    "Kloonruimte: kloont automatisch alle bemanningsleden die je doodt, zodat ze opnieuw kunnen vechten!"
+  ],
+  [
+    "tooltip_mind_enemy",
+    "Gedachtencontrole: kan tijdelijk de controle over je bemanning overnemen. Vernietig het systeem om dit te voorkomen."
+  ],
+  [
+    "tooltip_hacking_enemy",
+    "Hacken: lanceert een hackdrone die een systeem tijdelijk kan uitschakelen."
+  ],
+  [
+    "tooltip_hull",
+    "Huidige rompintegriteit. Als die tot nul daalt, wordt het schip vernietigd."
+  ],
+  [
+    "tooltip_droneCount",
+    "Aantal droneonderdelen. Het inzetten van een drone kost één droneonderdeel."
+  ],
+  [
+    "tooltip_fuelCount",
+    "Hoeveelheid brandstof. Elke sprong verbruikt één brandstofeenheid."
+  ],
+  [
+    "tooltip_missileCount",
+    "Aantal raketten. Sommige wapens verbruiken één raket wanneer ze worden afgevuurd."
+  ],
+  [
+    "tooltip_scrapCount",
+    "Huidige hoeveelheid schroot"
+  ],
+  [
+    "tooltip_FTLButton",
+    "Opent de sterrenkaart om een spronglocatie te kiezen."
+  ],
+  [
+    "tooltip_jump_noPiloting",
+    "Je besturingssysteem moet werken om te kunnen springen."
+  ],
+  [
+    "tooltip_jump_noCrew",
+    "Er moet een bemanningslid bij de besturing zijn om te kunnen springen."
+  ],
+  [
+    "tooltip_jump_noEngines",
+    "Je motorensysteem moet werken om te kunnen springen."
+  ],
+  [
+    "tooltip_jump_noFuel",
+    "Je kunt niet springen zonder brandstof."
+  ],
+  [
+    "tooltip_shieldDisplay",
+    "Huidige schildstatus."
+  ],
+  [
+    "tooltip_evadeDisplay",
+    "Ontwijkingskans: de procentuele kans dat inkomende schoten je schip missen. Wordt bepaald door het stroomniveau van je motoren."
+  ],
+  [
+    "tooltip_oxygenDisplay",
+    "Zuurstof: het gemiddelde zuurstofniveau in je schip. De meeste bemanningsleden hebben zuurstof nodig om te leven. Je zuurstofsysteem vult dit aan als het stroom krijgt."
+  ],
+  [
+    "tooltip_energyShieldDisplay",
+    "Zoltan-energieschild: houdt inkomende schade van elk wapentype volledig tegen."
+  ],
+  [
+    "tooltip_asteroids",
+    "Je bevindt je in een asteroïdenveld. Asteroïden zullen je schip van tijd tot tijd raken."
+  ],
+  [
+    "tooltip_sun",
+    "Je bent te dicht bij een ster. Zonnevlammen zullen je schip in brand zetten. Schilden verminderen het effect."
+  ],
+  [
+    "tooltip_nebula",
+    "Je bevindt je in een nevel. Je sensoren werken niet, maar de Rebellenvloot rukt langzamer naar je op."
+  ],
+  [
+    "tooltip_storm",
+    "In dit deel van de nevel woedt een plasmastorm. Je hoofdreactor kan maar op halve capaciteit werken."
+  ],
+  [
+    "tooltip_pulsar",
+    "Je bent dicht bij een pulsar. Periodieke golven elektromagnetische energie zullen je systemen verstoren."
+  ],
+  [
+    "tooltip_PDS_FLEET",
+    "De antischeepsbatterijen van de vloot richten op je."
+  ],
+  [
+    "tooltip_PDS_PLAYER",
+    "Een antischeepsbatterij op de planeet richt op je."
+  ],
+  [
+    "tooltip_PDS_ENEMY",
+    "Een antischeepsbatterij op de planeet richt op je vijanden."
+  ],
+  [
+    "tooltip_PDS_ALL",
+    "Een antischeepsbatterij op de planeet beschiet alle schepen in het gebied."
+  ],
+  [
+    "tooltip_map_wait",
+    "Wacht tot er hulp komt."
+  ],
+  [
+    "tooltip_map_distress",
+    "Het inschakelen van het noodbaken kan de kans vergroten dat je wordt gevonden, maar wie je als eerste vindt, is niet te zeggen."
+  ],
+  [
+    "tooltip_rename",
+    "Klik om de naam te wijzigen"
+  ],
+  [
+    "tooltip_subsystems",
+    "Subsystemen krijgen gratis stroom zolang ze werken."
+  ]
+]

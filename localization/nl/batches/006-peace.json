@@ -1,0 +1,182 @@
+[
+  [
+    "name_Envoy",
+    "Gezant"
+  ],
+  [
+    "text_REBEL_1",
+    "Je schip wordt opgeroepen. \"Eindelijk hebben we je gevonden. Maak je klaar om te sterven!\""
+  ],
+  [
+    "text_REBEL_10",
+    "Een Rebellenschip bewaakt dit baken. Je beveelt een achtervolgingskoers en maakt je klaar om er weer eentje af te strepen."
+  ],
+  [
+    "text_REBEL_2",
+    "Een klein Rebellenschip ligt aangemeerd bij een klein station. Je probeert onopgemerkt te blijven, maar het ziet je. Schakel de wapens in!"
+  ],
+  [
+    "text_REBEL_3",
+    "Een Rebellenschip patrouilleert in deze regio. Zodra je aankomt, zet het de aanval in."
+  ],
+  [
+    "text_REBEL_4",
+    "Een Rebellenschip roept je op: \"Federatiegespuis! Hier hebben we lang op gewacht!\""
+  ],
+  [
+    "text_REBEL_5",
+    "Je ontvangt een transmissie: \"Sorry, kapitein, dit is niets persoonlijks, maar we voeren onze bevelen uit.\" De wapens van het Rebellenschip worden geactiveerd."
+  ],
+  [
+    "text_REBEL_6",
+    "Tegen de tijd dat je het Rebellenschip achter het baken opmerkt, is het te laat om een gevecht te vermijden."
+  ],
+  [
+    "text_REBEL_7",
+    "Een Rebellenschip roept je op. \"We hebben geen oorlog gevoerd om één Federatieschip onze dromen van een beter sterrenstelsel te laten vernietigen!\" Hij vergrendelt zijn wapens op je."
+  ],
+  [
+    "text_REBEL_8",
+    "Een Rebellenschip komt voorzichtig dichterbij. \"Persoonlijk\", zegt de kapitein, \"was ik bij de Federatie gebleven. Maar ik ben een soldaat, kapitein, en zonder oorlog om in te vechten ben ik nutteloos. Activeer je schilden!\""
+  ],
+  [
+    "text_REBEL_9",
+    "Je wordt opgeroepen door een Rebellenschip: \"Als de opstand voorbij is, zul je zien wat voor veiligere wereld wij brengen. Nou ja, jij niet, maar je snapt wat ik bedoel.\" Ze maken hun wapens gereed."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_deadCrew_text",
+    "Je begint hun schip te strippen en vindt niets dat erop wijst dat ze een andere dan een vreedzame missie hadden. Misschien was je te overhaast."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_destroyed_text",
+    "Terwijl je het puin doorzoekt, kun je een licht schuldgevoel niet onderdrukken. Het was waarschijnlijk een val... toch?"
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c1_choice",
+    "Maak ze af."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c1_text",
+    "Je zet de aanval voort."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c2_choice",
+    "Laat ze gaan."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c2_text",
+    "Je schakelt je wapens uit en na een tijdje sukkelt het schip langzaam weg. Ze weigeren alle communicatie. Je kunt een licht schuldgevoel niet onderdrukken."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_text",
+    "Ze bieden duidelijk geen weerstand. Weet je zeker dat je ze wilt vernietigen?"
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK2_destroyed_text",
+    "Je verslaat je aanvaller, maar het vredesschip is in de verwarring weggesprongen."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c1_choice",
+    "Val aan."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c1_text",
+    "Je schakelt je wapens in en maakt je klaar voor het gevecht."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_c1_choice",
+    "Het sterrenstelsel is enorm. Je kunt elders een plek voor je idealen vinden zonder deze verwoesting aan te richten."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_c1_text",
+    "\"Nee! Wij laten ons niet naar de uithoeken van de ruimte verbannen omdat we niet in jullie 'Federatie-idealen' passen!\" Ze vallen aan."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_c2_choice",
+    "Echte vooruitgang is alleen zonder bloedvergieten te bereiken."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_c2_text",
+    "Plotseling verdwijnen alle tekenen van het Rebellenschip en verschijnt er een Zoltan-vloot om je schip heen. De kapitein van het schip dat je eerder ontmoette, materialiseert op je brug."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_choice",
+    "\"Misschien kunnen we onze idealen zonder oorlog met elkaar verzoenen?\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_text",
+    "\"Onze idealen verschillen te veel om zo gemakkelijk te verzoenen. Denk je dat dit anders kan eindigen dan in oorlog?\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c2_choice",
+    "\"Geef je over. Jullie uiteindelijke vernietiging is onvermijdelijk. We hebben al tientallen vernietigde Rebellen achter ons gelaten.\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c2_text",
+    "Ze verbreken de verbinding en vallen onmiddellijk aan."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c3_choice",
+    "\"Jullie opstand kost miljoenen levens. Jullie overtuigingen verdelen het sterrenstelsel. Eenheid is de enige optie!\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c3_text",
+    "\"In de zwakke Federatie worden mensen als 'gelijken' van buitenaardse wezens behandeld. Het offeren van MILJARDEN buitenaardse of menselijke levens is gerechtvaardigd als we daardoor ons volledige potentieel bereiken!\" Ze vallen aan."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_choice",
+    "Probeer ze op te roepen."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_text",
+    "Ze openen een verbinding: \"Ik kan me niet voorstellen dat je iets kunt zeggen om jezelf te redden. De opstand moet iedereen vernietigen die nog trouw is aan de achterhaalde Federatie.\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_text",
+    "Je komt aan op de locatie die de vredelievende Zoltan opgaven, maar het enige in de buurt is een Rebellenschip dat snel naderbij komt! \"We hebben je gevonden! Deze keer kom je niet weg!\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_ATTACK_1_text",
+    "Je laadt je wapens op, al zal dit weinig moeite kosten."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_ATTACK_2_text",
+    "Net wanneer je je klaarmaakt om aan te vallen, detecteer je vlakbij een sprongsignatuur. Een Zoltan-verdedigingsschip komt ze te hulp!"
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_REWARD_1_text",
+    "\"Hoewel je methoden grof en beslist ineffectief zijn, is het duidelijk dat je onze vorige ontmoeting ter harte hebt genomen. Als je schip de bereidheid van de Federatie om zich aan te passen vertegenwoordigt, zullen wij doen wat we kunnen om haar strijd te steunen. Deze technologie zou je missie moeten helpen.\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_REWARD_2_text",
+    "\"Hoewel je methoden grof en beslist ineffectief zijn, is het duidelijk dat je onze vorige ontmoeting ter harte hebt genomen. Als je schip de bereidheid van de Federatie om zich aan te passen vertegenwoordigt, zullen wij doen wat we kunnen om haar strijd te steunen. Ik zal persoonlijk helpen.\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c1_choice",
+    "Val ze aan."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c2_c1_text",
+    "Ze sluiten af: \"Verspreid alsjeblieft de boodschap van verlichting onder hen die haar nog niet hebben gehoord. Neem daarna contact op met onze broeders.\" Ze sturen de coördinaten van hun zogenaamde \"broeders\"."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c2_choice",
+    "Laat ze uitpraten."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c2_text",
+    "Ze gaan verder. \"We vatten je stilte op als geïnteresseerde bezinning.\" Ze praten uitgebreid over vrede en harmonie, maar ofwel gaat het je eenvoudige verstand te boven, ofwel is het allemaal onzin."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c3_choice",
+    "Vertrek."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c3_text",
+    "Het sterrenstelsel is in oorlog; er is geen tijd voor gepraat over vrede. Je laat hun oproepen onbeantwoord en laadt de sprongaandrijving op."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_text",
+    "Een ongewapend Zoltan-transportschip beweegt langzaam naar het baken hier. Ze roepen je op: \"Dit is een Zoltan-vredesdelegatie. We hebben geen wapens of schilden en vertrouwen op de genade van anderen om onze boodschap over te brengen.\""
+  ]
+]

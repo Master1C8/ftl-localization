@@ -1,0 +1,182 @@
+[
+  [
+    "event_FLOATING_CARGO_LIST_4_text",
+    "Subes la carga a bordo. Antes de que puedas abrirla, una nave pirata sale de su escondite y se lanza al ataque. Al mismo tiempo, las cajas se abren de golpe. ¡Intrusos a bordo!"
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_1_text",
+    "La carga no parece contener nada de mucho interés. Recuperas algo de chatarra de la nave destruida."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_2_text",
+    "Tus sensores avanzados logran atravesar la barrera protectora y escanear la carga. ¡Parece estar llena de suministros militares! Tomas todo lo que puedes usar."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_c1_choice",
+    "Destruir las cajas para evitar que otra nave caiga en la trampa."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_c1_text",
+    "Disparas a las cajas, las abres a la fuerza y dispersas a los piratas por el espacio vacío. Una nave pirata aparece de la nada con un mensaje: «¡Pagarás por eso!»"
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_c2_choice",
+    "Dejar la carga y prepararte para saltar."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_text",
+    "Tus sensores avanzados detectan débiles señales de vida dentro de la carga. Las formas de vida parecen estar armadas. Esto parece una emboscada pirata preparada de antemano."
+  ],
+  [
+    "event_FLOATING_CARGO_c1_choice",
+    "Subirla a bordo."
+  ],
+  [
+    "event_FLOATING_CARGO_c2_choice",
+    "Dejarla; parece sospechosa."
+  ],
+  [
+    "event_FLOATING_CARGO_c2_text",
+    "Dejas la carga donde está y te preparas para saltar."
+  ],
+  [
+    "event_FLOATING_CARGO_c3_choice",
+    "(Sensores avanzados) Realizar un escaneo avanzado de las cajas."
+  ],
+  [
+    "event_FLOATING_CARGO_c4_choice",
+    "(Escáneres de largo alcance) Realizar un escaneo avanzado de las cajas."
+  ],
+  [
+    "event_FLOATING_CARGO_text",
+    "No muy lejos de la baliza, detectas un carguero destruido con su carga intacta dispersa por los alrededores."
+  ],
+  [
+    "ship_JELLY_PIRATE_WITHBOARDERS_gotaway_text",
+    "La nave pirata saltó en busca de blancos más débiles."
+  ],
+  [
+    "ship_JELLY_STATUS_HACKING_deadCrew_text",
+    "Con su tripulación muerta, desactivas rápidamente el módulo de hackeo y tu sistema vuelve a la normalidad. Desmantelas la nave."
+  ],
+  [
+    "ship_JELLY_STATUS_HACKING_destroyed_text",
+    "La nave babosa se hace pedazos y su módulo de hackeo queda destruido. Recoges lo que puedes."
+  ],
+  [
+    "ship_JELLY_STATUS_OXYGEN_deadCrew_text",
+    "Con su tripulación muerta, desactivas rápidamente el módulo de hackeo y tus sistemas vuelven a la normalidad. Desmantelas la nave."
+  ],
+  [
+    "ship_JELLY_STATUS_OXYGEN_destroyed_text",
+    "La nave babosa se hace pedazos y tus sistemas vuelven a la normalidad. Recoges lo que puedes."
+  ],
+  [
+    "ship_JELLY_STATUS_SHIELDS_deadCrew_text",
+    "Con su tripulación muerta, desactivas rápidamente el módulo de hackeo y tus escudos vuelven a la normalidad. Desmantelas la nave."
+  ],
+  [
+    "ship_JELLY_STATUS_SHIELDS_destroyed_text",
+    "La nave babosa se hace pedazos y tus escudos vuelven a la normalidad. Recoges lo que puedes."
+  ],
+  [
+    "ship_JELLY_STATUS_WEAPONS_deadCrew_text",
+    "Con su tripulación muerta, desactivas rápidamente el módulo de hackeo y tu sistema de armas vuelve a la normalidad. Desmantelas la nave."
+  ],
+  [
+    "ship_JELLY_STATUS_WEAPONS_destroyed_text",
+    "La nave babosa se hace pedazos y tu sistema de armas vuelve a la normalidad. Recoges lo que puedes."
+  ],
+  [
+    "ship_QUEST_SLUG_PIRATE_TRAP1_surrender_c2_text",
+    "La nave pirata está demasiado dañada para perseguirte y alcanzas a las babosas antes de que salten. «Ah, por supuesssto, nunca nos iríamos sin entregar el botín acordado». Te transfieren una buena parte de las ganancias y se marchan."
+  ],
+  [
+    "ship_SLUG_DISTRESS_MANTIS_deadCrew_text",
+    "Con los mantis derrotados, contactas a la debilitada nave babosa. «Verásss», comienzan, «estamos muy agradecidos, pero, esssto, no disponemos de activosss líquidos para recompensarte en este momento»."
+  ],
+  [
+    "ship_SLUG_DISTRESS_MANTIS_destroyed_text",
+    "Con los mantis derrotados, contactas a la debilitada nave babosa. «Verásss», comienzan, «estamos muy agradecidos, pero, esssto, no disponemos de activosss líquidos para recompensarte en este momento»."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c1_choice",
+    "Escudos."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c1_text",
+    "«¡Muy bien, entonces!» La energía de tus escudos cae de repente y se lanzan al ataque."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c2_choice",
+    "Oxígeno."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c2_text",
+    "«¿Un ser que elige la asssfixia? Quién soy yo para juzgar...» Sabotean tu soporte vital y se acercan para atacar."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c3_choice",
+    "Armas."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c3_text",
+    "«Tu aceptación de la muerte es casssi admirable... Casssi». Tu sistema de armas detecta un módulo de hackeo. Apenas tienes tiempo de responder antes de que ataquen."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c4_choice",
+    "Ofrecer 35 de chatarra para que te dejen en paz."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c4_text",
+    "«De verdad reboso de generosssidad...» Toman la chatarra y se marchan."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c5_choice",
+    "(Sistema de hackeo) Contrarrestar cualquier intento de hackeo."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c5_text",
+    "«El sssilencio no te protegerá. Elegiré por ti... Espera. ¿Por qué no funciona esssto?» Cortas la transmisión y te acercas para atacar."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_text",
+    "Una nave de aspecto peligroso que vigila una estación te llama de inmediato. «Hoy reboso de generosssidad. Te permitiré elegir tu propia muerte. ¿Qué te gusta menosss: los escudos, el oxígeno o las armasss?»"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LEAVING_1_text",
+    "«Muy bien... Alienígenasss impacientes...» Te preparas para saltar."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LEAVING_2_text",
+    "Te preparas para partir, pero oyes ruidos en tu nave. Parece que el comerciante intentaba entretenerte mientras hackeaban tus sistemas. ¡Apenas tienes tiempo de ordenar la alerta roja cuando una nave militar sale de las nubes decidida a destruirte!"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LIST_1_text",
+    "«Excelente. Déjame mostrarte nuestra mercancía. No suelo encontrar alienígenasss pacientes; toma también este combustible de cortesssía»."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LIST_2_text",
+    "«Durante nuestra conversación, mi subordinado se tomó la libertad de desactivar tus armasss para evitar complicaciones mientras completamos nuestra... transssacción...» De pronto detectas varias armas fijadas en ti, pero las tuyas no responden. ¡Sal de ahí!"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LIST_3_text",
+    "«Gracias. Si pudieras hacerme un favor másss... por favor, muere en silencio». De repente oyes disparos a bordo. ¡Debía de estar ganando tiempo mientras abordaban tu nave!"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c1_choice",
+    "Rechazar la oferta."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c1_text",
+    "«Bueno... Nosss quedaremos esperando aquí, entonces». Te alejas con cautela de su nave antes de prepararte para saltar."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c1_c1_choice",
+    "No hay problema."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c1_c2_choice",
+    "Olvídalo."
+  ]
+]

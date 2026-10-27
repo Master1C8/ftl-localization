@@ -1,0 +1,498 @@
+[
+  [
+    "screen_changed_1_second",
+    "1 másodperc"
+  ],
+  [
+    "keep_screen",
+    "Képbeállítás megtartása"
+  ],
+  [
+    "revert_screen",
+    "Képbeállítás visszaállítása és kilépés"
+  ],
+  [
+    "mind_blocked_shield",
+    "Szuperpajzson át nem lehet elmeirányítást használni."
+  ],
+  [
+    "mind_blocked_blackout",
+    "Nem használhatsz elmeirányítást olyan helyiségben, ahol nem észlelsz életet."
+  ],
+  [
+    "rename",
+    "A név megerősítéséhez nyomj ENTER-t vagy ESCAPE-et."
+  ],
+  [
+    "stations_saved",
+    "Állomáshelyek mentve!"
+  ],
+  [
+    "no_stations",
+    "Nincsenek mentett állomáshelyek!"
+  ],
+  [
+    "return_stations",
+    "Vissza az állomáshelyekre!"
+  ],
+  [
+    "nameless_one",
+    "A Névtelen"
+  ],
+  [
+    "game_center",
+    "Várakozás a Game Centerre"
+  ],
+  [
+    "game_center_slow",
+    "Ha a Game Center nem válaszol, kikapcsolhatod a Beállítások alkalmazás FTL-oldalán."
+  ],
+  [
+    "game_center_disabled",
+    "Megjegyzés: a Game Center támogatása ki van kapcsolva."
+  ],
+  [
+    "default_dead_crew",
+    "Hiányozni fog a legénységi tagod."
+  ],
+  [
+    "first_run_tip_pc",
+    "TIPP: az ESCAPE megnyomásával nyithatod meg a játékon belüli menüt. Ott újrakezdhetsz, vagy módosíthatod a beállításokat."
+  ],
+  [
+    "first_run_tip_ipad",
+    "TIPP: a képernyő jobb felső sarkában lévő BEÁLLÍTÁSOK gombbal nyithatod meg a játékon belüli menüt. Ott újrakezdhetsz, vagy módosíthatod a beállításokat."
+  ],
+  [
+    "demo_locked",
+    "Az FTL demóban nem érhető el"
+  ],
+  [
+    "tutorial_extra_crew_1",
+    "Tom"
+  ],
+  [
+    "tutorial_extra_crew_2",
+    "Mona"
+  ],
+  [
+    "loading",
+    "BETÖLTÉS"
+  ],
+  [
+    "sectorname_STANDARD_SPACE",
+    "Föderációs űr"
+  ],
+  [
+    "sectorname_FINAL",
+    "Végső helytállás"
+  ],
+  [
+    "sectorname_CIVILIAN_SECTOR",
+    "Civil szektor"
+  ],
+  [
+    "sectorname_ENGI_SECTOR",
+    "Engi fennhatóságú szektor"
+  ],
+  [
+    "sectorname_ENGI_HOME",
+    "Engi anyavilágok"
+  ],
+  [
+    "sectorname_PIRATE_SECTOR",
+    "Kalóz fennhatóságú szektor"
+  ],
+  [
+    "sectorname_REBEL_SECTOR",
+    "Lázadó fennhatóságú szektor"
+  ],
+  [
+    "sectorname_REBEL_SECTOR_MINIBOSS",
+    "Lázadó erődítmény"
+  ],
+  [
+    "sectorname_MANTIS_SECTOR",
+    "Imádkozósáska fennhatóságú szektor"
+  ],
+  [
+    "sectorname_MANTIS_HOME",
+    "Imádkozósáska anyavilágok"
+  ],
+  [
+    "sectorname_NEBULA_SECTOR",
+    "Feltérképezetlen köd"
+  ],
+  [
+    "sectorname_SLUG_SECTOR",
+    "Csiga fennhatóságú köd"
+  ],
+  [
+    "sectorname_SLUG_HOME",
+    "Csiga anyaköd"
+  ],
+  [
+    "sectorname_ZOLTAN_SECTOR",
+    "Zoltán fennhatóságú szektor"
+  ],
+  [
+    "sectorname_ZOLTAN_HOME",
+    "Zoltán anyavilágok"
+  ],
+  [
+    "sectorname_ROCK_SECTOR",
+    "Kőlény fennhatóságú szektor"
+  ],
+  [
+    "sectorname_ROCK_HOME",
+    "Kőlény anyavilágok"
+  ],
+  [
+    "sectorname_CRYSTAL_HOME",
+    "Rejtett kristályvilágok"
+  ],
+  [
+    "sectorname_LANIUS_SECTOR",
+    "Elhagyott szektor"
+  ],
+  [
+    "sectorname_short_STANDARD_SPACE",
+    "Föderációs űr"
+  ],
+  [
+    "sectorname_short_FINAL",
+    "Végső helytállás"
+  ],
+  [
+    "sectorname_short_CIVILIAN_SECTOR",
+    "Civil szektor"
+  ],
+  [
+    "sectorname_short_ENGI_SECTOR",
+    "Engi fennhatóság"
+  ],
+  [
+    "sectorname_short_ENGI_HOME",
+    "Engi anyavilágok"
+  ],
+  [
+    "sectorname_short_PIRATE_SECTOR",
+    "Kalóz fennhatóság"
+  ],
+  [
+    "sectorname_short_REBEL_SECTOR",
+    "Lázadó fennhatóság"
+  ],
+  [
+    "sectorname_short_REBEL_SECTOR_MINIBOSS",
+    "Lázadó erődítmény"
+  ],
+  [
+    "sectorname_short_MANTIS_SECTOR",
+    "Imádkozósáska fennhatóság"
+  ],
+  [
+    "sectorname_short_MANTIS_HOME",
+    "Imádkozósáska anyavilágok"
+  ],
+  [
+    "sectorname_short_NEBULA_SECTOR",
+    "Feltérképezetlen köd"
+  ],
+  [
+    "sectorname_short_SLUG_SECTOR",
+    "Csiga fennhatóságú köd"
+  ],
+  [
+    "sectorname_short_SLUG_HOME",
+    "Csiga anyaköd"
+  ],
+  [
+    "sectorname_short_ZOLTAN_SECTOR",
+    "Zoltán fennhatóság"
+  ],
+  [
+    "sectorname_short_ZOLTAN_HOME",
+    "Zoltán anyavilágok"
+  ],
+  [
+    "sectorname_short_ROCK_SECTOR",
+    "Kőlény fennhatóság"
+  ],
+  [
+    "sectorname_short_ROCK_HOME",
+    "Kőlény anyavilágok"
+  ],
+  [
+    "sectorname_short_CRYSTAL_HOME",
+    "Rejtett kristályvilágok"
+  ],
+  [
+    "sectorname_short_LANIUS_SECTOR",
+    "Elhagyott szektor"
+  ],
+  [
+    "tooltip_oxygen",
+    "Oxigén: újratölti a hajó oxigénkészletét."
+  ],
+  [
+    "tooltip_doors",
+    "Ajtók: lehetővé teszi az ajtók távoli nyitását és zárását."
+  ],
+  [
+    "tooltip_doors_touch",
+    "Ajtók: lehetővé teszi az ajtók távoli nyitását és zárását. A hajódon érintsd meg az egyes ajtókat, vagy húzd végig az ujjadat több ajtón a nyitáshoz vagy záráshoz."
+  ],
+  [
+    "tooltip_shields",
+    "Pajzsok: fenntartja a lövedékeket felfogó pajzsokat. Kezelővel gyorsabban töltődnek újra a pajzsok."
+  ],
+  [
+    "tooltip_pilot",
+    "Kormányzás: harci kitéréshez vagy ugráshoz legénységi tag szükséges."
+  ],
+  [
+    "tooltip_engines",
+    "Hajtóművek: tölti az FTL-hajtóművet, és lehetővé teszi a kitérést. Kezelővel nő a kitérés esélye."
+  ],
+  [
+    "tooltip_sensors",
+    "Érzékelők: láthatóvá teszi az összes helyiséget és az ellenséges hajók adatait."
+  ],
+  [
+    "tooltip_medbay",
+    "Gyengélkedő: gyógyítja a benne tartózkodó legénységi tagokat"
+  ],
+  [
+    "tooltip_weapons",
+    "Fegyverek: kattints egy fegyverre a töltéshez és tüzeléshez. Kezelővel csökken a töltési idő."
+  ],
+  [
+    "tooltip_weapons_touch",
+    "Fegyverek: érints meg egy fegyvert a töltéshez és tüzeléshez. Kezelővel csökken a töltési idő."
+  ],
+  [
+    "tooltip_drones",
+    "Drónok: energiát ad a támadó és védekező automata robotoknak."
+  ],
+  [
+    "tooltip_teleporter",
+    "Teleportáló: a teleportálóhelyiségben lévő legénységi tagokat átküldi az ellenséges hajóra."
+  ],
+  [
+    "tooltip_cloaking",
+    "Álcázás: részben egy másik dimenzióba tűnik, +60 kitérést adva és ideiglenesen leállítva az ellenséges fegyverek töltését és célzását."
+  ],
+  [
+    "tooltip_artillery",
+    "Tüzérség: automatikusan kilőtt, 1 sebzéses sugár, amely minden pajzson áthatol."
+  ],
+  [
+    "tooltip_powerTotal",
+    "Reaktor: a rendszereid ellátására használható, még szabad reaktorenergia."
+  ],
+  [
+    "tooltip_battery",
+    "Akkumulátor: bekapcsolva ideiglenesen növeli az elérhető reaktorenergiát."
+  ],
+  [
+    "tooltip_clonebay",
+    "Klónozó: automatikusan klónoz minden halott legénységi tagot."
+  ],
+  [
+    "tooltip_mind",
+    "Elmeirányítás: ideiglenesen szövetségessé teszi az ellenséget."
+  ],
+  [
+    "tooltip_hacking",
+    "Rendszerfeltörés: lezár egy rendszerhelyiséget, miközben időszakosan megzavarja a rendszert és elkábítja a legénységet."
+  ],
+  [
+    "tooltip_oxygen_enemy",
+    "Oxigén: újratölti az ellenséges hajó oxigénkészletét."
+  ],
+  [
+    "tooltip_doors_enemy",
+    "Ajtók: működteti az ellenséges páncélajtókat, lassítva az átszállókat."
+  ],
+  [
+    "tooltip_shields_enemy",
+    "Pajzsok: működteti az ellenség lövedékeket felfogó pajzsait."
+  ],
+  [
+    "tooltip_pilot_enemy",
+    "Kormányzás: ha működik és van kezelője, az ellenség kitérhet a lövéseid elől."
+  ],
+  [
+    "tooltip_engines_enemy",
+    "Hajtóművek: tölti az ellenség FTL-hajtóművét, és lehetővé teszi a kitérést."
+  ],
+  [
+    "tooltip_sensors_enemy",
+    "Érzékelők: az ellenség számára nincs funkciója."
+  ],
+  [
+    "tooltip_medbay_enemy",
+    "Gyengélkedő: gyógyítja az ellenséges legénységet."
+  ],
+  [
+    "tooltip_weapons_enemy",
+    "Fegyverek: energiával látja el az ellenség fegyvereit."
+  ],
+  [
+    "tooltip_weapons_touch_enemy",
+    "Fegyverek: energiával látja el az ellenség fegyvereit. Pusztítsd el, hogy ne tüzelhessenek."
+  ],
+  [
+    "tooltip_drones_enemy",
+    "Drónok: energiával látja el az ellenség drónjait. Pusztítsd el a kikapcsolásukhoz."
+  ],
+  [
+    "tooltip_teleporter_enemy",
+    "Teleportáló: az ellenség ezzel juttat behatolókat a hajódra."
+  ],
+  [
+    "tooltip_cloaking_enemy",
+    "Álcázás: használata közben a fegyvereid nem töltődhetnek, az ellenség kitérése pedig 60-nal nő."
+  ],
+  [
+    "tooltip_artillery_enemy",
+    "Tüzérség: egyetlen nagy erejű fegyvert lát el energiával."
+  ],
+  [
+    "tooltip_battery_enemy",
+    "Akkumulátor: ideiglenes energiát ad az ellenségnek."
+  ],
+  [
+    "tooltip_clonebay_enemy",
+    "Klónozó: automatikusan klónozza a megölt legénységet, és újjáéleszti őket, hogy ismét harcolhassanak!"
+  ],
+  [
+    "tooltip_mind_enemy",
+    "Elmeirányítás: ideiglenesen átveheti az irányítást a legénységed felett. Pusztítsd el ennek megakadályozásához."
+  ],
+  [
+    "tooltip_hacking_enemy",
+    "Rendszerfeltörés: rendszerfeltörő drónt indít, amely ideiglenesen kikapcsolhat egy rendszert."
+  ],
+  [
+    "tooltip_hull",
+    "Jelenlegi hajótestépség. Ha nullára csökken, a hajó megsemmisül."
+  ],
+  [
+    "tooltip_droneCount",
+    "Drónalkatrészek száma. Egy drón használata egy drónalkatrészt fogyaszt."
+  ],
+  [
+    "tooltip_fuelCount",
+    "Üzemanyag mennyisége. Minden ugrás egy egység üzemanyagot fogyaszt."
+  ],
+  [
+    "tooltip_missileCount",
+    "Rakéták száma. Egyes fegyverek elsütéskor egy rakétát fogyasztanak."
+  ],
+  [
+    "tooltip_scrapCount",
+    "Jelenlegi összes ócskavas"
+  ],
+  [
+    "tooltip_FTLButton",
+    "Megnyitja a csillagtérképet az ugrási hely kiválasztásához."
+  ],
+  [
+    "tooltip_jump_noPiloting",
+    "Az ugráshoz működnie kell a kormányzásrendszerednek."
+  ],
+  [
+    "tooltip_jump_noCrew",
+    "Az ugráshoz legénységi tagnak kell lennie a kormányzásnál."
+  ],
+  [
+    "tooltip_jump_noEngines",
+    "Az ugráshoz működnie kell a hajtóműrendszerednek."
+  ],
+  [
+    "tooltip_jump_noFuel",
+    "Üzemanyag nélkül nem ugorhatsz."
+  ],
+  [
+    "tooltip_shieldDisplay",
+    "Pajzsok jelenlegi állapota."
+  ],
+  [
+    "tooltip_evadeDisplay",
+    "Kitérés: annak százalékos esélye, hogy a beérkező lövések elvétik a hajódat. A hajtóművek energiaszintjétől függ."
+  ],
+  [
+    "tooltip_oxygenDisplay",
+    "Oxigén: a hajód átlagos oxigénszintje. A legénység legtöbb tagjának oxigén kell az élethez. Az oxigénrendszered újratermeli, ha kap energiát."
+  ],
+  [
+    "tooltip_energyShieldDisplay",
+    "Zoltán energiapajzs: teljesen felfogja bármilyen fegyvertípus beérkező sebzését."
+  ],
+  [
+    "tooltip_asteroids",
+    "Aszteroidamezőben vagy. Időnként aszteroidák csapódnak a hajódba."
+  ],
+  [
+    "tooltip_sun",
+    "Túl közel vagy egy csillaghoz. A napkitörések lángra lobbantják a hajót. A pajzsok enyhítik a hatást."
+  ],
+  [
+    "tooltip_nebula",
+    "Ködben vagy. Az érzékelőid nem működnek, de a lázadó flotta lassabban közeledik feléd."
+  ],
+  [
+    "tooltip_storm",
+    "A ködnek ezen a részén plazmavihar tombol. A főreaktorod csak fél teljesítménnyel működhet."
+  ],
+  [
+    "tooltip_pulsar",
+    "Egy pulzár közelében vagy. Időszakos elektromágneses energiahullámok zavarják meg a rendszereidet."
+  ],
+  [
+    "tooltip_PDS_FLEET",
+    "A flotta hajóelhárító ütegei téged céloznak."
+  ],
+  [
+    "tooltip_PDS_PLAYER",
+    "A bolygó egyik hajóelhárító ütege téged céloz."
+  ],
+  [
+    "tooltip_PDS_ENEMY",
+    "A bolygó egyik hajóelhárító ütege az ellenségeidet célozza."
+  ],
+  [
+    "tooltip_PDS_ALL",
+    "A bolygó egyik hajóelhárító ütege a környék összes hajójára tüzel."
+  ],
+  [
+    "tooltip_map_wait",
+    "Várj a segítség érkezésére."
+  ],
+  [
+    "tooltip_map_distress",
+    "A vészjeladó bekapcsolása növelheti annak esélyét, hogy megtalálnak, de nem tudhatod, ki talál rád először."
+  ],
+  [
+    "tooltip_rename",
+    "Kattints az átnevezéshez"
+  ],
+  [
+    "tooltip_subsystems",
+    "Az alrendszerek működőképes állapotban ingyen kapnak energiát."
+  ],
+  [
+    "tutorial_SHIP_INTRO_1",
+    "A hajód, a Vércse áll a szokásos játéknézet középpontjában."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_6",
+    "Most, hogy a hajtóműveid megjavultak, és a tüzek kialudtak, FTL-ugrással a következő helyszínre kellene mennünk. Ha jelenleg nincs pilótád, valószínűleg egy legénységi tagot kellene a kormányhoz küldened."
+  ],
+  [
+    "tutorial_UPGRADES_1_2_PC",
+    "A fejlesztéshez kattints BAL GOMBBAL a fegyverrendszeredre. Ezután kattints az ELFOGADÁS gombra a fejlesztések bezárásához."
+  ]
+]

@@ -1,0 +1,10 @@
+{
+  "sourceAndGlossaryPinsExact": true,
+  "sourceRowsAndAliasesExact": 5496,
+  "unchangedTargetUnitsExact": 5495,
+  "changedIds": [
+    "data/text_misc.xml#/FTL[1]/text[357]/text()"
+  ],
+  "oldIndependentStatus": "clean",
+  "boundary": "Actual complete identity/hash comparison, not a new semantic reading of unchanged units. Seven closure pairs require independent new reading. Initial author patch stopped after a post-write tuple/list assertion error; exact one-field state was reconciled before continuation. Export and metadata writes are separate, not one transaction."
+}

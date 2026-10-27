@@ -1,0 +1,186 @@
+[
+  [
+    "event_STORM_REBEL_text",
+    "Egy plazmavihar közepébe érkezel. A zord körülmények ellenére egy lázadó felderítő láthatóan rád vár."
+  ],
+  [
+    "text_NEBULA_AUTO_LIST_1",
+    "A lázadó flotta egyik előretolt felderítőjével találkozol, amely a köd e részében a hajódat kutatja."
+  ],
+  [
+    "text_NEBULA_AUTO_LIST_2",
+    "A köd egy nyugodtabb részébe ugrasz. Megkönnyebbülésed azonban elszáll, amikor egy lázadó felderítő ugrik a jeladóhoz, és támadásba lendül."
+  ],
+  [
+    "text_NEBULA_AUTO_LIST_3",
+    "Számos hajó összegabalyodott roncsai hevernek itt mozdulatlanul. Fények villódzását látod azon, ami törmeléknek tűnik. Egy lázadó felderítő tör elő a roncsok közül!"
+  ],
+  [
+    "text_NEBULA_AUTO_LIST_4",
+    "Ez a drón nem téged keres. Talán a lázadók terjeszkedéséhez végez előzetes felderítést, vagy a ködöt szeretnék fedezékül használni. Mindenesetre ellenségként azonosít téged."
+  ],
+  [
+    "text_NEBULA_AUTO_LIST_5",
+    "Aggasztó, hogy a lázadók ilyen mélyre hatoltak a feltérképezetlen űrbe, még ha csak egy legénység nélküli hajóról van is szó. Élesíti a fegyvereit; neked is ezt kellene tenned."
+  ],
+  [
+    "text_NEBULA_BOARDING_TEXT_1",
+    "Egy kis állomást látsz a közelben, és lövések hajón végigfutó remegését érzed. Érzékelők nélkül nem lehetsz biztos benne, de úgy tűnik, behatolók lehetnek a hajón!"
+  ],
+  [
+    "text_NEBULA_BOARDING_TEXT_2",
+    "Megérkezel a ködbe, és azonnal üzenetet kapsz egy ismeretlen forrástól: „Készüljetek a megszállásra!” A köd okozta zavarás miatt nem állapítható meg, honnan jöttek, de lövéseket hallasz a hajó fedélzetén."
+  ],
+  [
+    "text_NEBULA_BOARDING_TEXT_3",
+    "Ennél a jeladónál több elhagyott hajót látsz. Rövid idő múlva egy teleportáló jellegzetes hangját hallod, majd kiáltásokat a hajó belsejéből. Behatoltak a fedélzetre!"
+  ],
+  [
+    "text_NEBULA_EMPTY_LIST_1",
+    "Semmit sem látsz a hajódat körülvevő sűrű gázokon át. Mivel nem tudod, mi van odakint, csak annyit tehetsz, hogy megvárod az FTL-hajtómű feltöltődését."
+  ],
+  [
+    "text_NEBULA_EMPTY_LIST_2",
+    "Működő érzékelők nélkül nincs más választásod, mint szorongva bámulni ki a megfigyelőablakokon. Hátborzongató a csend."
+  ],
+  [
+    "text_NEBULA_EMPTY_LIST_3",
+    "Miközben az FTL-hajtómű feltöltődésére vársz, szinte arra számítasz, hogy bármelyik pillanatban rajtad üthetnek. Ám nem jön támadás..."
+  ],
+  [
+    "text_NEBULA_EMPTY_LIST_4",
+    "Működő érzékelők nélkül meztelennek érzed magad. Szinte arra számítasz, hogy bármelyik pillanatban lázadó hajó bukkanhat elő egy felhő mögül, de egy sem érkezik."
+  ],
+  [
+    "text_NEBULA_EMPTY_LIST_5",
+    "Legénységed folyton kifelé néz az ablakokon, ellenséget keresve. A hajó minden nyikkanására és nyögésére összerezzennek. A feszültség szinte tapintható..."
+  ],
+  [
+    "text_NEBULA_EMPTY_LIST_6",
+    "Idegesen pillantasz ki az ablakokon, de csak újabb felhők és csend fogadnak."
+  ],
+  [
+    "text_NEBULA_EMPTY_LIST_7",
+    "Amint megérkezel, végigkapcsolgatod a széles sávú kommunikációs csatornákat. Csak statikus zaj."
+  ],
+  [
+    "text_NEBULA_EMPTY_LIST_8",
+    "Mivel az érzékelők nem működnek, sok időt töltesz az ablakon kibámulva. El kell ismerned, elég szép itt."
+  ],
+  [
+    "text_NEBULA_EMPTY_LIST_9",
+    "Nincs itt más, csak hatalmas gázörvények, amelyek egy távoli nap sugarait tükrözik vissza."
+  ],
+  [
+    "text_NEBULA_MANTIS_FIGHT_1",
+    "Köztudott, hogy a ködök az imádkozósáskák kedvelt vadászterületei. Olyan információ ez, amelyet itt jobb lett volna megszívlelned."
+  ],
+  [
+    "text_NEBULA_MANTIS_FIGHT_2",
+    "Egy zsákmányával hazatérő imádkozósáska-expedíciós hajót észlelsz. Olyan elszántak, hogy tüzelés előtt meg sem várják, kiderüljön, ellenséges vagy-e."
+  ],
+  [
+    "text_NEBULA_MANTIS_FIGHT_3",
+    "Egy, a viharban eltévedt imádkozósáska-hajó megszólít. „Érzékelők nem működnek. Nincs helyi telemetriánk. Elvesszük a tieteket.” Energianövekedést észlelsz a fegyverrendszereikben."
+  ],
+  [
+    "text_NEBULA_MANTIS_FIGHT_4",
+    "Egy imádkozósáska-hajó hív a viharon át: „Ezek az Urggghtnag klán szent vadászterületei. Ti vagytok a préda.” Pajzsokat fel!"
+  ],
+  [
+    "text_NEBULA_MANTIS_FIGHT_5",
+    "Észreveszel egy imádkozósáska-rohamhajót, amely az örvénylő űrbéli anyag felhői között bujkál. Rád vadászik. Megpróbálod megelőzni, és támadásba indulsz."
+  ],
+  [
+    "text_NEBULA_PIRATE_1",
+    "Miközben a ködben sodródsz, egy felségjel nélküli hajó ereszkedik elő a felhőkből, és mögéd kerül. Bekapcsolják a fegyvereiket."
+  ],
+  [
+    "text_NEBULA_PIRATE_2",
+    "Egy kalózhajó bukkan elő az éterből, és megszólít: „Tudjátok, mit szeretek a galaxisnak ebben a részében? A felfedezőket! Mindig olyan pompás zsákmányt szállítotok.” Célra állítják a fegyvereiket."
+  ],
+  [
+    "text_NEBULA_PIRATE_3",
+    "Miközben a ködön át haladsz, egy kalózhajó a te útvonaladra áll, és csökkenti a távolságot. Jobb volna magadnak megválasztani a csatateret, de aki rászorul, nem válogathat."
+  ],
+  [
+    "text_NEBULA_PIRATE_4",
+    "Egy ellenséges hajó ereszkedik elő a ködből. Harcállásokba!"
+  ],
+  [
+    "text_NEBULA_PIRATE_5",
+    "Próbálod leolvasni az előtted, a ködben lévő hajó azonosítóját, de a köd túl sűrű ahhoz, hogy átláss rajta. Megkapod a választ, amikor a hajó tüzelésre kész fegyverekkel megfordul!"
+  ],
+  [
+    "text_NEBULA_REBEL_LIST_1",
+    "A lázadó flotta egyik előretolt felderítőjével találkozol, amely a köd e részében a hajódat kutatja."
+  ],
+  [
+    "text_NEBULA_REBEL_LIST_2",
+    "Lázadó színeket viselő hajó vár a jeladó közelében. Bizonyára rád vártak, hiszen azonnal támadnak."
+  ],
+  [
+    "text_NEBULA_REBEL_LIST_3",
+    "A lázadók bizonyára számítottak rá, hogy a ködben próbálod lerázni őket. Egy felderítő vár rád a jeladónál."
+  ],
+  [
+    "text_NEBULA_REBEL_LIST_4",
+    "Úgy fest, a ködön át utazva sem tudod elkerülni a lázadókat. Egy lázadó hajó vár rád a jeladó közelében."
+  ],
+  [
+    "text_NEBULA_REBEL_LIST_5",
+    "Nem sokkal az érkezésed után egy lázadó hajó ugrik a közelbe. Úgy tűnik, nincs menekvés. Készülj a harcra!"
+  ],
+  [
+    "text_NEBULA_REBEL_LIST_6",
+    "Newton tudja, mi hozta ezt a lázadó hajót ilyen messzire. Kapitánya megszólít, de kétszer is odanéz, amikor felismeri a hajódat. Tüzet nyitnak."
+  ],
+  [
+    "text_NEBULA_REBEL_LIST_7",
+    "Egy lázadó hajó megszólít, de ilyen körülmények között nem kockáztatsz. Blokkolod a frekvenciát, és harcra készülsz."
+  ],
+  [
+    "text_NEBULA_STORE_1",
+    "Néhány bátor vállalkozó állomást létesített itt, hogy elemeket nyerjen ki a ködből. Úgy tűnik, egy nyilvános hajógyár és pihenőhely is működik itt."
+  ],
+  [
+    "text_NEBULA_STORE_2",
+    "A jeladó közelében létesített kereskedelmi raktár arra utal, hogy valamelyik közeli sziklán idegen település lehet. Úgy döntesz, megnézed az áruikat."
+  ],
+  [
+    "text_NEBULA_STORE_3",
+    "Egy hidrogénfelhő közepe nem tűnik éppen szokványos helynek egy bolt számára, de az engik sem szokványos faj. Nem árthat körülnézni."
+  ],
+  [
+    "text_NEBULA_STORE_4",
+    "Egy engi teherhajó megszólít: „Javaslat: javak kölcsönösen előnyös cseréje.” Ez jó üzletnek ígérkezik."
+  ],
+  [
+    "text_NEBULA_STORE_5",
+    "Föderációs menekülthajók csoportjára bukkansz, amelyek a köd redőiben húzódtak meg. „Sajnálom, nincs mit adnunk nektek, de ócskavasra van szükségünk a hajtóművek működtetéséhez.” Úgy érzed, hajlandók üzletelni."
+  ],
+  [
+    "text_START_BEACON_NEBULA_1",
+    "Ez a köd valaha fontos csomópont lehetett: nem lett volna könnyű feladat elhelyezni ezt a sok ugrójeladót. Most azonban alig hajózható."
+  ],
+  [
+    "text_START_BEACON_NEBULA_2",
+    "A ködök mindig is veszélyes helyek voltak. Sok elektronikus eszköz felmondja a szolgálatot ezekben a felhőkben. Óvatosan kell haladnod."
+  ],
+  [
+    "text_START_BEACON_NEBULA_3",
+    "Egy ködökkel sűrűn borított szektorba léptél. Ösztönből kell majd navigálnod."
+  ],
+  [
+    "text_START_BEACON_NEBULA_4",
+    "Egy ködökben gazdag szektorba léptél. Nyerhetsz néhány fényév előnyt a flottával szemben, de ez csak akkor ér valamit, ha kijutsz a túloldalon."
+  ],
+  [
+    "text_START_BEACON_NEBULA_5",
+    "A szektor sűrű ködjei miatt csak kis részét térképezték fel, és rengeteg szóbeszéd kering arról, mi rejtőzik a mélyén."
+  ],
+  [
+    "text_START_BEACON_NEBULA_6",
+    "A szektor ködjeit alkotó gázok azzal fenyegetnek, hogy megrontják a rendszereid működését, de tovább kell nyomulnod."
+  ]
+]

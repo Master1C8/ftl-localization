@@ -1,0 +1,455 @@
+{
+  "schemaVersion": 1,
+  "locale": "he",
+  "status": "clean",
+  "job": "review-he-002",
+  "reviewerIdentity": "01a175fe-9112-7831-ac43-26dab158e8a9",
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "high",
+  "modelEvidence": "localization/he/audit/independent-001/delta-003-review-he-002/model-verification.json",
+  "updatedUtc": "2026-10-26T02:30:24.492745+00:00",
+  "authorJob": "repair-he-001",
+  "authorSession": "01a175f2-a8c9-7de1-8767-64b1d8f52897",
+  "independence": "Fresh reviewer session distinct from author and repair-author sessions. No nested delegation, extra model calls, authored-target edits or Git mutation.",
+  "game": "FTL 1.6.13 / Steam build 4710954; base + Advanced Edition",
+  "sourceUnits": 5496,
+  "authorSemanticReviewedUnits": 5496,
+  "retainedPriorIndependentReviewedUnits": 2816,
+  "assignedClosureUnits": 2323,
+  "assignedDeltaUnits": 156,
+  "assignedReviewUnits": 2157,
+  "independentReviewedUnits": 2157,
+  "independentRemainingUnits": 0,
+  "mandatoryRegressionUnits": 2005,
+  "mandatoryRegressionReviewedUnits": 2005,
+  "mandatoryRegressionPendingUnits": 0,
+  "changedUnits": 11,
+  "changedUnitsReviewed": 11,
+  "diffPacket": "localization/he/audit/diff-003",
+  "packetManifestSha256": "b33e969c25ffbca6191f7ac1c00478343e572f3319e92644da48aa6b804ea4a8",
+  "closureIds": "localization/he/audit/diff-003/closure-ids.txt",
+  "closureSha256": "55cf8ef6ea74c94a626941a76eec43603dbd67e45252289da3605d4df3890e94",
+  "deltaSha256": "64a2f3e9720efcf8a10c8e25896e2a46af8011638c98665b61003602bc2ca7c7",
+  "assignedIdsSha256": "74dcb1db66fc9d3db017367ae989514d4fa2d2692a6e7ca2c851f5e8bba25571",
+  "sourceSha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "platformSourceSha256": "076f1a1f933a915078313ccdaa75e11b2252660b4d025c3ce28b0caf9a5e7918",
+  "sourceGlossarySha256": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7",
+  "glossarySha256": "831a40719c23f161c6266ea46d037ecd3479272c9bd1e6f5141c6fb58b7eafd8",
+  "specialDecisionsSha256": "ab271cfbaddc7be730b5b17019aafcf0928914f1abd039223f44da8801d85eb3",
+  "supplementDecisionsSha256": "e4160ca5ba9512efb6b366afd634e9dae688ed6ae6274229ed1bf715c0fae952",
+  "artifactFingerprint": "11de5b4df0c068fd50420084db2f3ef3b034c4895c9c3f5c3a42a7a223d2349f",
+  "generatedSnapshot": "localization/he/generated-runs/11de5b4df0c068fd50420084db2f3ef3b034c4895c9c3f5c3a42a7a223d2349f",
+  "artifactManifestSha256": "4584378aa477e4c24053763f422a6f21cc82e961b5280d284c78156c1f1c6601",
+  "reviewedIds": "localization/he/audit/independent-001/delta-003-review-he-002/reviewed-ids.txt",
+  "reviewedIdsSha256": "74dcb1db66fc9d3db017367ae989514d4fa2d2692a6e7ca2c851f5e8bba25571",
+  "unreadIds": "localization/he/audit/independent-001/delta-003-review-he-002/unread-ids.txt",
+  "readReceipts": [
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/0001-0100/receipt.json",
+      "sha256": "6e8c8db40f730fd62de599a1cc6e7ef678e213c0f19499d1235cfad60560668d",
+      "count": 100,
+      "positions": [
+        1,
+        100
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/0101-0250/receipt.json",
+      "sha256": "05bca03cda665a50213c79c22d0d5e49c00abab4de58b4f56d812acb6055b221",
+      "count": 150,
+      "positions": [
+        101,
+        250
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/0251-0330/receipt.json",
+      "sha256": "d480561d6641da8845958fdd75cbe8c5564bfb2595e01f48659e797ee5c76934",
+      "count": 80,
+      "positions": [
+        251,
+        330
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/0331-0370/receipt.json",
+      "sha256": "aa57245df098f9be82388ab63da351a42c1d8d3abd383fcb24a1488b4d94e037",
+      "count": 40,
+      "positions": [
+        331,
+        370
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/0371-0430/receipt.json",
+      "sha256": "00a3022ddc945b0d5fa1e76e114c2bd3849b35e5e9727a26cc4af133ac90b282",
+      "count": 60,
+      "positions": [
+        371,
+        430
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/0431-0470/receipt.json",
+      "sha256": "bf5278c0b9e649a781c4cceb1ac13049ac5101a8470e7199faf5dbe0b711f96f",
+      "count": 40,
+      "positions": [
+        431,
+        470
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/0471-0520/receipt.json",
+      "sha256": "52608d1864ff0b504a9276ece9361bbe31a7f8094137d10d273b7ed92804eba6",
+      "count": 50,
+      "positions": [
+        471,
+        520
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/0521-0560/receipt.json",
+      "sha256": "e61ed3c11be0084491dec0fe6ff25e7d13392ee9bf9f4d0a00a667f97fa6444d",
+      "count": 40,
+      "positions": [
+        521,
+        560
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/0561-0600/receipt.json",
+      "sha256": "e4cde8441f8ab76237ea861977882221998b208a9366913ff2bbccd6f27bed8e",
+      "count": 40,
+      "positions": [
+        561,
+        600
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/0601-0630/receipt.json",
+      "sha256": "06d71ccd06dc0e7baf46ea8448f8024c900ae1924b03af4c8286bb9dd3121a30",
+      "count": 30,
+      "positions": [
+        601,
+        630
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/0631-0670/receipt.json",
+      "sha256": "d409ae3550495699b86ebf09ac011bb533d8df4481fd87ae0a2c9ac60a7d0f76",
+      "count": 40,
+      "positions": [
+        631,
+        670
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/0671-0710/receipt.json",
+      "sha256": "1018c4b009557b2019c1d5659790e2b1663f26c2736eb9f6c1e298db54fdd4d6",
+      "count": 40,
+      "positions": [
+        671,
+        710
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/0711-0750/receipt.json",
+      "sha256": "9e1f7ddd925ecfa9ac022284590044b9e4455adc2a1a9d1ae6238be8686e5f07",
+      "count": 40,
+      "positions": [
+        711,
+        750
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/0751-0790/receipt.json",
+      "sha256": "604921d5f94bf7cc1b372a51b9b79eda126a769c146321190c11ca61137776fb",
+      "count": 40,
+      "positions": [
+        751,
+        790
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/0791-0830/receipt.json",
+      "sha256": "93824a3351758d794a483e9922dcd58679a5413fa000581fe0e896bbec9ee22d",
+      "count": 40,
+      "positions": [
+        791,
+        830
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/0831-0870/receipt.json",
+      "sha256": "ed368aabc26f341ac58b9d28f297473d440f359e35696050901f5f4c75ed8fc1",
+      "count": 40,
+      "positions": [
+        831,
+        870
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/0871-0910/receipt.json",
+      "sha256": "f1e399c6878894d128a0c20b466b774d0bd9e9bbbf32deb0c652e0db659a1956",
+      "count": 40,
+      "positions": [
+        871,
+        910
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/0911-0950/receipt.json",
+      "sha256": "40a70be64eab35438c9401bc27cd2a0fb132b9e1a5e5dc67ecbb5e38720ea5a1",
+      "count": 40,
+      "positions": [
+        911,
+        950
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/0951-0990/receipt.json",
+      "sha256": "96a35f04364f4e10bd2fcf04aaa5c8ff18fc34b7c268c95a9d2651bc9766cde6",
+      "count": 40,
+      "positions": [
+        951,
+        990
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/0991-1050/receipt.json",
+      "sha256": "b414012e68540ec147cc39a961a5749ffd1a8760b7d1eee7011560190c62c070",
+      "count": 60,
+      "positions": [
+        991,
+        1050
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/1051-1150/receipt.json",
+      "sha256": "43f202b933e73a1b04d126fee3c9e250a65fc6c9ae06617d709237d105f7a538",
+      "count": 100,
+      "positions": [
+        1051,
+        1150
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/1151-1250/receipt.json",
+      "sha256": "de5077138005305bff9e44e64942e74a2b07135f5039b13135ee0bdce9426ed8",
+      "count": 100,
+      "positions": [
+        1151,
+        1250
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/1251-1350/receipt.json",
+      "sha256": "0a039dc67597c1d7f71225bcc9e2fcf974abef12e080255a640a358810c26794",
+      "count": 100,
+      "positions": [
+        1251,
+        1350
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/1351-1450/receipt.json",
+      "sha256": "efb7b4a69798d271366731a7b89a2523fd36f0be94fae4cf195099b614fff05c",
+      "count": 100,
+      "positions": [
+        1351,
+        1450
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/1451-1550/receipt.json",
+      "sha256": "dfc0d82de4dac6a26fc1b10f81361ad4b4c062f55d59f1c5131bb9c4029982cc",
+      "count": 100,
+      "positions": [
+        1451,
+        1550
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/1551-1650/receipt.json",
+      "sha256": "68d021328a4569308b90f32dccfc76b52f7f5263ed963b90a552b278e65a3dfd",
+      "count": 100,
+      "positions": [
+        1551,
+        1650
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/1651-1750/receipt.json",
+      "sha256": "f9a3b458378516161c55c72f8aebe7153d4fe7563fcb4fa62386fed7d64f16f9",
+      "count": 100,
+      "positions": [
+        1651,
+        1750
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/1751-1850/receipt.json",
+      "sha256": "dcad8bfda2c4ee05fded7ed523a74b771d66bdb32281295384c07360af3f037e",
+      "count": 100,
+      "positions": [
+        1751,
+        1850
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/1851-1950/receipt.json",
+      "sha256": "e89e33d20c0ec2ce1e420764e52434e54a5f0837f6ef9b428bfaef6734477044",
+      "count": 100,
+      "positions": [
+        1851,
+        1950
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/1951-2050/receipt.json",
+      "sha256": "b48f7fe328a0e4ef0ef2cfbfdd7bb161363b12640647fccef487081c9fcc2562",
+      "count": 100,
+      "positions": [
+        1951,
+        2050
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/2051-2100/receipt.json",
+      "sha256": "fa6a2a965b3f3aaf8b372c366fe2af403a6e5bcf287bdee1dd13002851149553",
+      "count": 50,
+      "positions": [
+        2051,
+        2100
+      ]
+    },
+    {
+      "path": "localization/he/audit/independent-001/delta-003-review-he-002/tranches/2101-2157/receipt.json",
+      "sha256": "75da5e2c74fd2462b15956779e6359b5ac7cb2636ea23772aa5c0e436aa59771",
+      "count": 57,
+      "positions": [
+        2101,
+        2157
+      ]
+    }
+  ],
+  "evidenceDirectory": "localization/he/audit/independent-001/delta-003-review-he-002",
+  "proposals": "localization/he/audit/independent-001/delta-003-review-he-002/proposals.json",
+  "proposalCount": 0,
+  "unresolvedFindings": [],
+  "knownSourceFindings": [
+    {
+      "id": "TH-SOURCE-001",
+      "sourceIds": [
+        "data/text_events.xml#/FTL[1]/text[1585]/text()",
+        "data/text_events.xml#/FTL[1]/text[1586]/text()",
+        "data/text_events.xml#/FTL[1]/text[1587]/text()",
+        "data/text_events.xml#/FTL[1]/text[1588]/text()",
+        "data/text_events.xml#/FTL[1]/text[1589]/text()",
+        "data/text_events.xml#/FTL[1]/text[1590]/text()",
+        "data/text_events.xml#/FTL[1]/text[1591]/text()"
+      ],
+      "sourceEvidence": "The pinned XML uses modifyPursuit +1 for FUEL_FLEET_DISTRESS and -1 for FUEL_FLEET_DELAY; source text variants describe tracking difficulty/delay. Native engine interpretation and reachability were not run.",
+      "evidence": "localization-assets/special-scenes-supplement-001.json",
+      "evidenceSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+      "disposition": "Keep the canonical English meaning and all original XML controls, signs and branch identities. This is a recorded source/engine uncertainty, not permission to reverse target wording or repair the game. Faithful text is not blocked solely by this known source uncertainty.",
+      "status": "known-source-native-question; nonblocking for text-only author completion",
+      "runtime": "not-run"
+    },
+    {
+      "id": "HE-NATIVE-PRONOUN-001",
+      "sourceIds": [
+        "data/nameEvents.xml#/FTL[1]/event[1]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/event[1]/choice[1]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/event[1]/choice[1]/event[1]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/event[1]/choice[2]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/event[1]/choice[3]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/event[1]/choice[3]/event[1]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/event[2]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/event[3]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/event[4]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/event[4]/choice[1]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/event[4]/choice[1]/event[1]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/event[4]/choice[2]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/eventList[1]/event[1]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/eventList[1]/event[2]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/eventList[1]/event[3]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/eventList[1]/event[4]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/eventList[2]/event[1]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/eventList[2]/event[2]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/eventList[2]/event[3]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/event[5]/choice[1]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/event[5]/choice[2]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/event[5]/choice[3]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/textList[1]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/textList[1]/text[2]/text()",
+        "data/nameEvents.xml#/FTL[1]/textList[1]/text[3]/text()",
+        "data/nameEvents.xml#/FTL[1]/eventList[3]/event[1]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/eventList[3]/event[2]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/eventList[3]/event[3]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/eventList[4]/event[1]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/eventList[4]/event[2]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/eventList[4]/event[3]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/event[6]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/event[6]/choice[1]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/event[6]/choice[2]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/event[6]/choice[2]/event[1]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/event[6]/choice[3]/text[1]/text()",
+        "data/nameEvents.xml#/FTL[1]/event[6]/choice[3]/event[1]/text[1]/text()",
+        "data/text_events.xml#/FTL[1]/text[1984]/text()",
+        "data/text_events.xml#/FTL[1]/text[1985]/text()",
+        "data/text_events.xml#/FTL[1]/text[1986]/text()",
+        "data/text_events.xml#/FTL[1]/text[1987]/text()",
+        "data/text_events.xml#/FTL[1]/text[1988]/text()",
+        "data/text_events.xml#/FTL[1]/text[2105]/text()",
+        "data/text_events.xml#/FTL[1]/text[2106]/text()",
+        "data/text_events.xml#/FTL[1]/text[2107]/text()",
+        "data/text_events.xml#/FTL[1]/text[2108]/text()",
+        "data/text_events.xml#/FTL[1]/text[2109]/text()",
+        "data/text_events.xml#/FTL[1]/text[2110]/text()",
+        "data/text_events.xml#/FTL[1]/text[2111]/text()",
+        "data/text_events.xml#/FTL[1]/text[2112]/text()",
+        "data/text_events.xml#/FTL[1]/text[2113]/text()",
+        "data/text_events.xml#/FTL[1]/text[2114]/text()",
+        "data/text_events.xml#/FTL[1]/text[2399]/text()",
+        "data/text_misc.xml#/FTL[1]/text[3]/text()"
+      ],
+      "sourceEvidence": "ftl-dynamic-crew source fields retain exact case-sensitive engine placeholders; future Hebrew slot mapping is recorded in preparation/case-notes-004.json. The static adapter preserves tokens and does not implement native Hebrew expansion.",
+      "controlEvidence": "Original nameEvents.xml branches and case-sensitive %crew_his/%loss1_his/%crew_him/%req_he/%req_He/%req_him/%add1_him/%crew_himself tokens remain exact under shared parser/writer checks.",
+      "evidence": "localization/he/preparation/case-notes-004.json",
+      "evidenceSha256": "abc6c5e501f40fdd4badead678f1714afc2ce05cdafe8a5e0ffc90ed860905d4",
+      "disposition": "Preserve faithfully authored scalar wording and original controls. Native expansion, legacy reachability, RTL/bidi/shaping and game rendering remain a separate unmet resource/runtime gate under owner text-only scope.",
+      "status": "known-source-native-question; nonblocking for static text author handoff",
+      "runtime": "not-run"
+    }
+  ],
+  "selectorReview": "localization/he/audit/independent-001/delta-003-review-he-002/selector-review-result.json",
+  "coverageEvidence": "localization/he/audit/independent-001/delta-003-review-he-002/coverage-result.json",
+  "finalMachineGate": "localization/he/audit/independent-001/delta-003-review-he-002/final-static-result.json",
+  "continuation": {
+    "fullRestart": false,
+    "priorReadsRetained": 2816,
+    "newActualReads": 2157,
+    "reason": "Author repaired eleven objective fields. This job reviewed the exact next-cycle delta plus mandatory regressions and preserved unchanged semantic/independent evidence; no automatic full-closure reread."
+  },
+  "runtime": "not-run",
+  "visual": "not-run",
+  "fonts": "not-run",
+  "nativeRtlBidiShaping": "unverified",
+  "release": "not-run",
+  "package": "Static data build only; no new release archive, installer or game package.",
+  "usageEvidence": "localization/he/audit/independent-001/delta-003-review-he-002/usage-cutoff.json",
+  "usage": {
+    "input_tokens": 17470118,
+    "cached_input_tokens": 17104768,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 26507,
+    "reasoning_output_tokens": 7030,
+    "total_tokens": 17496625
+  },
+  "usageMeasurementCutoff": "2026-10-26T02:29:15.024Z",
+  "usageUnmeasuredTail": "Post-cutoff output consumption, evidence publication and final report are not included.",
+  "nextAction": "Coordinator verification and canonical Git integration",
+  "evidenceManifest": "localization/he/audit/independent-001/delta-003-review-he-002/manifest.json",
+  "evidenceManifestSha256": "ed50886849ac33a4fdad77d39062a139ff0d2974a9dc43e1f26137fb3ff57e9c"
+}

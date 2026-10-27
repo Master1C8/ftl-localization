@@ -1,0 +1,178 @@
+[
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_c1_choice",
+    "Souhlasit se zajetím lodi."
+  ],
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_c1_text",
+    "„Skvělé, pošleme vám jejich souřadnice. Pamatujte, tu loď NESMÍTE zničit! A nezapomeňte, budeme hned za vámi.“"
+  ],
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_c2_choice",
+    "Odmítnout."
+  ],
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_c2_text",
+    "„Chápeme. Snad si s tím dokážeme poradit sami.“ Připravujete se ke skoku."
+  ],
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_text",
+    "Rychle oskenují vaši loď a řeknou: „Zdá se, že byste mohli pomoci. Jeden bandita utekl s velmi důležitým nákladem, i když pochybuji, že vůbec chápe, co ukradl. Potřebujeme, abyste loď zajali neporušenou.“"
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c1_choice",
+    "Nabídnout své služby."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c1_text",
+    "Zběžně oskenují vaši loď a oznámí vám, že pro tento druh mise nejste „náležitě vybaveni“."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c2_choice",
+    "Nechat je být."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c2_text",
+    "Kdyby chtěli vaši pomoc, jistě by o ni požádali. Připravujete se k odletu."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c3_choice",
+    "(Teleportér) Nabídnout přepadení nepřátelské paluby."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c4_choice",
+    "(Protiposádkový paprsek) Nabídnout „odstranění“ nepřátelské posádky."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c5_choice",
+    "(Zápalná bomba) Nabídnout vypálení nepřátelské posádky."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_text",
+    "Z jejich rozhovoru se zdá, že potřebují získat nepřátelskou loď neporušenou."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_text",
+    "Po příletu najdete několik lodí shromážděných kolem stanice. Probíhá mezi nimi nešifrovaná komunikace. Naladíte ji a posloucháte, jestli se nedozvíte něco zajímavého."
+  ],
+  [
+    "event_QUEST_CREWDEAD_text",
+    "Najdete loď, kterou máte zajmout neporušenou. Nevíte proč, ale zadavatelé zdůrazňovali, jak důležité je zabít posádku BEZ zničení lodi."
+  ],
+  [
+    "event_QUEST_ESCORT_ARRIVE_1_text",
+    "Doprovodíte loď k požadovanému majáku. K vašemu zděšení vás ze zálohy napadne povstalecká loď. Vletěli jste jim přímo do pasti!"
+  ],
+  [
+    "event_QUEST_ESCORT_ARRIVE_2_text",
+    "Krátce po vašem příletu se poblíž skokem objeví doprovázená loď. Posádka vám poděkuje za pomoc a nabídne odměnu."
+  ],
+  [
+    "event_QUEST_ESCORT_ARRIVE_3_text",
+    "Doprovázená loď vám poděkuje: „Bez vaší pomoci bychom to asi nezvládli. Nechte mé přátele trochu opravit váš trup a ukázat vám jejich zboží.“"
+  ],
+  [
+    "event_QUEST_ESCORT_ARRIVE_4_text",
+    "Dorazíte do cíle a doprovázená loď přiskočí za vámi. „Děkujeme za pomoc. Pracujeme v blízké fúzní elektrárně. Jako odměnu bychom mohli zkusit zvýšit výkon vašeho reaktoru.“"
+  ],
+  [
+    "event_QUEST_ESCORT_c1_choice",
+    "Přijmout."
+  ],
+  [
+    "event_QUEST_ESCORT_c1_text",
+    "„Skvělé. Vezměte si trochu paliva jako zálohu. Budeme vám v patách a budeme sledovat stopy vašich skoků. Teď už přece nechceme nic riskovat, že?“"
+  ],
+  [
+    "event_QUEST_ESCORT_c2_choice",
+    "Odmítnout."
+  ],
+  [
+    "event_QUEST_ESCORT_c2_text",
+    "„Chápeme. Ne každý si v těchto nepřátelských časech věří, že přežije, natož aby přijal odpovědnost za ochranu druhých.“"
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_START_c1_choice",
+    "Slíbit, že uděláte, co můžete."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_START_c1_text",
+    "„Děkujeme! Když nám alespoň zjistíte jejich počet, možná se nám podaří přimět povstalce k pomoci.“"
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_START_c2_choice",
+    "Omluvit se a odmítnout."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_START_c2_text",
+    "Nejste tak šílení, abyste se chtěli pustit do válečné družiny kudlanek."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_START_text",
+    "Dostanete žádost: „Všechny naše vojenské lodě byly během povstání zničeny nebo poškozeny. Jenže přišly zprávy o válečném táboře kudlanek jen pár skoků od nás. Můžete pomoci?“"
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_c1_choice",
+    "Odletět, než si vás všimnou."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_c2_choice",
+    "(Raketová zbraň) Bombardovat jejich klíčové objekty."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_c2_text",
+    "Vystřelíte na sklad paliva, ale střela z povrchu roztrhá raketu na kusy. Planetární obranný systém už zřejmě zprovoznili! Pokusíte se uniknout, ale blízká hlídková loď vyrazí do útoku."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_c3_c1_text",
+    "Většinu lodí a vojáků zaměstnává chaos, a tak nepozorovaně proklouznete k nedalekému skladišti. Najdete užitečné zásoby a zotročeného engiho, který vaše osvobození vděčně přijme."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_c3_choice",
+    "(2 zápalné bomby) Teleportovat zápalné bomby do klíčových objektů."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_c3_text",
+    "Zdá se, že pole rušící teleportaci ještě nezprovoznili. Umístíte jednu bombu do skladu paliva a druhou do kasáren. Komunikační kanály kudlanek zaplní panika a sledujete, jak několik budov zachvátí plameny."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_text",
+    "Najdete tábor kudlanek, ale je jich příliš mnoho na přesné spočítání. Pošlete osadě dálkovou zprávu se svými zjištěními, ale bohužel toho moc nezmůžete. Přímý útok by byl sebevražda."
+  ],
+  [
+    "event_QUEST_STORE_RESCUE_c1_choice",
+    "Pustit se do boje s povstalci a zachránit vesmírný dok."
+  ],
+  [
+    "event_QUEST_STORE_RESCUE_c2_choice",
+    "Vyhnout se boji."
+  ],
+  [
+    "event_QUEST_STORE_RESCUE_c2_text",
+    "Po chvíli loď vypne zbraně a odletí skokem. Na měsíci nezachytíte žádné známky života."
+  ],
+  [
+    "event_QUEST_STORE_RESCUE_text",
+    "U majáku zachytíte povstaleckou průzkumnou loď útočící na komplex na nedalekém pustém měsíci."
+  ],
+  [
+    "event_QUEST_STORE_text",
+    "Řídíte se pokyny a najdete skrytý vesmírný dok. Ozve se vám jeho majitel: „Přišla mi zpráva, že dorazíte. Cizincům zboží běžně nenabízím, ale udělám výjimku. Podívejte se.“"
+  ],
+  [
+    "event_RANDOM_GIFT_1_text",
+    "„Moc vám děkujeme! Nemáme toho moc co nabídnout, ale podívejte se na naše skeny sektoru.“ Vaše mapa se aktualizuje."
+  ],
+  [
+    "event_RANDOM_GIFT_2_text",
+    "„Děkujeme. Tady máte náš přebytečný šrot jako odměnu.“"
+  ],
+  [
+    "event_RANDOM_GIFT_4_text",
+    "„Díky bohům. Konečně odsud můžeme pryč! Skočíme rovnou domů, tak si vezměte tuhle přebytečnou zbraň. Snad ji už nebudeme potřebovat.“"
+  ],
+  [
+    "event_RANDOM_GIFT_5_text",
+    "„Děkujeme. Možná vám na oplátku výkon reaktoru zkusí optimalizovat někdo z naší technické obsluhy?“"
+  ]
+]

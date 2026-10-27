@@ -1,0 +1,132 @@
+{
+  "status": "clean",
+  "locale": "id",
+  "job": "review-id-dependencies-003",
+  "reviewerIdentity": "01a17755-f22f-79b0-906b-79bf70de497e",
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "high",
+  "independent": true,
+  "authorJob": "author-id-005",
+  "sourceUnits": 5496,
+  "authorSemanticReviewedUnits": 5496,
+  "assignedClosureUnits": 2609,
+  "reviewedAssignedUnits": 2609,
+  "remainingAssignedUnits": 0,
+  "mandatoryRegressionUnits": 2005,
+  "supplementalDependencyReviewedUnits": 6,
+  "objectiveTargetFindings": [],
+  "auditFindings": [],
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "platformInventorySha256": "076f1a1f933a915078313ccdaa75e11b2252660b4d025c3ce28b0caf9a5e7918",
+  "sourceGlossarySha256": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7",
+  "glossarySha256": "8b16372384671929a506db5dc621550e60e5816242dc022799a738001e2386d2",
+  "artifactManifestSha256": "dcbaee6cdefa2ef30390a88ebc317f9278d19bbd35021bf7288acd5f70393963",
+  "corpusSha256": "6f8170256b643d7b8ff4c97c62c6650df45284e3ad182680f75a594fe1c2bde9",
+  "closureSha256": "fe2fba894dc9e3b567daf75ef80f21ceb65a9ca935219f4ef54c4616c22626f3",
+  "reviewRowsSha256": "452001e045666e8907419224cfcb189c3f1c0da44b4c292896c049fede62c1db",
+  "diffPacketManifestSha256": "b7dc8489cfaa39c2f5813073f6c2b7af04cbe58c53627ef850ea28564e5f1caa",
+  "reviewedIdsPath": "localization/id/audit/independent-002/reviewed-ids.txt",
+  "reviewedIdsSha256": "fe2fba894dc9e3b567daf75ef80f21ceb65a9ca935219f4ef54c4616c22626f3",
+  "evidenceDirectory": "localization/id/audit/independent-002",
+  "proposalsPath": "localization/id/audit/independent-002/proposals.json",
+  "staticGate": "passed: declared adapter validate/decisions-check/actual export readback and exact private rebuild; no delivered artifact mutation",
+  "textReadStatus": "clean: 2502 verified retained independent reads + 107 actually read delta rows = 2609 unique current closure units; unchanged mandatory catalog clean",
+  "knownSourceFindings": [
+    {
+      "id": "TH-SOURCE-001",
+      "sourceIds": [
+        "data/text_events.xml#/FTL[1]/text[1585]/text()",
+        "data/text_events.xml#/FTL[1]/text[1586]/text()",
+        "data/text_events.xml#/FTL[1]/text[1587]/text()",
+        "data/text_events.xml#/FTL[1]/text[1588]/text()",
+        "data/text_events.xml#/FTL[1]/text[1589]/text()",
+        "data/text_events.xml#/FTL[1]/text[1590]/text()",
+        "data/text_events.xml#/FTL[1]/text[1591]/text()"
+      ],
+      "sourceEvidence": "English tracking-difficulty/delay text retained; FUEL_FLEET_DISTRESS loads distress list and modifyPursuit +1, FUEL_FLEET_DELAY loads delay list and modifyPursuit -1. Both actual XML roots inspected.",
+      "disposition": "Preserve pinned English and signs/controls under coordinator adjudication.",
+      "runtime": "not-run"
+    },
+    {
+      "id": "ID-REGISTRY-002",
+      "sourceIds": [
+        "data/text_events.xml#/FTL[1]/text[2209]/text()",
+        "data/text_events.xml#/FTL[1]/text[2210]/text()",
+        "data/text_events.xml#/FTL[1]/text[2211]/text()",
+        "data/text_events.xml#/FTL[1]/text[2212]/text()",
+        "data/text_events.xml#/FTL[1]/text[2213]/text()",
+        "data/text_events.xml#/FTL[1]/text[2214]/text()",
+        "data/text_events.xml#/FTL[1]/text[2215]/text()",
+        "data/text_events.xml#/FTL[1]/text[2216]/text()",
+        "data/text_events.xml#/FTL[1]/text[2217]/text()",
+        "data/text_events.xml#/FTL[1]/text[2218]/text()",
+        "data/text_events.xml#/FTL[1]/text[2219]/text()",
+        "data/text_events.xml#/FTL[1]/text[2220]/text()",
+        "data/text_events.xml#/FTL[1]/text[2221]/text()",
+        "data/text_events.xml#/FTL[1]/text[2222]/text()",
+        "data/text_events.xml#/FTL[1]/text[2223]/text()",
+        "data/text_events.xml#/FTL[1]/text[2224]/text()",
+        "data/text_events.xml#/FTL[1]/text[2225]/text()"
+      ],
+      "sourceEvidence": "Both Merah/Red and Biru/Blue display choices load ROCK_STARSHIP_MINE_DEFUSE2; success and fatal-explosion/clone outcomes retained. All 17 fields and actual controls read.",
+      "disposition": "Coordinator source-adjudication preserved; no fixed correct color or game-logic repair.",
+      "adjudicationSha256": "7d557fa6baf95f505c72ccf2e355c8553c1c5b50ef4a68c4573802b2cef7e4ef",
+      "runtime": "not-run"
+    },
+    {
+      "id": "ID-KNOWN-SOURCE-BOSS-BEAM-001",
+      "sourceIds": [
+        "data/blueprints.xml#/FTL[1]/weaponBlueprint[3]/tooltip[1]/text()"
+      ],
+      "sourceEvidence": "Pinned tooltip says small breach chance; actual ARTILLERY_BOSS_3 has breachChance=0, damage=2. English and Indonesian complete tooltip plus actual XML were read in this review.",
+      "source": "Beam weapon, 2 damage per room with small breach chance.",
+      "target": "Senjata berkas, 2 kerusakan per ruangan dengan peluang kecil menimbulkan kebocoran lambung.",
+      "disposition": "Preserve pinned English and controls. Static translation fidelity does not establish native probability.",
+      "runtime": "not-run"
+    }
+  ],
+  "runtime": "not-run",
+  "visual": "not-run",
+  "fonts": "not-run",
+  "textures": "excluded",
+  "release": "not-run",
+  "nextAction": "Parent coordinator integrates verified review/recipe evidence into canonical branch. No target correction is required. Native runtime/font/visual and release gates remain unmet under text-only scope.",
+  "resumePoint": {
+    "firstUnreadAssignedUnit": null,
+    "pending": null
+  },
+  "continuationEvidence": "Verified original full author coverage and 2502 prior independent reads retained. Actually read exact 107-row diff-003 delta and 21 new XML roots; instruction-only diff-004 verified byte-identical semantic closure and needs zero new reads. No authored text or new author reading.",
+  "independentReviewUsage": {
+    "path": "localization/id/audit/independent-002/usage.json",
+    "sha256": "c36aef21a5242d843572681c042cd64b86106f6c33fb8ce1cadafa53d7c7eb9d",
+    "cutoffTimestamp": "2026-10-26T08:43:19.453Z",
+    "unmeasuredReportingTail": true
+  },
+  "retainedVerifiedIndependentUnits": 2502,
+  "newActualIndependentDeltaUnits": 107,
+  "newAuthorReadingUnits": 0,
+  "resolvedAuditFindings": [
+    "ID-REVIEW-CLOSURE-001"
+  ],
+  "diffPacket": "localization/id/audit/diff-004",
+  "latestCycleDeltaUnits": 0,
+  "cycles": [
+    {
+      "packet": "localization/id/audit/diff-003",
+      "added": 107,
+      "retired": 0,
+      "corrected": 0,
+      "explicitlyInvalidated": 0,
+      "actualSemanticReadUnits": 107
+    },
+    {
+      "packet": "localization/id/audit/diff-004",
+      "added": 0,
+      "retired": 0,
+      "corrected": 0,
+      "explicitlyInvalidated": 0,
+      "actualSemanticReadUnits": 0,
+      "retainedVerifiedCurrentClosure": 2609
+    }
+  ]
+}

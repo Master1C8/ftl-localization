@@ -1,0 +1,562 @@
+[
+  [
+    "tip_drone_drag",
+    "Consejo: está en la bodega. Arrástralo a una ranura libre del sistema de drones para equiparlo."
+  ],
+  [
+    "tip_weapon_drag",
+    "Consejo: está en la bodega. Arrástrala a una ranura libre del sistema de armas para equiparla."
+  ],
+  [
+    "tip_beams",
+    "Consejo: cada barra de escudo enemiga reduce en uno el daño de un rayo. Por ejemplo, un rayo de tres puntos de daño contra dos barras de escudo causará un punto de daño en cada sala que alcance."
+  ],
+  [
+    "tip_missiles",
+    "Consejo: los misiles ignoran todos los escudos enemigos, pero lanzarlos cuesta un misil. Los drones de defensa enemigos derribarán los misiles entrantes."
+  ],
+  [
+    "tip_bombs",
+    "Consejo: las bombas se teletransportan más allá de escudos y drones de defensa y llegan directamente a la nave. Como los misiles, lanzarlas cuesta un misil. Nunca dañan el casco, pero pueden afectar eficazmente a la tripulación y los sistemas. Incluso puedes lanzarlas contra los intrusos de tu propia nave."
+  ],
+  [
+    "tip_ion",
+    "Consejo: cada punto de daño iónico retira una barra de energía del sistema objetivo y lo bloquea durante 5 segundos, impidiendo que reciba energía de nuevo. Si un arma iónica alcanza los escudos, el daño se aplica automáticamente al sistema de escudos."
+  ],
+  [
+    "tip_laser",
+    "Consejo: una sola burbuja de escudo bloqueará cada disparo láser, sin importar su daño."
+  ],
+  [
+    "tip_hull",
+    "Consejo: las armas de casco infligen el doble de daño si alcanzan una sala que no tiene ni un sistema ni un subsistema."
+  ],
+  [
+    "tip_charge",
+    "Consejo: las armas de carga pueden cargarse varias veces para generar más potencia de fuego. Puedes ahorrar tiempo disparándolas antes, pero tendrán menos disparos listos."
+  ],
+  [
+    "tip_chain_laser",
+    "Consejo: los láseres en cadena reducen su tiempo de recarga cada vez que disparan. Mira las luces verdes del arma para saber cuántas veces ha disparado."
+  ],
+  [
+    "tip_chain_ion",
+    "Consejo: el iónico en cadena aumenta su daño cada vez que dispara. Mira las luces verdes del arma para saber cuántas veces ha disparado."
+  ],
+  [
+    "tip_flak",
+    "Consejo: las armas de fragmentación apuntan a una zona en lugar de a una sola sala. Esta pérdida de precisión les da más potencia de fuego y velocidad que sus equivalentes láser."
+  ],
+  [
+    "tip_crystal",
+    "Consejo: las armas de cristal atraviesan una capa de escudos. Solo los escudos de nivel 2 o superior pueden detenerlas."
+  ],
+  [
+    "tip_combat",
+    "Consejo: los drones de combate requieren 1 pieza de dron para desplegarse contra cada nuevo enemigo. Atacarán al enemigo mientras reciban energía."
+  ],
+  [
+    "tip_defense",
+    "Consejo: los drones de defensa requieren 1 pieza de dron para desplegarse en cada nueva ubicación. Defenderán tu nave mientras reciban energía."
+  ],
+  [
+    "tip_boarding",
+    "Consejo: los drones de abordaje requieren 1 pieza de dron para desplegarse contra cada nuevo enemigo. Abordarán la nave enemiga y atacarán mientras reciban energía."
+  ],
+  [
+    "tip_crew",
+    "Consejo: los drones de tripulación requieren 1 dron para desplegarse, pero no hace falta volver a desplegarlos hasta que sean destruidos. Permanecen en la nave y ayudan a tu tripulación mientras reciban energía."
+  ],
+  [
+    "tip_repair_bomb",
+    "Consejo: las bombas nunca fallan al apuntar a tu propia nave, así que esta bomba garantiza una reparación completa de cualquiera de tus sistemas."
+  ],
+  [
+    "tip_heal_bomb",
+    "Consejo: recuerda que las bombas pueden fallar contra la nave enemiga, ¡así que no cuentes con una curación garantizada para tus tripulantes de abordaje!"
+  ],
+  [
+    "tip_fire_beam",
+    "Consejo: este rayo incendiario no daña el casco, así que no puede atravesar ninguna cantidad de escudos."
+  ],
+  [
+    "tip_crew_beam",
+    "Consejo: este rayo antibiológico no daña el casco, así que no puede atravesar ninguna cantidad de escudos. ¡Tampoco daña a los drones!"
+  ],
+  [
+    "hack_no_system",
+    "Ninguno; debes hackear un sistema."
+  ],
+  [
+    "hack_oxygen",
+    "Agota temporalmente el oxígeno de la nave enemiga."
+  ],
+  [
+    "hack_doors",
+    "Convierte temporalmente todas las puertas enemigas en puertas blindadas aliadas del jugador."
+  ],
+  [
+    "hack_shields",
+    "Agota temporalmente la energía de los escudos enemigos."
+  ],
+  [
+    "hack_pilot",
+    "Reduce temporalmente la evasión de la nave enemiga a 0."
+  ],
+  [
+    "hack_engines",
+    "Reduce temporalmente la evasión de la nave enemiga a 0."
+  ],
+  [
+    "hack_sensors",
+    "Desactiva temporalmente los sensores enemigos."
+  ],
+  [
+    "hack_medbay",
+    "Hace temporalmente que la enfermería dañe a la tripulación enemiga en lugar de curarla."
+  ],
+  [
+    "hack_weapons",
+    "Agota temporalmente la carga de las armas enemigas."
+  ],
+  [
+    "hack_drones",
+    "Inmoviliza temporalmente los drones enemigos con una probabilidad de destruirlos."
+  ],
+  [
+    "hack_teleporter",
+    "Toma temporalmente el control del teletransportador enemigo y devuelve a los tripulantes a la nave enemiga."
+  ],
+  [
+    "hack_cloaking",
+    "Desactiva temporalmente la capacidad de camuflaje enemiga."
+  ],
+  [
+    "hack_artillery",
+    "Invierte temporalmente la carga de la artillería enemiga."
+  ],
+  [
+    "hack_battery",
+    "Reduce temporalmente la energía del reactor enemigo en dos."
+  ],
+  [
+    "hack_clonebay",
+    "Desactiva temporalmente la sala de clonación y mata a los posibles clones."
+  ],
+  [
+    "hack_mind",
+    "Libera a las personas controladas actualmente y controla temporalmente la mente de una unidad enemiga."
+  ],
+  [
+    "hack_hacking",
+    "Interrumpe y desactiva temporalmente el hackeo enemigo."
+  ],
+  [
+    "hack_oxygen_player",
+    "SISTEMA HACKEADO: PÉRDIDA RÁPIDA DE OXÍGENO."
+  ],
+  [
+    "hack_doors_player",
+    "SISTEMA HACKEADO: LAS PUERTAS OBSTACULIZAN A LA TRIPULACIÓN."
+  ],
+  [
+    "hack_shields_player",
+    "SISTEMA HACKEADO: LOS ESCUDOS PIERDEN ENERGÍA."
+  ],
+  [
+    "hack_pilot_player",
+    "SISTEMA HACKEADO: EVASIÓN REDUCIDA A 0."
+  ],
+  [
+    "hack_engines_player",
+    "SISTEMA HACKEADO: EVASIÓN REDUCIDA A 0."
+  ],
+  [
+    "hack_sensors_player",
+    "SISTEMA HACKEADO: LOS SENSORES NO FUNCIONARÁN."
+  ],
+  [
+    "hack_medbay_player",
+    "SISTEMA HACKEADO: ¡LA ENFERMERÍA DAÑA A LA TRIPULACIÓN!"
+  ],
+  [
+    "hack_weapons_player",
+    "SISTEMA HACKEADO: LAS ARMAS PIERDEN CARGA."
+  ],
+  [
+    "hack_drones_player",
+    "SISTEMA HACKEADO: DRONES ATURDIDOS, PUEDEN EXPLOTAR."
+  ],
+  [
+    "hack_teleporter_player",
+    "SISTEMA HACKEADO: TRIPULANTES ALIADOS FORZADOS A TELETRANSPORTARSE A CASA."
+  ],
+  [
+    "hack_cloaking_player",
+    "SISTEMA HACKEADO: CAMUFLAJE INTERRUMPIDO."
+  ],
+  [
+    "hack_artillery_player",
+    "SISTEMA HACKEADO: LA ARTILLERÍA PIERDE CARGA RÁPIDAMENTE."
+  ],
+  [
+    "hack_battery_player",
+    "SISTEMA HACKEADO: ENERGÍA DEL REACTOR REDUCIDA EN 2."
+  ],
+  [
+    "hack_clonebay_player",
+    "SISTEMA HACKEADO: NO SE CREAN CLONES, ¡LA TRIPULACIÓN PUEDE MORIR!"
+  ],
+  [
+    "hack_mind_player",
+    "SISTEMA HACKEADO: ¡UNIDAD ALIADA BAJO CONTROL!"
+  ],
+  [
+    "hack_hacking_player",
+    "SISTEMA HACKEADO: HACKEO INTERRUMPIDO TEMPORALMENTE"
+  ],
+  [
+    "distraction",
+    "Despliegas tus boyas de distracción, lo que te da más tiempo para explorar este sector antes de que la flota te alcance."
+  ],
+  [
+    "added_quest",
+    "¡Se añadió un marcador de misión a tu mapa!"
+  ],
+  [
+    "no_time",
+    "Al examinar tu mapa, comprendes que no tendrás tiempo y debes llegar a la base de la Federación. Dejas la misión para otro día."
+  ],
+  [
+    "added_quest_sector",
+    "¡Se añadió un marcador de misión al siguiente sector!"
+  ],
+  [
+    "circle_ship",
+    "¡Felicidades! Al llegar al sector 5, desbloqueaste la nave engi jugable para futuras partidas."
+  ],
+  [
+    "intruder_energy",
+    "Deben de tener una unidad de traspaso de superescudos; ¡hay intrusos a bordo!"
+  ],
+  [
+    "event_crew_full",
+    " [Advertencia: tendrás que despedir a alguien de tu tripulación; ya tienes la tripulación completa.]"
+  ],
+  [
+    "unlock_ship_1",
+    "La tecnología secreta engi ha sido entregada al hangar. ¡La nave sigilosa ha sido desbloqueada!"
+  ],
+  [
+    "unlock_ship_2",
+    "¡Se desbloqueó un crucero mantis y se añadió al hangar!"
+  ],
+  [
+    "unlock_ship_4",
+    "¡Se desbloqueó el crucero de la Federación y se añadió al hangar!"
+  ],
+  [
+    "unlock_ship_5",
+    "¡Se desbloqueó el crucero babosa y se añadió al hangar!"
+  ],
+  [
+    "unlock_ship_6",
+    "Los roca entregan un crucero al hangar. ¡Baluarte ha sido desbloqueado!"
+  ],
+  [
+    "unlock_ship_7",
+    "¡Se desbloqueó un crucero zoltan y se añadió al hangar!"
+  ],
+  [
+    "unlock_ship_8",
+    "La nave cristalina es enviada al hangar. ¡Bravais ha sido desbloqueado!"
+  ],
+  [
+    "augment",
+    "Mejora auxiliar:"
+  ],
+  [
+    "oxygen",
+    "el sistema de oxígeno"
+  ],
+  [
+    "doors",
+    "las puertas"
+  ],
+  [
+    "shields",
+    "los escudos"
+  ],
+  [
+    "pilot",
+    "el pilotaje"
+  ],
+  [
+    "engines",
+    "los motores"
+  ],
+  [
+    "sensors",
+    "los sensores"
+  ],
+  [
+    "medbay",
+    "la enfermería"
+  ],
+  [
+    "weapons",
+    "las armas"
+  ],
+  [
+    "drones",
+    "el sistema de drones"
+  ],
+  [
+    "teleporter",
+    "el teletransportador"
+  ],
+  [
+    "cloaking",
+    "el camuflaje"
+  ],
+  [
+    "artillery",
+    "la artillería"
+  ],
+  [
+    "battery",
+    "la batería de respaldo"
+  ],
+  [
+    "clonebay",
+    "la sala de clonación"
+  ],
+  [
+    "mind",
+    "el control mental"
+  ],
+  [
+    "hacking",
+    "el sistema de hackeo"
+  ],
+  [
+    "reactor",
+    "el reactor"
+  ],
+  [
+    "oxygen_installed",
+    "Sistema de oxígeno instalado"
+  ],
+  [
+    "doors_installed",
+    "Subsistema de puertas instalado"
+  ],
+  [
+    "shields_installed",
+    "Sistema de escudos instalado"
+  ],
+  [
+    "pilot_installed",
+    "Subsistema de pilotaje instalado"
+  ],
+  [
+    "engines_installed",
+    "Motores instalados"
+  ],
+  [
+    "sensors_installed",
+    "Subsistema de sensores instalado"
+  ],
+  [
+    "medbay_installed",
+    "Enfermería instalada"
+  ],
+  [
+    "weapons_installed",
+    "Sistema de armas instalado"
+  ],
+  [
+    "drones_installed",
+    "Sistema de drones instalado"
+  ],
+  [
+    "teleporter_installed",
+    "Teletransportador instalado"
+  ],
+  [
+    "cloaking_installed",
+    "Sistema de camuflaje instalado"
+  ],
+  [
+    "artillery_installed",
+    "Artillería instalada"
+  ],
+  [
+    "battery_installed",
+    "Batería de respaldo instalada"
+  ],
+  [
+    "clonebay_installed",
+    "Sala de clonación instalada"
+  ],
+  [
+    "mind_installed",
+    "Sistema de control mental instalado"
+  ],
+  [
+    "hacking_installed",
+    "Sistema de hackeo instalado"
+  ],
+  [
+    "reactor_installed",
+    "Reactor instalado"
+  ],
+  [
+    "new_system_last",
+    "Advertencia: si añades un sistema, tu nave quedará llena y no podrá llevar más."
+  ],
+  [
+    "new_system_penultimate",
+    "Advertencia: si añades un sistema, te quedará 1 ranura de sistema libre."
+  ],
+  [
+    "new_system_clonebay",
+    "Advertencia: aceptar una sala de clonación reemplazará tu enfermería."
+  ],
+  [
+    "new_system_medbay",
+    "Advertencia: aceptar una enfermería reemplazará tu sala de clonación."
+  ],
+  [
+    "new_system_full",
+    "Advertencia: no puedes llevar más sistemas."
+  ],
+  [
+    "new_system_owned",
+    "Advertencia: ya tienes el sistema que te ofrecen."
+  ],
+  [
+    "intruder_alert",
+    "Intrusos a bordo"
+  ],
+  [
+    "heal_1_alert",
+    "1 punto de casco reparado"
+  ],
+  [
+    "fleet_delayed_1",
+    "Flota retrasada 1 salto"
+  ],
+  [
+    "fleet_speed_1",
+    "Persecución de la flota duplicada durante 1 salto"
+  ],
+  [
+    "gameover_title_gameover",
+    "FIN DE LA PARTIDA"
+  ],
+  [
+    "gameover_title_victory",
+    "¡VICTORIA!"
+  ],
+  [
+    "gameover_button_stats",
+    "ESTADÍSTICAS"
+  ],
+  [
+    "gameover_button_restart",
+    "REINICIAR"
+  ],
+  [
+    "gameover_button_hangar",
+    "HANGAR"
+  ],
+  [
+    "gameover_button_mainmenu",
+    "MENÚ PRINCIPAL"
+  ],
+  [
+    "gameover_button_quit",
+    "SALIR"
+  ],
+  [
+    "gameover_win",
+    "¡Felicidades! ¡Derrotaste a la nave insignia rebelde y aseguraste la victoria de la Federación!"
+  ],
+  [
+    "gameover_win_demo",
+    "¡Felicidades! ¡Derrotaste al 'Pirata imposible' y completaste la demo!"
+  ],
+  [
+    "gameover_crew",
+    "Todos los tripulantes han muerto. Tu nave seguirá a la deriva por toda la eternidad. O hasta que la destruyan los saqueadores."
+  ],
+  [
+    "gameover_blowup",
+    "Una última explosión sella tu destino mientras tu nave se hace pedazos."
+  ],
+  [
+    "gameover_fedbase",
+    "La nave insignia rebelde ha destruido la base de la Federación. Todo está perdido; han ganado."
+  ],
+  [
+    "gameover_tutorial",
+    "De algún modo has muerto durante el ejercicio de entrenamiento inicial. Puedes volver a intentarlo, pero esto no augura nada bueno para tu misión."
+  ],
+  [
+    "crewlist_comma",
+    ", "
+  ],
+  [
+    "crewlist_and",
+    " y "
+  ],
+  [
+    "thank_ship",
+    "Gracias al valiente esfuerzo de:"
+  ],
+  [
+    "thank_crew",
+    "Y de su exitosa tripulación:"
+  ],
+  [
+    "credit_victory",
+    "La nave insignia rebelde fue destruida, lo que sumió a su flota en el caos y aseguró la victoria de la Federación"
+  ],
+  [
+    "game_from",
+    "Un juego de:"
+  ],
+  [
+    "subset_games",
+    "subset games"
+  ],
+  [
+    "created_by",
+    "Creado por:"
+  ],
+  [
+    "matthew_justin",
+    "Matthew Davis y Justin Ma"
+  ],
+  [
+    "addition_code",
+    "Programación adicional:"
+  ],
+  [
+    "andrew_church",
+    "Andrew Church"
+  ],
+  [
+    "music_by",
+    "Música y sonido:"
+  ],
+  [
+    "ben_prunty",
+    "Ben Prunty"
+  ],
+  [
+    "writing_by",
+    "Con guion de:"
+  ]
+]

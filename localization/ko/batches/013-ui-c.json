@@ -1,0 +1,282 @@
+[
+  [
+    "clone",
+    "복제 \\1초"
+  ],
+  [
+    "clone_full",
+    "복제 \\1초 + 도약당 체력 \\2"
+  ],
+  [
+    "level",
+    "레벨 \\1: \\2"
+  ],
+  [
+    "manning_bonus",
+    "선원 조작 중: \\1"
+  ],
+  [
+    "add_power",
+    "전력 추가: \\1"
+  ],
+  [
+    "remove_power",
+    "전력 제거: \\1"
+  ],
+  [
+    "remove_power_alt",
+    "전력 제거: Shift + \\1"
+  ],
+  [
+    "clonebay_health",
+    "도약할 때마다 모든 선원의 체력을 \\1 회복합니다."
+  ],
+  [
+    "pilot_skill",
+    "회피율 +\\1"
+  ],
+  [
+    "engine_skill",
+    "회피율 +\\1"
+  ],
+  [
+    "shield_skill",
+    "재충전 속도 \\1% 증가"
+  ],
+  [
+    "weapon_skill",
+    "충전 속도 \\1% 증가"
+  ],
+  [
+    "combat_skilled",
+    "선원이 주는 피해 \\1% 증가"
+  ],
+  [
+    "repair_skilled",
+    "수리 속도 \\1% 증가"
+  ],
+  [
+    "health",
+    "체력: \\1/\\2"
+  ],
+  [
+    "power_ready",
+    "준비 완료: 클릭하면 특수 능력으로 방을 봉쇄합니다\\n단축키: \\1"
+  ],
+  [
+    "pilot_skill_tooltip",
+    "조타 기술:\\n\\1"
+  ],
+  [
+    "engines_skill_tooltip",
+    "엔진 기술:\\n\\1"
+  ],
+  [
+    "shields_skill_tooltip",
+    "보호막 기술:\\n\\1"
+  ],
+  [
+    "weapons_skill_tooltip",
+    "무기 기술:\\n\\1"
+  ],
+  [
+    "combat_skill_tooltip",
+    "전투 기술:\\n\\1"
+  ],
+  [
+    "repair_skill_tooltip",
+    "수리 기술:\\n\\1"
+  ],
+  [
+    "next_level",
+    "다음 레벨: \\1/\\2"
+  ],
+  [
+    "pilot_skill_infobox",
+    "조타실 조작 시 \\1."
+  ],
+  [
+    "engines_skill_infobox",
+    "엔진 조작 시 \\1."
+  ],
+  [
+    "shields_skill_infobox",
+    "보호막 조작 시 \\1."
+  ],
+  [
+    "weapons_skill_infobox",
+    "무기 조작 시 \\1."
+  ],
+  [
+    "combat_skill_infobox",
+    "\\1"
+  ],
+  [
+    "repair_skill_infobox",
+    "\\1"
+  ],
+  [
+    "required_power",
+    "필요 전력: \\1"
+  ],
+  [
+    "damage_cap",
+    "연쇄 피해 상한: \\1"
+  ],
+  [
+    "speed_cap",
+    "연쇄 충전 시간 한계: \\1초"
+  ],
+  [
+    "charge_time",
+    "충전 시간: \\1초"
+  ],
+  [
+    "shots",
+    "충전당 발사 수: \\1"
+  ],
+  [
+    "charge",
+    "최대 충전 발수: \\1"
+  ],
+  [
+    "damage_shot",
+    "일반 피해: \\1"
+  ],
+  [
+    "damage_room",
+    "적중한 방당 피해: \\1"
+  ],
+  [
+    "shield_piercing",
+    "보호막 관통: \\1"
+  ],
+  [
+    "fire_chance",
+    "화재 확률: \\1"
+  ],
+  [
+    "breach_chance",
+    "균열 확률: \\1"
+  ],
+  [
+    "stun_chance",
+    "기절 확률: \\1"
+  ],
+  [
+    "ion_damage",
+    "이온 피해: \\1"
+  ],
+  [
+    "stun_damage",
+    "기절: \\1초"
+  ],
+  [
+    "personnel_damage",
+    "선원 피해: \\1"
+  ],
+  [
+    "system_damage",
+    "시스템 피해: \\1"
+  ],
+  [
+    "chance_of",
+    "가능한 효과: \\1"
+  ],
+  [
+    "type_desc",
+    "유형: \\1\\n\\2"
+  ],
+  [
+    "type_missile_effect",
+    "보호막 무시\\n미사일 필요"
+  ],
+  [
+    "hack_potential",
+    "교란 능력 부여: \\1"
+  ],
+  [
+    "hack_activate",
+    "교란 능력 시작: \\1"
+  ],
+  [
+    "upgrade_success",
+    "\\1 업그레이드: +\\2"
+  ],
+  [
+    "upgrade_fail_max",
+    "\\1 업그레이드 불가: 이미 최대 레벨"
+  ],
+  [
+    "upgrade_fail_missing",
+    "\\1 업그레이드 불가: 설치되어 있지 않음"
+  ],
+  [
+    "new_system_update",
+    "경고: 새 시스템을 추가하면 시스템 슬롯이 \\1개 남습니다."
+  ],
+  [
+    "dead_crew",
+    "\\1 선원 상실"
+  ],
+  [
+    "traitor_crew",
+    "\\1 선원이 적이 됨"
+  ],
+  [
+    "item_removed",
+    "제거된 장비: \\1"
+  ],
+  [
+    "damage_alert",
+    "선체에 피해 \\1"
+  ],
+  [
+    "heal_alert",
+    "선체 \\1 수리됨"
+  ],
+  [
+    "fleet_delayed",
+    "함대가 도약 \\1회만큼 지연됨"
+  ],
+  [
+    "fleet_speed",
+    "도약 \\1회 동안 함대 추격 속도 두 배"
+  ],
+  [
+    "autofire_tooltip_on",
+    "자동 발사 켜짐. 기본적으로 무기가 표적을 계속 사격합니다.\\n\\n무기를 준비할 때 두 번 탭하면 해당 무기의 모드를 따로 전환할 수 있습니다."
+  ],
+  [
+    "autofire_tooltip_off",
+    "자동 발사 꺼짐. 무기가 표적을 한 번만 사격합니다.\\n\\n무기를 준비할 때 두 번 탭하면 해당 무기의 모드를 따로 전환할 수 있습니다."
+  ],
+  [
+    "health_tooltip",
+    "체력: \\1/\\2"
+  ],
+  [
+    "save_stations_tooltip",
+    "현재 선원 위치 저장\\n단축키: \\1"
+  ],
+  [
+    "ret_stations_tooltip",
+    "선원을 저장된 위치로 복귀\\n단축키: \\1"
+  ],
+  [
+    "ship_info",
+    "함선 정보 화면을 엽니다. 함선이 위험에 처하면 사용할 수 없습니다.\\n단축키: \\1"
+  ],
+  [
+    "open_store",
+    "현재 위치의 상점을 다시 엽니다.\\n단축키: \\1"
+  ],
+  [
+    "hotkey",
+    "단축키: \\1"
+  ],
+  [
+    "jump_button",
+    "항성 지도를 열어 도약할 위치를 선택합니다.\\n단축키: \\1"
+  ]
+]

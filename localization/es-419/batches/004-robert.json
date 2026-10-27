@@ -1,0 +1,94 @@
+[
+  [
+    "name_RobertSmith",
+    "Robert Smith"
+  ],
+  [
+    "event_CONFUSED_MANTIS_DEFAULT_1_text",
+    "Tras una hora de intentar convencerlo, el mantis por fin se calma y se presenta como Robert Smith. Explica que es de una colonia humana cercana y que agradecería que lo llevaran de regreso."
+  ],
+  [
+    "event_CONFUSED_MANTIS_DEFAULT_2_c0_clone",
+    "El clon de tu tripulante te espera cuando regresas a la nave."
+  ],
+  [
+    "event_CONFUSED_MANTIS_DEFAULT_2_text",
+    "El mantis, acorralado y asustado, ataca en cuanto te acercas. Destripa a alguien de tu tripulación antes de que el resto pueda detenerlo. Los engi se disculpan por tu pérdida."
+  ],
+  [
+    "event_CONFUSED_MANTIS_DEFAULT_3_text",
+    "El mantis, acorralado y asustado, ataca en cuanto te acercas. Logras someterlo y lo dejas en una colonia mantis de un sistema vecino. No parecen estar contentos ni agradecidos por su regreso."
+  ],
+  [
+    "event_CONFUSED_MANTIS_HOME_c1_choice",
+    "Ofrecerle un puesto en tu nave."
+  ],
+  [
+    "event_CONFUSED_MANTIS_HOME_c1_text",
+    "Acepta con gratitud, pues siempre quiso servir en la Federación."
+  ],
+  [
+    "event_CONFUSED_MANTIS_HOME_c2_choice",
+    "Preguntar si pueden revisar tus motores."
+  ],
+  [
+    "event_CONFUSED_MANTIS_HOME_c2_text",
+    "Los revisan con gusto y pueden ofrecerte algunas sugerencias para mejorarlos."
+  ],
+  [
+    "event_CONFUSED_MANTIS_HOME_text",
+    "La colonia es una explotación minera especializada en combustible FTL. La familia de Robert, que está a cargo de la ingeniería, se emociona al verlo y agradece mucho que lo hayas traído de vuelta. Al parecer, huyó para «unirse a la Federación» como su hermano mayor, pero nunca lo aceptaron en una nave."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_c1_choice",
+    "Enviar una lanzadera con un equipo para ayudar."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_c2_choice",
+    "Dejarlos; un mantis acorralado es demasiado peligroso."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_c3_c1_choice",
+    "Llevarlo de vuelta a casa."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_c3_choice",
+    "(Tripulante humano) Enviar a tu tripulante humano a comunicarse con el mantis."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_c3_text",
+    "El mantis se alegra de ver a «otra persona humana» y se presenta como Robert Smith. Explica que es de una colonia humana cercana y que agradecería que lo llevaran de regreso."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_c4_choice",
+    "(Tripulante mantis) Enviar a tu tripulante mantis a comunicarse con el otro mantis."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_c4_text",
+    "El mantis se aterroriza al ver a tu tripulante. Ataca de inmediato a los engi que lo rescataron y tu tripulante no tiene más remedio que matarlo. Los engi agradecen tu ayuda y te ofrecen una pequeña recompensa."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_c5_choice",
+    "(Control mental) Usar tu sistema de control mental para calmarlo."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_c5_text",
+    "El mantis se calma y les agradece a los engi y a ti por ayudarlo. Pide que lo dejen en un planeta cercano, en la colonia humana donde se crio. Allí agradecen su regreso y te ofrecen una recompensa."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_choice",
+    "Escuchar su problema."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c1_text",
+    "«Encontrado mantis con funcionamiento defectuoso. Cree ser humano. Solo acepta información de humanos. Evaluación de peligro: extremadamente alto. Prestar asistencia»."
+  ],
+  [
+    "event_CONFUSED_MANTIS_c2_choice",
+    "Explicar que no sabes programar y marcharte."
+  ],
+  [
+    "event_CONFUSED_MANTIS_text",
+    "En cuanto saltas al sistema, recibes una llamada de una nave civil engi cercana. Quien la comanda aparece en tu pantalla: «Error extraño. ¿Pueden ayudar a depurarlo?»"
+  ]
+]

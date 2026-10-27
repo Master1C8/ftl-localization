@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "kind": "independent-native-UI-caption-correction-delta",
+  "locale": "hi",
+  "scope": "One ordinary control caption; all source facts/controls/glossary/placeholders unchanged. Same universal dependency-aware correction protocol. Prior independently clean5496 coverage retained only for exact unchanged5495 source/target units; all7 affected concept/UI dependency pairs require actual new reading.",
+  "changedIds": [
+    "data/text_misc.xml#/FTL[1]/text[357]/text()"
+  ],
+  "closureIds": [
+    "data/text_events.xml#/FTL[1]/text[3288]/text()",
+    "data/text_events.xml#/FTL[1]/text[3289]/text()",
+    "data/text_misc.xml#/FTL[1]/text[61]/text()",
+    "data/text_misc.xml#/FTL[1]/text[357]/text()",
+    "data/text_misc.xml#/FTL[1]/text[358]/text()",
+    "data/text_misc.xml#/FTL[1]/text[359]/text()",
+    "data/text_misc.xml#/FTL[1]/text[531]/text()"
+  ],
+  "changedUnits": 1,
+  "closureUnits": 7,
+  "retainedUnchangedUnits": 5495,
+  "priorGeneratedSnapshot": "e3588db0b38ab3c37b84574f667a6e0add7baeb84f60e8e883d14dfbe35e1d30",
+  "generatedSnapshot": "b56f766ac2e461ab38b3ee98faf5ed80cf1a7d857777dbb06570f4c732015880",
+  "generatedManifestSha256": "16a8e5f1622aceed5a321da10f6f104849d60226d55b1a6ae05ac6549614ee03",
+  "priorReviewSha256": "6344f1ab15106fd57fec7652dee60a3c22bac0bf602e5baf2dfd17d8e38ed9f5",
+  "components": {
+    "pairs": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/audit/native-caption-diff-001/pairs.json",
+      "sha256": "1d0cbe37f99e2434ac1b1dfe5b8f67367a7bee8047d862767f94b1cfa02d0d4b"
+    },
+    "glossaryContext": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/audit/native-caption-diff-001/glossary-context.json",
+      "sha256": "703468e2b0a95dea842b326c7b24e445fa5f4a66f4ce62bf5f05eec28846c455"
+    },
+    "previousReview": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/audit/native-caption-diff-001/prior-review-result.json",
+      "sha256": "6344f1ab15106fd57fec7652dee60a3c22bac0bf602e5baf2dfd17d8e38ed9f5"
+    },
+    "previousGeneratedManifest": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/generated-runs/e3588db0b38ab3c37b84574f667a6e0add7baeb84f60e8e883d14dfbe35e1d30/manifest.json",
+      "sha256": "5356de4b605e300f75c61c974a53816355d978e3df7b5c70eb940b1d1c191654"
+    },
+    "currentGeneratedManifest": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/generated/manifest.json",
+      "sha256": "16a8e5f1622aceed5a321da10f6f104849d60226d55b1a6ae05ac6549614ee03"
+    },
+    "sourceInventory": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization-assets/english.jsonl",
+      "sha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95"
+    },
+    "sourceGlossary": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/glossary/en.json",
+      "sha256": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7"
+    },
+    "targetGlossary": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/glossary/locales/hi.json",
+      "sha256": "755d5ef86421cf373f0395c7597c82fa631e5218261a5f9f3a3b66a665a45833"
+    },
+    "specialDecisions": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/special-scene-decisions.json",
+      "sha256": "2c61b14f0a8d5bfef02ec0180c740d38fa20d3dd96f26b88dc39561687a83088"
+    },
+    "preservationVerification": {
+      "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/audit/native-caption-diff-001/preservation-verification.json",
+      "sha256": "dd639aa6da545373362d768c7d81d74453735c19bd4bd98cbdbd2dcce5f02067"
+    }
+  },
+  "preservation": {
+    "all5495OtherTargetsExact": true,
+    "sourceRowsExact": true,
+    "glossaryExact": true,
+    "specialDecisionsExact": true
+  },
+  "authorRationale": "CUSTOMIZE remains the same respectful imperative customization action. अनुकूलित करें is a shorter equivalent UI phrase, not transliteration or removal of marks from an existing spelling. It permits a larger complete caption within the unchanged native button. No character gender, name, quantity, participant, token or gameplay change. Independent semantic/native Hindi review required; visual QA separate.",
+  "runtime": "new phrase not yet built into native archive",
+  "visual": "not-run"
+}

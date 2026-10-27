@@ -1,0 +1,134 @@
+[
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_KILL_1_text",
+    "Az imádkozósáska kommandós félelem nélkül tűri, ahogy bezárulnak a légzsilip belső ajtói, és az űr készül elnyelni őt. Megnyomod a kapcsolót, és már el is tűnik: kisodorja a végtelen sötétség."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_KILL_2_text",
+    "Kifosztod az engi hajót, majd az imádkozósáskával készülsz foglalkozni. A kommandós azonban azonnal felismeri a szándékaidat, és támad!"
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_RELEASE_1_text",
+    "Segítesz működőképessé tenni az engi hajót, de elveszed az ellátmány egy részét. A kommandós több szó nélkül távozik."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_RELEASE_2_text",
+    "Irgalmadat a gyengeség jelének veszi, és felszerel egy kis időzített robbanószerkezetet, mielőtt elmenekül az engi hajóval."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_TALK_1_text",
+    "Nem tudni, mi történik a két imádkozósáska között a zárt ajtó mögött, de amikor kijönnek, a kommandós kész átadni a helyi szektor telemetriai adatait. Ezután távozik az engi hajón. A térképed frissült."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_TALK_2_text",
+    "Miután legénységed tagja rövid időt kettesben tölt a kommandóssal, közlik veled, hogy az csatlakozni kíván a legénységhez. Bár meglep, milyen készségesen vált oldalt, megbízol legénységi tagod róla alkotott ítéletében."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c1_choice",
+    "Engedd el."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c2_choice",
+    "Öld meg."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c3_choice",
+    "(Imádkozósáska legénységi tag) Hallgasd ki."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c4_c1_text",
+    "Egy rejtett raktérben megtalálod a fegyvert, és úgy döntesz, annyira rendbe hozod a hajót, hogy az imádkozósáska távozhasson."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c4_choice",
+    "(Elmeirányítás) Hallgasd ki."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c4_text",
+    "Elmeirányító eszközöddel gyorsan, ellenállás nélkül megtudod a történetét. Úgy tűnik, a beszállócsapat egy, az engi hajón szállított fegyvert próbált ellopni. Csapatukat azonban kiirtották a drónok."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_text",
+    "Egy engi roncsra bukkansz, egyetlen életjellel a fedélzetén. Kiderül, hogy ő az imádkozósáska beszállócsapat egyetlen túlélője; ez a csapat irtotta ki a hajó legénységét. Nincs harcképes állapotban, ezért a fedélzetre hozzák."
+  ],
+  [
+    "event_MANTIS_CIVILIAN_c1_choice",
+    "Segíts a polgári hajónak."
+  ],
+  [
+    "event_MANTIS_CIVILIAN_c1_text",
+    "Összevonod a szemöldököd, bekapcsolod a fegyvereket, és felkészülsz az imádkozósáska-hajó elleni harcra. Ma nem."
+  ],
+  [
+    "event_MANTIS_CIVILIAN_c2_choice",
+    "Maradj ki belőle."
+  ],
+  [
+    "event_MANTIS_CREW_LIST_1_c0_clone",
+    "Az imádkozósáska megdöbben, amikor az imént lemészárolt legénységi tag kilép a klónozóból."
+  ],
+  [
+    "event_MANTIS_CREW_LIST_1_text",
+    "A bent lévő imádkozósáska DÜHÖNG. Egyetlen csapással kettévágja a hozzá legközelebb álló személyt. Öld meg, mielőtt másnak is baja esik."
+  ],
+  [
+    "event_MANTIS_CREW_LIST_2_text",
+    "A bent lévő imádkozósáska az irgalom istenének hírnökét látja benned, és követeli, hogy csatlakozhasson a legénységedhez."
+  ],
+  [
+    "event_MANTIS_CREW_LIST_3_text",
+    "Egy férfi sikoltva tör ki a mentőkapszulából, és bekaparja magát egy sarokba. Az imádkozósáskák fogságának ritka túlélője. Miután megnyugszik, felajánlja, hogy egy időre csatlakozik a legénységedhez."
+  ],
+  [
+    "event_MANTIS_CREW_c1_choice",
+    "Vesd ki a kapszulát."
+  ],
+  [
+    "event_MANTIS_CREW_c1_text",
+    "Visszaküldöd a kapszulát az űrbe a légzsilipen át. Nem vagy ostoba."
+  ],
+  [
+    "event_MANTIS_CREW_c2_choice",
+    "Feszítsd fel."
+  ],
+  [
+    "event_MANTIS_CREW_text",
+    "Észlelsz és a fedélzetre hozol egy közelben lebegő mentőkapszulát. Amikor kiderül, hogy imádkozósáska-eredetű, fontolóra veszed, hogy visszaküldöd az űrbe."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_AVOID_1_text",
+    "Lekapcsolod a nem létfontosságú rendszereket, és várod, hogy feltöltődjön az FTL-hajtómű. Vagy nem akarnak harcolni, vagy nem vették észre a hajódat; az utóbbi valószínűbb."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_AVOID_2_text",
+    "Mielőtt elosonhatnál, az imádkozósáska-hajó észrevesz, és bekapcsolja a fegyvereit."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_AVOID_3_text",
+    "Lekapcsolod a nem létfontosságú rendszereket, hogy észrevétlen maradj. Úgy fest, távozni készülnek, amikor hirtelen megfordulnak, és bekapcsolt fegyverekkel feléd indulnak."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_CLOAK_1_text",
+    "Gyorsan álcázod a hajót, és kikerülsz a közvetlen szkennelési hatótávból. Úgy tűnik, sikerült észrevétlenül elmenekülnöd."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_CLOAK_2_text",
+    "Álcázod magad, és leállítod a nem létfontosságú rendszereket. Rövid idő múlva az imádkozósáska-hajó elugrik, kétségkívül prédát keresve."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_CLOAK_3_text",
+    "Gyorsan álcázod a hajót, de nem elég gyorsan. Észrevesznek, és harcba indulnak."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_c1_choice",
+    "Támadd meg a hajót."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_c2_choice",
+    "Próbálj rejtve maradni."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_c3_choice",
+    "(Álcázás) Álcázd magad, hogy rejtve maradj."
+  ]
+]

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "status": "installed-and-verified",
+  "verifiedAt": "2026-10-27T02:14:03.011203+00:00",
+  "scope": "macOS FTL1.6.13 x86_64,21 additional locales,4 native1280x720 scenes per locale. No release publication or normal-profile game launch.",
+  "locales": [
+    "he",
+    "ar",
+    "th",
+    "id",
+    "fa",
+    "sr",
+    "bg",
+    "hi",
+    "ko",
+    "zh-TW",
+    "el",
+    "es-419",
+    "tr",
+    "vi",
+    "uk",
+    "cs",
+    "hu",
+    "nl",
+    "ro",
+    "fil",
+    "sw"
+  ],
+  "nativeLanguageEntries": 32,
+  "authoredUnitsPerLocale": 5496,
+  "nativeArchiveFieldsPerLocale": 5493,
+  "staticPlatformStartupFieldsNotRebound": 3,
+  "artifact": {
+    "rendererSha256": "a52636ca398e2713a24acd0f29aaeb396d20d91f8a26b2385e2db0d8cb857a95",
+    "registrySha256": "414b9f509e447b609d1eb5478a540e826618350f25995ee6e0311f8373243249",
+    "nativeExecutableSha256": "13b973b5134756047f1310c24cb3cfa520a192aae142b3803a5d6c1c92965ef4",
+    "textArchiveSha256": "b32eb3244190e771a73c1e8afd89944439898433a4c33cc5b3bd4cdd361310b3"
+  },
+  "visual": {
+    "status": "passed",
+    "images": 84,
+    "failed": 0,
+    "needsReview": 0,
+    "unread": 0,
+    "freshCurrentRendererHangarOriginals": 21,
+    "retainedEarlierRendererNonHangarOriginals": 63,
+    "boundary": "Every exact slot has an actual original-detail independent judgment. Retained non-hangar originals preserve actual earlier artifact hashes and explicit locale/scene compatibility; no automatic pixel acceptance."
+  },
+  "preservation": {
+    "gameImageMembersByteExact": 2837,
+    "screenshotPNGBytesUnchanged": true,
+    "ownerProfileFilesByteExact": 5,
+    "ownerProfileBytesWritten": false,
+    "ownerACLAndModesRestored": true,
+    "foreignTrackedFilesPreserved": {
+      "README.md": "671e00fec934ee15bac902eee61772e181f5698779d23c04d26c8659e1e6b8b5",
+      "localization/fil/author-result.json": "a1e4c5a8235a7a745aa2064e5535d4582b188acde580e6b408fc10e36a90a6a5",
+      "tools/ru_acl_runtime_review.py": "c663d416ccc2e65fd87e6dad5a9244efc22cf4de279fa410ae3c410d51fefed7"
+    },
+    "existingRussianBackupPreserved": true
+  },
+  "checks": {
+    "pythonFocusedRegressionTests": 21,
+    "nativeFontRoleArithmetic": "passed",
+    "realCoreTextNameFieldCases": 21,
+    "firstInstalledPostcondition": "passed",
+    "repeatInstallation": "already-installed-exact",
+    "normalProfileLaunch": "not-run; same artifact tested with isolated native QA profile"
+  },
+  "screenshots": {
+    "directory": "dist/screenshots/multilingual-20261027-final-r046",
+    "archive": "dist/FTL-21-locales-screenshots-1280x720-20261027.zip",
+    "archiveSha256": "a548fd256ca6ddbe2425642309803e43bb780c4adda090b5605c40b497cbfdf3",
+    "files": 84,
+    "dimensions": [
+      1280,
+      720
+    ]
+  },
+  "evidence": {
+    "captureBatch": "dist/validation/multilingual-integration-20261026/final-batch-010",
+    "review": "dist/validation/multilingual-integration-20261026/final-batch-010/review-001/review-progress.json",
+    "installationReceipt": "dist/validation/multilingual-integration-20261026/installed-046.json",
+    "firstInstalledPostcondition": "dist/validation/multilingual-integration-20261026/installed-first-postcondition-046.json",
+    "usage": "dist/validation/multilingual-integration-20261026/native-review-usage-003.json"
+  }
+}

@@ -1,0 +1,222 @@
+[
+  [
+    "event_REBEL_AUTO_PDS_c1_choice",
+    "Pregătește-te de luptă."
+  ],
+  [
+    "event_REBEL_AUTO_PDS_c2_choice",
+    "(Piratare simplă) Derutează sistemul de țintire al bateriei antinavă."
+  ],
+  [
+    "event_REBEL_AUTO_PDS_c2_text",
+    "Observi un punct slab al sateliților de țintire. Echipajul tău reușește să lanseze o dronă de piratare care perturbă periodic semnalul de fixare a țintei al ASB. Acum ar trebui să tragă uneori asupra navei rebele."
+  ],
+  [
+    "event_REBEL_AUTO_PDS_c3_choice",
+    "(Piratare avansată) Schimbă ținta ASB."
+  ],
+  [
+    "event_REBEL_AUTO_PDS_c3_text",
+    "Observi un punct slab al sateliților de țintire. Echipajul tău reușește să lanseze o dronă de piratare îmbunătățită care rescrie țintele fixate de ASB. Va trage asupra navei rebele în loc să tragă asupra ta!"
+  ],
+  [
+    "event_REBEL_PDS_c1_choice",
+    "Pregătește-te de luptă."
+  ],
+  [
+    "event_REBEL_PDS_c2_choice",
+    "(Piratare simplă) Derutează sistemul de țintire al bateriei antinavă."
+  ],
+  [
+    "event_REBEL_PDS_c2_text",
+    "Observi un punct slab al sateliților de țintire. Echipajul tău reușește să lanseze o dronă de piratare care derutează matricea de țintire a bateriei antinavă. Acum ar trebui să tragă și asupra navei rebele."
+  ],
+  [
+    "event_REBEL_PDS_c3_choice",
+    "(Piratare avansată) Rescrie ținta bateriei antinavă."
+  ],
+  [
+    "event_REBEL_PDS_c3_text",
+    "Observi un punct slab al sateliților de țintire. Echipajul tău reușește să lanseze o dronă de piratare îmbunătățită care rescrie matricea de țintire a bateriei antinavă. Va trage asupra navei rebele în loc să tragă asupra ta!"
+  ],
+  [
+    "event_STORE_REBELSIDE_SEARCH_1_text",
+    "Găsești un singur magazin care răspunde apelurilor tale: „Nu deschideți niciun canal de bandă largă. Vă vindem ce vă trebuie, dar nu vrem să atragem atenția asupra noastră.”"
+  ],
+  [
+    "event_STORE_REBELSIDE_SEARCH_2_text",
+    "Căutarea unei piețe prietenoase nu dă rezultate, dar după un timp se apropie o mică navetă. Eliberează câteva provizii în direcția ta, însoțite de mesajul: „Nu suntem cu toții prieteni ai flotei rebele. Nu vă lăsați.”"
+  ],
+  [
+    "event_STORE_REBELSIDE_SEARCH_3_text",
+    "Se pare că ai vorbit cu cine nu trebuia în căutarea unui magazin. Pornește alarma și detectezi o navă rebelă automată care se apropie pentru a ataca."
+  ],
+  [
+    "event_STORE_REBELSIDE_c1_choice",
+    "Caută prin magazine pe cineva care să-ți vândă ceva."
+  ],
+  [
+    "event_STORE_REBELSIDE_c2_choice",
+    "Pleacă."
+  ],
+  [
+    "event_STORE_REBELSIDE_c2_text",
+    "Hotărăști că e mai bine să nu-ți forțezi norocul și pleci mai departe."
+  ],
+  [
+    "event_STORE_REBELSIDE_c3_choice",
+    "(Control mental) Schimbă opiniile celui care face anunțul."
+  ],
+  [
+    "event_STORE_REBELSIDE_c3_text",
+    "Localizezi sursa anunțului și îl „convingi” pe vorbitor să-și retragă declarația anterioară. Speri să ai destul timp pentru cumpărături înainte să-și dea seama ce tocmai s-a întâmplat."
+  ],
+  [
+    "event_STORE_REBELSIDE_c4_choice",
+    "(Control mental îmbunătățit) Schimbă opiniile celui care face anunțul."
+  ],
+  [
+    "event_STORE_REBELSIDE_c4_text",
+    "Localizezi sursa anunțului și îl „convingi” pe vorbitor să-și retragă declarația anterioară. În plus, își cere scuze oferindu-ți provizii gratuite. Speri să ai destul timp pentru cumpărături înainte să-și dea seama ce tocmai s-a întâmplat."
+  ],
+  [
+    "event_STORE_REBELSIDE_c5_choice",
+    "(Control mental avansat) Schimbă opiniile celui care face anunțul."
+  ],
+  [
+    "event_STORE_REBELSIDE_c5_text",
+    "Localizezi sursa anunțului și îl „convingi” pe vorbitor să-și retragă declarația anterioară. În plus, își cere scuze oferindu-ți provizii gratuite în cantități considerabile. Speri să ai destul timp pentru cumpărături înainte să-și dea seama ce tocmai s-a întâmplat."
+  ],
+  [
+    "event_STORE_REBELSIDE_text",
+    "Dai peste o mare stație comercială. Însă, de îndată ce te apropii, se transmite un avertisment tuturor navelor din regiune: „Nu aveți de-a face cu această persoană care simpatizează cu Federația. Toți cei care se opun rebelilor vor fi pedepsiți.”"
+  ],
+  [
+    "text_PIRATE_PULSAR_TEXT_1",
+    "Senzorii o iau razna când detectează un pulsar în apropiere. În timp ce încerci să recalibrezi propulsorul FTL, o navă de pirați se strecoară lângă nava ta, cu armele în curs de încărcare. Pregătește-te de luptă!"
+  ],
+  [
+    "text_PIRATE_PULSAR_TEXT_2",
+    "La sosire, imaginea unui pulsar umple ecranul principal. Vezi o siluetă mică trecând prin fața stelei. Înainte să te poți întreba ce este, pornesc semnalele de avertizare. Pare să fie o navă care se poziționează pentru tragere!"
+  ],
+  [
+    "text_PIRATE_PULSAR_TEXT_3",
+    "O mică stație de cercetare orbitează un pulsar din apropiere. Pare în mare parte abandonată, dar detectezi creșteri ale semnalelor de energie imediat ce ajungi la distanța de scanare. O mică navă de luptă se desprinde de stație. Pirați!"
+  ],
+  [
+    "text_REBEL_AUTO_PDS_TEXT_1",
+    "Imediat ce sosești, se declanșează mai multe alarme. Este detectată o navă automată ostilă, iar o baterie antinavă începe să tragă. Nu arată deloc bine!"
+  ],
+  [
+    "text_REBEL_PDS_TEXT_1",
+    "Descoperi cu uimire o bază înaintată a rebelilor pe această planetă. O navă de patrulare se apropie să te intercepteze, iar senzorii arată că o baterie antinavă este pe cale să tragă. Trebuie să plecăm de aici!"
+  ],
+  [
+    "text_REBEL_PULSAR_TEXT_1",
+    "Pe ecran apare un căpitan rebel. „Credeam că suntem condamnați la misiuni uitate de lume. Acum am ocazia să reintru în grațiile Comandamentului! Încărcați armele!”"
+  ],
+  [
+    "text_REBEL_PULSAR_TEXT_2",
+    "O mică stație de cercetare rebelă supraveghează o stea pulsatorie. Înainte să poți reacționa, o navă rebelă te observă și se apropie pentru a ataca."
+  ],
+  [
+    "text_REBEL_PULSAR_TEXT_3",
+    "Ajungi la o baliză rar folosită, lângă un pulsar. Nu trece mult și o navă rebelă efectuează întâmplător un salt în apropiere. Se pare că va trebui să lupți."
+  ],
+  [
+    "event_OVERRIDE_FEDERATION_BASE_ASSIST_1_text",
+    "Ajungi în sector și vezi un mic avanpost bombardat de o dronă automată. Trebuie să fie baza Federației despre care ți s-a spus!"
+  ],
+  [
+    "event_OVERRIDE_FEDERATION_BASE_ASSIST_3_text",
+    "Ajungi în sector și vezi avanpostul Federației sub focul mai multor nave rebele. Însă, pe măsură ce te apropii, cei din avanpost își pun în funcțiune bateria antinavă și scot din luptă două dintre navele mai mici. Intervii rapid în ajutorul lor, doborând nava comandantului escadrilei."
+  ],
+  [
+    "event_OVERRIDE_FEDERATION_BASE_ASSIST_4_text",
+    "Ajungi în sector și vezi un mic avanpost al Federației trăgând cu bateria antinavă asupra unei drone automate. Resturile altor nave sunt împrăștiate în zonă. Se pare că partea cea mai grea a luptei a trecut deja. Te apropii pentru a ajuta."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_deadCrew_text",
+    "Acum că echipajul este mort, recuperezi fierul vechi din navă."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_destroyed_text",
+    "Recuperezi fierul vechi din epavă."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_escape_text",
+    "După ce și-a văzut escadrila distrusă, persoana de la comandă pare gata să dea bir cu fugiții."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_gotaway_c1_text",
+    "Acum că amenințarea a trecut, contactezi avanpostul Federației. Îți răspund: „Poziția noastră a fost deconspirată! Luați tot ce puteți și vă rugăm să-i lăsați pe supraviețuitorii noștri la următoarea stație.” Cineva din rândul soldaților se oferă să rămână și să lupte."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_gotaway_text",
+    "Nava rebelă a efectuat un salt și a scăpat."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_LIST_1_text",
+    "Reușești să recuperezi o cantitate însemnată de date despre balizele din jur de pe nava de recunoaștere, înainte de a recupera fierul vechi din ea."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_LIST_2_text",
+    "Descoperi că nava are un mecanism încorporat care avertizează flota rebelă când intră în contact cu nava ta. Îi introduci date false despre poziția navei tale, care ar trebui să țină flota departe de tine o vreme."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_c1_choice",
+    "Luptă cu nava."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_c1_text",
+    "Îți alimentezi armele, ceea ce atrage rapid atenția navei."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_c2_choice",
+    "Lasă-i în pace."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_c2_text",
+    "Orice ajutor ți-ar putea oferi nava de recunoaștere scoasă din funcțiune nu merită riscul de a lupta cu încă o navă Lanius. Te pregătești să pleci mai departe."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_text",
+    "Dai peste o navă Lanius care absoarbe o navă rebelă automată de recunoaștere. Dacă îi alungi pe cei din specia Lanius, probabil că ai putea să o folosești."
+  ],
+  [
+    "event_LANIUS_BOARDERS_PDS_LIST_1_text",
+    "După încăierarea ta, luptele se potolesc și te contactează echipa de apărare planetară. „Ne pare rău că ați nimerit în lupta aceea, ființă necunoscută. Oricâți monștri de-ăștia doborâm, ei tot vin. Vă putem petici nava.”"
+  ],
+  [
+    "event_LANIUS_BOARDERS_PDS_LIST_2_text",
+    "Îți termini atacatorul cu ajutorul bateriei antinavă, dar lupta continuă să facă ravagii în depărtare. Ar fi mai bine să pleci înainte să te prindă din nou."
+  ],
+  [
+    "event_LANIUS_DEAD_CREW_1_text",
+    "Nu a mai rămas niciun semn de viață la bordul navei. Recuperezi materialele utile din ea."
+  ],
+  [
+    "event_LANIUS_DEAD_CREW_6_text",
+    "După ce îi elimini pe cei din specia Lanius, poți scoate combustibilul din depozit. Iei și tot fierul vechi pe care îl poți căra."
+  ],
+  [
+    "event_LANIUS_DEAD_CREW_7_text",
+    "Acum că nava Lanius a fost golită de inamici, o cercetezi. În cele din urmă găsești o ființă ținută prizonieră, care se oferă să se alăture echipajului tău."
+  ],
+  [
+    "event_LANIUS_DEAD_CREW_8_text",
+    "Găsești o schemă de dronă pe nava lor. Cum nu mai există echipaj care să te oprească, o poți instala pe nava ta."
+  ],
+  [
+    "event_LANIUS_DESTROYED_1_text",
+    "Nava explodează, lăsând în urmă o mulțime de resturi metalice utile."
+  ],
+  [
+    "event_LANIUS_DESTROYED_4_text",
+    "Nava explodează, dezvăluindu-și încărcătura de metal neprelucrat. Aduni o cantitate însemnată de fier vechi."
+  ],
+  [
+    "event_LANIUS_DISTRESS_EMPTY_text",
+    "Ajungi la sursa semnalului de ajutor gata de luptă, dar la prima vedere locul este cu totul pustiu. Semnalul provine de la un mic satelit din plastic care orbitează o lună. Un mesaj în buclă explică faptul că acei coloniști care locuiau în zonă au plecat recent din cauza amenințării Lanius. Nu reușești să găsești alte semne ale unei așezări în apropiere."
+  ]
+]

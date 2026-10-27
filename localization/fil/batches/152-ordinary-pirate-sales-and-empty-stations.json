@@ -1,0 +1,142 @@
+[
+  [
+    "text_ZOLTAN_PIRATE_4",
+    "Iginiit ng isang barkong may marka ng pirata na sumuko ka. Malungkot ang panahong ito kung maging ang kalawakan ng mga Zoltan ay sinasalot ng mga pirata. Duda kang may mangungulila sa mga hangal na ito."
+  ],
+  [
+    "text_ZOLTAN_PIRATE_5",
+    "May nakita kang barkong pirata na sumasamsam sa isang maliit na kruser ng mga Zoltan. Nakita ka nila at lumapit upang sumalakay bago pa muling makarga ang makina ng FTL mo."
+  ],
+  [
+    "text_ZOLTAN_PIRATE_6",
+    "Tumalon ka sa tamang oras upang masaksihan ang sobrang pagkarga ng makina ng FTL ng isang barko ng mga Zoltan. Sa huling mga sandali nila, nakiusap silang huwag kang makialam, ngunit huli na — narito na sa iyo ang sumalakay sa kanila!"
+  ],
+  [
+    "text_ZOLTAN_PIRATE_7",
+    "Iginiit ng isang barkong may marka ng pirata na sumuko ka. Malungkot ang panahong ito kung maging ang kalawakan ng mga Zoltan ay sinasalot ng mga pirata. Duda kang may mangungulila sa mga hangal na ito."
+  ],
+  [
+    "text_ZOLTAN_SURRENDER_1",
+    "\"Oo, oo, naipakita mo na nang husto ang kakayahan sa karahasan ng espesye mo, mahusay. Kung gagantimpalaan namin ang pagsisikap mo, maaari bang iba naman ang gambalain mo?\""
+  ],
+  [
+    "text_ZOLTAN_SURRENDER_2",
+    "Tumawag ang barko ng kalaban; ipinakita ng screen ng video na inuulan ng kislap mula sa sirang kagamitan ang tulay nila — ligtas ipagpalagay na sinusubukan nilang sumuko. Tanggapin ang alok nila?"
+  ],
+  [
+    "text_ZOLTAN_SURRENDER_3",
+    "Iniulat ng pangkat ng komunikasyon na nagbobrodkast ang mga Zoltan sa lahat ng frequency. Lumitaw sa screen ang kapitan at sinabing, \"Oo, hindi ako nagulat, hindi naman mukhang naliwanagan ang espesye mo. Sige. Kunin mo ang gusto mo.\""
+  ],
+  [
+    "text_ZOLTAN_SURRENDER_4",
+    "Tumawag ang kapitang Zoltan at may binulong tungkol sa puwersang panronda sa hangganan na makahahabol sa iyo balang araw; mas interesado ka sa alok niyang pagsuko."
+  ],
+  [
+    "text_ZOLTAN_SURRENDER_5",
+    "\"Inakala naming tuwirang proporsiyonal sa pisikal na lakas mo ang talino ng espesye mo. Sumusuko na kami.\""
+  ],
+  [
+    "text_ZOLTAN_SURRENDER_6",
+    "\"Nadaig mo kami. Kung ginagamit lang sana ang pagsisikap ng espesye mo upang pagbutihin ang kalawakan sa halip na ang lakas-militar ninyo.\""
+  ],
+  [
+    "event_CONTACT_PIRATE_SALESMAN_c1_choice",
+    "Dumaong sa barko."
+  ],
+  [
+    "event_CONTACT_PIRATE_SALESMAN_c2_choice",
+    "Mukhang mapanganib ito, umalis."
+  ],
+  [
+    "event_CONTACT_PIRATE_SALESMAN_c2_text",
+    "Sa pagsisimula mong iatras ang barko, inilantad ng pirata ang mga nakatagong sandata at hinabol ka. Kailangan mo siyang labanan upang makatakas!"
+  ],
+  [
+    "event_CONTACT_PIRATE_SALESMAN_c3_choice",
+    "(Slug) \"Kapitan: Maaari tayong dumaong, ngunit nadarama kong mas mabuting magbalak tayong bumili...\""
+  ],
+  [
+    "event_CONTACT_PIRATE_SALESMAN_c4_choice",
+    "(Pag-hack) Patigilin ang sistema nila ng mga Sandata bago dumaong."
+  ],
+  [
+    "event_CONTACT_PIRATE_SALESMAN_c4_text",
+    "Nakatanggap ka ng tawag nang matapos ang sistema mo ng Pag-hack: \"Ano ang ginawa mo!? Hindi talaga mapagkakatiwalaan ang barko ng Pederasyon! Heto, kunin mo ang 'karaniwang singil' mo. Dapat talaga sa ibang lugar ako magnegosyo, mga hamak.\""
+  ],
+  [
+    "event_CONTACT_PIRATE_SALESMAN_text",
+    "Sumagot ang barko, \"Oo, marami kaming paninda! Sumakay ka at tingnan ang aming mga paninda!\""
+  ],
+  [
+    "event_DEMO_END_text",
+    "Binabati kita, iyan na ang wakas ng simulasyon ng pagsasanay! Bilang huling aralin, mararanasan mo kung paano mawasak ng mas makapangyarihang kalaban. Ito ang hindi pa tapos na bersiyon ng pinakamalakas na barko sa armada ng mga Rebelde, ngunit sapat pa rin ito upang wasakin ang katiting mong barko. At pinatay rin namin ang mga makina mo, kaya walang saysay ang pagsubok na tumakas."
+  ],
+  [
+    "event_DOCK_BOMB_SALESMAN_c1_choice",
+    "Bumili ng ilang misil."
+  ],
+  [
+    "event_DOCK_BOMB_SALESMAN_c2_choice",
+    "Bumili ng panglunsad ng bomba."
+  ],
+  [
+    "event_DOCK_BOMB_SALESMAN_c3_choice",
+    "Bumili ng sandatang raketa."
+  ],
+  [
+    "event_DOCK_BOMB_SALESMAN_c4_choice",
+    "Huwag bumili ng anuman."
+  ],
+  [
+    "event_DOCK_BOMB_SALESMAN_c4_text",
+    "\"Ah, ikinalulungkot kong marinig iyan! Magandang paglalakbay.\" Pagbalik mo sa puwesto ng piloto, niyanig ng sunod-sunod na pagsabog ang barko mo. Pinaandar na ng barkong pirata ang mga sandata nito!"
+  ],
+  [
+    "event_DOCK_BOMB_SALESMAN_text",
+    "Isang Taong may magarang kasuotan ang sumalubong sa iyo sa loob. \"Maligayang pagdating sa barko ko! Dalubhasa kami sa lahat ng uri ng pampasabog, may gusto ka ba?\""
+  ],
+  [
+    "event_DOCK_DRONE_SALESMAN_c1_choice",
+    "Bumili ng ilang Piyesa ng Drone."
+  ],
+  [
+    "event_DOCK_DRONE_SALESMAN_c2_choice",
+    "Bumili ng plano ng Drone."
+  ],
+  [
+    "event_DOCK_DRONE_SALESMAN_c3_choice",
+    "Bumili ng pagpapahusay sa sistema ng mga Drone."
+  ],
+  [
+    "event_DOCK_DRONE_SALESMAN_c6_choice",
+    "Huwag bumili ng anuman."
+  ],
+  [
+    "event_DOCK_DRONE_SALESMAN_c6_text",
+    "\"Ah, ikinalulungkot kong marinig iyan! Magandang paglalakbay.\" Pagbalik mo sa puwesto ng piloto, niyanig ng sunod-sunod na pagsabog ang barko mo. Pinaandar na ng barkong pirata ang mga sandata nito! Nakatanggap ka ng mensahe, \"Hindi mo dapat sayangin ang oras ng iba, Kapitan!\""
+  ],
+  [
+    "event_DOCK_DRONE_SALESMAN_text",
+    "Isang Taong may magarang kasuotan ang sumalubong sa iyo sa loob. \"Maligayang pagdating sa barko ko! Dalubhasa kami sa lahat ng uri ng drone, may gusto ka ba?\""
+  ],
+  [
+    "event_EMPTY_STATION2_CLONE_1_text",
+    "Litong-lito ang clone ngunit kumalma matapos mong subukang ipaliwanag ang sitwasyon. Dahil wala nang ibang pagpipilian, nag-alok ang clone na magtrabaho muna sa barko mo."
+  ],
+  [
+    "event_EMPTY_STATION2_CLONE_2_text",
+    "Litong-lito ang clone ngunit mukhang tinanggap niya ang bago niyang kalagayan. Dahil wala nang ibang pagpipilian, nag-alok ang clone na magtrabaho muna sa barko mo."
+  ],
+  [
+    "event_EMPTY_STATION2_CLONE_3_text",
+    "Lumabas ang clone na nagwawala sa kabaliwan at ayaw kumalma. Wala kang magagawa kundi lumaban."
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_1_text",
+    "Habang papalapit ka, luminaw na hungkag na kaha na lang ang istasyon. Matagal nang kinuha ang lahat ng mapapakinabangang materyales dito."
+  ],
+  [
+    "event_EMPTY_STATION2_LIST_2_text",
+    "Maingat kang lumapit ngunit wala kang natukoy na panganib. Mukhang dati itong maliit na pahingahan na inabandona noon pa. Kinuha mo ang kakaunting suplay na nakita mo."
+  ]
+]

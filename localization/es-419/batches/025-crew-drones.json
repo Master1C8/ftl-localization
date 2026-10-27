@@ -1,0 +1,358 @@
+[
+  [
+    "crew_anaerobic_title",
+    "Lanius"
+  ],
+  [
+    "crew_anaerobic_short",
+    "Lanius"
+  ],
+  [
+    "crew_anaerobic_desc",
+    "Estos seres anaerobios parecen bastante amistosos."
+  ],
+  [
+    "crew_anaerobic_power_1",
+    "Absorbe el oxígeno de las salas."
+  ],
+  [
+    "crew_anaerobic_power_2",
+    "Se mueve lentamente, pero no recibe daño por falta de oxígeno."
+  ],
+  [
+    "crew_crystal_title",
+    "Cristal"
+  ],
+  [
+    "crew_crystal_short",
+    "Cristal"
+  ],
+  [
+    "crew_crystal_desc",
+    "Ancestros remotos de los roca."
+  ],
+  [
+    "crew_crystal_power_1",
+    "Habilidad de confinamiento; se activa en el recuadro del tripulante"
+  ],
+  [
+    "crew_crystal_power_4",
+    "La salud máxima aumenta a 125"
+  ],
+  [
+    "crew_crystal_power_3",
+    "La velocidad de movimiento se reduce un 20 por ciento"
+  ],
+  [
+    "crew_crystal_power_2",
+    "Recibe menos daño por asfixia"
+  ],
+  [
+    "crew_energy_title",
+    "Zoltan"
+  ],
+  [
+    "crew_energy_short",
+    "Zoltan"
+  ],
+  [
+    "crew_energy_desc",
+    "Los zoltan son aliados de los engi. Su energía innata puede alimentar los sistemas de las naves."
+  ],
+  [
+    "crew_energy_power_3",
+    "Causa 15 de daño a la tripulación enemiga al morir"
+  ],
+  [
+    "crew_energy_power_1",
+    "Proporciona energía al sistema que ocupa"
+  ],
+  [
+    "crew_energy_power_2",
+    "La salud máxima se reduce a 70"
+  ],
+  [
+    "crew_engi_title",
+    "Engi"
+  ],
+  [
+    "crew_engi_short",
+    "Engi"
+  ],
+  [
+    "crew_engi_desc",
+    "No está claro si los engi son parcialmente orgánicos o totalmente mecánicos, pero es bien sabido que destacan por su excepcional habilidad para la ingeniería."
+  ],
+  [
+    "crew_engi_power_1",
+    "La velocidad de reparación se duplica"
+  ],
+  [
+    "crew_engi_power_2",
+    "El daño que causa en combate se reduce a la mitad"
+  ],
+  [
+    "crew_human_title",
+    "Humano"
+  ],
+  [
+    "crew_human_short",
+    "Humano"
+  ],
+  [
+    "crew_human_desc",
+    "Los humanos son comunes y poco interesantes."
+  ],
+  [
+    "crew_human_power_1",
+    "Las habilidades mejoran un poco más rápido"
+  ],
+  [
+    "crew_mantis_title",
+    "Mantis"
+  ],
+  [
+    "crew_mantis_short",
+    "Mantis"
+  ],
+  [
+    "crew_mantis_desc",
+    "El desprecio de los mantis por las vidas individuales los llevó a evolucionar como una feroz especie guerrera."
+  ],
+  [
+    "crew_mantis_power_1",
+    "Daño en combate multiplicado por 1.5"
+  ],
+  [
+    "crew_mantis_power_3",
+    "La velocidad de reparación se reduce a la mitad"
+  ],
+  [
+    "crew_mantis_power_2",
+    "Velocidad de movimiento multiplicada por 1.2"
+  ],
+  [
+    "crew_rock_title",
+    "Roca"
+  ],
+  [
+    "crew_rock_short",
+    "Roca"
+  ],
+  [
+    "crew_rock_desc",
+    "Los roca de Vrachos IV rara vez se dejan ver y son conocidos por su resistencia."
+  ],
+  [
+    "crew_rock_power_3",
+    "La salud máxima aumenta a 150"
+  ],
+  [
+    "crew_rock_power_1",
+    "Inmune al fuego"
+  ],
+  [
+    "crew_rock_power_2",
+    "La velocidad de movimiento se reduce a la mitad"
+  ],
+  [
+    "crew_slug_title",
+    "Babosa"
+  ],
+  [
+    "crew_slug_short",
+    "Babosa"
+  ],
+  [
+    "crew_slug_desc",
+    "Estas babosas telepáticas fueron rechazadas en la Federación Galáctica por sus robos constantes e intentos de manipulación."
+  ],
+  [
+    "crew_slug_power_2",
+    "Inmune al control mental."
+  ],
+  [
+    "crew_slug_power_1",
+    "Sus poderes telepáticos revelan salas y formas de vida incluso cuando los sensores no funcionan."
+  ],
+  [
+    "drone_ANTI_DRONE_title",
+    "Dron anticombate"
+  ],
+  [
+    "drone_ANTI_DRONE_short",
+    "Antidrones"
+  ],
+  [
+    "drone_ANTI_DRONE_desc",
+    "Aturde a los drones de combate que atacan tu nave."
+  ],
+  [
+    "drone_BATTLE_title",
+    "Dron antipersonal"
+  ],
+  [
+    "drone_BATTLE_short",
+    "Antipers."
+  ],
+  [
+    "drone_BATTLE_desc",
+    "Busca a cualquier intruso a bordo de tu nave e intenta destruirlo."
+  ],
+  [
+    "drone_BOARDER_title",
+    "Dron de abordaje"
+  ],
+  [
+    "drone_BOARDER_short",
+    "Abordaje"
+  ],
+  [
+    "drone_BOARDER_desc",
+    "Abre una brecha en el casco enemigo y causa estragos. Genial."
+  ],
+  [
+    "drone_BOARDER_ION_title",
+    "Dron intruso iónico"
+  ],
+  [
+    "drone_BOARDER_ION_short",
+    "Intruso ión."
+  ],
+  [
+    "drone_BOARDER_ION_desc",
+    "Abre una brecha en el casco enemigo e ioniza sistemas al azar."
+  ],
+  [
+    "drone_COMBAT_1_title",
+    "Dron de combate modelo I"
+  ],
+  [
+    "drone_COMBAT_1_short",
+    "Combate I"
+  ],
+  [
+    "drone_COMBAT_1_desc",
+    "Potente dron que ataca continuamente a la nave enemiga."
+  ],
+  [
+    "drone_COMBAT_2_title",
+    "Dron de combate modelo II"
+  ],
+  [
+    "drone_COMBAT_2_short",
+    "Combate II"
+  ],
+  [
+    "drone_COMBAT_2_desc",
+    "Potente dron que ataca continuamente a la nave enemiga. Se mueve y dispara más rápido que el modelo I."
+  ],
+  [
+    "drone_COMBAT_BEAM_title",
+    "Dron de rayos antinave I"
+  ],
+  [
+    "drone_COMBAT_BEAM_short",
+    "Rayo I"
+  ],
+  [
+    "drone_COMBAT_BEAM_desc",
+    "Dron de combate que ataca repetidamente con una pequeña arma de rayos."
+  ],
+  [
+    "drone_COMBAT_BEAM_2_title",
+    "Dron de rayos antinave II"
+  ],
+  [
+    "drone_COMBAT_BEAM_2_short",
+    "Rayo II"
+  ],
+  [
+    "drone_COMBAT_BEAM_2_desc",
+    "Dron de combate que ataca repetidamente con un arma de rayos más grande."
+  ],
+  [
+    "drone_COMBAT_FIRE_title",
+    "Dron incendiario antinave"
+  ],
+  [
+    "drone_COMBAT_FIRE_short",
+    "Incendiario"
+  ],
+  [
+    "drone_COMBAT_FIRE_desc",
+    "Dron de combate que ataca repetidamente con una pequeña arma de rayos que incendia las salas."
+  ],
+  [
+    "drone_DEFENSE_1_title",
+    "Dron de defensa modelo I"
+  ],
+  [
+    "drone_DEFENSE_1_short",
+    "Defensa I"
+  ],
+  [
+    "drone_DEFENSE_1_desc",
+    "Derriba misiles, asteroides y fragmentos de metralla entrantes."
+  ],
+  [
+    "drone_DEFENSE_2_title",
+    "Dron de defensa modelo II"
+  ],
+  [
+    "drone_DEFENSE_2_short",
+    "Defensa II"
+  ],
+  [
+    "drone_DEFENSE_2_desc",
+    "Dispara más rápido que el modelo I y también puede derribar los láseres entrantes."
+  ],
+  [
+    "drone_DRONE_SHIELD_title",
+    "Sobrecargador de escudo"
+  ],
+  [
+    "drone_DRONE_SHIELD_short",
+    "Escudo"
+  ],
+  [
+    "drone_DRONE_SHIELD_desc",
+    "Crea periódicamente una barrera de superescudo."
+  ],
+  [
+    "drone_DRONE_SHIELD_PLAYER_title",
+    "Sobrecargador de escudo"
+  ],
+  [
+    "drone_DRONE_SHIELD_PLAYER_short",
+    "Escudo+"
+  ],
+  [
+    "drone_DRONE_SHIELD_PLAYER_desc",
+    "Crea periódicamente una barrera de superescudo. Este esquema modificado requiere 1 menos de energía."
+  ],
+  [
+    "drone_REPAIR_title",
+    "Dron reparador de sistemas"
+  ],
+  [
+    "drone_REPAIR_short",
+    "Rep. sist."
+  ],
+  [
+    "drone_REPAIR_desc",
+    "Busca sistemas dañados y los repara automáticamente."
+  ],
+  [
+    "drone_SHIP_REPAIR_title",
+    "Reparación de casco"
+  ],
+  [
+    "drone_SHIP_REPAIR_short",
+    "Reparación de casco"
+  ],
+  [
+    "drone_SHIP_REPAIR_desc",
+    "Repara automáticamente entre 3 y 5 de daño a tu casco por pieza de dron."
+  ]
+]

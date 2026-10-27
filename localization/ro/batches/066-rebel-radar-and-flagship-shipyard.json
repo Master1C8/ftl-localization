@@ -1,0 +1,190 @@
+[
+  [
+    "event_AUTO_DEFENSE_RADAR_COMBAT_1_text",
+    "Drona ta de luptă atacă nava automată, apoi se retrage, atrăgând-o departe. Te apropii rapid de stația radar ca să intri în ea."
+  ],
+  [
+    "event_AUTO_DEFENSE_RADAR_COMBAT_2_text",
+    "Drona ta de luptă trage repetat asupra navei automate. Nu poate străpunge scuturile acesteia, dar măcar îi distrage atenția suficient ca să-ți permită accesul la stația radar."
+  ],
+  [
+    "event_AUTO_DEFENSE_RADAR_COMBAT_3_text",
+    "Înainte ca drona ta să aibă ocazia să atace, nava automată se activează și o doboară. Apoi îți detectează nava și se apropie de poziția ta."
+  ],
+  [
+    "event_AUTO_DEFENSE_RADAR_c1_choice",
+    "Apropie-te de stație."
+  ],
+  [
+    "event_AUTO_DEFENSE_RADAR_c1_text",
+    "Nava se activează și te ia în vizor."
+  ],
+  [
+    "event_AUTO_DEFENSE_RADAR_c2_choice",
+    "Păstrează distanța și așteaptă să se încarce propulsorul FTL."
+  ],
+  [
+    "event_AUTO_DEFENSE_RADAR_c3_choice",
+    "(Dronă de luptă) Trimite o dronă ca să distragă atenția navei automate."
+  ],
+  [
+    "event_AUTO_DEFENSE_RADAR_text",
+    "O navă automată rebelă stă inactivă lângă o stație radar de avangardă a rebelilor."
+  ],
+  [
+    "event_AUTO_HACKER_c2_choice",
+    "(Sistem de piratare) Contracarează piratarea de la distanță."
+  ],
+  [
+    "event_AUTO_HACKER_c2_text",
+    "Sistemul tău de piratare contracarează automat atacul digital, iar tu te apropii ca să lupți cu nava."
+  ],
+  [
+    "event_AUTO_HACKER_text",
+    "Sosirea ta este întâmpinată de numeroase alerte ale computerului. Nava de recunoaștere automată a rebelilor din apropiere a folosit un satelit local pentru a trimite un virus care să-ți perturbe Sistemul de scuturi. Să sperăm că nu va provoca alte probleme înainte să o poți distruge."
+  ],
+  [
+    "event_AUTO_REFUEL_STATION_c1_choice",
+    "Intervino pentru a apăra avanpostul."
+  ],
+  [
+    "event_AUTO_REFUEL_STATION_c1_text",
+    "Detectând amenințarea mai mare, nava automată se apropie pentru a ataca nava ta."
+  ],
+  [
+    "event_AUTO_REFUEL_STATION_c2_choice",
+    "Evită conflictul."
+  ],
+  [
+    "event_AUTO_REFUEL_STATION_c2_text",
+    "Te ții departe de conflict. Avanpostul este lovit din greu, dar nava își încetează atacul înainte ca acesta să fie distrus."
+  ],
+  [
+    "event_AUTO_REFUEL_STATION_text",
+    "Detectezi o navă de recunoaștere automată a rebelilor care atacă un mic avanpost de realimentare."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_SENSORS_1_text",
+    "Senzorii tăi îmbunătățiți arată că poți pirata drona în siguranță. Încarci datele hărții sale în sistemul tău de navigație și golești nava de materiale utile."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_SENSORS_2_c1_choice",
+    "Da."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_SENSORS_2_c2_choice",
+    "Nu."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_SENSORS_2_c2_text",
+    "Lași nava în pace și te pregătești de salt."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_SENSORS_2_text",
+    "Senzorii tăi îmbunătățiți arată că nava este în așteptare, gata să se activeze într-o clipă. Mai încerci să accesezi datele navei?"
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_c1_choice",
+    "Încearcă să descarci arhivele de date ale navei."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_c2_choice",
+    "Nu risca să o activezi; ia de pe navă doar fierul vechi util."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_c3_choice",
+    "(Senzori) Scanează nava de la distanță."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_text",
+    "Găsești o navă de recunoaștere automată a rebelilor plutind lângă această baliză. În ciuda stării sale impecabile, pare dezactivată."
+  ],
+  [
+    "event_DEFENSE_ITEM_LIST_1_text",
+    "Stația a fost fie abandonată, fie golită complet. Pare să fi rămas nefolosită destul de mult timp. Nu găsești nimic util."
+  ],
+  [
+    "event_DEFENSE_ITEM_LIST_2_text",
+    "Stația a fost aparent concepută pentru a echipa navele rebele cu sisteme de control al dronelor. Găsești o schemă funcțională."
+  ],
+  [
+    "event_DEFENSE_ITEM_LIST_3_text",
+    "Stația este un depozit de arme militare. Găsești una care poate fi montată cu ușurință pe navă."
+  ],
+  [
+    "event_DEFENSE_ITEM_LIST_4_text",
+    "Stația este un depozit de resurse diverse. Recuperezi tot ce se poate."
+  ],
+  [
+    "event_DEFENSE_RADAR_LIST_1_text",
+    "Reușești să le piratezi sistemul și să transmiți informații false despre poziția ta. Asta ar trebui să țină flota la distanță măcar pentru o vreme."
+  ],
+  [
+    "event_DEFENSE_RADAR_LIST_2_text",
+    "Programele de protecție se dovedesc prea greu de ocolit. Când te pregătești să te deconectezi, dai peste informații neprotejate despre balizele din jur. Harta ta este actualizată."
+  ],
+  [
+    "event_DEFENSE_RADAR_LIST_3_text",
+    "Nu reușești să treci de protecțiile computerului. Renunți și revii la navă."
+  ],
+  [
+    "event_DEFENSE_RADAR_LIST_4_text",
+    "Încercând să pătrunzi în sistem, declanșezi o alarmă ascunsă. Se pare că acum rebelii îți cunosc cu siguranță poziția! Te grăbești înapoi la navă ca să pleci prin salt."
+  ],
+  [
+    "event_DOWNLOAD_DRONE_DATA_1_text",
+    "Reușești să extragi toate datele navei despre acest sector. Harta ta a fost actualizată."
+  ],
+  [
+    "event_DOWNLOAD_DRONE_DATA_2_text",
+    "Reactivezi din greșeală inteligența artificială a navei. Armele ei se activează imediat; pregătește-te de luptă!"
+  ],
+  [
+    "event_FLAGSHIP_CONSTRUCTION_DONE_c1_text",
+    "În timp ce pleci, detectezi un semnal interesant de navă a Federației. Se pare că rebelii analizau armamentul avansat al unui prototip de crucișător al Federației pentru a-l reproduce. Nu știi cum au capturat nava intactă, dar îi programezi propulsorul FTL ca să o trimită înapoi la cea mai apropiată bază a Federației. Speri doar să ajungă acolo nevătămată."
+  ],
+  [
+    "event_FLAGSHIP_CONSTRUCTION_DONE_text",
+    "Deși a doua navă-amiral nu era încă terminată, asta nu face lupta mai puțin victorioasă... și ai slăbit considerabil forța flotei rebele! Fără să zăbovești prea mult, recuperezi rapid din epavă bucăți de metal alese, drone și chiar unul sau două obiecte neobișnuite și te pregătești de salt!"
+  ],
+  [
+    "event_FLAGSHIP_CONSTRUCTION_c1_choice",
+    "Privește în jur."
+  ],
+  [
+    "event_FLAGSHIP_CONSTRUCTION_c1_text",
+    "Luminile de avertizare clipesc când scanările identifică nava gigantică aflată în construcție: este o a doua Navă-amiral rebelă! Acestea trebuie să fie șantierele secrete unde a fost construită prima, iar tu ai dat peste ele din întâmplare! Chiar și în starea ei slăbită, nava rebelă se activează... pregătește-te, ai de dus o luptă a naibii de grea."
+  ],
+  [
+    "event_FLAGSHIP_CONSTRUCTION_c2_choice",
+    "Pleacă imediat."
+  ],
+  [
+    "event_FLAGSHIP_CONSTRUCTION_c2_text",
+    "Consideri că misiunea are prioritate maximă și că este prea riscant să rămâi într-un loc atât de periculos."
+  ],
+  [
+    "event_FLAGSHIP_CONSTRUCTION_text",
+    "Ajungi la baliză și te trezești într-un șantier naval rebel uriaș, cu schele și drone de construcție care umplu sectorul! Întregul sistem pare dedicat construcției de nave, iar planetele și lunile din apropiere sunt exploatate fără milă pentru a aduna resurse pentru o navă de dimensiuni imense..."
+  ],
+  [
+    "event_NEBULA_REBEL_BOARDING_text",
+    "În apropiere par să fie mai multe stații mici. Înainte să ai timp să le scanezi, pornesc avertismentele. Într-una dintre stații a fost folosit un teleportor rebel. Au pătruns la bord!"
+  ],
+  [
+    "event_REBEL_TRANSPORT_CAPTURED_1_text",
+    "După moartea echipajului, cercetezi nava. Găsești armament militar și iei ceea ce pare mai util."
+  ],
+  [
+    "event_REBEL_TRANSPORT_CAPTURED_2_text",
+    "Nava refuză să lupte, dar încă detectezi semnături vitale. Se pare că acesta era un transport de prizonieri. Singura persoană supraviețuitoare se oferă să intre în echipajul tău în schimbul libertății."
+  ],
+  [
+    "event_REBEL_TRANSPORT_CAPTURED_3_text",
+    "Această navă transporta aparent informații despre balizele din jur. Descarci tot ce poți în harta navei tale și recuperezi fierul vechi din restul navei."
+  ],
+  [
+    "event_REBEL_TRANSPORT_CAPTURED_4_text",
+    "Căutând printre rămășițe, descoperi că încărcătura consta în scheme de drone militare! Le aduci la bord ca să le instalezi pe nava ta."
+  ]
+]

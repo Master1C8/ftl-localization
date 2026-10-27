@@ -1,0 +1,162 @@
+[
+  [
+    "u00005",
+    "ssss"
+  ],
+  [
+    "u00006",
+    "Fsss"
+  ],
+  [
+    "u00093",
+    "SSSSSSSSSSSSSSSSS"
+  ],
+  [
+    "event_BOARDERS_HACKING_c1_text",
+    "Dokud se vám nepodaří odskočit od nepřátelské vesmírné stanice, vaše senzory zůstanou vyřazené. Nejdřív byste si však měli poradit s těmi vetřelci!"
+  ],
+  [
+    "event_BOARDERS_HACKING_c2_choice",
+    "(Hackování) Zmařit vzdálený hackerský útok."
+  ],
+  [
+    "event_BOARDERS_HACKING_c2_text",
+    "Váš hackovací systém digitální útok automaticky odrazí. Senzory znovu zablikají a zapnou se. Připravujete se na boj s vetřelci."
+  ],
+  [
+    "event_BOARDERS_HACKING_text",
+    "Než se vaše senzory nečekaně vypnou, zahlédnete podivný signál přicházející z vesmírné stanice. Když zjistíte, že vám někdo ruší senzory, uslyšíte, jak se na vaši loď teleportují nepřátelé."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_SLUG_2_c1_text",
+    "Nights s tváří zkřivenou bolestí uzná porážku: „Jessstli máte takhle ssschopné podřízené, nemáme šanci vásss porazit. Vezměte si tohle a nechte násss odejít s hanbou.“"
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_c2_text",
+    "„To je mi jasssné... Jenže nemáte na vybranou!“ Přibližují se k útoku."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_text",
+    "„Nu, ssslyšel jsem o vás a musssím zjistit, jestli jste tak nebezpeční, jak ssse říká. Vyzývám vás!“"
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_text",
+    "Hned po příletu spatříte impozantní slimáčí pirátskou loď s nápisem „Černý krkavec“ na boku. Ozvou se vám: „Zdravím vásss. Já jsem obávaný pirát, kapitán Nights. Jissstě se třesete ssstrachy, ne? Slyšeli jste o mně... ne?“"
+  ],
+  [
+    "event_STATION_SICK_DRONE_LIST_1_text",
+    "Vysíláte protipěchotní dron prozkoumat stanici. Nález je znepokojivý... Zdá se, že něco přimělo vědce a stráže, aby se navzájem roztrhali na kusy. Ze strachu, že je to nakažlivé, necháváte dron na stanici."
+  ],
+  [
+    "event_STATION_SICK_DRONE_LIST_2_text",
+    "Jakmile váš dron vstoupí na palubu stanice, okamžitě se na něj vrhnou šílení vědci a stráže. Dav ho nakonec roztrhá, ale získá vám dost času, abyste se od stanice odpoutali a unikli do prázdného vesmíru."
+  ],
+  [
+    "event_STATION_SICK_DRONE_LIST_3_text",
+    "Kamery vašeho protipěchotního dronu ukazují chaotický výjev. Nikdo není k nalezení, ale stopy nedávného boje na palubě lodi jsou zřejmé. Před odletem dronu nařídíte, aby přinesl nějaký užitečný materiál."
+  ],
+  [
+    "event_STATION_SICK_LIST_1_text",
+    "Uvnitř jsou známky zuřivého zápasu. Vědci leží mrtví tam, kde padli, brutálně roztrhaní. Popadnete pár součástek výzkumných dronů ležících na stole u dveří a rychle odcházíte."
+  ],
+  [
+    "event_STATION_SICK_LIST_2_c1_choice",
+    "Připravit se na boj!"
+  ],
+  [
+    "event_STATION_SICK_LIST_2_c2_choice",
+    "(Ošetřovna) Nechat pokročilou ošetřovnu analyzovat jejich stav."
+  ],
+  [
+    "event_STATION_SICK_LIST_2_c2_text",
+    "Zadržujete je a přitom ustupujete do ošetřovny. Její pokročilé systémy zjistí, že příčinou jejich běsnění je mimozemský neurotoxin. Ošetřovna syntetizuje protilátku a vypustí ji do místnosti. Po chvíli se vědci zotaví. Jeden z nich vám nabídne své služby jako poděkování za záchranu."
+  ],
+  [
+    "event_STATION_SICK_LIST_2_text",
+    "Připojíte se ke stanici a spatříte vyděšenou postavu bušící na dveře přechodové komory. Jakmile se muž dostane na vaši loď, klesne na podlahu a řekne: „Moji... přátelé... Zešíleli... Už jdou!“ Podáte mu blaster a otočíte se. K lodi se žene několik osob."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c1_choice",
+    "Odtáhnout zraněnou osobu zpět na loď a připravit se na boj."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c1_text",
+    "Jakmile se vrátíte na palubu, zraněná osoba z vašeho týmu se zvedne a začne na vás s křikem útočit. Zbytek posádky v překvapení ustupuje, zatímco se další vědci probíjejí na loď."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c2_choice",
+    "(Teleportér) Přenést posádku zpět pomocí teleportéru."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c2_text",
+    "Teleportujete výsadek zpět na loď a odpoutáte se od stanice. Ačkoli je loď v bezpečí, nákaza u člena posádky rychle propukne v šílenství a útok na ostatní."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c3_choice",
+    "(Ošetřovna) Odtáhnout zraněnou osobu zpět do ošetřovny."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c3_text",
+    "Přidržíte zasaženou osobu a ošetřovna dokáže zabránit tomu, aby neurotoxin z lodi plně nakazil vaši posádku. Po zotavení se připravujete odrazit vědce, kterým už není pomoci."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c4_choice",
+    "(Pokročilá ošetřovna) Nechat pokročilou ošetřovnu analyzovat jejich stav."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c4_text",
+    "Zadržujete je a přitom ustupujete do ošetřovny. Její pokročilé systémy zjistí, že mimozemský neurotoxin přivádí člena vaší posádky k šílenství. Ošetřovna syntetizuje protilátku a vypustí ji do lodi. Po chvíli se běsnící vědci zotaví a jeden z nich vám za záchranu nabídne pomoc."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_text",
+    "Při průzkumu základny zaslechnete šílený křik. Váš tým ustupuje zpět k lodi a pronásleduje ho několik ozbrojených vědců. Někdo z vašeho týmu začne kašlat a v křeči padne na podlahu."
+  ],
+  [
+    "event_STATION_SICK_SCANNER_1_text",
+    "Senzory ukazují roztroušené známky života, i když většina posádky je mrtvá. Životní údaje přeživších však naznačují násilné a nestabilní chování. Rozhodnete se, že bude lepší pokračovat v cestě než riskovat střet se zbylou posádkou."
+  ],
+  [
+    "event_STATION_SICK_SCANNER_2_text",
+    "Na lodi nejsou zjištěny žádné známky života, ačkoli se zdá, že je zde několik mrtvých členů posádky. Nezdá se, že by ve vzduchu byla nějaká nákaza, a tak vaše posádka rychle posbírá, co může, a pokračujete dál. Můžete jen hádat, co stanici potkalo."
+  ],
+  [
+    "event_STATION_SICK_c1_choice",
+    "Připojit se ke stanici a prozkoumat ji."
+  ],
+  [
+    "event_STATION_SICK_c2_choice",
+    "Nechat ji být."
+  ],
+  [
+    "event_STATION_SICK_c3_choice",
+    "(Protipěchotní dron) Vyslat na průzkum protipěchotní dron."
+  ],
+  [
+    "event_STATION_SICK_c4_choice",
+    "(Skener živých bytostí) Provést pokročilé skenování známek života."
+  ],
+  [
+    "event_STATION_SICK_text",
+    "Po příletu objevíte malou výzkumnou stanici, která vysílá nouzový signál. Na vaše volání nikdo neodpovídá."
+  ],
+  [
+    "ship_DONOR_BLACK_RAVEN_surrender_text",
+    "„Vidím, že zvěsssti jsou pravdivé. Vzdávám se, na vásss nemáme. Vezměte si tohle a nechte násss odejít s hanbou.“"
+  ],
+  [
+    "text_BOARDERS_TEXT_1",
+    "Zdánlivě civilní loď vám pošle přátelský pozdrav. Když se k ní přiblížíte, zachytíte signál teleportéru, ale je pozdě... na palubu se přenesli vetřelci!"
+  ],
+  [
+    "text_BOARDERS_TEXT_2",
+    "Poblíž majáku se volně vznáší těžce poškozená loď. Přijmete zprávu: „Zdravíme! To je od vás hezké, že se zastavujete. Jak vidíte, naše loď už zažila lepší časy. Ta vaše vypadá docela pěkně. Myslím, že si ji teď od vás vezmeme.“ Na palubu se teleportují vetřelci."
+  ],
+  [
+    "text_BOARDERS_TEXT_3",
+    "Zachytíte známky života přímo na samotném majáku! Signál teleportéru vás varuje, ale už je pozdě. Z majáku se přenesli na vaši loď a zjevně se jí chtějí zmocnit."
+  ],
+  [
+    "text_BOARDERS_TEXT_4",
+    "Vaše loď zachytí slabý nouzový signál z blízkého měsíce. Jakmile se k němu přiblížíte, rozblikají se výstražná světla: z nějakého skrytého místa se na loď teleportují nepřátelé."
+  ]
+]

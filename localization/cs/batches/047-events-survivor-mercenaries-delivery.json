@@ -1,0 +1,202 @@
+[
+  [
+    "event_MADMAN_1_c0_clone",
+    "Vaše klonovací komora naštěstí dokáže ztraceného člena posádky oživit."
+  ],
+  [
+    "event_MADMAN_1_text",
+    "Po návratu na oběžnou dráhu je muž čím dál agresivnější. Nakonec napadne vaši posádku a jednoho jejího člena zabije, než ho dokážete zpacifikovat."
+  ],
+  [
+    "event_MADMAN_2_text",
+    "Po návratu na loď se jeho stav zřejmě výrazně zlepší. Než se úplně zotaví, asi to ještě chvíli potrvá, ale do té doby se zdá spokojený jako člen vaší posádky."
+  ],
+  [
+    "event_MADMAN_3_text",
+    "Návrat do vesmíru ho vyděsí. Zešílí a při pokusu „uniknout z toho kovového vězení“ téměř prorazí bok vaší lodi improvizovanou výbušninou. Při výbuchu zemře."
+  ],
+  [
+    "event_MADMAN_4_c2_choice",
+    "(Vylepšená ošetřovna) Rychle ho přenést na ošetřovnu."
+  ],
+  [
+    "event_MADMAN_4_c2_text",
+    "Vylepšená ošetřovna ho dokáže oživit. Brzy se jeho stav výrazně zlepší a řekne: „Opravdu jsem si myslel, že je po mně... Celé dny jsem nejedl. Nevadilo by vám, kdybych zůstal na vaší lodi?“"
+  ],
+  [
+    "event_MADMAN_4_c3_choice",
+    "(Vylepšená klonovací komora) Rychle ho zaregistrovat v klonovací komoře."
+  ],
+  [
+    "event_MADMAN_4_c3_text",
+    "Díky vaší rychlé reakci ho klonovací komora po smrti oživí. Když vyjde ze stroje, prohlásí: „Jak to, že žiju? Vždyť jsem právě umíral v nějakém raketoplánu, ne? Technika se tedy změnila.“"
+  ],
+  [
+    "event_MADMAN_4_text",
+    "Zdá se, že na tom byl zdravotně hůř, než jsme si původně mysleli. Během letu k lodi se zhroutí. Nevypadá to, že to přežije..."
+  ],
+  [
+    "event_MADMAN_SLUG_1_text",
+    "Přiblížíte loď. Slimák upadne na 1 až 2 sekundy do jakéhosi transu a pak se rychle probere. Prohlásí: „Tahle osssoba je zjevně nevyrovnaná. Nejlepší bude nechat ji být.“"
+  ],
+  [
+    "event_MADMAN_SLUG_2_text",
+    "Přiblížíte loď a slimák po chvíli řekne, že je dotyčná osoba vyrovnaná a má dobré úmysly. Nabídnete místo v posádce a nabídka je vděčně přijata."
+  ],
+  [
+    "event_MANTIS_LANDING_PARTY_LEAVE_1_text",
+    "Když se pokoušíte odletět, spatří vás hlídka. Táborem se rozezní kvílivé sirény a loď vyrazí do útoku!"
+  ],
+  [
+    "event_MANTIS_LANDING_PARTY_LEAVE_2_text",
+    "Museli být zabraní do stavby tábora, protože se dostanete dost daleko na pokus o skok, aniž by si vás všimli."
+  ],
+  [
+    "event_MERCENARY_WORK_LIST_1_c1_choice",
+    "Souhlasit se záchranou obchodu."
+  ],
+  [
+    "event_MERCENARY_WORK_LIST_1_c1_text",
+    "Pošlou vám souřadnice vesmírného doku."
+  ],
+  [
+    "event_MERCENARY_WORK_LIST_1_c2_choice",
+    "Odmítnout."
+  ],
+  [
+    "event_MERCENARY_WORK_LIST_1_c2_text",
+    "S lítostí přijmou vaše rozhodnutí."
+  ],
+  [
+    "event_MERCENARY_WORK_LIST_1_text",
+    "„Povstalci útočí na vesmírný dok. Ten je sice... technicky vzato... podle jejich zákonů nelegální, ale pro náš obchod je velice důležitý. Jestli slíbíte, že je zachráníte, zaplatíme vám palivem a šrotem.“"
+  ],
+  [
+    "event_MERCENARY_WORK_LIST_2_c1_choice",
+    "Přijmout."
+  ],
+  [
+    "event_MERCENARY_WORK_LIST_2_c1_text",
+    "„Hlavně je nevyhoďte do povětří!“ řeknou nervózně a nasměrují vás k blízkému měsíci. Najdete tam kotvící pirátskou loď. Na váš příchod okamžitě zareaguje: „Peníze, nebo život!“ V tomhle musí být nováčci."
+  ],
+  [
+    "event_MERCENARY_WORK_LIST_2_c2_text",
+    "„Dobrá. Nevím ale, co si s nimi počneme...“ Připravíte se ke skoku pryč z tohoto sektoru."
+  ],
+  [
+    "event_MERCENARY_WORK_LIST_2_text",
+    "„Někteří naši přátelé se v nedávném válečném chaosu dali na pirátství. Chceme, abyste je těžkým poškozením jejich lodi ‚přesvědčili‘, že to nebylo dobré rozhodnutí. Dobře vám zaplatíme, pokud je všechny nezabijete.“"
+  ],
+  [
+    "event_MERCENARY_WORK_START_c1_choice",
+    "Vyslechnout nabídku."
+  ],
+  [
+    "event_MERCENARY_WORK_START_c2_choice",
+    "Odmítnout."
+  ],
+  [
+    "event_MERCENARY_WORK_START_text",
+    "Okamžitě se vám ozve osada: „Zdravíme, cestovatelé. Vaše loď vypadá vybavená k boji... Nechcete si trochu přivydělat jako žoldnéři?“"
+  ],
+  [
+    "event_MERCENARY_c1_choice",
+    "Najmout žoldnéře, aby zdržel povstalce."
+  ],
+  [
+    "event_MERCENARY_c1_text",
+    "Žoldnéřská loď upraví stopu svého skoku tak, aby napodobovala tu vaši, a pak skočí opačným směrem. To by mělo povstalce zmást."
+  ],
+  [
+    "event_MERCENARY_c2_choice",
+    "Najmout žoldnéře k průzkumu sektoru."
+  ],
+  [
+    "event_MERCENARY_c2_text",
+    "Vaše mapa byla aktualizována."
+  ],
+  [
+    "event_MERCENARY_c3_choice",
+    "Bojovat s lodí."
+  ],
+  [
+    "event_MERCENARY_c3_text",
+    "Žoldnéři jsou horší než povstalci. Jediné čestné řešení je pustit se s žoldnéřem do boje."
+  ],
+  [
+    "event_MERCENARY_c4_choice",
+    "Jeho služby nepotřebujete."
+  ],
+  [
+    "event_MERCHANT_DELIVER_BLUFF_LIST_1_c1_choice",
+    "Přijmout novou nabídku."
+  ],
+  [
+    "event_MERCHANT_DELIVER_BLUFF_LIST_1_c2_choice",
+    "Odletět."
+  ],
+  [
+    "event_MERCHANT_DELIVER_BLUFF_LIST_1_text",
+    "„Dobrá, byl to bluf. Zaplatím plnou cenu.“"
+  ],
+  [
+    "event_MERCHANT_DELIVER_BLUFF_LIST_2_text",
+    "Obchodník uraženě ukončí spojení."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_1_c1_choice",
+    "Přistát u stanice a prozkoumat ji."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_1_c2_choice",
+    "Nechat ji být."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_1_c3_choice",
+    "(Protipěchotní dron) Použít protipěchotní dron k průzkumu."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_1_text",
+    "Najdete malou výzkumnou stanici a zjistíte, že vysílá tísňový signál. Kupodivu však na vaše volání neodpovídá."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c1_choice",
+    "Přijmout mizernou platbu."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c1_text",
+    "Vyložíte součástky a vyberete si odměnu."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c2_choice",
+    "Odmítnout a nechat si součástky dronů."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c3_c1_choice",
+    "Přijmout novou nabídku."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c3_c2_choice",
+    "Odletět."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c3_choice",
+    "(Ovládání mysli) Přesvědčit ho, že se chová „nečestně“."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c3_text",
+    "„Chovám se nečestně. Odvedli jste práci a součástky jsou tady v pořádku. Tady je dohodnutá částka.“"
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c4_choice",
+    "(Zbraně) Mlčet, ale zapnout zbraně."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c4_text",
+    "„Máte dobrý argument. Vážili jste takovou cestu, abyste splnili naši žádost, navzdory jistě... obtížným okolnostem, které způsobily to zpoždění. Tady, přidáme vám i něco navíc za nepříjemnosti, které jste určitě museli snášet...“"
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_text",
+    "Najdete stanici a na vaše volání okamžitě přijde odpověď: „To vám to trvalo! Teď už nám skoro k ničemu nejsou... Odmítám platit plnou cenu. Vezměte si tohle a nechte náklad v našich skladech.“"
+  ]
+]

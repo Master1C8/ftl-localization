@@ -1,0 +1,182 @@
+[
+  [
+    "event_BOARDERS_ASTEROID_text",
+    "Skáčete do nebezpečného pole asteroidů. A co hůř, senzory ukazují, že pirátská pevnost zaměřila naši loď a aktivuje teleportér. Připravte se k boji!"
+  ],
+  [
+    "event_FRIENDLY_SLAVER_TELEPORTER_1_text",
+    "Teleportujete malý tým do jejich nákladového prostoru. Tým rychle osvobodí otroky a teleportuje se zpátky na vaši loď. Jeden ze zajatců vypadá schopný boje, a tak mu v přípravě na střet hodíte zbraň."
+  ],
+  [
+    "event_FRIENDLY_SLAVER_TELEPORTER_2_text",
+    "Teleportujete výsadek do jejich nákladového prostoru, aby se pokusil osvobodit vězně. Podaří se mu dostat k jednomu ze zajatých, než ho posádka odhalí a zažene do kouta. Rychle teleportujete tým i zachráněného vězně zpátky na svou loď."
+  ],
+  [
+    "event_FRIENDLY_SLAVER_TELEPORTER_3_text",
+    "Teleportujete tým na jejich loď. Váš odhad umístění vězňů však byl mylný. Než se tým zorientuje, otrokáři ho spatří. Teleportujete ho zpět na svou loď a připravujete se k boji."
+  ],
+  [
+    "event_FRIENDLY_SLAVER_c1_choice",
+    "Koupit jednoho otroka, osvobodit ho a umožnit mu přidat se k posádce."
+  ],
+  [
+    "event_FRIENDLY_SLAVER_c2_choice",
+    "Zaútočit na tu otrokářskou chátru."
+  ],
+  [
+    "event_FRIENDLY_SLAVER_c3_choice",
+    "Ignorovat otrokáře a pokračovat v cestě."
+  ],
+  [
+    "event_FRIENDLY_SLAVER_c4_choice",
+    "(Teleportér) Pokusit se pomocí teleportéru proniknout na loď a osvobodit část otroků."
+  ],
+  [
+    "event_FRIENDLY_SLAVER_text",
+    "Poznáváte loď známého obchodníka s otroky. Volá vás a levně vám nabízí „pracovní síly“."
+  ],
+  [
+    "event_PIRATE_ASTEROID_c1_choice",
+    "Obrátit se a bojovat."
+  ],
+  [
+    "event_PIRATE_ASTEROID_text",
+    "V tomto poli asteroidů číhala pirátská loď. Okamžitě vyráží do útoku."
+  ],
+  [
+    "event_PIRATE_BRIBER_WIN_1_c1_choice",
+    "Zničit loď a využít trosky."
+  ],
+  [
+    "event_PIRATE_BRIBER_WIN_1_c1_text",
+    "Oberete loď o vše užitečné a necháte její posádku doufat, že dorazí pomoc."
+  ],
+  [
+    "event_PIRATE_BRIBER_WIN_1_c2_choice",
+    "Využít toho, že vám vděčí za život, a přesvědčit je, aby zdrželi pronásledující flotilu."
+  ],
+  [
+    "event_PIRATE_BRIBER_WIN_1_c2_text",
+    "Snad vám to získá více času na cestu do dalšího sektoru."
+  ],
+  [
+    "event_PIRATE_BRIBER_WIN_1_text",
+    "Při bližším pohledu si uvědomíte, že napadená loď byla povstalecký průzkumník! Je příliš poškozená, než aby kladla větší odpor."
+  ],
+  [
+    "event_PIRATE_BRIBER_WIN_2_text",
+    "Přišli jste pozdě. Během vašeho boje s piráty připravila průrva v trupu posádku o kyslík. Zachráníte, co se dá."
+  ],
+  [
+    "event_PIRATE_BRIBER_WIN_3_text",
+    "Oběť pirátů rychle odskáče, než dostanete příležitost s ní promluvit."
+  ],
+  [
+    "event_PIRATE_BRIBER_WIN_4_text",
+    "„Děkuji za pomoc! Obchoduji se zbraněmi, obvykle jen s Povstalci, ale vzhledem k okolnostem udělám výjimku.“"
+  ],
+  [
+    "event_PIRATE_BRIBER_WIN_5_text",
+    "„Díky nebesům, že jste se objevili! Nemáme vám moc co nabídnout za odměnu, ale náš technik by měl být dost zručný, aby vám po tom ošklivém boji trochu spravil loď.“"
+  ],
+  [
+    "event_PIRATE_BRIBER_c1_choice",
+    "Přijmout jejich úplatek."
+  ],
+  [
+    "event_PIRATE_BRIBER_c1_text",
+    "„Dobrá volba, mládí. Obě strany z toho vyšly bohatší.“"
+  ],
+  [
+    "event_PIRATE_BRIBER_c2_choice",
+    "Zkusit si zahrát na hrdiny. Zaútočit na piráty."
+  ],
+  [
+    "event_PIRATE_BRIBER_c2_text",
+    "Pirátská loď přestane pronásledovat svou kořist a zaměří zbraně na vaši loď."
+  ],
+  [
+    "event_PIRATE_CHOICE_c1_choice",
+    "Zaplatit jim mýtné."
+  ],
+  [
+    "event_PIRATE_CHOICE_c1_text",
+    "„To jste se rozhodli správně.“"
+  ],
+  [
+    "event_PIRATE_CHOICE_c2_choice",
+    "Odmítnout jejich „nabídku“."
+  ],
+  [
+    "event_PIRATE_CHOICE_c2_text",
+    "„Jaká škoda... Tohoto rozhodnutí budete litovat!“"
+  ],
+  [
+    "event_PIRATE_CHOICE_text",
+    "Po dokončení skoku dostáváte zprávu z nedaleké lodi. „Zdravíme a vítáme vás u našeho majáku! Za malý poplatek vás necháme pokračovat v cestě.“"
+  ],
+  [
+    "event_PIRATE_CIVILIAN_c1_choice",
+    "Pomoci civilní lodi."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_c1_text",
+    "Zapínáte zbraně a pouštíte se do boje s pirátskou lodí."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_c2_choice",
+    "Neplést se do toho."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_c2_text",
+    "Boj je zanese mimo bezprostřední dosah vašich skenerů. Po nějaké době volání o pomoc utichne."
+  ],
+  [
+    "event_PIRATE_NO_ESCAPE_c2_choice",
+    "(Hackování) Odrazit vzdálený hackerský útok."
+  ],
+  [
+    "event_PIRATE_NO_ESCAPE_c2_text",
+    "Váš systém hackování automaticky odrazí digitální útok a vyrážíte do boje proti nepřátelské lodi."
+  ],
+  [
+    "event_PIRATE_NO_ESCAPE_text",
+    "Po příletu se vám na obrazovce rozzáří varování. Nedaleký pirát má zřejmě pokročilé hackerské nástroje a pokusil se vypnout vaše motory. Posádce se je daří udržet sotva v chodu a vyrážíte do útoku."
+  ],
+  [
+    "event_PIRATE_SLAVER_RUN_1_text",
+    "Rychle zažehnete motory a pokusíte se utéct. Zdá se to však marné. Bez námahy vás doženou a zapnou zbraně."
+  ],
+  [
+    "event_PIRATE_SLAVER_RUN_2_text",
+    "Přesměrujete veškerou dostupnou energii do motorů a prcháte. Zaskočili jste je, ale zdá se, že vás dohánějí. Naštěstí se dokážete držet mimo dostřel dost dlouho na nabití FTL pohonu."
+  ],
+  [
+    "event_PIRATE_SLAVER_RUN_3_text",
+    "Zažehnete motory a pokusíte se uprchnout. Jejich pomalejší loď nedokáže udržet tempo; nakonec to vzdá a vrátí se k majáku čekat na snazší cíl."
+  ],
+  [
+    "event_PIRATE_SLAVER_c1_c0_clone",
+    "Na okamžik zvážíte naklonování náhrady, ale rozhodnete se respektovat federační zákony o současně existujících kopiích."
+  ],
+  [
+    "event_PIRATE_SLAVER_c1_choice",
+    "Losovat a poslat jednoho člena posádky k otrokářům."
+  ],
+  [
+    "event_PIRATE_SLAVER_c1_text",
+    "Vybraný člen posádky odchází bez stížností s vědomím, že jste neměli na vybranou."
+  ],
+  [
+    "event_PIRATE_SLAVER_c2_choice",
+    "Nikdy nevydáme nikoho z posádky otrokářům!"
+  ],
+  [
+    "event_PIRATE_SLAVER_c3_choice",
+    "(Motory) Pokusit se otrokářské lodi uletět."
+  ],
+  [
+    "event_PIRATE_SLAVER_text",
+    "Blíží se k vám obzvlášť dobře vyzbrojená pirátská loď. „Vydejte nám jednoho člena posádky a ostatní mohou bez úhony odletět.“"
+  ]
+]

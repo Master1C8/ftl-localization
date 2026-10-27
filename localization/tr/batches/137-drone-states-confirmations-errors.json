@@ -1,0 +1,23 @@
+[
+["death_tooltip","Ölüyor"],
+["open_options","Ayarlar menüsünü aç"],
+["mind_controlled_tooltip","Zihin Kontrolü Altında"],
+["rearrange","Yeniden sıralamak için tıklayıp sürükleyin"],
+["pulse_button_broken","Sistem yok edilmişken işleyişi bozulamaz"],
+["powered_deployed","Konuşlandırıldı (Güç Alıyor): Etkin ve işlevini yerine getiriyor."],
+["unpowered_deployed","Konuşlandırıldı (Güç Almıyor): Etkin değil ama dron parçası harcanmadan yeniden güç verilebilir."],
+["undeployed","Konuşlandırılmadı: İlk güç verilişinde bir dron parçası harcanır."],
+["rebuilding","Beklenmedik biçimde yok edilen dron yeniden üretiliyor."],
+["weapon_autofire_off","Ateşlemeye hazırlamak için bir kez dokunun. Ateşlemeye hazırlamak ve sürekli atış için otomatik ateşi devreye sokmak üzere iki kez dokunun."],
+["weapon_autofire_on","Otomatik ateşle ateşlemeye hazırlamak için bir kez dokunun. Otomatik ateşi devreye sokmadan tek atışa hazırlamak için iki kez dokunun."],
+["confirm_yes","EVET"],
+["confirm_no","HAYIR"],
+["button_cancel","İPTAL"],
+["button_confirm","ONAYLA"],
+["tutorial_continue","DEVAM ET"],
+["window_title","FTL: Faster Than Light"],
+["error_resolution","Not: FTL en az 1280x720 çözünürlük gerektirir ve bilgisayarınız bunu desteklemiyor gibi görünüyor. Bu mesajı yanlışlıkla aldığınızı düşünüyorsanız lütfen devteam@ftlgame.com adresinden Subset Games ile iletişime geçin."],
+["error_native_fullscreen","Üzgünüz, FTL Yerel Tam Ekran modunda başlatılamadı. Monitörünüz gereken çözünürlüğü (1280 x 720) desteklemiyor. Görüntü ayarları bunun yerine otomatik olarak Uzatılmış Tam Ekran moduna döndürüldü."],
+["error_framebuffer_stretch","Sisteminiz kare arabelleklerini desteklemiyor; bu yüzden Uzatılmış Tam Ekran modu kullanılamıyor ve FTL penceresi yeniden boyutlandırılamayacak. Görüntü ayarları otomatik olarak Pencereli moda döndürüldü."],
+["error_framebuffer","Sisteminiz kare arabelleklerini desteklemiyor; bu yüzden Uzatılmış Tam Ekran modu kullanılamayacak ve FTL penceresi yeniden boyutlandırılamayacak."]
+]

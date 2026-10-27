@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "locale": "fa",
+  "status": "reviewed",
+  "reviewer": {
+    "role": "author; bounded special-case preparation, not independent review",
+    "model": "gpt-6.1-sol",
+    "reasoning": "high",
+    "selectionEvidence": "Current owner-approved launch and continuation assignment explicitly pins gpt-6.1-sol/high; no new model calls."
+  },
+  "supplement": "localization-assets/special-scenes-supplement-001.json",
+  "supplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "glossarySha256": "1bb8f19edc90b45c0e1cb4e796f944bdd24f8e939f82c03d89160ed87a035869",
+  "cases": [
+    {
+      "id": "ftl-humanitis-cult-wordplay",
+      "reviewed": true,
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[350]/text()",
+          "alias": "text_NOTHING_LANIUS_6",
+          "target": "به کشتی غیرنظامی انسان‌ها برمی‌خورید که آمادهٔ ترک این بخش است. برایتان پیام می‌فرستند: «ما از اینجا می‌رویم! فرقه‌ای بود که دربارهٔ شیوع بیماریِ انسانیتیس یاوه می‌گفت. به‌زور وارد کشتی ما شدند و سعی کردند همهٔ دریچه‌های هوابندمان را باز کنند و فریاد می‌زدند: 'پاک شوید!' دیگر هیچ جا امن نیست؟»"
+        }
+      ],
+      "sourceSha256": "41e63ba201abf037150b315c397266f1c48298cc8da967732080455cbdc8ad15",
+      "understandingAndEffect": "انسانیتیس combines the approved Human species term انسان with the recognizable fictional disease suffix یتیس. The label remains inside the civilian report of cult rambling; the narration does not confirm an epidemic. The cult are the forced boarders and attempt, rather than finish, opening every airlock. The shouted purge and rhetorical loss of safety remain.",
+      "identityAndAdapterContract": "Display-only value text_NOTHING_LANIUS_6, stable ID data/text_events.xml#/FTL[1]/text[350]/text(); consumed by data/dlcEvents_anaerobic.xml#/FTL[1]/textList[3] NOTHING_LANIUS. No comparison/input key or adapter change. Existing byte-span XML writer escapes target punctuation; all XML identities and weighted repeated references remain unchanged.",
+      "positiveAcceptance": [
+        "انسانیتیس visibly retains انسان, connecting the cult insult to the Human civilians; the whole accusation is quoted and called rambling.",
+        "به‌زور وارد کشتی ما شدند identifies the cult as boarders; سعی کردند همهٔ دریچه‌های هوابندمان را باز کنند preserves attempted opening and ALL plural airlocks."
+      ],
+      "negativeAcceptance": [
+        "Do not render it as a medically established illness or generic مرض with no Human link.",
+        "Do not make the civilians board the cult vessel, complete the opening, or reduce all airlocks to one."
+      ],
+      "contextRoots": [
+        "data/dlcEvents_anaerobic.xml#/FTL[1]/textList[3]"
+      ],
+      "actualRead": "Full pinned English paragraph, entire XML textList context, and full authored Persian replacement were read and immediately edited in this continuation.",
+      "runtimeStatus": "not-run: static text; native RTL/bidi/shaping and gameplay remain unverified"
+    }
+  ],
+  "knownSourceFinding": {
+    "id": "TH-SOURCE-001",
+    "status": "adjudicated-preserve-source-with-unverified-native-effect",
+    "decision": "Translate the seven pinned English tracking/delay variants faithfully when reached. Preserve XML modifyPursuit signs and identities. No target reversal or gameplay fix; native effect unverified."
+  },
+  "mandatoryAdditionalIds": [
+    "data/text_events.xml#/FTL[1]/text[350]/text()",
+    "data/text_events.xml#/FTL[1]/text[1585]/text()",
+    "data/text_events.xml#/FTL[1]/text[1586]/text()",
+    "data/text_events.xml#/FTL[1]/text[1587]/text()",
+    "data/text_events.xml#/FTL[1]/text[1588]/text()",
+    "data/text_events.xml#/FTL[1]/text[1589]/text()",
+    "data/text_events.xml#/FTL[1]/text[1590]/text()",
+    "data/text_events.xml#/FTL[1]/text[1591]/text()"
+  ],
+  "nextIndependentPacket": "Include shared supplement and these locale decisions as separately hashed components; extend regressions with all eight IDs."
+}

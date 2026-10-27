@@ -1,0 +1,206 @@
+[
+  [
+    "event_LANIUS_HARVESTER_SHIP_LIST_1_text",
+    "Tras eliminar a la competencia, investigas los escombros, pero parece que los lanius ya habían recolectado gran parte de ellos antes de tu llegada."
+  ],
+  [
+    "event_LANIUS_HARVESTER_SHIP_LIST_2_text",
+    "Tras eliminar a la competencia, investigas el campo de escombros y recuperas lo que puedes."
+  ],
+  [
+    "event_LANIUS_HARVESTER_SHIP_LIST_3_text",
+    "Parece que interrumpiste a los lanius antes de que pudieran recuperar mucho de los escombros. Te llevas un buen botín."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c1_choice",
+    "Intentar recolectar algo para ti."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c1_text",
+    "Al intentar navegar entre los escombros, te acercas demasiado a la nave lanius... ¡y ahora intentan recolectarte a ti!"
+  ],
+  [
+    "event_LANIUS_HARVESTER_c2_choice",
+    "(Pilotaje mejorado) Activar el piloto automático y recolectar los escombros sin peligro."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c2_text",
+    "Con ayuda de la computadora, logras mantener una distancia prudente de la nave lanius y recolectar recursos del campo de escombros sin ningún conflicto."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c3_choice",
+    "(Pilotaje avanzado) Activar el piloto automático y recolectar los escombros sin peligro."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c3_text",
+    "Con ayuda de la computadora, logras mantener una distancia prudente de la nave lanius y recolectar una cantidad considerable de recursos del campo de escombros sin ningún conflicto."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c4_choice",
+    "Atacar la nave."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c4_text",
+    "Pasas a la ofensiva y activas las armas. Con un poco de suerte, pronto tendrás todo el campo de minerales para ti."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c5_choice",
+    "Ignorar la nave."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c5_text",
+    "Cargas el motor y te preparas para el siguiente salto. No tiene sentido provocar a los lanius sin necesidad."
+  ],
+  [
+    "event_LANIUS_HARVESTER_text",
+    "Tus escáneres han detectado una nave lanius en este sistema: parece estar recorriendo un campo de escombros rico en minerales para recolectarlos."
+  ],
+  [
+    "event_LANIUS_MANTIS_DISTRESS_END_1_text",
+    "Los mantis sisean y chasquean, furiosos porque los salvaste y consigo mismos por haber necesitado ayuda. Te entregan algo de chatarra que ya no está unida a su casco y unos cuantos misiles que ya no pueden usar."
+  ],
+  [
+    "event_LANIUS_MANTIS_DISTRESS_END_2_text",
+    "La nave mantis sufrió demasiados daños. No hay sobrevivientes. Recolectas todos los recursos que puedes de los restos."
+  ],
+  [
+    "event_LANIUS_MANTIS_DISTRESS_c1_choice",
+    "Atacar la nave lanius."
+  ],
+  [
+    "event_LANIUS_MANTIS_DISTRESS_c1_text",
+    "Parece que los lanius aún no te han visto, pero pronto lo harán. ¡Te lanzas al combate y apuntas a su nave!"
+  ],
+  [
+    "event_LANIUS_MANTIS_DISTRESS_c2_choice",
+    "Abandonar a los mantis a su suerte."
+  ],
+  [
+    "event_LANIUS_MANTIS_DISTRESS_c2_text",
+    "La nave lanius vence rápidamente a la nave mantis. Te alejas mientras los lanius se alimentan de los restos."
+  ],
+  [
+    "event_LANIUS_MANTIS_DISTRESS_text",
+    "Parece que la baliza de auxilio de la nave mantis de este sistema no funciona bien... ¡seguramente porque una nave lanius está extrayendo material de su casco y subsistemas! No parece que la nave mantis vaya a aguantar mucho más."
+  ],
+  [
+    "event_LANIUS_NOBOARDERS_PDS_text",
+    "Al llegar, te encuentras en medio del caos: la batería antinave de un planeta dispara contra varias naves lanius. Una de las naves de combate cree por error que llegaste para ayudar a las defensas planetarias. ¡A los puestos de combate!"
+  ],
+  [
+    "event_LANIUS_PIRATE_BOARDERS_text",
+    "En la pantalla aparece la imagen de unos humanos débiles y hambrientos. \"¿Esos desgraciados de metal creen que pueden absorber la mitad de nuestros motores y dejarnos aquí a morir? Espero que entiendas por qué necesitamos apoderarnos de tu nave por la fuerza\"."
+  ],
+  [
+    "event_LANIUS_PIRATE_CIVILIAN_c1_choice",
+    "Atacar a la nave pirata."
+  ],
+  [
+    "event_LANIUS_PIRATE_CIVILIAN_c1_text",
+    "Cargas las armas y enseguida llamas la atención de la nave pirata."
+  ],
+  [
+    "event_LANIUS_PIRATE_CIVILIAN_c2_choice",
+    "Evitar el conflicto."
+  ],
+  [
+    "event_LANIUS_PIRATE_CIVILIAN_c2_text",
+    "Por desgracia, tu misión no consiste en salvar a todas las personas afectadas por esta guerra o por la invasión lanius."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c1_choice",
+    "Entregar 45 de chatarra para fabricar una mejora auxiliar."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c1_text",
+    "Transfieres la chatarra y observas a los maestros artesanos trabajar. Transforman el metal fácilmente en piezas útiles y añaden varios materiales de su nave para construir la mejora auxiliar. Les das las gracias y la llevas a bordo."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c2_choice",
+    "Entregar 50 de chatarra para fabricar un arma."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c2_text",
+    "Transfieres la chatarra y observas a los maestros artesanos trabajar. Transforman el metal fácilmente en piezas útiles y añaden varios materiales de su nave para construir el arma. Les das las gracias y la llevas a bordo."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c3_choice",
+    "Entregar 40 de chatarra para fabricar un esquema de dron."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c3_text",
+    "Transfieres la chatarra y observas a los maestros artesanos trabajar. Transforman el metal fácilmente en piezas útiles y añaden varios materiales de su nave para construir el esquema. Les das las gracias y lo llevas a bordo."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c4_choice",
+    "Rechazar su oferta."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c4_text",
+    "Les agradeces la información y te preparas para saltar."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c5_c1_choice",
+    "Entregar 35 de chatarra para fabricar una mejora auxiliar."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c5_c2_choice",
+    "Entregar 40 de chatarra para fabricar un arma."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c5_c3_choice",
+    "Entregar 30 de chatarra para fabricar un esquema de dron."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c5_choice",
+    "(Tripulante lanius) Ofrecer ayuda con el proceso."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c5_text",
+    "Tu tripulante ofrece ayudar para acelerar el proceso. Creen que la ayuda adicional permitirá hacerlo con mayor eficiencia y piden menos chatarra."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_choice",
+    "Preguntar por el proceso."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_text",
+    "Responden: \"No tenemos la menor idea de cómo funciona. Parece que fusionan parte de sus cuerpos con el metal y le cambian la forma. Están dispuestos a demostrar su habilidad si te sobra algo de metal que quieras convertir en otra cosa\"."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c2_choice",
+    "Dejarlos con sus investigaciones."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c2_text",
+    "Aunque reproducir su habilidad innata tendría consecuencias incalculables para la fabricación comercial, tu misión tiene mucha más prioridad en este momento."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_text",
+    "Una nave mercante está acoplada a un transporte lanius. Les envías un mensaje para saber si necesitan ayuda. Resulta que han estado estudiando la capacidad de los lanius para cambiar la forma del metal."
+  ],
+  [
+    "event_LANIUS_SLUG_DISTRESS_END_1_text",
+    "Las babosas aprovecharon el combate para huir del sistema. Qué manera de agradecer."
+  ],
+  [
+    "event_LANIUS_SLUG_DISTRESS_END_2_text",
+    "Las babosas te agradecen la ayuda a regañadientes, insisten en que tenían todo bajo control e intentan cobrarte por haberte ayudado. Una hora después, por fin ceden y te entregan algunos suministros."
+  ],
+  [
+    "event_LANIUS_SLUG_DISTRESS_c1_choice",
+    "Atacar la nave lanius."
+  ],
+  [
+    "event_LANIUS_SLUG_DISTRESS_c2_choice",
+    "Abandonar a las babosas a su suerte."
+  ],
+  [
+    "event_LANIUS_SLUG_DISTRESS_c2_text",
+    "Dejas en paz a la nave lanius y te preparas para saltar a la siguiente baliza."
+  ],
+  [
+    "event_LANIUS_SLUG_DISTRESS_text",
+    "¡La señal de socorro de este sistema proviene de una nave babosa atacada por los lanius! Las babosas suplican ayuda mientras los lanius despedazan el blindaje de su casco."
+  ]
+]

@@ -1,0 +1,162 @@
+{
+  "status": "clean",
+  "locale": "tr",
+  "game": "FTL 1.6.13 / Steam build 4710954",
+  "reviewerJob": "review-tr-009",
+  "reviewerIdentity": "01a1754d-4966-75b1-b275-fcc8512b4cba",
+  "authorIdentity": "author-tr-005; repair-tr-008; distinct CLI sessions",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "evidenceDirectory": "localization/tr/audit/independent-001/delta-002-review-tr-009",
+  "sourceUnits": 5496,
+  "authorSemanticReviewedUnits": 5496,
+  "assignedClosureUnits": 2005,
+  "actualIndependentReviewedUnits": 2005,
+  "remainingIndependentUnits": 0,
+  "coverageInterpretation": "Current assigned 2005 IDs are covered by actual current reads (19 including one corrected delta plus 18 bounded unchanged context/supplement refreshes) and 1986 verified retained prior independent model reads. Previous first-cycle 2166-ID review and original 5496-ID author semantic pass retained. No new full pass claimed.",
+  "freshRequiredDeltaReviewedUnits": 1,
+  "freshUnchangedRefreshUnits": 18,
+  "retainedUnchangedMandatoryHashesVerified": 2004,
+  "retainedPriorCreditUnits": 1986,
+  "priorIndependentFirstCycleReviewedUnits": 2166,
+  "priorIndependentReceiptCount": 72,
+  "authorSemanticReceiptCount": 122,
+  "mandatoryRegressionUnits": 2005,
+  "mandatoryRegressionReviewedUnits": 2005,
+  "mandatoryRegressionStatus": "clean: corrected row actually reread; all 2004 unchanged source/target/context/glossary bindings verified against preserved actual receipts, including all eight supplement IDs",
+  "changedUnits": 1,
+  "changedUnitsReviewed": 1,
+  "deltaUnits": 1,
+  "newDependencyUnits": 0,
+  "explicitlyInvalidatedUnits": 1,
+  "removedClosureUnits": 161,
+  "reviewedIds": "localization/tr/audit/independent-001/delta-002-review-tr-009/reviewed-ids.txt",
+  "reviewedIdsSha256": "0da27bbc75183a919aecb7e8a342c364c55087247958f5cd07e8e8bd1005a3fb",
+  "unreadIds": "localization/tr/audit/independent-001/delta-002-review-tr-009/unread-ids.txt",
+  "unreadIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "reviewedFields": [
+    "source",
+    "target",
+    "stable ID and alias",
+    "before for changed unit",
+    "actual XML context",
+    "conditions/branch/weighted repetition identity",
+    "glossary character/address/species and information-state rules"
+  ],
+  "perIdCoverage": {
+    "path": "localization/tr/audit/independent-001/delta-002-review-tr-009/coverage.jsonl",
+    "sha256": "b6bf9a5ab9ac185a3716ba4966db0fa22eba1b1b0e6b26df2542f92c980e08ab"
+  },
+  "coverageEvidence": {
+    "path": "localization/tr/audit/independent-001/delta-002-review-tr-009/coverage-result.json",
+    "sha256": "55dc3c7e63d821c28aac9269dbafbb5f4fcfc0295dbbb37434afdec3e53b4e3e"
+  },
+  "readReceipts": [
+    {
+      "path": "localization/tr/audit/independent-001/delta-002-review-tr-009/actual-read-delta.json",
+      "sha256": "73c95d79ec211b85751378a2238a7f3c5d7136336423023376884404cbddc2dd"
+    },
+    {
+      "path": "localization/tr/audit/independent-001/delta-002-review-tr-009/actual-read-supplement.json",
+      "sha256": "4cef07afb741ab9e5e7acd5c59b7d86a25b74bda608e1115cbb4ee237ba69732"
+    }
+  ],
+  "priorIndependentResult": {
+    "path": "localization/tr/audit/diff-002/inputs/previous-review-result.json",
+    "sha256": "ac2e47001dee387dc2acc83e51a3a20ac5c036bc449477dc37c6fed53a01fe27"
+  },
+  "verification": {
+    "path": "localization/tr/audit/independent-001/delta-002-review-tr-009/verification.json",
+    "sha256": "b93dd23fd47488bf714040c1740bbafb975007979f16462026961f7556a429e2"
+  },
+  "closureRecipeReview": {
+    "path": "localization/tr/audit/independent-001/delta-002-review-tr-009/selector-review-result.json",
+    "sha256": "7b2a1c12759037dcb4769cdf9ee80ddf3987cb72e9c43febe72aeaf0fe334b12"
+  },
+  "evidenceManifest": {
+    "path": "localization/tr/audit/independent-001/delta-002-review-tr-009/manifest.json",
+    "sha256": "e7d88ed5fe9d88aa59dec8e04e95e19e2ef788b60945af1a92f948641d0a3103"
+  },
+  "proposals": "localization/tr/audit/independent-001/delta-002-review-tr-009/proposals.json",
+  "proposalsSha256": "44f7e4a43b5880468ece53801a92105179b224c39dc6fdf5e6cdcbbf3064d3d1",
+  "objectiveFindings": 0,
+  "unresolvedFindings": [],
+  "resolvedFindings": [
+    {
+      "id": "TR-IND-001",
+      "status": "accepted-applied-and-independently-verified",
+      "reason": "muhtemelen restores probably/could without moving attack agency, nearby-ship object, notification recipients or immediate-alert scope. All other salvage/battle facts retained."
+    }
+  ],
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "platformSourceSha256": "076f1a1f933a915078313ccdaa75e11b2252660b4d025c3ce28b0caf9a5e7918",
+  "glossarySha256": "ddb414dca9a61f84a6bd5acb92804b9f676941a2b5c67b9164842ccaac8bc444",
+  "generatedManifest": "localization/tr/generated-runs/7fc0e2dab53e17e8578159e6cbec1cad9bae300bba263aa6143cb32a7bd07779/manifest.json",
+  "generatedManifestSha256": "bd6633ec3f9c77e15677d4504ec937b2e1b67f3b782ffdf9c727a9cd988d6f48",
+  "artifactFingerprint": "7fc0e2dab53e17e8578159e6cbec1cad9bae300bba263aa6143cb32a7bd07779",
+  "artifactManifestSha256": "bd6633ec3f9c77e15677d4504ec937b2e1b67f3b782ffdf9c727a9cd988d6f48",
+  "diffPacket": "localization/tr/audit/diff-002",
+  "diffPacketManifestSha256": "ae0c151f54a60e989c440f9dad26c21e0d7e58e7ef6b0fa3f04daec701194857",
+  "closureIdsSha256": "0da27bbc75183a919aecb7e8a342c364c55087247958f5cd07e8e8bd1005a3fb",
+  "deltaIdsSha256": "212dbc54bf58084a01230b6f22440dd77be93f10082ee48161ccc3238dd2be4e",
+  "sourceAndTargetsChanged": false,
+  "inputBindings": {
+    "localization/tr/audit/diff-002/inputs/special-scenes-supplement-001.json": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+    "localization/tr/audit/diff-002/inputs/locale-supplement-decisions.json": "6016e628818a8a1b6089d7213d18463b3941d951bdef15a331a59077ab36028a",
+    "localization/tr/audit/diff-002/inputs/primary-special-scenes.json": "2163322f4577aaafea43bf75f7c482a21c887cc6f5194ae1de985133c1da8779",
+    "localization/tr/audit/diff-002/inputs/locale-special-decisions.json": "f99983ed92a58c42703fd6b557171d6fcc155409e9d9b1448c57e0bf5dfc04cc",
+    "localization/tr/audit/diff-002/inputs/glossary-en.json": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7",
+    "localization/tr/audit/diff-002/inputs/glossary-tr.json": "ddb414dca9a61f84a6bd5acb92804b9f676941a2b5c67b9164842ccaac8bc444",
+    "localization/tr/audit/diff-002/inputs/source-topology.json": "dbc138ff287a228a8a96376b73d02527b4be19a5ccc8c2040821f5a6fcd6a4a1",
+    "localization/tr/audit/diff-002/inputs/regression-catalog.json": "26bfe7303c564de558399d5a7f0513ac170888c31052a0567f4f23a4126b220a",
+    "localization/tr/audit/diff-002/inputs/audit-workflow.md": "d48c07764d092293837d679bf9ccdba082c5d7b665b7db43d0e23e080e3af4b6"
+  },
+  "supplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+  "localeSupplementDecisionsSha256": "6016e628818a8a1b6089d7213d18463b3941d951bdef15a331a59077ab36028a",
+  "continuation": "Verified all 122 author read receipts and 72 prior independent receipts and exact source/target/context hashes. Completed bounded one-ID correction delta, not the already completed first-cycle closure. No restart boundary triggered.",
+  "finalStaticGate": {
+    "path": "localization/tr/audit/independent-001/delta-002-review-tr-009/final-static-result.json",
+    "sha256": "9070e17922ca3ab25cc44ef988aba3f61ef43cd7ffae6ec4589866cd8e5a3895"
+  },
+  "staticValidationStatus": "passed: full shared validate, decisions-check, build and verify-export; exact artifact and authored inputs unchanged",
+  "sourcePreflight": "Existing pinned 207-file, 5493 XML/3 platform-unit, 131593 protected-field source gate retained; current review reverified source inventory/tool hashes and 103 topology context-file fingerprints. No new source extraction or runtime claim.",
+  "sourceFindings": [
+    {
+      "id": "TH-SOURCE-001",
+      "status": "adjudicated-preserve-source-with-unverified-native-effect",
+      "decision": "Both English list meanings remain delay/tracking difficulty. Original -1/+1 pursuit controls retained. No reverse wording or gameplay fix. Native interpretation and reachability not-run."
+    }
+  ],
+  "runtimeQuestions": [
+    {
+      "id": "tr-dynamic-pronoun-substitution",
+      "status": "unverified-runtime",
+      "scope": "data/nameEvents.xml percent macros",
+      "requiredContract": "Tokens stay case-sensitive and unchanged. Turkish expansion must supply subject o/O, possessive onun, object onu, reflexive kendini. Authored frames avoid name suffix harmony. Native binding is outside text-only scope; current static adapter does not prove localized expansion."
+    }
+  ],
+  "runtime": "not-run",
+  "fonts": "not-run",
+  "textures": "not-run",
+  "visual": "not-run",
+  "installation": "not-run",
+  "release": "not-run",
+  "staticZip": "not-created by reviewer; coordinator packaging must include hashed shared supplement and locale decisions alongside the reviewed static text artifact",
+  "nextAction": "Coordinator verification and canonical Git integration",
+  "usage": {
+    "model": "gpt-6.1-sol",
+    "reasoning": "high",
+    "role": "assigned independent worker",
+    "input": 3684073,
+    "cachedInput": 3562112,
+    "output": 16764,
+    "reasoningOutput": 3392,
+    "total": 3700837,
+    "measurementCutoff": "2026-10-25T23:07:30.506Z",
+    "evidence": "localization/tr/audit/independent-001/delta-002-review-tr-009/usage-cutoff.json",
+    "evidenceSha256": "5d07152b5224ee665ac9ad41fb11ee703cc37075fa3956854639cca391284624",
+    "scope": "Actual cumulative fresh-session requests through cutoff; mixed instruction intake, independent review, validation, evidence preparation and accounting. First-request cumulative equals first request, so no inherited counters. Cached input and reasoning output are subsets, not added again.",
+    "unmeasuredTail": "Final evidence/result writes and user report after cutoff are not included. Dispatcher/coordinator usage and platform overhead are not measured here. No agents, descendants or additional CLI model requests."
+  },
+  "deliveryBoundary": "Static Turkish text editorial acceptance clean on pinned artifact. Coordinator owns remaining packaging and canonical Git integration. Native locale wiring, dynamic-pronoun expansion, rendering, fonts, textures, runtime, installation, publication and release remain unverified/not-run."
+}

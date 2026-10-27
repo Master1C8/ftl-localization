@@ -1,0 +1,158 @@
+[
+  [
+    "event_REBEL_AUTO_PDS_c1_choice",
+    "Çarpışmaya hazırlanın."
+  ],
+  [
+    "event_REBEL_AUTO_PDS_c2_choice",
+    "(Basit Sistem Korsanlığı) Gemisavar Bataryanın hedeflerini şaşırtın."
+  ],
+  [
+    "event_REBEL_AUTO_PDS_c2_text",
+    "Hedefleme uydularında bir zayıflık fark ediyorsunuz. Mürettebatınız, Gemisavar Bataryanın kilitlenme sinyalini aralıklı olarak şaşırtacak bir sistem korsanlığı dronu göndermeyi başarıyor. Artık zaman zaman Asi gemisine de ateş etmesi gerek."
+  ],
+  [
+    "event_REBEL_AUTO_PDS_c3_choice",
+    "(İleri Sistem Korsanlığı) Gemisavar Bataryanın hedefini değiştirin."
+  ],
+  [
+    "event_REBEL_AUTO_PDS_c3_text",
+    "Hedefleme uydularında bir zayıflık fark ediyorsunuz. Mürettebatınız, Gemisavar Bataryanın hedef kilitlerini değiştirecek gelişmiş bir sistem korsanlığı dronu göndermeyi başarıyor. Artık size değil, Asi gemisine ateş edecek!"
+  ],
+  [
+    "event_REBEL_PDS_c1_choice",
+    "Çarpışmaya hazırlanın."
+  ],
+  [
+    "event_REBEL_PDS_c2_choice",
+    "(Basit Sistem Korsanlığı) Gemisavar Bataryanın hedeflerini şaşırtın."
+  ],
+  [
+    "event_REBEL_PDS_c2_text",
+    "Hedefleme uydularında bir zayıflık fark ediyorsunuz. Mürettebatınız, Gemisavar Bataryanın hedefleme matrisini şaşırtacak bir sistem korsanlığı dronu göndermeyi başarıyor. Artık Asi gemisine de ateş etmesi gerek."
+  ],
+  [
+    "event_REBEL_PDS_c3_choice",
+    "(İleri Sistem Korsanlığı) Gemisavar Bataryanın hedefini değiştirin."
+  ],
+  [
+    "event_REBEL_PDS_c3_text",
+    "Hedefleme uydularında bir zayıflık fark ediyorsunuz. Mürettebatınız, Gemisavar Bataryanın hedefleme matrisini değiştirecek gelişmiş bir sistem korsanlığı dronu göndermeyi başarıyor. Artık size değil, Asi gemisine ateş edecek!"
+  ],
+  [
+    "event_STORE_REBELSIDE_SEARCH_1_text",
+    "Çağrılarınıza yanıt veren tek bir dükkân buluyorsunuz: \"Geniş bant kanalları açmayın. Size satış yaparız, ama dikkatleri üzerimize çekmek istemiyoruz.\""
+  ],
+  [
+    "event_STORE_REBELSIDE_SEARCH_2_text",
+    "Dostane bir pazar yeri arayışınız sonuçsuz kalıyor, ancak bir süre sonra küçük bir mekik yaklaşıyor. Size doğru bir miktar malzeme bırakıyorlar ve şu mesajı gönderiyorlar: \"Hepimiz Asi filosunun dostu değiliz. Yılmayın.\""
+  ],
+  [
+    "event_STORE_REBELSIDE_SEARCH_3_text",
+    "Dükkân ararken anlaşılan yanlış kişiyle konuşmuşsunuz. Uyarılar çalmaya başlıyor ve saldırmak üzere yaklaşan otomatik bir Asi gemisi tespit ediyorsunuz."
+  ],
+  [
+    "event_STORE_REBELSIDE_c1_choice",
+    "Size satış yapacak birini bulmak için dükkânları araştırın."
+  ],
+  [
+    "event_STORE_REBELSIDE_c2_choice",
+    "Ayrılın."
+  ],
+  [
+    "event_STORE_REBELSIDE_c2_text",
+    "Şansınızı zorlamamanın daha iyi olacağına karar verip yolunuza devam ediyorsunuz."
+  ],
+  [
+    "event_STORE_REBELSIDE_c3_choice",
+    "(Zihin Kontrolü) Anonsu yapan kişinin fikirlerini değiştirin."
+  ],
+  [
+    "event_STORE_REBELSIDE_c3_text",
+    "Anonsun kaynağını bulup konuşmacıyı önceki sözlerini geri almaya 'ikna ediyorsunuz'. Umarım ne olduğunu anlayana kadar alışveriş yapmak için yeterli zamanınız olur."
+  ],
+  [
+    "event_STORE_REBELSIDE_c4_choice",
+    "(Geliştirilmiş Zihin Kontrolü) Anonsu yapan kişinin fikirlerini değiştirin."
+  ],
+  [
+    "event_STORE_REBELSIDE_c4_text",
+    "Anonsun kaynağını bulup konuşmacıyı önceki sözlerini geri almaya 'ikna ediyorsunuz'. Üstelik özür olarak bedava malzemeler sunuyor. Umarım ne olduğunu anlayana kadar alışveriş yapmak için yeterli zamanınız olur."
+  ],
+  [
+    "event_STORE_REBELSIDE_c5_choice",
+    "(İleri Zihin Kontrolü) Anonsu yapan kişinin fikirlerini değiştirin."
+  ],
+  [
+    "event_STORE_REBELSIDE_c5_text",
+    "Anonsun kaynağını bulup konuşmacıyı önceki sözlerini geri almaya 'ikna ediyorsunuz'. Üstelik özür olarak hatırı sayılır miktarda bedava malzeme sunuyor. Umarım ne olduğunu anlayana kadar alışveriş yapmak için yeterli zamanınız olur."
+  ],
+  [
+    "event_STORE_REBELSIDE_text",
+    "Büyük bir ticaret istasyonuna rastlıyorsunuz. Ancak yaklaşır yaklaşmaz bölgedeki tüm gemilere bir uyarı yapılıyor: \"Federasyon sempatizanıyla ilişki kurmayın. Asilere karşı çıkan herkes cezalandırılacak.\""
+  ],
+  [
+    "text_PIRATE_PULSAR_TEXT_1",
+    "Yakınlarda bir pulsar tespit edilince sensörler çılgına dönüyor. FTL Motorunu yeniden kalibre etmeye çalışırken bir korsan, silahlarını şarj ederek geminize sinsice yaklaşıyor. Çarpışmaya hazırlanın!"
+  ],
+  [
+    "text_PIRATE_PULSAR_TEXT_2",
+    "Vardığınızda görüntü ekranını bir pulsarın kapladığını görüyorsunuz. Yıldızın önünden küçük bir siluet geçiyor. Ne olduğunu düşünecek fırsat bulamadan uyarı sinyalleri çalıyor. Ateş pozisyonuna giren bir gemiye benziyor!"
+  ],
+  [
+    "text_PIRATE_PULSAR_TEXT_3",
+    "Yakındaki bir pulsarın yörüngesinde küçük bir araştırma istasyonu var. Büyük ölçüde terk edilmiş görünüyor, ancak tarama menziline girer girmez enerji izlerinin arttığını saptıyorsunuz. İstasyondan küçük bir savaş gemisi kalkıyor. Korsanlar!"
+  ],
+  [
+    "text_REBEL_AUTO_PDS_TEXT_1",
+    "Varır varmaz birden fazla uyarı çalmaya başlıyor. Düşman bir otomatik gemi tespit ediliyor ve bir Gemisavar Batarya ateş açıyor. Durum hiç iyi görünmüyor!"
+  ],
+  [
+    "text_REBEL_PDS_TEXT_1",
+    "Bu gezegende bir Asi ileri üssü bulmak sizi şaşkına çeviriyor. Bir devriye gemisi önünüzü kesmek için yaklaşırken sensörler, bir Gemisavar Bataryanın ateş açmak üzere olduğunu gösteriyor. Buradan çıkmamız gerek!"
+  ],
+  [
+    "text_REBEL_PULSAR_TEXT_1",
+    "Ekranda bir Asi kaptanı beliriyor. \"Ücra köşelerde görev yapmaya mahkûm olduğumuzu sanıyordum. Komutanlığın gözüne yeniden girmek için aradığım fırsat! Silahları şarj edin!\""
+  ],
+  [
+    "text_REBEL_PULSAR_TEXT_2",
+    "Küçük bir Asi araştırma istasyonu, atımlar yayan bir yıldıza bakıyor. Siz tepki veremeden bir Asi gemisi sizi fark edip saldırmak üzere yaklaşıyor."
+  ],
+  [
+    "text_REBEL_PULSAR_TEXT_3",
+    "Bir pulsarın yakınında, pek kullanılmayan bir işaret noktasına varıyorsunuz. Çok geçmeden bir Asi gemisi tesadüfen yakınınıza atlıyor. Görünüşe göre savaşmanız gerekecek."
+  ],
+  [
+    "event_OVERRIDE_FEDERATION_BASE_ASSIST_1_text",
+    "Sektöre vardığınızda, otomatik bir dronun küçük bir karakolu bombaladığını görüyorsunuz. Size sözü edilen Federasyon üssü bu olmalı!"
+  ],
+  [
+    "event_OVERRIDE_FEDERATION_BASE_ASSIST_3_text",
+    "Sektöre vardığınızda Federasyon karakolunun birden fazla Asi gemisinin ateşi altında olduğunu görüyorsunuz. Ancak siz yaklaşırken Gemisavar Bataryalarını devreye sokup küçük gemilerden ikisini etkisiz hâle getiriyorlar. Yardıma atılıp kol liderini alaşağı ediyorsunuz."
+  ],
+  [
+    "event_OVERRIDE_FEDERATION_BASE_ASSIST_4_text",
+    "Sektöre vardığınızda, küçük bir Federasyon karakolunun Gemisavar Bataryasıyla otomatik bir drona ateş ettiğini görüyorsunuz. Diğer gemilerin enkazı etrafa saçılmış. Görünüşe göre çatışmanın büyük bölümü çoktan bitmiş. Yardım etmek için yaklaşıyorsunuz."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_deadCrew_text",
+    "Mürettebat öldüğüne göre gemiyi hurdaya ayırıyorsunuz."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_destroyed_text",
+    "Enkazdan hurda topluyorsunuz."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_escape_text",
+    "Filosunun yok oluşunu izleyen liderleri, görünüşe göre arkasına bakmadan kaçmaya hazırlanıyor."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_gotaway_c1_text",
+    "Tehdit ortadan kalkınca Federasyon karakoluyla bağlantı kuruyorsunuz. Yanıt veriyorlar: \"Yerimiz açığa çıktı! Alabildiğiniz her şeyi alın ve lütfen hayatta kalanlarımızı bir sonraki istasyona bırakın.\" Bir asker, kalıp savaşmayı teklif ediyor."
+  ],
+  [
+    "ship_REBEL_FEDERATION_PDS_gotaway_text",
+    "Asi gemisi atlayarak uzaklaştı."
+  ]
+]

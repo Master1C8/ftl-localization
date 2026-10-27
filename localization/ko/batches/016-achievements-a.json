@@ -1,0 +1,338 @@
+[
+  [
+    "ACH_SECTOR_5_name",
+    "이제 시작일 뿐"
+  ],
+  [
+    "ACH_SECTOR_5_desc",
+    "구역 5에 도착하세요."
+  ],
+  [
+    "ACH_SECTOR_8_name",
+    "연방 기지가 눈앞에"
+  ],
+  [
+    "ACH_SECTOR_8_desc",
+    "구역 8에 도착하세요."
+  ],
+  [
+    "ACH_WIN_EASY_name",
+    "연방의 승리(쉬움)"
+  ],
+  [
+    "ACH_WIN_EASY_desc",
+    "쉬움 난이도에서 보스를 물리치세요."
+  ],
+  [
+    "ACH_WIN_NORMAL_name",
+    "연방의 승리(보통)"
+  ],
+  [
+    "ACH_WIN_NORMAL_desc",
+    "보통 난이도에서 보스를 물리치세요."
+  ],
+  [
+    "ACH_UNLOCK_ALL_name",
+    "나만의 함대"
+  ],
+  [
+    "ACH_UNLOCK_ALL_desc",
+    "플레이 가능한 모든 함선의 A형을 해금하세요."
+  ],
+  [
+    "ACH_SCRAP_name",
+    "제10조: 탐욕은 영원하다"
+  ],
+  [
+    "ACH_SCRAP_desc",
+    "모든 게임에 걸쳐 스크랩을 총 10,000 모으세요."
+  ],
+  [
+    "ACH_SHIPS_name",
+    "전쟁 군주"
+  ],
+  [
+    "ACH_SHIPS_desc",
+    "모든 플레이에 걸쳐 함선 1000척을 격파하세요."
+  ],
+  [
+    "ACH_NO_UPGRADES_name",
+    "빌어먹을 업그레이드 따윈 필요 없어!"
+  ],
+  [
+    "ACH_NO_UPGRADES_desc",
+    "시스템과 반응로를 업그레이드하지 않고 구역 5에 도착하세요."
+  ],
+  [
+    "ACH_PACIFIST_name",
+    "평화주의 출격!"
+  ],
+  [
+    "ACH_PACIFIST_desc",
+    "한 발도 쏘지 않고, 공격용 드론이나 순간이동을 사용하지 않고 구역 5에 도착하세요."
+  ],
+  [
+    "ACH_NO_REPAIR_name",
+    "날개 하나와 기도만으로"
+  ],
+  [
+    "ACH_NO_REPAIR_desc",
+    "상점에서 수리하지 않고 구역 5에 도착하세요."
+  ],
+  [
+    "ACH_NO_MISSILES_name",
+    "탄도 공포증"
+  ],
+  [
+    "ACH_NO_MISSILES_desc",
+    "미사일과 폭탄을 사용하지 않고 구역 8에 도착하세요."
+  ],
+  [
+    "ACH_NO_DRONES_name",
+    "기술 공포증"
+  ],
+  [
+    "ACH_NO_DRONES_desc",
+    "드론을 사용하지 않고 구역 8에 도착하세요."
+  ],
+  [
+    "ACH_NO_BUYING_name",
+    "자급자족"
+  ],
+  [
+    "ACH_NO_BUYING_desc",
+    "상점에서 구매하지 않고 구역 8에 도착하세요. 수리는 허용됩니다."
+  ],
+  [
+    "ACH_NO_DEATH_name",
+    "여기엔 붉은 셔츠가 없다"
+  ],
+  [
+    "ACH_NO_DEATH_desc",
+    "선원을 한 명도 잃지 않고 구역 8에 도착하세요."
+  ],
+  [
+    "ACH_BURNING_name",
+    "그저 함선이 불타는 걸 보고 싶은 이들도 있다"
+  ],
+  [
+    "ACH_BURNING_shortname",
+    "모조리 태워라"
+  ],
+  [
+    "ACH_BURNING_desc",
+    "적 함선의 모든 칸에 동시에 불이 붙게 하세요."
+  ],
+  [
+    "ACH_BAD_DODGING_name",
+    "천문학적으로 낮은 확률"
+  ],
+  [
+    "ACH_BAD_DODGING_desc",
+    "최대로 업그레이드하고 전력을 가득 공급한 엔진으로 5발 연속 회피에 실패하세요."
+  ],
+  [
+    "ACH_ONE_VOLLEY_name",
+    "무슨 일인지 알기도 전에"
+  ],
+  [
+    "ACH_ONE_VOLLEY_desc",
+    "무기 선충전기 보조 장비를 이용해 적이 한 발도 쏘기 전에 일제 사격 한 번으로 적 함선을 파괴하세요."
+  ],
+  [
+    "ACH_BOARDING_DRONE_name",
+    "강습 목표 달성"
+  ],
+  [
+    "ACH_BOARDING_DRONE_desc",
+    "강습 드론 한 기로 한 함선의 선원 4명을 죽이세요."
+  ],
+  [
+    "ACH_INVADE_SHIP_name",
+    "믿음직한 자동 조종"
+  ],
+  [
+    "ACH_INVADE_SHIP_desc",
+    "아군 선원이 전부 적 함선에 승선한 상태로 그 함선을 격파하세요."
+  ],
+  [
+    "ACH_SLICE_DICE_name",
+    "썰고 다지고"
+  ],
+  [
+    "ACH_SLICE_DICE_desc",
+    "5초가 지나기 전에 함선의 모든 방을 빔으로 각각 한 번 이상 타격하세요."
+  ],
+  [
+    "ACH_SUFFOCATE_name",
+    "질식으로 거둔 승리"
+  ],
+  [
+    "ACH_SUFFOCATE_desc",
+    "적대적인 비자동 함선의 산소를 빼내 전체 산소량을 5퍼센트 미만으로 만드세요."
+  ],
+  [
+    "ACH_UNITED_FEDERATION_name",
+    "하나 된 연방"
+  ],
+  [
+    "ACH_UNITED_FEDERATION_desc",
+    "케스트럴 순양함에 서로 다른 여섯 종족을 동시에 태우세요."
+  ],
+  [
+    "ACH_FULL_ARSENAL_name",
+    "완전 무장"
+  ],
+  [
+    "ACH_FULL_ARSENAL_desc",
+    "케스트럴 순양함에 시스템 11개를 동시에 설치하세요."
+  ],
+  [
+    "ACH_TOUGH_SHIP_name",
+    "작지만 질긴 함선"
+  ],
+  [
+    "ACH_TOUGH_SHIP_desc",
+    "케스트럴 순양함의 선체가 1만 남은 상태에서 완전히 수리하세요."
+  ],
+  [
+    "ACH_ENERGY_SHIELDS_name",
+    "보호막 이상 없음"
+  ],
+  [
+    "ACH_ENERGY_SHIELDS_desc",
+    "상대가 졸탄 보호막을 뚫기 전에 함선을 파괴하세요."
+  ],
+  [
+    "ACH_ENERGY_POWER_name",
+    "있는 힘껏 돌리고 있습니다, 함장님!"
+  ],
+  [
+    "ACH_ENERGY_POWER_desc",
+    "졸탄 순양함의 시스템들에 총 전력 29를 동시에 공급하세요."
+  ],
+  [
+    "ACH_ENERGY_MANPOWER_name",
+    "인력이 곧 전력"
+  ],
+  [
+    "ACH_ENERGY_MANPOWER_desc",
+    "졸탄 순양함으로 반응로를 업그레이드하지 않고 구역 5에 도착하세요."
+  ],
+  [
+    "ACH_STEALTH_DESTROY_name",
+    "맹금"
+  ],
+  [
+    "ACH_STEALTH_DESTROY_desc",
+    "은폐 순양함으로 한 번의 은폐 시간 동안 선체가 온전한 함선 한 척을 파괴하세요."
+  ],
+  [
+    "ACH_STEALTH_AVOID_name",
+    "위상 이동"
+  ],
+  [
+    "ACH_STEALTH_AVOID_desc",
+    "은폐 순양함으로 한 번의 은폐 시간 동안 피해 9를 회피하세요."
+  ],
+  [
+    "ACH_STEALTH_TACTICAL_name",
+    "전술적 접근"
+  ],
+  [
+    "ACH_STEALTH_TACTICAL_desc",
+    "은폐 순양함으로 환경 위험이 있는 신호소에 도약하지 않고 구역 8에 도착하세요."
+  ],
+  [
+    "ACH_ROBOTIC_name",
+    "로봇 전쟁"
+  ],
+  [
+    "ACH_ROBOTIC_desc",
+    "엔지 순양함으로 드론 3기를 동시에 작동시키세요."
+  ],
+  [
+    "ACH_ONLY_DRONES_name",
+    "손가락 하나 까딱 안 했는데"
+  ],
+  [
+    "ACH_ONLY_DRONES_desc",
+    "엔지 순양함으로 무기를 쓰지 않고 드론만 사용해 적 함선을 파괴하세요."
+  ],
+  [
+    "ACH_IONED_name",
+    "포격이... 멈췄어"
+  ],
+  [
+    "ACH_IONED_desc",
+    "엔지 순양함으로 적 시스템 또는 보조 시스템 4개에 동시에 이온 효과를 가하세요."
+  ],
+  [
+    "ACH_ROCK_FIRE_name",
+    "여기 좀 덥지 않아?"
+  ],
+  [
+    "ACH_ROCK_FIRE_desc",
+    "록 순양함을 사용해 선원들이 적 함선에서 불타는 적을 죽이게 하세요."
+  ],
+  [
+    "ACH_ROCK_MISSILES_name",
+    "방어 드론? 방어는 무슨 방어!"
+  ],
+  [
+    "ACH_ROCK_MISSILES_shortname",
+    "미사일의 비"
+  ],
+  [
+    "ACH_ROCK_MISSILES_desc",
+    "록 순양함으로 미사일만 사용해 방어 드론을 투입한 적 함선을 파괴하세요."
+  ],
+  [
+    "ACH_ROCK_CRYSTAL_name",
+    "뿌리를 찾아서"
+  ],
+  [
+    "ACH_ROCK_CRYSTAL_desc",
+    "록 순양함으로 비밀 구역을 찾으세요."
+  ],
+  [
+    "ACH_MANTIS_CREW_DEAD_name",
+    "포로는 없다!"
+  ],
+  [
+    "ACH_MANTIS_CREW_DEAD_desc",
+    "맨티스 순양함으로 구역 6까지 함선 20척의 선원을 모두 죽이세요."
+  ],
+  [
+    "ACH_MANTIS_SLAUGHTER_name",
+    "멈춰라, 이 썩을 놈들아!"
+  ],
+  [
+    "ACH_MANTIS_SLAUGHTER_desc",
+    "맨티스 순양함으로 한 전투에서 선체 피해나 선원 손실 없이 적 선원 5명을 죽이세요."
+  ],
+  [
+    "ACH_MANTIS_SURVIVOR_name",
+    "배틀 로열"
+  ],
+  [
+    "ACH_MANTIS_SURVIVOR_desc",
+    "맨티스 순양함으로 마지막 남은 아군 선원이 적 함선에서 마지막 적을 죽이게 하세요."
+  ],
+  [
+    "ACH_SLUG_VISION_name",
+    "위치 확보!"
+  ],
+  [
+    "ACH_SLUG_VISION_desc",
+    "슬러그 순양함으로 센서가 작동하지 않는 상태에서 적 함선의 모든 방 내부를 보세요."
+  ],
+  [
+    "ACH_SLUG_NEBULA_name",
+    "즐거운 나의 집"
+  ],
+  [
+    "ACH_SLUG_NEBULA_desc",
+    "구역 8 전에 성운 내 위치로 30번 도약하세요."
+  ]
+]

@@ -1,0 +1,15 @@
+[
+["button_options","НАСТРОЙКИ"],["button_pause","ПАУЗА"],["button_autofire","АВТОМАТИЧНА СТРЕЛБА"],["button_lockdown","ЗАПЕЧАТВАНЕ"],["weapons_label","ОРЪЖИЯ"],["drones_label","ДРОНОВЕ"],["subsystems_label","ПОДСИСТЕМИ"],["miss","ПРОПУСК"],["resist","УСТОЯВАНЕ"],["paused","НА ПАУЗА"],
+["auto_paused","АВТОМАТИЧНА ПАУЗА"],["auto_paused_text","Играта ще продължи след приключване на действието"],["paused_crew","ИЗБОР НА ЕКИПАЖ"],["paused_crew_text","Плъзнете, за да изберете няколко членове на екипажа"],
+["paused_door","УПРАВЛЕНИЕ НА ВРАТИТЕ"],["paused_door_text","Докоснете или плъзнете, за да отваряте и затваряте врати"],["paused_hacking","ХАКВАНЕ"],["paused_hacking_text","Докоснете помещение, за да изпратите хакерски дрон"],
+["paused_mind","КОНТРОЛ НАД СЪЗНАНИЕТО"],["paused_mind_text","Докоснете враг, за да го превърнете временно в съюзник"],["paused_room","ИЗБОР НА ПОМЕЩЕНИЕ"],["paused_room_text","Докоснете помещение, за да изберете местоназначение"],
+["paused_targeting","ПРИЦЕЛВАНЕ"],["paused_targeting_text","Докоснете помещение, за да изберете цел"],["paused_targeting_text_beam","Докоснете и плъзнете, за да изберете целевата област"],
+["paused_teleport","ТЕЛЕПОРТАЦИЯ"],["paused_teleport_text_in","Докоснете помещение на вражески кораб, за да приберете намиращия се вътре екипаж"],["paused_teleport_text_out","Докоснете помещение на вражески кораб, за да изпратите абордажния си отряд"],
+["warning_warning","ВНИМАНИЕ!"],["warning_in_danger","В ОПАСНОСТ"],["warning_environment_danger","ОПАСНОСТ!"],["warning_pds_allies","СЪЮЗНИЦИ!"],["warning_oxygen","МАЛКО O2!"],["warning_clone_off_1","КЛОНИРАНЕТО Е ИЗКЛ."],["warning_clone_off_2","ЕКИПАЖЪТ УМИРА!"],
+["warning_engine","ДВИГАТЕЛИТЕ СА В КРИТИЧНО СЪСТОЯНИЕ"],["warning_hull_75","КОРПУС НА 75%"],["warning_hull_50","КОРПУС НА 50%"],["warning_hull_25","КОРПУСЪТ Е В КРИТИЧНО СЪСТОЯНИЕ"],["warning_shields","ЩИТОВЕТЕ СА В КРИТИЧНО СЪСТОЯНИЕ"],
+["warning_no_missiles","НЯМА РАКЕТИ"],["warning_no_drones","НЯМА ДРОНОВЕ"],["warning_ftl_charging","ВРАЖЕСКИЯТ FTL СЕ ЗАРЕЖДА"],["warning_ftl_delayed","ВРАЖЕСКИЯТ FTL Е ЗАБАВЕН"],["warning_ftl_imminent","ПРЕДСТОИ СКОК"],
+["target_window","ЦЕЛ"],["neutral","Неутрални"],["hostile","Враждебни"],["engines_hacked","Двигателите са хакнати"],["pilot_hacked","Пилотирането е хакнато"],["oxygen_hacked","Кислородът е хакнат"],
+["ion_intruder","Йонен нашественик"],["crew_repair_drone","Ремонтен дрон"],["anti_person_drone","Противопехотен дрон"],["boarder_drone","Абордажен дрон"],
+["hacking_tooltip","Не може да бъде цел. Хакерски дрон."],["repair_tooltip","Не може да бъде цел. Дрон за ремонт на кораб."],["boarding_tooltip","Не може да бъде цел. Абордажен дрон."],["shield_tooltip","Не може да бъде цел. Усилвател на външния щит."],
+["map_title","КАРТА НА МАЯЦИТЕ"],["map_sector","СЕКТОР"],["map_icon_base","БАЗА"],["map_icon_distress","БЕДСТВИЕ"],["map_icon_exit","ИЗХОД"],["map_icon_quest","ЗАДАЧА"]
+]

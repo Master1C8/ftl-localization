@@ -1,0 +1,262 @@
+[
+  [
+    "u00005",
+    "ssss"
+  ],
+  [
+    "u00006",
+    "Fsss"
+  ],
+  [
+    "u00093",
+    "SSSSSSSSSSSSSSSSS"
+  ],
+  [
+    "event_BOARDERS_HACKING_c1_text",
+    "Amíg el nem tudsz ugrani az ellenséges űrállomástól, az érzékelőid működésképtelenek maradnak. Előbb azonban a behatolókkal kellene elbánnod!"
+  ],
+  [
+    "event_BOARDERS_HACKING_c2_choice",
+    "(Rendszerfeltörés) Hárítsd el a távoli feltörést."
+  ],
+  [
+    "event_BOARDERS_HACKING_c2_text",
+    "A rendszerfeltörő rendszered automatikusan kivédi a digitális támadást. Az érzékelőid pislákolva újra bekapcsolnak, te pedig felkészülsz a behatolók elleni harcra."
+  ],
+  [
+    "event_BOARDERS_HACKING_text",
+    "Egy űrállomásról érkező különös jelre figyelsz fel, mielőtt az érzékelőid váratlanul leállnak. Miközben rájössz, hogy zavarják az érzékelőidet, hallod, amint ellenséges támadók teleportálnak a hajódra."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_SLUG_2_c1_text",
+    "Nights fájdalomtól eltorzult arccal ismeri el vereségét: „Ha ilyen képessszégű beosztottakat tartasz, esélyünk sincs legyőzni téged. Fogadd el ezt, és hadd távozzunk szszégyenszemre.”"
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_c2_text",
+    "„Értem... Csakhogy ebben nincs válasssztásod!” Támadásba lendülnek."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_text",
+    "„Nos, én már hallottam rólad, és meg kell néznem, tényleg olyan vessszélyes vagy-e, mint mondják. Kihívlak!”"
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_text",
+    "Érkezéskor rögtön megpillantasz egy impozáns csiga kalózhajót, amelynek oldalára a „Fekete Holló” nevet festették. Hívnak: „Szszervusz. Én vagyok a rettegett kalóz, Nights kapitány. Biztosan reszketsz a félelemtől, nem? Hallottál már rólam... ugye?”"
+  ],
+  [
+    "event_STATION_SICK_DRONE_LIST_1_text",
+    "Elküldöd a legénységelhárító drónodat, hogy derítse fel az állomást. A látvány nyugtalanító... Úgy tűnik, valami miatt a tudósok és az őrök darabokra tépték egymást. Attól tartva, hogy fertőző lehet, hátrahagyod a drónt az állomáson."
+  ],
+  [
+    "event_STATION_SICK_DRONE_LIST_2_text",
+    "Amint a drónod az állomásra ér, őrjöngő tudósok és őrök rontanak rá. A tömeg végül darabokra tépi, de elég időt nyert neked ahhoz, hogy lekapcsolódj az állomásról, és a nyílt űrbe menekülj."
+  ],
+  [
+    "event_STATION_SICK_DRONE_LIST_3_text",
+    "A legénységelhárító drónod kamerái kaotikus jelenetet mutatnak. Senkit sem találni, de a hajó fedélzetén jól látszanak egy nemrég lezajlott csata nyomai. Utasítod a drónt, hogy távozás előtt hozzon el néhány használható anyagot."
+  ],
+  [
+    "event_STATION_SICK_LIST_1_text",
+    "Odabent heves küzdelem nyomai látszanak; a tudósok brutálisan megcsonkított holttestei ott hevernek, ahol elestek. Felkapsz néhány kutatódrón-alkatrészt az ajtó melletti asztalról, és gyorsan távozol."
+  ],
+  [
+    "event_STATION_SICK_LIST_2_c1_choice",
+    "Készülj a harcra!"
+  ],
+  [
+    "event_STATION_SICK_LIST_2_c2_choice",
+    "(Gyengélkedő) Elemeztesd az állapotukat a fejlett gyengélkedővel."
+  ],
+  [
+    "event_STATION_SICK_LIST_2_c2_text",
+    "Feltartjátok őket, miközben a gyengélkedőre vonultok vissza. Fejlett rendszerei megállapítják, hogy egy idegen idegméreg okozza az őrjöngésüket. A gyengélkedő ellenszert állít elő, és a helyiség légterébe juttatja. Egy idő után a tudósok magukhoz térnek. Egyikük felajánlja a szolgálatait, hálából, amiért megmentettétek őket."
+  ],
+  [
+    "event_STATION_SICK_LIST_2_text",
+    "Dokkoltok az állomáshoz, és megláttok valakit, aki kétségbeesetten dörömböl a légzsilip ajtaján. Amint bejut a hajótokra, a padlóra rogy: „A... barátaim... Megőrültek... Jönnek!” A kezébe nyomsz egy sugárpisztolyt, majd megfordulva látod, hogy többen is a hajó felé rohannak."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c1_choice",
+    "Vonszoljátok vissza a hajóra, és készüljetek a harcra."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c1_text",
+    "Amint visszaértek a fedélzetre, sérült társad felpattan, és üvöltve rátok támad. A váratlan támadástól megzavarodva a legénység többi tagja hátrálni kezd, miközben a többi tudós is felküzdi magát a hajóra."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c2_choice",
+    "(Teleportáló) Hozd vissza a legénységedet a teleportálóval."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c2_text",
+    "Visszateleportálod a csapatot a hajóra, és lekapcsolódsz az állomásról. Bár a hajó biztonságban van, a fertőzött legénységi tag hamarosan őrjöngeni kezd, és támad."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c3_choice",
+    "(Gyengélkedő) Vonszoljátok vissza a gyengélkedőre."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c3_text",
+    "Lefogjátok, és a gyengélkedő megakadályozza, hogy a hajóra került idegméreg teljesen megfertőzze a legénységedet. Miután társad felépül, felkészültök a tudósok visszaverésére; rajtuk már nem lehet segíteni."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c4_choice",
+    "(Fejlett gyengélkedő) Elemeztesd az állapotukat a fejlett gyengélkedővel."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c4_text",
+    "Feltartjátok őket, miközben a gyengélkedőre vonultok vissza. Fejlett rendszerei megállapítják, hogy egy idegen idegméreg kergeti őrületbe a legénységed tagját. A gyengélkedő ellenszert állít elő, és a hajó légterébe juttatja. Egy idő után az őrjöngő tudósok magukhoz térnek, és egyikük felajánlja a segítségét, hálából, amiért megmentettétek őket."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_text",
+    "Miközben a bázist kutatjátok át, tébolyult sikolyokat hallotok. Csapatod a hajó felé hátrál, több fegyveres tudóssal a nyomában. Egyik társatok köhögni kezd, majd görcsbe rándulva a padlóra zuhan."
+  ],
+  [
+    "event_STATION_SICK_SCANNER_1_text",
+    "Az érzékelők elszórt életjeleket mutatnak, bár a személyzet nagy része halott. Az életben maradottak egészségügyi adatai azonban erőszakos, instabil állapotra utalnak. Úgy döntesz, jobb továbbutazni, mint megkockáztatni a találkozást a megmaradt személyzettel."
+  ],
+  [
+    "event_STATION_SICK_SCANNER_2_text",
+    "Nem észleltek életjeleket a hajón, bár úgy tűnik, több halott legénységi tag is van odabent. A jelek szerint nincs levegőben terjedő fertőzés, így legénységed gyorsan kimenti, amit tud, mielőtt továbbindultok. Csak találgatni tudod, mi történhetett az állomással."
+  ],
+  [
+    "event_STATION_SICK_c1_choice",
+    "Dokkolj az állomáshoz, és vizsgáld meg."
+  ],
+  [
+    "event_STATION_SICK_c2_choice",
+    "Hagyd békén."
+  ],
+  [
+    "event_STATION_SICK_c3_choice",
+    "(Legénységelhárító drón) Küldj egy legénységelhárító drónt felderíteni."
+  ],
+  [
+    "event_STATION_SICK_c4_choice",
+    "(Életforma-szkenner) Végezz fejlett életjel-vizsgálatot."
+  ],
+  [
+    "event_STATION_SICK_text",
+    "Érkezéskor egy kis kutatóállomást találsz, amely vészjelzést sugároz. Hívásaidra nem érkezik válasz."
+  ],
+  [
+    "ship_DONOR_BLACK_RAVEN_surrender_text",
+    "„Látom, igazak a híresssztelések. Megadom magam, nem vagyunk méltó ellenfeleid. Fogadd el ezt, és hadd távozzunk szszégyenszemre.”"
+  ],
+  [
+    "text_BOARDERS_TEXT_1",
+    "Egy civilnek tűnő hajó barátságosan üdvözöl. Ahogy megközelíted, teleportálójelet észlelsz, de már túl késő... behatolók érkeztek a fedélzetre!"
+  ],
+  [
+    "text_BOARDERS_TEXT_2",
+    "Egy súlyosan sérült hajó sodródik a jeladónál. Üzenet érkezik: „Helló! Kedves tőletek, hogy benéztetek. Mint látjátok, a hajónk szebb napokat is megélt. A tiétek viszont egész csinos. Azt hiszem, most elvesszük tőletek.” Behatolók teleportálnak a fedélzetre."
+  ],
+  [
+    "text_BOARDERS_TEXT_3",
+    "Magán a jeladón észlelsz életjeleket! Egy teleportálójel figyelmeztet, de már túl késő: a jeladóról a hajódra teleportáltak, és úgy tűnik, át akarják venni az irányítást."
+  ],
+  [
+    "text_BOARDERS_TEXT_4",
+    "Hajód halvány vészjelzést észlel egy közeli holdon. Amint megközelíted a sziklát, vészjelző fények villannak fel: egy rejtett helyről ellenséges támadók teleportálnak a fedélzetre."
+  ],
+  [
+    "text_BOARDERS_TEXT_5",
+    "Érkezéskor észreveszel egy kis lázadó előőrsöt a jeladó közelében. Még parancsot is alig van időd kiáltani, máris egy kisebb csapat teleportál a hajódra. Biztosan számítottak rád..."
+  ],
+  [
+    "event_BOARDERS_SUN_text",
+    "Érkezéskor egy csillaghoz rendkívül közel találod magad. Üzenetet kapsz egy kalózhajóról: „Örülök, hogy megérkeztetek; a hajónk megsérült, és már kezdtünk kétségbeesni... Remélem, nem bánjátok, ha elvesszük a tiéteket.” Ellenséges támadókat észleltünk a fedélzetünkön!"
+  ],
+  [
+    "event_FLOATING_CARGO_LIST_1_text",
+    "Úgy tűnik, tele vannak katonai készletekkel! Mindent elviszel, amit használni tudsz, a többit pedig az űrbe hajítod."
+  ],
+  [
+    "event_FLOATING_CARGO_LIST_2_text",
+    "A rakomány főleg fogyasztási cikkekből és ruhákból állt, semmi különösebben hasznosból. Azért némi ócskavasat sikerül összegyűjtened."
+  ],
+  [
+    "event_FLOATING_CARGO_LIST_3_text",
+    "Miután a hajódra hozod a rakományt, az egyik ládából előugrik egy kalóz: „Uhh... Már egészen elgémberedtem odabent. Ja, igen! Készüljetek a halálra!” A csatakiáltást követően azonnal felnyíló ládák recsegése tölti be a hajódat..."
+  ],
+  [
+    "event_FLOATING_CARGO_LIST_4_text",
+    "A fedélzetre hozod a rakományt. Mielőtt kinyithatnád, egy kalózhajó bukkan elő rejtekéből, és rohamra indul. Ugyanabban a pillanatban a ládák is felpattannak. Behatolók a fedélzeten!"
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_1_text",
+    "Úgy tűnik, a rakományban nincs semmi különösebben érdekes. Némi ócskavasat kimentesz az elpusztított hajóból."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_2_text",
+    "Fejlett érzékelőid áthatolnak a védőgáton, és átvizsgálják a rakományt. Úgy tűnik, tele van katonai készletekkel! Mindent elviszel, amit használni tudsz."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_c1_choice",
+    "Pusztítsd el a ládákat, nehogy egy másik hajó áldozatul essen."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_c1_text",
+    "Rálősz a ládákra, széttöröd őket, és a kalózokat a nyílt űrbe szórod. A semmiből egy kalózhajó bukkan elő, és üzenetet küld: „Ezért megfizettek!”"
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_c2_choice",
+    "Hagyd békén, és készülj az ugrásra."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_text",
+    "Fejlett érzékelőid halvány életjeleket fognak a rakomány belsejéből. Az életformák fegyveresnek tűnnek. Ez előre kitervelt kalózrajtaütésnek látszik."
+  ],
+  [
+    "event_FLOATING_CARGO_c1_choice",
+    "Hozd a fedélzetre."
+  ],
+  [
+    "event_FLOATING_CARGO_c2_choice",
+    "Hagyd békén, ez gyanúsnak tűnik."
+  ],
+  [
+    "event_FLOATING_CARGO_c2_text",
+    "Békén hagyod a rakományt, és készülsz az ugrásra."
+  ],
+  [
+    "event_FLOATING_CARGO_c3_choice",
+    "(Fejlett érzékelők) Végezz alapos vizsgálatot a ládákon."
+  ],
+  [
+    "event_FLOATING_CARGO_c4_choice",
+    "(Nagy hatótávú szkennerek) Végezz alapos vizsgálatot a ládákon."
+  ],
+  [
+    "event_FLOATING_CARGO_text",
+    "A jeladótól nem messze egy megsemmisült teherhajót észlelsz, körülötte szétszóródott, sértetlen rakománnyal."
+  ],
+  [
+    "ship_JELLY_PIRATE_WITHBOARDERS_gotaway_text",
+    "A kalóz gyengébb célpontok után kutatva elugrott."
+  ],
+  [
+    "ship_JELLY_STATUS_HACKING_deadCrew_text",
+    "Miután a legénységük meghalt, gyorsan lekapcsolod a rendszerfeltörő moduljukat, és a rendszered visszatér a normális működéshez. Kifosztod a hajót."
+  ],
+  [
+    "ship_JELLY_STATUS_HACKING_destroyed_text",
+    "A csiga hajó szétesik, és a rendszerfeltörő modulja megsemmisül. Összegyűjtöd, amit tudsz."
+  ],
+  [
+    "ship_JELLY_STATUS_OXYGEN_deadCrew_text",
+    "Miután a legénységük meghalt, gyorsan lekapcsolod a rendszerfeltörő moduljukat, és a rendszereid visszatérnek a normális működéshez. Kifosztod a hajót."
+  ],
+  [
+    "ship_JELLY_STATUS_OXYGEN_destroyed_text",
+    "A csiga hajó szétesik, és a rendszereid visszatérnek a normális működéshez. Összegyűjtöd, amit tudsz."
+  ],
+  [
+    "ship_JELLY_STATUS_SHIELDS_deadCrew_text",
+    "Miután a legénységük meghalt, gyorsan lekapcsolod a rendszerfeltörő moduljukat, és a pajzsaid visszatérnek a normális működéshez. Kifosztod a hajót."
+  ],
+  [
+    "ship_JELLY_STATUS_SHIELDS_destroyed_text",
+    "A csiga hajó szétesik, és a pajzsaid visszatérnek a normális működéshez. Összegyűjtöd, amit tudsz."
+  ]
+]

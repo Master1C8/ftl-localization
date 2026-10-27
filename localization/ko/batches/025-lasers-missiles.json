@@ -1,0 +1,402 @@
+[
+  [
+    "weapon_ION_CHARGEGUN_tooltip",
+    "충전할수록 발사 수가 늘어나며, 최대 3발까지 발사합니다."
+  ],
+  [
+    "weapon_ION_STUN_title",
+    "이온 기절포"
+  ],
+  [
+    "weapon_ION_STUN_short",
+    "이온 기절포"
+  ],
+  [
+    "weapon_ION_STUN_desc",
+    "이온 무기는 선체에 피해를 주지 않고 시스템을 정지시킬 수 있습니다. 이 이온 무기는 방 안의 선원을 5초 동안 기절시킵니다."
+  ],
+  [
+    "weapon_ION_STUN_tooltip",
+    "이온 피해를 1 주는 탄환 한 발을 발사합니다. 시스템뿐 아니라 보호막도 타격하여 정지시킬 수 있습니다."
+  ],
+  [
+    "weapon_LASER_BURST_1_title",
+    "방어 레이저 I"
+  ],
+  [
+    "weapon_LASER_BURST_1_short",
+    "기본 레이저"
+  ],
+  [
+    "weapon_LASER_BURST_1_desc",
+    "매우 약한 레이저입니다."
+  ],
+  [
+    "weapon_LASER_BURST_1_tooltip",
+    "한 발만 발사하며 발당 피해는 1입니다."
+  ],
+  [
+    "weapon_LASER_BURST_2_title",
+    "쌍발 레이저"
+  ],
+  [
+    "weapon_LASER_BURST_2_short",
+    "이중 레이저"
+  ],
+  [
+    "weapon_LASER_BURST_2_desc",
+    "기본적인 약한 쌍발 레이저입니다. 더 좋은 무기를 살 여유가 없는 수송선이 흔히 사용합니다."
+  ],
+  [
+    "weapon_LASER_BURST_2_tooltip",
+    "각각 피해를 1 주는 레이저 2발을 발사합니다."
+  ],
+  [
+    "weapon_LASER_BURST_2_A_title",
+    "점사 레이저 I"
+  ],
+  [
+    "weapon_LASER_BURST_2_A_short",
+    "점사 레이저 I"
+  ],
+  [
+    "weapon_LASER_BURST_2_A_desc",
+    "이 단순한 점사 레이저는 화려하지는 않지만 제 역할은 해냅니다."
+  ],
+  [
+    "weapon_LASER_BURST_2_A_tooltip",
+    "각각 피해를 1 주는 레이저 2발을 발사합니다."
+  ],
+  [
+    "weapon_LASER_BURST_3_title",
+    "점사 레이저 II"
+  ],
+  [
+    "weapon_LASER_BURST_3_short",
+    "점사 레이저 II"
+  ],
+  [
+    "weapon_LASER_BURST_3_desc",
+    "한 번 충전으로 더 많은 탄환을 발사하는, 약간 개량된 점사 레이저입니다."
+  ],
+  [
+    "weapon_LASER_BURST_3_tooltip",
+    "레이저 3발 발사. 발당 피해 1."
+  ],
+  [
+    "weapon_LASER_BURST_5_title",
+    "점사 레이저 III"
+  ],
+  [
+    "weapon_LASER_BURST_5_short",
+    "점사 레이저 III"
+  ],
+  [
+    "weapon_LASER_BURST_5_desc",
+    "엄청난 탄막을 쏟아붓는 강력한 점사 레이저입니다."
+  ],
+  [
+    "weapon_LASER_BURST_5_tooltip",
+    "레이저 5발 발사. 발당 피해 1."
+  ],
+  [
+    "weapon_LASER_CHAINGUN_title",
+    "연쇄 점사 레이저"
+  ],
+  [
+    "weapon_LASER_CHAINGUN_short",
+    "연쇄 레이저"
+  ],
+  [
+    "weapon_LASER_CHAINGUN_desc",
+    "발사할수록 재사용 대기 시간이 줄어드는 쌍발 레이저입니다. 세 차례 사격한 뒤에는 충전에 7초밖에 걸리지 않습니다."
+  ],
+  [
+    "weapon_LASER_CHAINGUN_tooltip",
+    "각각 피해를 1 주는 레이저 두 발을 발사합니다. 발사할수록 재사용 대기 시간이 줄어듭니다."
+  ],
+  [
+    "weapon_LASER_CHAINGUN_2_title",
+    "연쇄 발칸"
+  ],
+  [
+    "weapon_LASER_CHAINGUN_2_short",
+    "발칸"
+  ],
+  [
+    "weapon_LASER_CHAINGUN_2_desc",
+    "예열에 오랜 시간이 걸리는 레이저 무기입니다. 발사할 때마다 재사용 대기 시간이 줄어들어, 결국 보호막이 몇 겹이든 무너뜨릴 수 있게 됩니다."
+  ],
+  [
+    "weapon_LASER_CHAINGUN_2_tooltip",
+    "발사할수록 재사용 대기 시간이 줄어듭니다."
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_title",
+    "충전 레이저"
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_short",
+    "충전 레이저"
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_desc",
+    "두 번 충전하여 투사체 한 발을 추가할 수 있는 레이저 무기입니다."
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_tooltip",
+    "충전할수록 발사 수가 늘어나며, 최대 2발까지 발사합니다."
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_2_title",
+    "충전 레이저 II"
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_2_short",
+    "충전 II"
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_2_desc",
+    "여러 번 충전하여 추가 투사체를 확보할 수 있는 레이저 무기입니다."
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_2_tooltip",
+    "충전할수록 발사 수가 늘어나며, 최대 4발까지 발사합니다."
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_PLAYER_title",
+    "충전 레이저"
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_PLAYER_short",
+    "충전 레이저"
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_PLAYER_desc",
+    "두 번 충전하여 투사체 한 발을 추가할 수 있는 레이저 무기입니다. 이 개량형은 전력이 1만 필요합니다."
+  ],
+  [
+    "weapon_LASER_CHARGEGUN_PLAYER_tooltip",
+    "충전할수록 발사 수가 늘어나며, 최대 2발까지 발사합니다."
+  ],
+  [
+    "weapon_LASER_HEAVY_1_title",
+    "중형 레이저 I"
+  ],
+  [
+    "weapon_LASER_HEAVY_1_short",
+    "중형 레이저 I"
+  ],
+  [
+    "weapon_LASER_HEAVY_1_desc",
+    "중형 레이저는 더 작은 점사 레이저보다 큰 파괴력을 낼 수 있습니다."
+  ],
+  [
+    "weapon_LASER_HEAVY_1_tooltip",
+    "한 발을 발사해 피해를 2 주며 낮은 확률로 화재와 균열을 일으킵니다."
+  ],
+  [
+    "weapon_LASER_HEAVY_1_SP_title",
+    "중형 관통 레이저 I"
+  ],
+  [
+    "weapon_LASER_HEAVY_1_SP_short",
+    "중형 관통 I"
+  ],
+  [
+    "weapon_LASER_HEAVY_1_SP_desc",
+    "중형 레이저는 더 작은 점사 레이저보다 큰 파괴력을 낼 수 있습니다. 이 개조형은 보호막 한 겹을 관통합니다."
+  ],
+  [
+    "weapon_LASER_HEAVY_1_SP_tooltip",
+    "한 발을 발사해 피해를 2 주며 낮은 확률로 화재와 균열을 일으킵니다. 보호막 한 겹을 무시합니다."
+  ],
+  [
+    "weapon_LASER_HEAVY_2_title",
+    "중형 레이저 II"
+  ],
+  [
+    "weapon_LASER_HEAVY_2_short",
+    "중형 레이저 II"
+  ],
+  [
+    "weapon_LASER_HEAVY_2_desc",
+    "각각 피해를 2 주는 탄환 두 발을 빠르게 연이어 발사하는 중형 레이저입니다."
+  ],
+  [
+    "weapon_LASER_HEAVY_2_tooltip",
+    "중형 레이저 2발 발사. 발당 피해 2. 낮은 확률로 화재와 균열을 일으킵니다."
+  ],
+  [
+    "weapon_LASER_HULL_1_title",
+    "선체 파괴 레이저"
+  ],
+  [
+    "weapon_LASER_HULL_1_short",
+    "선체 레이저 I"
+  ],
+  [
+    "weapon_LASER_HULL_1_desc",
+    "선체 피해를 극대화하도록 설계된 강력한 레이저입니다."
+  ],
+  [
+    "weapon_LASER_HULL_1_tooltip",
+    "레이저 2발 발사. 발당 피해 1. 시스템이 없는 방에는 피해 두 배."
+  ],
+  [
+    "weapon_LASER_HULL_2_title",
+    "선체 파괴 레이저 II"
+  ],
+  [
+    "weapon_LASER_HULL_2_short",
+    "선체 레이저 II"
+  ],
+  [
+    "weapon_LASER_HULL_2_desc",
+    "선체 파괴 레이저 I형보다 한 번에 더 많은 투사체를 발사하는 강력한 모델입니다."
+  ],
+  [
+    "weapon_LASER_HULL_2_tooltip",
+    "레이저 3발 발사. 발당 피해 1. 시스템이 없는 방에는 피해 두 배."
+  ],
+  [
+    "weapon_MISSILES_1_title",
+    "레토 미사일"
+  ],
+  [
+    "weapon_MISSILES_1_short",
+    "레토"
+  ],
+  [
+    "weapon_MISSILES_1_desc",
+    "낡고 약한 발사기지만 여전히 효과를 발휘할 수 있습니다."
+  ],
+  [
+    "weapon_MISSILES_1_tooltip",
+    "미사일 1발 발사. 피해 1. 모든 보호막 관통."
+  ],
+  [
+    "weapon_MISSILES_2_title",
+    "아르테미스 미사일"
+  ],
+  [
+    "weapon_MISSILES_2_short",
+    "아르테미스"
+  ],
+  [
+    "weapon_MISSILES_2_desc",
+    "대부분의 연방 함선에 탑재되는 표준 미사일 발사기입니다."
+  ],
+  [
+    "weapon_MISSILES_2_tooltip",
+    "미사일 1발 발사. 피해 2. 모든 보호막 관통."
+  ],
+  [
+    "weapon_MISSILES_2_PLAYER_title",
+    "아르테미스 미사일"
+  ],
+  [
+    "weapon_MISSILES_2_PLAYER_short",
+    "아르테미스"
+  ],
+  [
+    "weapon_MISSILES_2_PLAYER_desc",
+    "대부분의 연방 함선에 탑재되는 표준 미사일 발사기입니다."
+  ],
+  [
+    "weapon_MISSILES_2_PLAYER_tooltip",
+    "미사일 1발 발사. 피해 2. 모든 보호막 관통."
+  ],
+  [
+    "weapon_MISSILES_3_title",
+    "헤르메스 미사일"
+  ],
+  [
+    "weapon_MISSILES_3_short",
+    "헤르메스"
+  ],
+  [
+    "weapon_MISSILES_3_desc",
+    "표준형이지만 강력한 미사일입니다."
+  ],
+  [
+    "weapon_MISSILES_3_tooltip",
+    "미사일 1발 발사. 피해 3. 모든 보호막 관통."
+  ],
+  [
+    "weapon_MISSILES_BREACH_title",
+    "균열 미사일"
+  ],
+  [
+    "weapon_MISSILES_BREACH_short",
+    "균열"
+  ],
+  [
+    "weapon_MISSILES_BREACH_desc",
+    "함선의 선체 장갑을 최대한 파괴하도록 설계된 미사일입니다."
+  ],
+  [
+    "weapon_MISSILES_BREACH_tooltip",
+    "미사일 1발 발사. 피해 4. 모든 보호막 관통. 높은 균열 확률."
+  ],
+  [
+    "weapon_MISSILES_BURST_title",
+    "페가수스 미사일"
+  ],
+  [
+    "weapon_MISSILES_BURST_short",
+    "페가수스"
+  ],
+  [
+    "weapon_MISSILES_BURST_desc",
+    "독창적인 미사일 설계 덕분에 한 발을 소모해 투사체 두 발을 발사합니다!"
+  ],
+  [
+    "weapon_MISSILES_BURST_tooltip",
+    "미사일 2발 발사. 발당 피해 2. 모든 보호막 관통."
+  ],
+  [
+    "weapon_MISSILES_HULL_title",
+    "선체 미사일"
+  ],
+  [
+    "weapon_MISSILES_HULL_short",
+    "선체 미사일"
+  ],
+  [
+    "weapon_MISSILES_HULL_desc",
+    "높은 선체 피해에 상당한 균열 확률까지 갖췄습니다."
+  ],
+  [
+    "weapon_MISSILES_HULL_tooltip",
+    "미사일 1발 발사. 피해 2. 시스템이 없는 방에는 피해 두 배."
+  ],
+  [
+    "weapon_MISSILE_CHARGEGUN_title",
+    "군집 미사일"
+  ],
+  [
+    "weapon_MISSILE_CHARGEGUN_short",
+    "군집"
+  ],
+  [
+    "weapon_MISSILE_CHARGEGUN_flavorType",
+    "충전 일제 사격 미사일"
+  ],
+  [
+    "weapon_MISSILE_CHARGEGUN_desc",
+    "준비할 시간만 주어지면 '군집' 발사기는 탄두를 여러 개 복제할 수 있습니다."
+  ],
+  [
+    "weapon_MISSILE_CHARGEGUN_tooltip",
+    "보호막을 관통하는 미사일을 최대 3발까지 충전합니다. 하지만 미사일 자원은 항상 하나만 소모합니다."
+  ],
+  [
+    "weapon_SHOTGUN_title",
+    "파편포 I"
+  ],
+  [
+    "weapon_SHOTGUN_short",
+    "파편 I"
+  ]
+]

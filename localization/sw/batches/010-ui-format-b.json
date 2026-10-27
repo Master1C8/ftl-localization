@@ -1,0 +1,362 @@
+[
+  [
+    "combat_friendly",
+    "Droni Yako ya Vita:\\nHushambulia meli ya adui mara kwa mara. Itaendelea kufanya kazi hadi iangamizwe au hadi uruke kuondoka."
+  ],
+  [
+    "combat_enemy",
+    "Droni ya Vita ya Adui:\\nHushambulia meli yako mara kwa mara. Unaweza kuizima kwa kuharibu mfumo wa droni wa meli ya adui."
+  ],
+  [
+    "defense_friendly",
+    "Droni Yako ya Ulinzi:\\nHuangusha makombora na asteroidi. Itaendelea kufanya kazi hadi iangamizwe au hadi uruke kuondoka."
+  ],
+  [
+    "defense_enemy",
+    "Droni ya Ulinzi:\\nHuangusha makombora na asteroidi. Unaweza kuizima kwa kuharibu mfumo wa droni wa meli ya adui."
+  ],
+  [
+    "defense_2_friendly",
+    "Droni Yako ya Ulinzi Mk II:\\nHuangusha risasi za aina yoyote. Itaendelea kufanya kazi hadi iangamizwe au hadi uruke kuondoka."
+  ],
+  [
+    "defense_2_enemy",
+    "Droni ya Ulinzi Mk II:\\nHuangusha risasi za aina yoyote. Unaweza kuizima kwa kuharibu mfumo wa droni wa meli ya adui."
+  ],
+  [
+    "anti_combat_friendly",
+    "Droni Yako ya Kupambana na Droni za Vita:\\nHufyatua ili kuduwaza na pengine kuangamiza droni za vita za adui. Itaendelea kufanya kazi hadi iangamizwe au hadi uruke kuondoka."
+  ],
+  [
+    "anti_combat_enemy",
+    "Droni ya Adui ya Kupambana na Droni za Vita:\\nHufyatua ili kuduwaza na pengine kuangamiza droni zako za vita. Unaweza kuizima kwa kuharibu mfumo wa droni wa meli ya adui."
+  ],
+  [
+    "map_distress_beacon",
+    "KINARA CHA\\nKUOMBA MSAADA"
+  ],
+  [
+    "pc_boss",
+    "Meli Kuu itaangamiza Kituo cha Shirikisho ikikaa hapo kwa zamu tatu mfululizo.\\n\\nAikoni nyekundu inayozunguka ya Meli Kuu inaonyesha mahali ilipo. Mstari wa mruko kutoka melini ukiwa kamili, itaruka kwenda kwenye kinara kilichoonyeshwa katika zamu hiyo.\\n\\nVituo vya ukarabati hukarabati sehemu ya uharibifu bila malipo."
+  ],
+  [
+    "upgrade_reactor_power",
+    "VIPIMO \\1 VYA UMEME"
+  ],
+  [
+    "dismiss_box_text",
+    "Buruta\\nmhudumu ndani\\nya kisanduku hiki\\nili kumwondoa kazini."
+  ],
+  [
+    "overcapacity_crew_title",
+    "UMEZIDI\\nKIKOMO"
+  ],
+  [
+    "overcapacity_crew_text",
+    "Lazima umwondoe\\nmhudumu mmoja\\nkazini ili kuendelea."
+  ],
+  [
+    "overcapacity_item_title",
+    "UMEZIDI\\nKIKOMO"
+  ],
+  [
+    "overcapacity_item_text1",
+    "Kifaa hiki\\nkitaachwa nyuma\\nutakaporuka."
+  ],
+  [
+    "overcapacity_item_text2",
+    "Buruta na udondoshe\\nkubadilishana vifaa."
+  ],
+  [
+    "overcapacity_aug_title",
+    "UMEZIDI\\nKIKOMO"
+  ],
+  [
+    "overcapacity_aug_text1",
+    "Kiongezo hiki\\nkitaachwa nyuma\\nutakaporuka."
+  ],
+  [
+    "overcapacity_aug_text2",
+    "Buruta na udondoshe\\nkubadilishana viongezo."
+  ],
+  [
+    "store_current_hull",
+    "GANDA\\nLA SASA"
+  ],
+  [
+    "sell_box_text",
+    "Buruta vifaa\\nau viongezo\\nndani ya kisanduku hiki\\nili kuviuza."
+  ],
+  [
+    "free_drone",
+    "Unaponunua, unapata \\1 bila malipo"
+  ],
+  [
+    "cloak",
+    "Kujificha: sekunde \\1"
+  ],
+  [
+    "teleporter_on",
+    "Kusubiri sekunde \\1 kabla ya kutumia tena"
+  ],
+  [
+    "engine",
+    "Ukwepaji: \\1 / FTL: \\2x"
+  ],
+  [
+    "medbay_healing",
+    "Kiongezeko cha Uponyaji: \\1x"
+  ],
+  [
+    "oxygen_on",
+    "Kiongezeko cha Kujaza O2: \\1x"
+  ],
+  [
+    "hacking_duration",
+    "Uvurugaji wa sekunde \\1"
+  ],
+  [
+    "battery_power",
+    "Hutoa umeme wa ziada \\1"
+  ],
+  [
+    "clone",
+    "Nakala hai kwa sekunde \\1"
+  ],
+  [
+    "clone_full",
+    "Nakala hai kwa sekunde \\1 + afya \\2/mruko"
+  ],
+  [
+    "level",
+    "Kiwango \\1: \\2"
+  ],
+  [
+    "manning_bonus",
+    "Unaendeshwa na Mhudumu: \\1"
+  ],
+  [
+    "add_power",
+    "Ongeza Umeme: \\1"
+  ],
+  [
+    "remove_power",
+    "Punguza Umeme: \\1"
+  ],
+  [
+    "remove_power_alt",
+    "Punguza Umeme: Shift + \\1"
+  ],
+  [
+    "clonebay_health",
+    "Huponya wahudumu wote kwa vipimo \\1 vya afya kila mruko."
+  ],
+  [
+    "pilot_skill",
+    "Ukwepaji +\\1"
+  ],
+  [
+    "engine_skill",
+    "Ukwepaji +\\1"
+  ],
+  [
+    "shield_skill",
+    "Kujaza upya kwa kasi iliyoongezeka kwa \\1%"
+  ],
+  [
+    "weapon_skill",
+    "Kuchaji kwa kasi iliyoongezeka kwa \\1%"
+  ],
+  [
+    "combat_skilled",
+    "Madhara yanayosababishwa na wahudumu huongezeka kwa \\1%"
+  ],
+  [
+    "repair_skilled",
+    "Ukarabati kwa kasi iliyoongezeka kwa \\1%"
+  ],
+  [
+    "health",
+    "Afya: \\1/\\2"
+  ],
+  [
+    "power_ready",
+    "Tayari: Bofya kufungia chumba kwa uwezo maalumu\\nKitufe cha Mkato: \\1"
+  ],
+  [
+    "pilot_skill_tooltip",
+    "Ujuzi wa Uendeshaji:\\n\\1"
+  ],
+  [
+    "engines_skill_tooltip",
+    "Ujuzi wa Injini:\\n\\1"
+  ],
+  [
+    "shields_skill_tooltip",
+    "Ujuzi wa Ngao:\\n\\1"
+  ],
+  [
+    "weapons_skill_tooltip",
+    "Ujuzi wa Silaha:\\n\\1"
+  ],
+  [
+    "combat_skill_tooltip",
+    "Ujuzi wa Mapigano:\\n\\1"
+  ],
+  [
+    "repair_skill_tooltip",
+    "Ujuzi wa Ukarabati:\\n\\1"
+  ],
+  [
+    "next_level",
+    "Kiwango Kinachofuata: \\1/\\2"
+  ],
+  [
+    "pilot_skill_infobox",
+    "\\1 unapouendesha mfumo wa Uendeshaji."
+  ],
+  [
+    "engines_skill_infobox",
+    "\\1 unapoendesha Injini."
+  ],
+  [
+    "shields_skill_infobox",
+    "\\1 unapoendesha Ngao."
+  ],
+  [
+    "weapons_skill_infobox",
+    "\\1 unapoendesha Silaha."
+  ],
+  [
+    "combat_skill_infobox",
+    "\\1"
+  ],
+  [
+    "repair_skill_infobox",
+    "\\1"
+  ],
+  [
+    "required_power",
+    "Umeme Unaohitajika: \\1"
+  ],
+  [
+    "damage_cap",
+    "Kikomo cha Uharibifu wa Mfululizo: \\1"
+  ],
+  [
+    "speed_cap",
+    "Kikomo cha Kuchaji kwa Mfululizo: sekunde \\1"
+  ],
+  [
+    "charge_time",
+    "Muda wa Kuchaji: sekunde \\1"
+  ],
+  [
+    "shots",
+    "Risasi kwa Kila Chaji: \\1"
+  ],
+  [
+    "charge",
+    "Kikomo cha Risasi Zilizokusanywa: \\1"
+  ],
+  [
+    "damage_shot",
+    "Uharibifu wa Kawaida: \\1"
+  ],
+  [
+    "damage_room",
+    "Uharibifu kwa Kila Chumba Kinachopigwa: \\1"
+  ],
+  [
+    "shield_piercing",
+    "Upenyaji wa Ngao: \\1"
+  ],
+  [
+    "fire_chance",
+    "Uwezekano wa Moto: \\1"
+  ],
+  [
+    "breach_chance",
+    "Uwezekano wa Tundu la Ganda: \\1"
+  ],
+  [
+    "stun_chance",
+    "Uwezekano wa Kuduwazwa: \\1"
+  ],
+  [
+    "ion_damage",
+    "Uharibifu wa Ioni: \\1"
+  ],
+  [
+    "stun_damage",
+    "Kuduwazwa: sekunde \\1"
+  ],
+  [
+    "personnel_damage",
+    "Madhara kwa Wahudumu: \\1"
+  ],
+  [
+    "system_damage",
+    "Uharibifu wa Mfumo: \\1"
+  ],
+  [
+    "chance_of",
+    "Athari Inayowezekana: \\1"
+  ],
+  [
+    "type_desc",
+    "Aina: \\1\\n\\2"
+  ],
+  [
+    "type_missile_effect",
+    "Hupita Ngao\\nLazima Utumie Kombora"
+  ],
+  [
+    "hack_potential",
+    "Hutoa uwezo wa kuvuruga: \\1"
+  ],
+  [
+    "hack_activate",
+    "Huanzisha uwezo wa kuvuruga: \\1"
+  ],
+  [
+    "upgrade_success",
+    "Uboreshaji wa \\1 kwa \\2 umefanikiwa"
+  ],
+  [
+    "upgrade_fail_max",
+    "Imeshindikana kuboresha \\1; kiwango cha juu kimefikiwa"
+  ],
+  [
+    "upgrade_fail_missing",
+    "Imeshindikana kuboresha \\1; mfumo huo haupo"
+  ],
+  [
+    "new_system_update",
+    "Onyo: Ukiongeza mfumo mpya, utabakiwa na nafasi \\1 za mifumo."
+  ],
+  [
+    "dead_crew",
+    "\\1 hayupo tena"
+  ],
+  [
+    "traitor_crew",
+    "\\1 sasa ni adui"
+  ],
+  [
+    "item_removed",
+    "Kifaa kimeondolewa: \\1"
+  ],
+  [
+    "damage_alert",
+    "Uharibifu wa vipimo \\1 kwa ganda lako"
+  ],
+  [
+    "heal_alert",
+    "Vipimo \\1 vya ganda vimekarabatiwa"
+  ],
+  [
+    "fleet_delayed",
+    "Kundi la meli limecheleweshwa kwa miruko \\1"
+  ]
+]

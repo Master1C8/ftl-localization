@@ -1,0 +1,182 @@
+[
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c3_c1_c2_text",
+    "„Păcat. Ca plată, poftim o parte din fierul vechi de care nu mai avem nevoie acum că avem piesele necesare.”"
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c3_c1_text",
+    "„Uimitor! Chestia asta robotică ne-ar putea economisi o grămadă de timp. Aș putea s-o cumpăr de la voi?”"
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c3_choice",
+    "(Echipaj Lanius) Oferă ajutorul persoanei din echipaj."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_c3_text",
+    "„Interesant. Deci omul acesta de metal ne poate ajuta să facem unele dintre aceste piese unice din fier vechi? Ne-ar ajuta enorm.” Persoana din echipajul tău verifică planurile și transformă rapid câteva dintre foile lor de metal de bază în piesele specializate."
+  ],
+  [
+    "event_QUEST_CONSTRUCTIONYARD_text",
+    "Întâlnești o stație spațială în construcție. Primești un mesaj de la turnul lor de comandă: „Salutări. Am pierdut recent legătura cu o navă cargo care trebuia să livreze mai multe materiale de construcție. Ne puteți ajuta să aflăm ce s-a întâmplat cu ei?”"
+  ],
+  [
+    "event_REBEL_BRIBE_RESULT_1_text",
+    "Civilii îți sunt recunoscători. Însă niciunul nu pare dornic să fie confundat cu un susținător al Federației, așa că pleacă rapid prin salt."
+  ],
+  [
+    "event_REBEL_BRIBE_RESULT_2_text",
+    "Unii civili își adună surplusul de fier vechi ca să încerce să te răsplătească pentru ajutor."
+  ],
+  [
+    "event_REBEL_BRIBE_RESULT_3_text",
+    "Una dintre navele civile teleportează discret la bord o ladă cu provizii militare ale Federației."
+  ],
+  [
+    "event_REBEL_BRIBE_RESULT_4_text",
+    "Una dintre navele civile te contactează și dezvăluie că sunt susținători ai Federației. O navă rebelă care asculta conversația se năpustește, distruge nava, apoi se întoarce să te atace!"
+  ],
+  [
+    "event_REBEL_CHECKPOINT_c1_choice",
+    "Ai grijă de tine: atacă și scapă."
+  ],
+  [
+    "event_REBEL_CHECKPOINT_c2_c1_choice",
+    "Contactează navele civile."
+  ],
+  [
+    "event_REBEL_CHECKPOINT_c2_choice",
+    "Mituiește rebelii ca să elibereze navele civile."
+  ],
+  [
+    "event_REBEL_HELPERS_SUPPLIES_1_text",
+    "Coloniștii predau proviziile. Par să fie în mare parte echipamente destinate agriculturii automate, dar le poți folosi. Când pleci, primești un mesaj: „De asta rebelii vor avea mereu susținere!”"
+  ],
+  [
+    "event_REBEL_HELPERS_SUPPLIES_2_text",
+    "Coloniștii predau proviziile și le încarci pe navă. Când pleci prin salt, deschizi încărcătura și descoperi că nu conține decât vaccinuri împotriva unei epidemii locale."
+  ],
+  [
+    "event_REBEL_HELPERS_SUPPLIES_3_text",
+    "Îi pui pe coloniști să teleporteze proviziile pe nava ta. Nu sunt decât materiale pentru construcția de clădiri. Ei bine, fierul vechi e fier vechi."
+  ],
+  [
+    "event_REBEL_HELPERS_SUPPLIES_4_text",
+    "Coloniștii își predau de bunăvoie proviziile. Dar, când te pregătești să pleci prin salt, o explozie îți zguduie nava. Încărcătura conținea o capcană explozivă!"
+  ],
+  [
+    "event_REBEL_HELPERS_c1_choice",
+    "Atacă rebelii."
+  ],
+  [
+    "event_REBEL_HELPERS_c2_choice",
+    "Așteaptă și fură proviziile de la civili."
+  ],
+  [
+    "event_REBEL_HELPERS_c3_choice",
+    "Lasă-i în pace."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_PIRATE_c1_choice",
+    "Apelează-i."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_PIRATE_c2_choice",
+    "Ignoră refugiații."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_PIRATE_text",
+    "Întâlnești o navă de refugiați care plutește în derivă prin spațiu. Se pare că fugea din calea înaintării rebelilor și a rămas fără combustibil. Baliza ei de ajutor este activă, dar nu ai certitudinea că se află cineva la bord."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_SLUG_c1_choice",
+    "Apelează-i."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_SLUG_c2_choice",
+    "Ignoră refugiații."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_SLUG_text",
+    "Întâlnești o navă de refugiați care plutește în derivă prin spațiu. Se pare că fugea din calea înaintării rebelilor și a rămas fără combustibil. Baliza ei de ajutor este activă, dar nu ai certitudinea că se află cineva la bord."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_ZOLTAN_c1_choice",
+    "Apelează-i."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_ZOLTAN_c2_choice",
+    "Ignoră refugiații."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_ZOLTAN_text",
+    "Întâlnești o navă de refugiați care plutește în derivă prin spațiu. Se pare că fugea din calea înaintării rebelilor și a rămas fără combustibil. Baliza ei de ajutor este activă, dar nu ai certitudinea că se află cineva la bord."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_c1_choice",
+    "Apelează-i."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_c2_choice",
+    "Ignoră refugiații."
+  ],
+  [
+    "event_REFUGEE_DISTRESS_text",
+    "Întâlnești o navă de refugiați care plutește în derivă prin spațiu. Se pare că fugea din calea înaintării rebelilor și a rămas fără combustibil. Baliza ei de ajutor este activă, dar nu ai certitudinea că se află cineva la bord."
+  ],
+  [
+    "event_REFUGEE_GHOST_LIST_1_text",
+    "Nava este complet abandonată. Nu există nicio urmă a echipajului sau a vreunei încărcături. Fără să poți lămuri misterul, părăsești nava fantomă și îți continui drumul."
+  ],
+  [
+    "event_REFUGEE_GHOST_LIST_2_text",
+    "Nava este complet abandonată. Se pare că a rămas fără combustibil... iar echipajul a rămas fără mâncare la scurt timp după aceea. În ciuda scenei macabre rămase în urmă, reușești să recuperezi niște provizii din cală."
+  ],
+  [
+    "event_REFUGEE_GHOST_LIST_3_text",
+    "Se pare că nava a rămas fără combustibil... iar echipajul a rămas fără mâncare la scurt timp după aceea. În ciuda scenei macabre rămase în urmă, găsești o persoană din echipaj care a supraviețuit, închisă în congelator, aproape perfect conservată și aparent trecută cu vederea de echipajul înfometat."
+  ],
+  [
+    "event_REFUGEE_GHOST_LIST_4_c0_clone",
+    "Membrul echipajului pe care l-ai abandonat te așteaptă pe navă la întoarcere, încercând să nu se gândească prea mult la soarta încarnării lui anterioare."
+  ],
+  [
+    "event_REFUGEE_GHOST_LIST_4_text",
+    "În timp ce investighezi nava, echipajul devenit acum canibal te atacă! Scoși din minți de lipsa hranei, au început să se mănânce unii pe alții. În timp ce vă croiți drum luptând ca să ieșiți din navă, o persoană din echipajul tău cade în mâinile atacatorilor înnebuniți și trebuie să o abandonezi, altfel îți pierzi întreaga navă."
+  ],
+  [
+    "event_REFUGEE_GHOST_LIST_5_text",
+    "Când te apropii de navă, teleportoarele celeilalte nave pornesc brusc, iar punțile tale sunt invadate de refugiați deveniți canibali! Scoși din minți de lipsa hranei, au început să se mănânce unii pe alții, iar acum urmează echipajul tău!"
+  ],
+  [
+    "event_REFUGEE_GHOST_c1_choice",
+    "Pregătește-te să urci la bord și să investighezi."
+  ],
+  [
+    "event_REFUGEE_GHOST_c2_choice",
+    "Ignoră nava."
+  ],
+  [
+    "event_REFUGEE_GHOST_text",
+    "Întâlnești o navă de refugiați care plutește în derivă prin spațiu. Se pare că fugea din calea înaintării rebelilor și a rămas fără combustibil. Baliza ei de ajutor este activă, dar nu ai certitudinea că se află cineva la bord, iar comunicațiile par nefuncționale."
+  ],
+  [
+    "event_REFUGEE_HAIL_LIST_1_text",
+    "Când apelezi cargoul, acesta înaintează, cu arme ieșind amenințător din cocă! Este o ambuscadă a piraților!"
+  ],
+  [
+    "event_REFUGEE_HAIL_LIST_2_text",
+    "Când apelezi nava de refugiați, o navă Zoltan sosește brusc prin salt în sistem... Susține că refugiații sunt infractori și te acuză că escortezi fugari! Înainte să poți răspunde, întrerupe comunicația și își alimentează armele!"
+  ],
+  [
+    "event_REFUGEE_HAIL_LIST_3_text",
+    "Când apelezi nava de refugiați, o navă de pirați sosește prin salt în sistem... Folosea nava de refugiați drept momeală!"
+  ],
+  [
+    "event_REFUGEE_HAIL_LIST_4_text",
+    "Când apelezi nava de refugiați, o navă a limacșilor sosește prin salt în sistem... Vâna nava de refugiați din plăcere, iar acum v-au găsit pe voi în locul ei!"
+  ],
+  [
+    "event_REFUGEE_HAIL_LIST_PIRATE_1_text",
+    "Când apelezi nava de refugiați, o navă de pirați sosește prin salt în sistem... Folosea nava de refugiați drept momeală!"
+  ]
+]

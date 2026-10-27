@@ -1,0 +1,206 @@
+[
+  [
+    "event_CRYSTAL_AUTO_text",
+    "Povstalci museli vyslat automatické průzkumníky, aby vás našli. Jeden sem skočí a okamžitě vyrazí do útoku."
+  ],
+  [
+    "event_CRYSTAL_CACHE_BREAK_1_text",
+    "Pálíte ze všeho, co máte, ale krystalická bariéra drží pevně. Po chvíli to vzdáte a pokračujete dál."
+  ],
+  [
+    "event_CRYSTAL_CACHE_BREAK_3_c1_choice",
+    "Prozkoumat skrýš."
+  ],
+  [
+    "event_CRYSTAL_CACHE_BREAK_3_text",
+    "Navzdory všem předpokladům zasáhne šťastná střela už existující puklinu v krystalu. Ta se rozšíří v prasklinu, která roste, až se odlomí celá část bariéry!"
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_1_text",
+    "Po sestupu na dno kráteru váš tým objeví dávno zapomenutou skrýš se zbraněmi. Většina vybavení je nefunkční, ale ne všechno!"
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_2_text",
+    "U kráteru váš výsadek přivítají majitelé skrýše, kteří nejsou ani trochu nadšení. Poberete, co se dá, a běžíte zpět na loď, ale oni se mezitím teleportují na palubu!"
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_c1_c0_clone",
+    "Klonovací komora naštěstí dokáže oběť z vaší posádky oživit."
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_c1_choice",
+    "Okamžitě odletět!"
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_c1_text",
+    "Vyženete impulsní motory na maximum a podaří se vám uniknout z gravitační jámy. Vyslaný člen posádky je spolu se zásobami stlačen na velikost tenisového míčku, ale vy zůstanete vcelku."
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_c2_choice",
+    "Odpálit veškeré zásoby paliva a uniknout s posádkou i nákladem."
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_c2_text",
+    "Vlétnete do srdce deformace a vyzvednete vyslaného člena posádky i náklad. Pak vypustíte palivo FTL a zapálíte ho. Rázová vlna vymrští vaši loď daleko mimo horizont událostí singularity. To bylo o vlásek."
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_c3_choice",
+    "(Vylepšený teleportér) Teleportovat vyslaného člena posádky zpět na palubu."
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_c3_text",
+    "Dáte motorům plný výkon, abyste unikli z gravitační jámy, a navzdory mohutnému rušení se snažíte teleportérem zaměřit vyslaného člena posádky. Návrat na palubu se podaří jen tak tak, než celou oblast pohltí singularita."
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_c4_choice",
+    "(Pokročilé motory) Zachránit vyslaného člena posádky i náklad."
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_c4_text",
+    "Vlétnete do srdce deformace a vyzvednete vyslaného člena posádky i náklad. Vaše špičkové impulsní motory jen tak tak vytáhnou loď z gravitační jámy, než by ji celou pohltila. To bylo o vlásek."
+  ],
+  [
+    "event_CRYSTAL_CACHE_LIST_3_text",
+    "Vyšlete někoho z posádky dolů prozkoumat skrýš. Spojení se přeruší a krátce nato přístroje zaznamenají na asteroidu obrovskou gravitaci. Museli jste spustit nějakou past vytvářející singularitu! Musíme hned pryč, než nás to vtáhne!"
+  ],
+  [
+    "event_CRYSTAL_CACHE_c1_choice",
+    "Pokusit se prorazit zbraněmi, které máte."
+  ],
+  [
+    "event_CRYSTAL_CACHE_c2_c1_choice",
+    "Prozkoumat skrýš."
+  ],
+  [
+    "event_CRYSTAL_CACHE_c2_choice",
+    "(Průrazné rakety) Použít průraznou raketu."
+  ],
+  [
+    "event_CRYSTAL_CACHE_c2_text",
+    "Vaše průrazné hlavice uvolní a roztříští mohutný kus krystalu. Výsadek tak má dost místa, aby slezl dolů a rozhlédl se."
+  ],
+  [
+    "event_CRYSTAL_CACHE_c3_choice",
+    "(Krystalín v posádce) Nechat svou krystalickou bytost překalibrovat zbraně."
+  ],
+  [
+    "event_CRYSTAL_CACHE_c3_text",
+    "Krystalín z vaší posádky dokáže upravit frekvenci detonací vašich zbraní tak, aby rezonovala s tímto druhem krystalu. Bariéra pak klade jen malý odpor."
+  ],
+  [
+    "event_CRYSTAL_CACHE_text",
+    "Podivné radarové odrazy od obrovského asteroidu na oběžné dráze odhalí jakousi skrýš krystalínů. Hluboký kráter uzavírá silná vrstva krystalu, která chrání jeho obsah. K proražení by byla potřeba pořádná palebná síla."
+  ],
+  [
+    "event_CRYSTAL_CHATTY_LIST_1_text",
+    "Dlouze hovoříte o ničem zvlášť zajímavém. „Páni, díky. Jé, podívejte, další mimozemská loď! Zajímalo by mě, jestli jsou stejně milí jako vy.“ Při pohledu na povstalecké znaky o jejich přátelskosti pochybujete. Všimnou si vás a vyrazí do útoku, zatímco civilní loď krystalínů odskáče pryč."
+  ],
+  [
+    "event_CRYSTAL_CHATTY_LIST_2_text",
+    "Dlouze hovoříte o ničem zvlášť zajímavém. „Páni, díky! Nevím, jestli vám to k něčemu bude, ale máme nějaké zásoby, které vám můžeme nabídnout. Možná se vám na cestě hodí!“"
+  ],
+  [
+    "event_CRYSTAL_CHATTY_LIST_3_text",
+    "Dlouze hovoříte o ničem zvlášť zajímavém. „Páni, díky! Snad bychom vám mohli trochu opravit trup za to, že jste ukojili mou zvědavost. V opravách jsme docela šikovní.“"
+  ],
+  [
+    "event_CRYSTAL_CHATTY_c1_c1_choice",
+    "Pokusit se odpovědět na jeho otázky."
+  ],
+  [
+    "event_CRYSTAL_CHATTY_c1_c2_choice",
+    "„Na tohle nemám čas.“"
+  ],
+  [
+    "event_CRYSTAL_CHATTY_c1_c2_text",
+    "„Chápu. No co se dá dělat. Třeba bude příští mimozemšťan, kterého potkám, milejší...“ Připravíte se ke skoku."
+  ],
+  [
+    "event_CRYSTAL_CHATTY_c1_choice",
+    "Ano."
+  ],
+  [
+    "event_CRYSTAL_CHATTY_c1_text",
+    "„Co jíte? Jaká je vaše kultura? Jak dlouho žijí příslušníci vašeho druhu?“"
+  ],
+  [
+    "event_CRYSTAL_CHATTY_c2_choice",
+    "Ne."
+  ],
+  [
+    "event_CRYSTAL_CHATTY_c2_text",
+    "„Chápu... Asi máte práci.“"
+  ],
+  [
+    "event_CRYSTAL_CHATTY_c3_choice",
+    "(Krystalín v posádce) Nechat s nimi promluvit svého krystalína."
+  ],
+  [
+    "event_CRYSTAL_CHATTY_c3_text",
+    "„Páni, ty jsi jeden z nás! Nevěděl jsem, že jsme uzavřeli spojenectví s mimozemšťany. Tak já vás nebudu obtěžovat, ale tady, vezměte si nějaké naše přebytečné zásoby!“"
+  ],
+  [
+    "event_CRYSTAL_CHATTY_text",
+    "Malé civilní plavidlo vám pošle zprávu: „Páni! Vy jste ten mimozemšťan, co otevřel portál, že ano! Máte práci? Můžu se vás na něco zeptat?“"
+  ],
+  [
+    "event_CRYSTAL_CONVOY_text",
+    "Zdá se, že touto oblastí prolétá velký konvoj těžkopádných civilních lodí. Nedáváte najevo nepřátelské úmysly, ale ony nic neriskují a okamžitě vyšlou svůj doprovod do útoku!"
+  ],
+  [
+    "event_CRYSTAL_FED_DESERTER_c1_choice",
+    "Nabídnout zásoby."
+  ],
+  [
+    "event_CRYSTAL_FED_DESERTER_c1_text",
+    "Pošlete jim nějaké zásoby na cestu a oni vám na oplátku nahrají do počítače svůj letový plán, díky němuž zmapujete sektor! „Federační flotila se stále drží. Dostaňte se tam, dokud můžete!“"
+  ],
+  [
+    "event_CRYSTAL_FED_DESERTER_c2_choice",
+    "Zaútočit na zrádce."
+  ],
+  [
+    "event_CRYSTAL_FED_DESERTER_c2_text",
+    "Dezertéry nelze tolerovat. Zahájíte na ty zbabělce palbu, i když z toho nemáte radost. Federace potřebuje každého vojáka, kterého může získat."
+  ],
+  [
+    "event_CRYSTAL_FED_DESERTER_c3_choice",
+    "Nechat je být."
+  ],
+  [
+    "event_CRYSTAL_FED_DESERTER_c3_text",
+    "Pošlete jim přátelské varování před armádou povstaleckých lodí, která vás pronásleduje, a pak se vydáte dál, aby vás nedostihla."
+  ],
+  [
+    "event_CRYSTAL_FED_DESERTER_text",
+    "Na okamžik si myslíte, že jde o poruchu, ale ne... našli jste federační vojenskou loď! Ozve se vám a po několika otázkách přizná, že její posádka dezertovala z federační flotily a při hledání útočiště náhodou zabloudila do tohoto sektoru."
+  ],
+  [
+    "event_CRYSTAL_FED_LIST_1_text",
+    "„Děkujeme! Slyšeli jsme, že jste skočili do neznámého sektoru, a napadlo nás, že by to mohlo být dost bezpečné místo k úkrytu před Povstalci. Mýlili jsme se!“ Za vaši námahu vám předají trochu přebytečného materiálu."
+  ],
+  [
+    "event_CRYSTAL_FED_LIST_2_text",
+    "Loď vypadá zničeně a každou chvíli se může rozpadnout. Rychle se přiblížíte, abyste pomohli zachránit přeživší, ale zdá se, že přežil pouze jediný člen posádky. Z vděčnosti nabídne své služby na vaší lodi."
+  ],
+  [
+    "event_CRYSTAL_FED_c1_choice",
+    "Zachránit federační loď."
+  ],
+  [
+    "event_CRYSTAL_FED_c1_text",
+    "Nevypadá to, že by federační loď vydržela o moc větší nápor. Vlétnete tam a postavíte se do cesty lodi krystalínů."
+  ],
+  [
+    "event_CRYSTAL_FED_c2_choice",
+    "Připravit se k odletu."
+  ],
+  [
+    "event_CRYSTAL_FED_c2_text",
+    "Federační loď zaměstnává stráž, takže můžete nerušeně pokračovat ve své misi."
+  ],
+  [
+    "event_CRYSTAL_FED_text",
+    "Zdá se, že nedaleko probíhá boj. Pohraniční stráž krystalínů pronásleduje malou federační loď!"
+  ]
+]

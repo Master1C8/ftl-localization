@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "locale": "th",
+  "supplement": "localization-assets/special-scenes-supplement-001.json",
+  "supplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "glossarySha256": "0b57ffee9d7ca7901c0f2a110b318ed281d30f6a44d18329ff6409bddbdf6c4e",
+  "status": "reviewed",
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "high",
+  "cases": [
+    {
+      "id": "ftl-humanitis-cult-wordplay",
+      "reviewed": true,
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[350]/text()",
+          "alias": "text_NOTHING_LANIUS_6",
+          "source": "You come across a human civilian ship preparing to leave the sector. They message you, \"We're getting out of here! There was some cult rambling about the spreading of the disease, Humanitis. They forcefully boarded our ship and tried to open all of our airlocks, shouting, \"Be purged!\" Is nowhere safe anymore?\"",
+          "target": "คุณพบยานพลเรือนของมนุษย์ที่กำลังเตรียมออกจากเขตอวกาศนี้ พวกเขาส่งข้อความมา \"เราจะไปจากที่นี่! มีลัทธิอะไรสักอย่างเพ้อเรื่องการแพร่ระบาดของโรคมนุษย์อักเสบ พวกนั้นบุกขึ้นยานเราแล้วพยายามเปิดแอร์ล็อกทุกบาน ตะโกนว่า 'จงถูกชำระล้าง!' ไม่มีที่ไหนปลอดภัยอีกแล้วหรือไง?\""
+        }
+      ],
+      "contextRoots": [
+        "data/dlcEvents_anaerobic.xml#/FTL[1]/textList[3]"
+      ],
+      "contextSha256": "e0fd7f633fc8936143a070dbda34815ca7c865d2b6c4c03eb684aba24f12ee06",
+      "understandingAndEffect": "มนุษย์อักเสบ combines the approved Human species term มนุษย์ and the disease/inflammation suffix อักเสบ. The absurd disease is attributed to cult rambling inside the civilian quotation, never endorsed as a diagnosis. Boarding aggression and attempted opening of every airlock are retained. Existing accepted wording is reused unchanged.",
+      "identityAndAdapterContract": "Single scalar display field text_NOTHING_LANIUS_6; English reference in NOTHING_LANIUS textList. No input comparison, gameplay switch, branch changes or new adapter. Preserve all source references and weighting. Static writer/parser only; native Thai rendering unverified.",
+      "positiveAcceptance": [
+        "Actual source and existing Thai paragraph read together with the owning XML textList. Human victim, cult boarders, rambling accusation, attempt and all airlocks remain explicit.",
+        "Quoted จงถูกชำระล้าง! retains violent purification rhetoric without asserting a real disease."
+      ],
+      "negativeAcceptance": [
+        "A factual epidemic, generic illness without Human pun, victims boarding cult, a completed opening, or one airlock would fail; accepted wording does none of these."
+      ],
+      "runtimeStatus": "not-run"
+    }
+  ],
+  "knownSourceFindings": [
+    {
+      "id": "TH-SOURCE-001",
+      "status": "adjudicated-preserve-source-with-unverified-native-effect",
+      "decision": "Preserve pinned English pursuit-delay meaning and unchanged XML controls, signs and identities. No gameplay repair and no wording reversal. Native-engine interpretation/reachability not-run; no pending owner decision."
+    }
+  ],
+  "mandatoryAdditionalIds": [
+    "data/text_events.xml#/FTL[1]/text[350]/text()",
+    "data/text_events.xml#/FTL[1]/text[1585]/text()",
+    "data/text_events.xml#/FTL[1]/text[1586]/text()",
+    "data/text_events.xml#/FTL[1]/text[1587]/text()",
+    "data/text_events.xml#/FTL[1]/text[1588]/text()",
+    "data/text_events.xml#/FTL[1]/text[1589]/text()",
+    "data/text_events.xml#/FTL[1]/text[1590]/text()",
+    "data/text_events.xml#/FTL[1]/text[1591]/text()"
+  ],
+  "independentReview": "pending",
+  "runtime": "not-run"
+}

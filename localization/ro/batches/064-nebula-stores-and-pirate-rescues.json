@@ -1,0 +1,206 @@
+[
+  [
+    "text_NEBULA_REBEL_LIST_1",
+    "Te întâlnești cu o navă de recunoaștere din avangarda flotei rebele, care îți caută nava în această parte a nebuloasei."
+  ],
+  [
+    "text_NEBULA_REBEL_LIST_2",
+    "Se vede o navă cu însemne rebele așteptând lângă baliză. Trebuie să te fi așteptat pe tine, pentru că atacă imediat."
+  ],
+  [
+    "text_NEBULA_REBEL_LIST_3",
+    "Rebelii trebuie să fi anticipat că vei încerca să scapi de ei în nebuloasă. O navă de recunoaștere te așteaptă la baliză."
+  ],
+  [
+    "text_NEBULA_REBEL_LIST_4",
+    "Se pare că nu vei putea evita rebelii călătorind prin nebuloasă. O navă rebelă te așteaptă lângă baliză."
+  ],
+  [
+    "text_NEBULA_REBEL_LIST_5",
+    "La scurt timp după ce sosești, o navă rebelă apare prin salt în apropiere. Se pare că nu există scăpare. Pregătește-te de luptă!"
+  ],
+  [
+    "text_NEBULA_REBEL_LIST_6",
+    "Numai Newton știe ce aduce această navă rebelă atât de departe; căpitanul ei te contactează, dar tresare când îți identifică nava. Deschid focul."
+  ],
+  [
+    "text_NEBULA_REBEL_LIST_7",
+    "O navă rebelă te contactează, dar nu-ți asumi riscuri în asemenea condiții. Blochezi frecvența și te pregătești să începi lupta."
+  ],
+  [
+    "text_NEBULA_STORE_1",
+    "Niște antreprenori curajoși au înființat aici o stație pentru a extrage elemente din nebuloasă. Se pare că există și un șantier naval public și un loc de popas."
+  ],
+  [
+    "text_NEBULA_STORE_2",
+    "Prezența unui depozit comercial lângă baliză sugerează existența unei așezări extraterestre pe vreun bolovan din apropiere. Hotărăști să le vezi mărfurile."
+  ],
+  [
+    "text_NEBULA_STORE_3",
+    "Mijlocul unui nor de hidrogen nu pare un loc prea obișnuit pentru un magazin, dar nici Engi nu sunt o specie obișnuită. Nu ar strica să arunci o privire."
+  ],
+  [
+    "text_NEBULA_STORE_4",
+    "Un cargou Engi te contactează: „Propunem schimb de bunuri reciproc avantajos.” Miroase a afacere bună."
+  ],
+  [
+    "text_NEBULA_STORE_5",
+    "Descoperi un grup de nave cu refugiați ai Federației, adăpostite în faldurile nebuloasei. „Îmi pare rău că nu avem nimic să vă dăm, dar avem nevoie de fier vechi ca să menținem motoarele în funcțiune.” Simți că ar fi dispuși să facă un schimb."
+  ],
+  [
+    "text_START_BEACON_NEBULA_1",
+    "Această nebuloasă trebuie să fi fost cândva un nod important; instalarea tuturor acestor balize de salt nu ar fi fost deloc ușoară. Totuși, acum abia se mai poate naviga prin ea."
+  ],
+  [
+    "text_START_BEACON_NEBULA_2",
+    "Nebuloasele au fost mereu locuri periculoase. Multe dispozitive electronice cedează în acești nori. Va trebui să înaintezi cu grijă."
+  ],
+  [
+    "text_START_BEACON_NEBULA_3",
+    "Ai intrat într-un sector plin de nebuloase. Va trebui să navighezi din instinct."
+  ],
+  [
+    "text_START_BEACON_NEBULA_4",
+    "Ai intrat într-un sector bogat în nebuloase. Poate vei câștiga câțiva ani-lumină față de flotă, dar asta ajută doar dacă reușești să ieși pe partea cealaltă."
+  ],
+  [
+    "text_START_BEACON_NEBULA_5",
+    "Din cauza densității mari de nebuloase din acest sector, foarte puțin din el a fost cartografiat, iar zvonurile despre ce pândește în adâncuri abundă."
+  ],
+  [
+    "text_START_BEACON_NEBULA_6",
+    "Gazele din care sunt alcătuite nebuloasele acestui sector amenință să-ți afecteze sistemele, dar trebuie să mergi înainte."
+  ],
+  [
+    "event_BOARDERS_ASTEROID_text",
+    "Faci un salt într-un câmp de asteroizi periculos. Mai rău, senzorii arată că o fortăreață de pirați ne-a fixat nava ca țintă și activează un teleportor. Pregătește-te de luptă!"
+  ],
+  [
+    "event_FRIENDLY_SLAVER_TELEPORTER_1_text",
+    "Teleportezi o echipă mică în calele lor. Membrii ei eliberează rapid sclavii și se teleportează înapoi pe nava ta. Una dintre persoanele captive pare aptă de luptă și îi arunci o armă în pregătirea confruntării."
+  ],
+  [
+    "event_FRIENDLY_SLAVER_TELEPORTER_2_text",
+    "Teleportezi o echipă de explorare în cala lor pentru a încerca să le elibereze prizonierii. Reușesc să ajungă la o persoană înainte să fie prinși și încolțiți de echipaj. Teleportezi rapid echipa și persoana captivă înapoi pe nava ta."
+  ],
+  [
+    "event_FRIENDLY_SLAVER_TELEPORTER_3_text",
+    "Teleportezi o echipă pe nava lor. Totuși, estimarea ta privind locul unde sunt ținuți prizonierii a fost greșită. Până când echipa își găsește reperele, negustorii de sclavi o observă. O teleportezi înapoi pe navă și te pregătești de luptă."
+  ],
+  [
+    "event_FRIENDLY_SLAVER_c1_choice",
+    "Cumpără o persoană înrobită și elibereaz-o ca să intre în echipajul tău."
+  ],
+  [
+    "event_FRIENDLY_SLAVER_c2_choice",
+    "Atacă scursura de negustor de sclavi."
+  ],
+  [
+    "event_FRIENDLY_SLAVER_c3_choice",
+    "Ignoră negustorul de sclavi și continuă-ți drumul."
+  ],
+  [
+    "event_FRIENDLY_SLAVER_c4_choice",
+    "(Teleportor) Folosește teleportorul ca să încerci să pătrunzi pe navă și să eliberezi o parte dintre sclavi."
+  ],
+  [
+    "event_FRIENDLY_SLAVER_text",
+    "Recunoști nava unui negustor de sclavi bine cunoscut. Te contactează și îți oferă «muncitori» la preț mic."
+  ],
+  [
+    "event_PIRATE_ASTEROID_c1_choice",
+    "Întoarce-te și luptă."
+  ],
+  [
+    "event_PIRATE_ASTEROID_text",
+    "O navă de pirați stătea la pândă în acest câmp de asteroizi. Se apropie imediat ca să atace."
+  ],
+  [
+    "event_PIRATE_BRIBER_WIN_1_c1_choice",
+    "Distruge nava și recuperează ce poți din ea."
+  ],
+  [
+    "event_PIRATE_BRIBER_WIN_1_c1_text",
+    "Golești nava de tot ce este util și îi lași echipajul să spere că va sosi ajutorul."
+  ],
+  [
+    "event_PIRATE_BRIBER_WIN_1_c2_choice",
+    "Folosește avantajul de a le fi salvat viețile pentru a-i convinge să întârzie flota care te urmărește."
+  ],
+  [
+    "event_PIRATE_BRIBER_WIN_1_c2_text",
+    "Să sperăm că asta îți va câștiga mai mult timp ca să ajungi în sectorul următor."
+  ],
+  [
+    "event_PIRATE_BRIBER_WIN_1_text",
+    "La o examinare mai atentă, îți dai seama că nava atacată era o navă de recunoaștere rebelă! Este prea avariată ca să opună prea multă rezistență."
+  ],
+  [
+    "event_PIRATE_BRIBER_WIN_2_text",
+    "Ai ajuns prea târziu. O breșă în cocă a lipsit echipajul de oxigen în timpul luptei tale cu piratul. Recuperezi tot ce poți."
+  ],
+  [
+    "event_PIRATE_BRIBER_WIN_3_text",
+    "Victima piratului pleacă rapid prin salt înainte să ai ocazia să vorbești cu cei de la bord."
+  ],
+  [
+    "event_PIRATE_BRIBER_WIN_4_text",
+    "„Mulțumesc pentru ajutor! Sunt negustor de arme și de obicei lucrez numai cu rebelii, dar în aceste împrejurări voi face o excepție.”"
+  ],
+  [
+    "event_PIRATE_BRIBER_WIN_5_text",
+    "„Slavă cerului că ați apărut! Nu avem prea multe de oferit ca răsplată, dar persoana noastră responsabilă cu ingineria ar trebui să se priceapă suficient cât să vă repare puțin nava după lupta aceea urâtă.”"
+  ],
+  [
+    "event_PIRATE_BRIBER_c1_choice",
+    "Acceptă mita lor."
+  ],
+  [
+    "event_PIRATE_BRIBER_c1_text",
+    "„Bună alegere, băiete. Am ieșit amândoi mai bogați din asta.”"
+  ],
+  [
+    "event_PIRATE_BRIBER_c2_choice",
+    "Încearcă să faci o faptă eroică. Atacă piratul."
+  ],
+  [
+    "event_PIRATE_BRIBER_c2_text",
+    "Nava de pirați încetează urmărirea și își fixează armele pe nava ta."
+  ],
+  [
+    "event_PIRATE_CHOICE_c1_choice",
+    "Plătește taxa lor."
+  ],
+  [
+    "event_PIRATE_CHOICE_c1_text",
+    "„Ai luat decizia corectă”, îți spune cu prietenie."
+  ],
+  [
+    "event_PIRATE_CHOICE_c2_choice",
+    "Respinge «oferta» lor."
+  ],
+  [
+    "event_PIRATE_CHOICE_c2_text",
+    "„Păcat... Veți regreta această decizie!”"
+  ],
+  [
+    "event_PIRATE_CHOICE_text",
+    "După încheierea saltului, primești un mesaj de la o navă din apropiere. „Salutări și bun venit la baliza noastră! Pentru o mică taxă, vă vom lăsa să vă continuați drumul.”"
+  ],
+  [
+    "event_PIRATE_CIVILIAN_c1_choice",
+    "Ajută nava civilă."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_c1_text",
+    "Îți alimentezi armele și ataci nava de pirați."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_c2_choice",
+    "Nu te amesteca."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_c2_text",
+    "Lupta îi poartă dincolo de raza ta imediată de scanare. După o vreme, apelurile de ajutor încetează."
+  ]
+]

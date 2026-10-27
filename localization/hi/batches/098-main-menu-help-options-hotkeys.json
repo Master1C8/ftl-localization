@@ -1,0 +1,322 @@
+[
+  [
+    "button_close",
+    "बंद करें"
+  ],
+  [
+    "mainmenu_continue",
+    "जारी रखें"
+  ],
+  [
+    "mainmenu_newgame",
+    "नया खेल"
+  ],
+  [
+    "mainmenu_tutorial",
+    "प्रशिक्षण"
+  ],
+  [
+    "mainmenu_stats",
+    "आँकड़े"
+  ],
+  [
+    "mainmenu_options",
+    "विकल्प"
+  ],
+  [
+    "mainmenu_credits",
+    "श्रेय"
+  ],
+  [
+    "mainmenu_quit",
+    "बाहर निकलें"
+  ],
+  [
+    "no_load",
+    "कोई पिछला खेल मौजूद नहीं है"
+  ],
+  [
+    "new_player",
+    "Game Center में नए खिलाड़ी ने प्रवेश किया है। शीर्षक पटल पर लौट रहे हैं।"
+  ],
+  [
+    "escape_continue",
+    "जारी रखें"
+  ],
+  [
+    "escape_mainmenu",
+    "मुख्य मेनू"
+  ],
+  [
+    "escape_hangar",
+    "हैंगर"
+  ],
+  [
+    "escape_reset",
+    "फिर शुरू करें"
+  ],
+  [
+    "escape_options",
+    "विकल्प"
+  ],
+  [
+    "escape_controls",
+    "नियंत्रण"
+  ],
+  [
+    "escape_save",
+    "सहेजें+बाहर निकलें"
+  ],
+  [
+    "menu_status_difficulty",
+    "कठिनाई"
+  ],
+  [
+    "menu_status_ae_content",
+    "एडवांस्ड एडिशन की सामग्री"
+  ],
+  [
+    "menu_status_achievements",
+    "मौजूदा यान की उपलब्धियाँ"
+  ],
+  [
+    "help_crew_title",
+    "कर्मीदल नियंत्रण"
+  ],
+  [
+    "help_crew_text_top",
+    "आदेश कैसे दें:"
+  ],
+  [
+    "help_pause_title",
+    "विराम"
+  ],
+  [
+    "help_pause_text_pc_1",
+    "विराम के लिए स्पेस बार दबाएँ।"
+  ],
+  [
+    "help_power_title",
+    "ऊर्जा नियंत्रण"
+  ],
+  [
+    "help_power_text_top",
+    "प्रणालियों की ऊर्जा बढ़ाना/घटाना:"
+  ],
+  [
+    "help_weapons_title",
+    "हथियार/ड्रोन"
+  ],
+  [
+    "help_weapons_text_top",
+    "प्रहार कैसे करें:"
+  ],
+  [
+    "help_weapons_text_pc_bottom1",
+    "हथियारों/ड्रोनों का क्रम बदलने के लिए बायाँ क्लिक करके खींचें।"
+  ],
+  [
+    "help_tap_close",
+    "खेल पर लौटने के लिए पटल पर टैप करें।"
+  ],
+  [
+    "help_customize",
+    "ध्यान दें: यह एक संक्षिप्त परिचय है। आप विकल्प मेनू में कई त्वरित कुंजियाँ बदल सकते हैं।"
+  ],
+  [
+    "no_save_tutorial",
+    "प्रशिक्षण के दौरान सहेजकर बाहर नहीं निकल सकते"
+  ],
+  [
+    "options_tab",
+    "विकल्प"
+  ],
+  [
+    "options_frame_video",
+    "वीडियो"
+  ],
+  [
+    "options_frame_gameplay",
+    "खेल संचालन"
+  ],
+  [
+    "options_frame_audio",
+    "ध्वनि"
+  ],
+  [
+    "on",
+    "चालू"
+  ],
+  [
+    "off",
+    "बंद"
+  ],
+  [
+    "disabled",
+    "निष्क्रिय"
+  ],
+  [
+    "enabled",
+    "सक्रिय"
+  ],
+  [
+    "manual_override",
+    "हाथ से तय की गई सेटिंग प्रभावी है"
+  ],
+  [
+    "stretch_not_supported",
+    "इस तंत्र पर समर्थित नहीं"
+  ],
+  [
+    "restart_required",
+    "दोबारा शुरू करना ज़रूरी है"
+  ],
+  [
+    "restart_required_dialog",
+    "नई वीडियो सेटिंग लागू होने से पहले आपको FTL दोबारा शुरू करना होगा।"
+  ],
+  [
+    "fullscreen_0",
+    "बंद"
+  ],
+  [
+    "fullscreen_1",
+    "चालू (फैलाकर)"
+  ],
+  [
+    "fullscreen_2",
+    "चालू (किनारों के साथ)"
+  ],
+  [
+    "fullscreen_3",
+    "चालू (मूल मोड)"
+  ],
+  [
+    "change_language",
+    "भाषा बदलें"
+  ],
+  [
+    "choose_language",
+    "भाषा चुनें:"
+  ],
+  [
+    "language_name",
+    "हिन्दी"
+  ],
+  [
+    "event_choice_disable_hotkeys",
+    "त्वरित कुंजियाँ निष्क्रिय करें"
+  ],
+  [
+    "event_choice_no_delay",
+    "कोई देरी नहीं"
+  ],
+  [
+    "event_choice_brief_delay",
+    "थोड़ी देरी"
+  ],
+  [
+    "configure_controls",
+    "कीबोर्ड की त्वरित कुंजियाँ तय करें"
+  ],
+  [
+    "sound_volume",
+    "ध्वनि की तीव्रता"
+  ],
+  [
+    "music_volume",
+    "संगीत की तीव्रता"
+  ],
+  [
+    "configure_controls_tab",
+    "नियंत्रण तय करें"
+  ],
+  [
+    "power_note",
+    "ध्यान दें: Shift के साथ प्रणाली की ऊर्जा कुंजी दबाने से उस प्रणाली की ऊर्जा भी हटेगी"
+  ],
+  [
+    "press_key",
+    "कुंजी दबाएँ"
+  ],
+  [
+    "button_defaults",
+    "मूल सेटिंग"
+  ],
+  [
+    "hotkey_crew1",
+    "कर्मी 1 चुनें"
+  ],
+  [
+    "hotkey_crew2",
+    "कर्मी 2 चुनें"
+  ],
+  [
+    "hotkey_crew3",
+    "कर्मी 3 चुनें"
+  ],
+  [
+    "hotkey_crew4",
+    "कर्मी 4 चुनें"
+  ],
+  [
+    "hotkey_crew5",
+    "कर्मी 5 चुनें"
+  ],
+  [
+    "hotkey_crew6",
+    "कर्मी 6 चुनें"
+  ],
+  [
+    "hotkey_crew7",
+    "कर्मी 7 चुनें"
+  ],
+  [
+    "hotkey_crew8",
+    "कर्मी 8 चुनें"
+  ],
+  [
+    "hotkey_crew_all",
+    "पूरा कर्मीदल चुनें"
+  ],
+  [
+    "hotkey_loadPositions",
+    "तैनाती स्थानों पर लौटें"
+  ],
+  [
+    "hotkey_savePositions",
+    "तैनाती स्थान सहेजें"
+  ],
+  [
+    "hotkey_lockdown",
+    "गुप्त परग्रही क्षमता"
+  ],
+  [
+    "hotkey_open",
+    "सभी दरवाज़े खोलें"
+  ],
+  [
+    "hotkey_close",
+    "सभी दरवाज़े बंद करें"
+  ],
+  [
+    "hotkey_activate_cloak",
+    "छद्मावरण सक्रिय करें"
+  ],
+  [
+    "hotkey_send_tele",
+    "टेलीपोर्ट - भेजें"
+  ],
+  [
+    "hotkey_ret_tele",
+    "टेलीपोर्ट - लौटाएँ"
+  ],
+  [
+    "hotkey_start_hacking",
+    "हैकिंग शुरू करें"
+  ],
+  [
+    "hotkey_mindControl",
+    "मन नियंत्रण"
+  ]
+]

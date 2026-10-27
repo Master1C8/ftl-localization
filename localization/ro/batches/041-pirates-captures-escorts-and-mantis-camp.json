@@ -1,0 +1,234 @@
+[
+  [
+    "event_PIRATE_CIVILIAN_BEACON_BEAM_1_text",
+    "Sesizând amenințarea mai mare (și câștigul potențial), se întorc și îți atacă nava."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_BEAM_2_text",
+    "Se pare că piratul nu căuta o luptă cu cineva care ar putea riposta. Pirații pleacă, iar tu te apropii pentru a contacta nava civilă."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_c1_choice",
+    "Ajută nava civilă."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_c1_text",
+    "Îți alimentezi armele și ataci nava de pirați."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_c2_choice",
+    "Nu te amesteca."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_c2_text",
+    "Lupta îi poartă dincolo de raza ta imediată de scanare; după un timp însă, apelurile de ajutor încetează."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_c3_choice",
+    "(Arme îmbunătățite) Trage un foc de avertisment cu cea mai puternică armă a ta."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_text",
+    "Semnalul balizei de ajutor vine de la o navă civilă. Se pare că este urmărită de un pirat."
+  ],
+  [
+    "event_PIRATE_ESCAPE_text",
+    "Nava inamică pare să-și încarce propulsia FTL. Încearcă să scape!"
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_RESULT_text",
+    "După plecarea piraților, contactezi stația. „Apreciem ce ai făcut, dar în curând va apărea altă navă care să profite de izolarea noastră. Ne pare rău că nu-ți putem da mai mult.”"
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c1_choice",
+    "Atacă piratul."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c1_text",
+    "„Voi ați cerut-o!” Se îndepărtează de planetă și se apropie pentru a te înfrunta."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c2_choice",
+    "Ignoră-i."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c2_text",
+    "Pur și simplu nu este posibil să salvezi fiecare civil afectat de acest război. Te pregătești de salt."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c3_choice",
+    "(Rază incendiară) Arată-i piratului cum se intimidează coloniștii: arde-le culturile!"
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c3_text",
+    "Piratul privește cum începi să dai foc culturilor sărăcăcioase. În câteva clipe, așezarea se predă și oferă tribut ca s-o lași în pace. Piratul pare impresionat."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c4_choice",
+    "(Bombă incendiară) Arată-i piratului cum se intimidează coloniștii: aprinde focuri în locuințele lor rudimentare."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c4_text",
+    "Piratul privește cum teleportezi un explozibil incendiar în așezare. În timp ce coloniștii se agită să stingă focurile, apărarea lor planetară rudimentară este dezactivată. A fost ridicol de ușor să-i forțezi să se predea, dar piratul pare impresionat de tacticile tale și acceptă să împartă «tributul» așezării."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_text",
+    "Scanările arată o așezare izolată blocată de o navă de pirați. Nava îți transmite în grabă: „Nu vă băgați, sau voi urmați!... Concentrați focul asupra...”"
+  ],
+  [
+    "event_PIRATE_SURRENDER_CIVILAN_c1_choice",
+    "Contactează nava civilă."
+  ],
+  [
+    "event_PIRATE_SURRENDER_CIVILAN_text",
+    "Pirații probabil nu erau pe deplin hotărâți să continue asaltul; își încărcau propulsia FTL. Pleacă prin salt, probabil pentru a-și repara nava."
+  ],
+  [
+    "event_PIRATE_SURRENDER_c1_choice",
+    "Acceptă-le oferta."
+  ],
+  [
+    "event_PIRATE_SURRENDER_c2_choice",
+    "Nu vom accepta capitularea!"
+  ],
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_c1_choice",
+    "Acceptă să capturezi nava."
+  ],
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_c1_text",
+    "„Grozav, vă vom transmite coordonatele lor. Nu uitați: NU distrugeți nava aceea! Și țineți minte, vom fi chiar în urma voastră.”"
+  ],
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_c2_choice",
+    "Refuză."
+  ],
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_c2_text",
+    "„Înțelegem. Sperăm să găsim singuri o soluție.” Te pregătești de salt."
+  ],
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_text",
+    "Îți scanează rapid nava și spun: „Se pare că ați putea ajuta. Un bandit a fugit cu o încărcătură foarte importantă, deși mă îndoiesc că are habar ce a furat. Avem nevoie să capturați nava intactă.”"
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c1_choice",
+    "Oferă-ți serviciile."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c1_text",
+    "Îți scanează scurt nava și te informează că nu dispui de „echipamentul adecvat” pentru acest tip de misiune."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c2_choice",
+    "Lasă-i în pace."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c2_text",
+    "Dacă ar vrea ajutorul tău, cu siguranță l-ar cere. Te pregătești să pleci."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c3_choice",
+    "(Teleportor) Oferă-te să abordezi nava lor."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c4_choice",
+    "(Rază antibiologică) Oferă-te să le «elimini» echipajul."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c5_choice",
+    "(Bombă incendiară) Oferă-te să elimini echipajul prin incendiere."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_text",
+    "Ascultându-le conversația, înțelegi că trebuie să pună mâna pe o navă inamică intactă."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_text",
+    "La sosire, găsești mai multe nave adunate în jurul unei stații. Între nave se poartă conversații necriptate; te conectezi și asculți, căutând ceva interesant."
+  ],
+  [
+    "event_QUEST_CREWDEAD_text",
+    "Găsești nava pe care ți s-a cerut s-o capturezi intactă. Nu știi sigur de ce, dar au subliniat că este extrem de important să ucizi echipajul FĂRĂ să distrugi nava."
+  ],
+  [
+    "event_QUEST_ESCORT_ARRIVE_1_text",
+    "Escortezi nava la baliza cerută. Spre consternarea ta, o navă rebelă te prinde într-o ambuscadă. Ai intrat direct în capcana lor!"
+  ],
+  [
+    "event_QUEST_ESCORT_ARRIVE_2_text",
+    "La scurt timp după sosirea ta, nava pe care o escortai apare prin salt în apropiere. Cei de la bord îți mulțumesc pentru ajutor și îți oferă o recompensă."
+  ],
+  [
+    "event_QUEST_ESCORT_ARRIVE_3_text",
+    "Nava pe care o escortai îți transmite mulțumiri: „Nu cred că am fi reușit fără ajutorul tău. Lasă-i pe prietenii mei să-ți repare puțin coca și să-ți arate mărfurile lor.”"
+  ],
+  [
+    "event_QUEST_ESCORT_ARRIVE_4_text",
+    "Ajungi la destinație, iar nava pe care o escortai apare prin salt în urma ta. „Mulțumim pentru ajutor. Lucrăm la o centrală de fuziune din apropiere; am putea încerca să mărim puterea reactorului tău drept răsplată.”"
+  ],
+  [
+    "event_QUEST_ESCORT_c1_choice",
+    "Acceptă."
+  ],
+  [
+    "event_QUEST_ESCORT_c1_text",
+    "„Grozav. Ia acest combustibil ca avans. Vom fi la un pas în urma ta, urmându-ți semnăturile de salt. Nu vrem să ne asumăm niciun risc acum, nu?”"
+  ],
+  [
+    "event_QUEST_ESCORT_c2_choice",
+    "Refuză."
+  ],
+  [
+    "event_QUEST_ESCORT_c2_text",
+    "„Înțelegem. Nu toată lumea are încredere că poate supraviețui în vremurile astea ostile, darămite să-și asume răspunderea de a-i proteja pe alții.”"
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_START_c1_choice",
+    "Promite să faci tot ce poți."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_START_c1_text",
+    "„Mulțumim! Dacă ne poți spune măcar câți sunt, poate îi putem convinge pe rebeli să ajute.”"
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_START_c2_choice",
+    "Cere-ți scuze și refuză."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_START_c2_text",
+    "Nici vorbă să-ți fi pierdut mințile într-atât încât să vrei să înfrunți o ceată de războinici Mantis."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_START_text",
+    "Primești o cerere: „Toate navele noastre militare au fost distruse sau avariate în timpul rebeliunii. Totuși, există rapoarte despre o tabără de război Mantis la doar câteva salturi de noi. Poți ajuta?”"
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_c1_choice",
+    "Pleacă înainte să te observe."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_c2_choice",
+    "(Armă cu rachete) Bombardează-le structurile-cheie."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_c2_text",
+    "Tragi în depozitul lor de combustibil, dar un foc de la suprafață face racheta bucăți. Probabil au instalat deja un sistem de apărare planetară! Încerci să scapi, dar o navă de patrulare din apropiere se apropie să atace."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_c3_c1_text",
+    "Cu majoritatea navelor și forțelor lor concentrate asupra haosului, te strecori fără să te observe nimeni spre un depozit din apropiere. Găsești resurse utile și o ființă Engi ținută în sclavie, care își primește cu bucurie eliberarea de la tine."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_c3_choice",
+    "(2 bombe incendiare) Teleportează bombe incendiare în structurile-cheie."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_c3_text",
+    "Se pare că nu au instalat încă un câmp de perturbare a teleportorului. Plasezi o bombă într-un depozit de combustibil și alta în cazarmă. Canalele de comunicații Mantis se umplu de discuții panicate, iar tu privești cum mai multe structuri sunt cuprinse de flăcări."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_text",
+    "Găsești tabăra Mantis, dar sunt mult prea mulți ca să-i numeri cu exactitate. Transmiți de la distanță un mesaj așezării, comunicându-i ce ai aflat, dar, din păcate, nu prea ai ce face. Un atac direct ar fi sinucidere."
+  ]
+]

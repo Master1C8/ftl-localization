@@ -1,0 +1,498 @@
+[
+  [
+    "ACH_LANIUS_SCRAP_name",
+    "Mlundikaji wa Vyuma Chakavu"
+  ],
+  [
+    "ACH_LANIUS_SCRAP_desc",
+    "Kuwa na angalau vyuma chakavu 600 kwenye hifadhi ya meli yako."
+  ],
+  [
+    "ACH_LANIUS_OXYGEN_name",
+    "Kupotea kwa Shinikizo la Hewa ya Ndani"
+  ],
+  [
+    "ACH_LANIUS_OXYGEN_desc",
+    "Fika sekta ya 8 bila kiwango cha jumla cha oksijeni ya meli yako kuzidi asilimia 20 (huanza baada ya mruko wa kwanza)."
+  ],
+  [
+    "ship_PLAYER_SHIP_ANAEROBIC_name",
+    "Kruos"
+  ],
+  [
+    "ship_PLAYER_SHIP_ANAEROBIC_class",
+    "Meli ya Kivita ya Lanius"
+  ],
+  [
+    "ship_PLAYER_SHIP_ANAEROBIC_desc",
+    "Miundo mikali inayofanana na visu hufanya meli za Lanius zivutie kutazamwa. Meli hii ya kivita ilirekebishwa ili iweze kuhudumia jamii nyingine za Shirikisho."
+  ],
+  [
+    "ship_PLAYER_SHIP_ANAEROBIC_unlock",
+    "Wavutie Lanius kwa kundi la meli zenye thamani. Fungua meli nyingine 4 mbali na Meli ya Kivita ya Kestrel ili kufungua meli hii."
+  ],
+  [
+    "ship_PLAYER_SHIP_ANAEROBIC_2_name",
+    "The Shrike"
+  ],
+  [
+    "ship_PLAYER_SHIP_ANAEROBIC_2_class",
+    "Meli ya Kivita ya Lanius"
+  ],
+  [
+    "ship_PLAYER_SHIP_ANAEROBIC_2_desc",
+    "Uwezo wa jamii ya Lanius huwafanya kuwa wapiganaji wa kuogofya katika vyumba vidogo. Ukichanganya hilo na mfumo wa Udhibiti wa Akili, meli hii ni nguvu isiyoweza kupuuzwa."
+  ],
+  [
+    "ship_PLAYER_SHIP_ANAEROBIC_2_unlock",
+    "Kamilisha mafanikio 2 kati ya 3 ya Meli ya Kivita ya Lanius ili kufungua meli hii."
+  ],
+  [
+    "ship_PLAYER_SHIP_CIRCLE_name",
+    "The Torus"
+  ],
+  [
+    "ship_PLAYER_SHIP_CIRCLE_class",
+    "Meli ya Kivita ya Engi"
+  ],
+  [
+    "ship_PLAYER_SHIP_CIRCLE_desc",
+    "Ingawa inaweza kuonekana kama lundo la takataka zilizoshikiliwa pamoja kiholela, meli hii iliyoundwa vizuri hutegemea droni na silaha za ioni."
+  ],
+  [
+    "ship_PLAYER_SHIP_CIRCLE_unlock",
+    "Ili kufungua meli hii ya Engi, utahitaji kufika sekta ya 5 kwa mpangilio wowote wa Kestrel."
+  ],
+  [
+    "ship_PLAYER_SHIP_CRYSTAL_name",
+    "Bravais"
+  ],
+  [
+    "ship_PLAYER_SHIP_CRYSTAL_class",
+    "Meli ya Kivita ya Crystal"
+  ],
+  [
+    "ship_PLAYER_SHIP_CRYSTAL_desc",
+    "Chombo hiki chenye nguvu kinaendeshwa na teknolojia za siri za Viumbe vya Fuwele vilivyopotea."
+  ],
+  [
+    "ship_PLAYER_SHIP_CRYSTAL_unlock",
+    "Safiri kwenda kwenye sekta iliyopotea ya galaksi ili kupata chombo hiki chenye nguvu."
+  ],
+  [
+    "ship_PLAYER_SHIP_CRYSTAL_2_name",
+    "Carnelian"
+  ],
+  [
+    "ship_PLAYER_SHIP_CRYSTAL_2_class",
+    "Meli ya Kivita ya Crystal"
+  ],
+  [
+    "ship_PLAYER_SHIP_CRYSTAL_2_desc",
+    "Uwezo wa pekee wa jamii yao huwafanya viumbe vya Crystal kuwa mahodari sana wa kuvamia meli. Meli hii iliundwa kwa ajili ya vikosi vya uvamizi vya namna hiyo."
+  ],
+  [
+    "ship_PLAYER_SHIP_CRYSTAL_2_unlock",
+    "Kamilisha mafanikio 2 kati ya 3 ya Meli hii ya Kivita ili kufungua meli hii."
+  ],
+  [
+    "ship_PLAYER_SHIP_ENERGY_name",
+    "The Adjudicator"
+  ],
+  [
+    "ship_PLAYER_SHIP_ENERGY_class",
+    "Meli ya Kivita ya Zoltan"
+  ],
+  [
+    "ship_PLAYER_SHIP_ENERGY_desc",
+    "Teknolojia ya hali ya juu ya ngao za Zoltan huipa meli hii faida katika kila pambano."
+  ],
+  [
+    "ship_PLAYER_SHIP_ENERGY_unlock",
+    "Jifunze kutoka kwa Zoltan kwamba wakati mwingine diplomasia hufanya kazi."
+  ],
+  [
+    "ship_PLAYER_SHIP_ENERGY_2_name",
+    "Noether"
+  ],
+  [
+    "ship_PLAYER_SHIP_ENERGY_2_class",
+    "Meli ya Kivita ya Zoltan"
+  ],
+  [
+    "ship_PLAYER_SHIP_ENERGY_2_desc",
+    "Meli hii huanza na mfumo dhaifu wa Ngao na lazima itegemee ngao yake kuu."
+  ],
+  [
+    "ship_PLAYER_SHIP_ENERGY_2_unlock",
+    "Kamilisha mafanikio 2 kati ya 3 ya Meli ya Kivita ya Zoltan ili kufungua meli hii."
+  ],
+  [
+    "ship_PLAYER_SHIP_ENERGY_3_name",
+    "Cerenkov"
+  ],
+  [
+    "ship_PLAYER_SHIP_ENERGY_3_class",
+    "Meli ya Kivita ya Zoltan"
+  ],
+  [
+    "ship_PLAYER_SHIP_ENERGY_3_desc",
+    "Mbunifu wa meli hii hakutaka kutumia pesa kununua reakta nzuri. Badala yake, inategemea wahudumu wake wa Zoltan na Betri ya Akiba."
+  ],
+  [
+    "ship_PLAYER_SHIP_ENERGY_3_unlock",
+    "Fika Sekta ya 8 kwa Meli ya Kivita ya Zoltan Aina B huku hali ya Toleo Lililopanuliwa ikiwa imewashwa ili kufungua meli hii."
+  ],
+  [
+    "ship_PLAYER_SHIP_ENGI_2_name",
+    "The Vortex"
+  ],
+  [
+    "ship_PLAYER_SHIP_ENGI_2_class",
+    "Meli ya Kivita ya Engi"
+  ],
+  [
+    "ship_PLAYER_SHIP_ENGI_2_desc",
+    "Ikiwa na upungufu mkubwa wa wahudumu, meli hii hutegemea droni kuifanya iendelee kufanya kazi."
+  ],
+  [
+    "ship_PLAYER_SHIP_ENGI_2_unlock",
+    "Kamilisha mafanikio 2 kati ya 3 ya Meli ya Kivita ya Engi ili kufungua meli hii."
+  ],
+  [
+    "ship_PLAYER_SHIP_ENGI_3_name",
+    "Tetragon"
+  ],
+  [
+    "ship_PLAYER_SHIP_ENGI_3_class",
+    "Meli ya Kivita ya Engi"
+  ],
+  [
+    "ship_PLAYER_SHIP_ENGI_3_desc",
+    "Engi walizoea haraka ongezeko la ghafla la teknolojia ya udukuzi. Meli hii ni matokeo ya utafiti wao."
+  ],
+  [
+    "ship_PLAYER_SHIP_ENGI_3_unlock",
+    "Fika Sekta ya 8 kwa Meli ya Kivita ya Engi Aina B huku hali ya Toleo Lililopanuliwa ikiwa imewashwa ili kufungua meli hii."
+  ],
+  [
+    "ship_PLAYER_SHIP_FED_name",
+    "The Osprey"
+  ],
+  [
+    "ship_PLAYER_SHIP_FED_class",
+    "Meli ya Kivita ya Shirikisho"
+  ],
+  [
+    "ship_PLAYER_SHIP_FED_desc",
+    "Meli hii ina teknolojia mpya zaidi ya Shirikisho: silaha ya hali ya juu ya mwale inayopenya ngao."
+  ],
+  [
+    "ship_PLAYER_SHIP_FED_unlock",
+    "Kumekuwa na uvumi kuhusu ujenzi wa meli ya hali ya juu katika Ngome ya Waasi..."
+  ],
+  [
+    "ship_PLAYER_SHIP_FED_2_name",
+    "Nisos"
+  ],
+  [
+    "ship_PLAYER_SHIP_FED_2_class",
+    "Meli ya Kivita ya Shirikisho"
+  ],
+  [
+    "ship_PLAYER_SHIP_FED_2_desc",
+    "Meli hii huanza na umeme wa ziada wa Mzinga, ikihimiza kuutegemea sana mwale."
+  ],
+  [
+    "ship_PLAYER_SHIP_FED_2_unlock",
+    "Kamilisha mafanikio 2 kati ya 3 ya Meli ya Kivita ya Shirikisho ili kufungua meli hii."
+  ],
+  [
+    "ship_PLAYER_SHIP_FED_3_name",
+    "The Fregatidae"
+  ],
+  [
+    "ship_PLAYER_SHIP_FED_3_class",
+    "Meli ya Kivita ya Shirikisho"
+  ],
+  [
+    "ship_PLAYER_SHIP_FED_3_desc",
+    "Ikiwa na silaha ya Mzinga wa Risasi za Mtawanyiko na Chumba cha Kuunda Nakala Hai kilichoboreshwa, ni askari wa miguu walio tayari zaidi kujiua tu wanaochagua kusafiri kwa meli hii."
+  ],
+  [
+    "ship_PLAYER_SHIP_FED_3_unlock",
+    "Fika Sekta ya 8 kwa Meli ya Kivita ya Shirikisho Aina B huku hali ya Toleo Lililopanuliwa ikiwa imewashwa ili kufungua meli hii."
+  ],
+  [
+    "ship_PLAYER_SHIP_JELLY_name",
+    "Man of War"
+  ],
+  [
+    "ship_PLAYER_SHIP_JELLY_class",
+    "Meli ya Kivita ya Slug"
+  ],
+  [
+    "ship_PLAYER_SHIP_JELLY_desc",
+    "Iliyoundwa kutumika ndani ya nebula, meli hii ya kivita haina vihisi na badala yake hutegemea werevu na ujanja wa Slug."
+  ],
+  [
+    "ship_PLAYER_SHIP_JELLY_unlock",
+    "Lazima mojawapo ya meli za Slug inajua jambo kuhusu meli hii ya hali ya juu ya kivita. Labda unaweza \"kuwashawishi\" wakuambie."
+  ],
+  [
+    "ship_PLAYER_SHIP_JELLY_2_name",
+    "The Stormwalker"
+  ],
+  [
+    "ship_PLAYER_SHIP_JELLY_2_class",
+    "Meli ya Kivita ya Slug"
+  ],
+  [
+    "ship_PLAYER_SHIP_JELLY_2_desc",
+    "Meli hii ya uvamizi haina vifaa vya matibabu na lazima itumie vilipuzi vyake kwa uangalifu ili wahudumu waendelee kuishi."
+  ],
+  [
+    "ship_PLAYER_SHIP_JELLY_2_unlock",
+    "Kamilisha mafanikio 2 kati ya 3 ya Meli ya Kivita ya Slug ili kufungua meli hii."
+  ],
+  [
+    "ship_PLAYER_SHIP_JELLY_3_name",
+    "Ariolimax"
+  ],
+  [
+    "ship_PLAYER_SHIP_JELLY_3_class",
+    "Meli ya Kivita ya Slug"
+  ],
+  [
+    "ship_PLAYER_SHIP_JELLY_3_desc",
+    "Mara nyingi Slug ni mahodari wa sanaa za kupotosha na kushawishi kwa hila. Ikiwa na mifumo ya Udukuzi na Udhibiti wa Akili, meli hii inatumia ukweli huo vizuri."
+  ],
+  [
+    "ship_PLAYER_SHIP_JELLY_3_unlock",
+    "Fika Sekta ya 8 kwa Meli ya Kivita ya Slug Aina B huku hali ya Toleo Lililopanuliwa ikiwa imewashwa ili kufungua meli hii."
+  ],
+  [
+    "ship_PLAYER_SHIP_KESTREL_name",
+    "The Kestrel"
+  ],
+  [
+    "ship_PLAYER_SHIP_KESTREL_class",
+    "Meli ya Kivita ya Kestrel"
+  ],
+  [
+    "ship_PLAYER_SHIP_KESTREL_desc",
+    "Aina hii ya meli iliondolewa kwenye huduma ya Shirikisho miaka iliyopita. Baada ya marekebisho na masasisho kadhaa, meli hii ya jadi iko tayari kwa pambano."
+  ],
+  [
+    "ship_PLAYER_SHIP_KESTREL_2_name",
+    "Red-Tail"
+  ],
+  [
+    "ship_PLAYER_SHIP_KESTREL_2_class",
+    "Meli ya Kivita ya Kestrel"
+  ],
+  [
+    "ship_PLAYER_SHIP_KESTREL_2_desc",
+    "Meli hii iliyorekebishwa ya aina ya Kestrel iliundwa na mpenzi wa silaha za leza."
+  ],
+  [
+    "ship_PLAYER_SHIP_KESTREL_2_unlock",
+    "Kamilisha mafanikio 2 kati ya 3 ya Meli ya Kivita ya Kestrel ili kufungua meli hii."
+  ],
+  [
+    "ship_PLAYER_SHIP_KESTREL_3_name",
+    "The Swallow"
+  ],
+  [
+    "ship_PLAYER_SHIP_KESTREL_3_class",
+    "Meli ya Kivita ya Kestrel"
+  ],
+  [
+    "ship_PLAYER_SHIP_KESTREL_3_desc",
+    "Muundo huu ulirekebishwa na maharamia ili kutumia teknolojia iliyogunduliwa hivi karibuni. Unaweza kuunda nakala hai za wahudumu waliopotea na kuwaduwaza maadui."
+  ],
+  [
+    "ship_PLAYER_SHIP_KESTREL_3_unlock",
+    "Fika Sekta ya 8 kwa Meli ya Kivita ya Kestrel Aina B huku hali ya Toleo Lililopanuliwa ikiwa imewashwa ili kufungua meli hii."
+  ],
+  [
+    "ship_PLAYER_SHIP_MANTIS_name",
+    "The Gila Monster"
+  ],
+  [
+    "ship_PLAYER_SHIP_MANTIS_class",
+    "Meli ya Kivita ya Mantis"
+  ],
+  [
+    "ship_PLAYER_SHIP_MANTIS_desc",
+    "Meli hii ya kivita imeundwa kuimarisha wahudumu wake kwa misheni za mapigano ya karibu."
+  ],
+  [
+    "ship_PLAYER_SHIP_MANTIS_unlock",
+    "Mwizi maarufu wa Mantis, KazaaakplethKilik, ndiye mwenye meli hii. Itabidi \"umshawishi\" akusaidie."
+  ],
+  [
+    "ship_PLAYER_SHIP_MANTIS_2_name",
+    "The Basilisk"
+  ],
+  [
+    "ship_PLAYER_SHIP_MANTIS_2_class",
+    "Meli ya Kivita ya Mantis"
+  ],
+  [
+    "ship_PLAYER_SHIP_MANTIS_2_desc",
+    "Meli hii ya kivita huhimiza kutuma vikosi vikubwa vya uvamizi na kudumisha ulinzi imara."
+  ],
+  [
+    "ship_PLAYER_SHIP_MANTIS_2_unlock",
+    "Kamilisha mafanikio 2 kati ya 3 ya Meli ya Kivita ya Mantis ili kufungua meli hii."
+  ],
+  [
+    "ship_PLAYER_SHIP_MANTIS_3_name",
+    "The Theseus"
+  ],
+  [
+    "ship_PLAYER_SHIP_MANTIS_3_class",
+    "Meli ya Kivita ya Mantis"
+  ],
+  [
+    "ship_PLAYER_SHIP_MANTIS_3_desc",
+    "Ikiwa na kisafirishaji kikubwa cha papo hapo na silaha zilizoundwa kuwazuia wahudumu wa adui, meli hii ni hatari sana mikononi mwa kikosi hodari cha uvamizi."
+  ],
+  [
+    "ship_PLAYER_SHIP_MANTIS_3_unlock",
+    "Fika Sekta ya 8 kwa Meli ya Kivita ya Mantis Aina B huku hali ya Toleo Lililopanuliwa ikiwa imewashwa ili kufungua meli hii."
+  ],
+  [
+    "ship_PLAYER_SHIP_ROCK_name",
+    "Bulwark"
+  ],
+  [
+    "ship_PLAYER_SHIP_ROCK_class",
+    "Meli ya Kivita ya Rock"
+  ],
+  [
+    "ship_PLAYER_SHIP_ROCK_desc",
+    "Kama wabunifu wake, jitu hili lenye msongamano mkubwa sana hutumia nguvu tupu kuwashinda maadui zake."
+  ],
+  [
+    "ship_PLAYER_SHIP_ROCK_unlock",
+    "Thibitisha uwezo wako kwa Rockmen ili upate meli hii yenye nguvu ya kivita."
+  ],
+  [
+    "ship_PLAYER_SHIP_ROCK_2_name",
+    "Shivan"
+  ],
+  [
+    "ship_PLAYER_SHIP_ROCK_2_class",
+    "Meli ya Kivita ya Rock"
+  ],
+  [
+    "ship_PLAYER_SHIP_ROCK_2_desc",
+    "Bila milango ya hewa, meli hii lazima itegemee kabisa wahudumu wake wa Rock kuzima moto."
+  ],
+  [
+    "ship_PLAYER_SHIP_ROCK_2_unlock",
+    "Kamilisha mafanikio 2 kati ya 3 ya Meli ya Kivita ya Rock ili kufungua meli hii."
+  ],
+  [
+    "ship_PLAYER_SHIP_ROCK_3_name",
+    "Tektite"
+  ],
+  [
+    "ship_PLAYER_SHIP_ROCK_3_class",
+    "Meli ya Kivita ya Rock"
+  ],
+  [
+    "ship_PLAYER_SHIP_ROCK_3_desc",
+    "Mawasiliano yameanzishwa na jamii ya Crystal, na meli hii ya kivita ilitolewa kwa Shirikisho kama sehemu ya mazungumzo ya kidiplomasia kati ya jamii hizo ndugu."
+  ],
+  [
+    "ship_PLAYER_SHIP_ROCK_3_unlock",
+    "Fika Sekta ya 8 kwa Meli ya Kivita ya Rock Aina B huku hali ya Toleo Lililopanuliwa ikiwa imewashwa ili kufungua meli hii."
+  ],
+  [
+    "ship_PLAYER_SHIP_STEALTH_name",
+    "The Nesasio"
+  ],
+  [
+    "ship_PLAYER_SHIP_STEALTH_class",
+    "Meli ya Kivita ya Kujificha"
+  ],
+  [
+    "ship_PLAYER_SHIP_STEALTH_desc",
+    "Engi waliijenga meli hii kwa ajili ya Shirikisho, wakiibuni itumie teknolojia ya kujificha na kasi kupenya nyuma ya safu za adui."
+  ],
+  [
+    "ship_PLAYER_SHIP_STEALTH_unlock",
+    "Meli hii inajengwa karibu na Sayari za Asili za Engi. Ili kuifungua, utahitaji kuwasaidia, lakini wanawaamini wenzao wa jamii yao tu."
+  ],
+  [
+    "ship_PLAYER_SHIP_STEALTH_2_name",
+    "DA-SR 12"
+  ],
+  [
+    "ship_PLAYER_SHIP_STEALTH_2_class",
+    "Meli ya Kivita ya Kujificha"
+  ],
+  [
+    "ship_PLAYER_SHIP_STEALTH_2_desc",
+    "Ikiwa na nguvu kubwa za kushambulia lakini kinga hafifu, meli hii ni ngumu kuendesha. Ikiwa kujificha kwake kutaiweka salama kwa muda wa kutosha kuchaji silaha yake, ni meli chache za kivita zinazoweza kuhimili nguvu zake."
+  ],
+  [
+    "ship_PLAYER_SHIP_STEALTH_2_unlock",
+    "Kamilisha mafanikio 2 kati ya 3 ya Meli ya Kivita ya Kujificha ili kufungua meli hii."
+  ],
+  [
+    "ship_PLAYER_SHIP_STEALTH_3_name",
+    "Simo-H"
+  ],
+  [
+    "ship_PLAYER_SHIP_STEALTH_3_class",
+    "Meli ya Kivita ya Kujificha"
+  ],
+  [
+    "ship_PLAYER_SHIP_STEALTH_3_desc",
+    "Meli hii ilikuwa sehemu ya jaribio la Engi la kutengeneza toleo la Ngao ya Zoltan linalotumia umeme kwa ufanisi. Kwa bahati mbaya, hili lilihitaji kuondolewa kwa mfumo wa Kujificha."
+  ],
+  [
+    "ship_PLAYER_SHIP_STEALTH_3_unlock",
+    "Fika Sekta ya 8 kwa Meli ya Kivita ya Kujificha Aina B huku hali ya Toleo Lililopanuliwa ikiwa imewashwa ili kufungua meli hii."
+  ],
+  [
+    "ship_PLAYER_SHIP_TUTORIAL_name",
+    "The Kestrel"
+  ],
+  [
+    "ship_PLAYER_SHIP_TUTORIAL_class",
+    "Kestrel"
+  ],
+  [
+    "name_Ariadne",
+    "Ariadne"
+  ],
+  [
+    "name_Charlie",
+    "Charlie"
+  ],
+  [
+    "name_DrJones",
+    "Dkt. Jones"
+  ],
+  [
+    "name_Kazaaak",
+    "Kazaaak"
+  ],
+  [
+    "name_Ruwen",
+    "Ruwen"
+  ],
+  [
+    "name_Slocknog",
+    "Slocknog"
+  ],
+  [
+    "name_Virus",
+    "Virusi"
+  ]
+]

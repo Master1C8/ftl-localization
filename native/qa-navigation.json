@@ -1,0 +1,128 @@
+{
+  "viewport": [
+    1280,
+    720
+  ],
+  "nativeWindow": [
+    1280,
+    748
+  ],
+  "titlebar": 28,
+  "cuaCalibration": {
+    "required": "Capture via app.getScreenshot(emit:false) immediately before every coordinate click; verify observed2560x1496 Retina dimensions. AX-only observations do not establish its pixel scale.",
+    "clientToCua": "[2*x,2*(y+28)]",
+    "clickDurationMs": 150,
+    "regression": "AX-only menu click at1105,566 placed custom cursor near558,265. Fresh screenshot calibration plus2210,1132 opened native settings. START hover without held press stayedhangar;150ms held click switchedtoevent."
+  },
+  "sceneVerification": "Fresh exactPID/hash/deadline guard plus QA-only actual render observation. AX window tree alone cannot establish FTL scene.",
+  "route": [
+    {
+      "from": "menu",
+      "action": "click",
+      "point": [
+        1105,
+        538
+      ],
+      "to": "settings"
+    },
+    {
+      "from": "settings",
+      "action": "Escape",
+      "to": "menu"
+    },
+    {
+      "from": "menu",
+      "action": "click",
+      "point": [
+        1078,
+        365
+      ],
+      "to": "hangar"
+    },
+    {
+      "from": "hangar",
+      "action": "hover",
+      "point": [
+        494,
+        548
+      ],
+      "requires": "Artemis InfoBox title printed"
+    },
+    {
+      "from": "hangar",
+      "action": "held-click",
+      "point": [
+        1160,
+        52
+      ],
+      "to": "event"
+    },
+    {
+      "from": "event",
+      "action": "1 held150ms",
+      "to": "gameplay"
+    },
+    {
+      "from": "gameplay",
+      "action": "i held150ms",
+      "to": "equipment"
+    },
+    {
+      "from": "equipment",
+      "action": "bounded semantic hover query",
+      "points": [
+        [
+          420,
+          190
+        ],
+        [
+          315,
+          190
+        ],
+        [
+          525,
+          190
+        ],
+        [
+          210,
+          190
+        ],
+        [
+          630,
+          190
+        ],
+        [
+          735,
+          190
+        ]
+      ],
+      "requires": "Fresh actual native Artemis InfoBox title; negative candidate is a known query outcome, unexpected scene stops immediately.",
+      "evidence": "FIL420,190 displayed Burst Laser II;315,190 selected Artemis and final capture passed exact native tooltip gate."
+    }
+  ],
+  "imageAssets": "Preserveall2837 existingmembers byteexact; no texturelocalization by explicitownerinstruction.",
+  "captures": "Four actualnative1280x720 PNGs, no savedframe resizing/retouching; independent originalimage review required.",
+  "coreGraphicsFallback": {
+    "status": "Verified explicit fallback retained; final renderer036 capture uses isolated native-game-thread bridge plus exact-PID mouse isolation.",
+    "authorization": "Explicit owner approval for CoreGraphics only to the protected test FTL.",
+    "ownership": "Exact run/PID/window, sealed launch file identity, reserve deadline, actual AX hit-test; keys require exact test app active.",
+    "pointer": "FTL uses SIL, with absolute and grabbed-relative mouse modes. Bounded two origin-clamp moves plus final target support either mode; every movement spans a native frame.",
+    "press": "Client buttons use cgSessionEventTap with post-time timestamps, at least300ms and observed frame advancement; always release. Native scene transitions must then be stable300ms.",
+    "isolation": "CGEventTapCreateForPid filters only mouse events routed to the exact QA FTL PID; tagged task events pass. No keys or other app events are filtered. Existing permissions checked without prompts; heartbeat stops input if tap ends.",
+    "regressions": [
+      "Transparent Dock/CUA overlays do not establish interactive occlusion; actual AX hit-test returns target PID.",
+      "Read-only exact-PID event trace showed hardware sourcePID0 motion interleaved with owned input, resetting native hover.",
+      "Under the same active isolation and process, targeted/HID client buttons did not open settings; Session-tap buttons opened settings and completed all four scenes.",
+      "Do not claim accepted dispatch as scene success; preserve first-unknown-state evidence and restore exact owned product/profile."
+    ]
+  },
+  "crewNameBoundary": "native/FTLUTF8Tail.hpp and FTLUTF8TailThunk.hpp replace only the original final-byte erase for21 new locales; preserve original native50px/preset/token/period algorithm. Native deterministic Greek regression records67.3764 ->44.5255px, validUTF8.",
+  "nativeGameThreadBridge": {
+    "activation": "Only explicit FTL_QA_INPUT_FILE plus canonical isolated QA profile and scene observation; normal production launch has no input capability.",
+    "route": "native/FTLQAInput.hpp finite scene/coordinate/key whitelist",
+    "delivery": "Same game-thread CApp mouse/key handlers, plus actual MainMenu/CommandGui MouseMove refresh before click; no OS pointer/key events.",
+    "reason": "CApp::OnMouseMove sets MouseControl position. MainMenu/CommandGui OnLoop updates hover flags separately. Direct native click must refresh the same actual native UI handler in its own input segment. A quiet filter pilot with zero dropped events alone did not prove the original failure cause.",
+    "guards": "Sealed exact live PID/artifact/profile/deadline; actual bridge capability; live exact-PID mouse filter; UUID acknowledgment; native PID/expiry/scene/viewport/finite-route checks.",
+    "proof": "final-batch-004:21 locales x4 actual scenes, all84 capture/restoration checks passed; visual acceptance separate."
+  }
+}

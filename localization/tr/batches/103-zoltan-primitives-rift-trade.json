@@ -1,0 +1,150 @@
+[
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c1_choice",
+    "Müdahale edin; ilkel uzaylılarla ilk teması kurun."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c1_text",
+    "Yerliler, yani tüylü, tek gözlü ağaç kertenkelelerine benzeyen yaratıklar, sizi görünce hep bir ağızdan seslenmeye başlıyor. Aniden gökyüzü lazer ateşiyle aydınlanıyor; Zoltanlar geminize ateş açtı! Mekiğe koşup savaşa katılıyorsunuz."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c2_choice",
+    "Uzaylıların yaşam biçimini koruyun; Asi gemisine saldırın."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c2_text",
+    "Bu yaratıklar kendi hızlarında gelişmeye bırakılmalı. Bütün silahları Asi gemisine yöneltip ateşleme dizisini başlatıyorsunuz."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c3_choice",
+    "Ayrılın."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_c3_text",
+    "Ne Asileri varlığınızdan haberdar etmek ne de Zoltanları kendi topraklarında kızdırmak istiyorsunuz. En iyi çözüm ayrılmak."
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_c1_text",
+    "Frekanslarına bağlanıyor ve Asi kaptanın bağırdığını duyuyorsunuz: \"Bu gezegeni yeni Galaktik hükümet adına özgürleştiriyoruz! Bu uzaylılar işe yaramayacakları bir cehalete terk edilmeyecek!\""
+  ],
+  [
+    "event_ZOLTAN_QUEST_PRIMITIVES_text",
+    "Meyhanede duyduğunuz ilkel gezegene varıyor ve bir Zoltan gemisinin bir Asi taarruz gemisiyle karşı karşıya olduğunu görünce şaşırıyorsunuz."
+  ],
+  [
+    "event_ZOLTAN_RIFT_FIGHT_c1_choice",
+    "Mantis."
+  ],
+  [
+    "event_ZOLTAN_RIFT_FIGHT_c1_text",
+    "\"Zorluğu seviyorsunuz. Öyle olsun!\" Bir solucan deliği oluşuyor ve şaşkın, öfkeli bir Mantis gemisi size doğru fırlıyor!"
+  ],
+  [
+    "event_ZOLTAN_RIFT_FIGHT_c2_choice",
+    "Sümüklüböcek."
+  ],
+  [
+    "event_ZOLTAN_RIFT_FIGHT_c2_text",
+    "\"Yumuşak bir karın sizi aldatmasın, Federasyon.\" Bir solucan deliğinin açıldığını tespit ediyorsunuz ve saniyeler sonra bir Sümüklüböcek gemisi diğer yönden saldırıyor!"
+  ],
+  [
+    "event_ZOLTAN_RIFT_FIGHT_c3_choice",
+    "Kaya İnsanları."
+  ],
+  [
+    "event_ZOLTAN_RIFT_FIGHT_c3_text",
+    "\"Çetin bir gaziye çetin bir düşman.\" Bir solucan deliğinin açıldığını tespit ediyorsunuz ve silahları ateş saçan bir Kaya İnsanı gemisi beliriyor. Uzay-zaman boyunca savrulduklarında savaşta oldukları anlaşılıyor."
+  ],
+  [
+    "event_ZOLTAN_RIFT_FIGHT_text",
+    "Zoltan uzayının sakin bir kısmına geliyor ve uzaysal bir yarığın gücünü kullanmayı başarmış kadim bir Zoltan bilgeyle karşılaşıyorsunuz. Ancak bu güç onu tamamen delirtmiş gibi görünüyor. \"Sonunuzu seçin,\" diye buyuruyor. İşinizin olağan bir günü daha."
+  ],
+  [
+    "event_ZOLTAN_RIFT_SUCCESS_text",
+    "Zafer kazandığınızı gören Zoltan bilge öfkeye kapılıyor. Yarıklar uzayı parçalamakla tehdit ediyor ama bunun yerine Zoltan kendi içine çöküyor; uzak dünyalardan buraya çekilmiş hurda ve malzemelerden oluşan bir şok dalgasını size doğru gönderiyor."
+  ],
+  [
+    "event_ZOLTAN_SCIENCE_DOCK_LIST_1_text",
+    "Yaklaşmalarına izin veriyorsunuz ama ateş açtıklarında hazırlıksız yakalanıyorsunuz!"
+  ],
+  [
+    "event_ZOLTAN_SCIENCE_DOCK_LIST_2_text",
+    "\"Türler arasındaki ilişkileri araştırıyoruz ve 'Federasyon'un galaksi için hâlâ toplamda olumlu bir güç olma potansiyeli taşıdığına karar verdik. Yolculuğunuza yardımcı olması için lütfen bu hediyeyi kabul edin.\""
+  ],
+  [
+    "event_ZOLTAN_SCIENCE_DOCK_c1_choice",
+    "Onlarla kenetlenin."
+  ],
+  [
+    "event_ZOLTAN_SCIENCE_DOCK_c2_choice",
+    "Mesafelerini korumalarını sağlayın."
+  ],
+  [
+    "event_ZOLTAN_SCIENCE_DOCK_c2_text",
+    "Tek kelime etmeden ayrılıyorlar."
+  ],
+  [
+    "event_ZOLTAN_SCIENCE_DOCK_text",
+    "Zoltan bilim gemisine benzeyen bir gemi kenetlenmek için izin istiyor."
+  ],
+  [
+    "event_ZOLTAN_SURRENDER_c1_choice",
+    "Tekliflerini kabul edin."
+  ],
+  [
+    "event_ZOLTAN_SURRENDER_c2_choice",
+    "Teslim olmanızı kabul etmeyeceğiz!"
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_SUCCESS_1_text",
+    "Bir gemi ikmal dükkânına giriyorsunuz. İyi donanımlı, self servis bir yer. Terminalden sipariş giriliyor, hurda yatırılıyor ve eşya yakındaki bir oluktan gönderiliyor."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_SUCCESS_2_c1_text",
+    "Bir grubun yeni keşfedilen, henüz ilk temas kurulmamış bir gezegeni tartıştığına kulak misafiri oluyor ve konumunu not ediyorsunuz."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_SUCCESS_2_text",
+    "Dedikodu dinlemek için meyhaneye gidiyorsunuz. Meyhanedeki sohbet konuları, mahsul dağıtım mikroplarından Sümüklüböcek zevk gezilerinin keyfine kadar uzanıyor."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_TALK_1_text",
+    "Buralarda sizin türünüzden pek görmüyorlar; Plüton Karides Yahnisi içindeki bir Casvagarian Deniz Sümüklüböceği kadar göze batıyorsunuz. Peşinizde bir grup Zoltan muhafızla gemiye dönüyorsunuz!"
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_TALK_2_text",
+    "Tüccar kılığına girip hava kilidi güvenliğini aşmayı başarıyorsunuz ama birinin kimlik kartlarınızın sahte olduğunu fark etmesi yalnızca zaman meselesi!"
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_c1_choice",
+    "Konuşarak içeri girmeye çalışın."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_c2_choice",
+    "(Işınlayıcı) Doğrudan sivil güverteye ışınlanın."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_c2_text",
+    "Ana salonun karanlık bir köşesinde yeniden beliriyor ve araştırmalarınızı huzur içinde yapabiliyorsunuz."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_c3_choice",
+    "(Zoltan mürettebat) Resmî belgelerini gösterip giriş ücretini ödeyin."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_c3_text",
+    "Mürettebat üyenizi resmî vatandaş olarak tanımlayan kimliği tarıyor, ücretlerini alıp geçmenize izin veriyorlar."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_c4_choice",
+    "Ayrılın."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_c4_text",
+    "İçeri girmek için belgeleriniz, daha doğrusu sinirsel bağlantılı kimlik bileklikleriniz yok; bu yüzden hiç denememek en iyisi."
+  ],
+  [
+    "event_ZOLTAN_TRADE_HUB_text",
+    "Bir Zoltan ticaret ve ikmal merkezine geliyorsunuz. Yorgun yolcunun ihtiyacı olan her şey burada; tabii doğru belgeleri varsa."
+  ]
+]

@@ -1,0 +1,162 @@
+[
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_c1_choice",
+    "Vállald el a hajó elfoglalását."
+  ],
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_c1_text",
+    "„Remek, elküldjük a koordinátáikat. Ne feledd, azt a hajót NE pusztítsd el! És ne feledd, közvetlenül mögötted leszünk.”"
+  ],
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_c2_choice",
+    "Utasítsd vissza."
+  ],
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_c2_text",
+    "„Megértjük. Remélhetőleg magunk is találunk megoldást.” Ugrásra készülsz."
+  ],
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_text",
+    "Gyorsan megvizsgálják a hajódat, és így szólnak: „Úgy tűnik, tudnál segíteni. Egy bandita meglépett egy igen fontos rakománnyal, bár kétlem, hogy tudná, mit lopott el. Épségben kellene elfoglalnod a hajót.”"
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c1_choice",
+    "Ajánld fel a szolgálataidat."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c1_text",
+    "Röviden megvizsgálják a hajódat, és közlik, hogy nem vagy „megfelelően felszerelve” az ilyen küldetésekhez."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c2_choice",
+    "Hagyd békén őket."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c2_text",
+    "Ha szükségük lenne a segítségedre, biztosan kérnék. Indulni készülsz."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c3_choice",
+    "(Teleportáló) Ajánld fel, hogy átszállsz a hajójukra."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c4_choice",
+    "(Életforma-irtó sugár) Ajánld fel, hogy „eltávolítod” a legénységüket."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c5_choice",
+    "(Gyújtóbomba) Ajánld fel, hogy kiégeted a legénységet."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_text",
+    "Beszélgetésüket hallgatva úgy tűnik, épségben kell megszerezniük egy ellenséges hajót."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_text",
+    "Érkezéskor több hajót találsz egy állomás körül összegyűlve. A hajók között titkosítatlan beszélgetés folyik; ráhangolódsz, hátha hallasz valami érdekeset."
+  ],
+  [
+    "event_QUEST_CREWDEAD_text",
+    "Megtalálod a hajót, amelyet épségben kell elfoglalnod. Nem tudod, miért, de hangsúlyozták, hogy rendkívül fontos a legénységet a hajó elpusztítása NÉLKÜL megölnöd."
+  ],
+  [
+    "event_QUEST_ESCORT_ARRIVE_1_text",
+    "Elkíséred a hajót a kért jeladóhoz. Megdöbbenésedre egy lázadó hajó rajtatok üt. Egyenesen a csapdájukba sétáltál!"
+  ],
+  [
+    "event_QUEST_ESCORT_ARRIVE_2_text",
+    "Röviddel érkezésed után a kísért hajó a közelbe ugrik. Megköszönik a segítségedet, és jutalmat ajánlanak fel."
+  ],
+  [
+    "event_QUEST_ESCORT_ARRIVE_3_text",
+    "A kísért hajóról köszönetet mondanak: „Nem hiszem, hogy a segítséged nélkül sikerült volna. Hadd javítsák meg a barátaim a hajótested egy részét, és mutassák meg a portékájukat.”"
+  ],
+  [
+    "event_QUEST_ESCORT_ARRIVE_4_text",
+    "Megérkezel, a kísért hajó pedig mögéd ugrik. „Köszönjük a segítséget. Egy közeli fúziós erőműben dolgozunk; hálából megpróbálhatnánk növelni a reaktorod teljesítményét.”"
+  ],
+  [
+    "event_QUEST_ESCORT_c1_choice",
+    "Fogadd el."
+  ],
+  [
+    "event_QUEST_ESCORT_c1_text",
+    "„Remek. Fogadd ezt a kis üzemanyagot előlegként. Egy lépéssel mögötted leszünk, és követjük az ugrásnyomaidat. Most nem akarunk kockáztatni, igaz?”"
+  ],
+  [
+    "event_QUEST_ESCORT_c2_choice",
+    "Utasítsd vissza."
+  ],
+  [
+    "event_QUEST_ESCORT_c2_text",
+    "„Megértjük. Nem mindenki bízik abban, hogy túléli ezeket az ellenséges időket, nemhogy még mások védelmének felelősségét is vállalja.”"
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_START_c1_choice",
+    "Ígérd meg, hogy megteszed, amit tudsz."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_START_c1_text",
+    "„Köszönjük! Ha legalább megmondod, hányan vannak, talán rá tudjuk venni a lázadókat, hogy segítsenek.”"
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_START_c2_choice",
+    "Kérj elnézést, és utasítsd vissza."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_START_c2_text",
+    "Annyira azért nem vagy őrült, hogy egy imádkozósáska harci csapattal akarj szembeszállni."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_START_text",
+    "Kérés érkezik: „Minden hadihajónk megsemmisült vagy megsérült a lázadás során. Viszont hírek érkeztek egy imádkozósáska haditáborról, mindössze néhány ugrásra tőlünk. Tudsz segíteni?”"
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_c1_choice",
+    "Távozz, mielőtt észrevesznek."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_c2_choice",
+    "(Rakétafegyver) Bombázd a kulcsfontosságú építményeiket."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_c2_text",
+    "Rálősz az üzemanyagraktárukra, de egy felszínről érkező lövés darabokra tépi a rakétát. Bizonyára már kiépítettek egy bolygóvédelmi rendszert! Menekülni próbálsz, de egy közeli járőrhajó támadásba lendül."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_c3_c1_text",
+    "Miközben hajóik és erőik többségét leköti a káosz, észrevétlenül egy közeli raktárhoz lopakodsz. Hasznos erőforrásokat találsz, és egy engi rabszolgát, aki örömmel fogadja, hogy felszabadítod."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_c3_choice",
+    "(2 gyújtóbomba) Teleportálj gyújtóbombákat a kulcsfontosságú építményekbe."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_c3_text",
+    "Úgy tűnik, még nem építettek ki teleportálást zavaró mezőt. Egy bombát az üzemanyagraktárba juttatsz, egy másikat pedig a laktanyába. Az imádkozósáskák kommunikációs csatornáit pánikszerű beszélgetés tölti meg, és több építmény is lángra kap a szemed előtt."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_text",
+    "Megtalálod az imádkozósáskák táborát, de túl sokan vannak ahhoz, hogy pontosan megszámold őket. Nagy hatótávú üzenetben visszaküldöd a településnek a megfigyeléseidet, de sajnos nem sokat tehetsz. Közvetlenül támadni öngyilkosság lenne."
+  ],
+  [
+    "event_QUEST_STORE_RESCUE_c1_choice",
+    "Ütközz meg a lázadóval, és mentsd meg az űrdokkot."
+  ],
+  [
+    "event_QUEST_STORE_RESCUE_c2_choice",
+    "Kerüld el a harcot."
+  ],
+  [
+    "event_QUEST_STORE_RESCUE_c2_text",
+    "Egy idő után a hajó lekapcsolja a fegyvereit, és elugrik. A holdon nem észlelhetők életjelek."
+  ],
+  [
+    "event_QUEST_STORE_RESCUE_text",
+    "A jeladóhoz érve azt észleled, hogy egy lázadó felderítő egy közeli, elhagyatott holdon álló létesítményt támad."
+  ],
+  [
+    "event_QUEST_STORE_text",
+    "Követed a kapott útmutatást, és megtalálod a rejtett űrdokkot. A tulajdonos hív: „Üzenetet kaptam, hogy jössz. Idegeneknek általában nem kínálok árut, de most kivételt teszek. Nézz körül.”"
+  ]
+]

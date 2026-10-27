@@ -1,0 +1,406 @@
+[
+  [
+    "pilot_off",
+    "TẮT: KHÔNG NÉ TRÁNH!"
+  ],
+  [
+    "sensors_off",
+    "TẮT: Tầm nhìn hạn chế"
+  ],
+  [
+    "engine_off",
+    "TẮT: KHÔNG NÉ TRÁNH!"
+  ],
+  [
+    "medbay_off",
+    "TẮT: Không thể hồi máu cho thủy thủ"
+  ],
+  [
+    "weapons_off",
+    "TẮT: Không dùng được vũ khí"
+  ],
+  [
+    "drones_off",
+    "TẮT: Drone không hoạt động"
+  ],
+  [
+    "oxygen_off",
+    "TẮT: ÔXY ĐANG CẠN!"
+  ],
+  [
+    "clone_off",
+    "TẮT: Thủy thủ đã chết sẽ mất vĩnh viễn"
+  ],
+  [
+    "shields_off",
+    "TẮT: KHIÊN ĐÃ SẬP!"
+  ],
+  [
+    "clonebay_damaged",
+    " (Nếu sửa, lượng hồi máu sẽ tăng)"
+  ],
+  [
+    "combat_0",
+    "Tăng sát thương của thủy thủ"
+  ],
+  [
+    "repair_0",
+    "Tăng tốc độ sửa chữa"
+  ],
+  [
+    "cloning",
+    "Đang nhân bản..."
+  ],
+  [
+    "power_not_ready",
+    "Chưa sẵn sàng: Năng lực Phong Tỏa đang nạp (xem mức nạp bên trái chân dung)"
+  ],
+  [
+    "crew_skills",
+    "Kỹ năng thủy thủ"
+  ],
+  [
+    "boost_power_speed",
+    "Sức mạnh Liên Hoàn: Nạp nhanh hơn"
+  ],
+  [
+    "boost_power_damage",
+    "Sức mạnh Liên Hoàn: Thêm sát thương"
+  ],
+  [
+    "requires_missiles",
+    "Cần tên lửa"
+  ],
+  [
+    "double_damage",
+    "Sát thương gấp 2 ở phòng không có hệ thống."
+  ],
+  [
+    "chance_of_separator",
+    ", "
+  ],
+  [
+    "chance_of_fire",
+    "Cháy"
+  ],
+  [
+    "chance_of_breach",
+    "Lỗ thủng"
+  ],
+  [
+    "chance_of_stun",
+    "Choáng"
+  ],
+  [
+    "chance_low",
+    "Thấp"
+  ],
+  [
+    "chance_medium",
+    "Vừa"
+  ],
+  [
+    "chance_high",
+    "Cao"
+  ],
+  [
+    "type_beam",
+    "Tia"
+  ],
+  [
+    "type_bomb",
+    "Bom Dịch Chuyển"
+  ],
+  [
+    "type_laser",
+    "Laser"
+  ],
+  [
+    "type_laser_chain",
+    "Laser Liên Hoàn"
+  ],
+  [
+    "type_laser_charge",
+    "Laser Tích Phát"
+  ],
+  [
+    "type_missile",
+    "Tên Lửa"
+  ],
+  [
+    "type_crystal",
+    "Đạn Vật Lý"
+  ],
+  [
+    "type_burst",
+    "Loạt Đạn Tỏa"
+  ],
+  [
+    "type_burst_chain",
+    "Loạt Đạn Tỏa Liên Hoàn"
+  ],
+  [
+    "type_burst_charge",
+    "Loạt Đạn Tỏa Tích Phát"
+  ],
+  [
+    "type_ion",
+    "Ion"
+  ],
+  [
+    "type_ion_chain",
+    "Ion Liên Hoàn"
+  ],
+  [
+    "type_ion_charge",
+    "Ion Tích Phát"
+  ],
+  [
+    "type_ion_effect",
+    "Rút năng lượng và khóa hệ thống"
+  ],
+  [
+    "type_bomb_effect",
+    "Bỏ qua khiên"
+  ],
+  [
+    "type_burst_effect",
+    "Nhắm theo vùng"
+  ],
+  [
+    "type_charge_effect",
+    "Nạp nhiều lần"
+  ],
+  [
+    "type_chain_effect",
+    "Mạnh lên sau các phát bắn liên tiếp"
+  ],
+  [
+    "drone_required",
+    "Cần linh kiện drone để triển khai"
+  ],
+  [
+    "tip_drone_generic",
+    "Mẹo: Cần tiêu thụ một linh kiện drone để kích hoạt, sau đó phải cấp năng lượng liên tục (tương tự vũ khí)."
+  ],
+  [
+    "tip_drone_warning",
+    "Cảnh báo: Bạn chưa có Hệ Thống Drone. Bạn có thể mua tại cửa hàng."
+  ],
+  [
+    "tip_drone_drag",
+    "Mẹo: Hiện ở trong kho hàng. Kéo vào ô trống của Hệ Thống Drone để trang bị drone này."
+  ],
+  [
+    "tip_weapon_drag",
+    "Mẹo: Hiện ở trong kho hàng. Kéo vào ô trống của Hệ Thống Vũ Khí để trang bị vũ khí này."
+  ],
+  [
+    "tip_beams",
+    "Mẹo: Mỗi lớp khiên của địch giảm một điểm sát thương của tia. Ví dụ, tia gây ba sát thương gặp hai lớp khiên sẽ gây một sát thương cho mỗi phòng trúng tia."
+  ],
+  [
+    "tip_missiles",
+    "Mẹo: Tên lửa bỏ qua mọi khiên của địch, nhưng tốn một tên lửa để phóng. Drone phòng thủ địch sẽ bắn hạ tên lửa bay đến."
+  ],
+  [
+    "tip_bombs",
+    "Mẹo: Bom dịch chuyển qua khiên và drone phòng thủ để đến thẳng con tàu. Giống tên lửa, mỗi lần phóng tốn một tên lửa. Bom không bao giờ gây hư hại thân tàu, nhưng có thể gây rối hiệu quả cho thủy thủ và hệ thống. Bạn thậm chí có thể phóng bom vào quân đổ bộ trên chính tàu mình."
+  ],
+  [
+    "tip_ion",
+    "Mẹo: Mỗi điểm sát thương ion rút một thanh năng lượng khỏi hệ thống mục tiêu, rồi khóa hệ thống trong 5 giây, ngăn cấp lại năng lượng. Nếu vũ khí ion trúng khiên, sát thương tự động tác động lên Hệ Thống Khiên."
+  ],
+  [
+    "tip_laser",
+    "Mẹo: Mỗi phát laser bị một lớp khiên chặn lại, bất kể sát thương của laser."
+  ],
+  [
+    "tip_hull",
+    "Mẹo: Vũ khí phá thân tàu gây sát thương gấp đôi khi trúng phòng không có hệ thống hay hệ thống phụ."
+  ],
+  [
+    "tip_charge",
+    "Mẹo: Vũ khí Tích Phát có thể nạp nhiều lần để tăng hỏa lực. Bạn có thể tiết kiệm thời gian và bắn sớm, nhưng khi đó số phát sẵn sàng sẽ ít hơn."
+  ],
+  [
+    "tip_chain_laser",
+    "Mẹo: Laser Liên Hoàn giảm thời gian hồi chiêu mỗi lần bắn. Xem các đèn xanh trên vũ khí để biết nó đã bắn bao nhiêu lần."
+  ],
+  [
+    "tip_chain_ion",
+    "Mẹo: Pháo Ion Liên Hoàn tăng sát thương mỗi lần bắn. Xem các đèn xanh trên vũ khí để biết nó đã bắn bao nhiêu lần."
+  ],
+  [
+    "tip_flak",
+    "Mẹo: Vũ khí Đạn Mảnh nhắm vào một vùng thay vì một phòng. Đổi lại độ chính xác thấp hơn, chúng có hỏa lực và tốc độ cao hơn vũ khí laser tương đương."
+  ],
+  [
+    "tip_crystal",
+    "Mẹo: Vũ khí Pha Lê xuyên qua một lớp khiên. Chỉ khiên cấp 2 trở lên mới chặn được chúng."
+  ],
+  [
+    "tip_combat",
+    "Mẹo: Drone Chiến Đấu cần 1 linh kiện drone để triển khai cho mỗi kẻ địch mới. Chúng sẽ tấn công địch chừng nào còn được cấp năng lượng."
+  ],
+  [
+    "tip_defense",
+    "Mẹo: Drone Phòng Thủ cần 1 linh kiện drone để triển khai ở mỗi địa điểm mới. Chúng sẽ bảo vệ tàu bạn chừng nào còn được cấp năng lượng."
+  ],
+  [
+    "tip_boarding",
+    "Mẹo: Drone Đổ Bộ cần 1 linh kiện drone để triển khai cho mỗi kẻ địch mới. Chúng sẽ lên tàu địch và tấn công chừng nào còn được cấp năng lượng."
+  ],
+  [
+    "tip_crew",
+    "Mẹo: Drone Thủy Thủ cần 1 drone để triển khai, nhưng không cần triển khai lại cho đến khi bị phá hủy. Chúng ở trên tàu và giúp thủy thủ đoàn chừng nào còn được cấp năng lượng."
+  ],
+  [
+    "tip_repair_bomb",
+    "Mẹo: Bom không bao giờ trượt khi nhắm vào tàu mình, nên quả bom này bảo đảm sửa chữa hoàn toàn bất kỳ hệ thống nào của bạn."
+  ],
+  [
+    "tip_heal_bomb",
+    "Mẹo: Nhớ rằng bom có thể trượt tàu địch, nên đừng trông cậy nó sẽ chắc chắn hồi máu cho đội đổ bộ của bạn!"
+  ],
+  [
+    "tip_fire_beam",
+    "Mẹo: Tia Gây Cháy này không gây sát thương thân tàu, nên không xuyên được bất kỳ lớp khiên nào."
+  ],
+  [
+    "tip_crew_beam",
+    "Mẹo: Tia Diệt Sinh Vật này không gây sát thương thân tàu, nên không xuyên được bất kỳ lớp khiên nào. Nó cũng không làm hại drone!"
+  ],
+  [
+    "hack_no_system",
+    "Không có, phải xâm nhập một hệ thống."
+  ],
+  [
+    "hack_oxygen",
+    "Tạm thời rút ôxy khỏi tàu địch."
+  ],
+  [
+    "hack_doors",
+    "Tạm thời biến mọi cửa của địch thành cửa chống nổ thân thiện với người chơi."
+  ],
+  [
+    "hack_shields",
+    "Tạm thời rút năng lượng khỏi khiên địch."
+  ],
+  [
+    "hack_pilot",
+    "Tạm thời giảm né tránh của tàu địch về 0."
+  ],
+  [
+    "hack_engines",
+    "Tạm thời giảm né tránh của tàu địch về 0."
+  ],
+  [
+    "hack_sensors",
+    "Tạm thời tắt cảm biến địch."
+  ],
+  [
+    "hack_medbay",
+    "Tạm thời khiến phòng y tế gây sát thương thay vì hồi máu cho thủy thủ địch."
+  ],
+  [
+    "hack_weapons",
+    "Tạm thời rút mức nạp của vũ khí địch."
+  ],
+  [
+    "hack_drones",
+    "Tạm thời làm drone địch bất động, có khả năng phá hủy chúng."
+  ],
+  [
+    "hack_teleporter",
+    "Tạm thời chiếm quyền điều khiển máy dịch chuyển của địch, đưa thủy thủ trở lại tàu địch."
+  ],
+  [
+    "hack_cloaking",
+    "Tạm thời vô hiệu hóa khả năng tàng hình của địch."
+  ],
+  [
+    "hack_artillery",
+    "Tạm thời đảo ngược quá trình nạp pháo của địch."
+  ],
+  [
+    "hack_battery",
+    "Tạm thời giảm hai đơn vị năng lượng lò phản ứng của địch."
+  ],
+  [
+    "hack_clonebay",
+    "Tạm thời vô hiệu hóa khoang nhân bản, giết những bản sao chờ được tạo."
+  ],
+  [
+    "hack_mind",
+    "Giải phóng mọi cá thể đang bị điều khiển và tạm thời điều khiển tâm trí một đơn vị địch."
+  ],
+  [
+    "hack_hacking",
+    "Tạm thời ngắt và vô hiệu hóa hoạt động xâm nhập của địch."
+  ],
+  [
+    "hack_oxygen_player",
+    "HỆ THỐNG BỊ XÂM NHẬP: ÔXY ĐANG CẠN NHANH."
+  ],
+  [
+    "hack_doors_player",
+    "HỆ THỐNG BỊ XÂM NHẬP: CỬA CẢN TRỞ THỦY THỦ DI CHUYỂN."
+  ],
+  [
+    "hack_shields_player",
+    "HỆ THỐNG BỊ XÂM NHẬP: KHIÊN ĐANG MẤT NĂNG LƯỢNG."
+  ],
+  [
+    "hack_pilot_player",
+    "HỆ THỐNG BỊ XÂM NHẬP: NÉ TRÁNH GIẢM VỀ 0."
+  ],
+  [
+    "hack_engines_player",
+    "HỆ THỐNG BỊ XÂM NHẬP: NÉ TRÁNH GIẢM VỀ 0."
+  ],
+  [
+    "hack_sensors_player",
+    "HỆ THỐNG BỊ XÂM NHẬP: CẢM BIẾN KHÔNG HOẠT ĐỘNG."
+  ],
+  [
+    "hack_medbay_player",
+    "HỆ THỐNG BỊ XÂM NHẬP: PHÒNG Y TẾ GÂY SÁT THƯƠNG CHO THỦY THỦ!"
+  ],
+  [
+    "hack_weapons_player",
+    "HỆ THỐNG BỊ XÂM NHẬP: MỨC NẠP VŨ KHÍ ĐANG GIẢM."
+  ],
+  [
+    "hack_drones_player",
+    "HỆ THỐNG BỊ XÂM NHẬP: DRONE BỊ CHOÁNG VÀ CÓ THỂ NỔ."
+  ],
+  [
+    "hack_teleporter_player",
+    "HỆ THỐNG BỊ XÂM NHẬP: THỦY THỦ PHE TA BỊ ÉP DỊCH CHUYỂN VỀ TÀU."
+  ],
+  [
+    "hack_cloaking_player",
+    "HỆ THỐNG BỊ XÂM NHẬP: HỆ THỐNG TÀNG HÌNH BỊ GIÁN ĐOẠN."
+  ],
+  [
+    "hack_artillery_player",
+    "HỆ THỐNG BỊ XÂM NHẬP: MỨC NẠP PHÁO ĐANG GIẢM NHANH."
+  ],
+  [
+    "hack_battery_player",
+    "HỆ THỐNG BỊ XÂM NHẬP: NĂNG LƯỢNG LÒ PHẢN ỨNG GIẢM 2."
+  ],
+  [
+    "hack_clonebay_player",
+    "HỆ THỐNG BỊ XÂM NHẬP: KHÔNG THỂ TẠO BẢN SAO, THỦY THỦ CÓ THỂ CHẾT!"
+  ],
+  [
+    "hack_mind_player",
+    "HỆ THỐNG BỊ XÂM NHẬP: ĐƠN VỊ PHE TA ĐANG BỊ ĐIỀU KHIỂN!"
+  ],
+  [
+    "hack_hacking_player",
+    "HỆ THỐNG BỊ XÂM NHẬP: HOẠT ĐỘNG XÂM NHẬP TẠM BỊ GIÁN ĐOẠN"
+  ]
+]

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "locale": "sr",
+  "status": "reviewed-bounded-preparation",
+  "supplement": "localization-assets/special-scenes-supplement-001.json",
+  "supplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "glossarySha256": "8c8d7c151c1a1606b9bdc859aabcd7a01d7866e0ec09d100d906ff1293a2cf59",
+  "sourceTopologySha256": "dbc138ff287a228a8a96376b73d02527b4be19a5ccc8c2040821f5a6fcd6a4a1",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "cases": [
+    {
+      "id": "ftl-humanitis-cult-wordplay",
+      "reviewed": true,
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[350]/text()",
+          "alias": "text_NOTHING_LANIUS_6",
+          "source": "You come across a human civilian ship preparing to leave the sector. They message you, \"We're getting out of here! There was some cult rambling about the spreading of the disease, Humanitis. They forcefully boarded our ship and tried to open all of our airlocks, shouting, \"Be purged!\" Is nowhere safe anymore?\"",
+          "sourceSha256": "41e63ba201abf037150b315c397266f1c48298cc8da967732080455cbdc8ad15",
+          "target": "Наилазите на цивилни брод са људском посадом који се спрема да напусти сектор. Шаљу вам поруку: „Бежимо одавде! Нека секта је бунцала о ширењу болести зване човекитис. Насилно су се укрцали на наш брод и покушали да отворе све наше ваздушне коморе, вичући: 'Будите прочишћени!' Зар више нигде није безбедно?“"
+        }
+      ],
+      "authoredPairs": "localization/sr/preparation/supplement-001-pairs.json",
+      "understandingAndEffect": "човекитис combines човек (Human species) with the Serbian disease suffix -итис. It is a cult accusation quoted by the civilian victims, not a narrator-confirmed diagnosis. The cult forcibly boards and attempts to open every airlock; the actions are not reversed or completed.",
+      "identityAndAdapterContract": "Display-only text_NOTHING_LANIUS_6, selected by textList NOTHING_LANIUS in data/dlcEvents_anaerobic.xml. Existing byte-span XML display replacement; no new input/comparison/lookup key or control edit. All original controls preserved. Supplement target remains in private preparation pairs until the primary 13-case gate permits ordinary-ID batches.",
+      "contextRoots": [
+        {
+          "id": "data/dlcEvents_anaerobic.xml#/FTL[1]/textList[3]",
+          "contextXml": "<textList name=\"NOTHING_LANIUS\">\n\t<text id=\"text_NOTHING_LANIUS_1\" />\n\t<text id=\"text_NOTHING_LANIUS_2\" />\n\t<text id=\"text_NOTHING_LANIUS_3\" />\n\t<text id=\"text_NOTHING_LANIUS_4\" />\n\t<text id=\"text_NOTHING_LANIUS_5\" />\n\n\n\t<text id=\"text_NOTHING_LANIUS_6\" />\n\t<text id=\"text_NOTHING_LANIUS_1\" />\n\t<text id=\"text_NOTHING_LANIUS_2\" />\n\n</textList>\n\n\n"
+        }
+      ],
+      "positiveAcceptance": "Read the full accepted paragraph: quoted sect claim names човекитис; Human victims, cult aggression, attempted opening and све наше ваздушне коморе remain explicit.",
+      "negativeAcceptance": "Reject plain disease without Human wordplay, a real diagnosis, victims boarding the cult, opened rather than attempted, or omission of all airlocks.",
+      "runtimeStatus": "not-run"
+    }
+  ],
+  "mandatoryAdditionalIds": [
+    "data/text_events.xml#/FTL[1]/text[350]/text()",
+    "data/text_events.xml#/FTL[1]/text[1585]/text()",
+    "data/text_events.xml#/FTL[1]/text[1586]/text()",
+    "data/text_events.xml#/FTL[1]/text[1587]/text()",
+    "data/text_events.xml#/FTL[1]/text[1588]/text()",
+    "data/text_events.xml#/FTL[1]/text[1589]/text()",
+    "data/text_events.xml#/FTL[1]/text[1590]/text()",
+    "data/text_events.xml#/FTL[1]/text[1591]/text()"
+  ],
+  "sourceFindingDisposition": "TH-SOURCE-001 adjudicated in shared supplement: preserve English delay wording and untouched modifyPursuit signs; native interpretation/reachability unverified. No owner decision remains on that finding.",
+  "futureReviewPacket": "Include this decision file, supplementary registry and their hashes in next immutable independent packet and eventual ZIP.",
+  "reviewBoundary": "Author wording review only, not full corpus semantic coverage or independent acceptance."
+}

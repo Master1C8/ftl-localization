@@ -1,0 +1,146 @@
+[
+  [
+    "event_LANIUS_DESTROYED_4_text",
+    "Meli inalipuka, ikifichua shehena yao ya metali isiyochakatwa. Unakusanya kiasi kikubwa cha vyuma chakavu."
+  ],
+  [
+    "event_LANIUS_DISTRESS_EMPTY_text",
+    "Unafika mahali pa ishara ya kuomba msaada ukiwa tayari kwa pambano, lakini kwa mtazamo wa kwanza hakuna chochote kabisa. Ishara inatoka kwenye satelaiti ndogo ya plastiki inayozunguka mwezi. Ujumbe unaojirudia unaeleza jinsi walowezi walivyoondoka eneo hili hivi karibuni kutokana na tishio la Lanius. Hupati dalili nyingine zozote za makazi karibu."
+  ],
+  [
+    "event_LANIUS_DISTRESS_TOOLATE_text",
+    "Unapofika kwenye kinara, unajaribu upesi kutafuta chanzo cha mwito wa kuomba msaada. Unapotafuta, ishara inazimika. Ndipo unapoona kundi dogo la meli za wakusanyaji wa mabaki likifyonza mabaki ya pambano kubwa lililo karibu. Huwezi kuacha kujiuliza ishara ya kuomba msaada ilitoka wapi, lakini unaamua kutohatarisha kuwashinikiza wenye meli hizo."
+  ],
+  [
+    "event_LANIUS_DISTRESS_TRAP_text",
+    "Umechelewa sana - chochote kilichokuwa kikitoa ishara ya kuomba msaada katika mfumo huu kiliivutia meli ya Lanius pamoja na yako. Baada ya kumaliza kufyonza shabaha yao ya awali, Lanius wanaielekea meli yako."
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_c1_choice",
+    "Changanua meli kutafuta viumbe hai."
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_c1_text",
+    "Unapochanganua meli, masafa ya uchanganuzi yanawaamsha wahudumu wa Lanius kutoka usingizi wa muda mrefu - na wana njaa ya malighafi!"
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_c2_choice",
+    "Washa silaha ili kushambulia."
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_c3_choice",
+    "Chunguza meli."
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_text",
+    "Umegundua meli ya Lanius inayoelea bila kuendeshwa katika sekta hii. Ganda halijaharibika, na inaonekana imezimwa."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c1_choice",
+    "Ipuuze meli."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c2_choice",
+    "(Mhudumu wa Lanius) Mtume mhudumu wa Lanius kuipora meli rasilimali."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c2_text",
+    "Mhudumu wako anafanikiwa kukusanya rasilimali fulani bila kuwaamsha wahudumu waliolala usingizi wa muda mrefu."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c3_choice",
+    "Endesha kwa uangalifu kuizunguka meli na kuondoa vifaa vyovyote unavyoweza kwenye ganda."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c4_choice",
+    "(Uendeshaji wa Kiwango cha Juu) Washa uendeshaji otomatiki ili kuondoa vifaa vya meli kwa usalama."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c4_text",
+    "Kompyuta inalinganisha mzunguko na kasi ya meli inayolengwa, na unatumia nafasi hiyo kukusanya vyuma chakavu vyovyote vilivyobaki unavyoweza bila kuwaamsha wahudumu wa Lanius. Unapata mavuno mazuri sana!"
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_text",
+    "Meli inaonekana kuwa katika hali ya usingizi. Huenda kuna Lanius ndani, lakini wanaweza kuwa wamelala usingizi wa muda mrefu hadi meli ifike katika masafa ya vifaa vipya."
+  ],
+  [
+    "event_LANIUS_DORMANT_PILOT_1_text",
+    "Unapoelea kuelekea meli, ujuzi wako wa uendeshaji unashindwa kutimiza nia yako - meli ya Lanius inawaka, ikiwa na njaa ya malighafi!"
+  ],
+  [
+    "event_LANIUS_DORMANT_PILOT_2_text",
+    "Kwa shida, unafanikiwa kuondoa baadhi ya tabaka za ganda kabla ya kulazimika kurudi nyuma ili kuepuka hatari ya kugongana."
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_1_text",
+    "Unawasha silaha zako, na meli ya Lanius inaitikia kwa kufanya vivyo hivyo! Jiandae kwa pambano."
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_2_c1_choice",
+    "Chunguza meli."
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_2_c2_choice",
+    "Iangamize na kuikusanya kuwa vyuma chakavu."
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_2_c2_text",
+    "Mara tu unapofunga shabaha ya silaha zako kwenye meli yao, inaamka... bila shaka walikuwa wamelala usingizi wa muda mrefu na wameamshwa na hatari!"
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_2_text",
+    "Unawasha silaha zako, lakini hupati mwitikio."
+  ],
+  [
+    "event_LANIUS_ESCAPE_1_text",
+    "Meli ya Lanius inaanza kuandaa injini yake ya FTL kwa mruko. Inaonekana hawataki kupigana tena."
+  ],
+  [
+    "event_LANIUS_ESCAPE_2_text",
+    "Vichanganuzi vinaonyesha kwamba meli ya Lanius inajiandaa kuruka. Usiwaache watoroke!"
+  ],
+  [
+    "event_LANIUS_FIGHT_ASTEROID_text",
+    "Kinara hiki kinaonekana kuwekwa ndani ya eneo la asteroidi ili kufikia makazi ya uchimbaji madini. Hata hivyo, nusu ya makazi hayo imevunjwavunjwa na wakusanyaji kadhaa wa mabaki wa Lanius. Meli yao ya kijeshi ya ulinzi inakuja kukufukuza."
+  ],
+  [
+    "event_LANIUS_FIGHT_PULSAR_text",
+    "Inaonekana kuna aina fulani ya kituo cha utafiti karibu na pulsari, ingawa ni vigumu kutambua kwa sababu sehemu yake imeyeyushwa. Meli ya Lanius iliyokuwa ikiishughulikia inakuja kukuzuia, bila kutambua kabisa tishio la mipigo ya sumakuumeme."
+  ],
+  [
+    "event_LANIUS_FREE_STUFF_text",
+    "Unakuta meli ya Lanius iliyoharibika vibaya. Inaondoka kwa mruko mara tu inapokuona. Unapotazama eneo hilo, unagundua meli kadhaa otomatiki za Waasi zilizoangamizwa. Bila shaka lilikuwa pambano kali. Unakusanya mabaki kuwa vyuma chakavu."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_END_text",
+    "Inaonekana Lanius hawakuvutiwa na akiba ya mafuta ya kituoni, na mafuta mengi bado yapo. Unachukua kiasi ambacho meli yako inaweza kubeba na kujiandaa kuruka kwenda kinara kinachofuata."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_1_text",
+    "Ghafla dashibodi ya meli yako inawaka maonyo - tundu la ganda! Lanius walikuwa kwenye jukwaa na sasa wako ndani ya meli yako. Meli ya kivita iliyokuwa imejificha inaonekana!"
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_2_text",
+    "Kile kilichoonekana kuwa pumziko fupi kinageuka mtego wa Lanius... onyo la kwanza ni mlipuko kutoka kwenye chumba chako cha injini, ukifuatiwa muda mfupi baadaye na ugunduzi wa meli ya Lanius katika masafa ya vihisi!"
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_c2_choice",
+    "(Vihisi Vilivyoboreshwa) Fanya uchanganuzi mwingine kwa unyeti wa juu kabisa."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_c2_text",
+    "Unafanya uchanganuzi wa ziada ulioelekezwa kwa makini zaidi na kugundua kwamba mojawapo ya majukwaa saidizi ya kujazia mafuta lina mafuta ambayo hayajachukuliwa."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_c3_choice",
+    "(Vihisi vya Kiwango cha Juu) Fanya uchanganuzi mwingine kwa unyeti wa juu kabisa."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_c3_text",
+    "Unafanya uchanganuzi wa ziada ulioelekezwa kwa makini zaidi na kugundua kwamba mojawapo ya majukwaa saidizi ya kujazia mafuta lina mafuta na vipuri vya droni ambavyo havijachukuliwa."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_text",
+    "Hakuna anayejibu miito yako. Unafanya uchanganuzi na kugundua kwamba kituo kimetelekezwa hivi karibuni, bila shaka kutokana na tishio la Lanius. Unamaliza akiba yao ya mafuta kabla ya kuondoka."
+  ]
+]

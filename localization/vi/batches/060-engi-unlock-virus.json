@@ -1,0 +1,250 @@
+[
+  [
+    "event_ENGI_UNLOCK_1_c1_choice",
+    "Nhắn hỏi xem bạn có thể giúp không."
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c1_text",
+    "Hơi sửng sốt trước câu hỏi, người đứng đầu nhanh chóng đáp: \"Từ chối đề nghị với lòng biết ơn và lời xin lỗi. Chủ đề thảo luận là chuyện riêng, không liên quan Liên Bang.\""
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c2_choice",
+    "Phớt lờ và đi tiếp."
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c2_text",
+    "Trong lúc chuẩn bị nhảy, bạn không khỏi thắc mắc họ đã bàn chuyện gì."
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c3_c1_c1_c1_choice",
+    "Đồng ý."
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c3_c1_c1_text",
+    "\"Tuy nhiên, đã theo dấu tàu thứ hai đến căn cứ khác. Muốn tính xác suất nhưng dữ liệu không đủ. Không thể mạo hiểm gây xung đột công khai giữa Quân Nổi Dậy và Engi. Cũng cần thời gian huy động tàu quân sự. Hỗ trợ tìm công nghệ?\""
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c3_c1_choice",
+    "Đề nghị giúp đỡ."
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c3_c1_text",
+    "\"Công nghệ bí mật bị Bọ Ngựa đánh cắp. Ngầm cho thấy liên hệ với Quân Nổi Dậy. Ngầm. Đã theo dấu Bọ Ngựa đến căn cứ bí mật của Quân Nổi Dậy, đang tải tọa độ.\""
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c3_choice",
+    "(Thủy Thủ Engi) Nhờ thủy thủ Engi liên lạc với họ."
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c3_text",
+    "Thủy thủ của bạn đồng bộ với thiết bị liên lạc để nói chuyện trực tiếp với họ. Bạn đề nghị giúp đỡ và tóm tắt nhiệm vụ của tàu. Họ đáp: \"Mục tiêu của chúng ta có yếu tố tương đồng. Tuy nhiên, không thể tiết lộ tất cả, cần giữ bí mật.\""
+  ],
+  [
+    "event_ENGI_UNLOCK_1_text",
+    "Bạn đến gần một đội tàu dân sự Engi nhỏ. Chỉ cần giải mã và phiên dịch tần số liên lạc, bạn biết họ đang bàn bạc cuống quýt về chuyện gì đó rõ ràng khiến họ lo lắng."
+  ],
+  [
+    "event_ENGI_UNLOCK_2FAKE_SURRENDER_c1_c1_choice",
+    "Thả họ đi."
+  ],
+  [
+    "event_ENGI_UNLOCK_2FAKE_SURRENDER_c1_c2_choice",
+    "Phớt lờ hắn và tấn công."
+  ],
+  [
+    "event_ENGI_UNLOCK_2FAKE_SURRENDER_c1_c2_text",
+    "\"Không, khoan...\" Bạn ngắt đường truyền và tiếp tục tấn công."
+  ],
+  [
+    "event_ENGI_UNLOCK_2FAKE_SURRENDER_c1_choice",
+    "Đòi thông tin về công nghệ bị đánh cắp."
+  ],
+  [
+    "event_ENGI_UNLOCK_2FAKE_SURRENDER_c1_text",
+    "\"À, ra đó là thứ ngươi muốn. Tiếc quá, ngươi bám nhầm tàu rồi. Sứ đoàn đi qua đây là giả, để lừa lũ ngốc như ngươi. Giờ thả bọn ta đi!\""
+  ],
+  [
+    "event_ENGI_UNLOCK_2FAKE_SURRENDER_text",
+    "\"Dừng lại! Tôi không muốn chết ở đây.\""
+  ],
+  [
+    "event_ENGI_UNLOCK_2FAKE_text",
+    "Bạn đến một trong các căn cứ Quân Nổi Dậy mà Engi đã nói tới. Có vẻ nó bị bỏ hoang, trừ một tàu trinh sát. Có lẽ bạn có thể moi thông tin từ chúng."
+  ],
+  [
+    "event_ENGI_UNLOCK_2REAL_SURRENDER_c1_c1_choice",
+    "Thả họ đi."
+  ],
+  [
+    "event_ENGI_UNLOCK_2REAL_SURRENDER_c1_c1_text",
+    "Bạn soạn thông điệp FTL chứa tọa độ để gửi cho Engi rồi chuẩn bị nhảy."
+  ],
+  [
+    "event_ENGI_UNLOCK_2REAL_SURRENDER_c1_choice",
+    "Đòi thông tin về công nghệ bị đánh cắp."
+  ],
+  [
+    "event_ENGI_UNLOCK_2REAL_SURRENDER_c1_text",
+    "\"Tất nhiên, đó là lý do bạn đến đây. Đúng, họ đã đi qua, nhưng tôi không liên quan, cũng chẳng biết họ chở gì. Tôi sẽ truyền tọa độ. Giờ hãy thả chúng tôi đi...\""
+  ],
+  [
+    "event_ENGI_UNLOCK_2REAL_SURRENDER_text",
+    "\"Dừng lại! Chuyện này không đáng để mất mạng...\""
+  ],
+  [
+    "event_ENGI_UNLOCK_2REAL_text",
+    "Bạn đến một trong các căn cứ Quân Nổi Dậy mà Engi đã nói tới. Có vẻ nó bị bỏ hoang, trừ một tàu trinh sát. Có lẽ bạn có thể moi thông tin từ chúng."
+  ],
+  [
+    "event_ENGI_UNLOCK_3_text",
+    "Cuối cùng bạn đã đuổi kịp những tàu mình săn tìm. Một tàu hàng to bằng nhà chứa tàu được một số tàu Bọ Ngựa hộ tống. Khi bạn đang cân nhắc lại cuộc tấn công, một phi đội tàu Engi mang phù hiệu hải tặc nhảy đến hỗ trợ. Bạn chuẩn bị đánh Bọ Ngựa, nhưng kết quả quét cho thấy thủy thủ trên tàu lại là Quân Nổi Dậy!"
+  ],
+  [
+    "event_ENGI_UNLOCK_4_c1_c1_choice",
+    "Truyền tọa độ bộ chỉ huy Liên Bang."
+  ],
+  [
+    "event_ENGI_UNLOCK_4_c1_c1_text",
+    "\"Thỏa đáng. Chuyển giao công nghệ sẽ giúp sự nghiệp Liên Bang. Chỉ cảm ơn là không đủ. Bắt đầu sửa tàu và đền đáp.\" Thủy thủ đoàn của họ mang tới một thiết bị bổ trợ tiên tiến để lắp đặt, nhưng bạn vui hơn khi biết Liên Bang sẽ có kho vũ khí tốt hơn."
+  ],
+  [
+    "event_ENGI_UNLOCK_4_c1_choice",
+    "Hỏi về những tàu Bọ Ngựa."
+  ],
+  [
+    "event_ENGI_UNLOCK_4_c1_text",
+    "\"Có lẽ là mưu của Quân Nổi Dậy nhằm tránh vi phạm hiệp ước không xâm lược với Engi. Xác suất 97.56 phần trăm. Nhiệm vụ của bạn là hỗ trợ hạm đội Liên Bang cuối cùng, đúng không? Tọa độ?\""
+  ],
+  [
+    "event_ENGI_UNLOCK_4_text",
+    "Các Engi thắng trận, chỉ chịu tổn thất nhỏ. Họ nhắn: \"Dự án X-ME56 do bộ phận nghiên cứu quân sự Liên Bang đặt hàng. Tuần dương hạm tàng hình tiên tiến. Dự án hoàn thành trong cuộc nổi dậy. Không thể nối lại liên lạc với bộ chỉ huy quân sự Liên Bang.\""
+  ],
+  [
+    "event_ENGI_VIRUS_REBORN_text",
+    "Bạn ngạc nhiên khi thành viên thủy thủ đoàn Engi tái tạo hình dạng. Dường như virus đã tái cấu trúc, đổi mục đích và lập trình lại vật chủ Engi, rồi muốn đi cùng bạn... và có vẻ nó đã học được rất nhiều trong thời gian trên tàu."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c1_choice",
+    "Khoan đã! Để chúng tôi thử làm sạch mã hệ thống!"
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c1_text",
+    "Xóa sạch lõi động cơ và khiên cũng vô ích... cuối cùng bạn nhốt được virus trong hệ thống vũ khí để xóa nó, nhưng chưa kịp làm thì các Engi mất kiên nhẫn và tấn công!"
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c2_choice",
+    "Tấn công tàu Engi!"
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c2_text",
+    "Mặc xác Engi, không ai được đe dọa tàu bạn. Bạn chuẩn bị chiến đấu!"
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c3_c1_text",
+    "Các Engi cảm ơn bạn đã xóa virus rồi nhảy đi. Họ tặng một thiết bị bổ trợ tàu độc đáo làm phần thưởng."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c3_choice",
+    "(Hệ Thống Xâm Nhập) Cô lập và cách ly virus."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c3_text",
+    "Mất khá lâu vì virus rất khó bắt, nhưng cuối cùng bạn giam nó trong một hệ thống phụ vô dụng, nơi nó cuống cuồng bắt đầu tính toán lời lăng mạ bạn. Bạn phóng hệ thống đó ra khỏi tàu rồi dùng vũ khí bịt miệng tên tội phạm nhị phân nhỏ bé."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c4_c1_text",
+    "Sau vài phút, virus \"giác ngộ\" và hòa nhập tích cực với xã hội máy tính trên tàu, sửa thân tàu và cố tối ưu hóa lò phản ứng của bạn."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c4_choice",
+    "(Xâm Nhập Cải Tiến) Lập trình lại virus."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c4_text",
+    "Bạn bắt đầu kết nối với virus và tối ưu hóa các chương trình sửa chữa cùng lòng thiện chí của nó."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c5_choice",
+    "(Xâm Nhập Tiên Tiến) Lập trình lại virus."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c6_choice",
+    "(Thủy Thủ Lanius) Thủy thủ Lanius của bạn ra hiệu cuống quýt."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c6_text",
+    "Lạ thay, Lanius có vẻ biết virus đang ở máy tính nào và bắt đầu... tiêu hóa thiết bị đầu cuối. Ôxy phụt ra, rồi tàu Engi ngắt điện vũ khí vì không còn phát hiện virus trên tàu bạn. Các Engi gửi ít linh kiện để sửa máy tính hư hỏng, cùng một thiết bị bổ trợ tàu độc đáo làm phần thưởng diệt virus."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c7_c0_clone",
+    "Có vẻ virus đã phá khả năng hồi sinh thành viên thủy thủ đoàn đã mất của khoang nhân bản!"
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c7_choice",
+    "(Thủy Thủ Engi) Nhờ thủy thủ Engi đàm phán với tàu Engi."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c7_text",
+    "Khi Engi cố liên lạc với con tàu để đàm phán, thủy thủ Engi của bạn bỗng tan thành các robot nano: virus lại sát hại thêm một mạng! Phát hiện hoạt động trên tàu bạn, tàu Engi khai hỏa!"
+  ],
+  [
+    "event_ENGI_VIRUS_c1_text",
+    "Họ khăng khăng phải phá hủy tàu bạn để ngăn virus trốn thoát!"
+  ],
+  [
+    "event_ENGI_VIRUS_text",
+    "Các Engi chờ bạn tại điểm hiệu, vũ khí đã bật! Họ giải thích rằng trên tàu bạn có một virus máy tính bị truy nã vì các hành vi thù địch với Engi: nhiều tội gây rối nhị phân, phân rã nano và can thiệp biến số."
+  ],
+  [
+    "ship_ENGI_VIRUS_SHIP_ALT_deadCrew_text",
+    "Tất cả Engi đã chết, bạn lấy những gì có thể rồi chuẩn bị nhảy đi."
+  ],
+  [
+    "ship_ENGI_VIRUS_SHIP_ALT_destroyed_text",
+    "Con tàu đã bị phá hủy, bạn thu hồi phế liệu rồi chuẩn bị nhảy đi."
+  ],
+  [
+    "ship_ENGI_VIRUS_SHIP_deadCrew_text",
+    "Thủy thủ đoàn Engi đã chết, bạn phát hiện virus rời tàu mình và biến mất đâu đó trong các hệ thống của tàu Engi. Có lẽ nó sẽ lây nhiễm bất cứ tàu Engi nào đi ngang tiếp theo, nhưng nhiệm vụ quá quan trọng để bạn mạo hiểm tái nhiễm nhằm ngăn nó."
+  ],
+  [
+    "ship_ENGI_VIRUS_SHIP_destroyed_text",
+    "Con tàu đã bị phá hủy, bạn phát hiện virus rời tàu mình và biến mất đâu đó trong các hệ thống của xác tàu. Có lẽ nó sẽ lây nhiễm bất cứ tàu Engi nào đi ngang tiếp theo, nhưng nhiệm vụ quá quan trọng để bạn mạo hiểm tái nhiễm nhằm ngăn nó."
+  ],
+  [
+    "ship_MANTIS_ENGI_UNLOCK_3_deadCrew_text",
+    "Bạn tháo lấy những gì có thể rồi liên lạc với các tàu Engi."
+  ],
+  [
+    "ship_REBEL_ENGI_UNLOCK_2FAKE_deadCrew_text",
+    "Tìm nhanh trong nhật ký liên lạc, bạn thấy công nghệ mình tìm chưa từng đi qua căn cứ này... Hẳn đây là mồi nhử! Bạn tháo lấy những gì có thể rồi chuẩn bị nhảy."
+  ],
+  [
+    "ship_REBEL_ENGI_UNLOCK_2FAKE_destroyed_text",
+    "Bạn thu nhặt những gì có thể từ các mảnh vỡ."
+  ],
+  [
+    "ship_REBEL_ENGI_UNLOCK_2FAKE_escape_text",
+    "Ngay khi thấy bạn, chúng cấp điện cho động cơ để nhảy đi. Chặn chúng lại!"
+  ],
+  [
+    "ship_REBEL_ENGI_UNLOCK_2FAKE_gotaway_text",
+    "Con tàu đã đi mất, bạn lục soát căn cứ bỏ hoang để tìm dấu vết về đích đến của chúng nhưng không thấy gì."
+  ],
+  [
+    "ship_REBEL_ENGI_UNLOCK_2REAL_deadCrew_text",
+    "Khi thủy thủ đoàn của chúng đã chết, bạn quét nhật ký để tìm thông tin về sứ đoàn. May mắn thay! Có vẻ những tàu khớp mô tả bọn trộm đã đi qua đây cách đó không lâu. Bạn tháo lấy đồ trên tàu rồi chuẩn bị truy đuổi."
+  ],
+  [
+    "ship_REBEL_ENGI_UNLOCK_2REAL_destroyed_text",
+    "Bạn thu nhặt những gì có thể từ các mảnh vỡ."
+  ],
+  [
+    "ship_REBEL_ENGI_UNLOCK_2REAL_escape_text",
+    "Ngay khi thấy bạn, chúng cấp điện cho động cơ để nhảy đi. Chặn chúng lại!"
+  ],
+  [
+    "ship_REBEL_ENGI_UNLOCK_2REAL_gotaway_text",
+    "Con tàu đã đi mất, bạn lục soát căn cứ bỏ hoang để tìm dấu vết về đích đến của chúng nhưng không thấy gì."
+  ]
+]

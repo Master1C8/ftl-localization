@@ -1,0 +1,134 @@
+[
+  [
+    "text_QUEST_ESCORT_TEXT_1",
+    "Kis idő múlva üzenet érkezik: „Üdv. Remélem, nem zavarok, de kísérőt keresek egy közeli rendszerbe. Ez a térség meglehetősen veszélyes, és a hajónk nincs jól felfegyverezve.”"
+  ],
+  [
+    "text_QUEST_ESCORT_TEXT_2",
+    "Egyetlen hajó van ennél a jeladónál. Hívnak: „Igazán elkelne egy kis segítség. Az FTL-navigációs rendszerünk tönkrement. Segítenél eljutni egy közeli állomásra, ahol rendbe tudnak minket hozni?”"
+  ],
+  [
+    "text_QUEST_ESCORT_TEXT_3",
+    "„Üdv” – szólal meg a kommunikátorodban egy közeli hajó hívása. „A fegyverrendszereink hibásak, és túlságosan félünk a kalózoktól ahhoz, hogy segítség nélkül utazzunk haza. El tudsz kísérni minket?”"
+  ],
+  [
+    "text_REBEL_VS_FEDERATION_1",
+    "A jeladóhoz érve vészhívást észlelsz. A helyi vizsgálatok szerint egy lázadó felderítő egy föderációs szállítóhajót támad!"
+  ],
+  [
+    "text_REBEL_VS_FEDERATION_2",
+    "Azonnal észreveszel egy lázadó hajót, amely egy civil szállítóhajónak tűnő járművet üldöz. Közben viszont beszélgetést fogsz egy titkosított föderációs csatornán... Az a szállítóhajó föderációs lojalistákat visz!"
+  ],
+  [
+    "text_REBEL_VS_FEDERATION_3",
+    "Érzékelőid vészhívást fognak egy titkosított föderációs csatornán. Végül megtalálsz egy föderációs felderítőt, amelyet egy lázadó harci hajó üldöz!"
+  ],
+  [
+    "text_STORE_TEXT_1",
+    "Egy hajómérnök kis boltot nyitott itt."
+  ],
+  [
+    "text_STORE_TEXT_2",
+    "Titokzatos idegen hajók csoportja vesz körül. Hívnak, és láthatóan értékes technológiákat kínálnak eladásra."
+  ],
+  [
+    "text_STORE_TEXT_3",
+    "Egy közeli bolygóról érkező adás egy lenti előőrsről tájékoztat, amely készleteket kínál az utazóknak. Leküldesz egy csapatot, hogy nézzenek körül."
+  ],
+  [
+    "text_STORE_TEXT_4",
+    "Az itteni űrállomáson egy vándorkereskedő megmutatja a portékáját."
+  ],
+  [
+    "text_STORE_TEXT_5",
+    "Rajtad kívül csak egy hajó van ennél a jeladónál, és súlyos sérülések látszanak rajta. Üzenet érkezik a konzolodra: „Üdv, utazó. Egy kalózbanda megbénította a hajónkat, és most kénytelenek vagyunk eladni a megmaradt értékes felszerelésünket, hogy megszerezzük a hazajutáshoz szükséges készleteket.”"
+  ],
+  [
+    "text_TRADER_CIV_1",
+    "Egy csendes űrkikötőbe érkezel, ahol egy másik bent álló hajó azonnal hív egy „soha vissza nem térő ajánlattal”!"
+  ],
+  [
+    "text_TRADER_CIV_2",
+    "Egy nyüzsgő civil szektorba ugrasz. Miközben az FTL-hajtómű feltöltődésére vársz, végigpásztázod a különféle reklámcsatornákat, és felkelti az érdeklődésedet egy szürkepiaci hajóépítő."
+  ],
+  [
+    "text_TRADER_CIV_3",
+    "Amint megérkezel a jeladóhoz, hajódat a közeli kereskedők reklámadásai árasztják el. Találomra kiválasztasz egyet, hogy alaposabban megnézd."
+  ],
+  [
+    "text_TRADER_CIV_4",
+    "A kietlen környék ellenére egy kereskedő boltot nyitott ennél a jeladónál. Előadja az ajánlatát."
+  ],
+  [
+    "text_TRADER_CIV_5",
+    "A jeladó környéke első pillantásra roncstelepnek tűnik. Közelebbről kiderül, hogy valójában egy rozoga piac. Egy kereskedő ajánlata felkelti a figyelmedet."
+  ],
+  [
+    "text_TRADER_CIV_6",
+    "Egy zálogos boltot nyitott ennél az eldugott jeladónál. Talán kínál valamit, amit érdemes megnézni."
+  ],
+  [
+    "text_TRAP_BEACON_TEXT_1",
+    "Megérkezel a jeladóhoz, és azonnal észlelsz egy kalózhajót. Úgy tűnik, ez a vészjeladó csapda volt!"
+  ],
+  [
+    "text_TRAP_BEACON_TEXT_2",
+    "„Haha! Tudtam, hogy valaki belesétál az aljas csapdánkba!” Úgy tűnik, ez a vészjeladó csak csali volt egy kalózrajtaütéshez."
+  ],
+  [
+    "text_TRAP_BEACON_TEXT_3",
+    "Pilótafülkédben figyelmeztető jelzések villannak fel. Egy közeli hajó célba vett. A vészhívás csali volt, hogy gyanútlan hajókat vonzzon lőtávolságba. Harcra készülsz."
+  ],
+  [
+    "text_TRAP_BEACON_TEXT_4",
+    "Amint a vészjelhez érsz, lövések indulnak a hajód felé. Csapda!"
+  ],
+  [
+    "event_BOSS_AUTOMATED_text",
+    "Úgy tűnik, ezt a hajót fejlett MI-rendszerrel is felszerelték. Most, hogy a legénység halott, átvette az irányítást!"
+  ],
+  [
+    "event_BOSS_DESTROYED_c1_text",
+    "Köszönjük a játékot! Ne feledd, ez még béta, és nem készítettünk kielégítő befejezést a játékhoz. Látogass el a fórumunkra, adj visszajelzést, és tudasd velünk, hogy végigvitted. Köszönjük!"
+  ],
+  [
+    "event_BOSS_DESTROYED_text",
+    "Robbanása megrázza a hajódat, te pedig megkönnyebbülten beleremegsz. Megcsináltad. A Föderáció megmenekült...."
+  ],
+  [
+    "event_BOSS_ESCAPED_text",
+    "Épp amikor végre fölénybe kerülsz, sikerül FTL-ugrást végrehajtania. Folytatnod kell a támadást!"
+  ],
+  [
+    "event_BOSS_SCOUT_RESCUE_LIST_1_text",
+    "A megmentettek főként a konfliktus menekültjei voltak. Őszinte hálájukat fejezik ki."
+  ],
+  [
+    "event_BOSS_SCOUT_RESCUE_LIST_2_text",
+    "Hívás érkezik: „Köszönjük! Nem sok, de néhány sérülést kijavíthatunk, mielőtt beleugrasz a háborúba. Sok szerencsét!”"
+  ],
+  [
+    "event_BOSS_SCOUT_RESCUE_LIST_3_text",
+    "A túlélők üzennek: „Köszönjük a támogatást, nem tudom, meddig bírtuk volna még. Fogadj némi készletet, nekünk ezen a ponton már valószínűleg nem lesz rá szükségünk.”"
+  ],
+  [
+    "event_BOSS_SCOUT_RESCUE_c1_choice",
+    "Készülj harcra a lázadó hajóval!"
+  ],
+  [
+    "event_BOSS_SCOUT_RESCUE_c1_text",
+    "Elindulsz, hogy elfogd."
+  ],
+  [
+    "event_BOSS_SCOUT_RESCUE_c2_choice",
+    "Nincs idő, készülj ugrásra."
+  ],
+  [
+    "event_BOSS_SCOUT_RESCUE_c2_text",
+    "Megpróbálod kizárni a háború borzalmait, és a küldetésedre összpontosítani."
+  ],
+  [
+    "event_BOSS_TEXT_1_text",
+    "Eljött a pillanat... A lázadó zászlóshajó. Ha sikerül elpusztítanod ezt a szörnyeteget, a föderációs flottának esélye lesz a túlélésre. Nincs visszaút!"
+  ]
+]

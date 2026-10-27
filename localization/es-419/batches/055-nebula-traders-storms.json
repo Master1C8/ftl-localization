@@ -1,0 +1,242 @@
+[
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_2_text",
+    "Apagas los sistemas no esenciales y te adentras en la nube. La nave nunca te detectó."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_3_text",
+    "La nave te avista y te persigue. Tras unas maniobras rápidas, logras perder a tus perseguidores entre las nubes. Sin embargo, supones que avisaron a la flota de tu posición."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_c1_choice",
+    "Atacar a la nave."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_c2_choice",
+    "Intentar mantenerte a cubierto."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_c3_choice",
+    "(Camuflaje) Activarlo para permanecer a cubierto."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_c3_text",
+    "Usas tu sistema de camuflaje para adentrarte en la nebulosa sin que te detecten."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_text",
+    "Tu nave aparece bastante lejos de la baliza. Ves una nave rebelde esperando cerca, sin duda apostada allí para buscarte."
+  ],
+  [
+    "event_NEBULA_ROCK_RACIST_c1_choice",
+    "Marcharte."
+  ],
+  [
+    "event_NEBULA_ROCK_RACIST_c2_choice",
+    "¿Repugnante? ¡Activar las armas!"
+  ],
+  [
+    "event_NEBULA_ROCK_RACIST_c3_choice",
+    "(Tripulante roca) Ofrecer guiarlos para salir de la nebulosa."
+  ],
+  [
+    "event_NEBULA_ROCK_RACIST_c3_text",
+    "Los roca te ceden a regañadientes el control de su timón y los conduces a una parte menos densa de la nebulosa. No saben qué pensar, pero aun así te transfieren algunos suministros."
+  ],
+  [
+    "event_NEBULA_ROCK_RACIST_text",
+    "Un transporte blindado roca cercano parece haber perdido el rumbo, pero cuando lo llamas, sus ocupantes desconfían: \"Sea cual sea tu forma de vida, nos resultas repugnante. No buscamos ayuda. Vete. Ahora\"."
+  ],
+  [
+    "event_NEBULA_TRADER_c1_choice",
+    "Comerciar."
+  ],
+  [
+    "event_NEBULA_TRADER_c2_choice",
+    "Ignorar."
+  ],
+  [
+    "event_NEBULA_TRADER_text",
+    "Cuesta entender por qué, pero esta baliza parece ser un destino turístico. Una de las naves de la pequeña estación ofrece un trato."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST2_1_c1_choice",
+    "Comprar el arma."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST2_1_c1_text",
+    "Compras el arma y le agradeces su ayuda."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST2_1_c2_choice",
+    "Rechazar."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST2_1_c2_text",
+    "Le agradeces su oferta y te preparas para seguir adelante."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST2_1_text",
+    "Una vez \"convencido\" de ayudar, baja el precio y describe el arma. Sin embargo, al final recobra el sentido y retira el descuento con desconcierto. Está claro que no sabe por qué lo ofreció en primer lugar."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST2_2_text",
+    "Una vez \"convencido\" de ayudar, afirma con toda tranquilidad que su oferta era en realidad una mentira y que planeaban atacar tu nave. Cuando recobra el sentido, ya has preparado tu nave para luchar."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST_1_text",
+    "Transfieres la chatarra y recibes un arma a cambio. Esperemos que haya valido la pena."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST_2_c1_choice",
+    "¡Atacar a la nave!"
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST_2_c2_choice",
+    "Aprender una valiosa lección y seguir adelante."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST_2_text",
+    "Transfieres la chatarra, pero él incumple el acuerdo. \"¡Te dije que este era un lugar peligroso!\""
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_c1_choice",
+    "Ignorar la nave."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_c2_choice",
+    "Atacar a la nave."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_c3_choice",
+    "Comprar un arma desconocida por 45 de chatarra."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_c4_choice",
+    "(Control mental) Convencerlo de que mejore la oferta."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_text",
+    "Un comerciante de armas del mercado negro te cuenta una larga historia sobre los peligros de la nebulosa antes de intentar venderte su mercancía."
+  ],
+  [
+    "event_STORM_AUTO_ESCAPE_1_text",
+    "Logras perder a la nave en la tormenta."
+  ],
+  [
+    "event_STORM_AUTO_ESCAPE_2_text",
+    "Pese a tus motores avanzados, no logras despistarlos; das la vuelta y te preparas para luchar."
+  ],
+  [
+    "event_STORM_AUTO_c1_choice",
+    "Prepararte para luchar."
+  ],
+  [
+    "event_STORM_AUTO_c2_choice",
+    "(Motores) Intentar dejarla atrás."
+  ],
+  [
+    "event_STORM_AUTO_c3_choice",
+    "(Motores mejorados) Intentar dejarla atrás."
+  ],
+  [
+    "event_STORM_AUTO_c3_text",
+    "Logras perder a la nave en la tormenta."
+  ],
+  [
+    "event_STORM_AUTO_c4_choice",
+    "(Camuflaje) Usar el camuflaje para escapar."
+  ],
+  [
+    "event_STORM_AUTO_c4_text",
+    "Gracias a tu avanzado sistema de camuflaje, pierdes fácilmente a tu perseguidor en la tormenta."
+  ],
+  [
+    "event_STORM_AUTO_text",
+    "Saltas a una zona de la nebulosa azotada por una tormenta de plasma. Una nave exploradora rebelde automatizada apostada en la baliza se acerca para atacar."
+  ],
+  [
+    "event_STORM_BOARDING_text",
+    "Encuentras dos naves muy dañadas flotando cerca, vestigios de una batalla. Empiezas a recuperar algunos escombros útiles cuando oyes el sonido de alguien que se teletransporta a bordo, seguido de los gritos de un grupo de abordaje."
+  ],
+  [
+    "event_STORM_ITEMS_LIST_1_text",
+    "Pese a tu cautela, la falta de equipo de detección permite que los escombros choquen contra tu nave y dañen el casco. Recuperas lo que puedes y te preparas para saltar antes de que ocurra algo peor."
+  ],
+  [
+    "event_STORM_ITEMS_LIST_2_text",
+    "En el cementerio de naves encuentras una que parece relativamente intacta. A bordo encuentras a una persona inconsciente que viajaba como pasajera y la llevas a tu nave. Cuando despierta, ofrece unirse a tu tripulación en agradecimiento."
+  ],
+  [
+    "event_STORM_ITEMS_LIST_3_c0_clone",
+    "Por suerte, la proximidad de tu tripulante a la nave permitió que la sala de clonación le devolviera la vida."
+  ],
+  [
+    "event_STORM_ITEMS_LIST_3_text",
+    "Mientras la tripulación está fuera de la nave buscando entre los restos, dos cascos chocan entre sí y rompen sus cables de sujeción. No tienes tiempo de reaccionar cuando el impacto aleja a alguien, que flota sin poder hacer nada hacia las nubes gaseosas..."
+  ],
+  [
+    "event_STORM_ITEMS_LIST_4_text",
+    "Entre la basura y la chatarra encuentras un diseño de dron que se puede recuperar. Decides retirarte mientras vas ganando y te preparas para saltar con tu reciente hallazgo."
+  ],
+  [
+    "event_STORM_ITEMS_LIST_5_text",
+    "La mayoría de los escombros apenas sirve siquiera como chatarra. Sin embargo, al final encuentras un arma intacta que puedes montar en tu nave."
+  ],
+  [
+    "event_STORM_ITEMS_PILOTING_1_text",
+    "En el cementerio de naves encuentras una que parece relativamente intacta. A bordo encuentras a un pasajero inconsciente y lo llevas a tu nave. Cuando despierta, ofrece unirse a tu tripulación en agradecimiento."
+  ],
+  [
+    "event_STORM_ITEMS_PILOTING_2_text",
+    "Entre la basura y la chatarra encuentras un diseño de dron que se puede recuperar. Decides retirarte mientras vas ganando y te preparas para saltar con tu reciente hallazgo."
+  ],
+  [
+    "event_STORM_ITEMS_PILOTING_3_text",
+    "La mayoría de los escombros apenas sirve siquiera como chatarra. Sin embargo, al final encuentras un arma intacta que puedes montar en tu nave."
+  ],
+  [
+    "event_STORM_ITEMS_PILOTING_4_text",
+    "Quien pilota tu nave explora los restos con cuidado, pero la tormenta ha causado estragos. Hace mucho que toda la tripulación murió, y los escombros flotantes están tan abrasados que es imposible repararlos."
+  ],
+  [
+    "event_STORM_ITEMS_c1_choice",
+    "Buscar manualmente supervivientes y equipo entre los restos."
+  ],
+  [
+    "event_STORM_ITEMS_c2_choice",
+    "Evitar el riesgo y esperar para marcharte de un salto sin daños."
+  ],
+  [
+    "event_STORM_ITEMS_c3_choice",
+    "(Pilotaje) Pedirle a quien pilota tu nave que explore los escombros con cuidado."
+  ],
+  [
+    "event_STORM_ITEMS_text",
+    "Saltas en medio de una tormenta de plasma. Varias naves inutilizadas recientemente se alzan entre las sombras, iluminadas brevemente por los relámpagos."
+  ],
+  [
+    "event_STORM_REBEL_text",
+    "Llegas en medio de una tormenta de plasma. Pese a las duras condiciones, una nave exploradora rebelde parece estar esperándote."
+  ],
+  [
+    "text_NEBULA_AUTO_LIST_1",
+    "Te cruzas con una nave exploradora de avanzada de la flota rebelde que busca tu nave en esta zona de la nebulosa."
+  ],
+  [
+    "text_NEBULA_AUTO_LIST_2",
+    "Saltas a una parte más tranquila de la nebulosa. Sin embargo, tu alivio se desvanece cuando una nave exploradora rebelde salta a la baliza y se acerca para atacar."
+  ],
+  [
+    "text_NEBULA_AUTO_LIST_3",
+    "Los restos enredados de muchas naves yacen inactivos aquí. Ves luces parpadear en algo que parece un montón de escombros. ¡Una nave exploradora rebelde irrumpe entre los restos!"
+  ],
+  [
+    "text_NEBULA_AUTO_LIST_4",
+    "Este dron no te está buscando. Quizá explora por delante de la expansión rebelde o tal vez quieren usar esta nebulosa como cobertura. En cualquier caso, te identifica como hostil."
+  ],
+  [
+    "text_NEBULA_AUTO_LIST_5",
+    "Preocupa que los rebeldes hayan penetrado tanto en el espacio inexplorado, aunque solo sea una nave sin tripulación. Prepara sus armas; tú deberías hacer lo mismo."
+  ]
+]

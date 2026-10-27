@@ -1,0 +1,198 @@
+[
+  [
+    "event_MERCHANT_DELIVER_text",
+    "Dorazíte na místo, které vám určil obchodník. Máte zdejší stanici doručit součástky dronů."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_CARGO_LIST_1_text",
+    "Náklad tvoří potraviny a zdravotnické zásoby, nic, co byste právě potřebovali. Poznamenáte si místo dodání pro případ, že byste chtěli náklad doručit za odměnu."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_CARGO_LIST_2_text",
+    "Uvnitř najdete prototyp zbraně. Rychle ho nainstalujete na loď."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_CARGO_LIST_3_text",
+    "Nákladní bedny obsahují běžné vojenské zásoby. Vezmete si, co využijete."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_DELIVER_text",
+    "Najdete stanici, která si váš náklad objednala. Vyložíte ho a dostanete odpověď: „Pomineme-li několikadenní zpoždění, opravdu si vážíme toho, že jste nám materiál doručili. Víme, jak nebezpečný je teď tento sektor. Vezměte si to jako platbu.“"
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_1_c1_choice",
+    "Vzít náklad a zamířit do původního cíle pro odměnu."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_1_c2_choice",
+    "Nechat si náklad pro sebe."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_1_text",
+    "Najdete zbytky lodi. Zdá se, že utrpěla vážné poškození zvenčí, ale příčinu nedokážete určit. Většina nákladu vypadá neporušená. Podaří se vám zjistit zamýšlený cíl lodi."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_2_c1_choice",
+    "Slíbit doručení nákladu a zeptat se, zda se někdo nechce přidat k vaší posádce."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_2_c1_text",
+    "Po příchodu na palubu nahrají místo dodání. Někdo vaši nabídku přijme, ostatní vysadíte na blízké stanici."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_2_c2_choice",
+    "Vzít náklad, ale posádku vysadit na blízké stanici."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_2_c3_choice",
+    "(Teleportér) Přenést náklad na palubu a nechat je jejich osudu."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_2_text",
+    "Mezi troskami najdete volně se vznášející těžce poškozenou loď. Posádka se vám ozve: „Nemůžu uvěřit, že za námi ten lakomý parchant někoho poslal! Už se mi zdálo, že umrzneme. Jestli nám pomůžete dokončit dodávku, rozdělíme se o odměnu a přidáme se k vaší posádce.“"
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_3_text",
+    "Po rychlém skenu najdete loď pronásledovanou pirátem. To musí být ztracená přepravní loď! Vyrážíte ji zachránit."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_text",
+    "Dorazíte na poslední známé místo obchodníkovy zásilky. Začnete skenovat okolí a hledat ztracenou loď."
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_1_c1_choice",
+    "Přijmout."
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_1_c1_text",
+    "„Skvělé! Jejich polohu už máte nahranou ve hvězdné mapě. Docházejí mi možnosti, takže mi nezbývá než věřit, že splníte, na čem jsme se dohodli.“"
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_1_c2_choice",
+    "Odmítnout."
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_1_c2_text",
+    "„Dobrá, budu dál hledat někoho, kdo si chce snadno vydělat...“"
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_1_text",
+    "„Skvělé, už jsem měl strach, že se nikdo neozve. Můj obvyklý dopravce má několik dní zpoždění. Potřebuji, abyste doručili tento náklad součástek dronů na malou stanici pár skoků odsud. Dalšího dopravce si zaplatit nemůžeme dovolit, ale tam vám jistě dají štědrou odměnu.“"
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_2_c1_text",
+    "„Aspoň vám nechybí sebevědomí, i když moc hodnoty nemá. Tady je jejich poslední známá poloha.“"
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_2_c2_text",
+    "„Aspoň VY dokážete přiznat svou neschopnost. Děkuji, že mi šetříte náklady na placení dalších hlupáků, kteří by šli na smrt.“"
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_2_text",
+    "„Vaše loď vypadá docela slušně vybavená... Nákladní loď s mým zbožím má týden zpoždění. Ti hlupáci ve spěchu proletěli sektorem plným pirátů a bojím se o bezpečí nákladu. Pro průzkum hledám méně neschopnou osobu, která velí lodi.“"
+  ],
+  [
+    "event_MERCHANT_REQUEST_c1_choice",
+    "Ano."
+  ],
+  [
+    "event_MERCHANT_REQUEST_c2_choice",
+    "Ne."
+  ],
+  [
+    "event_MERCHANT_REQUEST_text",
+    "Dorazíte do osídleného sektoru. Jeden obchodník zřejmě hromadně vysílá žádost o pomoc žoldnéřské lodi. Odpovíte?"
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_BEAM_1_text",
+    "Rozpoznají větší hrozbu i možnou kořist, otočí se a zaútočí na vaši loď."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_BEAM_2_text",
+    "Zdá se, že piráti nestáli o boj s někým, kdo se umí bránit. Odletí a vy se vydáte navázat spojení s civilní lodí."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_c1_choice",
+    "Pomoci civilní lodi."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_c1_text",
+    "Zapnete zbraně a pustíte se do boje s pirátskou lodí."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_c2_choice",
+    "Neplést se do toho."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_c2_text",
+    "Boj je zavede mimo bezprostřední dosah vašich skenerů. Po čase však tísňové volání utichne."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_c3_choice",
+    "(Vylepšené zbraně) Vypálit varovný výstřel z nejsilnější zbraně."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_text",
+    "Tísňový signál vysílá civilní loď. Zřejmě ji pronásleduje pirát."
+  ],
+  [
+    "event_PIRATE_ESCAPE_text",
+    "Nepřátelská loď zřejmě nabíjí FTL pohon. Snaží se uniknout!"
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_RESULT_text",
+    "Když jsou piráti pryč, ozvete se stanici. „Vážíme si toho, co jste udělali, ale brzy se objeví další loď, která bude chtít vydělat na naší izolaci. Promiňte, že vám nemůžeme dát víc.“"
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c1_choice",
+    "Zaútočit na piráta."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c1_text",
+    "„Řekli jste si o to!“ Vzdálí se od planety a vyrazí do útoku."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c2_choice",
+    "Nevšímat si jich."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c2_text",
+    "Zkrátka nejde zachránit všechny civilisty zasažené touto válkou. Připravujete se ke skoku."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c3_choice",
+    "(Zápalný paprsek) Ukázat pirátovi, jak zastrašit osadníky: spálit jim úrodu!"
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c3_text",
+    "Pirát sleduje, jak zapalujete skromnou úrodu. Za pár okamžiků se osada vzdá a nabídne výpalné, abyste ji nechali na pokoji. Na piráta to zřejmě udělalo dojem."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c4_choice",
+    "(Zápalná bomba) Ukázat pirátovi, jak zastrašit osadníky: zapálit jejich prostá obydlí."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c4_text",
+    "Pirát sleduje, jak do osady teleportujete zápalnou výbušninu. Osadníci se zoufale snaží hasit a jejich primitivní planetární obrana se vypne. Přimět je ke kapitulaci bylo směšně snadné, ale piráta vaše taktika zřejmě ohromila a souhlasí, že se podělí o „výpalné“ osady."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_text",
+    "Skeny ukazují odlehlou osadu blokovanou pirátskou lodí. Loď vám spěšně pošle zprávu: „Nepleťte se do toho, nebo jste další na řadě!... Soustřeďte palbu na...“"
+  ],
+  [
+    "event_PIRATE_SURRENDER_CIVILAN_c1_choice",
+    "Zavolat civilní loď."
+  ],
+  [
+    "event_PIRATE_SURRENDER_CIVILAN_text",
+    "Piráti se do útoku asi nepustili naplno. Celou dobu nabíjeli FTL pohon. Odletí skokem, nejspíš aby opravili svou loď."
+  ],
+  [
+    "event_PIRATE_SURRENDER_c1_choice",
+    "Přijmout nabídku."
+  ],
+  [
+    "event_PIRATE_SURRENDER_c2_choice",
+    "Kapitulaci nepřijmeme!"
+  ]
+]

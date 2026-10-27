@@ -1,0 +1,290 @@
+[
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_LIST_1_text",
+    "Các Engi đáp tín hiệu của bạn. \"Danh tính: Liên Bang. Lỗi I/O: Liên Bang = [rỗng].\" Mọi cuộc gọi sau đó đều không được trả lời."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_LIST_2_text",
+    "Các Engi không đáp, nhưng tiến đến đánh chặn. Bạn phát hiện tín hiệu điện từ bất thường trên tàu: ai đó đã lập trình lại họ để chiến đấu!"
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_LIST_3_c1_choice",
+    "Giao dịch."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_LIST_3_c1_text",
+    "Bạn trao đổi, rồi các Engi rời đi không nói thêm lời nào."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_LIST_3_c2_choice",
+    "Từ chối."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_LIST_3_c2_text",
+    "Các Engi lạnh lùng ngắt liên lạc và tiếp tục hành trình."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_LIST_3_text",
+    "Các Engi đáp tín hiệu của bạn. \"Nhu cầu của bạn: nhiên liệu. Nhu cầu của đơn vị này: phế liệu. Trao đổi có lợi. Cho phép trao đổi?\""
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_LIST_4_text",
+    "Biết được nhu cầu của bạn, các Engi vui vẻ tặng một phần nhiên liệu dự trữ dư. Thật đáng kinh ngạc khi những sinh vật robot này có thể vị tha đến thế."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_c1_choice",
+    "Gọi họ."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_c2_choice",
+    "Phớt lờ họ."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_c2_text",
+    "Rõ ràng họ đang bận, vì hoàn toàn không nhận thấy tàu bạn."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_c3_choice",
+    "(Drone Sửa Thân Tàu) Đề nghị giúp sửa thân tàu họ."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_c3_text",
+    "Họ vui vẻ nhận lời giúp đỡ. Sau khi drone làm xong việc, họ chuyển ít nhiên liệu để trả công cho bạn."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_text",
+    "Khi bạn đang trôi giữa không gian, một tàu Engi đi qua. Nghe kênh liên lạc của họ, bạn thấy có vẻ họ đang bàn chuyện sửa tàu."
+  ],
+  [
+    "event_FUEL_OFF_ROCK_CURIOUS_LIST_1_text",
+    "Tàu Người Đá bay vòng quanh, quét các hệ thống của bạn. Bạn lo điều tồi tệ nhất, nhưng máy quét dừng ở bình nhiên liệu. Rõ ràng họ không muốn trò chuyện, nhưng vẫn chuyển sang một lô nhiên liệu rồi nháy đèn và nhảy đi!"
+  ],
+  [
+    "event_FUEL_OFF_ROCK_CURIOUS_LIST_2_text",
+    "Tàu Người Đá bay vòng quanh, quét các hệ thống của bạn. Nỗi lo tồi tệ nhất thành sự thật khi họ xác định động cơ và dịch chuyển một quả bom thẳng vào đó! Sẵn sàng chiến đấu!"
+  ],
+  [
+    "event_FUEL_OFF_ROCK_CURIOUS_c1_choice",
+    "Tấn công."
+  ],
+  [
+    "event_FUEL_OFF_ROCK_CURIOUS_c1_text",
+    "Loài Người Đá chẳng nổi tiếng hào phóng. Nếu cần nhiên liệu thì bạn phải cướp lấy!"
+  ],
+  [
+    "event_FUEL_OFF_ROCK_CURIOUS_c2_choice",
+    "Chờ xem."
+  ],
+  [
+    "event_FUEL_OFF_ROCK_CURIOUS_text",
+    "Một tàu Người Đá tò mò tiến đến nhìn bạn kỹ hơn. Họ từ chối mọi cuộc gọi."
+  ],
+  [
+    "event_FUEL_OFF_ROCK_WRECK_LIST_1_text",
+    "Một lát sau, đội trở về với một lô đạn dược và phế liệu, nhưng toàn bộ nhiên liệu trên tàu đã mất từ lâu."
+  ],
+  [
+    "event_FUEL_OFF_ROCK_WRECK_LIST_2_text",
+    "Một thủy thủ báo máy tính chính nằm trong phần này và vẫn hoạt động được phần nào. Họ tải được dữ liệu đo từ xa của khu vực cùng vị trí nhiên liệu dự trữ trên tàu! Bản đồ của bạn đã được cập nhật."
+  ],
+  [
+    "event_FUEL_OFF_ROCK_WRECK_LIST_3_text",
+    "Đội trở về sớm hơn khá nhiều so với dự kiến. Hóa ra ngay khi họ sắp vào khinh hạm, lõi nhiên liệu khẩn cấp của tàu tình cờ trôi ngang!"
+  ],
+  [
+    "event_FUEL_OFF_ROCK_WRECK_LIST_4_c1_choice",
+    "Trả tiền."
+  ],
+  [
+    "event_FUEL_OFF_ROCK_WRECK_LIST_4_c1_text",
+    "Dù trong tình trạng suy yếu, Người Đá vẫn giữ lời và trả lại thủy thủ của bạn, người vô cùng biết ơn. Tiếc thay, lòng biết ơn không vận hành được động cơ FTL."
+  ],
+  [
+    "event_FUEL_OFF_ROCK_WRECK_LIST_4_c2_c0_clone",
+    "Trước khi chuẩn bị nhảy, bạn kiểm tra khoang nhân bản nhưng không thấy dấu hiệu hoạt động."
+  ],
+  [
+    "event_FUEL_OFF_ROCK_WRECK_LIST_4_c2_choice",
+    "Từ chối."
+  ],
+  [
+    "event_FUEL_OFF_ROCK_WRECK_LIST_4_c2_text",
+    "Đây là quyết định khó khăn, nhưng vì Liên Bang và tự do của tất cả. Bạn rời đi trước khi mình đổi ý."
+  ],
+  [
+    "event_FUEL_OFF_ROCK_WRECK_LIST_4_text",
+    "Đội của bạn đang báo cáo thì có tiếng hét, rồi liên lạc mất hẳn! Khi kết nối trở lại, bạn nghe một Người Đá: hắn là kẻ sống sót duy nhất trong thủy thủ đoàn khinh hạm, và đã hoàn toàn phát điên. Hắn đòi tiền chuộc bằng phế liệu để đổi lấy mạng thủy thủ của bạn!"
+  ],
+  [
+    "event_FUEL_OFF_ROCK_WRECK_c1_c1_choice",
+    "Báo cáo!"
+  ],
+  [
+    "event_FUEL_OFF_ROCK_WRECK_c1_choice",
+    "Cử một đội sang."
+  ],
+  [
+    "event_FUEL_OFF_ROCK_WRECK_c1_text",
+    "Có lẽ trên tàu còn nhiên liệu dùng được; một đội nhỏ lên tàu."
+  ],
+  [
+    "event_FUEL_OFF_ROCK_WRECK_c2_choice",
+    "Để nó trôi qua."
+  ],
+  [
+    "event_FUEL_OFF_ROCK_WRECK_c2_text",
+    "Người Đá không thích người ngoài hành tinh lục lọi đồ của mình, dù chúng trông mục nát đến đâu, và bạn không mạo hiểm trong lãnh thổ Người Đá."
+  ],
+  [
+    "event_FUEL_OFF_ROCK_WRECK_c3_choice",
+    "(Máy Quét Sự Sống) Quét thêm."
+  ],
+  [
+    "event_FUEL_OFF_ROCK_WRECK_c3_text",
+    "Con tàu có vẻ hoàn toàn không còn sự sống. Thủy thủ đoàn tìm được ít lõi nhiên liệu dùng được sau một hồi tìm kiếm ngắn."
+  ],
+  [
+    "event_FUEL_OFF_ROCK_WRECK_text",
+    "Trong lúc chờ được cứu hoặc chết, bạn chú ý đến một biển mảnh vỡ trôi qua cửa sổ mạn phải. Các mảnh trôi ngang ngày càng lớn, cho đến khi đuôi một khinh hạm Người Đá, bị phá nát bên trong ở cuộc chiến xa xôi nào đó, hiện ra."
+  ],
+  [
+    "event_FUEL_ON_REBEL_WARNING_text",
+    "Một tàu đáp lời cầu cứu đang tiến đến. Tiếc thay, hóa ra đó là tàu trinh sát tự động Quân Nổi Dậy. Nó lập tức đảo lực đẩy sau khi quét tàu bạn."
+  ],
+  [
+    "event_FUEL_ON_SLUG_CHUCKLE_LIST_1_c1_text",
+    "Mọi thứ có vẻ an toàn, nhưng bỗng một số vật tư biến mất! Hẳn hắn đã tìm cách cài máy dịch chuyển di động vào khoang hàng của bạn. Chưa kịp phản ứng, tàu hắn đã đi xa."
+  ],
+  [
+    "event_FUEL_ON_SLUG_CHUCKLE_LIST_1_text",
+    "Bạn nghi hắn không đáng tin nhưng đành phải giao dịch. Tuy nhiên, cuộc trao đổi hoàn tất mà không có chuyện gì xảy ra."
+  ],
+  [
+    "event_FUEL_ON_SLUG_CHUCKLE_c1_choice",
+    "Trả 15 phế liệu lấy 5 nhiên liệu."
+  ],
+  [
+    "event_FUEL_ON_SLUG_CHUCKLE_c2_choice",
+    "Phớt lờ đề nghị."
+  ],
+  [
+    "event_FUEL_ON_SLUG_CHUCKLE_c2_text",
+    "Bạn đủ khôn để không giao dịch với một Sên có vẻ biết điều gì đó bạn không biết. Hắn lại cười khúc khích rồi nhảy đi."
+  ],
+  [
+    "event_FUEL_ON_SLUG_CHUCKLE_c3_choice",
+    "(Thủy Thủ Sên) Để Sên của bạn mua hàng."
+  ],
+  [
+    "event_FUEL_ON_SLUG_CHUCKLE_c3_text",
+    "Ngay khi thấy thủy thủ của bạn, Sên kia ngừng cười khúc khích liên tục. Cuộc trao đổi có vẻ suôn sẻ, dù bạn tự hỏi hai Sên đang đấu trí bằng thần giao cách cảm ra sao."
+  ],
+  [
+    "event_FUEL_ON_SLUG_CHUCKLE_text",
+    "Một tàu Sên vũ trang sơ sài đi qua và đề nghị hỗ trợ. Thuyền trưởng có vẻ đang tự cười khúc khích, có lẽ vì mức giá hắn đưa ra."
+  ],
+  [
+    "event_FUEL_ON_SLUG_OVERPRICED_c1_choice",
+    "Mua 5 nhiên liệu bằng 50 phế liệu."
+  ],
+  [
+    "event_FUEL_ON_SLUG_OVERPRICED_c1_text",
+    "Thương nhân trông sửng sốt. Bạn có cảm giác đây là lần đầu có người chịu trả mức giá ấy cho hắn."
+  ],
+  [
+    "event_FUEL_ON_SLUG_OVERPRICED_c2_choice",
+    "Mua 10 nhiên liệu bằng 95 phế liệu. (GIÁ HỜI NHẤT!)"
+  ],
+  [
+    "event_FUEL_ON_SLUG_OVERPRICED_c3_choice",
+    "Thương lượng."
+  ],
+  [
+    "event_FUEL_ON_SLUG_OVERPRICED_c3_text",
+    "Bạn đưa ra giá hợp lý hơn, nhưng Sên nổi giận! Hắn tiến đến tấn công!"
+  ],
+  [
+    "event_FUEL_ON_SLUG_OVERPRICED_text",
+    "Một kho nhiên liệu di động của Sên vào tầm quét. \"Giá của tôi công bằng, nhưng tôi chỉ yêu cầu một điều: đừng sỉ nhục tôi bằng việc mặc cả!\" Bạn xem bảng giá của hắn."
+  ],
+  [
+    "event_FUEL_SELLER_DISTRESS_c1_choice",
+    "Yêu cầu nhiên liệu dự trữ khẩn cấp."
+  ],
+  [
+    "event_FUEL_SELLER_DISTRESS_c1_text",
+    "\"Tàu này đã ghi nhận phần nhiên liệu khẩn cấp miễn phí dùng một lần của bạn đã được sử dụng.\""
+  ],
+  [
+    "event_FUEL_SELLER_DISTRESS_c2_choice",
+    "Mua 5 nhiên liệu bằng 20 phế liệu."
+  ],
+  [
+    "event_FUEL_SELLER_DISTRESS_c2_text",
+    "\"Tiếp nhiên liệu tự động hoàn tất.\""
+  ],
+  [
+    "event_FUEL_SELLER_DISTRESS_c3_choice",
+    "Mua 2 nhiên liệu bằng 8 phế liệu."
+  ],
+  [
+    "event_FUEL_SELLER_DISTRESS_c4_choice",
+    "Tấn công tàu tự động."
+  ],
+  [
+    "event_FUEL_SELLER_DISTRESS_text",
+    "Một tàu nhỏ đến cùng thông điệp: \"Tàu tự động này sẽ cung cấp dịch vụ tiếp nhiên liệu sau khi hoàn tất thanh toán. Nhiên liệu miễn phí chỉ dành cho trường hợp khẩn cấp.\""
+  ],
+  [
+    "event_FUEL_TRADER_DISTRESS_c1_choice",
+    "Vui vẻ giao dịch."
+  ],
+  [
+    "event_FUEL_TRADER_DISTRESS_c2_choice",
+    "Lịch sự từ chối."
+  ],
+  [
+    "event_FUEL_TRADER_PT2_1_c1_choice",
+    "Chấp nhận đề nghị."
+  ],
+  [
+    "event_FUEL_TRADER_PT2_1_text",
+    "Họ đáp: \"Thấy bạn đang cần, giao dịch này có được không?\""
+  ],
+  [
+    "event_FUEL_TRADER_PT2_1_c2_choice",
+    "Lại từ chối."
+  ],
+  [
+    "event_FUEL_TRADER_PT2_2_c2_choice",
+    "Lại từ chối."
+  ],
+  [
+    "event_FUEL_TRADER_PT2_2_c2_text",
+    "Thuyền trưởng ngắt kênh liên lạc, rồi con tàu chuẩn bị nhảy đi mà không nói thêm lời nào."
+  ],
+  [
+    "event_FUEL_TRADER_PT2_2_text",
+    "\"Tôi không làm từ thiện đâu nhé,\" thuyền trưởng nói. \"Đây là cách duy nhất khác để tôi chịu giao nhiên liệu.\""
+  ],
+  [
+    "event_FUEL_TRADER_PT2_3_text",
+    "Trước khi nhảy đi, thuyền trưởng nói: \"Xin lỗi, nhưng chúng tôi không thể giúp bằng cách nào khác.\""
+  ],
+  [
+    "event_FUEL_TRADER_PT3_1_text",
+    "Họ thương tình và tặng bạn ít nhiên liệu miễn phí."
+  ],
+  [
+    "event_FUEL_TRADER_PT3_2_text",
+    "Họ kết thúc cuộc trao đổi và chuẩn bị nhảy đi."
+  ],
+  [
+    "event_FUEL_TRADER_c1_choice",
+    "Vui vẻ giao dịch."
+  ],
+  [
+    "event_FUEL_TRADER_c2_choice",
+    "Lịch sự từ chối."
+  ]
+]

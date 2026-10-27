@@ -1,0 +1,190 @@
+[
+  [
+    "event_DISTRESS_TRAPPED_MINER_LOOT_1_text",
+    "Je besluit dat de piraat het redden niet waard is en vuurt enkele salvo's op de romp af, waardoor het schip zijn luchtdruk verliest en uiteenvalt. Je gaat eropaf om de resten te plunderen."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_LOOT_2_text",
+    "Je besluit dat de piraat het redden niet waard is en vuurt enkele salvo's op de romp af. Voordat je de resten tot schroot kunt verwerken, verschijnt er een ander piratenschip op je radar. Misschien hebben ze gezien wat je hebt gedaan, of misschien willen ze de buit voor zichzelf opeisen, maar wat de reden ook is: ze laden hun wapens op!"
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_SHOOT_1_text",
+    "Je lost een paar voorzichtige schoten, maar legt een mineraalader in het gesteente bloot die heftig op je wapen reageert. Een schokgolf duwt je terug terwijl puin tegen je romp slaat. Wanneer je de controle herwint, zie je dat er niet veel meer over is van het schip."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_SHOOT_2_text",
+    "Je vuurt enkele salvo's op het gesteente af, dat begint te trillen en uiteen te vallen. Zonder schilden krijgt het piratenschip het zwaar te verduren, maar uiteindelijk weet het zich los te maken. Ze bedanken je voor je hulp."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c1_choice",
+    "Probeer het schip los te krijgen door op de rotsen te schieten."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c2_choice",
+    "Vernietig en plunder het schip. Het zijn toch maar piraten."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c3_choice",
+    "(Straalwapen) Snijd het schip voorzichtig los."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c3_text",
+    "Je gebruikt je straal om een paar nauwkeurige sneden in de asteroïde te maken. Het schip geeft een korte stuwkrachtstoot en het gesteente brokkelt af. Ze bedanken je en bieden je wat van de verzamelde grondstoffen aan."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c4_choice",
+    "(Straaldrone) Laat je drone het schip lossnijden."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c4_text",
+    "Je programmeert de drone om voorzichtig rond het vastzittende schip te werken. Al snel kan het schip moeiteloos uit zijn kooi glippen. Ze bedanken je en bieden je wat van de verzamelde grondstoffen aan."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_text",
+    "Je komt aan bij het noodbaken nabij een kleine asteroïdengordel en vindt een schip met piratenmarkeringen dat deels is verpletterd tussen twee grote rotsen. Het moet de gordel illegaal hebben ontgonnen zonder de juiste uitrusting."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_SLUG_1_text",
+    "De ogen van je Slug-bemanningslid worden glazig terwijl de twee telepaten zich concentreren. Je kunt slechts gissen wat er gebeurt. Na korte tijd kreunt je kameraad van de pijn en zakt verdoofd op de grond. Nights reageert: \"Ha! Er is meer nodig om mij te verslaan! Laat het echte gevecht beginnen!\""
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_SLUG_2_text",
+    "De ogen van je Slug-bemanningslid worden glazig terwijl de twee telepaten zich concentreren. Je kunt niets doen om te helpen, maar na korte tijd schudt je kameraad de verdoving van zich af en lijkt te hebben gewonnen."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_c1_choice",
+    "Neem zijn uitdaging aan."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_c2_choice",
+    "Weiger."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_c3_choice",
+    "(Slug-bemanning) Ga een geestelijk duel aan."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_choice",
+    "Nee."
+  ],
+  [
+    "event_DONOR_MANTIS_CHASE2_c1_text",
+    "\"Niet JIJ weer! Weet je hoeveel die reparaties me gaan kosten? Tijd om het zware geschut erbij te halen.\""
+  ],
+  [
+    "event_DONOR_MANTIS_CHASE2_text",
+    "Je haalt het Mantis-schip in dat eerder ontsnapte, maar ziet dat ze hun bemanning naar een nog groter schip overbrengen!"
+  ],
+  [
+    "event_DONOR_MANTIS_CHASE_text",
+    "Een indrukwekkend Mantis-schip roept je onmiddellijk op: \"Jouw schip zou een machtig mooie buit zijn. Bereid je voor op een gevecht!\""
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_1_text",
+    "Overal om je heen hangt de stank van dood en ontbinding. De metingen van levenstekens moeten een storing hebben gehad, want je betwijfelt ten zeerste of hier nog iets kan leven. Je keert snel terug naar het schip."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_2_text",
+    "Overal op het station liggen menselijke lijken. Je vindt de bron van het signaal: één overlevende die zich in een voorraadkast heeft opgesloten. Je trekt je snel terug naar het schip met de overlevende bij je, in de hoop dat die voldoende kan herstellen om nog van enig nut te zijn."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_c1_text",
+    "Je bemanningslid staat erop achtergelaten te worden om de rest van de bemanning niet in gevaar te brengen. Je weet dat daar iets in zit en haast je terug naar het schip."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_c1_c0_clone",
+    "Je voorkomt dat de kloon van je bemanningslid wordt gevormd, omdat je weet dat de ziekte ook naar het volgende leven zou meegaan."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_c2_choice",
+    "(Verbeterde ziekenboeg) Probeer de ziekte te genezen."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_c2_text",
+    "Je geavanceerde medische afdeling weet de oorzaak van het probleem te isoleren en een tegengif toe te dienen. Dat scheelde maar weinig."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_text",
+    "Overal om je heen hangt de stank van dood en ontbinding. Plotseling buigt een van je bemanningsleden voorover en begint hevig te kokhalzen. Een of andere ziekte moet dit station hebben uitgeroeid. Je trekt je terug naar het schip, maar het lijkt erop dat je bemanningslid het niet gaat redden."
+  ],
+  [
+    "event_DONOR_PLAGUE_c1_choice",
+    "Ga aan boord van het station en zoek naar overlevenden."
+  ],
+  [
+    "event_DONOR_PLAGUE_c2_choice",
+    "Verzamel wat schroot uit het puin."
+  ],
+  [
+    "event_DONOR_PLAGUE_c2_text",
+    "Terwijl je wacht tot de FTL-aandrijving is opgeladen, scheer je langs de rand van het station en verzamel je wat schroot."
+  ],
+  [
+    "event_DONOR_PLAGUE_text",
+    "Je komt aan bij een beschadigd en vervallen ruimtestation. Het lijkt verlaten, maar je detecteert zwakke levenstekens aan boord."
+  ],
+  [
+    "event_DONOR_PONY_PEACE_1_text",
+    "Geen van je pogingen om te communiceren lijkt te werken: ze staren je alleen maar zwijgend aan. Terwijl je je klaarmaakt om te vertrekken, komt een van de wezens in galop naar voren en duwt je stevig van het schip weg. Hij lijkt te willen dat je hem volgt. Uiteindelijk leiden ze je naar de plek waar een oud Engi-schip is neergestort. Binnen vind je een Engi die je weer kunt activeren!"
+  ],
+  [
+    "event_DONOR_PONY_PEACE_2_text",
+    "Je probeert op alle mogelijke manieren te communiceren, maar ze blijven daar gewoon staan en nemen je zwijgend de maat met hun grote, uitdrukkingsloze ogen. Je maakt je klaar om te vertrekken."
+  ],
+  [
+    "event_DONOR_PONY_SELL_1_text",
+    "De ogenschijnlijk makke wezens worden al snel gewelddadig wanneer je je vijandige bedoelingen onthult. Hun goed georganiseerde stormloop dwingt je de wapens te trekken en je in grote haast en wanorde naar de shuttle terug te trekken."
+  ],
+  [
+    "event_DONOR_PONY_SELL_2_c0_clone",
+    "De kloon van je vertrapte bemanningslid is al klaar wanneer je terugkomt bij je schip."
+  ],
+  [
+    "event_DONOR_PONY_SELL_2_text",
+    "De ogenschijnlijk makke wezens worden al snel gewelddadig wanneer je je vijandige bedoelingen toont. Ze stormen met angstaanjagende kracht op je af en vertrappen een van je bemanningsleden voordat je kunt reageren. Je vecht je een weg terug naar de shuttle en maakt je klaar om te springen."
+  ],
+  [
+    "event_DONOR_PONY_c1_c1_choice",
+    "Probeer vreedzaam te communiceren."
+  ],
+  [
+    "event_DONOR_PONY_c1_c2_choice",
+    "Neem een paar van de wezens mee aan boord om ze te verkopen."
+  ],
+  [
+    "event_DONOR_PONY_c1_c3_choice",
+    "Vertrek."
+  ],
+  [
+    "event_DONOR_PONY_c1_c3_text",
+    "Dit is geen moment voor exobiologie. Je gaat terug naar het schip."
+  ],
+  [
+    "event_DONOR_PONY_c1_c4_c1_text",
+    "Je volgt hun aanwijzingen en ontdekt een oeroud Engi-schip. Binnen vind je een gedeactiveerde Engi en leid je stroom van je shuttle om de Engi weer tot leven te wekken. Na een tijdje start de Engi opnieuw op, bouwt zichzelf weer op en biedt aan zich bij je bemanning aan te sluiten."
+  ],
+  [
+    "event_DONOR_PONY_c1_c4_choice",
+    "(Slug-bemanning) Probeer telepathisch te communiceren."
+  ],
+  [
+    "event_DONOR_PONY_c1_c4_text",
+    "Na een ogenblik vertelt je bemanning je dat dit eenvoudige wezens zijn die van een vreedzaam leven genieten. Dit is echter niet de eerste keer dat hier een schip is geland. Ze vertellen je over een nabijgelegen plek waar een schip is neergestort."
+  ],
+  [
+    "event_DONOR_PONY_c1_choice",
+    "Ga op onderzoek uit."
+  ],
+  [
+    "event_DONOR_PONY_c1_text",
+    "Je laat een kleine shuttle landen op een enorm veld, waar alleen kleine, felgekleurde, zespotige, paardachtige dieren leven. Zouden zij het zijn die je scans hebben opgepikt?"
+  ],
+  [
+    "event_DONOR_PONY_c2_choice",
+    "Negeer het."
+  ],
+  [
+    "event_DONOR_PONY_c2_text",
+    "Je negeert de metingen en maakt je klaar om verder te gaan."
+  ]
+]

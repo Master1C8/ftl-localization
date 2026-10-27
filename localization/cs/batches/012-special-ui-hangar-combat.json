@@ -1,0 +1,222 @@
+[
+  [
+    "quest_ach_title",
+    "\\1: Úkol"
+  ],
+  [
+    "quest_ach",
+    "Dokončit úkol odemykající loď „\\1“"
+  ],
+  [
+    "achieved_with",
+    "Splněno s uspořádáním \\1 (\\2)"
+  ],
+  [
+    "scorelist_score",
+    "SKÓRE     \\1"
+  ],
+  [
+    "scorelist_sector",
+    "SEKTOR    \\1"
+  ],
+  [
+    "gameover_score",
+    "SKÓRE: \\1"
+  ],
+  [
+    "welcome_hangar_pc",
+    "Vítejte v hangáru Federace!\\n\\nZde si můžete vybrat loď a pojmenovat ji i posádku. Zatím máte k dispozici pouze Poštolku, ale hraním si odemknete další lodě.\\n\\nVpravo nahoře můžete změnit obtížnost. Pokud začínáte, zkuste nejprve lehkou."
+  ],
+  [
+    "welcome_hangar_ipad",
+    "Vítejte v hangáru Federace!\\n\\nZde si můžete vybrat loď a pojmenovat ji i posádku. Zatím máte k dispozici pouze Poštolku, ale hraním si odemknete další lodě.\\n\\nNa pravé straně obrazovky můžete změnit obtížnost. Pokud začínáte, zkuste nejprve lehkou."
+  ],
+  [
+    "tutorial_list_open",
+    "Odemkli jste novou loď!\\n\\nKliknutím na tlačítko SEZNAM zobrazíte své současné lodě a zjistíte, jak odemknout další."
+  ],
+  [
+    "list_tutorial_2",
+    "Novou loď můžete odemknout dvěma způsoby:\\n\\nNajděte a splňte jedinečný úkol v herním světě. Tyto úkoly často začínají v sektorech domovských světů.\\n\\nNebo dohrajte hru s předchozí lodí v seznamu a odemkněte tak následující.\\n\\nPodrobnosti zjistíte najetím myší na libovolnou loď!"
+  ],
+  [
+    "list_tutorial_2_ipad",
+    "Novou loď můžete odemknout dvěma způsoby:\\n\\nNajděte a splňte jedinečný úkol v herním světě. Tyto úkoly často začínají v sektorech domovských světů.\\n\\nNebo dohrajte hru s předchozí lodí v seznamu a odemkněte tak následující.\\n\\nPodrobnosti zjistíte klepnutím na libovolnou loď!"
+  ],
+  [
+    "hangar_advanced_warning",
+    "PRO PŘÍSTUP ZAPNĚTE\\nOBSAH ADVANCED EDITION"
+  ],
+  [
+    "normal_text",
+    "Běžné odměny ve šrotu a běžní nepřátelé.\\n\\nVaše skóre se zvýší o 25 procent."
+  ],
+  [
+    "hard_text",
+    "Nízké odměny ve šrotu a těžší nepřátelé.\\n\\nVaše skóre se zvýší o 50 procent."
+  ],
+  [
+    "ship_unlock_victory",
+    "Porazte vlajkovou loď v libovolném uspořádání lodi „\\1“ a odemkněte tak loď „\\2“"
+  ],
+  [
+    "ship_unlock_sector5",
+    "Dostaňte se do pátého sektoru v libovolném uspořádání lodi „\\1“ a odemkněte tak loď „\\2“"
+  ],
+  [
+    "alt_unlock",
+    "Další způsob odemčení: \\1"
+  ],
+  [
+    "alt_unlock_victory",
+    "Porazit vlajkovou loď v libovolném uspořádání lodi „\\1“"
+  ],
+  [
+    "alt_unlock_victory_locked",
+    "Porazit vlajkovou loď v libovolném uspořádání lodi „\\1“ (zamčeno)"
+  ],
+  [
+    "button_autofire_ipad",
+    "AUTOMATICKÁ\\nSTŘELBA"
+  ],
+  [
+    "door_close_all",
+    "ZAVŘÍT\\nVŠE"
+  ],
+  [
+    "door_open_all",
+    "OTEVŘÍT\\nVŠE"
+  ],
+  [
+    "paused_text",
+    "Pokračujte stisknutím \\1"
+  ],
+  [
+    "warning_solar_flare",
+    "BLÍŽÍ SE\\nSLUNEČNÍ ERUPCE!"
+  ],
+  [
+    "warning_ion_pulse",
+    "BLÍŽÍ SE\\nIONTOVÝ PULZ!"
+  ],
+  [
+    "warning_pds_locked",
+    "CÍL ASB\\nZAMĚŘEN!"
+  ],
+  [
+    "warning_power_surge",
+    "ZJIŠTĚN\\nENERGETICKÝ NÁPOR"
+  ],
+  [
+    "warning_intruders",
+    "ZJIŠTĚNI\\nVETŘELCI"
+  ],
+  [
+    "warning_no_enemy_ship",
+    "ŽÁDNÁ\\nNEPŘÁTELSKÁ\\nLOĎ"
+  ],
+  [
+    "warning_no_power",
+    "NENÍ\\nDOST\\nENERGIE"
+  ],
+  [
+    "warning_no_power_ipad",
+    "PŘÍLIŠ\\nMÁLO\\nENERGIE"
+  ],
+  [
+    "warning_system_broken",
+    "SYSTÉM\\nROZBITÝ"
+  ],
+  [
+    "warning_needs_upgrade",
+    "VYŽADUJE\\nVYLEPŠENÍ\\nSYSTÉMU"
+  ],
+  [
+    "warning_no_system_power",
+    "NEDOSTATEK\\nENERGIE SYSTÉMU"
+  ],
+  [
+    "warning_super_shield_mind",
+    "SUPERŠTÍTY\\nBLOKUJÍ\\nOVLÁDÁNÍ\\nMYSLI"
+  ],
+  [
+    "warning_super_shield_hacking",
+    "SUPERŠTÍTY\\nBRÁNÍ\\nPOUŽITÍ\\nHACKOVÁNÍ"
+  ],
+  [
+    "warning_super_shield_teleporter",
+    "SUPERŠTÍTY\\nBRÁNÍ\\nPOUŽITÍ\\nTELEPORTACE"
+  ],
+  [
+    "warning_ftl_charging_ipad",
+    "FTL SE\\nNABÍJÍ"
+  ],
+  [
+    "warning_ftl_delayed_ipad",
+    "FTL\\nZPOŽDĚNO"
+  ],
+  [
+    "warning_ftl_imminent_ipad",
+    "BLÍŽÍ SE\\nSKOK\\nFTL"
+  ],
+  [
+    "warning_boss_jump",
+    "VLAJKOVÁ LOĎ\\nSKÁČE"
+  ],
+  [
+    "combat_class",
+    "Třída: \\1"
+  ],
+  [
+    "combat_relationship",
+    "Vztah: \\1"
+  ],
+  [
+    "current_evasion",
+    "Aktuální šance na úhyb: \\1"
+  ],
+  [
+    "current_oxygen",
+    "Aktuální kyslík: \\1"
+  ],
+  [
+    "combat_friendly",
+    "Váš bojový dron:\\nOpakovaně útočí na nepřátelskou loď. Funguje až do zničení nebo dokud neodskočíte pryč."
+  ],
+  [
+    "combat_enemy",
+    "Nepřátelský bojový dron:\\nOpakovaně útočí na vaši loď. Lze ho vyřadit poškozením systému dronů na nepřátelské lodi."
+  ],
+  [
+    "defense_friendly",
+    "Váš obranný dron:\\nSestřeluje rakety a asteroidy. Funguje až do zničení nebo dokud neodskočíte pryč."
+  ],
+  [
+    "defense_enemy",
+    "Obranný dron:\\nSestřeluje rakety a asteroidy. Lze ho vyřadit poškozením systému dronů na nepřátelské lodi."
+  ],
+  [
+    "defense_2_friendly",
+    "Váš obranný dron II:\\nSestřeluje jakékoli projektily. Funguje až do zničení nebo dokud neodskočíte pryč."
+  ],
+  [
+    "defense_2_enemy",
+    "Obranný dron II:\\nSestřeluje jakékoli projektily. Lze ho vyřadit poškozením systému dronů na nepřátelské lodi."
+  ],
+  [
+    "anti_combat_friendly",
+    "Váš dron proti bojovým dronům:\\nStřelbou omračuje a může zničit nepřátelské bojové drony. Funguje až do zničení nebo dokud neodskočíte pryč."
+  ],
+  [
+    "anti_combat_enemy",
+    "Nepřátelský dron proti bojovým dronům:\\nStřelbou omračuje a může zničit vaše bojové drony. Lze ho vyřadit poškozením systému dronů na nepřátelské lodi."
+  ],
+  [
+    "map_distress_beacon",
+    "NOUZOVÝ\\nMAJÁK"
+  ],
+  [
+    "pc_boss",
+    "Vlajková loď zničí základnu Federace, pokud tam stráví tři po sobě jdoucí tahy.\\n\\nČervená otáčející se ikona vlajkové lodi ukazuje její polohu. Je-li čára skoku od lodi plná, loď v daném tahu skočí k označenému majáku.\\n\\nOpravárenské stanice zdarma provedou částečné opravy."
+  ]
+]

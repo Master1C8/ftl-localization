@@ -1,0 +1,16 @@
+{
+  "appliesTo": "Native dylib constructor paths in FTLMultilingual.mm and FTLProfileIO.mm",
+  "rule": "Attribute constructors must not assign namespace-scope std::string/container objects before their dynamic initializers run. Use function-local statics after dependencies are available, or pure C stack buffers for early IO interposition.",
+  "regression": "QA constructor assigns scene output path; first actual native render must retain that exact path and atomically create its heartbeat. An empty path or missing heartbeat is a failed native initialization check, even if the dylib compiled.",
+  "evidence": "dist/validation/multilingual-integration-20261026/pilot-native-009/native/game-stderr.log",
+  "priorRelatedBoundary": "Profile IO interposition is pure C because calls may occur before libc++ initialization.",
+  "runtimeRegression": {
+    "status": "passed-under-isolated-QA",
+    "renderer": "renderer036",
+    "evidence": [
+      "dist/validation/multilingual-integration-20261026/caption-and-input-pilot-036/runs/hi/native/scene-state.json",
+      "dist/validation/multilingual-integration-20261026/final-batch-004/review-001/capture-index.json"
+    ],
+    "boundary": "Actual retained scene path/heartbeat and QA capability on native launches; not a normal owner-profile launch."
+  }
+}

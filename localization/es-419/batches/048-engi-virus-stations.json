@@ -1,0 +1,242 @@
+[
+  [
+    "event_ENGI_UNLOCK_4_c1_choice",
+    "Preguntar por las naves mantis."
+  ],
+  [
+    "event_ENGI_UNLOCK_4_c1_text",
+    "\"Probable estratagema de rebeldes para evitar romper pacto de no agresión con engi. Probabilidad de 97.56 por ciento. Su misión: ayudar a última flota de Federación, ¿correcto? ¿Coordenadas?\""
+  ],
+  [
+    "event_ENGI_UNLOCK_4_text",
+    "Los engi salen victoriosos de sus combates con pérdidas menores. Te envían un mensaje: \"Proyecto X-ME56 encargado por división de investigación militar de Federación. Crucero sigiloso avanzado. Proyecto terminado durante rebelión. Imposible restablecer contacto con mando militar de Federación.\""
+  ],
+  [
+    "event_ENGI_VIRUS_REBORN_text",
+    "Para tu sorpresa, tu tripulante engi vuelve a formarse. Parece que el virus reconstituyó, reorientó y reprogramó al huésped engi y quiere viajar contigo... y parece haber aprendido mucho durante su estancia en tu nave."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c1_choice",
+    "¡Esperen! ¡Déjennos intentar depurar el código del sistema!"
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c1_text",
+    "Borrar el núcleo de los motores y los escudos resulta inútil... Al final atrapas al virus en los sistemas de armas para eliminarlo, pero antes de que puedas hacerlo, ¡los engi pierden la paciencia y atacan!"
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c2_choice",
+    "¡Atacar a la nave engi!"
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c2_text",
+    "Al diablo con los engi; nadie amenaza a tu nave. ¡Te preparas para luchar!"
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c3_c1_text",
+    "Los engi te agradecen que hayas eliminado el virus y se marchan de un salto. Te ofrecen una mejora auxiliar única para la nave como recompensa."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c3_choice",
+    "(Sistema de hackeo) Aislar y poner en cuarentena al virus."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c3_text",
+    "Lleva un tiempo, y el virus es escurridizo, pero al final lo confinas en la prisión de un subsistema inútil, donde empieza a calcular insultos contra ti frenéticamente. Expulsas el sistema de la nave y luego silencias al pequeño criminal binario con tus armas."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c4_c1_text",
+    "Tras unos minutos, el virus \"ve la luz\" y se integra de forma positiva en la sociedad informática de tu nave: repara el casco e intenta optimizar el reactor."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c4_choice",
+    "(Hackeo mejorado) Reprogramar el virus."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c4_text",
+    "Te conectas con el virus y optimizas sus rutinas de reparación y benevolencia."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c5_choice",
+    "(Hackeo avanzado) Reprogramar el virus."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c6_choice",
+    "(Tripulante lanius) Tu tripulante lanius hace gestos frenéticos."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c6_text",
+    "Por extraño que parezca, tu tripulante lanius parece saber en qué computadora está el virus y procede a... digerir la terminal. Hay una ráfaga de O2 y la nave engi desactiva sus armas al dejar de detectar el virus a bordo. Los engi envían algunas piezas para reparar tu computadora dañada, junto con una mejora auxiliar única para la nave como recompensa por acabar con el virus."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c7_c0_clone",
+    "¡El virus parece haber impedido que tu sala de clonación reviva a la persona de tu tripulación que perdiste!"
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c7_choice",
+    "(Tripulante engi) Pedirle a tu tripulante engi que negocie con la nave engi."
+  ],
+  [
+    "event_ENGI_VIRUS_c1_c7_text",
+    "Mientras intenta contactar a la nave y negociar, tu tripulante engi se disuelve de repente en nanomáquinas: ¡el virus ha vuelto a asesinar! Al detectar actividad a bordo de tu nave, ¡la nave engi abre fuego!"
+  ],
+  [
+    "event_ENGI_VIRUS_c1_text",
+    "¡Insisten en que deben destruir tu nave para impedir que escape el virus!"
+  ],
+  [
+    "event_ENGI_VIRUS_text",
+    "¡Los engi te esperan en la baliza con las armas activadas! Explican que a bordo de tu nave hay un virus informático buscado por actos hostiles contra los engi: múltiples cargos de alteración binaria, nanodisolución e interferencia de variables."
+  ],
+  [
+    "event_SAVE_ENGI_STATION_1_text",
+    "La estación engi ha sido saqueada por completo y hay señales de una batalla feroz. Los mantis debieron de dejar activa la llamada de auxilio para atraer a otras naves a una trampa."
+  ],
+  [
+    "event_SAVE_ENGI_STATION_2_text",
+    "La estación estaba siendo evacuada. Varios civiles engi te agradecen mientras terminan los preparativos para marcharse. Ofrecen algo de combustible como recompensa."
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c1_choice",
+    "Pedir combustible."
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c1_text",
+    "\"Solicitud concedida. Transfiriendo combustible.\""
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c2_choice",
+    "Pedir un arma."
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c2_text",
+    "\"Solicitud concedida. Transfiriendo arma.\""
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c3_choice",
+    "Pedir un dron."
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c3_text",
+    "\"Solicitud concedida. Transfiriendo diseño de dron.\""
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c4_choice",
+    "(Tripulante engi) Amenaza sin resolver. Imperativo de misión actual: Protocolo 52.34."
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c4_text",
+    "Responden: \"Entendido. Restablecimiento de Federación de máxima importancia. Transmitiendo coordenadas de base oculta. Reparando casco y acoplando armamento antinave.\""
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_text",
+    "La estación te llama: \"Gratitud. Probabilidad prevista de derrota sin asistencia... 86.2 por ciento. Soliciten recompensa adecuada.\""
+  ],
+  [
+    "event_SAVE_ENGI_STATION_4_text",
+    "Te agradecen la ayuda y, cuando les cuentas tu misión, uno de los engi pregunta si puede ayudar a tu tripulación. Le das la bienvenida a bordo."
+  ],
+  [
+    "ship_ENGI_VIRUS_SHIP_ALT_deadCrew_text",
+    "Con todos los engi muertos, tomas lo que puedes y te preparas para marcharte de un salto."
+  ],
+  [
+    "ship_ENGI_VIRUS_SHIP_ALT_destroyed_text",
+    "Con la nave destruida, recuperas su chatarra y te preparas para marcharte de un salto."
+  ],
+  [
+    "ship_ENGI_VIRUS_SHIP_deadCrew_text",
+    "Con la tripulación engi muerta, detectas que el virus ha abandonado tu nave y ha desaparecido en algún lugar de los sistemas de la nave engi. Probablemente infecte a la próxima nave engi que pase, pero tu misión es demasiado importante para arriesgarte a otra infección por intentar detenerlo."
+  ],
+  [
+    "ship_ENGI_VIRUS_SHIP_destroyed_text",
+    "Con la nave destruida, detectas que el virus ha abandonado tu nave y ha desaparecido en algún lugar de los sistemas de los restos. Probablemente infecte a la próxima nave engi que pase, pero tu misión es demasiado importante para arriesgarte a otra infección por intentar detenerlo."
+  ],
+  [
+    "text_ENGI_GIFT_1",
+    "Una nave engi te llama. \"¿Identidad: Federación? Probabilidad atípica. Implica... resurgimiento. Implica... esperanza. Asistencia sugerida.\" Ofrecen algunos suministros."
+  ],
+  [
+    "text_ENGI_GIFT_2",
+    "Te cruzas con un carguero engi que se apresura a volver a casa antes de que las flotas mantis intenten tomar este sector. Con gusto se desprenden de parte de su carga para llegar más rápido."
+  ],
+  [
+    "text_ENGI_GIFT_3",
+    "Contactas a una estación científica engi aislada que permanece allí pese a la probable invasión mantis. Sugieren que pruebes una tecnología experimental."
+  ],
+  [
+    "text_ENGI_GIFT_4",
+    "Aquí hubo una batalla reciente. O fue una demostración de fuerza mantis o los engi de aquí no estaban dispuestos a irse en paz. Rebuscas entre los restos."
+  ],
+  [
+    "text_ENGI_MANTIS_FIGHT_1",
+    "Una señal confusa en el radar resulta ser una nave de ataque mantis que recupera materiales de los restos de un portanaves engi. Se vuelven para combatir."
+  ],
+  [
+    "text_ENGI_MANTIS_FIGHT_2",
+    "Encuentras una nave saqueadora mantis que dispara de vez en cuando contra una estación de suministros engi indefensa. Al descubrir que sus armas apenas pueden con el blindaje de la estación, se vuelve contra tu nave. ¡A los puestos de combate!"
+  ],
+  [
+    "text_ENGI_MANTIS_FIGHT_3",
+    "La zona parece despejada y te preparas para saltar, ¡pero una nave exploradora mantis llega de un salto a tus espaldas! La sorpresa es mutua, pero sus armas ya están activadas."
+  ],
+  [
+    "text_ENGI_MANTIS_FIGHT_4",
+    "Encuentras una nave mantis que hostiga a una pequeña escuadrilla engi. Los engi llegan al nodo y se marchan de un salto, ¡dejándote frente a frente con su perseguidor!"
+  ],
+  [
+    "text_NOTHING_ENGI_1",
+    "Las complejas disposiciones de cascos de naves y condensadores de motores FTL que flotan abandonados en el espacio indican que los engi estuvieron aquí no hace mucho, pero ya no están."
+  ],
+  [
+    "text_NOTHING_ENGI_10",
+    "Un grupo de satélites engi en órbita alrededor de un planeta cercano es el único indicio de que esta especie mecánica estuvo aquí alguna vez. Tienes otros lugares a los que ir."
+  ],
+  [
+    "text_NOTHING_ENGI_2",
+    "Llegas a un planeta verde con grandes llanuras y cascadas caudalosas. Tendría poco interés para los engi cercanos."
+  ],
+  [
+    "text_NOTHING_ENGI_3",
+    "Has llegado cerca de un astillero engi. La mayoría de los engi conserva su aspecto bípedo por costumbre, pero aquí ves varias colmenas engi que trabajan juntas para crear enormes máquinas orgánicas especializadas en construir naves. Un espectáculo digno de verse."
+  ],
+  [
+    "text_NOTHING_ENGI_4",
+    "Aunque cada engi \"individual\" está formado por billones de nanomáquinas, su cultura aún gira en torno a las interacciones sociales tradicionales. Una estación cercana parece estar construida para entretener a los viajeros engi de paso."
+  ],
+  [
+    "text_NOTHING_ENGI_5",
+    "Ves varias estaciones espaciales y flotas engi cercanas. Pese a parecer montones de basura apenas unidos, en realidad son un modelo de eficiencia. Es solo que sus construcciones carecen de cierto énfasis estético."
+  ],
+  [
+    "text_NOTHING_ENGI_6",
+    "Este sistema parece bastante tranquilo. No sabes cuánto durará esa paz ante la amenaza combinada de rebeldes y mantis."
+  ],
+  [
+    "text_NOTHING_ENGI_7",
+    "Varias naves mercantes pasan por la zona pese a la amenaza de una invasión mantis. Sin duda les interesa comprar la eficiente tecnología engi."
+  ],
+  [
+    "text_NOTHING_ENGI_8",
+    "Ves un pequeño portanaves rebelde a lo lejos. Mantienes un perfil bajo e intentas mezclarte con el resto del tráfico. Sin embargo, sorprende ver una nave militar rebelde sola en pleno espacio engi."
+  ],
+  [
+    "text_NOTHING_ENGI_9",
+    "Los engi parecen haber evitado este nodo en particular, al igual que todas las demás formas de vida. Buscas con atención algún motivo, pero pones en marcha el motor FTL sin incidentes."
+  ],
+  [
+    "text_START_BEACON_ENGI_1",
+    "Has llegado al espacio engi. Los mantis han estado amenazando los mundos centrales engi, pero deberías poder abastecerte para el viaje."
+  ],
+  [
+    "text_START_BEACON_ENGI_2",
+    "Has llegado al espacio engi. La caída de la Federación ha traído tiempos difíciles para estas formas de vida robóticas, pero suelen estar dispuestas a ayudar."
+  ],
+  [
+    "text_STORE_ENGI_1",
+    "Los engi pueden hacer cosas asombrosas con un simple montón de chatarra. La colmena engi de esta baliza vende equipo a cambio precisamente de eso."
+  ],
+  [
+    "text_STORE_ENGI_2",
+    "Llega un mensaje: \"Su chatarra, nuestra. Nuestras armas para ustedes.\" Estás a punto de subir los escudos cuando comprendes que solo es alguien del comercio engi buscando hacer un intercambio."
+  ]
+]

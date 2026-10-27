@@ -1,0 +1,194 @@
+[
+  [
+    "event_AUTO_CIVILIAN_c1_choice",
+    "Bantu kapal sipil itu."
+  ],
+  [
+    "event_AUTO_CIVILIAN_c1_text",
+    "Anda menyalakan senjata dan menyerang kapal otomatis itu."
+  ],
+  [
+    "event_AUTO_CIVILIAN_c2_choice",
+    "Jangan ikut campur."
+  ],
+  [
+    "event_AUTO_CIVILIAN_c2_text",
+    "Pertempuran membawa mereka keluar dari jangkauan pemindaian langsung Anda."
+  ],
+  [
+    "event_AUTO_CIVILIAN_text",
+    "Anda menemukan kapal pengintai otomatis Pemberontak sedang mengejar kapal sipil dengan senjata aktif."
+  ],
+  [
+    "event_AUTO_DEFENSE_ITEM_CLOAK_1_text",
+    "Kapal Anda mengambil jalur memutar lebar di sekitar area itu, berhasil mendekati stasiun tanpa terdeteksi."
+  ],
+  [
+    "event_AUTO_DEFENSE_ITEM_CLOAK_2_text",
+    "Sebelum Anda sempat mendekat cukup jauh untuk memindai stasiun, kapal otomatis mendeteksi Anda dan bergerak menyerang!"
+  ],
+  [
+    "event_AUTO_DEFENSE_ITEM_c1_choice",
+    "Serang kapal otomatis untuk mencapai simpanan barang."
+  ],
+  [
+    "event_AUTO_DEFENSE_ITEM_c2_choice",
+    "Jangan memprovokasi kapal itu."
+  ],
+  [
+    "event_AUTO_DEFENSE_ITEM_c3_choice",
+    "(Penyamaran) Coba aktifkan penyamaran dan akses simpanan itu."
+  ],
+  [
+    "event_AUTO_DEFENSE_ITEM_text",
+    "Sebuah kapal otomatis canggih Pemberontak tetap berjaga di dekat stasiun antariksa kecil Pemberontak. Sensor menunjukkan stasiun itu menjadi tempat penyimpanan barang militer."
+  ],
+  [
+    "event_AUTO_DEFENSE_MAP_SENSORS_1_text",
+    "Sensor Anda yang ditingkatkan mampu mengakses dari jarak jauh dan mengunduh data peta setempat milik stasiun radar umum itu."
+  ],
+  [
+    "event_AUTO_DEFENSE_MAP_SENSORS_2_text",
+    "Kapal otomatis itu pasti terhubung dengan stasiun dari jarak jauh; begitu Anda mencoba masuk ke sistem, kapal tersebut aktif dan menyerbu Anda."
+  ],
+  [
+    "event_AUTO_DEFENSE_MAP_c1_choice",
+    "Serang kapal otomatis untuk mencapai stasiun sensor."
+  ],
+  [
+    "event_AUTO_DEFENSE_MAP_c2_choice",
+    "Jangan memprovokasi kapal itu."
+  ],
+  [
+    "event_AUTO_DEFENSE_MAP_c3_choice",
+    "(Sensor) Gunakan sensor untuk mencoba mengakses data."
+  ],
+  [
+    "event_AUTO_DEFENSE_MAP_c4_choice",
+    "(Teleporter) Teleportasikan awak langsung ke stasiun untuk mencoba menghindari deteksi."
+  ],
+  [
+    "event_AUTO_DEFENSE_MAP_c4_text",
+    "Setelah berada di stasiun, awak Anda mampu mengakses dan mengunduh informasi arsip pemindai jarak jauh. Peta Anda telah diperbarui."
+  ],
+  [
+    "event_AUTO_DEFENSE_MAP_text",
+    "Anda mendeteksi kapal otomatis Pemberontak di dekat sini. Kapal itu tidak menyerang dan tampaknya berpatroli di sekitar stasiun sensor jarak jauh."
+  ],
+  [
+    "event_AUTO_DEFENSE_RADAR_COMBAT_1_text",
+    "Drone tempur Anda menyerang kapal otomatis itu lalu mundur, memancingnya menjauh. Anda segera mendekati stasiun radar untuk mengaksesnya."
+  ],
+  [
+    "event_AUTO_DEFENSE_RADAR_COMBAT_2_text",
+    "Drone tempur Anda berulang kali menembaki kapal otomatis itu. Tembakannya tidak bisa menembus perisai, tetapi setidaknya cukup mengalihkan perhatian agar Anda bisa mengakses stasiun radar."
+  ],
+  [
+    "event_AUTO_DEFENSE_RADAR_COMBAT_3_text",
+    "Sebelum drone Anda sempat menyerang, kapal otomatis itu aktif dan menembak jatuh drone tersebut. Kapal itu lalu mendeteksi Anda dan bergerak menuju posisi Anda."
+  ],
+  [
+    "event_AUTO_DEFENSE_RADAR_c1_choice",
+    "Dekati stasiun."
+  ],
+  [
+    "event_AUTO_DEFENSE_RADAR_c1_text",
+    "Kapal itu mulai aktif dan membidik Anda."
+  ],
+  [
+    "event_AUTO_DEFENSE_RADAR_c2_choice",
+    "Jaga jarak dan tunggu FTL terisi."
+  ],
+  [
+    "event_AUTO_DEFENSE_RADAR_c3_choice",
+    "(Drone Tempur) Kirim drone untuk mengalihkan perhatian kapal otomatis."
+  ],
+  [
+    "event_AUTO_DEFENSE_RADAR_text",
+    "Sebuah kapal otomatis Pemberontak tidak aktif di dekat stasiun radar garis depan Pemberontak."
+  ],
+  [
+    "event_AUTO_HACKER_c2_choice",
+    "(Sistem Peretasan) Tangkal peretasan jarak jauh."
+  ],
+  [
+    "event_AUTO_HACKER_c2_text",
+    "Sistem peretasan Anda secara otomatis menangkal serangan digital itu, dan Anda bergerak untuk melawan kapal tersebut."
+  ],
+  [
+    "event_AUTO_HACKER_text",
+    "Kedatangan Anda disambut berbagai peringatan komputer. Kapal pengintai otomatis Pemberontak di dekat sini telah memakai satelit setempat untuk menyebarkan virus yang mengganggu Sistem Perisai Anda. Semoga virus itu tidak menimbulkan masalah lain sebelum Anda bisa menghancurkan kapal pengintai tersebut."
+  ],
+  [
+    "event_AUTO_REFUEL_STATION_c1_choice",
+    "Turun tangan untuk membela pos itu."
+  ],
+  [
+    "event_AUTO_REFUEL_STATION_c1_text",
+    "Mendeteksi ancaman yang lebih besar, kapal otomatis itu bergerak untuk menyerang kapal Anda."
+  ],
+  [
+    "event_AUTO_REFUEL_STATION_c2_choice",
+    "Hindari konflik."
+  ],
+  [
+    "event_AUTO_REFUEL_STATION_c2_text",
+    "Anda menjauhi konflik itu. Pos tersebut dihajar habis-habisan, tetapi kapal itu menghentikan serangan sebelum pos hancur."
+  ],
+  [
+    "event_AUTO_REFUEL_STATION_text",
+    "Anda mendeteksi kapal pengintai otomatis Pemberontak sedang menyerang pos pengisian bahan bakar kecil."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_SENSORS_1_text",
+    "Sensor Anda yang ditingkatkan menunjukkan bahwa drone itu aman untuk diretas. Anda mengunggah data petanya ke sistem navigasi dan mengambil material berguna dari kapal itu."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_SENSORS_2_c1_choice",
+    "Ya."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_SENSORS_2_c2_choice",
+    "Tidak."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_SENSORS_2_c2_text",
+    "Anda membiarkan kapal itu dan bersiap melompat."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_SENSORS_2_text",
+    "Sensor Anda yang ditingkatkan menunjukkan kapal itu dalam keadaan siaga, siap aktif sewaktu-waktu. Apakah Anda tetap akan mencoba mengakses data kapal?"
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_c1_choice",
+    "Coba unduh data yang tersimpan di kapal."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_c2_choice",
+    "Jangan ambil risiko mengaktifkannya; cukup ambil rongsokan berguna dari kapal."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_c3_choice",
+    "(Sensor) Pindai kapal dari jarak jauh."
+  ],
+  [
+    "event_BROKEN_REBEL_DRONE_text",
+    "Anda menemukan kapal pengintai otomatis Pemberontak melayang di dekat suar ini. Meski kondisinya sangat baik, kapal itu tampaknya dinonaktifkan."
+  ],
+  [
+    "event_DEFENSE_ITEM_LIST_1_text",
+    "Stasiun itu ditinggalkan atau telah dijarah habis. Tampaknya sudah cukup lama tidak digunakan. Anda tidak menemukan apa pun yang berguna."
+  ],
+  [
+    "event_DEFENSE_ITEM_LIST_2_text",
+    "Stasiun itu tampaknya dirancang untuk melengkapi kapal Pemberontak dengan Sistem Drone. Anda menemukan skema yang masih berfungsi."
+  ],
+  [
+    "event_DEFENSE_ITEM_LIST_3_text",
+    "Stasiun itu tempat penyimpanan senjata kelas militer. Anda menemukan satu yang mudah dipasang pada kapal."
+  ],
+  [
+    "event_DEFENSE_ITEM_LIST_4_text",
+    "Stasiun itu tempat penyimpanan berbagai sumber daya. Anda mengambil semua yang bisa diselamatkan."
+  ]
+]

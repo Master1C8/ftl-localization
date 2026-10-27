@@ -1,0 +1,446 @@
+[
+  [
+    "item_drones_title",
+    "قطعة مسيّرة"
+  ],
+  [
+    "item_drones_desc",
+    "تتيح نشر المسيّرات التي عثرتم على مخططاتها. يكلّف كل نشر قطعة مسيّرة واحدة."
+  ],
+  [
+    "item_fuel_title",
+    "وقود القفز فائق الضوء"
+  ],
+  [
+    "item_fuel_desc",
+    "يشغّل محرك القفز فائق الضوء. قفزة واحدة لكل وحدة وقود."
+  ],
+  [
+    "item_missiles_title",
+    "صاروخ"
+  ],
+  [
+    "item_missiles_desc",
+    "ذخيرة متعددة الأغراض لأي سلاح يعتمد على الصواريخ."
+  ],
+  [
+    "ship_ANAEROBIC_BOMBER_class",
+    "قاذفة لانيوس"
+  ],
+  [
+    "ship_ANAEROBIC_SCOUT_class",
+    "سفينة استطلاع لانيوس"
+  ],
+  [
+    "ship_AUTO_ASSAULT_class",
+    "سفينة هجوم آلية"
+  ],
+  [
+    "ship_AUTO_ASSAULT_DLC_class",
+    "سفينة اختراق آلية"
+  ],
+  [
+    "ship_AUTO_BASIC_class",
+    "سفينة استطلاع آلية"
+  ],
+  [
+    "ship_AUTO_BASIC_DLC_class",
+    "سفينة مسح آلية"
+  ],
+  [
+    "ship_BOSS_1_class",
+    "سفينة قيادة المتمردين"
+  ],
+  [
+    "ship_BOSS_1_EASY_class",
+    "سفينة قيادة المتمردين"
+  ],
+  [
+    "ship_BOSS_1_EASY_DLC_class",
+    "سفينة قيادة المتمردين"
+  ],
+  [
+    "ship_BOSS_1_HARD_class",
+    "سفينة قيادة المتمردين"
+  ],
+  [
+    "ship_BOSS_1_HARD_DLC_class",
+    "سفينة قيادة المتمردين"
+  ],
+  [
+    "ship_BOSS_1_NORMAL_class",
+    "سفينة قيادة المتمردين"
+  ],
+  [
+    "ship_BOSS_1_NORMAL_DLC_class",
+    "سفينة قيادة المتمردين"
+  ],
+  [
+    "ship_BOSS_2_class",
+    "سفينة قيادة المتمردين"
+  ],
+  [
+    "ship_BOSS_2_EASY_class",
+    "سفينة قيادة المتمردين"
+  ],
+  [
+    "ship_BOSS_2_EASY_DLC_class",
+    "سفينة قيادة المتمردين"
+  ],
+  [
+    "ship_BOSS_2_HARD_class",
+    "سفينة قيادة المتمردين"
+  ],
+  [
+    "ship_BOSS_2_HARD_DLC_class",
+    "سفينة قيادة المتمردين"
+  ],
+  [
+    "ship_BOSS_2_NORMAL_class",
+    "سفينة قيادة المتمردين"
+  ],
+  [
+    "ship_BOSS_2_NORMAL_DLC_class",
+    "سفينة قيادة المتمردين"
+  ],
+  [
+    "ship_BOSS_3_class",
+    "سفينة قيادة المتمردين"
+  ],
+  [
+    "ship_BOSS_3_EASY_class",
+    "سفينة قيادة المتمردين"
+  ],
+  [
+    "ship_BOSS_3_EASY_DLC_class",
+    "سفينة قيادة المتمردين"
+  ],
+  [
+    "ship_BOSS_3_HARD_class",
+    "سفينة قيادة المتمردين"
+  ],
+  [
+    "ship_BOSS_3_HARD_DLC_class",
+    "سفينة قيادة المتمردين"
+  ],
+  [
+    "ship_BOSS_3_NORMAL_class",
+    "سفينة قيادة المتمردين"
+  ],
+  [
+    "ship_BOSS_3_NORMAL_DLC_class",
+    "سفينة قيادة المتمردين"
+  ],
+  [
+    "ship_BOSS_DEMO_class",
+    "سفينة القيادة قيد البناء"
+  ],
+  [
+    "ship_BOSS_SPECIAL_class",
+    "سفينة القيادة قيد البناء"
+  ],
+  [
+    "ship_CRYSTAL_BOMBER_class",
+    "قاذفة كريستال"
+  ],
+  [
+    "ship_CRYSTAL_BOMBER_DLC_class",
+    "سفينة تحريض كريستال"
+  ],
+  [
+    "ship_CRYSTAL_SCOUT_class",
+    "سفينة استطلاع كريستال"
+  ],
+  [
+    "ship_CRYSTAL_SCOUT_DLC_class",
+    "سفينة طلائع كريستال"
+  ],
+  [
+    "ship_DEFAULT_class",
+    "حاملة مسيّرات المتمردين"
+  ],
+  [
+    "ship_ENGI_BOMBER_class",
+    "قاذفة إنجي"
+  ],
+  [
+    "ship_ENGI_BOMBER_DLC_class",
+    "سفينة اختراق إنجي"
+  ],
+  [
+    "ship_ENGI_SCOUT_class",
+    "سفينة استطلاع إنجي"
+  ],
+  [
+    "ship_ENGI_SCOUT_DLC_class",
+    "سفينة طلائع إنجي"
+  ],
+  [
+    "ship_FED_BOMBER_class",
+    "قاذفة الاتحاد"
+  ],
+  [
+    "ship_FED_BOMBER_DLC_class",
+    "سفينة اختراق الاتحاد"
+  ],
+  [
+    "ship_FED_BOMBER_PIRATE_class",
+    "قاذفة قراصنة"
+  ],
+  [
+    "ship_FED_BOMBER_PIRATE_DLC_class",
+    "سفينة اختراق قراصنة"
+  ],
+  [
+    "ship_FED_SCOUT_class",
+    "سفينة استطلاع الاتحاد"
+  ],
+  [
+    "ship_FED_SCOUT_DLC_class",
+    "سفينة طلائع الاتحاد"
+  ],
+  [
+    "ship_FED_SCOUT_PIRATE_class",
+    "سفينة استطلاع قراصنة"
+  ],
+  [
+    "ship_FED_SCOUT_PIRATE_DLC_class",
+    "سفينة طلائع قراصنة"
+  ],
+  [
+    "ship_IMPOSSIBLE_PIRATE_class",
+    "القرصان المستحيل"
+  ],
+  [
+    "ship_JELLY_BUTTON_class",
+    "معترضة سلاغ"
+  ],
+  [
+    "ship_JELLY_BUTTON_DLC_class",
+    "سفينة استطلاع سلاغ"
+  ],
+  [
+    "ship_JELLY_BUTTON_PIRATE_class",
+    "معترضة قراصنة"
+  ],
+  [
+    "ship_JELLY_BUTTON_PIRATE_DLC_class",
+    "سفينة استطلاع قراصنة"
+  ],
+  [
+    "ship_JELLY_CROISSANT_class",
+    "طراد سلاغ خفيف"
+  ],
+  [
+    "ship_JELLY_CROISSANT_DLC_class",
+    "سفينة مسح سلاغ خفيفة"
+  ],
+  [
+    "ship_JELLY_CROISSANT_PIRATE_class",
+    "طراد قراصنة خفيف"
+  ],
+  [
+    "ship_JELLY_CROISSANT_PIRATE_DLC_class",
+    "سفينة مسح قراصنة خفيفة"
+  ],
+  [
+    "ship_JELLY_TRUFFLE_class",
+    "سفينة هجوم سلاغ"
+  ],
+  [
+    "ship_JELLY_TRUFFLE_DLC_class",
+    "سفينة تحريض سلاغ"
+  ],
+  [
+    "ship_JELLY_TRUFFLE_PIRATE_class",
+    "سفينة هجوم قراصنة"
+  ],
+  [
+    "ship_JELLY_TRUFFLE_PIRATE_DLC_class",
+    "سفينة تحريض قراصنة"
+  ],
+  [
+    "ship_LONG_ELITE_HARD_class",
+    "نخبة المتمردين"
+  ],
+  [
+    "ship_LONG_ELITE_MED_class",
+    "نخبة المتمردين"
+  ],
+  [
+    "ship_MANTIS_BOMBER_class",
+    "قاذفة مانتيس"
+  ],
+  [
+    "ship_MANTIS_BOMBER_DLC_class",
+    "سفينة عدوان مانتيس"
+  ],
+  [
+    "ship_MANTIS_BOMBER_PIRATE_class",
+    "قاذفة قراصنة"
+  ],
+  [
+    "ship_MANTIS_BOMBER_PIRATE_DLC_class",
+    "سفينة عدوان قراصنة"
+  ],
+  [
+    "ship_MANTIS_FIGHTER_class",
+    "مقاتلة مانتيس"
+  ],
+  [
+    "ship_MANTIS_FIGHTER_DLC_class",
+    "سفينة هجوم مانتيس"
+  ],
+  [
+    "ship_MANTIS_FIGHTER_PIRATE_class",
+    "مقاتلة قراصنة"
+  ],
+  [
+    "ship_MANTIS_FIGHTER_PIRATE_DLC_class",
+    "سفينة هجوم قراصنة"
+  ],
+  [
+    "ship_MANTIS_SCOUT_class",
+    "سفينة استطلاع مانتيس"
+  ],
+  [
+    "ship_MANTIS_SCOUT_DLC_class",
+    "معترضة مانتيس"
+  ],
+  [
+    "ship_MANTIS_SCOUT_PIRATE_class",
+    "سفينة استطلاع قراصنة"
+  ],
+  [
+    "ship_MANTIS_SCOUT_PIRATE_DLC_class",
+    "معترضة قراصنة"
+  ],
+  [
+    "ship_REBEL_FAT_class",
+    "حاملة مسيّرات المتمردين"
+  ],
+  [
+    "ship_REBEL_FAT_DLC_class",
+    "سفينة تعطيل المتمردين"
+  ],
+  [
+    "ship_REBEL_FAT_PIRATE_class",
+    "حاملة مسيّرات قراصنة"
+  ],
+  [
+    "ship_REBEL_FAT_PIRATE_DLC_class",
+    "سفينة تعطيل قراصنة"
+  ],
+  [
+    "ship_REBEL_SKINNY_class",
+    "مقاتلة المتمردين"
+  ],
+  [
+    "ship_REBEL_SKINNY_DLC_class",
+    "سفينة غزو المتمردين"
+  ],
+  [
+    "ship_REBEL_SKINNY_ELITE_class",
+    "مقاتلة نخبة"
+  ],
+  [
+    "ship_REBEL_SKINNY_ELITE_DLC_class",
+    "سفينة هجوم نخبة"
+  ],
+  [
+    "ship_REBEL_SKINNY_PIRATE_class",
+    "مقاتلة قراصنة"
+  ],
+  [
+    "ship_REBEL_SKINNY_PIRATE_DLC_class",
+    "سفينة غزو قراصنة"
+  ],
+  [
+    "ship_REBEL_TRANSPORT_class",
+    "سفينة نقل المتمردين"
+  ],
+  [
+    "ship_ROCK_ASSAULT_class",
+    "سفينة هجوم روك"
+  ],
+  [
+    "ship_ROCK_ASSAULT_DLC_class",
+    "سفينة عدوان روك"
+  ],
+  [
+    "ship_ROCK_ASSAULT_ELITE_class",
+    "سفينة هجوم روك"
+  ],
+  [
+    "ship_ROCK_FIGHT_class",
+    "مقاتلة روك"
+  ],
+  [
+    "ship_ROCK_FIGHT_DLC_class",
+    "معترضة روك"
+  ],
+  [
+    "ship_ROCK_FIGHT_PIRATE_class",
+    "مقاتلة قراصنة"
+  ],
+  [
+    "ship_ROCK_FIGHT_PIRATE_DLC_class",
+    "معترضة قراصنة"
+  ],
+  [
+    "ship_ROCK_SCOUT_class",
+    "سفينة استطلاع روك"
+  ],
+  [
+    "ship_ROCK_SCOUT_DLC_class",
+    "سفينة تحرٍّ روك"
+  ],
+  [
+    "ship_ROCK_SCOUT_PIRATE_class",
+    "سفينة استطلاع قراصنة"
+  ],
+  [
+    "ship_ROCK_SCOUT_PIRATE_DLC_class",
+    "سفينة تحرٍّ قراصنة"
+  ],
+  [
+    "ship_TUTORIAL_PIRATE_class",
+    "قرصان"
+  ],
+  [
+    "ship_ZOLTAN_BOMBER_class",
+    "قاذفة طاقة"
+  ],
+  [
+    "ship_ZOLTAN_BOMBER_DLC_class",
+    "سفينة اختراق طاقة"
+  ],
+  [
+    "ship_ZOLTAN_BOMBER_PIRATE_class",
+    "قاذفة قراصنة"
+  ],
+  [
+    "ship_ZOLTAN_BOMBER_PIRATE_DLC_class",
+    "سفينة اختراق قراصنة"
+  ],
+  [
+    "ship_ZOLTAN_FIGHTER_class",
+    "مقاتلة طاقة"
+  ],
+  [
+    "ship_ZOLTAN_FIGHTER_DLC_class",
+    "سفينة تحريض طاقة"
+  ],
+  [
+    "ship_ZOLTAN_FIGHTER_PIRATE_class",
+    "مقاتلة قراصنة"
+  ],
+  [
+    "ship_ZOLTAN_FIGHTER_PIRATE_DLC_class",
+    "سفينة تحريض قراصنة"
+  ],
+  [
+    "ship_ZOLTAN_PEACE_class",
+    "مقاتلة طاقة"
+  ]
+]

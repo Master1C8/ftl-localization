@@ -1,0 +1,326 @@
+[
+  [
+    "weapon_ARTILLERY_FED_title",
+    "Rază de artilerie"
+  ],
+  [
+    "weapon_ARTILLERY_FED_short",
+    "Artilerie"
+  ],
+  [
+    "weapon_ARTILLERY_FED_desc",
+    "Alimentează o rază lentă și puternică, ce străpunge toate scuturile și provoacă o unitate de daune pentru fiecare încăpere lovită. Mai multă energie înseamnă reîncărcare mai rapidă."
+  ],
+  [
+    "weapon_ARTILLERY_FED_tooltip",
+    "Artilerie: trage automat o rază care provoacă 1 unitate de daune și străpunge toate scuturile"
+  ],
+  [
+    "weapon_ARTILLERY_FED_C_title",
+    "Artilerie cu șrapnel"
+  ],
+  [
+    "weapon_ARTILLERY_FED_C_short",
+    "Art. șrapnel"
+  ],
+  [
+    "weapon_ARTILLERY_FED_C_flavorType",
+    "Rafală de proiectile fizice"
+  ],
+  [
+    "weapon_ARTILLERY_FED_C_desc",
+    "Alimentează un tun cu șrapnel lent și puternic, care trage șapte proiectile. Mai multă energie înseamnă reîncărcare mai rapidă."
+  ],
+  [
+    "weapon_ARTILLERY_FED_C_tooltip",
+    "Artilerie: tun cu șrapnel care trage automat 7 proiectile."
+  ],
+  [
+    "weapon_BEAM_1_title",
+    "Mini-rază"
+  ],
+  [
+    "weapon_BEAM_1_short",
+    "Mini-rază"
+  ],
+  [
+    "weapon_BEAM_1_desc",
+    "Armă cu rază extrem de ieftină și slabă."
+  ],
+  [
+    "weapon_BEAM_1_tooltip",
+    "Armă cu rază care provoacă o unitate de daune pe încăpere."
+  ],
+  [
+    "weapon_BEAM_2_title",
+    "Rază Halebardă"
+  ],
+  [
+    "weapon_BEAM_2_short",
+    "Rază Halebardă"
+  ],
+  [
+    "weapon_BEAM_2_desc",
+    "Armă standard cu rază, lentă, dar puternică și fiabilă."
+  ],
+  [
+    "weapon_BEAM_2_tooltip",
+    "Armă cu rază, 2 unități de daune pe încăpere."
+  ],
+  [
+    "weapon_BEAM_3_title",
+    "Rază Glefă"
+  ],
+  [
+    "weapon_BEAM_3_short",
+    "Rază Glefă"
+  ],
+  [
+    "weapon_BEAM_3_desc",
+    "Una dintre cele mai puternice arme de război create vreodată. Se știe că poate distruge unele nave dintr-un singur foc."
+  ],
+  [
+    "weapon_BEAM_3_tooltip",
+    "Rază mare care provoacă 3 unități de daune pe încăpere."
+  ],
+  [
+    "weapon_BEAM_BIO_title",
+    "Rază antibiologică"
+  ],
+  [
+    "weapon_BEAM_BIO_short",
+    "Rază antibiologică"
+  ],
+  [
+    "weapon_BEAM_BIO_desc",
+    "Această rază înfiorătoare nu provoacă daune fizice, dar sfâșie materia organică, rănind grav membrii echipajului."
+  ],
+  [
+    "weapon_BEAM_BIO_tooltip",
+    "Armă cu rază de 2 unități de energie, care provoacă daune mari echipajului inamic."
+  ],
+  [
+    "weapon_BEAM_FIRE_title",
+    "Rază incendiară"
+  ],
+  [
+    "weapon_BEAM_FIRE_short",
+    "Rază incendiară"
+  ],
+  [
+    "weapon_BEAM_FIRE_desc",
+    "Această rază înfiorătoare nu provoacă daune fizice, dar declanșează incendii."
+  ],
+  [
+    "weapon_BEAM_FIRE_tooltip",
+    "Armă cu rază care provoacă incendii."
+  ],
+  [
+    "weapon_BEAM_HULL_title",
+    "Rază de distrugere a cocii"
+  ],
+  [
+    "weapon_BEAM_HULL_short",
+    "Rază de distrugere a cocii"
+  ],
+  [
+    "weapon_BEAM_HULL_desc",
+    "Această rază este cea mai puternică atunci când țintește secțiuni mari și goale ale cocii."
+  ],
+  [
+    "weapon_BEAM_HULL_tooltip",
+    "Armă cu rază; 1 unitate de daune; daune 2x în încăperile fără sisteme."
+  ],
+  [
+    "weapon_BEAM_LONG_title",
+    "Rază Suliță lungă"
+  ],
+  [
+    "weapon_BEAM_LONG_short",
+    "Rază Suliță lungă"
+  ],
+  [
+    "weapon_BEAM_LONG_desc",
+    "Poate tăia de-a curmezișul unor nave întregi, dacă nu există scuturi care s-o oprească."
+  ],
+  [
+    "weapon_BEAM_LONG_tooltip",
+    "Armă cu rază cu traseu extins. 1 unitate de daune pe încăpere."
+  ],
+  [
+    "weapon_BOMB_1_title",
+    "Bombă mică"
+  ],
+  [
+    "weapon_BOMB_1_short",
+    "B. mică"
+  ],
+  [
+    "weapon_BOMB_1_desc",
+    "Exploziv care se teleportează singur și provoacă daune sistemelor și echipajului, dar nu cocii. Poate ținti propria navă."
+  ],
+  [
+    "weapon_BOMB_1_tooltip",
+    "Armă cu bombă; necesită o rachetă; provoacă 2 unități de daune, dar afectează doar sistemul, nu coca. Poate ținti propria navă."
+  ],
+  [
+    "weapon_BOMB_BREACH_1_title",
+    "Bombă de breșă Mk I"
+  ],
+  [
+    "weapon_BOMB_BREACH_1_short",
+    "Breșă I"
+  ],
+  [
+    "weapon_BOMB_BREACH_1_desc",
+    "Exploziv care se teleportează singur, proiectat să avarieze sistemele și să producă o breșă. Poate ținti propria navă."
+  ],
+  [
+    "weapon_BOMB_BREACH_1_tooltip",
+    "Armă cu bombă; necesită o rachetă; provoacă 1 unitate de daune sistemelor și produce o breșă în cocă. Poate ținti propria navă."
+  ],
+  [
+    "weapon_BOMB_BREACH_2_title",
+    "Bombă de breșă Mk II"
+  ],
+  [
+    "weapon_BOMB_BREACH_2_short",
+    "Breșă II"
+  ],
+  [
+    "weapon_BOMB_BREACH_2_desc",
+    "Mai lentă decât Mk I, dar provoacă mai multe daune sistemelor și echipajului. Poate ținti propria navă."
+  ],
+  [
+    "weapon_BOMB_BREACH_2_tooltip",
+    "Armă cu bombă; necesită o rachetă; provoacă 3 unități de daune sistemelor și produce o breșă în cocă. Poate ținti propria navă."
+  ],
+  [
+    "weapon_BOMB_FIRE_title",
+    "Bombă incendiară"
+  ],
+  [
+    "weapon_BOMB_FIRE_short",
+    "B. incend."
+  ],
+  [
+    "weapon_BOMB_FIRE_desc",
+    "Exploziv care se teleportează singur, proiectat să rănească membrii echipajului și să provoace incendii. Poate ținti propria navă."
+  ],
+  [
+    "weapon_BOMB_FIRE_tooltip",
+    "Armă cu bombă; necesită o rachetă; nu provoacă daune, dar declanșează incendii. Poate ținti propria navă."
+  ],
+  [
+    "weapon_BOMB_HEAL_title",
+    "Impuls de vindecare"
+  ],
+  [
+    "weapon_BOMB_HEAL_short",
+    "Imp. vind."
+  ],
+  [
+    "weapon_BOMB_HEAL_desc",
+    "Unitate de vindecare care se teleportează singură și vindecă instantaneu toți membrii aliați ai echipajului din încăpere. Poate ținti propria navă."
+  ],
+  [
+    "weapon_BOMB_HEAL_tooltip",
+    "Armă cu bombă; necesită o rachetă; vindecă membrii echipajului din apropiere. Poate ținti propria navă."
+  ],
+  [
+    "weapon_BOMB_HEAL_SYSTEM_title",
+    "Impuls de reparații"
+  ],
+  [
+    "weapon_BOMB_HEAL_SYSTEM_short",
+    "Imp. rep."
+  ],
+  [
+    "weapon_BOMB_HEAL_SYSTEM_desc",
+    "Unitate care se teleportează singură și umple o încăpere cu nanoroboți capabili să repare complet toate daunele sistemului."
+  ],
+  [
+    "weapon_BOMB_HEAL_SYSTEM_tooltip",
+    "Armă cu bombă; necesită o rachetă; repară complet sistemul. Poate ținti propria navă."
+  ],
+  [
+    "weapon_BOMB_ION_title",
+    "Bombă ionică"
+  ],
+  [
+    "weapon_BOMB_ION_short",
+    "B. ionică"
+  ],
+  [
+    "weapon_BOMB_ION_desc",
+    "Exploziv care se teleportează singur și folosește daune ionice pentru a dezactiva sistemele. Poate ținti propria navă."
+  ],
+  [
+    "weapon_BOMB_ION_tooltip",
+    "Armă cu bombă; necesită o rachetă; nu provoacă daune, dar aplică 4 unități de daune ionice. Poate ținti propria navă."
+  ],
+  [
+    "weapon_BOMB_LOCK_title",
+    "Bombă de izolare cristalină"
+  ],
+  [
+    "weapon_BOMB_LOCK_short",
+    "B. izolare"
+  ],
+  [
+    "weapon_BOMB_LOCK_desc",
+    "Exploziv care se teleportează singur și nu provoacă daune, dar creează un zid dens care împiedică intrarea în încăpere și ieșirea din ea. Poate ținti propria navă."
+  ],
+  [
+    "weapon_BOMB_LOCK_tooltip",
+    "Armă cu bombă; necesită o rachetă; nu provoacă daune; împiedică intrarea în încăpere și ieșirea din ea. Poate ținti propria navă."
+  ],
+  [
+    "weapon_BOMB_STUN_title",
+    "Bombă de asomare"
+  ],
+  [
+    "weapon_BOMB_STUN_short",
+    "B. asomare"
+  ],
+  [
+    "weapon_BOMB_STUN_desc",
+    "Exploziv care se teleportează singur, provoacă 1 unitate de daune ionice și asomează tot echipajul din încăpere. Poate ținti propria navă."
+  ],
+  [
+    "weapon_BOMB_STUN_tooltip",
+    "Armă cu bombă; necesită o rachetă; provoacă 1 unitate de daune ionice. Asomează tot echipajul din încăpere. Poate ținti propria navă."
+  ],
+  [
+    "weapon_CRYSTAL_BURST_1_title",
+    "Salvă cristalină Mk I"
+  ],
+  [
+    "weapon_CRYSTAL_BURST_1_short",
+    "Salvă crist. I"
+  ],
+  [
+    "weapon_CRYSTAL_BURST_1_desc",
+    "Armă cu proiectile modificată, care trage 2 cristale ce străpung scuturile."
+  ],
+  [
+    "weapon_CRYSTAL_BURST_1_tooltip",
+    "Străpunge 1 scut; trage 2 cristale care provoacă fiecare 1 unitate de daune."
+  ],
+  [
+    "weapon_CRYSTAL_BURST_2_title",
+    "Salvă cristalină Mk II"
+  ],
+  [
+    "weapon_CRYSTAL_BURST_2_short",
+    "Salvă crist. II"
+  ],
+  [
+    "weapon_CRYSTAL_BURST_2_desc",
+    "Armă cu proiectile modificată, care trage 3 cristale ce străpung scuturile."
+  ],
+  [
+    "weapon_CRYSTAL_BURST_2_tooltip",
+    "Străpunge 1 scut; trage 3 cristale care provoacă fiecare 1 unitate de daune."
+  ]
+]

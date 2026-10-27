@@ -1,0 +1,126 @@
+[
+  [
+    "text_NOTHING_CRYSTAL_1",
+    "Zodra je aankomt, verspreiden alle schepen die bij een nabij station zijn aangemeerd zich en springen weg, terwijl het station zelf met een soort verhullingstechnologie verdwijnt. Ze moeten hier niet van buitenstaanders houden..."
+  ],
+  [
+    "text_NOTHING_CRYSTAL_2",
+    "Er zijn geen schepen binnen bereik, dus neem je de tijd om het gebied te scannen. Elke planeet die je tot nu toe hebt gezien, lijkt tekenen van hoogontwikkelde bewoning zonder overbevolking te vertonen. Ze moeten een zeer gestructureerde en goed gereguleerde samenleving hebben."
+  ],
+  [
+    "text_NOTHING_CRYSTAL_3",
+    "Er lijkt niemand in de buurt van dit knooppunt te wonen, een zeldzaamheid in deze hoogontwikkelde sector."
+  ],
+  [
+    "text_NOTHING_CRYSTAL_4",
+    "Je komt aan bij een burgernederzetting. Hun huizen, schepen en stations lijken allemaal sterk afhankelijk van een intrigerend kristallijn materiaal. Je vraagt je af hoe ze zoveel van deze stof kunnen maken, die in de rest van het sterrenstelsel nog niet is ontdekt."
+  ],
+  [
+    "text_NOTHING_CRYSTAL_5",
+    "Een paar handelsschepen komen voorbij, maar ze negeren je oproepen of hun computer is niet ontworpen om met dezelfde frequenties te werken..."
+  ],
+  [
+    "text_NOTHING_CRYSTAL_6",
+    "Een aantal burgerschepen lijkt een kleine kolonie te evacueren. Eén schip stuurt je een bericht voordat het wegspringt: \"Vervloekte buitenaardsen! Dit is nou precies waarom we dat langeafstandsbaken destijds hebben afgesloten!\""
+  ],
+  [
+    "text_NOTHING_CRYSTAL_7",
+    "Zodra je aankomt, verspreiden alle schepen die bij een nabij station zijn aangemeerd zich en springen weg, terwijl het station zelf met een soort verhullingstechnologie verdwijnt. Ze moeten hier niet van buitenstaanders houden..."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_DRONE_1_c0_clone",
+    "Gelukkig was je bemanningslid dicht genoeg bij het schip om door de kloonruimte weer tot leven te worden gewekt."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_DRONE_1_text",
+    " Je verkenningsploeg keert met de goederen terug, maar terwijl ze overstappen op het schip, blaast een kleine explosie de luchtsluis open en wordt een bemanningslid de ruimte in gezogen!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_DRONE_2_text",
+    "De Engi voelen dingen anders dan andere soorten. Ze zouden willen dat de technologie wordt gered. Je bemanning keert veilig met de dronebesturing naar de luchtsluis terug en je neemt afstand van het station voordat het ontploft."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_ENGI_1_c0_clone",
+    "De kloon van het dappere bemanningslid stapt uit de kloonruimte, nogal vol van zichzelf na zo'n heldendaad."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_ENGI_1_c1_text",
+    "De geredde Engi biedt aan zich bij je bemanning aan te sluiten."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_ENGI_1_text",
+    "Een van je bemanningsleden grijpt de Engi heldhaftig vast en gooit die de luchtsluis in, vlak voordat de reactor ontploft en de automatische pantserdeuren dichtslaan. Je kunt niet anders dan dit offer betreuren en verdergaan."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_ENGI_2_text",
+    "Je bemanning keert veilig met de gewonde Engi naar de luchtsluis terug en je neemt afstand van het station voordat het ontploft. Onder de indruk van je bemanning biedt de Engi aan met je mee te gaan."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_1_text",
+    "Je stuurt een verkenningsploeg op onderzoek uit, maar er is alleen de zure stank van verbrande Engi-onderdelen. Deze plek is dood."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_c1_choice",
+    "Red de Engi!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_c2_choice",
+    "Red het droneontwerp."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_c3_choice",
+    "Red julliezelf!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_c3_text",
+    "Het is een moeilijk bevel, maar de levens van je bemanning gaan voor. Ze laten alles vallen en keren ongedeerd terug naar het schip. Je neemt afstand van het station voordat het ontploft."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_text",
+    "Je verkenningsploeg meldt een gewonde Engi en een werkend droneontwerp. Dan roept er iemand. De reactor van het station raakt overbelast en de tijd begint te dringen!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_c1_choice",
+    "Red de Engi!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_c1_text",
+    "Je verkenningsploeg gaat rechtstreeks op de Engi af en keert ruim op tijd terug. Je neemt afstand van het station voordat het ontploft en de Engi is zo onder de indruk van je bemanning dat die aanbiedt met je mee te gaan!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_c2_choice",
+    "Red het droneontwerp!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_c2_text",
+    "De Engi voelen dingen anders dan andere soorten. Ze zouden willen dat de technologie wordt gered. Je verkenningsploeg gaat rechtstreeks op de goederen af en keert ruim op tijd terug. Je neemt afstand van het station voordat het ontploft."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_text",
+    "Scans onthullen dat de reactor van het station overbelast raakt! Bovendien zijn er nog een gewonde Engi en een werkend droneontwerp aan boord! Er is geen tijd voor allebei..."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c1_choice",
+    "Ga aan boord van het station."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c2_choice",
+    "Negeer het."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c2_text",
+    "De plek ziet er slecht aan toe; er is waarschijnlijk niets bruikbaars. Tijd om verder te gaan."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c3_choice",
+    "(Verbeterde sensoren) Voer nog een scan uit."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c4_choice",
+    "(Langeafstandsscanners) Voer nog een scan uit."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_text",
+    "Je komt aan bij een smeulend Engi-onderzoeksstation waarvan de noodoproep onbeantwoord is gebleven. Het is waarschijnlijk door piraten of Mantis aangevallen. Misschien leeft er nog iemand, of ligt er anders nog iets waardevols aan boord."
+  ]
+]

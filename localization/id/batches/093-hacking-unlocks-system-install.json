@@ -1,0 +1,382 @@
+[
+  [
+    "tip_chain_ion",
+    "Kiat: Ion Berantai meningkatkan kerusakannya setiap kali ditembakkan. Periksa lampu hijau pada senjata untuk melihat berapa kali senjata itu telah menembak."
+  ],
+  [
+    "tip_flak",
+    "Kiat: Senjata flak membidik area, bukan satu ruangan. Berkurangnya ketepatan ini ditukar dengan daya tembak dan kecepatan yang lebih tinggi daripada senjata laser sejenis."
+  ],
+  [
+    "tip_crystal",
+    "Kiat: Senjata kristal menembus satu lapisan perisai. Hanya perisai tingkat 2 atau lebih tinggi yang bisa menghentikannya."
+  ],
+  [
+    "tip_combat",
+    "Kiat: Drone Tempur memerlukan 1 komponen drone untuk dikerahkan menghadapi setiap musuh baru. Drone akan menyerang musuh selama mendapat daya."
+  ],
+  [
+    "tip_defense",
+    "Kiat: Drone Pertahanan memerlukan 1 komponen drone untuk dikerahkan di setiap lokasi baru. Drone akan melindungi kapal Anda selama mendapat daya."
+  ],
+  [
+    "tip_boarding",
+    "Kiat: Drone Penyerbu memerlukan 1 komponen drone untuk dikerahkan menghadapi setiap musuh baru. Drone akan menyerbu kapal musuh dan menyerang selama mendapat daya."
+  ],
+  [
+    "tip_crew",
+    "Kiat: Drone Awak memerlukan 1 drone untuk dikerahkan, tetapi tidak perlu dikerahkan lagi sampai hancur. Drone tetap di kapal dan membantu awak selama mendapat daya."
+  ],
+  [
+    "tip_repair_bomb",
+    "Kiat: Bom tidak pernah meleset saat membidik kapal sendiri, jadi bom ini dijamin memulihkan sepenuhnya sistem mana pun milik Anda."
+  ],
+  [
+    "tip_heal_bomb",
+    "Kiat: Ingat, bom bisa meleset dari kapal musuh, jadi jangan mengandalkannya sebagai penyembuhan yang pasti bagi tim penyerbu Anda!"
+  ],
+  [
+    "tip_fire_beam",
+    "Kiat: Berkas Api ini tidak menimbulkan kerusakan lambung, jadi tidak dapat menembus perisai sedikit pun."
+  ],
+  [
+    "tip_crew_beam",
+    "Kiat: Berkas Antibio ini tidak menimbulkan kerusakan lambung, jadi tidak dapat menembus perisai sedikit pun. Berkas ini juga tidak melukai drone!"
+  ],
+  [
+    "hack_no_system",
+    "Tidak ada, harus meretas sistem."
+  ],
+  [
+    "hack_oxygen",
+    "Menguras oksigen kapal musuh untuk sementara."
+  ],
+  [
+    "hack_doors",
+    "Mengubah sementara semua pintu musuh menjadi pintu tahan ledakan yang berpihak pada pemain."
+  ],
+  [
+    "hack_shields",
+    "Menguras sementara daya perisai musuh."
+  ],
+  [
+    "hack_pilot",
+    "Mengurangi pengelakan kapal musuh menjadi 0 untuk sementara."
+  ],
+  [
+    "hack_engines",
+    "Mengurangi pengelakan kapal musuh menjadi 0 untuk sementara."
+  ],
+  [
+    "hack_sensors",
+    "Mematikan sensor musuh untuk sementara."
+  ],
+  [
+    "hack_medbay",
+    "Membuat sementara ruang medis melukai awak musuh alih-alih menyembuhkan mereka."
+  ],
+  [
+    "hack_weapons",
+    "Menguras sementara pengisian daya senjata musuh."
+  ],
+  [
+    "hack_drones",
+    "Membekukan drone musuh untuk sementara dengan peluang menghancurkannya."
+  ],
+  [
+    "hack_teleporter",
+    "Mengambil alih teleporter musuh untuk sementara, mengembalikan awak ke kapal musuh."
+  ],
+  [
+    "hack_cloaking",
+    "Mematikan sementara kemampuan musuh untuk menyamar."
+  ],
+  [
+    "hack_artillery",
+    "Membalik sementara pengisian daya artileri musuh."
+  ],
+  [
+    "hack_battery",
+    "Mengurangi daya reaktor musuh sebesar dua untuk sementara."
+  ],
+  [
+    "hack_clonebay",
+    "Mematikan sementara fungsi ruang kloning, membunuh calon klon."
+  ],
+  [
+    "hack_mind",
+    "Membebaskan semua orang yang sedang dikendalikan dan mengendalikan pikiran satu unit musuh untuk sementara."
+  ],
+  [
+    "hack_hacking",
+    "Mengganggu dan mematikan peretasan musuh untuk sementara."
+  ],
+  [
+    "hack_oxygen_player",
+    "SISTEM DIRETAS: OKSIGEN BERKURANG DENGAN CEPAT."
+  ],
+  [
+    "hack_doors_player",
+    "SISTEM DIRETAS: PINTU MENGHAMBAT GERAKAN AWAK."
+  ],
+  [
+    "hack_shields_player",
+    "SISTEM DIRETAS: PERISAI KEHILANGAN DAYA."
+  ],
+  [
+    "hack_pilot_player",
+    "SISTEM DIRETAS: PENGELAKAN TURUN KE 0."
+  ],
+  [
+    "hack_engines_player",
+    "SISTEM DIRETAS: PENGELAKAN TURUN KE 0."
+  ],
+  [
+    "hack_sensors_player",
+    "SISTEM DIRETAS: SENSOR TIDAK AKAN BERFUNGSI."
+  ],
+  [
+    "hack_medbay_player",
+    "SISTEM DIRETAS: RUANG MEDIS MELUKAI AWAK!"
+  ],
+  [
+    "hack_weapons_player",
+    "SISTEM DIRETAS: SENJATA KEHILANGAN PENGISIAN DAYA."
+  ],
+  [
+    "hack_drones_player",
+    "SISTEM DIRETAS: DRONE LUMPUH DAN BISA MELEDAK."
+  ],
+  [
+    "hack_teleporter_player",
+    "SISTEM DIRETAS: AWAK KAWAN DIPAKSA BERTELEPORTASI PULANG."
+  ],
+  [
+    "hack_cloaking_player",
+    "SISTEM DIRETAS: SISTEM PENYAMARAN TERGANGGU."
+  ],
+  [
+    "hack_artillery_player",
+    "SISTEM DIRETAS: ARTILERI KEHILANGAN PENGISIAN DAYA DENGAN CEPAT."
+  ],
+  [
+    "hack_battery_player",
+    "SISTEM DIRETAS: DAYA REAKTOR BERKURANG 2."
+  ],
+  [
+    "hack_clonebay_player",
+    "SISTEM DIRETAS: KLON TIDAK BISA DIBUAT, AWAK BISA MATI!"
+  ],
+  [
+    "hack_mind_player",
+    "SISTEM DIRETAS: UNIT KAWAN DIKENDALIKAN!"
+  ],
+  [
+    "hack_hacking_player",
+    "SISTEM DIRETAS: PERETASAN TERGANGGU SEMENTARA"
+  ],
+  [
+    "distraction",
+    "Anda mengerahkan Pelampung Pengalih Perhatian, memberi Anda lebih banyak waktu untuk menjelajahi sektor ini sebelum armada menyusul."
+  ],
+  [
+    "added_quest",
+    "Penanda misi ditambahkan ke peta Anda!"
+  ],
+  [
+    "no_time",
+    "Setelah memeriksa peta, Anda sadar bahwa waktunya tidak cukup dan Anda harus menuju pangkalan Federasi! Anda menunda misi itu untuk lain hari."
+  ],
+  [
+    "added_quest_sector",
+    "Penanda misi ditambahkan ke sektor berikutnya!"
+  ],
+  [
+    "circle_ship",
+    "Selamat! Dengan mencapai sektor ke-5, Anda telah membuka kapal Engi yang bisa dimainkan pada permainan berikutnya!"
+  ],
+  [
+    "intruder_energy",
+    "Mereka pasti memiliki unit penembus Perisai Super; para penyerbu sudah naik ke kapal!"
+  ],
+  [
+    "event_crew_full",
+    " [Peringatan: Anda harus memberhentikan seorang awak karena kapal Anda sudah penuh.]"
+  ],
+  [
+    "unlock_ship_1",
+    "Teknologi rahasia Engi telah dikirim ke hanggar. Kapal siluman telah terbuka!"
+  ],
+  [
+    "unlock_ship_2",
+    "Kapal penjelajah Mantis telah terbuka dan ditambahkan ke hanggar!"
+  ],
+  [
+    "unlock_ship_4",
+    "Kapal Penjelajah Federasi telah terbuka dan ditambahkan ke hanggar!"
+  ],
+  [
+    "unlock_ship_5",
+    "Kapal penjelajah Slug telah terbuka dan ditambahkan ke hanggar!"
+  ],
+  [
+    "unlock_ship_6",
+    "Para Rock mengirimkan kapal penjelajah ke hanggar. Bulwark telah terbuka!"
+  ],
+  [
+    "unlock_ship_7",
+    "Kapal penjelajah Zoltan telah terbuka dan ditambahkan ke hanggar!"
+  ],
+  [
+    "unlock_ship_8",
+    "Kapal Kristalin dikirim ke hanggar. Bravais telah terbuka!"
+  ],
+  [
+    "augment",
+    "Augmentasi:"
+  ],
+  [
+    "oxygen",
+    "Sistem Oksigen"
+  ],
+  [
+    "doors",
+    "Pintu"
+  ],
+  [
+    "shields",
+    "Perisai"
+  ],
+  [
+    "pilot",
+    "Kemudi"
+  ],
+  [
+    "engines",
+    "Mesin"
+  ],
+  [
+    "sensors",
+    "Sensor"
+  ],
+  [
+    "medbay",
+    "Ruang Medis"
+  ],
+  [
+    "weapons",
+    "Senjata"
+  ],
+  [
+    "drones",
+    "Sistem Drone"
+  ],
+  [
+    "teleporter",
+    "Teleporter"
+  ],
+  [
+    "cloaking",
+    "Penyamaran"
+  ],
+  [
+    "artillery",
+    "Artileri"
+  ],
+  [
+    "battery",
+    "Baterai Cadangan"
+  ],
+  [
+    "clonebay",
+    "Ruang Kloning"
+  ],
+  [
+    "mind",
+    "Kendali Pikiran"
+  ],
+  [
+    "hacking",
+    "Sistem Peretasan"
+  ],
+  [
+    "reactor",
+    "Reaktor"
+  ],
+  [
+    "oxygen_installed",
+    "Sistem Oksigen terpasang"
+  ],
+  [
+    "doors_installed",
+    "Subsistem Pintu terpasang"
+  ],
+  [
+    "shields_installed",
+    "Sistem Perisai terpasang"
+  ],
+  [
+    "pilot_installed",
+    "Subsistem Kemudi terpasang"
+  ],
+  [
+    "engines_installed",
+    "Mesin terpasang"
+  ],
+  [
+    "sensors_installed",
+    "Subsistem Sensor terpasang"
+  ],
+  [
+    "medbay_installed",
+    "Ruang Medis terpasang"
+  ],
+  [
+    "weapons_installed",
+    "Sistem Senjata terpasang"
+  ],
+  [
+    "drones_installed",
+    "Sistem Drone terpasang"
+  ],
+  [
+    "teleporter_installed",
+    "Teleporter terpasang"
+  ],
+  [
+    "cloaking_installed",
+    "Sistem Penyamaran terpasang"
+  ],
+  [
+    "artillery_installed",
+    "Artileri terpasang"
+  ],
+  [
+    "battery_installed",
+    "Baterai Cadangan terpasang"
+  ],
+  [
+    "clonebay_installed",
+    "Ruang Kloning terpasang"
+  ],
+  [
+    "mind_installed",
+    "Sistem Kendali Pikiran terpasang"
+  ],
+  [
+    "hacking_installed",
+    "Sistem Peretasan terpasang"
+  ],
+  [
+    "reactor_installed",
+    "Reaktor terpasang"
+  ],
+  [
+    "new_system_last",
+    "Peringatan: Jika menambah sistem baru, kapal Anda akan penuh dan tidak dapat menampung sistem lagi."
+  ],
+  [
+    "new_system_penultimate",
+    "Peringatan: Jika menambah sistem baru, Anda akan memiliki 1 slot sistem tersisa."
+  ]
+]

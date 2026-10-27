@@ -1,0 +1,194 @@
+[
+  [
+    "event_DISTRESS_STATION_FIRE_CREW_1_c0_clone",
+    "Dengan rasa gentar terhadap api yang baru didapatnya, klon awak Anda keluar terhuyung-huyung dari Ruang Kloning."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_CREW_1_text",
+    "Anda mengirim awak ke dalam stasiun. Sayangnya, begitu mereka masuk, api menembus ruang penampungan sel bahan bakar stasiun. Anda segera mencoba merapat dan menjemput awak, tetapi satu jiwa malang sudah telanjur tewas dalam kobaran api."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_CREW_2_text",
+    "Awak Anda dengan gagah berani menahan api cukup lama untuk memungkinkan sebagian ilmuwan meloloskan diri, tetapi perjuangan itu tampaknya sia-sia. Tak lama kemudian, Anda memerintahkan mundur. Segelintir ilmuwan yang berhasil mereka selamatkan sangat terpukul, tetapi berterima kasih. Anda akan menurunkan mereka di stasiun berikutnya."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_RESCUE_1_text",
+    "Anda menemukan lokasi dengan konsentrasi makhluk hidup tertinggi dan membawa kapal ke sisi stasiun. Sebelum Anda bisa mulai mengevakuasi para penyintas, ledakan dahsyat membelah stasiun. Kapal Anda terlempar menjauh dan beberapa puing menembus lambungnya. Anda hanya bisa menyaksikan tanpa daya saat para penyintas terakhir tewas dalam runtuhnya stasiun."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_RESCUE_2_text",
+    "Anda membawa kapal ke sisi stasiun dan memotong lambungnya untuk membuat jalan masuk. Anda berhasil menyelamatkan beberapa penyintas, tetapi jauh lebih banyak yang tewas. Salah satu penyintas menawarkan diri untuk bergabung dengan awak Anda, dan Anda menurunkan yang lain di stasiun terdekat."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c1_choice",
+    "Kirim awak dengan pesawat ulang-alik untuk membantu memadamkan api."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c2_choice",
+    "Merapat dan coba selamatkan para penyintas."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c3_choice",
+    "Pergi."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c3_text",
+    "Anda dengan dingin memutus komunikasi dan bersiap pergi. Awak Anda tampak kesal, tetapi Anda meyakinkan mereka bahwa tidak ada yang bisa dilakukan."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c4_c1_choice",
+    "Hubungi para penyintas."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c4_c1_text",
+    "Setelah sebagian besar api terkendali, para ilmuwan bisa membantu mengamankan stasiun. Mereka mengucapkan terima kasih dengan tulus dan memberi Anda imbalan yang besar."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c4_choice",
+    "(Awak Rock) Kirim awak Rock Anda masuk."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c4_text",
+    "Prajurit Rock Anda menerobos pintu kedap udara langsung ke dalam kobaran api. Anda belum pernah melihat sosok sebesar itu bergerak secepat ini. Awak itu menyebarkan bahan pemadam sebanyak mungkin ke pusat kobaran api, dan akhirnya api mulai mereda."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c5_c1_text",
+    "Mereka mengucapkan terima kasih dengan tulus; tanpa bantuan Anda, stasiun itu pasti sudah hancur. Mereka mentransfer imbalan kecil serta satu skema drone tambahan."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c5_choice",
+    "(Drone Perbaikan) Kirim drone Perbaikan Anda ke dalam api."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_c5_text",
+    "Anda mengirim drone Perbaikan masuk, dan drone itu memadamkan api secara sistematis. Setelah ada kemajuan, awak Anda yang lain ikut membantu mengamankan stasiun."
+  ],
+  [
+    "event_DISTRESS_STATION_FIRE_text",
+    "Anda menemukan sumber panggilan darurat: sebuah stasiun riset kecil. Tampaknya kebakaran kecil di laboratorium sudah tak terkendali dan mengancam akan menghancurkan stasiun. Sistem pemadam apinya tidak merespons."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_LOOT_1_text",
+    "Anda memutuskan perompak itu tidak layak diselamatkan dan melepaskan beberapa rentetan tembakan ke lambung kapalnya hingga kapal kehilangan tekanan udara dan hancur berkeping-keping. Anda mendekat untuk menjarah sisa-sisanya."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_LOOT_2_text",
+    "Anda memutuskan perompak itu tidak layak diselamatkan dan melepaskan beberapa rentetan tembakan ke lambung kapalnya. Sebelum Anda bisa mengumpulkan rongsokan dari sisa-sisanya, kapal perompak lain muncul di radar. Mungkin mereka melihat perbuatan Anda, atau mungkin mereka ingin merebut jarahan itu, tetapi apa pun alasannya, mereka sedang mengisi daya senjata!"
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_SHOOT_1_text",
+    "Anda melepaskan beberapa tembakan dengan hati-hati, tetapi tembakan itu menyingkap endapan mineral di batu yang bereaksi hebat terhadap senjata Anda. Gelombang kejut mendorong kapal Anda mundur sementara puing menghujani lambungnya. Setelah berhasil mengendalikan kapal kembali, Anda mendapati hampir tidak ada yang tersisa dari kapal yang terjebak itu."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_SHOOT_2_text",
+    "Anda melepaskan beberapa rentetan tembakan ke batu itu, yang mulai bergetar dan pecah. Tanpa perisai, kapal perompak itu mengalami kerusakan parah, tetapi akhirnya berhasil membebaskan diri. Mereka berterima kasih atas bantuan Anda."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c1_choice",
+    "Coba bebaskan kapal dengan menembaki bebatuan."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c2_choice",
+    "Hancurkan dan jarah kapal itu. Mereka cuma perompak."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c3_choice",
+    "(Senjata Berkas) Potong bebatuan dengan hati-hati untuk membebaskan kapal."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c3_text",
+    "Anda menggunakan berkas untuk membuat beberapa potongan presisi pada asteroid. Kapal itu menyalakan pendorong sesaat dan bebatuannya pun runtuh. Mereka berterima kasih dan menawarkan sebagian sumber daya yang telah dikumpulkan."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c4_choice",
+    "(Drone Berkas) Suruh drone Anda memotong bebatuan untuk membebaskan kapal."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_c4_text",
+    "Anda memprogram drone untuk bekerja dengan hati-hati di sekitar kapal yang terjebak. Dalam waktu singkat, kapal itu bisa meluncur keluar dari kurungannya dengan mudah. Mereka berterima kasih dan menawarkan sebagian sumber daya yang telah dikumpulkan."
+  ],
+  [
+    "event_DISTRESS_TRAPPED_MINER_text",
+    "Anda tiba di suar darurat dekat sabuk asteroid kecil dan menemukan kapal berlambang perompak yang sebagian tergencet di antara dua batu besar. Kapal itu pasti sedang menambang secara ilegal di sabuk tersebut tanpa perlengkapan yang memadai."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_SLUG_1_text",
+    "Tatapan awak Slug Anda menjadi kosong saat kedua telepat itu berkonsentrasi. Anda hanya bisa bertanya-tanya apa yang sedang terjadi. Tak lama kemudian, rekan Anda mengerang kesakitan lalu ambruk ke lantai dalam keadaan linglung. Nights menanggapi, \"Hah! Perlu lebih dari itu untuk mengalahkanku! Biar pertempuran sesungguhnya dimulai!\""
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_SLUG_2_text",
+    "Tatapan awak Slug Anda menjadi kosong saat kedua telepat itu berkonsentrasi. Anda tak berdaya untuk membantu, tetapi tak lama kemudian rekan Anda berhasil menghilangkan rasa linglungnya dan tampak menang."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_c1_choice",
+    "Terima tantangannya."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_c2_choice",
+    "Tolak."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_c3_choice",
+    "(Awak Slug) Bertarung dalam duel pikiran."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_choice",
+    "Tidak."
+  ],
+  [
+    "event_DONOR_MANTIS_CHASE2_c1_text",
+    "\"Jangan bilang KAU lagi! Kau tahu berapa biaya perbaikan semua ini nanti? Waktunya mengeluarkan senjata berat.\""
+  ],
+  [
+    "event_DONOR_MANTIS_CHASE2_text",
+    "Anda berhasil menyusul kapal Mantis yang sebelumnya melarikan diri, tetapi mendapati mereka sedang memindahkan awak ke kapal yang lebih besar lagi!"
+  ],
+  [
+    "event_DONOR_MANTIS_CHASE_text",
+    "Kapal Mantis yang tampak mengesankan langsung menghubungi Anda, \"Kapalmu akan menjadi rampasan yang sangat bagus. Bersiaplah bertempur!\""
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_1_text",
+    "Bau kematian dan pembusukan memenuhi sekeliling Anda. Alat pembaca tanda kehidupan pasti bermasalah, karena Anda benar-benar meragukan ada sesuatu yang bisa hidup di sini. Anda segera kembali ke kapal."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_2_text",
+    "Mayat manusia berserakan di seluruh stasiun. Anda menemukan sumber sinyal: satu-satunya penyintas, yang mengunci diri di lemari penyimpanan. Anda segera mundur ke kapal sambil membawanya, berharap penyintas itu bisa cukup pulih untuk membantu."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_c1_text",
+    "Awak Anda bersikeras agar ditinggalkan, karena tidak ingin membahayakan awak yang lain. Menyadari bahwa alasannya benar, Anda bergegas kembali ke kapal."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_c1_c0_clone",
+    "Anda menghentikan pembentukan klon awak itu, karena tahu penyakitnya akan ikut terbawa ke kehidupan berikutnya."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_c2_choice",
+    "(Ruang Medis Ditingkatkan) Coba sembuhkan penyakit itu."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_c2_text",
+    "Fasilitas medis canggih Anda berhasil mengisolasi penyebab masalah dan memberikan penawar. Nyaris saja."
+  ],
+  [
+    "event_DONOR_PLAGUE_LIST_3_text",
+    "Bau kematian dan pembusukan memenuhi sekeliling Anda. Tiba-tiba, salah satu awak Anda membungkuk dan mulai muntah-muntah hebat. Suatu penyakit pasti telah memusnahkan penghuni stasiun ini. Anda mundur ke kapal, tetapi tampaknya awak itu tidak akan selamat."
+  ],
+  [
+    "event_DONOR_PLAGUE_c1_choice",
+    "Masuki stasiun dan cari penyintas."
+  ],
+  [
+    "event_DONOR_PLAGUE_c2_choice",
+    "Kumpulkan rongsokan dari sebagian puing."
+  ],
+  [
+    "event_DONOR_PLAGUE_c2_text",
+    "Sambil menunggu penggerak FTL terisi, Anda menyusuri tepi stasiun dan mengumpulkan rongsokan."
+  ],
+  [
+    "event_DONOR_PLAGUE_text",
+    "Anda tiba di dekat stasiun antariksa yang rusak dan bobrok. Stasiun itu tampak terbengkalai, tetapi Anda mendeteksi tanda kehidupan lemah di dalamnya."
+  ]
+]

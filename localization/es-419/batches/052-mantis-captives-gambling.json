@@ -1,0 +1,242 @@
+[
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_KILL_1_text",
+    "El comando mantis no muestra miedo mientras se sellan las puertas interiores de la esclusa y el espacio se prepara para recibirlo. Pulsas el interruptor y desaparece, arrastrado hacia la inmensa oscuridad."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_KILL_2_text",
+    "Saqueas la nave engi antes de disponerte a ocuparte del mantis. Sin embargo, ¡el comando comprende tus intenciones de inmediato y ataca!"
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_RELEASE_1_text",
+    "Ayudas a poner en marcha la nave engi, pero tomas algunos de sus suministros. Él parte sin decir nada más."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_RELEASE_2_text",
+    "Interpreta tu clemencia como debilidad e instala un pequeño explosivo con temporizador antes de huir en la nave engi."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_TALK_1_text",
+    "No queda claro qué ocurre entre los dos mantis tras la puerta cerrada, pero cuando salen, el comando está dispuesto a proporcionar datos de telemetría del sector local. Después se marcha en la nave engi. Tu mapa se ha actualizado."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_TALK_2_text",
+    "Tras pasar un breve tiempo a solas con el comando, tu tripulante te informa de que él quiere unirse a la tripulación. Aunque te sorprende su disposición a cambiar de bando, confías en el criterio de tu tripulante sobre él."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c1_choice",
+    "Liberarlo."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c2_choice",
+    "Matarlo."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c3_choice",
+    "(Tripulante mantis) Interrogarlo."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c4_c1_text",
+    "Encuentras el arma en una bodega oculta y decides reparar la nave lo suficiente para que el mantis pueda irse."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c4_choice",
+    "(Control mental) Interrogarlo."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_c4_text",
+    "Tu dispositivo de control mental te permite conocer rápidamente su historia sin resistencia. Parece que el grupo de abordaje intentaba robar un arma que transportaba la nave engi. Sin embargo, los drones aniquilaron a su equipo."
+  ],
+  [
+    "event_MANTIS_CAPTURE_COMMANDO_text",
+    "Encuentras los restos de una nave engi con una sola señal de vida a bordo; resulta ser el único superviviente del grupo de abordaje mantis que aniquiló a su tripulación. No está en condiciones de luchar y lo llevan a bordo."
+  ],
+  [
+    "event_MANTIS_CIVILIAN_c1_choice",
+    "Ayudar a la nave civil."
+  ],
+  [
+    "event_MANTIS_CIVILIAN_c1_text",
+    "Frunces el ceño, activas las armas y te preparas para enfrentarte a la nave mantis. Hoy no."
+  ],
+  [
+    "event_MANTIS_CIVILIAN_c2_choice",
+    "No intervenir."
+  ],
+  [
+    "event_MANTIS_CREW_LIST_1_c0_clone",
+    "El mantis se queda atónito al ver salir de la sala de clonación a quien acaba de masacrar."
+  ],
+  [
+    "event_MANTIS_CREW_LIST_1_text",
+    "El mantis que hay dentro está FURIOSO. Parte por la mitad a quien tiene más cerca de un solo zarpazo. Mátalo antes de que hiera a alguien más."
+  ],
+  [
+    "event_MANTIS_CREW_LIST_2_text",
+    "La persona mantis que hay dentro te considera una persona mensajera del dios de la misericordia y exige unirse a tu tripulación."
+  ],
+  [
+    "event_MANTIS_CREW_LIST_3_text",
+    "Un hombre sale de la cápsula salvavidas gritando y se arrastra hasta un rincón, arañando a su paso. Es uno de los pocos que sobreviven al cautiverio de los mantis. Cuando se calma, ofrece unirse a tu tripulación por un tiempo."
+  ],
+  [
+    "event_MANTIS_CREW_c1_choice",
+    "Expulsar la cápsula."
+  ],
+  [
+    "event_MANTIS_CREW_c1_text",
+    "Devuelves la cápsula al espacio por la esclusa. No te falta sentido común."
+  ],
+  [
+    "event_MANTIS_CREW_c2_choice",
+    "Abrirla a la fuerza."
+  ],
+  [
+    "event_MANTIS_CREW_text",
+    "Detectas y recuperas una cápsula de escape que flota cerca. Consideras devolverla al espacio al descubrir que es mantis."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_AVOID_1_text",
+    "Apagas los sistemas no esenciales y esperas a que se cargue el motor FTL. O no quieren luchar o no han detectado tu nave; esto último parece más probable."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_AVOID_2_text",
+    "Antes de que puedas escabullirte, la nave mantis te detecta y activa sus armas."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_AVOID_3_text",
+    "Apagas los sistemas no esenciales para intentar que no te detecten. Parece que están por irse cuando de repente giran y ponen rumbo hacia ti con las armas activadas."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_CLOAK_1_text",
+    "Camuflas la nave rápidamente y sales del alcance inmediato de escaneo. Parece que has escapado sin que te detecten."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_CLOAK_2_text",
+    "Activas el camuflaje y apagas los sistemas no esenciales. Al poco tiempo, la nave mantis se marcha de un salto, sin duda en busca de una presa."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_CLOAK_3_text",
+    "Camuflas la nave rápidamente, pero no lo suficiente. Te detectan y se acercan para combatir."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_c1_choice",
+    "Atacar a la nave."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_c2_choice",
+    "Intentar mantenerte a cubierto."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_c3_choice",
+    "(Camuflaje) Activarlo para permanecer a cubierto."
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_1_text",
+    "El de azul queda acorralado, pero ataca en el último instante y decapita a su oponente. ¡Cobras tus ganancias!"
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_2_c1_choice",
+    "Pagar lo que debes."
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_2_c1_text",
+    "Transfieres la chatarra que apostaste y te retiras mientras aún tienes una nave en la que marcharte."
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_2_c2_choice",
+    "(Motores avanzados) Eludir la deuda y activar los motores."
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_2_c2_text",
+    "Logras salir del alcance de tiro del crucero antes de que puedan reaccionar. Sin embargo, una nave más pequeña se separa de una patrulla y se acerca para combatir."
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_2_text",
+    "El mantis azul parece tener la victoria asegurada tras asestar numerosos golpes a su enemigo. Sin embargo, quien lleva pintura roja termina la pelea con un solo zarpazo decisivo."
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_1_text",
+    "El mantis azul parece tener la victoria asegurada tras asestar numerosos golpes a su enemigo. Sin embargo, quien lleva pintura roja termina la pelea con un solo zarpazo decisivo. ¡Cobras tus ganancias!"
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_2_c1_choice",
+    "Pagar lo que debes."
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_2_c1_text",
+    "Transfieres la chatarra que apostaste y te retiras mientras aún tienes una nave en la que marcharte."
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_2_c2_choice",
+    "(Motores avanzados) Eludir la deuda y activar los motores."
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_2_c2_text",
+    "Recuperas la chatarra que preparabas para enviar y logras salir del alcance de tiro del crucero antes de que puedan reaccionar. Sin embargo, una nave más pequeña se separa de una patrulla y se acerca para combatir."
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_2_text",
+    "El de azul queda acorralado, pero ataca en el último instante y decapita a su oponente."
+  ],
+  [
+    "event_MANTIS_GAMBLE_c1_choice",
+    "No apuestas con delincuentes. Prepararte para saltar."
+  ],
+  [
+    "event_MANTIS_GAMBLE_c2_choice",
+    "Apostar 50 de chatarra al guerrero pintado de azul."
+  ],
+  [
+    "event_MANTIS_GAMBLE_c2_text",
+    "Observas por la pantalla cómo enfrentan a dos jóvenes mantis en combate."
+  ],
+  [
+    "event_MANTIS_GAMBLE_c3_choice",
+    "Apostar 50 de chatarra a quien lleva pintura roja en el combate."
+  ],
+  [
+    "event_MANTIS_GAMBLE_text",
+    "Este nodo alberga ahora una nave recreativa mantis: un lugar con burdeles y arenas de combate para que los guerreros se desahoguen. Al escanear tu inventario, indican que reúnes los requisitos para participar en un gran juego de azar."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c1_choice",
+    "Acercarte para saquear su nave."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c1_text",
+    "Casi parece un desperdicio que un enemigo tan feroz muera de forma tan anticlimática. Te encoges de hombros y tomas lo que puedes."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c1_choice",
+    "Acabar con su sufrimiento."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c1_text",
+    "Así termina la vida del famoso capitán KazaaakplethKilik... Te preguntas qué secretos se llevó a la tumba mientras saqueas su nave a fondo."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c2_choice",
+    "Escuchar lo que tiene que decir."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c2_text",
+    "En sus últimos momentos revela la ubicación de su alijo secreto. Saqueas la nave preguntándote qué otros secretos se llevó a la tumba."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c3_c1_choice",
+    "Aceptar."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c3_c1_text",
+    "KazaaakplethKilik se une a tu tripulación, ofrece las coordenadas de un alijo cercano de bienes militares robados y transmite las coordenadas de un crucero personalizado en el que ha estado trabajando. Las envías a la Federación, con la certeza de que podrá aprovecharlo."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c3_choice",
+    "(Enfermería avanzada) Teletransportarlo rápidamente a la enfermería."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c3_text",
+    "Tu rapidez da resultado y logras salvarlo de una muerte inminente. Cuando recupera el conocimiento, dice: \"Nunca creí que llegaría este día, pero... estoy dispuesto a dedicarme a tu causa y a poner mis naves a su servicio\"."
+  ]
+]

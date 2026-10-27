@@ -1,0 +1,154 @@
+[
+  [
+    "event_PIRATE_CIVILIAN_BEACON_BEAM_1_text",
+    "Daha büyük tehdidi ve olası ganimeti fark edip dönerek sizin geminizle çarpışmaya giriyorlar."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_BEAM_2_text",
+    "Görünüşe göre korsan, karşılık verebilecek biriyle savaşmak istemiyormuş. Uzaklaşıyorlar; siz de sivil gemiyle bağlantı kurmaya yöneliyorsunuz."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_c1_choice",
+    "Sivil gemiye yardım edin."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_c1_text",
+    "Silahlarınıza güç verip korsan gemisiyle çarpışmaya giriyorsunuz."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_c2_choice",
+    "Karışmayın."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_c2_text",
+    "Çatışma onları yakın tarama menzilinizin dışına taşıyor. Ancak bir süre sonra yardım çağrıları kesiliyor."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_c3_choice",
+    "(Geliştirilmiş Silahlar) En güçlü silahınızla bir uyarı atışı yapın."
+  ],
+  [
+    "event_PIRATE_CIVILIAN_BEACON_text",
+    "Yardım sinyali bir sivil gemiden geliyor. Görünüşe göre bir korsan tarafından kovalanıyor."
+  ],
+  [
+    "event_PIRATE_ESCAPE_text",
+    "Düşman gemisi FTL Motoruna güç veriyor gibi görünüyor. Kaçmaya çalışıyor!"
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_RESULT_text",
+    "Korsanlar gidince istasyona sinyal veriyorsunuz. \"Yaptığınız iyiliğe minnettarız, ama yakında yalnızlığımızdan kazanç sağlamaya çalışan başka bir gemi çıkacaktır. Size daha fazlasını veremediğimiz için üzgünüz.\""
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c1_choice",
+    "Korsana saldırın."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c1_text",
+    "\"Bunu siz istediniz!\" Gezegenden uzaklaşıp saldırmak üzere yaklaşıyorlar."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c2_choice",
+    "Onlara aldırmayın."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c2_text",
+    "Bu savaştan etkilenen her sivili kurtarmak mümkün değil. Atlamaya hazırlanıyorsunuz."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c3_choice",
+    "(Yangın Işını) Korsana yerleşimcilerin nasıl sindirileceğini gösterin: ekinlerini yakın!"
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c3_text",
+    "Korsan, kıt ekinleri ateşe vermenizi izliyor. Çok geçmeden yerleşim teslim oluyor ve onları rahat bırakmanız karşılığında haraç sunuyor. Korsan etkilenmiş görünüyor."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c4_choice",
+    "(Yangın Bombası) Korsana yerleşimcilerin nasıl sindirileceğini gösterin: derme çatma evlerinde yangın çıkarın."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_c4_text",
+    "Korsan, yerleşime yangın çıkarıcı bir patlayıcı ışınlamanızı izliyor. Yerleşimciler yangınları söndürmek için koşuştururken ilkel gezegen savunmaları kapanıyor. Onları teslim olmaya zorlamak gülünç derecede kolaydı, ama korsan taktiklerinizden etkilenmiş görünüyor ve yerleşimin 'haracını' paylaşmayı kabul ediyor."
+  ],
+  [
+    "event_PIRATE_STATION_CROPS_text",
+    "Taramalar, ücra bir yerleşimin bir korsan gemisi tarafından ablukaya alındığını gösteriyor. Gemi size aceleyle mesaj gönderiyor: \"Buna karışmayın, yoksa sıradaki siz olursunuz!... Ateşi şuraya yoğunlaştırın...\""
+  ],
+  [
+    "event_PIRATE_SURRENDER_CIVILAN_c1_choice",
+    "Sivil gemiye çağrı yapın."
+  ],
+  [
+    "event_PIRATE_SURRENDER_CIVILAN_text",
+    "Korsanlar saldırıya tam anlamıyla kararlı değilmiş demek ki; FTL Motorlarını şarj ediyorlarmış. Muhtemelen gemilerini onarmak için atlayıp uzaklaşıyorlar."
+  ],
+  [
+    "event_PIRATE_SURRENDER_c1_choice",
+    "Tekliflerini kabul edin."
+  ],
+  [
+    "event_PIRATE_SURRENDER_c2_choice",
+    "Teslim olmalarını kabul etmeyeceğiz!"
+  ],
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_c1_choice",
+    "Gemiyi ele geçirmeyi kabul edin."
+  ],
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_c1_text",
+    "\"Harika, koordinatlarını aktaracağız. Unutmayın, o gemiyi SAKIN yok etmeyin! Unutmayın, hemen arkanızda olacağız.\""
+  ],
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_c2_choice",
+    "Reddedin."
+  ],
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_c2_text",
+    "\"Anlıyoruz. Umarız buna kendi başımıza bir çözüm bulabiliriz.\" Atlamaya hazırlanıyorsunuz."
+  ],
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_text",
+    "Geminizi hızla tarayıp şöyle diyorlar: \"Görünüşe göre yardım edebilirsiniz. Bir haydut çok önemli bir kargoyu çalıp kaçtı, gerçi ne çaldığını anladığından şüpheliyim. Gemiyi sağlam ele geçirmenizi istiyoruz."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c1_choice",
+    "Hizmetlerinizi sunun."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c1_text",
+    "Geminizi kısaca tarayıp bu tür bir görev için \"uygun donanıma\" sahip olmadığınızı bildiriyorlar."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c2_choice",
+    "Onlara karışmayın."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c2_text",
+    "Yardımınızı isteselerdi elbette söylerlerdi. Ayrılmaya hazırlanıyorsunuz."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c3_choice",
+    "(Işınlayıcı) Hedef gemiye baskın düzenlemeyi teklif edin."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c4_choice",
+    "(Canlısavar Işın) Hedefin mürettebatını 'ortadan kaldırmayı' teklif edin."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c5_choice",
+    "(Yangın Bombası) Mürettebatı ateşle temizlemeyi teklif edin."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_text",
+    "Konuşmalarına kulak misafiri olunca, bir düşman gemisini sağlam ele geçirmeleri gerektiğini anlıyorsunuz."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_text",
+    "Vardığınızda bir istasyonun etrafında toplanmış birkaç gemi görüyorsunuz. Gemiler arasında şifrelenmemiş konuşmalar var; kanala bağlanıp ilgi çekici bir şey duymak için dinliyorsunuz."
+  ],
+  [
+    "event_QUEST_CREWDEAD_text",
+    "Sağlam ele geçirmeniz istenen gemiyi buluyorsunuz. Nedeninden emin değilsiniz, ama gemiyi yok ETMEDEN mürettebatı öldürmenizin çok önemli olduğunu vurguladılar."
+  ]
+]

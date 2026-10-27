@@ -1,0 +1,198 @@
+[
+  [
+    "event_FUEL_APPROACH_ACCEPT_LIST_1_text",
+    "Se apropie de nava ta și descarcă niște combustibil, spunând: „Încercați să nu mai rămâneți fără combustibil. Trăim vremuri periculoase; cine știe cine ar fi putut apărea.”"
+  ],
+  [
+    "event_FUEL_APPROACH_ACCEPT_LIST_2_c1_choice",
+    "Acceptă cu plăcere schimbul."
+  ],
+  [
+    "event_FUEL_APPROACH_ACCEPT_LIST_2_c2_choice",
+    "Refuză politicos."
+  ],
+  [
+    "event_FUEL_APPROACH_ACCEPT_LIST_2_text",
+    "Se apropie și andochează la nava ta. La bord, îți prezintă o ofertă."
+  ],
+  [
+    "event_FUEL_APPROACH_ACCEPT_LIST_3_text",
+    "În timp ce nava lor se apropie de a ta, căpitanul continuă: „Da, cu siguranță vă vom ajuta... Să scăpați de nava asta frumoasă!” Senzorii detectează activarea unui teleportor ascuns. Au pătruns la bord!"
+  ],
+  [
+    "event_FUEL_APPROACH_ACCEPT_LIST_4_text",
+    "Pe măsură ce se apropie, detectezi că își alimentează armele. Se pare că au intenții ostile!"
+  ],
+  [
+    "event_FUEL_APPROACH_DECLINE_LIST_1_text",
+    "„Vă asigur că nu vă vrem răul. Uite, vă trimitem niște combustibil cu un transport.” O navă mică andochează și descarcă niște combustibil, exact cum au spus. Pleacă, spunând cu prietenie: „Ai grijă de tine.”"
+  ],
+  [
+    "event_FUEL_APPROACH_DECLINE_LIST_2_text",
+    "„În zilele noastre, nimeni nu mai are încredere în nimeni...” Nava pleacă prin salt."
+  ],
+  [
+    "event_FUEL_APPROACH_DECLINE_LIST_3_text",
+    "Răspund: „Să păstrăm distanța? Să vedem dacă ne puteți opri!” Își alimentează armele și înaintează."
+  ],
+  [
+    "event_FUEL_APPROACH_SCAN_LIST_1_text",
+    "Senzorii arată că nava lor nu are armament militar, nici măcar arme ușoare. Le permiți să andocheze și îți dau niște combustibil, spunând: „Îmi amintesc de vremurile când nu trebuia să ne temem atât de mult de intențiile celorlalți... Aveți grijă de voi.”"
+  ],
+  [
+    "event_FUEL_APPROACH_SCAN_LIST_2_c1_choice",
+    "Alimentează armele și pregătește-te de luptă."
+  ],
+  [
+    "event_FUEL_APPROACH_SCAN_LIST_2_c2_choice",
+    "(Camuflaj) Camuflează-te și ieși din raza de scanare înainte să poată fixa ținta."
+  ],
+  [
+    "event_FUEL_APPROACH_SCAN_LIST_2_c2_text",
+    "Sistemul tău de camuflaj foarte avansat îți permite să ieși cu ușurință din raza lor, deoarece erau încă în afara razei de tragere. În cele din urmă, nava pleacă prin salt."
+  ],
+  [
+    "event_FUEL_APPROACH_SCAN_LIST_2_text",
+    "Senzorii detectează un echipaj înarmat și mult mai mult armament decât este legal pentru o navă de această mărime. Cu siguranță este o capcană."
+  ],
+  [
+    "event_FUEL_APPROACH_c1_choice",
+    "Acceptă oferta lor cu recunoștință."
+  ],
+  [
+    "event_FUEL_APPROACH_c2_choice",
+    "Cere-le să păstreze distanța."
+  ],
+  [
+    "event_FUEL_APPROACH_c3_choice",
+    "(Senzori avansați) Efectuează o scanare detaliată cu senzorii înainte de a răspunde."
+  ],
+  [
+    "event_FUEL_APPROACH_c4_choice",
+    "(Scanere cu rază lungă) Efectuează o scanare detaliată înainte de a răspunde."
+  ],
+  [
+    "event_FUEL_APPROACH_text",
+    "O navă se apropie. Te contactează, spunând: „Aveți nevoie de combustibil? Ne pregătim să andocăm pentru a vă ajuta.”"
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_1_c1_choice",
+    "Apropie-te de câmpul de asteroizi ca să-l scanezi."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_1_c2_choice",
+    "Evită riscul."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_1_text",
+    "Dai peste un mic câmp de asteroizi lângă baliză."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_2_c1_choice",
+    "Dă 20 de unități de fier vechi pentru 5 unități de combustibil."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_2_c1_text",
+    "Faci schimbul cu bucurie."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_2_c2_choice",
+    "Dă 10 unități de fier vechi pentru 2 unități de combustibil."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_2_c2_text",
+    "Acest combustibil nu va ajunge prea mult timp, dar faci schimbul cu bucurie."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_2_c3_choice",
+    "Dă 5 unități de fier vechi pentru 1 unitate de combustibil."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_2_c3_text",
+    "Acest combustibil nu va ajunge prea mult timp, dar măcar poți face un salt la altă baliză."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_2_c4_choice",
+    "Nu face schimbul."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_2_text",
+    "Găsești un mic avanpost pentru călătorii locali, dar se pare că puține nave din zonă folosesc propulsoare FTL. Au puține celule de combustibil și cer un preț mare, dar la nevoie nu ai de ales..."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_3_text",
+    "Nicio navă nu răspunde la apelurile tale și nu găsești nimic interesant."
+  ],
+  [
+    "event_FUEL_EXPLORE_LIST_4_text",
+    "Ajungi în raza de scanare a unei mici nave de recunoaștere automate a rebelilor!"
+  ],
+  [
+    "event_FUEL_EXPLORE_c1_choice",
+    "Explorează împrejurimile."
+  ],
+  [
+    "event_FUEL_EXPLORE_c2_choice",
+    "Rămâi lângă baliză."
+  ],
+  [
+    "event_FUEL_EXPLORE_text",
+    "Deși lipsa celulelor de combustibil împiedică nava să facă salturi, încă poți folosi motoarele de impuls. Vrei să petreci ceva timp explorând sistemul din apropiere?"
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_LIST_1_text",
+    "Engi răspund la semnalul tău. „Identitate: Federația. Eroare I/O: Federația = [vid].” Toate apelurile ulterioare rămân fără răspuns."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_LIST_2_text",
+    "Engi nu răspund, dar se deplasează ca să te intercepteze. Detectezi semnale electromagnetice anormale la bordul navei: cineva i-a reprogramat să lupte!"
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_LIST_3_c1_choice",
+    "Fă schimbul."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_LIST_3_c1_text",
+    "Faci schimbul, iar Engi pleacă fără să mai spună nimic."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_LIST_3_c2_choice",
+    "Refuză."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_LIST_3_c2_text",
+    "Engi întrerup rece comunicațiile și își continuă călătoria."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_LIST_3_text",
+    "Engi răspund la semnalul tău. „Nevoia voastră: combustibil. Nevoia acestei unități: fier vechi. Schimb avantajos. Schimb permis?”"
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_LIST_4_text",
+    "Aflând de nevoia ta, Engi îți oferă cu bucurie o parte din rezervele lor suplimentare de combustibil. Este uimitor cât de altruiste pot fi aceste ființe robotice."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_c1_choice",
+    "Contactează-i."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_c2_choice",
+    "Ignoră-i."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_c2_text",
+    "E clar că au treabă, pentru că nici măcar nu observă nava ta."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_c3_choice",
+    "(Dronă de reparare a cocii) Oferă-te să-i ajuți să-și repare coca."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_c3_text",
+    "Acceptă bucuroși oferta ta de ajutor. După ce drona își face treaba, îți transferă niște combustibil pentru osteneală."
+  ],
+  [
+    "event_FUEL_OFF_ENGI_DUBIOUS_text",
+    "În timp ce plutești în derivă prin spațiu, o navă Engi trece prin zonă. Din ce auzi pe canalul lor de comunicații, pare că discută despre repararea propriei nave."
+  ]
+]

@@ -1,0 +1,322 @@
+[
+  [
+    "warning_super_shield_hacking",
+    "SUPERSCUTURILE\\nÎMPIEDICĂ\\nATACURILE DE\\nPIRATARE"
+  ],
+  [
+    "warning_super_shield_teleporter",
+    "SUPERSCUTURILE\\nÎMPIEDICĂ\\nORICE\\nTELEPORTARE"
+  ],
+  [
+    "warning_ftl_charging_ipad",
+    "FTL SE\\nÎNCARCĂ"
+  ],
+  [
+    "warning_ftl_delayed_ipad",
+    "FTL\\nÎNTÂRZIAT"
+  ],
+  [
+    "warning_ftl_imminent_ipad",
+    "SALT\\nFTL\\nIMINENT"
+  ],
+  [
+    "warning_boss_jump",
+    "NAVA-AMIRAL\\nEFECTUEAZĂ UN SALT"
+  ],
+  [
+    "combat_class",
+    "Clasă: \\1"
+  ],
+  [
+    "combat_relationship",
+    "Relație: \\1"
+  ],
+  [
+    "current_evasion",
+    "Eschivă actuală: \\1"
+  ],
+  [
+    "current_oxygen",
+    "Oxigen actual: \\1"
+  ],
+  [
+    "combat_friendly",
+    "Drona ta de luptă:\\nAtacă repetat nava inamică. Funcționează până când este distrusă sau până când pleci printr-un salt."
+  ],
+  [
+    "combat_enemy",
+    "Dronă de luptă inamică:\\nÎți atacă repetat nava. Poate fi oprită prin avarierea sistemului de drone al navei inamice."
+  ],
+  [
+    "defense_friendly",
+    "Drona ta defensivă:\\nDoboară rachete și asteroizi. Funcționează până când este distrusă sau până când pleci printr-un salt."
+  ],
+  [
+    "defense_enemy",
+    "Dronă defensivă:\\nDoboară rachete și asteroizi. Poate fi oprită prin avarierea sistemului de drone al navei inamice."
+  ],
+  [
+    "defense_2_friendly",
+    "Drona ta defensivă Mk II:\\nDoboară orice proiectil. Funcționează până când este distrusă sau până când pleci printr-un salt."
+  ],
+  [
+    "defense_2_enemy",
+    "Dronă defensivă Mk II:\\nDoboară orice proiectil. Poate fi oprită prin avarierea sistemului de drone al navei inamice."
+  ],
+  [
+    "anti_combat_friendly",
+    "Drona ta anticombat:\\nTrage pentru a asoma și eventual a distruge dronele de luptă inamice. Funcționează până când este distrusă sau până când pleci printr-un salt."
+  ],
+  [
+    "anti_combat_enemy",
+    "Dronă anticombat inamică:\\nTrage pentru a asoma și eventual a distruge dronele tale de luptă. Poate fi oprită prin avarierea sistemului de drone al navei inamice."
+  ],
+  [
+    "map_distress_beacon",
+    "BALIZĂ\\nDE AJUTOR"
+  ],
+  [
+    "pc_boss",
+    "Nava-amiral va distruge Baza Federației dacă rămâne acolo trei ture consecutive.\\n\\nPictograma roșie rotativă a Navei-amiral îi indică poziția. Când linia de salt care pornește de la navă este continuă, aceasta va sări la baliza indicată în tura respectivă.\\n\\nStațiile de reparații efectuează gratuit reparații parțiale."
+  ],
+  [
+    "upgrade_reactor_power",
+    "\\1 BARE DE ENERGIE"
+  ],
+  [
+    "dismiss_box_text",
+    "Trage un membru\\nal echipajului\\nîn această casetă\\npentru concediere."
+  ],
+  [
+    "overcapacity_crew_title",
+    "CAPACITATE\\nDEPĂȘITĂ"
+  ],
+  [
+    "overcapacity_crew_text",
+    "Trebuie să concediezi\\nun membru al echipajului\\npentru a continua."
+  ],
+  [
+    "overcapacity_item_title",
+    "CAPACITATE\\nDEPĂȘITĂ"
+  ],
+  [
+    "overcapacity_item_text1",
+    "Acest obiect va\\nrămâne în urmă\\ncând efectuezi un salt."
+  ],
+  [
+    "overcapacity_item_text2",
+    "Trage și plasează\\npentru a schimba obiectele."
+  ],
+  [
+    "overcapacity_aug_title",
+    "CAPACITATE\\nDEPĂȘITĂ"
+  ],
+  [
+    "overcapacity_aug_text1",
+    "Această augmentare va\\nrămâne în urmă\\ncând efectuezi un salt."
+  ],
+  [
+    "overcapacity_aug_text2",
+    "Trage și plasează\\npentru a schimba augmentările."
+  ],
+  [
+    "store_current_hull",
+    "COCĂ\\nACTUALĂ"
+  ],
+  [
+    "sell_box_text",
+    "Trage echipamente\\nsau augmentări\\nîn această casetă\\npentru a le vinde."
+  ],
+  [
+    "free_drone",
+    "Primești gratuit la cumpărare: \\1"
+  ],
+  [
+    "cloak",
+    "Camuflaj: \\1 secunde"
+  ],
+  [
+    "teleporter_on",
+    "Reîncărcare: \\1 sec"
+  ],
+  [
+    "engine",
+    "Eschivă: \\1 / FTL: \\2x"
+  ],
+  [
+    "medbay_healing",
+    "Amplificarea vindecării: \\1x"
+  ],
+  [
+    "oxygen_on",
+    "Amplificarea refacerii O2: \\1x"
+  ],
+  [
+    "hacking_duration",
+    "Perturbare: \\1 secunde"
+  ],
+  [
+    "battery_power",
+    "Oferă \\1 energie suplimentară"
+  ],
+  [
+    "clone",
+    "Clonare: \\1 sec"
+  ],
+  [
+    "clone_full",
+    "Clonare: \\1 sec + \\2 PV/salt"
+  ],
+  [
+    "level",
+    "Nivel \\1: \\2"
+  ],
+  [
+    "manning_bonus",
+    "Deservit de echipaj: \\1"
+  ],
+  [
+    "add_power",
+    "Adaugă energie: \\1"
+  ],
+  [
+    "remove_power",
+    "Retrage energie: \\1"
+  ],
+  [
+    "remove_power_alt",
+    "Retrage energie: Shift + \\1"
+  ],
+  [
+    "clonebay_health",
+    "Reface întregului echipaj \\1 PV la fiecare salt."
+  ],
+  [
+    "pilot_skill",
+    "Eschivă +\\1"
+  ],
+  [
+    "engine_skill",
+    "Eschivă +\\1"
+  ],
+  [
+    "shield_skill",
+    "Reîncărcare cu \\1% mai rapidă"
+  ],
+  [
+    "weapon_skill",
+    "Încărcare cu \\1% mai rapidă"
+  ],
+  [
+    "combat_skilled",
+    "Cu \\1% mai multe daune provocate de echipaj"
+  ],
+  [
+    "repair_skilled",
+    "Reparații cu \\1% mai rapide"
+  ],
+  [
+    "health",
+    "Sănătate: \\1/\\2"
+  ],
+  [
+    "power_ready",
+    "Gata: clic pentru a izola încăperea cu abilitatea specială\\nTastă rapidă: \\1"
+  ],
+  [
+    "pilot_skill_tooltip",
+    "Abilitate de pilotaj:\\n\\1"
+  ],
+  [
+    "engines_skill_tooltip",
+    "Abilitate pentru motoare:\\n\\1"
+  ],
+  [
+    "shields_skill_tooltip",
+    "Abilitate pentru scuturi:\\n\\1"
+  ],
+  [
+    "weapons_skill_tooltip",
+    "Abilitate pentru arme:\\n\\1"
+  ],
+  [
+    "combat_skill_tooltip",
+    "Abilitate de luptă:\\n\\1"
+  ],
+  [
+    "repair_skill_tooltip",
+    "Abilitate de reparații:\\n\\1"
+  ],
+  [
+    "next_level",
+    "Nivelul următor: \\1/\\2"
+  ],
+  [
+    "pilot_skill_infobox",
+    "\\1 la deservirea Pilotajului."
+  ],
+  [
+    "engines_skill_infobox",
+    "\\1 la deservirea Motoarelor."
+  ],
+  [
+    "shields_skill_infobox",
+    "\\1 la deservirea Scuturilor."
+  ],
+  [
+    "weapons_skill_infobox",
+    "\\1 la deservirea Armelor."
+  ],
+  [
+    "combat_skill_infobox",
+    "\\1"
+  ],
+  [
+    "repair_skill_infobox",
+    "\\1"
+  ],
+  [
+    "required_power",
+    "Energie necesară: \\1"
+  ],
+  [
+    "damage_cap",
+    "Limită daune în lanț: \\1"
+  ],
+  [
+    "speed_cap",
+    "Limită încărcare în lanț: \\1 secunde"
+  ],
+  [
+    "charge_time",
+    "Timp de încărcare: \\1 secunde"
+  ],
+  [
+    "shots",
+    "Focuri pe încărcare: \\1"
+  ],
+  [
+    "charge",
+    "Număr maxim de focuri acumulate: \\1"
+  ],
+  [
+    "damage_shot",
+    "Daune normale: \\1"
+  ],
+  [
+    "damage_room",
+    "Daune pe încăpere lovită: \\1"
+  ],
+  [
+    "shield_piercing",
+    "Străpungerea scuturilor: \\1"
+  ],
+  [
+    "fire_chance",
+    "Șansă de incendiu: \\1"
+  ],
+  [
+    "breach_chance",
+    "Șansă de breșă: \\1"
+  ]
+]

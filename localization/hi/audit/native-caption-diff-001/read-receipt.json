@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "reviewerIdentity": "/root/hi_native_caption_diff_001",
+  "sessionId": "01a17a39-e6c2-7011-aa96-97c0dae1bcbc",
+  "reviewType": "actual complete source/previous/current target reading; separate source-fidelity and native-Hindi judgments",
+  "modelVerification": {
+    "source": "/Users/antonkrutov/.codex/sessions/2026/10/27/rollout-2026-10-27T04-59-37-01a17a39-e6c2-7011-aa96-97c0dae1bcbc.jsonl",
+    "turnContexts": [
+      {
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "timestamp": "2026-10-26T21:59:39.254Z"
+      }
+    ],
+    "verifiedBeforeLocalizationJudgment": true
+  },
+  "packetManifestSha256": "4889f13750ac495074c6943e2f181c92528ded1630b2ea0041da549029db122b",
+  "pairsSha256": "1d0cbe37f99e2434ac1b1dfe5b8f67367a7bee8047d862767f94b1cfa02d0d4b",
+  "glossaryContextSha256": "703468e2b0a95dea842b326c7b24e445fa5f4a66f4ce62bf5f05eec28846c455",
+  "generatedManifestSha256": "16a8e5f1622aceed5a321da10f6f104849d60226d55b1a6ae05ac6549614ee03",
+  "actualReadIds": [
+    "data/text_events.xml#/FTL[1]/text[3288]/text()",
+    "data/text_events.xml#/FTL[1]/text[3289]/text()",
+    "data/text_misc.xml#/FTL[1]/text[61]/text()",
+    "data/text_misc.xml#/FTL[1]/text[357]/text()",
+    "data/text_misc.xml#/FTL[1]/text[358]/text()",
+    "data/text_misc.xml#/FTL[1]/text[359]/text()",
+    "data/text_misc.xml#/FTL[1]/text[531]/text()"
+  ],
+  "actualReadUnits": 7,
+  "rows": [
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[3288]/text()",
+      "alias": "text_TIPS_LIST_PC_3",
+      "completePairSha256": "5a380dc3855e9e5fc52a0c6e765806ab4d903a8cbec6c1bba63add375cc635f1",
+      "fidelity": "clean",
+      "nativeHindi": "clean",
+      "note": "Read full source and both identical targets. Number hotkeys 1-4 and 5-7, weapon/drone roles, charging/arming and options customization are preserved; respectful आप address remains."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[3289]/text()",
+      "alias": "text_TIPS_LIST_PC_4",
+      "completePairSha256": "ca69d195a91ab5088eb0630ef5994dc84a80dc8eaa7cd92de2fbb4719230dfd2",
+      "fidelity": "clean",
+      "nativeHindi": "clean",
+      "note": "Read full source and both identical targets. +/- and options customization retain event-text-size meaning; no placeholder or protected value was changed."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[61]/text()",
+      "alias": "help_customize",
+      "completePairSha256": "205ccfc958e0d110bf1393feb486470885bb051a7be34638fe6532a85e84e539",
+      "fidelity": "clean",
+      "nativeHindi": "clean",
+      "note": "Read full source and both identical targets. Overview and ability to change many hotkeys in Options are preserved with explicit respectful आप."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[357]/text()",
+      "alias": "crewbox_customize",
+      "completePairSha256": "4a96cf32f50ff235fa7cfb863d22b036851faa37bf874060c5c08a96a1956c46",
+      "fidelity": "clean",
+      "nativeHindi": "clean",
+      "note": "Read full source, previous and proposed targets. अनुकूलित करें is a grammatical respectful imperative: adapt/customize to preference. In a crew-editing control beside rename/accept it conveys customization; it does not assert increased performance or an automatic optimization. It preserves player agency and introduces no gender, participant, name, number or token. Shorter wording is semantically acceptable; fit/readability and native shaping remain untested."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[358]/text()",
+      "alias": "crewbox_rename",
+      "completePairSha256": "cc6e04a51f4708c4a37bb31b16bd259a1540674261140009941cdb0932407b8f",
+      "fidelity": "clean",
+      "nativeHindi": "clean",
+      "note": "Read full source and both identical targets. नाम बदलें preserves rename and matches the respectful imperative address."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[359]/text()",
+      "alias": "crewbox_accept",
+      "completePairSha256": "25fb76b2a47dc1b87f4446df81f852b72818ef4daf5f86082081bd110d04b6c3",
+      "fidelity": "clean",
+      "nativeHindi": "clean",
+      "note": "Read full source and both identical targets. स्वीकार करें preserves accept and the same respectful imperative."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[531]/text()",
+      "alias": "crewbox_dismiss",
+      "completePairSha256": "ec93aa8571d7c77254b583b7e19aa61f80cab18334c60fcebe84609b66504fe5",
+      "fidelity": "clean",
+      "nativeHindi": "clean",
+      "note": "Read full source and both identical targets. विदा करें preserves dismissal of a crewmember without inventing death or gender; respectful imperative remains."
+    }
+  ],
+  "glossaryRead": [
+    "ftl-001 complete source/target term and meaning; respectful आप address",
+    "ftl-275 complete source/target term and meaning; variable crew identity/gender",
+    "glossary-context.json complete; no customi[sz]/optimi[sz] concept in complete English glossary deterministic scan"
+  ],
+  "notNewSemanticReads": {
+    "retainedUnchangedRows": 5495,
+    "boundary": "Full row identity checked computationally. Six of these unchanged rows additionally received the seven-row closure semantic reading; counts are overlapping, never additive."
+  },
+  "runtime": "not-run",
+  "visual": "not-run"
+}

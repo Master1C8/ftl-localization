@@ -1,0 +1,134 @@
+[
+  [
+    "event_MERCHANT_DELIVER_BLUFF_LIST_1_c1_choice",
+    "Tanggapin ang bagong alok."
+  ],
+  [
+    "event_MERCHANT_DELIVER_BLUFF_LIST_1_c2_choice",
+    "Umalis."
+  ],
+  [
+    "event_MERCHANT_DELIVER_BLUFF_LIST_1_text",
+    "\"Sige, nananakot lang ako. Babayaran ko ang buong halaga.\""
+  ],
+  [
+    "event_MERCHANT_DELIVER_BLUFF_LIST_2_text",
+    "Padabog na pinutol ng mangangalakal ang koneksiyon."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_1_c1_choice",
+    "Dumaong sa istasyon at magsiyasat."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_1_c2_choice",
+    "Pabayaan ito."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_1_c3_choice",
+    "(Drone Panlaban sa Tauhan) Gumamit ng Drone Panlaban sa Tauhan upang magsiyasat."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_1_text",
+    "Natagpuan mo ang maliit na istasyon ng pananaliksik at natuklasan mong nagpapadala ito ng senyas ng saklolo. Nakapagtatakang walang sumasagot sa iyong pagtawag."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c1_choice",
+    "Tanggapin ang napakaliit na bayad."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c1_text",
+    "Ibinaba mo ang mga piyesa at kinuha ang iyong bayad."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c2_choice",
+    "Tumanggi at itago ang mga piyesa ng drone."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c3_c1_choice",
+    "Tanggapin ang bagong alok."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c3_c2_choice",
+    "Umalis."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c3_choice",
+    "(Pagkontrol sa Isip) Kumbinsihin siyang 'hindi makatarungan' ang ginagawa niya."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c3_text",
+    "\"Hindi ako makatarungan. Ginawa mo ang trabaho at ligtas na narito ang mga piyesa. Heto ang halagang napagkasunduan.\""
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c4_choice",
+    "(Mga Sandata) Manatiling tahimik ngunit paganahin ang iyong mga sandata."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c4_text",
+    "\"May punto ka. Naglakbay ka nang malayo upang tuparin ang aming kahilingan, sa kabila ng marahil ay... mahirap na kalagayang nagdulot ng ganyang pagkaantala. Heto, bibigyan ka pa namin ng tip para sa abalang malamang ay pinagdaanan mo...\""
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_text",
+    "Natagpuan mo ang istasyon at agad silang tumugon sa iyong pagtawag, na nagsasabing, \"Ang tagal mo naman! Halos wala na kaming gamit para sa mga ito ngayon... Ayaw kong bayaran ang buong halaga, kunin mo ito at iwan ang kargamento sa aming mga imbakan.\""
+  ],
+  [
+    "event_MERCHANT_DELIVER_text",
+    "Dumating ka sa kinaroroonang ibinigay sa iyo ng mangangalakal. Dapat mong ihatid ang mga piyesa ng drone sa isang istasyon dito."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_CARGO_LIST_1_text",
+    "Ilang pagkain at medikal na suplay ang kargamento, at wala sa mga ito ang kailangan mo ngayon. Itinala mo ang destinasyon ng paghahatid kung sakaling gusto mong ihatid ang kargamento upang mabayaran."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_CARGO_LIST_2_text",
+    "May nakita kang prototipong sandata sa loob. Agad mo itong ikinabit sa barko."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_CARGO_LIST_3_text",
+    "Mga pangkalahatang suplay militar ang nasa mga kahon ng kargamento. Kinuha mo ang maaari mong gamitin."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_DELIVER_text",
+    "Natagpuan mo ang istasyong umorder ng iyong kargamento. Ibinaba mo ito at tumugon sila, \"Kahit ilang araw nang huli ito, talagang pinahahalagahan naming naihatid mo ang aming mga materyales. Alam namin kung gaano kapanganib ang sektor na ito ngayon. Tanggapin mo ito bilang bayad.\""
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_1_c1_choice",
+    "Kunin ang kargamento at magtungo sa orihinal nitong destinasyon upang humanap ng gantimpala."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_1_c2_choice",
+    "Kunin ang kargamento para sa sarili mo."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_1_text",
+    "Natagpuan mo ang mga labi ng barko. Mukhang malubha ang pinsala sa labas nito, ngunit hindi mo matukoy ang dahilan. Mukhang buo pa ang karamihan sa kargamento nito. Natukoy mo ang nakatakdang destinasyon ng barko."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_2_c1_choice",
+    "Mangakong ihatid ang kargamento at itanong kung may interesadong sumali sa iyong mga tripulante."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_2_c1_text",
+    "Pagkasakay nila, in-upload nila ang destinasyon ng paghahatid. Tinanggap ng isa ang iyong alok, at ibinaba mo ang iba sa kalapit na istasyon."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_2_c2_choice",
+    "Kunin ang kargamento ngunit ibaba sila sa kalapit na istasyon."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_2_c3_choice",
+    "(Teleporter) I-teleport ang kargamento sa loob at iwan sila sa kanilang kapalaran."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_2_text",
+    "May nakita kang lubhang napinsalang barkong lumulutang sa gitna ng mga labi. Tinawagan ka ng mga tripulante, \"Hindi ako makapaniwalang nagpadala ang kuripot na lintik na iyon ng maghahanap sa amin! Akala ko mamamatay kami sa lamig. Kung tutulungan mo kaming tapusin ang paghahatid, hahatian ka namin sa gantimpala at sasali kami sa iyong mga tripulante.\""
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_3_text",
+    "Matapos ang mabilis na pag-scan, may nakita kang barkong hinahabol ng isang pirata. Ito marahil ang nawawalang barkong tagahatid! Lumapit ka upang iligtas sila."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_text",
+    "Dumating ka sa huling nalalamang kinaroroonan ng paghahatid ng mangangalakal. Sinimulan mong i-scan ang lugar upang hanapin ang nawawalang barko."
+  ]
+]

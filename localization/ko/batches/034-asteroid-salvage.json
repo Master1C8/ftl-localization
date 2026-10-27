@@ -1,0 +1,126 @@
+[
+  [
+    "event_ASTEROID_DERELICT_SHIP_ROCK_1_c1_c1_choice",
+    "무기와 남은 스크랩을 챙긴다."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_ROCK_1_c1_c1_text",
+    "선원들은 챙길 수 있는 것을 집어 들고 소행성이 충돌하기 전에 함선으로 돌아옵니다. 소행성 지대를 벗어난 뒤 회수한 물건을 확인합니다."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_ROCK_1_c1_c2_c1_text",
+    "포드는 작동하는 듯하지만 안에는 수정 파편밖에 보이지 않습니다. 여는 방법을 아는 이가 다른 곳에 있을지도 모릅니다."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_ROCK_1_c1_c2_choice",
+    "정지장 챔버를 챙긴다."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_ROCK_1_c1_c2_text",
+    "선원들이 포드를 당신의 함선으로 끌고 돌아온 뒤, 소행성이 난파선을 들이받아 수정으로 덮인 외피를 부수고 함선을 파괴합니다."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_ROCK_1_c1_text",
+    "거대한 소행성이 난파선과 정면으로 충돌할 궤도로 다가오는 듯합니다! 선원들을 철수시켜야 하지만 그들은 먼저 챙길 수 있는 것을 가져오고 싶어 합니다. 무엇을 가져오게 할까요?"
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_ROCK_1_text",
+    "얼음인지 수정인지 모를 물질로 덮인 어떤 함선의 낡은 잔해를 발견합니다. 선원 몇 명을 보내 조사합니다. 거의 모든 것이 파괴되었거나 알아볼 수 없지만, 무기 하나는 회수할 수 있어 보이고 기묘한 정지장 포드도 눈길을 끕니다."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_SEARCH_1_text",
+    "얼음이나 수정으로 덮인 난파선의 파편으로 보이는 것을 발견합니다. 정박하기도 전에 소행성 몇 개가 보호막을 뚫고 엔진 일부를 손상시킵니다. 철수해야 합니다!"
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_SEARCH_2_text",
+    "손상된 채 버려진 해적선을 발견합니다. 회수할 수 있는 것을 챙기고 떠납니다."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_SEARCH_3_c1_c1_choice",
+    "무기와 남은 스크랩을 챙긴다."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_SEARCH_3_c1_c1_text",
+    "선원들은 챙길 수 있는 것을 집어 들고 소행성이 충돌하기 전에 함선으로 돌아옵니다. 소행성 지대를 벗어난 뒤 회수한 물건을 확인합니다."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_SEARCH_3_c1_c2_c1_text",
+    "포드는 작동하는 듯하지만 안에는 수정 파편밖에 보이지 않습니다. 여는 방법을 아는 이가 다른 곳에 있을지도 모릅니다."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_SEARCH_3_c1_c2_choice",
+    "정지장 챔버를 챙긴다."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_SEARCH_3_c1_c2_text",
+    "선원들이 포드를 당신의 함선으로 끌고 돌아온 뒤, 소행성이 난파선을 들이받아 수정으로 덮인 외피를 부수고 함선을 파괴합니다."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_SEARCH_3_c1_text",
+    "거대한 소행성이 난파선과 정면으로 충돌할 궤도로 다가오는 듯합니다! 선원들을 철수시켜야 하지만 그들은 먼저 챙길 수 있는 것을 가져오고 싶어 합니다. 무엇을 가져오게 할까요?"
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_SEARCH_3_text",
+    "얼음인지 수정인지 모를 물질로 덮인 어떤 함선의 낡은 잔해를 발견합니다. 선원 몇 명을 보내 조사합니다. 거의 모든 것이 파괴되었거나 알아볼 수 없지만, 무기 하나는 회수할 수 있어 보이고 기묘한 정지장 포드도 눈길을 끕니다."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_c1_choice",
+    "함선을 찾아본다."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_c2_choice",
+    "이 지역을 피한다."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_c2_text",
+    "물러설 때를 아는 것도 용기입니다. 위험을 감수하지 않는 편이 좋겠습니다."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_c3_choice",
+    "(록 장갑) 날아드는 소행성을 걱정하지 않고 함선을 샅샅이 찾아본다."
+  ],
+  [
+    "event_ASTEROID_DERELICT_SHIP_text",
+    "근처의 빽빽한 소행성 지대 안에서 생명체가 없는 함선이 조난 신호를 보내고 있습니다. 조사해볼까요? 위험할 수도 있습니다."
+  ],
+  [
+    "event_ASTEROID_EXPLORE_RESULTS_1_text",
+    "잠깐 탐사했지만 흥미로운 것은 나오지 않습니다."
+  ],
+  [
+    "event_ASTEROID_EXPLORE_RESULTS_2_text",
+    "스캔 결과 쓸 만한 성분을 지닌 소행성들이 여러 개 발견됩니다. 연료를 조금 추출합니다."
+  ],
+  [
+    "event_ASTEROID_EXPLORE_RESULTS_3_text",
+    "소행성에 박힌 함선의 잔해를 발견합니다. 아직 작동하는 미사일이 조금 남아 있습니다."
+  ],
+  [
+    "event_ASTEROID_EXPLORE_RESULTS_4_text",
+    "버려진 채굴 현장을 발견합니다. 남겨진 채굴 드론 몇 기는 다른 용도로 쓸 수 있겠습니다."
+  ],
+  [
+    "event_ASTEROID_EXPLORE_RESULTS_5_text",
+    "소행성 지대는 예상보다 위험했습니다. 소행성 몇 개가 함선의 방어를 뚫고 들어왔습니다."
+  ],
+  [
+    "event_ASTEROID_EXPLORE_RESULTS_6_text",
+    "큰 소행성 하나 뒤에 숨어 있던 해적선이 당신을 공격합니다!"
+  ],
+  [
+    "event_ASTEROID_EXPLORE_c1_choice",
+    "소행성 지대를 탐사한다."
+  ],
+  [
+    "event_ASTEROID_EXPLORE_c2_choice",
+    "너무 위험하다. FTL이 충전되기를 기다린다."
+  ],
+  [
+    "event_ASTEROID_EXPLORE_c3_choice",
+    "(스크랩 회수 장치) 소행성을 채굴해본다."
+  ],
+  [
+    "event_ASTEROID_EXPLORE_c3_text",
+    "FTL이 충전되기를 기다리며 가장 가까운 소행성들에서 조심스럽게 쓸 만한 자재를 최대한 많이 추출합니다."
+  ]
+]

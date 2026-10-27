@@ -1,0 +1,182 @@
+[
+  [
+    "u00005",
+    "ssss"
+  ],
+  [
+    "u00006",
+    "Fsss"
+  ],
+  [
+    "u00093",
+    "SSSSSSSSSSSSSSSSS"
+  ],
+  [
+    "event_BOARDERS_HACKING_c1_text",
+    "Tus sensores seguirán desactivados hasta que puedas saltar y alejarte de la estación espacial hostil. ¡Pero primero deberías ocuparte de los intrusos!"
+  ],
+  [
+    "event_BOARDERS_HACKING_c2_choice",
+    "(Sistema de hackeo) Contrarrestar el hackeo remoto."
+  ],
+  [
+    "event_BOARDERS_HACKING_c2_text",
+    "Tu sistema de hackeo contrarresta automáticamente el ataque digital. Tus sensores parpadean y vuelven a encenderse mientras te preparas para combatir a los intrusos."
+  ],
+  [
+    "event_BOARDERS_HACKING_text",
+    "Alcanzas a detectar una señal extraña procedente de una estación espacial antes de que tus sensores se apaguen inesperadamente. Cuando descubres que los están bloqueando, oyes a enemigos teletransportarse a tu nave."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_SLUG_2_c1_text",
+    "Con el rostro retorcido de dolor, Nights admite su derrota: «Si tus subordinadosss son de este calibre, no tenemosss forma de vencerte. Toma esssto y déjanos ir con nuestra vergüenza»."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_c2_text",
+    "«Ya veo... ¡Pero no tienesss elección!» Se acercan para atacar."
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_c1_text",
+    "«Pues yo sí oí hablar de ti y debo comprobar si de verdad representasss tanto peligro como dicen. ¡Te desafío!»"
+  ],
+  [
+    "event_DONOR_BLACK_RAVEN_text",
+    "En cuanto llegas con el salto, ves una impresionante nave pirata babosa con «El Cuervo Negro» pintado en un costado. Te llaman: «Sssaludos. Soy el temible pirata capitán Nights. Debesss tener mucho miedo, ¿no? Has oído hablar de mí... ¿no?»"
+  ],
+  [
+    "event_STATION_SICK_DRONE_LIST_1_text",
+    "Envías tu dron antipersonal a explorar la estación. Lo que encuentras es inquietante... Parece que algo hizo que los científicos y los guardias se despedazaran entre sí. Abandonas el dron en la estación por miedo a que sea contagioso."
+  ],
+  [
+    "event_STATION_SICK_DRONE_LIST_2_text",
+    "En cuanto entra en la estación, tu dron es atacado por científicos y guardias fuera de sí. La multitud acaba despedazándolo, pero te da tiempo suficiente para desacoplarte de la estación y escapar al espacio vacío."
+  ],
+  [
+    "event_STATION_SICK_DRONE_LIST_3_text",
+    "Las cámaras de tu dron antipersonal muestran una escena caótica. No se encuentra a nadie, pero los rastros de una batalla reciente a bordo de la nave son evidentes. Le ordenas al dron que recoja algunos materiales útiles antes de irse."
+  ],
+  [
+    "event_STATION_SICK_LIST_1_text",
+    "Dentro hay señales de una gran lucha; los científicos yacen muertos donde cayeron, brutalmente desmembrados. Recoges algunas piezas de drones de investigación de un escritorio junto a la puerta y te marchas rápidamente."
+  ],
+  [
+    "event_STATION_SICK_LIST_2_c1_choice",
+    "¡Prepararte para luchar!"
+  ],
+  [
+    "event_STATION_SICK_LIST_2_c2_choice",
+    "(Enfermería) Usar la enfermería avanzada para analizar su estado."
+  ],
+  [
+    "event_STATION_SICK_LIST_2_c2_text",
+    "Los mantienes a raya mientras retrocedes hacia la enfermería. Sus sistemas avanzados determinan que una neurotoxina alienígena causa su frenesí. La enfermería sintetiza un antídoto y lo libera en la sala. Al cabo de un rato, los científicos se recuperan. Alguien del grupo ofrece sus servicios en agradecimiento por haberlos salvado."
+  ],
+  [
+    "event_STATION_SICK_LIST_2_text",
+    "Atracas en la estación y ves a una persona desesperada golpeando la puerta de la esclusa. Una vez dentro de tu nave, él cae al suelo y dice: «Mis... amigos... Se volvieron locos... ¡Vienen para acá!» Le das un bláster y te vuelves para ver a varias personas corriendo hacia la nave."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c1_choice",
+    "Arrastrar a tu tripulante de vuelta a la nave y prepararte para luchar."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c1_text",
+    "Cuando vuelves a bordo, tu tripulante con heridas se levanta y empieza a atacarte entre gritos. El resto de tu tripulación, tomado por sorpresa, retrocede mientras los otros científicos se abren paso a la fuerza hacia la nave."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c2_choice",
+    "(Teletransportador) Usar tu teletransportador para recuperar a tu tripulación."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c2_text",
+    "Teletransportas a tu equipo de vuelta a la nave y te desacoplas de la estación. Aunque la nave está a salvo, tu tripulante con la infección pierde el control enseguida y ataca."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c3_choice",
+    "(Enfermería) Arrastrar a tu tripulante de vuelta a la enfermería."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c3_text",
+    "Inmovilizas a tu tripulante y la enfermería logra impedir que la neurotoxina que había en la nave infecte por completo a tu tripulación. Cuando se recupera, te preparas para repeler a los científicos, a quienes ya no se puede ayudar."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c4_choice",
+    "(Enfermería avanzada) Usar la enfermería avanzada para analizar su estado."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_c4_text",
+    "Los mantienes a raya mientras retrocedes hacia la enfermería. Sus sistemas avanzados determinan que una neurotoxina alienígena está haciendo perder la razón a tu tripulante. La enfermería sintetiza un antídoto y lo libera en la nave. Al cabo de un rato, los científicos fuera de sí se recuperan y alguien del grupo ofrece su ayuda en agradecimiento por haberlos salvado."
+  ],
+  [
+    "event_STATION_SICK_LIST_3_text",
+    "Mientras exploras la base, se oyen gritos de locura. Tu equipo retrocede hacia la nave con varios científicos armados persiguiéndolo. Alguien de tu equipo empieza a toser y cae al suelo con espasmos."
+  ],
+  [
+    "event_STATION_SICK_SCANNER_1_text",
+    "Los sensores muestran señales de vida dispersas, aunque la mayor parte de la tripulación ha muerto. Sin embargo, los datos de salud de quienes siguen con vida indican que son violentos e inestables. Decides que es mejor seguir adelante que arriesgarte a enfrentarlos."
+  ],
+  [
+    "event_STATION_SICK_SCANNER_2_text",
+    "No se detectan señales de vida en la nave, aunque parece haber varios tripulantes muertos. No parece haber agentes infecciosos en el aire, así que tu tripulación recupera rápidamente lo que puede antes de continuar. Solo puedes preguntarte qué le ocurrió a la estación."
+  ],
+  [
+    "event_STATION_SICK_c1_choice",
+    "Atracar en la estación e investigar."
+  ],
+  [
+    "event_STATION_SICK_c2_choice",
+    "Dejarla en paz."
+  ],
+  [
+    "event_STATION_SICK_c3_choice",
+    "(Dron antipersonal) Usar un dron antipersonal para investigar."
+  ],
+  [
+    "event_STATION_SICK_c4_choice",
+    "(Escáner de formas de vida) Realizar escaneos avanzados de vida."
+  ],
+  [
+    "event_STATION_SICK_text",
+    "Al llegar, encuentras una pequeña estación de investigación que emite una señal de auxilio. No responden a tus llamadas."
+  ],
+  [
+    "ship_DONOR_BLACK_RAVEN_surrender_text",
+    "«Veo que los rumoresss son ciertos. Me rindo; no somos rival para ti. Toma esto y déjanosss ir con nuestra vergüenza»."
+  ],
+  [
+    "text_BOARDERS_TEXT_1",
+    "Lo que parece ser una nave civil envía un saludo amistoso. Al acercarte, detectas una señal de teletransportación, pero ya es demasiado tarde... ¡Se han teletransportado intrusos a bordo!"
+  ],
+  [
+    "text_BOARDERS_TEXT_2",
+    "Una nave gravemente dañada flota a la deriva cerca de esta baliza. Recibes una comunicación: «¡Hola! Qué bueno que pasaron por aquí. Como pueden ver, nuestra nave ha visto días mejores. La suya se ve bastante bien; creo que ahora nos la vamos a quedar». Se teletransportan intrusos a bordo."
+  ],
+  [
+    "text_BOARDERS_TEXT_3",
+    "¡Detectas señales de vida en la propia baliza! Una señal de teletransportación te advierte, pero ya es demasiado tarde: se teletransportaron desde la baliza a tu nave y parecen decididos a tomarla."
+  ],
+  [
+    "text_BOARDERS_TEXT_4",
+    "Tu nave detecta una débil señal de auxilio en una luna cercana. Al acercarte a la roca, las luces de advertencia parpadean mientras enemigos se teletransportan a bordo desde un lugar oculto."
+  ],
+  [
+    "text_BOARDERS_TEXT_5",
+    "Al llegar, descubres un pequeño puesto rebelde cerca de la baliza. Apenas alcanzas a gritar una orden cuando un pequeño equipo se teletransporta a tu nave. Debían de estar esperándote..."
+  ],
+  [
+    "event_BOARDERS_SUN_text",
+    "Llegas muy cerca de una estrella. Recibes un mensaje de una nave pirata: «Me alegra que llegaran; nuestra nave está dañada y estábamos desesperándonos... Espero que no les moleste que nos quedemos con la suya». ¡Enemigos detectados a bordo de nuestra nave!"
+  ],
+  [
+    "event_FLOATING_CARGO_LIST_1_text",
+    "¡Parecen estar llenos de suministros militares! Tomas todo lo que puedes usar y expulsas el resto al espacio."
+  ],
+  [
+    "event_FLOATING_CARGO_LIST_2_text",
+    "La carga consistía principalmente en bienes de consumo y ropa, nada especialmente útil. Logras recoger algo de chatarra."
+  ],
+  [
+    "event_FLOATING_CARGO_LIST_3_text",
+    "Cuando subes la carga a tu nave, alguien sale de golpe de una caja y dice: «Uf... Ya me estaba acalambrando ahí dentro. ¡Ah, sí! ¡Prepárense para morir!» Inmediatamente después de este grito de guerra pirata, tu nave se llena del ruido de cajas que se abren a la fuerza..."
+  ]
+]

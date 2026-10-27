@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "status": "clean",
+  "locale": "hi",
+  "game": "FTL 1.6.13 / Steam build 4710954",
+  "reviewKind": "independent text-only native-caption correction delta",
+  "reviewerIdentity": "/root/hi_native_caption_diff_001",
+  "sessionId": "01a17a39-e6c2-7011-aa96-97c0dae1bcbc",
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "high",
+  "modelVerified": true,
+  "scope": "One changed UI caption; seven complete dependency-pair actual reads. No runtime, visual or native rendering acceptance.",
+  "packetManifestSha256": "4889f13750ac495074c6943e2f181c92528ded1630b2ea0041da549029db122b",
+  "generatedSnapshot": "b56f766ac2e461ab38b3ee98faf5ed80cf1a7d857777dbb06570f4c732015880",
+  "generatedManifestSha256": "16a8e5f1622aceed5a321da10f6f104849d60226d55b1a6ae05ac6549614ee03",
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "sourceGlossarySha256": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7",
+  "glossarySha256": "755d5ef86421cf373f0395c7597c82fa631e5218261a5f9f3a3b66a665a45833",
+  "changedIds": [
+    "data/text_misc.xml#/FTL[1]/text[357]/text()"
+  ],
+  "closureIds": [
+    "data/text_events.xml#/FTL[1]/text[3288]/text()",
+    "data/text_events.xml#/FTL[1]/text[3289]/text()",
+    "data/text_misc.xml#/FTL[1]/text[61]/text()",
+    "data/text_misc.xml#/FTL[1]/text[357]/text()",
+    "data/text_misc.xml#/FTL[1]/text[358]/text()",
+    "data/text_misc.xml#/FTL[1]/text[359]/text()",
+    "data/text_misc.xml#/FTL[1]/text[531]/text()"
+  ],
+  "actualReadIds": [
+    "data/text_events.xml#/FTL[1]/text[3288]/text()",
+    "data/text_events.xml#/FTL[1]/text[3289]/text()",
+    "data/text_misc.xml#/FTL[1]/text[61]/text()",
+    "data/text_misc.xml#/FTL[1]/text[357]/text()",
+    "data/text_misc.xml#/FTL[1]/text[358]/text()",
+    "data/text_misc.xml#/FTL[1]/text[359]/text()",
+    "data/text_misc.xml#/FTL[1]/text[531]/text()"
+  ],
+  "changedUnits": 1,
+  "actualReadUnits": 7,
+  "unresolvedFindingCount": 0,
+  "unresolvedFindings": [],
+  "proposals": [],
+  "assessment": "Read full source, previous and proposed targets. अनुकूलित करें is a grammatical respectful imperative: adapt/customize to preference. In a crew-editing control beside rename/accept it conveys customization; it does not assert increased performance or an automatic optimization. It preserves player agency and introduces no gender, participant, name, number or token. Shorter wording is semantically acceptable; fit/readability and native shaping remain untested.",
+  "linguisticUncertainty": "अनुकूलित can express adaptation or optimization in isolation. The explicit CUSTOMIZE source and crew-editing/rename/accept context support customization here, so this is not an unresolved meaning defect. Native UI discoverability is outside this text-only result.",
+  "closureAssessment": {
+    "recipe": "Canonical ordered corpus rows with alias startswith crewbox_ OR English source regex customi[sz], case-insensitive; checked old/new exact Hindi caption occurrences and complete English glossary concept spelling.",
+    "reproducedIdsExact": true,
+    "expandedDependencyIds": [],
+    "reasonNoExpansion": "All four crewbox aliases and all three English customization occurrences are covered; old/new Hindi caption occurs only at the changed ID. No affected character/glossary concept, placeholder, split string or source/control revision is introduced."
+  },
+  "preservationVerification": {
+    "allPacketComponentsVerified": [
+      "pairs",
+      "glossaryContext",
+      "previousReview",
+      "previousGeneratedManifest",
+      "currentGeneratedManifest",
+      "sourceInventory",
+      "sourceGlossary",
+      "targetGlossary",
+      "specialDecisions",
+      "preservationVerification"
+    ],
+    "componentEvidence": {
+      "pairs": {
+        "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/audit/native-caption-diff-001/pairs.json",
+        "sha256": "1d0cbe37f99e2434ac1b1dfe5b8f67367a7bee8047d862767f94b1cfa02d0d4b"
+      },
+      "glossaryContext": {
+        "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/audit/native-caption-diff-001/glossary-context.json",
+        "sha256": "703468e2b0a95dea842b326c7b24e445fa5f4a66f4ce62bf5f05eec28846c455"
+      },
+      "previousReview": {
+        "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/audit/native-caption-diff-001/prior-review-result.json",
+        "sha256": "6344f1ab15106fd57fec7652dee60a3c22bac0bf602e5baf2dfd17d8e38ed9f5"
+      },
+      "previousGeneratedManifest": {
+        "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/generated-runs/e3588db0b38ab3c37b84574f667a6e0add7baeb84f60e8e883d14dfbe35e1d30/manifest.json",
+        "sha256": "5356de4b605e300f75c61c974a53816355d978e3df7b5c70eb940b1d1c191654"
+      },
+      "currentGeneratedManifest": {
+        "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/generated/manifest.json",
+        "sha256": "16a8e5f1622aceed5a321da10f6f104849d60226d55b1a6ae05ac6549614ee03"
+      },
+      "sourceInventory": {
+        "path": "/Users/antonkrutov/Desktop/FTL/localization-assets/english.jsonl",
+        "sha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95"
+      },
+      "sourceGlossary": {
+        "path": "/Users/antonkrutov/Desktop/FTL/localization/glossary/en.json",
+        "sha256": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7"
+      },
+      "targetGlossary": {
+        "path": "/Users/antonkrutov/Desktop/FTL/localization/glossary/locales/hi.json",
+        "sha256": "755d5ef86421cf373f0395c7597c82fa631e5218261a5f9f3a3b66a665a45833"
+      },
+      "specialDecisions": {
+        "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/special-scene-decisions.json",
+        "sha256": "2c61b14f0a8d5bfef02ec0180c740d38fa20d3dd96f26b88dc39561687a83088"
+      },
+      "preservationVerification": {
+        "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/audit/native-caption-diff-001/preservation-verification.json",
+        "sha256": "dd639aa6da545373362d768c7d81d74453735c19bd4bd98cbdbd2dcce5f02067"
+      }
+    },
+    "oldGeneratedOutputsVerified": 19,
+    "currentGeneratedOutputsVerified": 19,
+    "sourceTargetRows": 5496,
+    "unchangedFullRowsExact": 5495,
+    "allSourceFieldsAndAliasesExact": true,
+    "allSourceRowsMatchCanonicalInventories": true,
+    "translateRoleCoverageExact": true,
+    "referenceOnlyInventoryRecordsExcludedAsDeclared": 3,
+    "sourceGlossaryAndSpecialDecisionsPinsExact": true,
+    "currentSharedPinsVerified": 16,
+    "allCurrentBatchPinsVerified": true,
+    "oldNewInputDelta": "Only batch 102 content hash differs. Other binding inputs are exact. Both snapshot hashes independently recomputed from canonical JSON input bindings.",
+    "changedGeneratedOutputs": [
+      "corpus.jsonl",
+      "source-field-replacements/data/text_misc.xml",
+      "text-hi.vnrevival.xml"
+    ],
+    "changedGeneratedBytes": "Each changed output is exactly old bytes with the single complete old caption replaced once by the complete new caption. All other generated bytes match, including controls and structure.",
+    "pairSourcePreviousCurrentBindingExact": true
+  },
+  "retainedReviewBinding": {
+    "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/audit/native-caption-diff-001/prior-review-result.json",
+    "sha256": "6344f1ab15106fd57fec7652dee60a3c22bac0bf602e5baf2dfd17d8e38ed9f5",
+    "status": "clean",
+    "generatedSnapshot": "e3588db0b38ab3c37b84574f667a6e0add7baeb84f60e8e883d14dfbe35e1d30",
+    "generatedManifestSha256": "5356de4b605e300f75c61c974a53816355d978e3df7b5c70eb940b1d1c191654",
+    "retainedExactRows": 5495,
+    "retainedIdsCanonicalJsonSha256": "45375f2f318d3aeebe452bcb2f40ba274b2370fc0d5e922580e702b80a9e1f19",
+    "retainedCurrentFullRowsCanonicalJsonSha256": "586b8ab59cb79f07969738da8cac3c668bac79bf02c805050b7e9fb38618f6f3",
+    "claim": "Retain previous acceptance only for exact unchanged source/target rows; no new full-corpus semantic reading claimed."
+  },
+  "knownSourceFindings": [
+    {
+      "id": "HI-SOURCE-001",
+      "sourceId": "data/blueprints.xml#/FTL[1]/weaponBlueprint[3]/tooltip[1]/text()",
+      "evidence": "localization/hi/source-findings.json",
+      "evidenceSha256": "6a6c5c4dce0856709c1242edd65ca1859922a502e1af18921674e10af568ee73",
+      "classification": "faithfully-preserved-source/native-control-uncertainty",
+      "status": "coordinator-source-observation-pending; nonblocking-author-text",
+      "disposition": "Pinned English says small breach chance while ARTILLERY_BOSS_3 breachChance=0. Hindi retains the English meaning; numeric XML controls remain exact. No gameplay repair or native interpretation inferred.",
+      "runtime": "not-run",
+      "blockingAuthor": false
+    },
+    {
+      "id": "TH-SOURCE-001",
+      "status": "adjudicated-preserve-source-with-unverified-native-effect",
+      "sourceEvidence": "The pinned XML uses modifyPursuit +1 for FUEL_FLEET_DISTRESS and -1 for FUEL_FLEET_DELAY; source text variants describe tracking difficulty/delay. Native engine interpretation and reachability were not run.",
+      "decision": "Keep the canonical English meaning and all original XML controls, signs and branch identities. This is a recorded source/engine uncertainty, not permission to reverse target wording or repair the game. Faithful text is not blocked solely by this known source uncertainty.",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[1585]/text()",
+        "data/text_events.xml#/FTL[1]/text[1586]/text()",
+        "data/text_events.xml#/FTL[1]/text[1587]/text()",
+        "data/text_events.xml#/FTL[1]/text[1588]/text()",
+        "data/text_events.xml#/FTL[1]/text[1589]/text()",
+        "data/text_events.xml#/FTL[1]/text[1590]/text()",
+        "data/text_events.xml#/FTL[1]/text[1591]/text()"
+      ],
+      "runtime": "not-run",
+      "disposition": "Preserve pinned English meaning and original +1/-1 controls; independent source/target and controls read recorded in extra-context-receipt.json."
+    },
+    {
+      "id": "HI-REVIEW-SOURCE-002",
+      "classification": "faithfully-preserved-general-tip/specific-control-exception",
+      "status": "known-source-observation; nonblocking-text",
+      "sourceId": "data/text_misc.xml#/FTL[1]/text[736]/text()",
+      "alias": "tip_laser",
+      "sourceEvidence": "The pinned generic tip says each laser shot is blocked by a single shield bubble regardless of damage. The source LASER_HEAVY_1_SP root both references tip_laser and has sp=1, while its approved equipment description describes one-layer penetration. Hindi faithfully retains the generic tip rather than adding an exception.",
+      "controlEvidence": {
+        "root": "data/blueprints.xml#/FTL[1]/weaponBlueprint[13]",
+        "file": "resource-inspection/source-data/data/blueprints.xml",
+        "fileSha256": "42e78e0c664d8f5d3ab22061f57c1bdd969998008b56f4563ec67e081571677b",
+        "tip": "tip_laser",
+        "sp": "1",
+        "evidenceFile": "localization/hi/audit/independent-001/delta-004-review-hi-012/reads/01701-01750/context-roots.json",
+        "evidenceSha256": "b801ad9bb393a12f9407be2c91c131dbffe633d9af3cf985e9e0b184e906055a"
+      },
+      "disposition": "Retain the pinned general English meaning and exact equipment controls. Specific equipment may be an exception; native selection/tooltip behavior has not been tested. No target, source, gameplay or glossary repair is proposed.",
+      "runtime": "not-run",
+      "blockingTextReview": false
+    }
+  ],
+  "knownSourceFindingDisposition": "Prior source/native uncertainties preserved verbatim; no new gameplay or English repair. Runtime remains not-run.",
+  "readReceipt": {
+    "path": "/Users/antonkrutov/Desktop/FTL/localization/hi/audit/native-caption-diff-001/read-receipt.json",
+    "sha256": "5b5b934ed439167b67db2fd2f3a3fc1b75bf4a180b5b7ed28a3985b4db44f051"
+  },
+  "runtime": "not-run",
+  "visual": "not-run",
+  "fonts": "not-run",
+  "nativeReadability": "not-run",
+  "release": "not-run",
+  "finalDeterministicGate": "Coordinator-owned full validate/decisions-check/build/verify-export remains separate. This read-only review independently verified current and prior artifact hashes, complete identity retention and exact single-caption output substitution.",
+  "usage": {
+    "sessionId": "01a17a39-e6c2-7011-aa96-97c0dae1bcbc",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "high",
+    "input": 838891,
+    "cachedInput": 791936,
+    "output": 8431,
+    "reasoningOutput": 1018,
+    "total": 847322,
+    "measurementCutoffUtc": "2026-10-26T22:02:28.590Z",
+    "basis": "Fresh worker session cumulative token_count; no inherited conversation counters. Cached input is a subset of input; reasoning output is a subset of output.",
+    "parentOrchestration": "outside worker; unknown here",
+    "unmeasuredTail": "Subsequent usage save/verification/final-report requests and platform overhead after cutoff; report cannot measure itself."
+  },
+  "updatedAtUtc": "2026-10-26T22:02:28.568720+00:00"
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "locale": "ar",
+  "status": "reviewed",
+  "reviewer": "Arabic author worker; gpt-6.1-sol/high; not independent",
+  "supplement": "localization-assets/special-scenes-supplement-001.json",
+  "supplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "glossarySha256": "6bcd6cf0a4e3b5f00c529018cfb34fb09713c71b8b743e5ba141fe7b0f8fd5f1",
+  "cases": [
+    {
+      "id": "ftl-humanitis-cult-wordplay",
+      "reviewed": true,
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[350]/text()",
+          "target": "تصادفون سفينة مدنية بشرية تستعد لمغادرة القطاع. يراسلونكم: «نحن نرحل من هنا! كانت هناك طائفة تهذي عن انتشار مرض يسمّونه التهاب البشر. اقتحموا سفينتنا وحاولوا فتح جميع غرف معادلة الضغط، وهم يصرخون: «تطهّروا!» ألم يعد هناك مكان آمن؟»"
+        }
+      ],
+      "sourceSha256": "41e63ba201abf037150b315c397266f1c48298cc8da967732080455cbdc8ad15",
+      "targetSha256": "2fcde69a57f959a44662c68bddb790433a0414855d3da9bf207c33d00a47712d",
+      "understandingAndEffect": "The quoted cult claim uses التهاب البشر (inflammation of Humans) as an intelligible fictional Human-species disease insult. يسمّونه attributes the name to the cult; the narration does not diagnose an epidemic. Human civilians are the victims. The cult forcibly boards and attempts to open all airlocks; the attempted action and plural are retained. The purification cry remains violent sectarian rhetoric.",
+      "identityAndAdapterContract": "Exact canonical display ID text_NOTHING_LANIUS_6, selected by NOTHING_LANIUS textList in data/dlcEvents_anaerobic.xml. Scalar display text only; no comparison, input or lookup value. Shared byte-span writer preserves the textList occurrence, duplicate weighting and original XML controls. No new adapter; static mapping only.",
+      "positiveAcceptance": [
+        "Existing target was read in full against the English paragraph and actual source textList XML; species pun, attribution, forced boarding, attempted opening of ALL airlocks, purification shout and final unsafe-place question are retained.",
+        "Humanitis is a cult-coined insult, not a confirmed disease; no source/control changes."
+      ],
+      "negativeAcceptance": [
+        "Reject a real diagnosis, loss of Human-species wordplay, reversed victim/boarder agency, completed opening or omission of all airlocks."
+      ],
+      "runtimeStatus": "not-run",
+      "targetChanged": false
+    }
+  ],
+  "additionalMandatoryIds": [
+    "data/text_events.xml#/FTL[1]/text[350]/text()",
+    "data/text_events.xml#/FTL[1]/text[1585]/text()",
+    "data/text_events.xml#/FTL[1]/text[1586]/text()",
+    "data/text_events.xml#/FTL[1]/text[1587]/text()",
+    "data/text_events.xml#/FTL[1]/text[1588]/text()",
+    "data/text_events.xml#/FTL[1]/text[1589]/text()",
+    "data/text_events.xml#/FTL[1]/text[1590]/text()",
+    "data/text_events.xml#/FTL[1]/text[1591]/text()"
+  ],
+  "sourceFindingAdjudication": {
+    "TH-SOURCE-001": "Preserve pinned English delay/tracking wording and XML signs/branches; native-engine effect remains unverified. Not an unresolved owner decision."
+  },
+  "coverageEffect": "Supplemental case read supplements, and does not double-count, prior ordinal 1399 receipt. Canonical source, glossary, parsing, mapping and frozen rows unchanged; no full restart."
+}

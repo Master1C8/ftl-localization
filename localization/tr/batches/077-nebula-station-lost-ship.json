@@ -1,0 +1,106 @@
+[
+  [
+    "event_FLEET_EASY_NEBULA_text",
+    "Gelişmiş bir Asi avcı gemisi, geminizi kolayca buldu. Bulutsunun içinden göremiyorsunuz ama filonun hemen tepenizde olduğunu varsayabilirsiniz. Hızla kaçmanız gerekiyor."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_CLOAK_1_text",
+    "Geminin yanından gizlice geçip fark edilmeden istasyona erişmeyi başarıyorsunuz."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_CLOAK_2_text",
+    "Otomatik geminin yanından gizlice geçmeye çalışıyorsunuz ama gemi hemen dönüp saldırıyor!"
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_HACK_1_text",
+    "İstasyonun sistemine sızıp otomatik gemiyle bağlantısını kesmeyi başarıyorsunuz. Fark edilmeden istasyona erişiyorsunuz."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_HACK_2_text",
+    "İstasyonun sistemine sızması için bir dron gönderiyorsunuz ama otomatik gemi bunu fark edip saldırmak üzere dönüyor!"
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c1_choice",
+    "İstasyona ulaşmak için otomatik gemiye saldırın."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c2_choice",
+    "Gemiyi kışkırtmaktan kaçının."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c3_choice",
+    "(Gizlenme) Uzay istasyonuna gizlice erişmeye çalışın."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c4_choice",
+    "(Geliştirilmiş Gizlenme) Gizliliğinizden yararlanarak uzay istasyonuna erişin."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c4_text",
+    "Geminin yanından gizlice geçip fark edilmeden istasyona erişmeyi başarıyorsunuz."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c5_choice",
+    "(Sistem Korsanlığı) Alarm verilmesini önlemek için istasyonun sistemine sızmaya çalışın."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c6_choice",
+    "(Geliştirilmiş Sistem Korsanlığı) Alarm verilmesini önlemek için istasyonun sistemine sızın."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c6_text",
+    "İstasyonun sistemine sızıp otomatik gemiyle bağlantısını keserek hiç fark edilmeden istasyona erişmeyi başarıyorsunuz."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_text",
+    "Gelişmiş bir otomatik Asi gemisi, küçük bir Asi uzay istasyonunun yakınında konuşlanmış. Ancak çalışan sensörler olmadan içeride ne olduğunu anlamak imkânsız."
+  ],
+  [
+    "event_NEBULA_AUTO_WARNING_text",
+    "Görünüşe göre otomatik bir Asi keşif gemisi, geçişinizi haber vermek üzere bulutsunun içine yerleştirilmiş."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_LIST2_1_text",
+    "Yakın mesafe radarınız titreyerek yakındaki bulutların içinde büyük bir nesnenin izlerini ara sıra gösteriyor. Yine de koordinatlarını belirlemeye yetiyor ve gemiyi buluyorsunuz... İşe yarar parçaları çoktan sökülmüş boş bir gövde."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_LIST2_2_text",
+    "Zayıf izleri takip ediyor ve onları bulutsunun içinde, pek uzağınızda olmayan bir yerde sürüklenirken buluyorsunuz. Dostları tarafından bulunmalarına sevinen mürettebat, harap gemilerini terk edip geminize geliyor."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_LIST_1_text",
+    "Aramanız umutsuz. Sensörleriniz bulutsunun içinde hiçbir şey algılayamıyor."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_LIST_2_text",
+    "Bulutsunun içinde sonuçsuzca arama yaparken bir Asi gemisine rastlıyorsunuz; Federasyon'a sadık olanlar muhtemelen bu gemiden saklanıyordu. Çatışmaya hazırlanıyorsunuz."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_LIST_3_text",
+    "Şansınız yaver gidiyor ve onları bulutsunun pek de derin olmayan bir yerinde sürüklenirken buluyorsunuz. Dostları tarafından bulunmalarına sevinen mürettebat, harap gemilerini terk edip geminize geliyor."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_c1_choice",
+    "Onları takip edip yardım etmeye çalışın."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_c2_choice",
+    "Konumunuzu koruyun, başlarının çaresine bakabilirler."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_c3_choice",
+    "(Işınlayıcı) Işınlayıcınızla yaşam belirtilerine kilitlenin."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_c3_text",
+    "Federasyon mürettebatını geminize ışınlıyorsunuz. Biri seve seve mürettebatınıza katılıyor; diğerleri ise bir sonraki istasyonda indirilmeyi bekliyor."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_c4_choice",
+    "(Uzun Menzilli Tarayıcı) Sensörlerinize ek güç verip izlerini sürmeye çalışın."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_text",
+    "Bu işaret noktasındaki bulutsunun içinde ağır hasarlı bir Federasyon gemisi saklanıyor. Onlarla iletişim kurmaya fırsat bulamadan bulutsunun içinde gözden kayboluyorlar."
+  ]
+]

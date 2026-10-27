@@ -1,0 +1,138 @@
+[
+  [
+    "event_DISTRESS_ENGI_REACTOR_DRONE_1_c0_clone",
+    "Szerencsére legénységed tagja elég közel volt a hajóhoz ahhoz, hogy a klónozó újjáéleszthesse."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_DRONE_1_text",
+    " A kiküldött csapatod az értékekkel együtt hazafelé indul, de miközben visszaszállnak a hajóra, egy kis robbanás kiszakítja a légzsilipet, és legénységed egyik tagját kiszippantja az űrbe!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_DRONE_2_text",
+    "Az engik nem úgy éreznek, mint a többi faj. Azt akarnák, hogy megmentsétek a technológiát. Legénységed épségben visszatér a légzsiliphez a drónvezérléssel, és még a robbanás előtt eltávolodsz az állomástól."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_ENGI_1_c0_clone",
+    "A bátor legénységi tag klónja kilép a klónozóból, és egy ilyen hősies tett után igencsak el van telve magával."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_ENGI_1_c1_text",
+    "A megmentett engi felajánlja, hogy csatlakozik a legénységedhez."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_ENGI_1_text",
+    "Legénységed egyik tagja hősiesen megragadja az engit, és a légzsilipbe dobja, közvetlenül azelőtt, hogy a reaktor felrobbanna, az automata páncélajtók pedig becsapódnának. Nem tehetsz mást, mint meggyászolod az áldozatát, és továbbállsz."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_ENGI_2_text",
+    "Legénységed épségben visszatér a légzsiliphez a sérült engivel, és még a robbanás előtt eltávolodsz az állomástól. Az engire olyan benyomást tett a legénységed, hogy önként csatlakozik hozzátok."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_1_text",
+    "Csapatot küldesz a felderítésére, de semmit sem találnak, csak megégett engi alkatrészek savanyú bűzét. Ez a hely halott."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_c1_choice",
+    "Mentsd meg az engit!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_c2_choice",
+    "Mentsd meg a dróntervrajzot."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_c3_choice",
+    "Mentsétek magatokat!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_c3_text",
+    "Nehéz parancs, de legénységed élete az első. Mindent eldobnak, és sértetlenül visszatérnek a hajóra. Még a robbanás előtt eltávolodsz az állomástól."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_text",
+    "Kiküldött csapatod egy sebesült engit és egy működőképes dróntervrajzot jelent. Aztán valaki felkiált. Az állomás reaktora túlterhelődik, és fogytán az idejük!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_c1_choice",
+    "Mentsd meg az engit!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_c1_text",
+    "Kiküldött csapatod egyenesen az engihez siet, és bőven időben visszatér. Még a robbanás előtt eltávolodsz az állomástól, az engire pedig olyan benyomást tett a legénységed, hogy önként csatlakozik hozzátok!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_c2_choice",
+    "Mentsd meg a dróntervrajzot!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_c2_text",
+    "Az engik nem úgy éreznek, mint a többi faj. Azt akarnák, hogy megmentsétek a technológiát. Kiküldött csapatod egyenesen az értékekhez siet, és bőven időben visszatér. Még a robbanás előtt eltávolodsz az állomástól."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_text",
+    "A szkennelés felfedi, hogy az állomás reaktora túlterhelődik! Ráadásul egy sérült engi és egy működőképes dróntervrajz is a fedélzeten maradt! Mindkettőre nincs idő..."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c1_choice",
+    "Szállj át az állomásra."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c2_choice",
+    "Ne foglalkozz vele."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c2_text",
+    "A hely rossz állapotban van, valószínűleg nincs ott semmi használható. Ideje továbbállni."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c3_choice",
+    "(Fejlesztett érzékelők) Végezz újabb szkennelést."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c4_choice",
+    "(Nagy hatótávú szkennerek) Végezz újabb szkennelést."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_text",
+    "Egy füstölgő engi kutatóállomáshoz érkezel, amelynek vészjelzésére nem válaszolt senki. Valószínűleg kalózok vagy imádkozósáskák támadták meg. Talán maradt még valaki életben, vagy valami értékes a fedélzeten."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_LIST1_1_text",
+    "Azt mondják: „Szükséglet = kielégítve”, de te ezt hálának veszed. Újabbat ugranak a hosszú hazaúton."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_LIST1_2_text",
+    "Az engik hálásak. Nincs fölös ellátmányuk vagy fegyverük, de átküldenek egy önteleportáló gyógybot-szórót, amelyre reményeik szerint nem lesz szükségük."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_LIST1_3_text",
+    "Az engik hálásak. Ellátmányuk nem sok van, de felajánlanak neked használatra egy dróntervrajzot."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_LIST2_text",
+    "Ilyen felszereléssel legfeljebb néhány ugrásra jutnának. Ellátod őket minden lőszerrel és készlettel, amire a hazaúthoz szükségük lehet. „Nagylelkűség mértéke előre nem jelzett. Jóllét szintaktikai hiba [túl magas érték]. Fogadjátok el ezt a jelképes ajándékot.”"
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_c1_choice",
+    "Adj nekik 25 ócskavasat."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_c2_choice",
+    "Adj nekik 40 ócskavasat, 2 rakétát és 2 üzemanyagot."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_c3_choice",
+    "Ne adj nekik semmit."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_c3_text",
+    "Az engik nem képesek félelmet érezni, így nem neheztelnek rád, amikor elmagyarázod, hogy nem vagy hajlandó segíteni. Elindulnak az útjukra, és te is így teszel."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_text",
+    "Kiderül, hogy az engi hajó nagyon gyengén van felszerelve; valójában alig több egy kis siklónál. A lázadók elől próbálnak menekülni, és minden segítségre szükségük van."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_text",
+    "A vészjelzés egy kis engi hajóról érkezik, amelyet egy lázadó harci hajó támad. Ám amikor a lázadók meglátják a föderációs felségjeleket, feléd fordulnak és támadnak!"
+  ]
+]

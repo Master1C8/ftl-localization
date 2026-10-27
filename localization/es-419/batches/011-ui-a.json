@@ -1,0 +1,262 @@
+[
+  [
+    "bullet",
+    "-\\1"
+  ],
+  [
+    "welcome",
+    "¡Te damos la bienvenida a FTL: Faster Than Light!\\n\\nTe recomendamos que dediques un momento a jugar el tutorial. ¡Hicimos todo lo posible para que fuera breve y directo!\\n\\nEsperamos que disfrutes el juego.\\n\\n-- Subset Games"
+  ],
+  [
+    "welcome_demo",
+    "¡Te damos la bienvenida a la demo de FTL!\\n\\nTe recomendamos que dediques un momento a jugar el tutorial. ¡Hicimos todo lo posible para que fuera breve y directo!\\n\\nEsperamos que disfrutes el juego.\\n\\n-- Subset Games"
+  ],
+  [
+    "version",
+    "Versión \\1"
+  ],
+  [
+    "demo_version",
+    "Versión DEMO \\1"
+  ],
+  [
+    "help_crew_text_pc_select",
+    "Haz clic izquierdo o arrastra\\npara seleccionar tripulantes."
+  ],
+  [
+    "help_crew_text_pc_move",
+    "Haz clic derecho para mover\\na los tripulantes seleccionados."
+  ],
+  [
+    "help_crew_text_pc_bottom",
+    "Los tripulantes reparan sistemas o combaten\\na los intrusos automáticamente en su sala actual."
+  ],
+  [
+    "help_crew_text_ipad_select",
+    "Toca a quien quieras seleccionar\\no toca y arrastra para seleccionar\\na varios tripulantes."
+  ],
+  [
+    "help_crew_text_ipad_move",
+    "Toca una sala para ordenar a los tripulantes\\nseleccionados que vayan allí."
+  ],
+  [
+    "help_crew_text_ipad_bottom",
+    "Los tripulantes reparan o combaten\\nautomáticamente en su sala actual."
+  ],
+  [
+    "help_pause_text_pc_2",
+    "Puedes seguir dando órdenes\\nmientras el juego está en pausa."
+  ],
+  [
+    "help_pause_text_ipad_1",
+    "Presiona el botón Pausa de la esquina\\ninferior derecha para pausar el juego."
+  ],
+  [
+    "help_pause_text_ipad_2",
+    "Puedes seguir dando órdenes\\nmientras el juego está en pausa."
+  ],
+  [
+    "help_pause_text_ipad_auto",
+    "El juego se pausará automáticamente\\nen algunas situaciones (puedes desactivarlo\\nen el menú de opciones)."
+  ],
+  [
+    "help_power_text_pc_add",
+    "Haz clic izquierdo\\npara añadir energía."
+  ],
+  [
+    "help_power_text_pc_remove",
+    "Haz clic derecho\\npara quitar energía."
+  ],
+  [
+    "help_power_text_ipad_1",
+    "Desliza el dedo arriba o abajo para\\naumentar o reducir la energía del sistema."
+  ],
+  [
+    "help_power_text_ipad_2",
+    "Debe haber suficiente energía en el\\nreactor para alimentar el sistema."
+  ],
+  [
+    "help_weapons_text_pc_power",
+    "Haz clic izquierdo para\\ndar energía a un arma."
+  ],
+  [
+    "help_weapons_text_pc_activate",
+    "Haz clic izquierdo de\\nnuevo para activarla."
+  ],
+  [
+    "help_weapons_text_pc_target",
+    "Haz clic izquierdo\\nen una nave enemiga\\npara apuntar a ella."
+  ],
+  [
+    "help_weapons_text_pc_bottom2",
+    "Si el sistema sufre daños, el elemento más\\na la derecha perderá energía primero."
+  ],
+  [
+    "help_weapons_text_ipad_power",
+    "Toca el\\nsistema\\nde armas."
+  ],
+  [
+    "help_weapons_text_ipad_activate",
+    "Toca un arma para\\ndarle energía y otra\\nvez para activarla."
+  ],
+  [
+    "help_weapons_text_ipad_target",
+    "Toca la\\nsala objetivo."
+  ],
+  [
+    "help_weapons_text_ipad_autofire",
+    "Tocar un arma dos veces\\nactivará el disparo\\nautomático de esa arma."
+  ],
+  [
+    "help_weapons_text_ipad_bottom1",
+    "Toca y arrastra para reordenar\\nlas armas y los drones."
+  ],
+  [
+    "help_weapons_text_ipad_bottom2",
+    "Si el sistema sufre daños,\\nel elemento de más arriba\\nperderá energía primero."
+  ],
+  [
+    "fullscreen",
+    "Pantalla completa: \\1"
+  ],
+  [
+    "v_sync",
+    "Sincronización vertical: \\1"
+  ],
+  [
+    "frame_limit",
+    "Límite de fotogramas: \\1"
+  ],
+  [
+    "dynamic_back",
+    "Fondos dinámicos: \\1"
+  ],
+  [
+    "colorblind",
+    "Modo para daltonismo: \\1"
+  ],
+  [
+    "event_choice",
+    "Selección de opciones de eventos: \\1"
+  ],
+  [
+    "show_paths",
+    "Mostrar rutas al pasar el cursor: \\1"
+  ],
+  [
+    "show_paths_ipad",
+    "Mostrar rutas al tocar: \\1"
+  ],
+  [
+    "achievement_popup",
+    "Avisos emergentes de logros: \\1"
+  ],
+  [
+    "window_focus",
+    "Pausa automática al cambiar de ventana: \\1"
+  ],
+  [
+    "touch_autopause",
+    "Pausa automática al dar órdenes táctiles: \\1"
+  ],
+  [
+    "button_delete_profile",
+    "ELIMINAR\\nPERFIL"
+  ],
+  [
+    "stats_ranking",
+    "#\\1"
+  ],
+  [
+    "shipselect_type_suffix",
+    " \\1"
+  ],
+  [
+    "victory_ach_title",
+    "Victoria con \\1"
+  ],
+  [
+    "victory_ach",
+    "Derrota a la nave insignia con cualquier distribución de \\1"
+  ],
+  [
+    "quest_ach_title",
+    "Misión de \\1"
+  ],
+  [
+    "quest_ach",
+    "Completa la misión de desbloqueo de \\1"
+  ],
+  [
+    "achieved_with",
+    "Conseguido con \\1 (\\2)"
+  ],
+  [
+    "scorelist_score",
+    "PUNTUACIÓN     \\1"
+  ],
+  [
+    "scorelist_sector",
+    "SECTOR    \\1"
+  ],
+  [
+    "gameover_score",
+    "PUNTUACIÓN: \\1"
+  ],
+  [
+    "welcome_hangar_pc",
+    "¡Te damos la bienvenida al hangar de la Federación!\\n\\nAquí puedes elegir tu nave, ponerle nombre y nombrar a tu tripulación. Por ahora solo tienes disponible el Cernícalo, pero desbloquearás más a medida que juegues.\\n\\nPuedes cambiar la dificultad en la esquina superior derecha. Si estás empezando, quizá te convenga probar primero en Fácil."
+  ],
+  [
+    "welcome_hangar_ipad",
+    "¡Te damos la bienvenida al hangar de la Federación!\\n\\nAquí puedes elegir tu nave, ponerle nombre y nombrar a tu tripulación. Por ahora solo tienes disponible el Cernícalo, pero desbloquearás más a medida que juegues.\\n\\nPuedes cambiar la dificultad en el lado derecho de la pantalla. Si estás empezando, quizá te convenga probar primero en Fácil."
+  ],
+  [
+    "tutorial_list_open",
+    "¡Desbloqueaste una nueva nave!\\n\\nHaz clic en el botón LISTA para ver tus naves y descubrir cómo desbloquear más."
+  ],
+  [
+    "list_tutorial_2",
+    "Tienes dos opciones para desbloquear una nueva nave:\\n\\nEncontrar y completar una misión única dentro del juego. Suelen comenzar en los sectores de «mundos natales».\\n\\nTambién puedes terminar el juego con la nave anterior de la lista para desbloquear la siguiente.\\n\\n¡Pasa el cursor sobre cualquier nave para ver más detalles!"
+  ],
+  [
+    "list_tutorial_2_ipad",
+    "Tienes dos opciones para desbloquear una nueva nave:\\n\\nEncontrar y completar una misión única dentro del juego. Suelen comenzar en los sectores de «mundos natales».\\n\\nTambién puedes terminar el juego con la nave anterior de la lista para desbloquear la siguiente.\\n\\n¡Toca cualquier nave para ver más detalles!"
+  ],
+  [
+    "hangar_advanced_warning",
+    "ACTIVA EL CONTENIDO DE ADVANCED\\nEDITION PARA ACCEDER"
+  ],
+  [
+    "normal_text",
+    "Recompensas de chatarra y enemigos normales.\\n\\nTu puntuación recibe un aumento del 25 por ciento."
+  ],
+  [
+    "hard_text",
+    "Menos chatarra como recompensa y enemigos más difíciles.\\n\\nTu puntuación recibe un aumento del 50 por ciento."
+  ],
+  [
+    "ship_unlock_victory",
+    "Derrota a la nave insignia con cualquier distribución de \\1 para desbloquear \\2"
+  ],
+  [
+    "ship_unlock_sector5",
+    "Llega al sector cinco con cualquier distribución de \\1 para desbloquear \\2"
+  ],
+  [
+    "alt_unlock",
+    "Desbloqueo alternativo: \\1"
+  ],
+  [
+    "alt_unlock_victory",
+    "Derrota a la nave insignia con cualquier distribución de \\1"
+  ],
+  [
+    "alt_unlock_victory_locked",
+    "Derrota a la nave insignia con cualquier distribución de \\1 (sin desbloquear)"
+  ],
+  [
+    "button_autofire_ipad",
+    "DISPARO\\nAUTO."
+  ]
+]

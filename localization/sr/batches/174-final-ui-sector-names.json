@@ -1,0 +1,230 @@
+[
+  [
+    "keep_screen",
+    "Задржи подешавање екрана"
+  ],
+  [
+    "revert_screen",
+    "Врати подешавање екрана и изађи"
+  ],
+  [
+    "mind_blocked_shield",
+    "Контрола ума није могућа кроз суперштитове."
+  ],
+  [
+    "mind_blocked_blackout",
+    "Контрола ума није могућа у просторијама у којима не можете да откријете живот."
+  ],
+  [
+    "rename",
+    "Притисните ENTER или ESCAPE да потврдите име."
+  ],
+  [
+    "stations_saved",
+    "Радна места сачувана!"
+  ],
+  [
+    "no_stations",
+    "Нема сачуваних радних места!"
+  ],
+  [
+    "return_stations",
+    "Вратите се на радна места!"
+  ],
+  [
+    "nameless_one",
+    "Безимена особа"
+  ],
+  [
+    "game_center",
+    "Чекање на Game Center"
+  ],
+  [
+    "game_center_slow",
+    "Ако Game Center не одговара, можете га онемогућити на страници FTL у апликацији Подешавања."
+  ],
+  [
+    "game_center_disabled",
+    "Напомена: Подршка за Game Center је онемогућена."
+  ],
+  [
+    "default_dead_crew",
+    "Недостајаће вам та особа из посаде."
+  ],
+  [
+    "first_run_tip_pc",
+    "САВЕТ: Отворите мени игре притиском на ESCAPE. Одатле можете почети изнова или променити опције."
+  ],
+  [
+    "first_run_tip_ipad",
+    "САВЕТ: Отворите мени игре додиром на дугме ОПЦИЈЕ у горњем десном углу екрана. Одатле можете почети изнова или променити опције."
+  ],
+  [
+    "demo_locked",
+    "Није доступно у FTL демо верзији"
+  ],
+  [
+    "tutorial_extra_crew_1",
+    "Том"
+  ],
+  [
+    "tutorial_extra_crew_2",
+    "Мона"
+  ],
+  [
+    "loading",
+    "УЧИТАВАЊЕ"
+  ],
+  [
+    "sectorname_STANDARD_SPACE",
+    "Простор Федерације"
+  ],
+  [
+    "sectorname_FINAL",
+    "Последње упориште"
+  ],
+  [
+    "sectorname_CIVILIAN_SECTOR",
+    "Цивилни сектор"
+  ],
+  [
+    "sectorname_ENGI_SECTOR",
+    "Сектор под контролом енџија"
+  ],
+  [
+    "sectorname_ENGI_HOME",
+    "Матични светови енџија"
+  ],
+  [
+    "sectorname_PIRATE_SECTOR",
+    "Сектор под контролом пирата"
+  ],
+  [
+    "sectorname_REBEL_SECTOR",
+    "Сектор под контролом побуњеника"
+  ],
+  [
+    "sectorname_REBEL_SECTOR_MINIBOSS",
+    "Побуњеничко упориште"
+  ],
+  [
+    "sectorname_MANTIS_SECTOR",
+    "Сектор под контролом богомољаца"
+  ],
+  [
+    "sectorname_MANTIS_HOME",
+    "Матични светови богомољаца"
+  ],
+  [
+    "sectorname_NEBULA_SECTOR",
+    "Неистражена маглина"
+  ],
+  [
+    "sectorname_SLUG_SECTOR",
+    "Маглина под контролом голаћа"
+  ],
+  [
+    "sectorname_SLUG_HOME",
+    "Матична маглина голаћа"
+  ],
+  [
+    "sectorname_ZOLTAN_SECTOR",
+    "Сектор под контролом Золтана"
+  ],
+  [
+    "sectorname_ZOLTAN_HOME",
+    "Матични светови Золтана"
+  ],
+  [
+    "sectorname_ROCK_SECTOR",
+    "Сектор под контролом камењака"
+  ],
+  [
+    "sectorname_ROCK_HOME",
+    "Матични светови камењака"
+  ],
+  [
+    "sectorname_CRYSTAL_HOME",
+    "Скривени кристални светови"
+  ],
+  [
+    "sectorname_LANIUS_SECTOR",
+    "Напуштени сектор"
+  ],
+  [
+    "sectorname_short_STANDARD_SPACE",
+    "Простор Федерације"
+  ],
+  [
+    "sectorname_short_FINAL",
+    "Последње упориште"
+  ],
+  [
+    "sectorname_short_CIVILIAN_SECTOR",
+    "Цивилни сектор"
+  ],
+  [
+    "sectorname_short_ENGI_SECTOR",
+    "Под контролом енџија"
+  ],
+  [
+    "sectorname_short_ENGI_HOME",
+    "Матични светови енџија"
+  ],
+  [
+    "sectorname_short_PIRATE_SECTOR",
+    "Под контролом пирата"
+  ],
+  [
+    "sectorname_short_REBEL_SECTOR",
+    "Под контролом побуњеника"
+  ],
+  [
+    "sectorname_short_REBEL_SECTOR_MINIBOSS",
+    "Побуњеничко упориште"
+  ],
+  [
+    "sectorname_short_MANTIS_SECTOR",
+    "Под контролом богомољаца"
+  ],
+  [
+    "sectorname_short_MANTIS_HOME",
+    "Матични светови богомољаца"
+  ],
+  [
+    "sectorname_short_NEBULA_SECTOR",
+    "Неистражена маглина"
+  ],
+  [
+    "sectorname_short_SLUG_SECTOR",
+    "Маглина под контролом голаћа"
+  ],
+  [
+    "sectorname_short_SLUG_HOME",
+    "Матична маглина голаћа"
+  ],
+  [
+    "sectorname_short_ZOLTAN_SECTOR",
+    "Под контролом Золтана"
+  ],
+  [
+    "sectorname_short_ZOLTAN_HOME",
+    "Матични светови Золтана"
+  ],
+  [
+    "sectorname_short_ROCK_SECTOR",
+    "Под контролом камењака"
+  ],
+  [
+    "sectorname_short_ROCK_HOME",
+    "Матични светови камењака"
+  ],
+  [
+    "sectorname_short_CRYSTAL_HOME",
+    "Скривени кристални светови"
+  ],
+  [
+    "sectorname_short_LANIUS_SECTOR",
+    "Напуштени сектор"
+  ]
+]

@@ -1,0 +1,206 @@
+[
+  [
+    "tooltip_hacking",
+    "Udukuzi: Fungia chumba cha mfumo huku ukivuruga mfumo na kuwaduwaza wahudumu kwa vipindi."
+  ],
+  [
+    "tooltip_oxygen_enemy",
+    "Oksijeni: Hujaza upya akiba ya oksijeni ya meli ya adui."
+  ],
+  [
+    "tooltip_doors_enemy",
+    "Milango: Huwezesha milango ya kuzuia milipuko ya adui kufanya kazi, ikichelewesha mwendo wa wavamizi."
+  ],
+  [
+    "tooltip_shields_enemy",
+    "Ngao: Huzipatia nguvu ngao za adui zinazozuia risasi."
+  ],
+  [
+    "tooltip_pilot_enemy",
+    "Uendeshaji: Ukiwa unafanya kazi na una mhudumu, adui anaweza kukwepa risasi zako."
+  ],
+  [
+    "tooltip_engines_enemy",
+    "Injini: Huchaji Injini ya FTL ya adui na kuwezesha ukwepaji."
+  ],
+  [
+    "tooltip_sensors_enemy",
+    "Vihisi: Havina kazi kwa adui."
+  ],
+  [
+    "tooltip_medbay_enemy",
+    "Chumba cha Matibabu: Huwaponya wahudumu wa adui."
+  ],
+  [
+    "tooltip_weapons_enemy",
+    "Silaha: Huzipatia umeme silaha za adui."
+  ],
+  [
+    "tooltip_weapons_touch_enemy",
+    "Silaha: Huzipatia umeme silaha za adui. Uangamize mfumo kuzuia kufyatua."
+  ],
+  [
+    "tooltip_drones_enemy",
+    "Droni: Huzipatia umeme droni za adui. Uangamize mfumo kuzizima."
+  ],
+  [
+    "tooltip_teleporter_enemy",
+    "Kisafirishaji cha Papo Hapo: Adui hukitumia kuwasafirisha wavamizi papo hapo hadi melini mwako."
+  ],
+  [
+    "tooltip_cloaking_enemy",
+    "Kujificha: Kunapotumiwa, silaha zako haziwezi kuchaji na ukwepaji wa adui huongezeka kwa 60."
+  ],
+  [
+    "tooltip_artillery_enemy",
+    "Mzinga: Huipa umeme silaha moja yenye nguvu."
+  ],
+  [
+    "tooltip_battery_enemy",
+    "Betri: Humpa adui umeme wa muda."
+  ],
+  [
+    "tooltip_clonebay_enemy",
+    "Chumba cha Kuunda Nakala Hai: Kitaunda kiotomatiki nakala hai za wahudumu wowote unaowaua, na kuwafufua wapigane tena!"
+  ],
+  [
+    "tooltip_mind_enemy",
+    "Udhibiti wa Akili: Humwezesha adui kuwadhibiti wahudumu wako kwa muda. Uangamize mfumo kuzuia hili."
+  ],
+  [
+    "tooltip_hacking_enemy",
+    "Udukuzi: Hutuma droni ya udukuzi inayoweza kuzima mfumo kwa muda."
+  ],
+  [
+    "tooltip_hull",
+    "Uimara wa sasa wa ganda. Ukishuka hadi sifuri, meli inaangamizwa."
+  ],
+  [
+    "tooltip_droneCount",
+    "Idadi ya Vipuri vya Droni. Kutumia Droni hutumia Kipuri kimoja cha Droni."
+  ],
+  [
+    "tooltip_fuelCount",
+    "Kiasi cha mafuta. Kila mruko hutumia kipimo kimoja cha mafuta."
+  ],
+  [
+    "tooltip_missileCount",
+    "Idadi ya Makombora. Baadhi ya silaha hutumia Kombora moja zinapofyatuliwa."
+  ],
+  [
+    "tooltip_scrapCount",
+    "Jumla ya sasa ya vyuma chakavu"
+  ],
+  [
+    "tooltip_FTLButton",
+    "Hufungua ramani ya nyota kuchagua mahali pa kurukia."
+  ],
+  [
+    "tooltip_jump_noPiloting",
+    "Mfumo wako wa Uendeshaji lazima uwe unafanya kazi ili Kuruka."
+  ],
+  [
+    "tooltip_jump_noCrew",
+    "Lazima uwe na mhudumu kwenye Mfumo wa Uendeshaji ili Kuruka."
+  ],
+  [
+    "tooltip_jump_noEngines",
+    "Mfumo wako wa Injini lazima uwe unafanya kazi ili Kuruka."
+  ],
+  [
+    "tooltip_jump_noFuel",
+    "Huwezi kuruka ukiwa umeishiwa mafuta."
+  ],
+  [
+    "tooltip_shieldDisplay",
+    "Hali ya sasa ya ngao."
+  ],
+  [
+    "tooltip_evadeDisplay",
+    "Ukwepaji: Uwezekano kwa asilimia wa risasi zinazokuja kukosa meli yako. Huamuliwa na Kiwango cha Umeme wa Injini zako."
+  ],
+  [
+    "tooltip_oxygenDisplay",
+    "Oksijeni: Kiwango cha wastani cha oksijeni melini mwako. Wahudumu wengi wanahitaji oksijeni kuishi. Mfumo wako wa Oksijeni utaijaza upya ukiwa na umeme."
+  ],
+  [
+    "tooltip_energyShieldDisplay",
+    "Ngao ya Nishati ya Zoltan: Itazuia kabisa uharibifu unaokuja kutoka kwa silaha ya aina yoyote."
+  ],
+  [
+    "tooltip_asteroids",
+    "Uko katika eneo la asteroidi. Asteroidi zitapiga meli yako kwa vipindi."
+  ],
+  [
+    "tooltip_sun",
+    "Uko karibu mno na nyota. Milipuko ya jua itawasha moto melini. Ngao zitapunguza athari hiyo."
+  ],
+  [
+    "tooltip_nebula",
+    "Uko ndani ya nebula. Vihisi vyako havitafanya kazi, lakini kundi la meli za Waasi litasonga kuelekea kwako polepole zaidi."
+  ],
+  [
+    "tooltip_storm",
+    "Sehemu hii ya nebula ina dhoruba ya plasma. Reakta yako kuu inaweza kufanya kazi kwa nusu ya uwezo wake tu."
+  ],
+  [
+    "tooltip_pulsar",
+    "Uko karibu na pulsari. Mawimbi ya nishati ya sumakuumeme ya mara kwa mara yatavuruga mifumo yako."
+  ],
+  [
+    "tooltip_PDS_FLEET",
+    "Mizinga ya Kupambana na Meli ya Kundi la Meli inakulenga."
+  ],
+  [
+    "tooltip_PDS_PLAYER",
+    "Mizinga ya Kupambana na Meli iliyoko sayarini inakulenga."
+  ],
+  [
+    "tooltip_PDS_ENEMY",
+    "Mizinga ya Kupambana na Meli iliyoko sayarini inawalenga maadui zako."
+  ],
+  [
+    "tooltip_PDS_ALL",
+    "Mizinga ya Kupambana na Meli iliyoko sayarini inazifyatulia meli zote za eneo hili."
+  ],
+  [
+    "tooltip_map_wait",
+    "Subiri msaada ufike."
+  ],
+  [
+    "tooltip_map_distress",
+    "Kuwasha au kuzima kinara cha kuomba msaada kunaweza kuongeza uwezekano wa kupatikana, lakini haijulikani nani atakupata kwanza."
+  ],
+  [
+    "tooltip_rename",
+    "Bofya kubadilisha jina"
+  ],
+  [
+    "tooltip_subsystems",
+    "Mifumo saidizi hupata umeme bila gharama mradi inafanya kazi."
+  ],
+  [
+    "tutorial_SHIP_INTRO_1",
+    "Meli yako, Kestrel, ndiyo kitovu cha mwonekano wa kawaida wa mchezo."
+  ],
+  [
+    "tutorial_DAMAGE_SYSTEM_6",
+    "Sasa kwa kuwa injini zako zimekarabatiwa na moto umezimwa, tunapaswa kufanya mruko wa FTL hadi mahali panapofuata. Kama kwa sasa huna rubani, labda unapaswa kumtuma mhudumu kwenye usukani."
+  ],
+  [
+    "tutorial_UPGRADES_1_2_PC",
+    "BOFYA KUSHOTO kwenye mfumo wako wa Silaha kuuboresha. Kisha bofya KUBALI kufunga maboresho."
+  ],
+  [
+    "MACOSX_INIT_ERROR_TEXT",
+    "%s haikuweza kuanza."
+  ],
+  [
+    "MACOSX_ERROR_TITLE",
+    "Hitilafu"
+  ],
+  [
+    "MACOSX_FRIENDLY_ERROR_TITLE",
+    "Samahani!"
+  ]
+]

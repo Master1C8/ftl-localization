@@ -1,0 +1,182 @@
+[
+  [
+    "name_Envoy",
+    "Mjumbe"
+  ],
+  [
+    "text_REBEL_1",
+    "Meli yako inapigiwa mawasiliano. \"Hatimaye tumekupata. Jiandae kufa!\""
+  ],
+  [
+    "text_REBEL_10",
+    "Meli ya Waasi inalinda kinara hiki. Unaamuru ifuatiliwe na kujiandaa kuangusha nyingine moja."
+  ],
+  [
+    "text_REBEL_2",
+    "Meli ndogo ya Waasi imetia nanga kwenye kituo kidogo. Unajaribu kujificha lakini inakuona. Zipatie umeme silaha!"
+  ],
+  [
+    "text_REBEL_3",
+    "Meli ya Waasi imekuwa ikifanya doria katika eneo hili. Mara tu unapofika, inaanza shambulio lake."
+  ],
+  [
+    "text_REBEL_4",
+    "Meli ya Waasi inawasiliana nawe: \"Wachafu wa Shirikisho! Tumesubiri hili kwa muda mrefu!\""
+  ],
+  [
+    "text_REBEL_5",
+    "Unapokea ujumbe: \"Samahani mkuu, hatuna kinyongo nawe, lakini tunafuata amri.\" Silaha za meli ya Waasi zinajiandaa kufyatua."
+  ],
+  [
+    "text_REBEL_6",
+    "Unapoiona meli ya Waasi nyuma ya kinara, umechelewa sana kuepuka pambano."
+  ],
+  [
+    "text_REBEL_7",
+    "Meli ya Waasi inawasiliana nawe. \"Hatukupigana vita ili kuruhusu meli moja ya Shirikisho ivunje ndoto zetu za galaksi bora!\" Anaelekeza silaha kwenye shabaha."
+  ],
+  [
+    "text_REBEL_8",
+    "Meli ya Waasi inakaribia kwa tahadhari. \"Mimi binafsi,\" anasema kapteni, \"ningebaki na Shirikisho. Lakini mimi ni mwanajeshi, mkuu, na sifai kitu bila vita vya kupigana. Washa ngao zako!\""
+  ],
+  [
+    "text_REBEL_9",
+    "Meli ya Waasi inawasiliana nawe: \"Uasi utakapokamilika, utaona ulimwengu salama zaidi tunaouleta. Naam, hutaona, lakini unaelewa tunachomaanisha.\" Wanatayarisha silaha."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_deadCrew_text",
+    "Unaanza kuchukua vifaa kutoka kwenye meli yao, na hupati chochote kinachoonyesha kwamba walikuwa kwenye misheni nyingine yoyote isipokuwa ya amani. Labda uliharakisha mno."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_destroyed_text",
+    "Unajikuta ukihisi hatia kiasi unapotafuta kati ya mabaki. Pengine ulikuwa mtego... sivyo?"
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c1_choice",
+    "Waangamize kabisa."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c1_text",
+    "Unaendeleza shambulio."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c2_choice",
+    "Waache waende."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c2_text",
+    "Unazima umeme wa silaha zako, na baada ya muda meli inaondoka polepole kwa shida. Wanakataa mawasiliano yote. Unajikuta ukihisi hatia kiasi."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_text",
+    "Ni wazi kwamba hawapigani kujitetea. Una hakika unataka kuwaangamiza?"
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK2_destroyed_text",
+    "Unamshinda aliyekushambulia, lakini meli ya amani imeruka kuondoka wakati wa vurugu."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c1_choice",
+    "Shambulia."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c1_text",
+    "Unazipatia umeme silaha zako na kujiandaa kupigana."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_c1_choice",
+    "Galaksi ni kubwa sana; mnaweza kupata nafasi ya kuendeleza maadili yenu kwingine bila kusababisha maangamizi haya."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_c1_text",
+    "\"Hapana! Hatutafukuzwa hadi pembezoni mwa anga kwa sababu tu hatuendani na 'maadili yenu ya Shirikisho'!\" Wanashambulia."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_c2_choice",
+    "Maendeleo ya kweli yanaweza kufikiwa tu bila kumwaga damu."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_c2_text",
+    "Ghafla dalili zote za meli ya Waasi zinatoweka, na kundi la meli za Zoltan linaonekana kuizunguka meli yako. Kapteni wa meli uliyokutana nayo awali anajitokeza ghafla kwenye daraja lako la kuongozea meli."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_choice",
+    "\"Labda tunaweza kupatanisha maadili yetu bila vita?\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_text",
+    "\"Maadili yetu yanatofautiana mno kuweza kupatanishwa kwa urahisi hivyo. Unafikiri hili linaweza kuisha kwa njia yoyote isipokuwa vita?\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c2_choice",
+    "\"Jisalimisheni. Maangamizi yenu ya mwisho hayaepukiki. Tumeacha makumi ya meli za Waasi zikiwa zimeangamizwa nyuma yetu.\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c2_text",
+    "Wanazima mawasiliano na kuanza kupigana mara moja."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c3_choice",
+    "\"Uasi wenu unasababisha vifo vya mamilioni. Imani zenu zinaigawanya galaksi. Umoja ndiyo njia pekee!\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c3_text",
+    "\"Binadamu wanachukuliwa kuwa 'sawa' na jamii za ulimwengu mwingine katika Shirikisho dhaifu. Kutoa kafara maisha ya MABILIONI ya viumbe wa jamii nyingine au binadamu kunahalalika ikiwa kunamaanisha tutafikia uwezo wetu kamili!\" Wanashambulia."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_choice",
+    "Jaribu kuwasiliana nao."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_text",
+    "Wanafungua mawasiliano: \"Siwezi kuwaza jambo lolote unaloweza kusema litakalokuokoa. Uasi lazima uwaangamize wale ambao bado ni waaminifu kwa Shirikisho lililopitwa na wakati.\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_text",
+    "Unafika mahali palipotajwa na Zoltan wapenda amani, lakini kitu pekee kilicho karibu ni meli ya Waasi, inayokaribia kwa kasi! \"Tumekupata! Hutoroka wakati huu!\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_ATTACK_1_text",
+    "Unachaji silaha zako; hili halitahitaji juhudi nyingi."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_ATTACK_2_text",
+    "Unapojiandaa tu kushambulia, unagundua alama ya mruko karibu. Meli ya ulinzi ya Zoltan inakuja kuwasaidia!"
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_REWARD_1_text",
+    "\"Ingawa mbinu zako ni duni na kwa hakika hazina ufanisi, ni wazi kwamba ulitafakari kwa dhati mkutano wetu wa awali. Ikiwa meli yako inawakilisha utayari wa Shirikisho kubadilika, tutafanya tuwezalo kusaidia katika mapambano yao. Teknolojia hii inapaswa kusaidia jitihada zako.\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_REWARD_2_text",
+    "\"Ingawa mbinu zako ni duni na kwa hakika hazina ufanisi, ni wazi kwamba ulitafakari kwa dhati mkutano wetu wa awali. Ikiwa meli yako inawakilisha utayari wa Shirikisho kubadilika, tutafanya tuwezalo kusaidia katika mapambano yao. Mimi mwenyewe nitasaidia.\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c1_choice",
+    "Washambulie."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c2_c1_text",
+    "Wanamalizia: \"Tafadhali, eneza ujumbe wa mwanga wa maarifa kwa wale ambao hawajausikia. Ukishafanya hivyo, wasiliana na ndugu zetu.\" Wanatuma viwianishi vya hao wanaowaita \"ndugu zetu\"."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c2_choice",
+    "Wasikilize hadi wamalize."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c2_text",
+    "Wanaendelea. \"Tunauchukulia ukimya wako kama kutafakari kwa hamu ya kujua.\" Wanazungumza kwa kirefu kuhusu amani na maelewano, lakini ama akili yako rahisi haiwezi kuelewa au yote ni upuuzi."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c3_choice",
+    "Ondoka."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c3_text",
+    "Galaksi iko vitani; hakuna muda wa mazungumzo ya amani. Huijibu miito yao na unachaji injini ya kuruka."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_text",
+    "Meli ya usafiri ya Zoltan isiyo na silaha inasonga polepole kuelekea kwenye kinara cha hapa. Wanawasiliana nawe: \"Huu ni ujumbe wa amani wa Zoltan. Hatuna silaha wala ngao na tunategemea huruma ya wengine kufikisha ujumbe wetu.\""
+  ]
+]

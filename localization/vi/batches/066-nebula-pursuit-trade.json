@@ -1,0 +1,334 @@
+[
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_CLOAK_1_text",
+    "Bạn lẻn qua con tàu thành công và vào trạm mà không bị phát hiện."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_CLOAK_2_text",
+    "Bạn cố lẻn qua tàu tự động nhưng nó nhanh chóng quay lại tấn công!"
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_HACK_1_text",
+    "Bạn xâm nhập thành công vào hệ thống trạm và cắt kết nối với tàu tự động. Bạn vào trạm mà không bị phát hiện."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_HACK_2_text",
+    "Bạn cử một drone đi xâm nhập hệ thống trạm, nhưng tàu tự động phát hiện ra và quay lại tấn công!"
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c1_choice",
+    "Tấn công tàu tự động để tiếp cận trạm."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c2_choice",
+    "Tránh khiêu khích con tàu."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c3_choice",
+    "(Tàng Hình) Thử bí mật tiếp cận trạm không gian."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c4_choice",
+    "(Tàng Hình Cải Tiến) Dùng khả năng tàng hình để tiếp cận trạm không gian."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c4_text",
+    "Bạn lẻn qua con tàu thành công và vào trạm mà không bị phát hiện."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c5_choice",
+    "(Xâm Nhập) Thử xâm nhập hệ thống trạm để ngăn báo động."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c6_choice",
+    "(Xâm Nhập Cải Tiến) Xâm nhập hệ thống trạm để ngăn báo động."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_c6_text",
+    "Bạn xâm nhập thành công vào hệ thống trạm và cắt kết nối với tàu tự động, vào trạm mà hoàn toàn không bị phát hiện."
+  ],
+  [
+    "event_NEBULA_AUTO_DEFENSE_ITEM_text",
+    "Một tàu tự động tiên tiến của Quân Nổi Dậy đang đóng gần một trạm không gian nhỏ của chúng. Tuy nhiên, khi cảm biến không hoạt động, không thể biết bên trong trạm có gì."
+  ],
+  [
+    "event_NEBULA_AUTO_WARNING_text",
+    "Có vẻ một tàu trinh sát tự động của Quân Nổi Dậy đã được bố trí trong tinh vân để báo động khi bạn đi qua."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_LIST2_1_text",
+    "Radar cục bộ chập chờn, thỉnh thoảng hiện dấu hiệu của một vật thể lớn trong các đám mây gần đó. Tuy vậy, như thế cũng đủ để xác định tọa độ và bạn tìm thấy con tàu... một bộ vỏ trống rỗng, mọi linh kiện còn hoạt động đã bị tháo đi từ lâu."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_LIST2_2_text",
+    "Bạn lần theo các dấu vết mờ nhạt và tìm thấy họ đang trôi không quá xa trong tinh vân. Vui mừng vì được đồng minh tìm thấy, họ lên tàu bạn, bỏ lại con tàu hư hỏng của mình."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_LIST_1_text",
+    "Cuộc tìm kiếm của bạn vô vọng. Cảm biến không thể phát hiện được gì trong tinh vân."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_LIST_2_text",
+    "Trong khi tìm kiếm vô ích giữa tinh vân, bạn tình cờ gặp tàu Quân Nổi Dậy mà những người trung thành với Liên Bang có lẽ đang trốn tránh. Bạn chuẩn bị chiến đấu."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_LIST_3_text",
+    "Bạn may mắn tìm thấy họ đang trôi không quá sâu trong tinh vân. Vui mừng vì được đồng minh tìm thấy, họ lên tàu bạn, bỏ lại con tàu hư hỏng của mình."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_c1_choice",
+    "Cố đi theo và giúp họ."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_c2_choice",
+    "Giữ vị trí; họ có thể tự lo."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_c3_choice",
+    "(Máy Dịch Chuyển Thủy Thủ Đoàn) Dùng máy dịch chuyển khóa vào dấu hiệu sự sống của họ."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_c3_text",
+    "Bạn dịch chuyển thủy thủ đoàn Liên Bang lên tàu. Một thành viên vui vẻ gia nhập thủy thủ đoàn của bạn, số còn lại chờ được đưa xuống trạm tiếp theo."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_c4_choice",
+    "(Máy Quét Tầm Xa) Tăng điện cho cảm biến và thử theo dấu họ."
+  ],
+  [
+    "event_NEBULA_LOST_SHIP_text",
+    "Một tàu Liên Bang bị hư hỏng nặng đang ẩn trong tinh vân tại điểm hiệu này. Trước khi bạn kịp liên lạc, họ đã khuất vào tinh vân."
+  ],
+  [
+    "event_NEBULA_MANTIS_CHOICE_c1_choice",
+    "Sẽ không có lần sau đâu. Khai hỏa!"
+  ],
+  [
+    "event_NEBULA_MANTIS_CHOICE_c2_choice",
+    "Nơi này đã đủ nguy hiểm rồi. Đi tiếp."
+  ],
+  [
+    "event_NEBULA_MANTIS_CHOICE_text",
+    "Mò mẫm di chuyển trong màn sương, bạn gần như va thân tàu vào một tàu Bọ Ngựa. Chúng gọi cho bạn: \"Hừ! Bỏ qua vi phạm lần này. Tinh vân, rất nguy hiểm. Lần sau, loài Người chết hết.\""
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c1_choice",
+    "Tấn công tàu hải tặc."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c1_text",
+    "Bạn cấp điện cho vũ khí và tiến đến giao chiến."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c2_choice",
+    "Bỏ qua con tàu."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c2_text",
+    "Một lúc sau, nó nhảy đi."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c3_c1_choice",
+    "Nhận khoản hối lộ của chúng."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c3_c2_choice",
+    "Bỏ qua lời hối lộ và tấn công."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c3_choice",
+    "(Vũ Khí) Kích hoạt vũ khí tiên tiến để đe dọa."
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_c3_text",
+    "Chúng gọi cho bạn: \"Không cần phải gây hấn đâu... Có lẽ thứ này sẽ thuyết phục các vị nhắm mắt làm ngơ?\""
+  ],
+  [
+    "event_NEBULA_PIRATE_SMUGGLE_text",
+    "Một tàu hải tặc đến ngay sau bạn. Thấy nó cố tránh tàu mình, bạn đoán đó là tàu buôn lậu đang tìm cách tránh các điểm hiệu."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_LIST_1_text",
+    "Bạn lần theo các vệt hơi và lướt đến ngay phía sau chúng, vũ khí sẵn sàng khai hỏa."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_LIST_2_text",
+    "Không có cảm biến, bạn không thể duy trì khóa mục tiêu lâu. Quân Nổi Dậy lẩn thoát."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_LIST_3_text",
+    "Bạn lạc hướng trong tinh vân và hoàn toàn mất phương hướng. Phải mất một lúc mới trở lại được điểm hiệu. Có lẽ hạm đội đã kịp tiến gần hơn đến vị trí của bạn."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c1_choice",
+    "Tiếp tục ẩn mình."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c1_text",
+    "Bạn cố tránh lọt vào tầm mắt chúng. Bạn không nghĩ chúng đã thấy mình."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c2_choice",
+    "Chuẩn bị truy đuổi chúng!"
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c3_choice",
+    "(Cảm Biến Nâng Cao) Thử theo dấu chúng trong lúc tiến đến giao chiến."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c3_text",
+    "Vừa thấy bạn, chúng lập tức bỏ chạy. Bạn vắt kiệt khả năng của các cảm biến đang trục trặc và theo dấu chúng đủ lâu để lọt vào tầm bắn."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c4_choice",
+    "(Máy Quét Tầm Xa) Thử theo dấu chúng trong lúc tiến đến giao chiến."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c5_choice",
+    "(Máy Quét Dạng Sống) Dùng dấu hiệu sự sống của chúng để bám theo."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_c5_text",
+    "Khả năng theo dấu sự sống trong tinh vân của thiết bị bổ trợ tỏ ra hữu ích. Bạn đuổi kịp con tàu và chuẩn bị chiến đấu."
+  ],
+  [
+    "event_NEBULA_REBEL_CHASE_text",
+    "Bạn trông thấy một tàu Quân Nổi Dậy trong tinh vân phía trước và tránh radar của chúng. Thử giao chiến chứ?"
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_1_c1_choice",
+    "Chuẩn bị chiến đấu."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_1_c2_choice",
+    "(Động Cơ) Cấp điện tối đa cho động cơ để chạy thoát chúng."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_1_c2_text",
+    "Động cơ mạnh giúp bạn bỏ xa con tàu và cuối cùng cắt đuôi nó trong tinh vân."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_1_text",
+    "Bạn lập tức lẩn sâu hơn vào các đám mây, nhưng chưa đủ nhanh. Tàu Quân Nổi Dậy trông thấy bạn và tiến đến giao chiến!"
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_2_text",
+    "Bạn tắt các hệ thống không thiết yếu và lẩn vào đám mây. Con tàu không hề nhận ra bạn."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_LIST_3_text",
+    "Con tàu phát hiện ra bạn và truy đuổi. Sau vài động tác cơ động nhanh, bạn cắt đuôi được những kẻ truy đuổi trong các đám mây. Tuy nhiên, bạn cho rằng chúng đã báo vị trí của mình cho hạm đội."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_c1_choice",
+    "Tấn công con tàu."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_c2_choice",
+    "Cố tiếp tục ẩn mình."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_c3_choice",
+    "(Tàng Hình) Tàng hình để giữ kín vị trí."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_c3_text",
+    "Bạn dùng hệ thống tàng hình để lẩn sâu hơn vào tinh vân mà không bị phát hiện."
+  ],
+  [
+    "event_NEBULA_REBEL_UNDETECTED_text",
+    "Tàu bạn xuất hiện cách điểm hiệu khá xa. Bạn thấy một tàu Quân Nổi Dậy đang chờ gần đó, chắc chắn được bố trí để tìm bạn."
+  ],
+  [
+    "event_NEBULA_ROCK_RACIST_c1_choice",
+    "Rời đi."
+  ],
+  [
+    "event_NEBULA_ROCK_RACIST_c2_choice",
+    "Ghê tởm ư?! Sẵn sàng vũ khí!"
+  ],
+  [
+    "event_NEBULA_ROCK_RACIST_c3_choice",
+    "(Thủy thủ Người Đá) Đề nghị dẫn họ ra khỏi tinh vân."
+  ],
+  [
+    "event_NEBULA_ROCK_RACIST_c3_text",
+    "Người Đá miễn cưỡng chuyển quyền điều khiển lái cho bạn, và bạn dẫn họ đến vùng tinh vân thưa hơn. Họ không biết phải nghĩ sao, nhưng vẫn chuyển cho bạn một ít vật tư."
+  ],
+  [
+    "event_NEBULA_ROCK_RACIST_text",
+    "Một tàu vận tải bọc giáp của Người Đá gần đó có vẻ đã lạc hướng, nhưng khi bạn gọi đến, họ lại nghi ngờ: \"Dù các ngươi là dạng sống nào, chúng ta cũng thấy ghê tởm. Chúng ta không cần giúp đỡ. Đi đi. Ngay.\""
+  ],
+  [
+    "event_NEBULA_TRADER_c1_choice",
+    "Giao dịch."
+  ],
+  [
+    "event_NEBULA_TRADER_c2_choice",
+    "Bỏ qua."
+  ],
+  [
+    "event_NEBULA_TRADER_text",
+    "Khó hiểu vì sao, nhưng điểm hiệu này dường như là một địa điểm du lịch. Một trong các tàu tại trạm nhỏ đang đưa ra một lời chào hàng."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST2_1_c1_choice",
+    "Mua vũ khí."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST2_1_c1_text",
+    "Bạn mua vũ khí và cảm ơn ông ta đã giúp đỡ."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST2_1_c2_choice",
+    "Từ chối."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST2_1_c2_text",
+    "Bạn cảm ơn lời đề nghị của ông ta và chuẩn bị đi tiếp."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST2_1_text",
+    "Sau khi được \"thuyết phục\" giúp đỡ, ông ta hạ giá và mô tả vũ khí. Tuy nhiên, cuối cùng ông ta tỉnh lại và bối rối rút lại mức giảm giá. Rõ ràng ông ta không hiểu vì sao ban đầu mình lại đề nghị như thế."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST2_2_text",
+    "Sau khi được \"thuyết phục\" giúp đỡ, ông ta thản nhiên nói rằng lời chào hàng thực ra là dối trá và họ định tấn công tàu bạn. Đến khi ông ta tỉnh lại, bạn đã chuẩn bị xong con tàu để chiến đấu."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST_1_text",
+    "Bạn chuyển phế liệu và nhận lại một vũ khí. Hy vọng nó đáng tiền."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST_2_c1_choice",
+    "Tấn công con tàu!"
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST_2_c2_choice",
+    "Rút ra một bài học quý giá và đi tiếp."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_LIST_2_text",
+    "Bạn chuyển phế liệu, nhưng ông ta lật lọng. \"Tôi đã bảo nơi này nguy hiểm mà!\""
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_c1_choice",
+    "Bỏ qua con tàu."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_c2_choice",
+    "Tấn công con tàu."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_c3_choice",
+    "Mua một vũ khí chưa biết là gì với giá 45 phế liệu."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_c4_choice",
+    "(Điều Khiển Tâm Trí) Thuyết phục ông ta đưa ra giá hời hơn."
+  ],
+  [
+    "event_NEBULA_WEAPONS_TRADER_text",
+    "Một tay buôn vũ khí chợ đen kể bạn nghe một câu chuyện về những hiểm nguy trong tinh vân trước khi ra sức chào bán hàng."
+  ]
+]

@@ -1,0 +1,202 @@
+[
+  [
+    "event_LANIUS_RESEARCHER_CONTACT_c2_choice",
+    "(Echipaj Lanius) Oferă-le o copie a setului de date al traducătorului tău."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CONTACT_c2_text",
+    "Membrul Lanius al echipajului tău modificase traducătorul navei astfel încât acesta să se îmbunătățească treptat, în timp. Datele adunate din interacțiunile voastre cu specia Lanius le-ar putea fi foarte utile acestor oameni de știință."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CONTACT_c3_choice",
+    "Pleacă."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CONTACT_c3_text",
+    "Le urezi succes și te pregătești de salt."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CONTACT_text",
+    "O navă de cercetare a Federației este andocată la câteva nave Lanius. Îi contactezi și întrebi ce se întâmplă. „Salutări! Încercăm să-i înțelegem pe cei mai noi vizitatori ai regiunii noastre, Lanius, deși nu am făcut prea multe progrese în descifrarea limbii lor.”"
+  ],
+  [
+    "event_LANIUS_ROCK_DISTRESS_END_1_text",
+    "Stâncarii transmit un mesaj tradus stângaci, care pare să exprime ceva despre recunoștință. Apoi efectuează un salt și dispar fără alt cuvânt."
+  ],
+  [
+    "event_LANIUS_ROCK_DISTRESS_END_2_text",
+    "Nava stâncarilor a efectuat un salt și a dispărut în timpul bătăliei, dar a lăsat în urmă o mare parte din cocă și multe piese de schimb, plutind în spațiu. Recuperezi ce poți și te pregătești de salt."
+  ],
+  [
+    "event_LANIUS_ROCK_DISTRESS_c1_choice",
+    "Atacă nava Lanius."
+  ],
+  [
+    "event_LANIUS_ROCK_DISTRESS_c1_text",
+    "Stâncarii au nevoie de ajutorul tău. Țintești nava Lanius și te pregătești cu încrâncenare de bătălie."
+  ],
+  [
+    "event_LANIUS_ROCK_DISTRESS_c2_choice",
+    "Lasă-i pe stâncari în voia sorții."
+  ],
+  [
+    "event_LANIUS_ROCK_DISTRESS_c2_text",
+    "În timp ce te îndepărtezi, motoarele navei stâncarilor explodează, iar tu privești cum nava Lanius se hrănește încet cu rămășițele... și cu echipajul."
+  ],
+  [
+    "event_LANIUS_ROCK_DISTRESS_text",
+    "O baliză de ajutor pulsează slab de pe o navă a stâncarilor din acest sistem... Cei din specia Lanius le extrag material din cocă (și din echipaj), în timp ce laserele și armele sfâșie nava!"
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_LIST_1_text",
+    "Întrebi ce vor, iar traducătorul ciripește răspunsul lor: „Explorare. Evaluare potențial comercial.” Pare să fie o navă comercială care încearcă să stabilească legături cu celelalte specii. Probabil că persoana de pe nava civilă pur și simplu s-a speriat prea tare ca să întrebe. Verifici ce au de vânzare acum."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_LIST_2_text",
+    "Întrebi ce fac aici, dar traducătorul are în mod clar dificultăți cu întrebarea. Ciripește răspunsul lor: „Ștergere... Floral... Propoziție...” Încerci să le lămurești răspunsul, dar fără succes. Atât tu, cât și persoana de la comanda navei Lanius încheiați transmisia cu deznădejde."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_LIST_3_text",
+    "Întrebi ce fac aici, dar traducătorul are în mod clar dificultăți cu întrebarea. Cei din specia Lanius par furioși, fără să poți desluși motivul. Întrerup transmisia și își alimentează armele. Se pare că, până la urmă, tot va trebui să lupți!"
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_c1_choice",
+    "Atacă nava Lanius."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_c1_text",
+    "Nava civilă se retrage în grabă, în timp ce tu tai calea celeilalte nave și îți fixezi armele pe ea. Aceasta se întoarce și se pregătește de luptă."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_c2_choice",
+    "Nu te amesteca."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_c2_text",
+    "Ignori rugămințile navei și o privești fugind în grabă. În mod ciudat, nava Lanius nu face nicio mișcare pentru a o urmări. Te întrebi dacă a reprezentat vreodată cu adevărat o amenințare."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_c3_c1_choice",
+    "Ignoră-i și continuă."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_c3_choice",
+    "Încearcă să contactezi nava Lanius."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_c3_text",
+    "Te apropii de navă fără să activezi armele, iar de pe nava civilă se aude: „Nu vă apropiați! Omorâți-i și gata!”, înainte ca aceasta să se retragă în grabă."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_c4_choice",
+    "(Echipaj Lanius) Încearcă să contactezi nava."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_c4_text",
+    "Membrul echipajului tău deschide un canal de comunicație cu ei. Se pare că fac recunoaștere pentru o breaslă comercială care caută să stabilească legături cu celelalte specii conștiente. Le sugerezi să dedice timp cercetării unor traducătoare mai bune și întrebi dacă au ceva de vânzare în acest moment."
+  ],
+  [
+    "event_LANIUS_SCARED_CIVILIAN_text",
+    "Ajungi la baliză și descoperi o navă civilă care fuge de o navă Lanius singuratică. De pe nava civilă primești mesajul: „Ajutor! Monștrii de metal vin să ne topească nava!” În mod ciudat, nu detectezi semnături de arme active."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_LIST_1_text",
+    "Membrul echipajului tău le contactează nava, întrebând dacă au materiale recuperate în plus. Echipajul lor pare bucuros să împartă."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_LIST_2_text",
+    "Membrul echipajului tău îi contactează, întrebând dacă au fier vechi în plus. Spun că au extrem de puțin și nu pot ceda nimic."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_LIST_3_c1_choice",
+    "Atacă nava."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_LIST_3_c1_text",
+    "Te apropii și îți alimentezi armele. Detectând amenințarea, își întrerup activitatea și se pregătesc de luptă."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_LIST_3_c2_choice",
+    "Pleacă."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_LIST_3_c2_text",
+    "Le ignori tonul batjocoritor și te pregătești de salt."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_LIST_3_text",
+    "Iau în derâdere cererea membrului echipajului tău și rostesc ceva care se traduce prin: „Fă-ți rost de metal pe cont propriu, aliaj de lipit leneș.”"
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_c1_choice",
+    "Atacă nava."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_c1_text",
+    "Te apropii și îți alimentezi armele. Detectând amenințarea, își întrerup activitatea și se pregătesc de luptă."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_c2_choice",
+    "Lasă-i în pace."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_c2_text",
+    "Ignori nava și te pregătești de salt."
+  ],
+  [
+    "event_LANIUS_SOLO_SALVAGE_c3_choice",
+    "(Echipaj Lanius) Cere niște fier vechi."
+  ],
+  [
+    "event_LANIUS_TRADER_LIST_1_text",
+    "După încheierea schimbului, pleacă fără un cuvânt."
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c1_choice",
+    "Acceptă schimbul."
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c2_choice",
+    "Refuză."
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c2_text",
+    "Pleacă fără un cuvânt."
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c3_c1_choice",
+    "Cumpără traducătorul pentru 40 de unități de fier vechi."
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c3_c1_text",
+    "Navele voastre andochează, iar tu ai parte de o surpriză zdravănă când ființa Lanius cu care ai vorbit urcă la bordul navei tale. Se pare că «dispozitivul» cumpărat era una dintre ființele care îți învățaseră limba."
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c3_c2_choice",
+    "Refuză din nou."
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c3_c2_text",
+    "„Nu contează. Acestuia nu-i displace această navă.” Se îndepărtează, iar tu rămâi să te întrebi ce au vrut să spună. Poate că dispozitivul de traducere încă nu a fost perfecționat?"
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c3_choice",
+    "Refuză, dar întreabă despre dispozitivul lor de traducere."
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_c3_text",
+    "„Da. Este de calitate. Nava noastră conține surplus. Doriți cumpărare?”"
+  ],
+  [
+    "event_LANIUS_TRADER_TRANSLATOR_text",
+    "Un comerciant Lanius pare să aibă un traducător mult îmbunătățit, deoarece îi înțelegi clar mesajul. „Conținut metalic mai mult decât suficient. Nava voastră dorește să schimbe resurse pe surplusul nostru de metal?”"
+  ],
+  [
+    "ship_LANIUS_CIVILIAN_deadCrew_text",
+    "Nu se mai detectează semne de viață pe nava Lanius. Te grăbești să contactezi nava civilă."
+  ],
+  [
+    "ship_LANIUS_CIVILIAN_destroyed_c1_choice",
+    "Contactează nava civilă."
+  ]
+]

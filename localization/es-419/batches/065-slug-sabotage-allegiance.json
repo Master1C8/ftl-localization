@@ -1,0 +1,262 @@
+[
+  [
+    "event_BATTLEFIELD_INVESTIGAGE_1_text",
+    "Mientras investigas el campo de batalla, los restos a la deriva golpean tu nave sin cesar. Al no detectar nada de interés, decides no arriesgar más daños al casco y te preparas para saltar."
+  ],
+  [
+    "event_BATTLEFIELD_INVESTIGAGE_2_text",
+    "Los restos van a la deriva más rápido de lo que parecía. Apenas logras evitar que golpeen tu nave; al no detectar nada de interés, decides no arriesgarla y te preparas para saltar."
+  ],
+  [
+    "event_BATTLEFIELD_INVESTIGAGE_5_c1_choice",
+    "Ayudar a quien sobrevive."
+  ],
+  [
+    "event_BATTLEFIELD_INVESTIGAGE_5_c2_choice",
+    "Abandonar el campo de batalla antes de que lleguen otras naves."
+  ],
+  [
+    "event_BATTLEFIELD_INVESTIGAGE_5_text",
+    "Avistas una forma de vida que flota entre los restos."
+  ],
+  [
+    "event_NEBULA_BATTLEFIELD_c1_c1_choice",
+    "Ayudar a quien sobrevive."
+  ],
+  [
+    "event_NEBULA_BATTLEFIELD_c1_c2_choice",
+    "Abandonar el campo de batalla antes de que lleguen otras naves."
+  ],
+  [
+    "event_NEBULA_BATTLEFIELD_c1_choice",
+    "(Tripulante babosa) Pedirle a tu tripulante babosa que busque supervivientes."
+  ],
+  [
+    "event_NEBULA_BATTLEFIELD_c1_text",
+    "Pese a la destrucción que llena el sistema, tu tripulante logra percibir los débiles pensamientos de una forma de vida entre los escombros: parece que no resistirá mucho más sin ayuda."
+  ],
+  [
+    "event_NEBULA_BATTLEFIELD_c2_choice",
+    "Investigar el campo de batalla."
+  ],
+  [
+    "event_NEBULA_BATTLEFIELD_text",
+    "Parece que en esta nebulosa dos naves intercambiaron fuego recientemente... con resultados de destrucción mutua asegurada. Los restos pasan flotando por tus pantallas y caen hacia las profundidades de la nebulosa hasta perderse de vista. Es difícil saber quiénes combatieron sin investigar más de cerca."
+  ],
+  [
+    "event_NEBULA_SLUG_DOORS_c2_choice",
+    "(Sistema de hackeo) Contrarrestar el hackeo remoto."
+  ],
+  [
+    "event_NEBULA_SLUG_DOORS_c2_text",
+    "Tu sistema de hackeo contrarresta automáticamente el ataque digital y te acercas para luchar contra la nave."
+  ],
+  [
+    "event_NEBULA_SLUG_DOORS_text",
+    "Hay pocas bestias en la galaxia más feroces que una babosa acorralada. La tambaleante nave, equipada con armas incendiarias, usa una herramienta de hackeo remoto para intentar desactivar tu sistema de puertas: ¡van a quemarte hasta que salgas!"
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_REQUEST_1_c1_choice",
+    "Aceptar."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_REQUEST_1_c1_text",
+    "Realizas la transacción y observas con atención cómo sus máquinas reparan el casco. Sin embargo, todo parece estar bien. Cuando terminan, te preparas para saltar."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_REQUEST_1_c2_choice",
+    "Rechazar."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_REQUEST_1_c2_text",
+    "\"Qué lástima. Adiós, visitante.\" Su estación móvil se desliza entre las nubes."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT1_1_c1_choice",
+    "Exigir una explicación."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT1_1_text",
+    "Te acercas a la estación automática y, tras un breve tiempo, reparan 10 puntos de daño del casco. Empiezas a dar las gracias, pero descubres que no puedes separarte de la estación."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT1_2_text",
+    "Atracas en la estación con la esperanza de terminar rápido, pero las máquinas automáticas se toman todo el tiempo del mundo. Cuando el proceso acaba por fin, notas que solo se ha reparado un punto de daño."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT1_3_text",
+    "Al atracar en la estación, tus lecturas se descontrolan. Una descarga de pulso electromagnético recorre toda la nave y tus motores se apagan. ¡Quedas a merced de una nave que se revela y se acerca en silencio para atacar!"
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_1_c1_choice",
+    "Darles las 15 unidades de combustible que exigen."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_1_c2_choice",
+    "¡Eso es ridículo!"
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_2_c1_choice",
+    "Darles las 50 unidades de chatarra que exigen."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_2_c2_choice",
+    "¡Salgamos de aquí!"
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_2_c2_text",
+    "Activas los propulsores y te alejas de la estación por la fuerza. Una nave se acerca rápidamente para combatir. Tendrás que salir de aquí deprisa; ¡quizá no haya tiempo para que las armas funcionen por completo!"
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_c1_choice",
+    "No, gracias."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_c2_choice",
+    "Claro."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_c3_choice",
+    "Preguntar si quieren un pago."
+  ],
+  [
+    "event_NEBULA_SLUG_MANTIS_text",
+    "La nave de ataque mantis de aquí parece haber estado cazando babosas en su propio territorio: una rara prueba de honor para las tripulaciones mantis más poderosas. ¡Activen las armas!"
+  ],
+  [
+    "event_NEBULA_SLUG_MEDBAY_c2_choice",
+    "(Enfermería mejorada) Intentar suministrar algo más de energía al sistema."
+  ],
+  [
+    "event_NEBULA_SLUG_MEDBAY_c2_text",
+    "Ante el temor de la batalla inminente, intentas desesperadamente hacer funcionar la enfermería de nuevo. Sus luces vuelven a encenderse con un parpadeo y te vuelves para enfrentar a los intrusos."
+  ],
+  [
+    "event_NEBULA_SLUG_MEDBAY_c3_choice",
+    "(Sistema de hackeo) Contrarrestar el hackeo remoto."
+  ],
+  [
+    "event_NEBULA_SLUG_MEDBAY_c3_text",
+    "Logras revertir el daño de su satélite de hackeo remoto, pero eso exige todo lo que puede dar tu sistema de hackeo. Es hora de eliminar al enemigo a la antigua."
+  ],
+  [
+    "event_NEBULA_SLUG_MEDBAY_text",
+    "Una nave babosa te llama: \"Detectamos una radiación preocupante en su unidad médica; ¿quizá deberían revisarla?\" Cuando él termina la comunicación, tu sistema se apaga y su tripulación se teletransporta a bordo desde una estación cercana. No parecen especialistas en ingeniería."
+  ],
+  [
+    "event_NEBULA_SLUG_OXYGEN_c2_choice",
+    "(Oxígeno mejorado) Intentar suministrar algo más de energía al sistema."
+  ],
+  [
+    "event_NEBULA_SLUG_OXYGEN_c2_text",
+    "Por suerte, tu subsistema mejorado logra contrarrestar su hackeo lo suficiente para mantener el soporte vital apenas operativo. Al menos eso debería mantenerte con vida..."
+  ],
+  [
+    "event_NEBULA_SLUG_OXYGEN_c3_choice",
+    "(Sistema de hackeo) Contrarrestar el hackeo remoto."
+  ],
+  [
+    "event_NEBULA_SLUG_OXYGEN_c3_text",
+    "Tu sistema de hackeo contrarresta automáticamente el ataque digital y te acercas para luchar contra la nave."
+  ],
+  [
+    "event_NEBULA_SLUG_OXYGEN_text",
+    "Las babosas de aquí emplean una táctica que esperabas no ver nunca: usan un satélite de hackeo remoto para sabotear tu sistema de producción de oxígeno y luego cargan armas incendiarias. ¡Vas a asfixiarte!"
+  ],
+  [
+    "event_NEBULA_SLUG_PIRATE_c1_choice",
+    "¡Atacar!"
+  ],
+  [
+    "event_NEBULA_SLUG_PIRATE_c2_choice",
+    "Mantener la distancia y esperar que aún no te hayan visto."
+  ],
+  [
+    "event_NEBULA_SLUG_PIRATE_text",
+    "Te sorprende encontrar una nave sin emblemas babosa varada tan lejos, y te acercas para prestar ayuda. Al ver la insignia pirata en el casco, lo reconsideras rápidamente."
+  ],
+  [
+    "event_QUEST_SLUG_PIRATE_TRAP2_c1_c1_choice",
+    "Entablar combate con el pirata."
+  ],
+  [
+    "event_QUEST_SLUG_PIRATE_TRAP2_c1_c1_text",
+    "Aquí hay dinero que ganar. Las babosas lo saben. ¡Te vuelves contra el pirata y lo interceptas justo antes de que llegue al alijo!"
+  ],
+  [
+    "event_QUEST_SLUG_PIRATE_TRAP2_c1_c2_choice",
+    "Dirigirte al alijo."
+  ],
+  [
+    "event_QUEST_SLUG_PIRATE_TRAP2_text",
+    "¡Alcanzas a las dos naves babosa y ya están realizando su incursión! Una combate de cerca con el pirata; la otra parece dirigirse a un pequeño alijo espacial que el pirata protegía."
+  ],
+  [
+    "event_QUEST_SLUG_PIRATE_TRAP_c1_choice",
+    "Interceptar su frecuencia de comunicaciones."
+  ],
+  [
+    "event_QUEST_SLUG_PIRATE_TRAP_c1_text",
+    "Escuchas su conversación y descubres que planean asaltar una infame nave pirata de la zona, probablemente rica. Las dos naves se marchan de un salto y anotas las coordenadas de su objetivo."
+  ],
+  [
+    "event_QUEST_SLUG_PIRATE_TRAP_c2_choice",
+    "Ignorarlos."
+  ],
+  [
+    "event_QUEST_SLUG_PIRATE_TRAP_c2_text",
+    "No te interesa nada con lo que las babosas puedan hacer negocios. Es hora de seguir adelante."
+  ],
+  [
+    "event_QUEST_SLUG_PIRATE_TRAP_text",
+    "Llegas y ves dos naves babosa dentro del alcance de comunicaciones. No te ven."
+  ],
+  [
+    "event_SLUG_DISTRESS_MANTIS_SURRENDER_1_text",
+    "No parece que puedan soportar mucho más daño. Tras unos pocos disparos, su nave se desintegra y te acercas para saquear los restos."
+  ],
+  [
+    "event_SLUG_DISTRESS_MANTIS_c1_choice",
+    "Atacar a la nave mantis."
+  ],
+  [
+    "event_SLUG_DISTRESS_MANTIS_c1_text",
+    "Fijas la nave mantis como blanco y entablas combate."
+  ],
+  [
+    "event_SLUG_DISTRESS_MANTIS_c2_choice",
+    "Atacar a la nave babosa."
+  ],
+  [
+    "event_SLUG_DISTRESS_MANTIS_c2_text",
+    "Te acercas para terminar lo que empezaron los mantis."
+  ],
+  [
+    "event_SLUG_DISTRESS_MANTIS_c3_choice",
+    "De todas las especies de la galaxia, estas dos se merecen mutuamente. Activas el motor de salto."
+  ],
+  [
+    "event_SLUG_DISTRESS_PILOTING_SWEAR_1_text",
+    "\"Vaya, no creí que fueras a hacerlo...\" Él se vuelve hacia quien ocupa el segundo puesto de mando: \"Parece que te debo algo de chatarra\". Por extraño que parezca, simplemente te dejan pasar."
+  ],
+  [
+    "event_SLUG_DISTRESS_PILOTING_SWEAR_2_text",
+    "Las palabras cuestan poco, sobre todo estas. Aseguras a la babosa tu lealtad y él te da la bienvenida al grupo: \"...y, por último, permíteme presentarte a tu nuevo Supervisor del Imperio Babosa. Él se asegurará de que sigas fiel a la causa\". Una babosa con cara de aburrimiento se teletransporta a bordo."
+  ],
+  [
+    "event_SLUG_DISTRESS_PILOTING_c1_choice",
+    "Jurar lealtad."
+  ],
+  [
+    "event_SLUG_DISTRESS_PILOTING_c2_choice",
+    "¡Nunca!"
+  ],
+  [
+    "event_SLUG_DISTRESS_PILOTING_c2_text",
+    "Tu bravuconería no impresiona a la babosa, que se acerca para atacar. ¡Sube los escudos; con los propulsores averiados eres un blanco fácil!"
+  ],
+  [
+    "event_SLUG_DISTRESS_PILOTING_c3_choice",
+    "(Pilotaje mejorado) Anular su control."
+  ]
+]

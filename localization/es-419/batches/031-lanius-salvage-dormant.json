@@ -1,0 +1,274 @@
+[
+  [
+    "event_LANIUS_AUTO_REBEL_LIST_1_text",
+    "Logras recuperar una gran cantidad de datos sobre las balizas cercanas del explorador antes de desmantelarlo."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_LIST_2_text",
+    "Descubres que la nave tiene un sistema integrado para avisar a la flota rebelde cuando entra en contacto con tu nave. Le introduces datos falsos sobre tu ubicación que deberían alejar a la flota de tu rastro por un tiempo."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_c1_choice",
+    "Combatir contra la nave."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_c1_text",
+    "Activas tus armas y enseguida llamas la atención de la nave."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_c2_choice",
+    "Dejarlos en paz."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_c2_text",
+    "La ayuda que pudiera brindar el explorador inutilizado no vale el riesgo de combatir contra otra nave lanius. Te preparas para continuar."
+  ],
+  [
+    "event_LANIUS_AUTO_REBEL_text",
+    "Encuentras una nave lanius absorbiendo un explorador rebelde automatizado. Si ahuyentas a los lanius, probablemente puedas aprovecharlo."
+  ],
+  [
+    "event_LANIUS_BOARDERS_PDS_LIST_1_text",
+    "Después de tu escaramuza, el combate disminuye y el equipo de defensa planetaria te contacta. «Lamentamos que hayas quedado en medio de esa pelea, visitante. Por más monstruos de esos que derribemos, no dejan de llegar. Podemos repararte la nave»."
+  ],
+  [
+    "event_LANIUS_BOARDERS_PDS_LIST_2_text",
+    "Acabas con tu atacante con ayuda de la batería antinave, pero la batalla sigue con furia a lo lejos. Más vale que te marches antes de volver a quedar en medio."
+  ],
+  [
+    "event_LANIUS_DEAD_CREW_1_text",
+    "Ya no quedan señales de vida en la nave. Recuperas sus materiales útiles."
+  ],
+  [
+    "event_LANIUS_DEAD_CREW_6_text",
+    "Tras eliminar a los lanius, puedes sacar el combustible del almacén. También te llevas toda la chatarra que puedes."
+  ],
+  [
+    "event_LANIUS_DEAD_CREW_7_text",
+    "Ahora que no quedan enemigos en la nave lanius, la registras. Finalmente encuentras a alguien que estaba en cautiverio y se ofrece a unirse a tu tripulación."
+  ],
+  [
+    "event_LANIUS_DEAD_CREW_8_text",
+    "Encuentras un esquema de dron en su nave. Como no queda tripulación que te lo impida, puedes instalarlo en la tuya."
+  ],
+  [
+    "event_LANIUS_DESTROYED_1_text",
+    "La nave explota y deja una colección de chatarra útil."
+  ],
+  [
+    "event_LANIUS_DESTROYED_4_text",
+    "La nave explota y deja al descubierto su carga de metal sin procesar. Recoges una cantidad considerable de chatarra."
+  ],
+  [
+    "event_LANIUS_DISTRESS_EMPTY_text",
+    "Llegas al origen de la señal de auxilio con todo listo para luchar, pero a primera vista el lugar está completamente vacío. La señal proviene de un pequeño satélite de plástico que orbita una luna. Un mensaje repetido explica que los colonos abandonaron recientemente la zona por la amenaza lanius. No encuentras ninguna otra señal de un asentamiento cercano."
+  ],
+  [
+    "event_LANIUS_DISTRESS_TOOLATE_text",
+    "Al llegar a la baliza, intentas localizar rápidamente el origen de la llamada de auxilio. Mientras buscas, la señal se apaga. Entonces ves una pequeña flota de naves recolectoras absorbiendo los restos de una gran batalla cercana. No puedes evitar preguntarte de dónde venía la señal, pero decides no arriesgarte a presionar a la flota."
+  ],
+  [
+    "event_LANIUS_DISTRESS_TRAP_text",
+    "Llegas demasiado tarde: lo que emitía la señal de auxilio desde este sistema atrajo tanto a una nave lanius como a la tuya. Tras consumir su objetivo original, los lanius centran su atención en tu nave."
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_c1_choice",
+    "Escanear la nave en busca de formas de vida."
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_c1_text",
+    "Mientras escaneas la nave, las frecuencias del escaneo despiertan de su hibernación a la tripulación lanius. ¡Y tienen hambre de materias primas!"
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_c2_choice",
+    "Dar energía a las armas para atacar."
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_c3_choice",
+    "Investigar la nave."
+  ],
+  [
+    "event_LANIUS_DORMANT_EVENT_text",
+    "Detectaste una nave lanius a la deriva en este sector. El casco no presenta daños y parece estar apagada."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c1_choice",
+    "Ignorar la nave."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c2_choice",
+    "(Tripulante lanius) Enviar a alguien de la especie lanius de tu tripulación a saquear los recursos de la nave."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c2_text",
+    "Tu tripulante logra recuperar algunos recursos sin despertar a la tripulación que hiberna."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c3_choice",
+    "Maniobrar con cuidado alrededor de la nave y retirar del casco los materiales que puedas."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c4_choice",
+    "(Pilotaje avanzado) Activar el piloto automático para desmantelar la nave sin peligro."
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_c4_text",
+    "La computadora iguala la rotación y la velocidad de la nave objetivo. Aprovechas para recoger toda la chatarra residual que puedes sin despertar a la tripulación lanius. ¡Consigues un excelente botín!"
+  ],
+  [
+    "event_LANIUS_DORMANT_INVESTIGATE_text",
+    "La nave parece inactiva. Es probable que haya lanius a bordo, pero quizá estén hibernando hasta que la nave se acerque a nuevos materiales."
+  ],
+  [
+    "event_LANIUS_DORMANT_PILOT_1_text",
+    "Mientras te acercas a la nave, tu habilidad para pilotar no está a la altura de tus intenciones. ¡La nave lanius se activa, hambrienta de materias primas!"
+  ],
+  [
+    "event_LANIUS_DORMANT_PILOT_2_text",
+    "Con torpeza, logras retirar parte del blindaje del casco antes de tener que alejarte para evitar una colisión."
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_1_text",
+    "Activas tus armas y, en respuesta, ¡la nave lanius hace lo mismo! Prepárate para luchar."
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_2_c1_choice",
+    "Investigar la nave."
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_2_c2_choice",
+    "Destruirla y recuperar su chatarra."
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_2_c2_text",
+    "En cuanto fijas tus armas en su nave, esta despierta... ¡Debían de estar hibernando y el peligro los despertó!"
+  ],
+  [
+    "event_LANIUS_DORMANT_WEAPONS_2_text",
+    "Activas tus armas, pero no obtienes respuesta."
+  ],
+  [
+    "event_LANIUS_ESCAPE_1_text",
+    "La nave lanius comienza a preparar su motor FTL para saltar. Parece que ya no quieren luchar."
+  ],
+  [
+    "event_LANIUS_ESCAPE_2_text",
+    "Los escáneres indican que la nave lanius se prepara para saltar. ¡No dejes que escapen!"
+  ],
+  [
+    "event_LANIUS_FIGHT_ASTEROID_text",
+    "Parece que instalaron esta baliza dentro de un campo de asteroides para acceder a un asentamiento minero. Sin embargo, varios recolectores lanius han desmantelado la mitad del asentamiento. Su escolta militar se acerca para ahuyentarte."
+  ],
+  [
+    "event_LANIUS_FIGHT_PULSAR_text",
+    "Parece haber una especie de estación de investigación cerca de un púlsar, aunque cuesta distinguirla porque una parte está fundida. La nave lanius que trabajaba en ella se acerca para interceptarte, completamente ajena al peligro de los pulsos electromagnéticos."
+  ],
+  [
+    "event_LANIUS_FREE_STUFF_text",
+    "Te topas con una nave lanius gravemente dañada. Salta en cuanto te ve. Al examinar la zona, descubres varias naves rebeldes automatizadas destruidas. Debió de ser una gran batalla. Recuperas chatarra de lo que queda."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_END_text",
+    "Parece que a los lanius no les interesaban las reservas de combustible de la estación, y aún queda una buena cantidad. Tomas todo lo que cabe en tu nave y te preparas para saltar a la siguiente baliza."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_1_text",
+    "El tablero de tu nave se llena de advertencias de repente: ¡una brecha en el casco! Había lanius a bordo de la plataforma y ahora están en tu nave. ¡Un crucero oculto aparece a la vista!"
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_2_text",
+    "Lo que parecía un breve descanso resulta ser una trampa lanius... La primera advertencia es una explosión en la sala de motores, seguida poco después por la detección de una nave lanius al alcance de los sensores."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_c2_choice",
+    "(Sensores mejorados) Realizar otro escaneo con la máxima sensibilidad."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_c2_text",
+    "Realizas otro escaneo más enfocado y descubres combustible sin reclamar en una de las plataformas auxiliares de reabastecimiento."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_c3_choice",
+    "(Sensores avanzados) Realizar otro escaneo con la máxima sensibilidad."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_c3_text",
+    "Realizas otro escaneo más enfocado y descubres combustible y piezas de dron sin reclamar en una de las plataformas auxiliares de reabastecimiento."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_LIST_3_text",
+    "Nadie responde a tus llamadas. Realizas unos escaneos y descubres que la estación fue abandonada recientemente, sin duda por la amenaza lanius. Vacías sus reservas de combustible antes de irte."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c1_choice",
+    "Llamar a la plataforma e intentar comunicarte."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c1_text",
+    "Tu sistema de comunicaciones emite un chirrido y la transmisión se corta de pronto. La plataforma empieza a moverse de repente y revela que es una nave lanius."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_c1_choice",
+    "Enviar una señal para reabastecerte de combustible."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_c2_choice",
+    "(Puertas blindadas) Asegurar tus puertas blindadas; más vale prevenir al atracar."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_c2_text",
+    "Tus puertas reforzadas te salvan de un intento de emboscada de los lanius, que se amontonan alrededor de las puertas y el casco para intentar consumir tu nave. Con frialdad, los eliminas uno por uno con tu arsenal. Luego tomas el control de la estación y te llevas sus reservas de combustible."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_choice",
+    "Atracar en la plataforma."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c2_text",
+    "Tu nave entra en uno de los atracaderos de la estación de reabastecimiento, y agradeces poder descansar."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c3_choice",
+    "Ignorar la plataforma."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_c3_text",
+    "Dejas la plataforma en paz y te preparas para saltar."
+  ],
+  [
+    "event_LANIUS_FUELING_STATION_text",
+    "Detectas una plataforma de reabastecimiento cerca de la baliza, aunque su señal está distorsionada y no puedes entender el mensaje."
+  ],
+  [
+    "ship_LANIUS_AUTO_REBEL_deadCrew_text",
+    "Ya no se detectan señales de vida en la nave lanius. Te acercas a inspeccionar la nave rebelde automatizada que estaba absorbiendo."
+  ],
+  [
+    "ship_LANIUS_AUTO_REBEL_destroyed_text",
+    "La nave lanius se hace pedazos. Te acercas a inspeccionar la nave rebelde automatizada que estaba absorbiendo."
+  ],
+  [
+    "ship_LANIUS_AUTO_REBEL_gotaway_text",
+    "La nave lanius escapó. Te acercas a inspeccionar la nave rebelde automatizada que estaba absorbiendo."
+  ],
+  [
+    "ship_LANIUS_BOARDERS_PDS_deadCrew_text",
+    "Ya no se detectan señales de vida en la nave lanius. Decides recuperar sus materiales cuando tengas oportunidad."
+  ],
+  [
+    "ship_LANIUS_BOARDERS_PDS_destroyed_text",
+    "La nave se hace pedazos. Decides recuperar sus materiales cuando tengas oportunidad."
+  ],
+  [
+    "ship_LANIUS_FUELING_STATION_SHIP_deadCrew_text",
+    "Ya no quedan señales de vida en la nave. Recuperas sus materiales útiles."
+  ],
+  [
+    "ship_LANIUS_FUELING_STATION_SHIP_destroyed_c1_choice",
+    "Investigar la plataforma de reabastecimiento."
+  ],
+  [
+    "ship_LANIUS_FUELING_STATION_SHIP_destroyed_text",
+    "La nave explota y deja una colección de chatarra útil."
+  ]
+]

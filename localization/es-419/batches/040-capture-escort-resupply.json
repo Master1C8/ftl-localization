@@ -1,0 +1,290 @@
+[
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_c1_choice",
+    "Aceptar capturar la nave."
+  ],
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_c1_text",
+    "\"Excelente, te enviaremos sus coordenadas. Recuerda: ¡NO destruyas esa nave! Y recuerda que iremos justo detrás de ti\"."
+  ],
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_c2_choice",
+    "Rechazar."
+  ],
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_c2_text",
+    "\"Lo entendemos. Ojalá podamos encontrar una solución por nuestra cuenta\". Te preparas para saltar."
+  ],
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_text",
+    "Escanean rápidamente tu nave y dicen: \"Parece que podrías ayudarnos. Un bandido se llevó una carga muy importante, aunque dudo que tenga idea de qué fue lo que robó. Necesitamos que captures la nave intacta\"."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c1_choice",
+    "Ofrecer tus servicios."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c1_text",
+    "Escanean brevemente tu nave y te informan que no tienes el 'equipo adecuado' para este tipo de misión."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c2_choice",
+    "Dejarlos en paz."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c2_text",
+    "Si quisieran tu ayuda, seguramente la pedirían. Te preparas para partir."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c3_choice",
+    "(Teletransportador) Ofrecer abordar la nave enemiga."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c4_choice",
+    "(Rayo antibiológico) Ofrecer 'eliminar' a la tripulación enemiga."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c5_choice",
+    "(Bomba incendiaria) Ofrecer acabar con la tripulación enemiga mediante fuego."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_text",
+    "Por lo que oyes de su conversación, parece que necesitan apoderarse de una nave enemiga intacta."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_text",
+    "Al llegar, encuentras varias naves reunidas alrededor de una estación. Hay conversaciones sin cifrar entre ellas; sintonizas la frecuencia por si oyes algo interesante."
+  ],
+  [
+    "event_QUEST_CREWDEAD_text",
+    "Encuentras la nave que te pidieron capturar intacta. No sabes bien por qué, pero insistieron en que es muy importante matar a la tripulación SIN destruir la nave."
+  ],
+  [
+    "event_QUEST_ESCORT_ARRIVE_1_text",
+    "Escoltas la nave hasta la baliza solicitada. Para tu consternación, una nave rebelde te embosca. ¡Caíste de lleno en su trampa!"
+  ],
+  [
+    "event_QUEST_ESCORT_ARRIVE_2_text",
+    "Poco después de que llegas, la nave que escoltabas aparece cerca tras un salto. Te agradecen la ayuda y ofrecen una recompensa."
+  ],
+  [
+    "event_QUEST_ESCORT_ARRIVE_3_text",
+    "Desde la nave que escoltabas te agradecen: \"No creo que lo hubiéramos logrado sin tu ayuda. Deja que mis amigos reparen parte de tu casco y te muestren sus mercancías\"."
+  ],
+  [
+    "event_QUEST_ESCORT_ARRIVE_4_text",
+    "Llegas y la nave que escoltabas aparece detrás de ti tras un salto. \"Gracias por la ayuda. Trabajamos en una central de fusión cercana; podríamos intentar mejorar la potencia de tu reactor como compensación\"."
+  ],
+  [
+    "event_QUEST_ESCORT_c1_choice",
+    "Aceptar."
+  ],
+  [
+    "event_QUEST_ESCORT_c1_text",
+    "\"Excelente. Toma este combustible como anticipo. Iremos un paso detrás de ti, siguiendo las señales de tus saltos. No queremos correr riesgos ahora, ¿verdad?\"."
+  ],
+  [
+    "event_QUEST_ESCORT_c2_choice",
+    "Rechazar."
+  ],
+  [
+    "event_QUEST_ESCORT_c2_text",
+    "\"Lo entendemos. No todo el mundo confía en poder sobrevivir en estos tiempos hostiles, mucho menos en asumir la responsabilidad de proteger a otros\"."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_START_c1_choice",
+    "Comprometerse a hacer lo que puedas."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_START_c1_text",
+    "\"¡Gracias! Si al menos nos dices cuántos son, quizá podamos conseguir ayuda de los rebeldes\"."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_START_c2_choice",
+    "Disculparse y rechazar."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_START_c2_text",
+    "No has perdido la razón hasta el punto de querer enfrentarte a una partida de guerra mantis."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_START_text",
+    "Recibes una petición: \"Todas nuestras naves militares quedaron destruidas o dañadas durante la rebelión. Sin embargo, hay informes de un campamento de guerra mantis a solo unos saltos de aquí. ¿Puedes ayudar?\"."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_c1_choice",
+    "Irse antes de que te vean."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_c2_choice",
+    "(Arma de misiles) Bombardear sus estructuras clave."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_c2_text",
+    "Disparas contra su depósito de combustible, pero un disparo desde la superficie destroza el misil. ¡Deben de haber instalado ya un sistema de defensa planetaria! Intentas escapar, pero una patrullera cercana se aproxima para atacar."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_c3_c1_text",
+    "Con la mayoría de sus naves y fuerzas concentradas en el caos, te escabulles sin que te detecten hasta un depósito cercano. Encuentras recursos útiles y a una persona engi esclavizada que acepta con alegría que la liberes."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_c3_choice",
+    "(2 bombas incendiarias) Teletransportar bombas incendiarias a estructuras clave."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_c3_text",
+    "Parece que aún no instalaron un campo de interferencia para teletransportadores. Depositas una bomba en un depósito de combustible y otra en los cuarteles. Los canales de comunicación mantis se llenan de voces aterradas mientras ves varias estructuras arder."
+  ],
+  [
+    "event_QUEST_MANTIS_INVASION_text",
+    "Encuentras el campamento mantis, pero hay demasiados para contarlos con precisión. Envías un mensaje de largo alcance al asentamiento con tus hallazgos, aunque por desgracia no puedes hacer mucho más. Atacar directamente sería un suicidio."
+  ],
+  [
+    "event_QUEST_STORE_RESCUE_c1_choice",
+    "Enfrentarse a la nave rebelde y rescatar el muelle espacial."
+  ],
+  [
+    "event_QUEST_STORE_RESCUE_c2_choice",
+    "Evitar el combate."
+  ],
+  [
+    "event_QUEST_STORE_RESCUE_c2_text",
+    "Al cabo de un rato, la nave apaga sus armas y salta para alejarse. No se detectan señales de vida en la luna."
+  ],
+  [
+    "event_QUEST_STORE_RESCUE_text",
+    "Al llegar a la baliza, detectas un explorador rebelde atacando un complejo en una luna desolada cercana."
+  ],
+  [
+    "event_QUEST_STORE_text",
+    "Sigues las indicaciones que te dieron y encuentras el muelle espacial oculto. Quien posee el lugar te contacta: \"Recibí un mensaje de que vendrías. Normalmente no vendo mercancías a desconocidos, pero haré una excepción. Echa un vistazo\"."
+  ],
+  [
+    "event_RANDOM_GIFT_1_text",
+    "\"¡Muchísimas gracias! No tenemos mucho que ofrecer, pero mira los escaneos que hicimos del sector\". Se actualiza tu mapa."
+  ],
+  [
+    "event_RANDOM_GIFT_2_text",
+    "\"Gracias. Toma esta chatarra que nos sobra como pago\"."
+  ],
+  [
+    "event_RANDOM_GIFT_4_text",
+    "\"Gracias a los dioses. ¡Por fin podemos salir de aquí! Saltaremos directo a casa, así que toma esta arma de repuesto. Con suerte, no la necesitaremos\"."
+  ],
+  [
+    "event_RANDOM_GIFT_5_text",
+    "\"Gracias. ¿Quizá, como pago, nuestro especialista en ingeniería pueda intentar optimizar la potencia del reactor de tu nave?\"."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_SAVED_LIST_1_text",
+    "\"Gracias por salvarnos. Esta nave transporta civiles de la Federación que huyen de la rebelión y no tenemos equipo para defendernos. No tengo mucho que ofrecer, pero puedo indicarte una base oculta de la Federación cercana. Quizá allí puedan ayudarte más\"."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_SAVED_LIST_2_c1_choice",
+    "Intentar rescatar a la tripulación rápidamente."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_SAVED_LIST_2_c1_text",
+    "Pese a tus esfuerzos, la mayoría no sobrevive. La única persona sobreviviente ofrece unirse a tu tripulación y te ayuda a recuperar componentes útiles de la nave, ahora abandonada."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_SAVED_LIST_2_c2_choice",
+    "(Dispersión de robots médicos engi) Llenar su nave de nanorrobots médicos para ayudar en el rescate."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_SAVED_LIST_2_c2_text",
+    "Llevas a rastras a los tripulantes heridos y moribundos a tu nave. Los robots médicos ayudan a estabilizarlos, pero la mayoría muere. Quien operaba los escudos sobrevive, ofrece unirse a tu tripulación y te ayuda a recuperar chatarra de su nave averiada."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_SAVED_LIST_2_c3_choice",
+    "(Teletransportador) Fijar todas las señales de vida restantes y teletransportarlas a tu nave."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_SAVED_LIST_2_c3_text",
+    "Tu rápida reacción permite estabilizar a algunos tripulantes con heridas graves. Un soldado de infantería ofrece unirse a tu tripulación y el resto te habla de una base oculta de la Federación a unos saltos de aquí."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_SAVED_LIST_2_c4_c1_text",
+    "Ahora que están a salvo, alguien del equipo de ingeniería ofrece unirse a tu tripulación y el resto te habla de una base oculta de la Federación a unos saltos de aquí."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_SAVED_LIST_2_c4_choice",
+    "(Ráfaga curativa) Usar una bomba curativa para mantenerlos con vida."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_SAVED_LIST_2_c4_text",
+    "Lanzas una bomba curativa a su nave y los nanorrobots logran mantener estable a la tripulación. Cuando recuperan el conocimiento, envías suministros para que conserven la salud suficiente para llegar a territorio amigo."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_SAVED_LIST_2_text",
+    "Su nave parece estar al borde de la destrucción y las señales de vida se desvanecen rápidamente."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_SAVED_LIST_3_text",
+    "\"Gracias, no creíamos que hubiera naves rebeldes tan lejos. Parece que buscan algo. Toma unos suministros que nos sobran como agradecimiento por tu ayuda\"."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_c1_choice",
+    "Ayudar a la nave de la Federación."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_c1_text",
+    "Activas las armas y entablas combate con la nave rebelde."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_c2_choice",
+    "Aprovechar la oportunidad para escapar."
+  ],
+  [
+    "event_REBEL_VS_FEDERATION_c2_text",
+    "La nave rebelde está tan ocupada con la de la Federación que puedes escabullirte sin que te detecten. Aun así, no puedes evitar sentir que deberías haberlos ayudado."
+  ],
+  [
+    "event_REFUEL_STATION_c1_choice",
+    "Comprar 6 de combustible por 12 de chatarra."
+  ],
+  [
+    "event_REFUEL_STATION_c1_text",
+    "\"Gracias por tu compra\"."
+  ],
+  [
+    "event_REFUEL_STATION_c2_choice",
+    "Comprar 3 de combustible por 6 de chatarra."
+  ],
+  [
+    "event_REFUEL_STATION_c3_choice",
+    "Comprar 1 de combustible por 2 de chatarra."
+  ],
+  [
+    "event_REFUEL_STATION_c4_choice",
+    "Ignorar la estación."
+  ],
+  [
+    "event_REFUEL_STATION_text",
+    "Hay una estación de reabastecimiento de naves en esta baliza. Podemos comprar combustible aquí."
+  ],
+  [
+    "event_REPAIR_STATION_c1_choice",
+    "Reparar 20 puntos de daño."
+  ],
+  [
+    "event_REPAIR_STATION_c1_text",
+    "\"Gracias por tu compra. ¡No hay reembolsos!\"."
+  ],
+  [
+    "event_REPAIR_STATION_c2_choice",
+    "Reparar 10 puntos de daño."
+  ],
+  [
+    "event_REPAIR_STATION_c3_choice",
+    "Reparar 5 puntos de daño."
+  ],
+  [
+    "event_REPAIR_STATION_c4_choice",
+    "Ignorar la estación."
+  ],
+  [
+    "event_REPAIR_STATION_text",
+    "Ves una pequeña estación equipada con cientos de drones de reparación. Recibes un mensaje automático: \"No sabemos quién eres y no nos importa, ¡pero si tu nave necesita reparación, este es el lugar indicado!\"."
+  ]
+]

@@ -1,0 +1,242 @@
+[
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c4_choice",
+    "(Sala de clonación avanzada) Configurar rápidamente la sala de clonación para salvarlo."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c4_text",
+    "Tu rapidez da resultado y lo registras en la base de datos de la sala de clonación. Tras morir, es reconstruido rápidamente a bordo de tu nave. Cuando recupera el conocimiento, dice: \"Nunca creí que llegaría este día, pero... estoy dispuesto a dedicarme a tu causa y a poner mis naves a su servicio\"."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_choice",
+    "(Teletransportador) Teletransportar rápidamente más tripulantes y buscar supervivientes."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_text",
+    "Encuentras a KazaaakplethKilik desplomado en un rincón, agonizando."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c3_c1_choice",
+    "Dejarlo morir."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c3_c2_choice",
+    "Atracar e intentar hablar con él."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c3_c3_choice",
+    "(Enfermería avanzada) Atracar y llevarlo rápidamente a la enfermería."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c3_choice",
+    "(Sensores) Escanear rápidamente su nave en busca de supervivientes."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c3_text",
+    "Detectas a KazaaakplethKilik desplomado en un rincón, agonizando."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_text",
+    "Ya no se detectan señales de vida a bordo de su nave. Parece que has ganado."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_STASH_text",
+    "Llegas a un pequeño campo de asteroides y descubres el alijo oculto entre los escombros. Introduces los códigos que te dio KazaaakplethKilik y encuentras un arma dentro."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_c1_choice",
+    "(Tripulante mantis) Intentar llamarlo."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_c1_text",
+    "Tu tripulante mantis da un paso al frente. Junto con KazaaakplethKilik, realiza una extraña especie de haka alienígena. Mientras tanto, tú cargas los sistemas de combate."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_c2_choice",
+    "Prepararte para luchar."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_text",
+    "Te cruzas con una nave mantis a la que parecen haberle añadido docenas de capas de blindaje a lo largo de lo que debió de ser un siglo de servicio. Su capitán es el legendario ladrón KazaaakplethKilik. Tu tripulación parece asustada."
+  ],
+  [
+    "event_MANTIS_SUN_FIGHT_text",
+    "Quién sabe por qué los mantis se aventurarían tan cerca de un sol. ¿Quizá así supone un mayor desafío?"
+  ],
+  [
+    "event_START_BEACON_MANTIS_text",
+    "Has entrado en una zona del espacio poco cartografiada que se conoce como hogar de los mantis. Asegúrate de que el blindaje del casco esté en buen estado y de tener suficiente combustible en el tanque para atravesarla."
+  ],
+  [
+    "text_MANTIS_BOARDERS_1",
+    "Pasa flotando una nave mantis abandonada que aún humea. La batalla debió de ser reciente; su tripulación superviviente se teletransporta a bordo. ¡Prepárate para luchar!"
+  ],
+  [
+    "text_MANTIS_BOARDERS_2",
+    "De pronto, tu mundo cambia. Los mantis están a bordo de tu nave."
+  ],
+  [
+    "text_MANTIS_BOARDERS_3",
+    "Oyes un traqueteo áspero y unos chasquidos suaves. Llevas la mano a tu pistola."
+  ],
+  [
+    "text_MANTIS_CIVILIAN_1",
+    "Una nave mantis cruza tu pantalla a toda velocidad, con armas y motores al máximo. Un diminuto punto en la lectura de los sensores señala a su presa."
+  ],
+  [
+    "text_MANTIS_CIVILIAN_2",
+    "Avistas una nave mantis de cacería a lo lejos."
+  ],
+  [
+    "text_MANTIS_CIVILIAN_3",
+    "Una nave mantis que combate contra una nave civil te llama. Saltan chispas por su cabina mientras él grita: \"¡No te metas, ser humano! ¡O después iremos por ti!\""
+  ],
+  [
+    "text_MANTIS_CIVILIAN_4",
+    "Los sensores locales detectan dos naves en plena batalla. Parece seguro que la nave militar mantis derrotará a su presa."
+  ],
+  [
+    "text_MANTIS_CIVILIAN_5",
+    "Captas una llamada de auxilio de una nave civil. ¡Una nave mantis la persigue!"
+  ],
+  [
+    "text_MANTIS_CIVILIAN_AVOID_1",
+    "La nave civil continúa como puede, envuelta en humo. Tú pones la mirada en el futuro."
+  ],
+  [
+    "text_MANTIS_CIVILIAN_AVOID_2",
+    "El ruido del motor FTL al ponerse en marcha casi ahoga las explosiones. Casi."
+  ],
+  [
+    "text_MANTIS_CIVILIAN_AVOID_3",
+    "Los dejas pasar e intentas no pensar en ello."
+  ],
+  [
+    "text_MANTIS_FIGHT_1",
+    "Una nave militar mantis aparece en el radar local junto a los restos de un carguero humano. ¡Prepárate para un encuentro hostil!"
+  ],
+  [
+    "text_MANTIS_FIGHT_10",
+    "La nave mantis se alegra de verte y activa sus sistemas de armas."
+  ],
+  [
+    "text_MANTIS_FIGHT_11",
+    "Reconoces la silueta de una nave mantis contra la oscuridad. ¡Al combate!"
+  ],
+  [
+    "text_MANTIS_FIGHT_12",
+    "Algo rojo se cierne sobre ti. Son los mantis."
+  ],
+  [
+    "text_MANTIS_FIGHT_13",
+    "Una nave mantis te llama. \"¡Esta llamada es solo una distracción!\" Notas que sus escudos y armas se han activado."
+  ],
+  [
+    "text_MANTIS_FIGHT_14",
+    "Ves pasar una ráfaga de disparos láser junto a la ventanilla de babor. Los mantis se te han echado encima."
+  ],
+  [
+    "text_MANTIS_FIGHT_15",
+    "Los mantis te llaman. Quien los comanda dice: \"Reclamo esta nave para mi clan. ¡Buena caza!\""
+  ],
+  [
+    "text_MANTIS_FIGHT_16",
+    "Una mantis hembra aparece en la pantalla. Las hembras no alcanzan puestos de autoridad a menos que sean especialmente despiadadas. Activas las armas."
+  ],
+  [
+    "text_MANTIS_FIGHT_17",
+    "¡Una nave mantis con los emblemas de una tribu guerrera abandona su posición y ataca!"
+  ],
+  [
+    "text_MANTIS_FIGHT_18",
+    "Una nave mantis llama: \"¡Ah! Buena presa. ¡Buena presa! ¡Los honramos con nuestro arsenal más eviscerador!\" Algo te dice que tanta amabilidad no augura nada bueno y activas las armas."
+  ],
+  [
+    "text_MANTIS_FIGHT_19",
+    "En la Tierra, los niños escuchan historias terribles sobre las naves de invasión mantis de color rojo sangre que una vez amenazaron el planeta, muy parecidas a la que se te viene encima. ¡Ordenas abrir fuego a discreción!"
+  ],
+  [
+    "text_MANTIS_FIGHT_2",
+    "Una nave exploradora militar mantis llama a tu nave. \"¡Alienígena sin seso! ¡Tu especie ha sofocado nuestra grandeza demasiado tiempo! ¡Te arrepentirás del día en que apoyaste a la Federación!\""
+  ],
+  [
+    "text_MANTIS_FIGHT_20",
+    "Te llama alguien de la especie mantis, de aspecto juvenil y al mando de una nave. \"Tú, presa, debes saber. Tu muerte, última caza de Kaaazthwak antes de madurez. Kaaazthwak presenta respetos.\" Parece que en la cultura mantis los respetos se presentan con láseres."
+  ],
+  [
+    "text_MANTIS_FIGHT_3",
+    "Un pequeño crucero mantis emite un mensaje repetitivo en una frecuencia de banda ancha: \"Toda nave que no sea mantis y entre en nuestro territorio será confiscada. Bajen sus escudos y ríndanse si valoran sus vidas\"."
+  ],
+  [
+    "text_MANTIS_FIGHT_4",
+    "Detectas un pequeño puesto militar y unos cuantos cargueros cerca. Este planeta rico en minerales y en una ubicación aislada sería perfecto para una explotación minera mantis ilegal. Mientras consideras tus opciones, una nave despega del puesto. Prepárate para luchar."
+  ],
+  [
+    "text_MANTIS_FIGHT_5",
+    "Descubres otra colonia mantis sin licencia y sin cartografiar. No pierden tiempo en ampliar sus dominios. Una nave mantis se mueve para interceptarte antes de que puedas marcharte de un salto."
+  ],
+  [
+    "text_MANTIS_FIGHT_6",
+    "Una nave exploradora militar mantis parece haber terminado de recuperar materiales de unos restos cercanos. No tienen tiempo para advertencias y parecen querer luchar."
+  ],
+  [
+    "text_MANTIS_FIGHT_7",
+    "Una pequeña nave militar te llama y en el receptor aparece alguien de la especie mantis que comanda la nave. \"Todas las colonias humanas locales han sido castigadas por las transgresiones de la Federación. Sométanse al procesamiento.\""
+  ],
+  [
+    "text_MANTIS_FIGHT_8",
+    "Una nave mantis cercana comienza maniobras agresivas. Te preparas para lo peor."
+  ],
+  [
+    "text_MANTIS_FIGHT_9",
+    "Una serie de chasquidos y gorgoteos llega por las comunicaciones desde una nave exploradora mantis hostil. Puede que el traductor universal esté fallando, pero su intención es evidente."
+  ],
+  [
+    "text_MANTIS_FIGHT_CHOICE_1",
+    "Te recibe algo poco común: una nave mantis que parece no haberte detectado."
+  ],
+  [
+    "text_MANTIS_FIGHT_CHOICE_2",
+    "Por una vez, ves a los mantis antes de que ellos te vean a ti."
+  ],
+  [
+    "text_MANTIS_FIGHT_CHOICE_3",
+    "Al ver la nave de guerra mantis emboscada en las coordenadas previstas, tu tripulación se alivia al notar que el salto te dejó a cierta distancia del destino."
+  ],
+  [
+    "text_MANTIS_FIGHT_CHOICE_4",
+    "Escuchas conversaciones mantis por las comunicaciones: \"¡Negativo, yo he matado a más humanos!\" Tragas saliva de forma evidente, pero por suerte aún no te ven."
+  ],
+  [
+    "text_MANTIS_FIGHT_CHOICE_5",
+    "Escuchas conversaciones mantis por las comunicaciones: \"El de la derecha empieza a pudrirse. Bájalo. Quítale los dedos. Sácalo por la esclusa\". Desde luego, no parecen amistosos..."
+  ],
+  [
+    "text_MANTIS_FIGHT_CHOICE_6",
+    "Escuchas conversaciones mantis por las comunicaciones: \"De acuerdo. La próxima nave te toca a ti. Buena caza\". Aún no te ven."
+  ],
+  [
+    "text_NOTHING_MANTIS_1",
+    "A estas alturas casi esperas un combate con los mantis, pero esta baliza parece estar totalmente desprovista de otras naves. Aprovechas para recuperar el aliento y revisar de nuevo los sistemas de la nave."
+  ],
+  [
+    "text_NOTHING_MANTIS_2",
+    "Lo único que ofrece esta baliza es una vista del espacio profundo y un breve respiro de las batallas. Para algunos debe de ser un refugio bienvenido."
+  ],
+  [
+    "text_NOTHING_MANTIS_3",
+    "Una explotación minera mantis cercana utiliza claramente a muchos esclavos engi para el trabajo pesado. Consideras por un momento liberarlos, pero la presencia mantis es demasiado poderosa. Decides mantener un perfil bajo."
+  ],
+  [
+    "text_NOTHING_MANTIS_4",
+    "No hay muchas zonas del espacio mantis que no estén salpicadas de restos de antiguas batallas, pero esta es una de ellas. Respiras hondo y te preparas para seguir adelante."
+  ],
+  [
+    "text_NOTHING_MANTIS_5",
+    "Aquí no hay nada salvo basura espacial y algunos planetoides inhabitables."
+  ],
+  [
+    "text_NOTHING_MANTIS_6",
+    "Crees ver algo moverse a la sombra de la baliza, pero todo sigue inmóvil."
+  ]
+]

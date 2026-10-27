@@ -1,0 +1,154 @@
+[
+  [
+    "event_LANIUS_SURRENDER_c1_choice",
+    "Elfogadjuk az ajánlatukat."
+  ],
+  [
+    "event_LANIUS_SURRENDER_c2_choice",
+    "Nem fogadjuk el a megadást!"
+  ],
+  [
+    "event_LANIUS_TRADER_LIST2_1_text",
+    "A csere végeztével szó nélkül távoznak."
+  ],
+  [
+    "event_LANIUS_TRADER_c1_choice",
+    "Beleegyezünk a cserébe."
+  ],
+  [
+    "event_LANIUS_TRADER_c2_choice",
+    "Elutasítjuk."
+  ],
+  [
+    "event_LANIUS_TRADER_c2_text",
+    "Szó nélkül távoznak."
+  ],
+  [
+    "event_LANIUS_TRADER_c3_choice",
+    "(Lanius legénység) Másik csereajánlatot kérünk."
+  ],
+  [
+    "event_LANIUS_TRADER_c3_text",
+    "Rövid, számodra érthetetlen beszélgetés után a kereskedő egy második javaslattal tér vissza."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_1_c1_choice",
+    "Üdv a fedélzeten!"
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_1_c1_text",
+    "A túlélő a hajó fedélzetére lép."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_1_c2_choice",
+    "Elutasítjuk a kérését."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_1_text",
+    "A megmentett hajó súlyosan megsérült a csatában. A legénység nagy része elfogadja az ajánlatodat, hogy kiteszed őket egy közeli állomáson. Egyikük felajánlja, hogy csatlakozik a legénységedhez."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_2_text",
+    "Úgy tűnik, a megtámadott hajó tudományos hajó volt. Megköszönik, hogy megmentetted őket, és kis jutalmat ajánlanak fel."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_3_text",
+    "Úgy tűnik, a legénység nem élte túl a támadást. Elviszel a hajó maradványaiból mindent, amit tudsz."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_4_c1_choice",
+    "A kapitány felajánlja, hogy felszerel egy berendezést a hajódra."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_4_text",
+    "Így válaszolnak: „Még jó, hogy akkor jöttél; különben most halottak lennénk. Hajóépítő vagyok, és szeretnék segíteni neked, ahogy te segítettél nekem.”"
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_5_text",
+    "„Ez a szektor egyre veszélyesebb a Föderáció barátai számára. Azt hiszem, a legénységem hálából ki tudná javítani a hajótested néhány sérülését.”"
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_LANIUS_6_text",
+    "A civil hajó bölcsen gyorsan visszavonult, amíg te lefoglaltad az ellenséges hajót."
+  ],
+  [
+    "ship_LANIUS_AUTO_REBEL_deadCrew_text",
+    "A lanius hajón már nem észlelhetők életjelek. Elindulsz megvizsgálni az automata lázadó hajót, amelynek elnyelése még folyamatban volt."
+  ],
+  [
+    "ship_LANIUS_AUTO_REBEL_destroyed_text",
+    "A lanius hajó darabokra hullik. Elindulsz megvizsgálni az automata lázadó hajót, amelynek elnyelése még folyamatban volt."
+  ],
+  [
+    "ship_LANIUS_AUTO_REBEL_gotaway_text",
+    "A lanius hajó elmenekült. Elindulsz megvizsgálni az automata lázadó hajót, amelynek elnyelése még folyamatban volt."
+  ],
+  [
+    "ship_LANIUS_BOARDERS_PDS_deadCrew_text",
+    "A lanius hajón már nem észlelhetők életjelek. Úgy döntesz, amint alkalom nyílik rá, hasznosítható anyagokat gyűjtesz belőle."
+  ],
+  [
+    "ship_LANIUS_BOARDERS_PDS_destroyed_text",
+    "A hajó darabokra hullik. Úgy döntesz, amint alkalom nyílik rá, hasznosítható anyagokat gyűjtesz belőle."
+  ],
+  [
+    "ship_LANIUS_FUELING_STATION_SHIP_deadCrew_text",
+    "A hajón már nincsenek életjelek. Kiszeded belőle a hasznos anyagokat."
+  ],
+  [
+    "ship_LANIUS_FUELING_STATION_SHIP_destroyed_c1_choice",
+    "Megvizsgáljuk a töltőplatformot."
+  ],
+  [
+    "ship_LANIUS_FUELING_STATION_SHIP_destroyed_text",
+    "A hajó felrobban, és hasznos ócskavas marad utána."
+  ],
+  [
+    "ship_LANIUS_HARVESTER_SHIP_deadCrew_text",
+    "A hajón már nincsenek életjelek. Kiszeded belőle a hasznos anyagokat."
+  ],
+  [
+    "ship_LANIUS_HARVESTER_SHIP_destroyed_c1_choice",
+    "Megvizsgáljuk a törmeléket."
+  ],
+  [
+    "ship_LANIUS_HARVESTER_SHIP_destroyed_text",
+    "A hajó felrobban, és hasznos ócskavas marad utána."
+  ],
+  [
+    "ship_LANIUS_MANTIS_DISTRESS_SHIP_deadCrew_text",
+    "A hajón már nincsenek életjelek. Kiszeded belőle a hasznos anyagokat."
+  ],
+  [
+    "ship_LANIUS_MANTIS_DISTRESS_SHIP_destroyed_c1_choice",
+    "Kapcsolatba lépünk az imádkozósáskákkal."
+  ],
+  [
+    "ship_LANIUS_MANTIS_DISTRESS_SHIP_destroyed_text",
+    "A hajó felrobban, és hasznos ócskavas marad utána."
+  ],
+  [
+    "ship_LANIUS_SLUG_DISTRESS_SHIP_deadCrew_text",
+    "A hajón már nincsenek életjelek. Kiszeded belőle a hasznos anyagokat."
+  ],
+  [
+    "ship_LANIUS_SLUG_DISTRESS_SHIP_destroyed_c1_choice",
+    "Kapcsolatba lépünk a csigákkal."
+  ],
+  [
+    "ship_LANIUS_SLUG_DISTRESS_SHIP_destroyed_text",
+    "A hajó felrobban, és hasznos ócskavas marad utána."
+  ],
+  [
+    "ship_PIRATE_CIVILIAN_LANIUS_deadCrew_text",
+    "A kalózhajón már nem észlelhetők életjelek. Sietve kapcsolatba lépsz a civil hajóval."
+  ],
+  [
+    "ship_PIRATE_CIVILIAN_LANIUS_destroyed_c1_choice",
+    "Kapcsolatba lépünk a civil hajóval."
+  ],
+  [
+    "ship_PIRATE_CIVILIAN_LANIUS_destroyed_text",
+    "A kalózhajó darabokra hullik. Sietve kapcsolatba lépsz a civil hajóval."
+  ]
+]

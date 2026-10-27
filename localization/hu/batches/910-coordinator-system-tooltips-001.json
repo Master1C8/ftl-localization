@@ -1,0 +1,502 @@
+[
+  [
+    "sabotaged",
+    "Szabotázs alatt"
+  ],
+  [
+    "hacked",
+    "Feltörve: átmeneti zavarok lépnek fel, az ajtók lezárva"
+  ],
+  [
+    "artillery_off",
+    "KI: a sugár nem töltődik"
+  ],
+  [
+    "doors_off",
+    "KI: az ajtók nem vezérelhetők"
+  ],
+  [
+    "pilot_off",
+    "KI: NINCS KITÉRÉS!"
+  ],
+  [
+    "sensors_off",
+    "KI: korlátozott látás"
+  ],
+  [
+    "engine_off",
+    "KI: NINCS KITÉRÉS!"
+  ],
+  [
+    "medbay_off",
+    "KI: a legénység nem gyógyítható"
+  ],
+  [
+    "weapons_off",
+    "KI: a fegyverek nem érhetők el"
+  ],
+  [
+    "drones_off",
+    "KI: a drónok nem működnek"
+  ],
+  [
+    "oxygen_off",
+    "KI: FOGY AZ OXIGÉN!"
+  ],
+  [
+    "clone_off",
+    "KI: a halott legénység végleg meghal"
+  ],
+  [
+    "shields_off",
+    "KI: A PAJZSOK NEM MŰKÖDNEK!"
+  ],
+  [
+    "clonebay_damaged",
+    " (Megjavítva többet gyógyít)"
+  ],
+  [
+    "combat_0",
+    "Növeli a legénység sebzését"
+  ],
+  [
+    "repair_0",
+    "Növeli a javítás sebességét"
+  ],
+  [
+    "cloning",
+    "Klónozás..."
+  ],
+  [
+    "power_not_ready",
+    "Nem áll készen: a lezárási képesség töltődik (lásd a portrétól balra)"
+  ],
+  [
+    "crew_skills",
+    "Legénységi készségek"
+  ],
+  [
+    "boost_power_speed",
+    "Lánchatás: gyorsabb töltés"
+  ],
+  [
+    "boost_power_damage",
+    "Lánchatás: nagyobb sebzés"
+  ],
+  [
+    "requires_missiles",
+    "Rakéta szükséges"
+  ],
+  [
+    "double_damage",
+    "2x sebzés rendszer nélküli helyiségekben."
+  ],
+  [
+    "chance_of_separator",
+    ", "
+  ],
+  [
+    "chance_of_fire",
+    "Tűz"
+  ],
+  [
+    "chance_of_breach",
+    "Lék"
+  ],
+  [
+    "chance_of_stun",
+    "Kábítás"
+  ],
+  [
+    "chance_low",
+    "Alacsony"
+  ],
+  [
+    "chance_medium",
+    "Közepes"
+  ],
+  [
+    "chance_high",
+    "Magas"
+  ],
+  [
+    "type_beam",
+    "Sugár"
+  ],
+  [
+    "type_bomb",
+    "Teleportáló bomba"
+  ],
+  [
+    "type_laser",
+    "Lézer"
+  ],
+  [
+    "type_laser_chain",
+    "Lánclézer"
+  ],
+  [
+    "type_laser_charge",
+    "Töltetes lézer"
+  ],
+  [
+    "type_missile",
+    "Rakéta"
+  ],
+  [
+    "type_crystal",
+    "Fizikai lövedék"
+  ],
+  [
+    "type_burst",
+    "Robbanás"
+  ],
+  [
+    "type_burst_chain",
+    "Láncrobbanás"
+  ],
+  [
+    "type_burst_charge",
+    "Töltetes robbanás"
+  ],
+  [
+    "type_ion",
+    "Ion"
+  ],
+  [
+    "type_ion_chain",
+    "Láncion"
+  ],
+  [
+    "type_ion_charge",
+    "Töltetes ionfegyver"
+  ],
+  [
+    "type_ion_effect",
+    "Energiát von el és rendszereket zárol"
+  ],
+  [
+    "type_bomb_effect",
+    "Megkerüli a pajzsokat"
+  ],
+  [
+    "type_burst_effect",
+    "Területi célzás"
+  ],
+  [
+    "type_charge_effect",
+    "Többször feltölthető"
+  ],
+  [
+    "type_chain_effect",
+    "Egymást követő lövésekkel javul"
+  ],
+  [
+    "drone_required",
+    "Bevetéséhez drónalkatrész kell"
+  ],
+  [
+    "tip_drone_generic",
+    "Tipp: bekapcsolásához egy drónalkatrészt kell felhasználni, utána pedig folyamatos energiaellátást igényel, a fegyverekhez hasonlóan."
+  ],
+  [
+    "tip_drone_warning",
+    "Figyelem: nincs drónrendszered. Boltban vásárolhatsz egyet."
+  ],
+  [
+    "tip_drone_drag",
+    "Tipp: jelenleg a raktérben van. A felszereléséhez húzd a drónrendszer egy szabad helyére."
+  ],
+  [
+    "tip_weapon_drag",
+    "Tipp: jelenleg a raktérben van. A felszereléséhez húzd a fegyverrendszer egy szabad helyére."
+  ],
+  [
+    "tip_beams",
+    "Tipp: az ellenség minden pajzsrétege eggyel csökkenti a sugár sebzését. Például egy háromsebzéses sugár két pajzsréteg ellen minden eltalált helyiségben egy sebzést okoz."
+  ],
+  [
+    "tip_missiles",
+    "Tipp: a rakéták megkerülik az ellenség összes pajzsát, de minden kilövés egy rakétába kerül. Az ellenséges védődrónok lelövik a beérkező rakétákat."
+  ],
+  [
+    "tip_bombs",
+    "Tipp: a bombák a pajzsok és védődrónok megkerülésével közvetlenül a hajóra teleportálnak. Kilövésük a rakétákéhoz hasonlóan egy rakétába kerül. A hajótestet sosem sebzik, de hatékonyan zavarhatják a legénységet és a rendszereket. Akár a saját hajódon lévő átszállókra is lőhetsz velük."
+  ],
+  [
+    "tip_ion",
+    "Tipp: minden egyes ionsebzés egy energiasávot von el a célzott rendszertől, majd 5 másodpercre zárolja azt, megakadályozva az energia visszaadását. Ha egy ionfegyver pajzsot talál, a sebzés automatikusan a pajzsrendszert éri."
+  ],
+  [
+    "tip_laser",
+    "Tipp: minden lézerlövést egyetlen pajzsréteg fog fel, a lézer sebzésétől függetlenül."
+  ],
+  [
+    "tip_hull",
+    "Tipp: a hajótestromboló fegyverek dupla sebzést okoznak, ha olyan helyiséget találnak el, amelyben nincs rendszer vagy alrendszer."
+  ],
+  [
+    "tip_charge",
+    "Tipp: a töltetes fegyvereket többször is feltöltheted, így növelve a tűzerejüket. Időt takaríthatsz meg, ha korábban elsütöd a fegyvert, de így kevesebb lövés áll majd készen."
+  ],
+  [
+    "tip_chain_laser",
+    "Tipp: a lánclézerek újratöltési ideje minden elsütéssel csökken. A fegyver zöld fényei mutatják, hányszor tüzelt már."
+  ],
+  [
+    "tip_chain_ion",
+    "Tipp: a láncion sebzése minden elsütéssel nő. A fegyver zöld fényei mutatják, hányszor tüzelt már."
+  ],
+  [
+    "tip_flak",
+    "Tipp: a repeszfegyverek egyetlen helyiség helyett egy területet céloznak. A kisebb pontosságért cserébe nagyobb tűzerőt és sebességet kínálnak, mint a hasonló lézerek."
+  ],
+  [
+    "tip_crystal",
+    "Tipp: a kristályfegyverek egy pajzsrétegen áthatolnak. Csak a 2. szintű vagy erősebb pajzsok állíthatják meg őket."
+  ],
+  [
+    "tip_combat",
+    "Tipp: a harci drónok bevetéséhez minden új ellenfélnél 1 drónalkatrész kell. Amíg energiát kapnak, támadják az ellenséget."
+  ],
+  [
+    "tip_defense",
+    "Tipp: a védődrónok bevetéséhez minden új helyszínen 1 drónalkatrész kell. Amíg energiát kapnak, védik a hajódat."
+  ],
+  [
+    "tip_boarding",
+    "Tipp: a beszállódrónok bevetéséhez minden új ellenfélnél 1 drónalkatrész kell. Átszállnak az ellenséges hajóra, és amíg energiát kapnak, támadnak."
+  ],
+  [
+    "tip_crew",
+    "Tipp: a legénységi drónok bevetéséhez 1 drón kell, de a megsemmisülésükig nem kell újra bevetni őket. A hajón maradnak, és amíg energiát kapnak, segítik a legénységet."
+  ],
+  [
+    "tip_repair_bomb",
+    "Tipp: a bombák sosem tévesztenek célt a saját hajódon, így ez a bomba bármely rendszeredet garantáltan teljesen megjavítja."
+  ],
+  [
+    "tip_heal_bomb",
+    "Tipp: ne feledd, a bombák elvéthetik az ellenséges hajót, ezért ne számíts rá, hogy ez biztosan meggyógyítja az átszállóidat!"
+  ],
+  [
+    "tip_fire_beam",
+    "Tipp: ez a gyújtósugár nem sebez hajótestet, ezért egyetlen pajzsrétegen sem tud áthatolni."
+  ],
+  [
+    "tip_crew_beam",
+    "Tipp: ez az életforma-irtó sugár nem sebez hajótestet, ezért egyetlen pajzsrétegen sem tud áthatolni. A drónokat sem sebzi!"
+  ],
+  [
+    "hack_no_system",
+    "Nincs, fel kell törni egy rendszert."
+  ],
+  [
+    "hack_oxygen",
+    "Ideiglenesen elszívja az oxigént az ellenséges hajóról."
+  ],
+  [
+    "hack_doors",
+    "Ideiglenesen a játékosnak kedvező páncélajtókká alakítja az ellenség összes ajtaját."
+  ],
+  [
+    "hack_shields",
+    "Ideiglenesen energiát von el az ellenség pajzsaitól."
+  ],
+  [
+    "hack_pilot",
+    "Ideiglenesen 0-ra csökkenti az ellenséges hajó kitérését."
+  ],
+  [
+    "hack_engines",
+    "Ideiglenesen 0-ra csökkenti az ellenséges hajó kitérését."
+  ],
+  [
+    "hack_sensors",
+    "Ideiglenesen kikapcsolja az ellenség érzékelőit."
+  ],
+  [
+    "hack_medbay",
+    "Ideiglenesen az ellenséges legénység gyógyítása helyett sebzésre készteti a gyengélkedőt."
+  ],
+  [
+    "hack_weapons",
+    "Ideiglenesen csökkenti az ellenséges fegyverek töltését."
+  ],
+  [
+    "hack_drones",
+    "Ideiglenesen megbénítja az ellenséges drónokat, és eséllyel meg is semmisíti őket."
+  ],
+  [
+    "hack_teleporter",
+    "Ideiglenesen átveszi az ellenséges teleportáló irányítását, és visszaküldi a legénységet az ellenséges hajóra."
+  ],
+  [
+    "hack_cloaking",
+    "Ideiglenesen kikapcsolja az ellenség álcázási képességét."
+  ],
+  [
+    "hack_artillery",
+    "Ideiglenesen visszafelé pörgeti az ellenség tüzérségének töltését."
+  ],
+  [
+    "hack_battery",
+    "Ideiglenesen kettővel csökkenti az ellenség reaktorenergiáját."
+  ],
+  [
+    "hack_clonebay",
+    "Ideiglenesen kikapcsolja a klónozót, megölve a lehetséges klónokat."
+  ],
+  [
+    "hack_mind",
+    "Felszabadít minden éppen irányított személyt, és ideiglenesen elmeirányítás alá von egy ellenséges egységet."
+  ],
+  [
+    "hack_hacking",
+    "Ideiglenesen megszakítja és kikapcsolja az ellenség rendszerfeltörését."
+  ],
+  [
+    "hack_oxygen_player",
+    "RENDSZER FELTÖRVE: GYORSAN FOGY AZ OXIGÉN."
+  ],
+  [
+    "hack_doors_player",
+    "RENDSZER FELTÖRVE: AZ AJTÓK AKADÁLYOZZÁK A LEGÉNYSÉG MOZGÁSÁT."
+  ],
+  [
+    "hack_shields_player",
+    "RENDSZER FELTÖRVE: A PAJZSOK ENERGIÁT VESZÍTENEK."
+  ],
+  [
+    "hack_pilot_player",
+    "RENDSZER FELTÖRVE: A KITÉRÉS 0-RA CSÖKKENT."
+  ],
+  [
+    "hack_engines_player",
+    "RENDSZER FELTÖRVE: A KITÉRÉS 0-RA CSÖKKENT."
+  ],
+  [
+    "hack_sensors_player",
+    "RENDSZER FELTÖRVE: AZ ÉRZÉKELŐK NEM MŰKÖDNEK."
+  ],
+  [
+    "hack_medbay_player",
+    "RENDSZER FELTÖRVE: A GYENGÉLKEDŐ SEBZI A LEGÉNYSÉGET!"
+  ],
+  [
+    "hack_weapons_player",
+    "RENDSZER FELTÖRVE: A FEGYVEREK TÖLTÉST VESZÍTENEK."
+  ],
+  [
+    "hack_drones_player",
+    "RENDSZER FELTÖRVE: A DRÓNOK MEGBÉNULTAK, ÉS FELROBBANHATNAK."
+  ],
+  [
+    "hack_teleporter_player",
+    "RENDSZER FELTÖRVE: SAJÁT LEGÉNYSÉGÜNK KÉNYSZERBŐL HAZATELEPORTÁL."
+  ],
+  [
+    "hack_cloaking_player",
+    "RENDSZER FELTÖRVE: AZ ÁLCÁZÁS MEGSZAKADT."
+  ],
+  [
+    "hack_artillery_player",
+    "RENDSZER FELTÖRVE: A TÜZÉRSÉG GYORSAN TÖLTÉST VESZÍT."
+  ],
+  [
+    "hack_battery_player",
+    "RENDSZER FELTÖRVE: A REAKTORENERGIA 2-VEL CSÖKKENT."
+  ],
+  [
+    "hack_clonebay_player",
+    "RENDSZER FELTÖRVE: NEM LEHET KLÓNOZNI, A LEGÉNYSÉG MEGHALHAT!"
+  ],
+  [
+    "hack_mind_player",
+    "RENDSZER FELTÖRVE: SAJÁT EGYSÉGÜNK ELLENSÉGES IRÁNYÍTÁS ALATT!"
+  ],
+  [
+    "hack_hacking_player",
+    "RENDSZER FELTÖRVE: A RENDSZERFELTÖRÉS IDEIGLENESEN MEGSZAKADT"
+  ],
+  [
+    "distraction",
+    "Beveted az elterelő bójákat, így több időd marad a szektor felfedezésére, mielőtt a flotta utolér."
+  ],
+  [
+    "added_quest",
+    "Küldetésjelölő került a térképedre!"
+  ],
+  [
+    "no_time",
+    "A térképet megvizsgálva rájössz, hogy nem lesz rá időd, és el kell jutnod a Föderáció bázisára! A küldetést egy másik napra hagyod."
+  ],
+  [
+    "added_quest_sector",
+    "Küldetésjelölő került a következő szektorba!"
+  ],
+  [
+    "circle_ship",
+    "Gratulálunk! Az 5. szektor elérésével feloldottad az Engi hajót a későbbi végigjátszásokhoz!"
+  ],
+  [
+    "intruder_energy",
+    "Biztosan van szuperpajzs-megkerülő egységük; átszállók vannak a fedélzeten!"
+  ],
+  [
+    "event_crew_full",
+    " [Figyelem: el kell bocsátanod egy legénységi tagot, mert már minden hely foglalt.]"
+  ],
+  [
+    "unlock_ship_1",
+    "Az engik titkos technológiája megérkezett a hangárba. A lopakodóhajó feloldva!"
+  ],
+  [
+    "unlock_ship_2",
+    "Az imádkozósáska-cirkáló feloldva, és bekerült a hangárba!"
+  ],
+  [
+    "unlock_ship_4",
+    "A föderációs cirkáló feloldva, és bekerült a hangárba!"
+  ],
+  [
+    "unlock_ship_5",
+    "A csigacirkáló feloldva, és bekerült a hangárba!"
+  ],
+  [
+    "unlock_ship_6",
+    "A kőlények egy cirkálót szállítanak a hangárba. A Bástya feloldva!"
+  ],
+  [
+    "unlock_ship_7",
+    "A zoltán cirkáló feloldva, és bekerült a hangárba!"
+  ],
+  [
+    "unlock_ship_8",
+    "A kristálylény hajó a hangárba kerül. A Bravais feloldva!"
+  ],
+  [
+    "augment",
+    "Hajókiegészítő:"
+  ],
+  [
+    "oxygen",
+    "az oxigénrendszer"
+  ],
+  [
+    "doors",
+    "az ajtók"
+  ],
+  [
+    "shields",
+    "a pajzsok"
+  ],
+  [
+    "pilot",
+    "a kormányzás"
+  ],
+  [
+    "engines",
+    "a hajtóművek"
+  ]
+]

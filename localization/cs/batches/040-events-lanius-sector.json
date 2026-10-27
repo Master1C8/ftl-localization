@@ -1,0 +1,170 @@
+[
+  [
+    "ship_LANIUS_HARVESTER_SHIP_deadCrew_text",
+    "Na lodi už nejsou žádné známky života. Odvezete z ní využitelný materiál."
+  ],
+  [
+    "ship_LANIUS_HARVESTER_SHIP_destroyed_c1_choice",
+    "Prozkoumat trosky."
+  ],
+  [
+    "ship_LANIUS_HARVESTER_SHIP_destroyed_text",
+    "Loď exploduje a zůstane po ní hromada využitelného šrotu."
+  ],
+  [
+    "ship_LANIUS_MANTIS_DISTRESS_SHIP_deadCrew_text",
+    "Na lodi už nejsou žádné známky života. Odvezete z ní využitelný materiál."
+  ],
+  [
+    "ship_LANIUS_MANTIS_DISTRESS_SHIP_destroyed_c1_choice",
+    "Spojit se s kudlankami."
+  ],
+  [
+    "ship_LANIUS_MANTIS_DISTRESS_SHIP_destroyed_text",
+    "Loď exploduje a zůstane po ní hromada využitelného šrotu."
+  ],
+  [
+    "ship_LANIUS_SLUG_DISTRESS_SHIP_deadCrew_text",
+    "Na lodi už nejsou žádné známky života. Odvezete z ní využitelný materiál."
+  ],
+  [
+    "ship_LANIUS_SLUG_DISTRESS_SHIP_destroyed_c1_choice",
+    "Spojit se se slimáky."
+  ],
+  [
+    "ship_LANIUS_SLUG_DISTRESS_SHIP_destroyed_text",
+    "Loď exploduje a zůstane po ní hromada využitelného šrotu."
+  ],
+  [
+    "ship_PIRATE_CIVILIAN_LANIUS_deadCrew_text",
+    "Na pirátské lodi už nejsou zaznamenány žádné známky života. Spěcháte navázat spojení s civilní lodí."
+  ],
+  [
+    "ship_PIRATE_CIVILIAN_LANIUS_destroyed_c1_choice",
+    "Spojit se s civilní lodí."
+  ],
+  [
+    "ship_PIRATE_CIVILIAN_LANIUS_destroyed_text",
+    "Pirátská loď se rozpadne. Spěcháte navázat spojení s civilní lodí."
+  ],
+  [
+    "text_LANIUS_PIRATE_CIVILIAN_TEXT_1",
+    "Objevíte opuštěný důlní komplex, který si právě „přivlastňují“ laniové. Okamžitě však dostanete volání z civilní transportní lodi: „Pomoc! Snažili jsme se utéct před příletem laniů, jenže nás chytili piráti!“ Vidíte osamělou pirátskou loď, z níž se útočníci přesouvají na civilní plavidlo."
+  ],
+  [
+    "text_LANIUS_PIRATE_CIVILIAN_TEXT_2",
+    "Když vy a další loď skočíte do oblasti, z úkrytu se vynoří pirátská loď. Senzory ukazují, že piráti zběžně oskenovali váš zbraňový systém a pak se vydali pronásledovat neozbrojenou civilní loď."
+  ],
+  [
+    "text_LANIUS_PIRATE_CIVILIAN_TEXT_3",
+    "Pirátská loď pálí na malá plavidla kotvící u tankovací stanice. Vysílá na širokopásmovém kanálu. Zachytíte část rozhořčené tirády osoby velící lodi: „...neuniklo mi, že jste obchodovali s těmi zatracenými sběrači. Ukážu vám, co se stane, když zkusíte podrazit ceny gangu Červeného obra!“"
+  ],
+  [
+    "text_LANIUS_PIRATE_FIGHT_TEXT_1",
+    "Poblíž majáku zřejmě pirátská loď ohrožuje malé plavidlo s uprchlíky. Jakmile spatří váš přílet, otočí se k vám a přiblíží se. Civilní loď neztrácí čas a odletí skokem, ale to piráty zjevně jen utvrdí v jejich odhodlání."
+  ],
+  [
+    "text_LANIUS_PIRATE_FIGHT_TEXT_2",
+    "Mezi zbytky několika laniuských lodí stojí vylepšená pirátská loď. Ozve se vám: „Tihle floutci si myslej, že si sem můžou jen tak nakráčet do našeho sektoru? To je drzost, co? No, však už určitě víte, jak to chodí. Tak jdem na to.“"
+  ],
+  [
+    "text_LANIUS_PIRATE_FIGHT_TEXT_3",
+    "Kolem majáku jsou rozesety trosky několika bitevních lodí. Když se přiblížíte, prorazí si mezi vraky cestu pirátská loď a zaútočí. Určitě používá kov jako návnadu, aby lanie vlákala do pasti."
+  ],
+  [
+    "text_LANIUS_PIRATE_FIGHT_TEXT_4",
+    "Pirátská loď hlídkující v tomto sektoru nezahálela. V okolí leží trosky několika povstaleckých průzkumných lodí a nejméně jednoho civilního plavidla. „Vítejte, vítejte, na další se tu místo najde!“ přivítá vás přehnaně sebejistý pirát, zatímco nabíjí zbraně a přechází do útoku."
+  ],
+  [
+    "text_LANIUS_PIRATE_FIGHT_TEXT_5",
+    "Pirát vás spatří dřív než vy jeho... Připravte se k boji!"
+  ],
+  [
+    "text_LANIUS_REBEL_FIGHT_TEXT_1",
+    "Po příletu spatříte několik povstaleckých lodí, které se snaží odradit laniuské sběrače od „přivlastnění“ jejich předsunuté stanice. Kolem prolétající povstalecká hlídka vás zpozoruje a vyrazí vás zadržet."
+  ],
+  [
+    "text_LANIUS_REBEL_FIGHT_TEXT_2",
+    "Poblíž majáku hlídkuje povstalecká průzkumná loď. „Ha! Hned jak se rozneslo, že je tenhle sektor nebezpečný, bylo mi jasné, že se tudy pokusíte proplížit. Vzdejte se!“"
+  ],
+  [
+    "text_LANIUS_REBEL_FIGHT_TEXT_3",
+    "Zachytíte rozhovor povstalecké hlídky s lidskou hornickou kolonií: „...chápeme, že máte strach, ale podle všech zpráv si ti kovoví parchanti vybírají jen opuštěné osady. Kdybychom přesouvali flotily kvůli každé žádosti z nějakého zapadákova... moment, co to...“ Než stihnete zareagovat, spojení se přeruší a povstalecká loď zaútočí."
+  ],
+  [
+    "text_LANIUS_REBEL_FIGHT_TEXT_4",
+    "U majáku si všimnete malé povstalecké lodi, která odhání laniuské sběrače od vraku povstalecké bitevní lodi. Jakmile vás povstalci zpozorují a vyrazí do útoku, laniuské lodě se vrátí ke kořisti jako mouchy na odpadky."
+  ],
+  [
+    "text_LANIUS_REBEL_FIGHT_TEXT_5",
+    "Ozve se vám někdo z povstalců. „Kdo by si pomyslel, že nejhledanější loď v kvadrantu jen tak zabloudí k mé stanici? Připravte se na setkání se svým stvořitelem.“"
+  ],
+  [
+    "text_LANIUS_REBEL_FIGHT_TEXT_6",
+    "Přilétáte téměř přesně v tutéž chvíli jako povstalecká loď. Těžko říct, kdo je překvapenější, ale nezbývá než bojovat."
+  ],
+  [
+    "text_NOTHING_LANIUS_1",
+    "Podle map se tu odehrála menší potyčka o vojenský komplex na blízkém měsíci. Kupodivu skeny nezachytily žádné trosky po bitvě ani po stanici. Další oblast, kterou laniové vysáli do posledního kousku."
+  ],
+  [
+    "text_NOTHING_LANIUS_2",
+    "Skeny neukazují žádné lodě ani osady v okolí. Nemáte jak zjistit, zda byla oblast vždy neobydlená, nebo ji laniové prostě vymazali."
+  ],
+  [
+    "text_NOTHING_LANIUS_3",
+    "Několik uprchlických lodí se chystá na dlouhou cestu do jiného sektoru. Vyprávějí vám, jak je obklíčilo několik laniuských vojenských lodí a začalo jim hackovat FTL pohony. Laniové naštěstí po krátkém oskenování civilních plavidel odletěli, ale uprchlíky to pořádně vyděsilo."
+  ],
+  [
+    "text_NOTHING_LANIUS_4",
+    "Minete civilní loď, která vás varuje před lanii v okolí. „Jeden z nich napadl civilní transport a začal jim tavit ten zatracený trup. Ale pak se stalo něco úplně šíleného... Jiná kovová loď začala pálit na svého společníka, dokud neustoupil.“ Laniové se zřejmě neshodnou na tom, co by se mělo rozebírat."
+  ],
+  [
+    "text_NOTHING_LANIUS_5",
+    "Vyptáte se v místní osadě. Popíšou vám flotilu kovových lodí, která beze slova sbírala všechen opuštěný kov a trosky v okolí. Když se přiblížila k důležitým družicím, osady vypálily několik varovných ran z protilodních baterií. Laniové odletěli, přestože měli zjevně dost palebné síly, aby osady přemohli."
+  ],
+  [
+    "text_NOTHING_LANIUS_6",
+    "Narazíte na lidskou civilní loď, která se chystá opustit sektor. Ozve se vám: „Mizíme odsud! Nějaký kult tu blábolil o šíření nemoci zvané humanitida. Násilím se dostali na naši palubu a snažili se otevřít všechny přechodové komory. Řvali při tom: ‚Buďte očištěni!‘ To už nikde není bezpečno?“"
+  ],
+  [
+    "text_START_BEACON_LANIUS_1",
+    "Po sérii bitev, které zdecimovaly místní obyvatelstvo, zůstal tento sektor z velké části opuštěný. Podle zpráv se tu po zbytcích pídí neobvyklý mimozemský druh. Raději buďte ve střehu."
+  ],
+  [
+    "text_START_BEACON_LANIUS_2",
+    "V tomto sektoru proběhlo mnoho velkých bitev mezi federační a povstaleckou flotilou. Kupodivu po nich zůstalo jen velmi málo stop..."
+  ],
+  [
+    "text_START_BEACON_LANIUS_3",
+    "Přišla řada zpráv o vyspělých lodích, které v tomto sektoru rozebírají vraky a opuštěné důlní komplexy. Že by se laniové znovu objevili?"
+  ],
+  [
+    "text_START_BEACON_LANIUS_4",
+    "Válka se prohnala tímto civilním sektorem a teprve nedávno začalo mizet i těch několik známek života, které tu zůstaly. Podle pověstí za to mohou laniové."
+  ],
+  [
+    "text_STORE_LANIUS_1",
+    "Ozve se vám velká transportní loď, na níž probíhá údržba. „Srdečně vás zdravíme. Jakmile opravíme tuhle chladicí šachtu, mizíme ze sektoru. Doporučuju vám totéž. Skoro čekám, že se ty zatracené kovové zrůdy každou chvíli objeví a pokusí se nám roztavit loď. Snažíme se zbavit části zásob. Nechcete něco koupit?“"
+  ],
+  [
+    "text_STORE_LANIUS_2",
+    "Po příletu objevíte několik laniuských lodí kotvících u čehosi, co vypadá jako stanice. Spěcháte pryč, ale uleví se vám, když se ozvou ve vašem jazyce. „Koupit? Prodat? Obchodníci.“ Se sběrači se zřejmě přistěhovali i nějací kupci."
+  ],
+  [
+    "text_STORE_LANIUS_3",
+    "Poblíž majáku stojí obchodní skladiště. Stanici střeží překvapivý počet vojenských lodí. Na širokopásmovém kanálu zachytíte reklamu: „Lodní díly, opravy, palivo, suvenýry. Máme všechno. Navštivte jediný obchod na této straně Omacronu 6, který se nebojí sběračů.“"
+  ],
+  [
+    "text_STORE_LANIUS_4",
+    "Přilétáte k prázdné vesmírné stanici, nepochybně opuštěné kvůli hrozbě laniů. V lodním depu zachytíte známky života a spatříte několik neumělých cedulí s nápisem „Všechno musí pryč!“"
+  ],
+  [
+    "text_STORE_LANIUS_5",
+    "U tohoto majáku je rušno. Zdá se, že se někteří obchodníci rozhodli vydělat na tom, že tu desítky uprchlických lodí nabíjejí své FTL pohony. Prohlédnete si jejich zboží."
+  ],
+  [
+    "text_STORE_LANIUS_6",
+    "Z blízké stanice přijde zpráva: „Konec je tu! Kovoví démoni přišli pohltit samotnou vaši podstatu! Ještě však není pozdě připravit se na nejhorší!“ Zdá se, že šlo o reklamu na vesmírný dok. Prohlédnete si jeho nabídku."
+  ]
+]

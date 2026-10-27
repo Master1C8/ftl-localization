@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "locale": "hu",
+  "status": "reviewed",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "supplement": "localization-assets/special-scenes-supplement-001.json",
+  "supplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "glossarySha256": "83acdefc2d5d10b4ef6c05b0308f88258fcd6eeb9932a0d2b3d8bddaff06ba84",
+  "cases": [
+    {
+      "id": "ftl-humanitis-cult-wordplay",
+      "reviewed": true,
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[350]/text()",
+          "target": "Egy ember civileket szállító hajóra bukkansz, amely épp elhagyni készül a szektort. Üzenetet küldenek: „Eltűnünk innen! Valami szekta az emberitisz nevű kór terjedéséről zagyvált. Erőszakkal a hajónkra szálltak, és megpróbálták kinyitni az összes légzsilipünket, miközben azt kiabálták: »Tisztuljatok meg!« Már sehol sincs biztonság?”"
+        }
+      ],
+      "source": "You come across a human civilian ship preparing to leave the sector. They message you, \"We're getting out of here! There was some cult rambling about the spreading of the disease, Humanitis. They forcefully boarded our ship and tried to open all of our airlocks, shouting, \"Be purged!\" Is nowhere safe anymore?\"",
+      "sourceSha256": "41e63ba201abf037150b315c397266f1c48298cc8da967732080455cbdc8ad15",
+      "understandingAndEffect": "emberitisz joins the approved Human species term ember with the familiar disease suffix -itisz. The reported insult stays a cult claim, framed as rambling, not a confirmed disease. The civilian victims are Human; cultists forcefully boarded and only attempted opening every airlock. The quoted purge cry and rhetorical safety question remain.",
+      "identityAndAdapterContract": "Scalar display replacement text_NOTHING_LANIUS_6, referenced in NOTHING_LANIUS textList[3]; no input, comparison or lookup value is translated. Preserve the text-list order, weighted repeated IDs and every XML control. Existing static byte-span writer needs no adapter change. Native rendering remains unverified.",
+      "positiveAcceptance": [
+        "Read actual complete English/Hungarian paragraph against textList[3] XML: cult claim, Human disease pun, forced boarding, attempted all-airlock opening, purge cry and question retained.",
+        "Accepted target equals authored batch 022 exactly; no runtime control changes."
+      ],
+      "negativeAcceptance": [
+        "Reject a confirmed medical diagnosis or generic disease without Human wordplay.",
+        "Reject victim/boarder reversal, completed opening or omission of all/plural airlocks."
+      ],
+      "runtimeStatus": "not-run",
+      "contextRoot": "data/dlcEvents_anaerobic.xml#/FTL[1]/textList[3]",
+      "contextXml": "<textList name=\"NOTHING_LANIUS\">\n\t<text id=\"text_NOTHING_LANIUS_1\" />\n\t<text id=\"text_NOTHING_LANIUS_2\" />\n\t<text id=\"text_NOTHING_LANIUS_3\" />\n\t<text id=\"text_NOTHING_LANIUS_4\" />\n\t<text id=\"text_NOTHING_LANIUS_5\" />\n\n\n\t<text id=\"text_NOTHING_LANIUS_6\" />\n\t<text id=\"text_NOTHING_LANIUS_1\" />\n\t<text id=\"text_NOTHING_LANIUS_2\" />\n\n</textList>\n\n\n",
+      "contextFileSha256": "f023a874eca0058b6779e9bab7f238d5e2ee0752cbb112e71e8b39eba20dfe84"
+    }
+  ],
+  "mandatoryAdditionalIds": [
+    "data/text_events.xml#/FTL[1]/text[350]/text()",
+    "data/text_events.xml#/FTL[1]/text[1585]/text()",
+    "data/text_events.xml#/FTL[1]/text[1586]/text()",
+    "data/text_events.xml#/FTL[1]/text[1587]/text()",
+    "data/text_events.xml#/FTL[1]/text[1588]/text()",
+    "data/text_events.xml#/FTL[1]/text[1589]/text()",
+    "data/text_events.xml#/FTL[1]/text[1590]/text()",
+    "data/text_events.xml#/FTL[1]/text[1591]/text()"
+  ],
+  "sourceFindingAdjudication": {
+    "id": "TH-SOURCE-001",
+    "status": "adjudicated-preserve-source-with-unverified-native-effect",
+    "decision": "Preserve pinned English meanings and XML signs/controls; no gameplay repair or reversed delay wording. Include these seven unchanged-source IDs in next mandatory review packet."
+  },
+  "reviewEvidence": {
+    "sourceReadChunk": "39d2f0",
+    "targetReadChunk": "d8a6e3",
+    "type": "author-preparation read, not full semantic or independent review"
+  },
+  "independentReview": "pending",
+  "runtime": "not-run"
+}

@@ -1,0 +1,206 @@
+[
+  [
+    "event_LANIUS_HARVESTER_SHIP_LIST_1_text",
+    "A vetélytárs kiiktatásával átvizsgálod a törmeléket, de úgy tűnik, a laniusok nagy részét már begyűjtötték, mielőtt megérkeztél."
+  ],
+  [
+    "event_LANIUS_HARVESTER_SHIP_LIST_2_text",
+    "A vetélytárs kiiktatásával átvizsgálod a mezőt, és begyűjtesz mindent, amit tudsz."
+  ],
+  [
+    "event_LANIUS_HARVESTER_SHIP_LIST_3_text",
+    "Úgy tűnik, még azelőtt megzavartad a laniusokat, hogy sokat begyűjthettek volna a törmelékből, így jó zsákmánnyal távozol."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c1_choice",
+    "Megpróbálunk magunknak is begyűjteni belőle."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c1_text",
+    "Miközben a törmelék között próbálsz navigálni, túl közel kerülsz a lanius hajóhoz, ők pedig megpróbálnak titeket is begyűjteni!"
+  ],
+  [
+    "event_LANIUS_HARVESTER_c2_choice",
+    "(Továbbfejlesztett kormányzás) Bekapcsoljuk a robotpilótát, és biztonságosan begyűjtjük a törmeléket."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c2_text",
+    "A számítógép segítségével kényelmes távolságot tudsz tartani a lanius hajótól, és összetűzés nélkül gyűjtesz erőforrásokat a törmelékmezőből."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c3_choice",
+    "(Fejlett kormányzás) Bekapcsoljuk a robotpilótát, és biztonságosan begyűjtjük a törmeléket."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c3_text",
+    "A számítógép segítségével kényelmes távolságot tudsz tartani a lanius hajótól, és összetűzés nélkül jelentős mennyiségű erőforrást gyűjtesz a törmelékmezőből."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c4_choice",
+    "Megtámadjuk a hajót."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c4_text",
+    "Támadásba lendülsz, és bekapcsolod a fegyvereidet: kis szerencsével hamarosan csak a tiéd lesz az ásványmező."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c5_choice",
+    "Nem foglalkozunk a hajóval."
+  ],
+  [
+    "event_LANIUS_HARVESTER_c5_text",
+    "Feltöltöd a hajtóművedet, és a következő ugrásra készülsz. Felesleges magadra haragítani a laniusokat, ha nincs rá szükség."
+  ],
+  [
+    "event_LANIUS_HARVESTER_text",
+    "A szkennelések lanius hajót észleltek ebben a rendszerben: úgy tűnik, egy gazdag törmelékmezőben navigálva ásványokat gyűjt."
+  ],
+  [
+    "event_LANIUS_MANTIS_DISTRESS_END_1_text",
+    "Az imádkozósáskák sziszegnek és kattognak: dühösek, amiért megmentették őket, és önmagukra is, amiért megmentésre szorultak. Megválnak némi, a hajótestükről már levált ócskavastól és néhány, számukra már használhatatlan rakétától."
+  ],
+  [
+    "event_LANIUS_MANTIS_DISTRESS_END_2_text",
+    "Az imádkozósáska hajó túlságosan súlyos károkat szenvedett: nincsenek túlélők. Begyűjtesz annyi erőforrást a roncsokból, amennyit tudsz."
+  ],
+  [
+    "event_LANIUS_MANTIS_DISTRESS_c1_choice",
+    "Megtámadjuk a lanius hajót."
+  ],
+  [
+    "event_LANIUS_MANTIS_DISTRESS_c1_text",
+    "Úgy tűnik, a laniusok még nem vettek észre, de majd most fognak. Beleveted magad a csatába, és a lanius hajót veszed célba!"
+  ],
+  [
+    "event_LANIUS_MANTIS_DISTRESS_c2_choice",
+    "Sorsukra hagyjuk az imádkozósáskákat."
+  ],
+  [
+    "event_LANIUS_MANTIS_DISTRESS_c2_text",
+    "A lanius hajó gyorsan legyőzi az imádkozósáskák hajóját. Eltávolodsz, miközben a laniusok a maradványaiból táplálkoznak."
+  ],
+  [
+    "event_LANIUS_MANTIS_DISTRESS_text",
+    "Úgy tűnik, az itteni imádkozósáska hajó vészjeladója meghibásodott... Valószínűleg azért, mert egy lanius hajó a hajótestét és alrendszereit bányássza! Nem úgy fest, hogy az imádkozósáska hajó sokáig kitartana."
+  ],
+  [
+    "event_LANIUS_NOBOARDERS_PDS_text",
+    "Érkezéskor rögtön káosz vesz körül: egy bolygó hajóelhárító ütege több lanius hajóra tüzel. Az egyik harci hajó tévesen azt hiszi, hogy a bolygó védelmének megsegítésére jöttél. Harcállásokba!"
+  ],
+  [
+    "event_LANIUS_PIRATE_BOARDERS_text",
+    "Néhány legyengült, éhes ember képe jelenik meg a képernyődön. „Azok a fém rohadékok azt hiszik, hogy csak úgy elnyelhetik a hajtóműveink felét, aztán itt hagyhatnak minket megdögleni? Remélem, megérted, miért kell erővel elvennünk a hajódat.”"
+  ],
+  [
+    "event_LANIUS_PIRATE_CIVILIAN_c1_choice",
+    "Megtámadjuk a kalózt."
+  ],
+  [
+    "event_LANIUS_PIRATE_CIVILIAN_c1_text",
+    "Tölteni kezded a fegyvereidet, amivel hamar felkelted a kalózhajó figyelmét."
+  ],
+  [
+    "event_LANIUS_PIRATE_CIVILIAN_c2_choice",
+    "Elkerüljük az összetűzést."
+  ],
+  [
+    "event_LANIUS_PIRATE_CIVILIAN_c2_text",
+    "Sajnos nem az a küldetésed, hogy megments mindenkit, akit ez a háború vagy a lanius invázió érint."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c1_choice",
+    "45 ócskavasat adunk egy hajókiegészítő elkészítéséért."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c1_text",
+    "Átküldöd az ócskavasat, és figyeled a mesterek munkáját. Könnyedén alakítják a fémet használható darabokká, majd különféle további anyagokat adnak hozzá a hajójukról, hogy elkészítsék a hajókiegészítőt. Megköszönöd, és felrakod a hajódra."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c2_choice",
+    "50 ócskavasat adunk egy fegyver elkészítéséért."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c2_text",
+    "Átküldöd az ócskavasat, és figyeled a mesterek munkáját. Könnyedén alakítják a fémet használható darabokká, majd különféle további anyagokat adnak hozzá a hajójukról, hogy elkészítsék a fegyvert. Megköszönöd, és felrakod a hajódra."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c3_choice",
+    "40 ócskavasat adunk egy drónterv elkészítéséért."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c3_text",
+    "Átküldöd az ócskavasat, és figyeled a mesterek munkáját. Könnyedén alakítják a fémet használható darabokká, majd különféle további anyagokat adnak hozzá a hajójukról, hogy elkészítsék a tervet. Megköszönöd, és felrakod a hajódra."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c4_choice",
+    "Elutasítjuk az ajánlatukat."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c4_text",
+    "Megköszönöd a tájékoztatást, és ugráshoz készülsz."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c5_c1_choice",
+    "35 ócskavasat adunk egy hajókiegészítő elkészítéséért."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c5_c2_choice",
+    "40 ócskavasat adunk egy fegyver elkészítéséért."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c5_c3_choice",
+    "30 ócskavasat adunk egy drónterv elkészítéséért."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c5_choice",
+    "(Lanius legénység) Felajánljuk, hogy segítünk a munkában."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_c5_text",
+    "Legénységi tagod felajánlja, hogy a folyamat felgyorsítása érdekében besegít. Úgy vélik, az extra segítséggel valamivel hatékonyabb lehet a munka, ezért kevesebb ócskavasat kérnek."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_choice",
+    "Érdeklődünk a folyamatról."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c1_text",
+    "Így válaszolnak: „Halvány fogalmunk sincs, hogyan működik. Úgy tűnik, testük egy részét beleolvasztják a fémbe, és átformálják. Szívesen bemutatják a képességüket, ha van némi fölös fém, amit szeretnél valamivé alakíttatni.”"
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c2_choice",
+    "Hagyjuk őket kutatni."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_c2_text",
+    "Bár veleszületett képességük lemásolása beláthatatlan hatással lenne a kereskedelmi gyártásra, a küldetésed most sokkal fontosabb."
+  ],
+  [
+    "event_LANIUS_RESEARCHER_CRAFT_text",
+    "Egy kereskedőhajó dokkolt egy lanius szállítóhajóhoz. Üzenetet küldesz, hogy szükségük van-e segítségre. Kiderül, hogy a laniusok fémátformáló képességét tanulmányozzák."
+  ],
+  [
+    "event_LANIUS_SLUG_DISTRESS_END_1_text",
+    "A csigák a tűzharcot kihasználva elmenekültek a rendszerből. Ennyit a háláról."
+  ],
+  [
+    "event_LANIUS_SLUG_DISTRESS_END_2_text",
+    "A csigák kelletlenül megköszönik a segítséget, bizonygatják, hogy végig uralták a helyzetet, megpróbálnak fizetséget kérni tőled azért, amiért segítettek neked, majd egy óra múlva végül engednek, és adnak némi készletet."
+  ],
+  [
+    "event_LANIUS_SLUG_DISTRESS_c1_choice",
+    "Megtámadjuk a lanius hajót."
+  ],
+  [
+    "event_LANIUS_SLUG_DISTRESS_c2_choice",
+    "Sorsukra hagyjuk a csigákat."
+  ],
+  [
+    "event_LANIUS_SLUG_DISTRESS_c2_text",
+    "Békén hagyod a lanius hajót, és készülsz a következő jeladóhoz ugrani."
+  ],
+  [
+    "event_LANIUS_SLUG_DISTRESS_text",
+    "A rendszer vészjelzését egy laniusok által támadott csiga hajó küldi! A csigák segítségért könyörögnek, miközben a laniusok a hajótestlemezeiket tépik."
+  ]
+]

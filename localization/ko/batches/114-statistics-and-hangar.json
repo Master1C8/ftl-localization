@@ -1,0 +1,342 @@
+[
+  [
+    "stats_shipbest",
+    "함선 최고 기록"
+  ],
+  [
+    "stats_topscores",
+    "최고 점수"
+  ],
+  [
+    "stats_achievements",
+    "도전 과제"
+  ],
+  [
+    "stats_stats",
+    "통계"
+  ],
+  [
+    "defeated_stat",
+    "격파한 함선"
+  ],
+  [
+    "beacons_stat",
+    "탐사한 신호소"
+  ],
+  [
+    "scrap_stat",
+    "수집한 스크랩"
+  ],
+  [
+    "crew_stat",
+    "고용한 선원"
+  ],
+  [
+    "most_defeated_stat",
+    "최다 함선 격파"
+  ],
+  [
+    "most_beacons_stat",
+    "최다 신호소 탐사"
+  ],
+  [
+    "most_scrap_stat",
+    "최다 스크랩 수집"
+  ],
+  [
+    "most_crew_stat",
+    "최다 선원 고용"
+  ],
+  [
+    "total_defeated_stat",
+    "총 격파 함선"
+  ],
+  [
+    "total_beacons_stat",
+    "총 탐사 신호소"
+  ],
+  [
+    "total_scrap_stat",
+    "총 수집 스크랩"
+  ],
+  [
+    "total_crew_stat",
+    "총 고용 선원"
+  ],
+  [
+    "crew_evasions",
+    "조종으로 회피한 횟수"
+  ],
+  [
+    "crew_repairs",
+    "수리 횟수"
+  ],
+  [
+    "crew_kills",
+    "전투 처치 수"
+  ],
+  [
+    "crew_jumps",
+    "생존한 도약 횟수"
+  ],
+  [
+    "crew_masteries",
+    "달인에 도달한 기술 수"
+  ],
+  [
+    "most_crew_evasions",
+    "최다 조종 회피"
+  ],
+  [
+    "most_crew_repairs",
+    "최다 수리"
+  ],
+  [
+    "most_crew_kills",
+    "최다 전투 처치"
+  ],
+  [
+    "most_crew_jumps",
+    "최다 도약 생존"
+  ],
+  [
+    "most_crew_masteries",
+    "최다 기술 달인 달성"
+  ],
+  [
+    "records_heading",
+    "한 게임 최고 기록:"
+  ],
+  [
+    "crew_heading",
+    "선원 기록:"
+  ],
+  [
+    "stats_heading",
+    "이번 게임 통계:"
+  ],
+  [
+    "total_heading",
+    "누계:"
+  ],
+  [
+    "final_score",
+    "최종 점수"
+  ],
+  [
+    "total_games",
+    "총 플레이 횟수"
+  ],
+  [
+    "total_victories",
+    "총 승리 횟수"
+  ],
+  [
+    "progression_heading",
+    "일반 진행:"
+  ],
+  [
+    "distance_heading",
+    "더 먼 곳으로:"
+  ],
+  [
+    "skill_heading",
+    "기술 및 장비 위업:"
+  ],
+  [
+    "new_crew",
+    "신규!"
+  ],
+  [
+    "new_achievement",
+    "신규!"
+  ],
+  [
+    "new_score",
+    "신기록!"
+  ],
+  [
+    "type_a",
+    "A형"
+  ],
+  [
+    "type_b",
+    "B형"
+  ],
+  [
+    "type_c",
+    "C형"
+  ],
+  [
+    "ach_unlocked",
+    "도전 과제 달성!"
+  ],
+  [
+    "layout_unlocked",
+    "함선 배치형 해금!"
+  ],
+  [
+    "ship_unlocked",
+    "함선 해금!"
+  ],
+  [
+    "ach_easy",
+    "쉬움에서 달성"
+  ],
+  [
+    "ach_normal",
+    "보통에서 달성"
+  ],
+  [
+    "ach_hard",
+    "어려움에서 달성"
+  ],
+  [
+    "victory",
+    "승리"
+  ],
+  [
+    "advanced",
+    "어드밴스드"
+  ],
+  [
+    "easy",
+    "쉬움"
+  ],
+  [
+    "normal",
+    "보통"
+  ],
+  [
+    "hard",
+    "어려움"
+  ],
+  [
+    "new_high",
+    "최고 점수 경신!"
+  ],
+  [
+    "list_tutorial",
+    "함선 목록입니다. 이곳에서 모든 도전 과제의 요약과 플레이 가능한 전체 함선의 해금 진행 상황을 확인할 수 있습니다."
+  ],
+  [
+    "list_tutorial_2_demo",
+    "이것은 FTL의 데모 버전이므로 추가 함선을 해금할 수 없습니다. 정식 버전에는 플레이 가능한 함선 10종이 있으며, 각각 고유한 배치형이 여러 개 있습니다."
+  ],
+  [
+    "hangar_frame_ship",
+    "함선"
+  ],
+  [
+    "hangar_frame_layout",
+    "배치형"
+  ],
+  [
+    "hangar_frame_crew",
+    "선원"
+  ],
+  [
+    "hangar_achievements_title",
+    "2개를 달성하면 B형 해금"
+  ],
+  [
+    "hangar_advanced_title",
+    "어드밴스드 에디션 콘텐츠"
+  ],
+  [
+    "start_button",
+    "시작"
+  ],
+  [
+    "hangar_exit_button",
+    "메인 메뉴"
+  ],
+  [
+    "easy_button",
+    "쉬움"
+  ],
+  [
+    "easy_title",
+    "쉬움 모드"
+  ],
+  [
+    "easy_text",
+    "스크랩 보상이 늘고 더 쉬운 적이 생성됩니다."
+  ],
+  [
+    "normal_button",
+    "보통"
+  ],
+  [
+    "normal_title",
+    "보통 모드"
+  ],
+  [
+    "hard_button",
+    "어려움"
+  ],
+  [
+    "hard_title",
+    "어려움 모드"
+  ],
+  [
+    "advanced_on_button",
+    "활성화"
+  ],
+  [
+    "advanced_on_title",
+    "어드밴스드 콘텐츠"
+  ],
+  [
+    "advanced_on_text",
+    "새 시스템, 무기, 외계 종족 등 다양한 요소! 숙련된 플레이어에게 권장합니다."
+  ],
+  [
+    "advanced_on_demo_text",
+    "데모에서는 이용 불가"
+  ],
+  [
+    "advanced_off_button",
+    "비활성화"
+  ],
+  [
+    "advanced_off_title",
+    "기본 콘텐츠"
+  ],
+  [
+    "advanced_off_text",
+    "Faster Than Light의 기본 게임 경험입니다."
+  ],
+  [
+    "ship_rename_button",
+    "이름 변경"
+  ],
+  [
+    "ship_list_button",
+    "목록"
+  ],
+  [
+    "ship_random_button",
+    "무작위 함선"
+  ],
+  [
+    "typebutton_a",
+    "A"
+  ],
+  [
+    "typebutton_b",
+    "B"
+  ],
+  [
+    "typebutton_c",
+    "C"
+  ],
+  [
+    "ship_showrooms_button",
+    "방 표시"
+  ],
+  [
+    "ship_hiderooms_button",
+    "방 숨기기"
+  ]
+]

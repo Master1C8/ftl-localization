@@ -1,0 +1,262 @@
+[
+  [
+    "sensors_installed",
+    "ติดตั้งระบบย่อยเซนเซอร์แล้ว"
+  ],
+  [
+    "medbay_installed",
+    "ติดตั้งห้องพยาบาลแล้ว"
+  ],
+  [
+    "weapons_installed",
+    "ติดตั้งระบบควบคุมอาวุธแล้ว"
+  ],
+  [
+    "drones_installed",
+    "ติดตั้งระบบควบคุมโดรนแล้ว"
+  ],
+  [
+    "teleporter_installed",
+    "ติดตั้งเครื่องเคลื่อนย้ายแล้ว"
+  ],
+  [
+    "cloaking_installed",
+    "ติดตั้งระบบพรางตัวแล้ว"
+  ],
+  [
+    "artillery_installed",
+    "ติดตั้งปืนใหญ่แล้ว"
+  ],
+  [
+    "battery_installed",
+    "ติดตั้งแบตเตอรี่สำรองแล้ว"
+  ],
+  [
+    "clonebay_installed",
+    "ติดตั้งห้องโคลนแล้ว"
+  ],
+  [
+    "mind_installed",
+    "ติดตั้งระบบควบคุมจิตใจแล้ว"
+  ],
+  [
+    "hacking_installed",
+    "ติดตั้งระบบเจาะระบบแล้ว"
+  ],
+  [
+    "reactor_installed",
+    "ติดตั้งเตาปฏิกรณ์แล้ว"
+  ],
+  [
+    "new_system_last",
+    "คำเตือน: ถ้าคุณเพิ่มระบบใหม่ ยานจะเต็มและรับระบบเพิ่มอีกไม่ได้"
+  ],
+  [
+    "new_system_penultimate",
+    "คำเตือน: ถ้าคุณเพิ่มระบบใหม่ จะเหลือช่องระบบ 1 ช่อง"
+  ],
+  [
+    "new_system_clonebay",
+    "คำเตือน: การรับห้องโคลนจะแทนที่ห้องพยาบาลของคุณ"
+  ],
+  [
+    "new_system_medbay",
+    "คำเตือน: การรับห้องพยาบาลจะแทนที่ห้องโคลนของคุณ"
+  ],
+  [
+    "new_system_full",
+    "คำเตือน: คุณรับระบบเพิ่มอีกไม่ได้แล้ว"
+  ],
+  [
+    "new_system_owned",
+    "คำเตือน: คุณมีระบบที่เสนอให้อยู่แล้ว"
+  ],
+  [
+    "intruder_alert",
+    "มีผู้บุกรุกบนยาน"
+  ],
+  [
+    "heal_1_alert",
+    "ซ่อมตัวยานแล้ว 1 หน่วย"
+  ],
+  [
+    "fleet_delayed_1",
+    "กองยานถูกชะลอไป 1 การกระโดด"
+  ],
+  [
+    "fleet_speed_1",
+    "การไล่ล่าของกองยานเร็วขึ้นสองเท่าเป็นเวลา 1 การกระโดด"
+  ],
+  [
+    "gameover_title_gameover",
+    "จบเกม"
+  ],
+  [
+    "gameover_title_victory",
+    "ชัยชนะ!"
+  ],
+  [
+    "gameover_button_stats",
+    "สถิติ"
+  ],
+  [
+    "gameover_button_restart",
+    "เริ่มใหม่"
+  ],
+  [
+    "gameover_button_hangar",
+    "โรงเก็บยาน"
+  ],
+  [
+    "gameover_button_mainmenu",
+    "เมนูหลัก"
+  ],
+  [
+    "gameover_button_quit",
+    "ออก"
+  ],
+  [
+    "gameover_win",
+    "ยินดีด้วย! คุณเอาชนะยานธงกบฏและทำให้สหพันธรัฐได้รับชัยชนะแล้ว!"
+  ],
+  [
+    "gameover_win_demo",
+    "ยินดีด้วย! คุณเอาชนะ 'โจรสลัดที่โค่นไม่ลง' และเล่นรุ่นสาธิตจบแล้ว!"
+  ],
+  [
+    "gameover_crew",
+    "ลูกเรือทุกคนตายหมดแล้ว ยานของคุณจะล่องลอยต่อไปชั่วนิรันดร์ หรือจนกว่าพวกปล้นซากจะทำลายมัน"
+  ],
+  [
+    "gameover_blowup",
+    "การระเบิดครั้งสุดท้ายตัดสินชะตาของคุณ ขณะที่ยานถูกฉีกเป็นชิ้น ๆ"
+  ],
+  [
+    "gameover_fedbase",
+    "ยานธงกบฏทำลายฐานสหพันธรัฐแล้ว ทุกอย่างสูญสิ้น พวกเขาชนะแล้ว"
+  ],
+  [
+    "gameover_tutorial",
+    "ไม่รู้ว่าเกิดขึ้นได้อย่างไร แต่คุณตายระหว่างการฝึกเบื้องต้น ลองใหม่ได้ตามสบาย แต่นี่ไม่ใช่ลางดีสำหรับภารกิจของคุณเลย"
+  ],
+  [
+    "crewlist_comma",
+    ", "
+  ],
+  [
+    "crewlist_and",
+    " และ "
+  ],
+  [
+    "thank_ship",
+    "ด้วยความพยายามอันกล้าหาญของ:"
+  ],
+  [
+    "thank_crew",
+    "และลูกเรือผู้ประสบความสำเร็จของยานลำนี้:"
+  ],
+  [
+    "credit_victory",
+    "ยานธงของฝ่ายกบฏถูกทำลาย ทำให้กองยานของพวกเขาตกอยู่ในความโกลาหลและสหพันธรัฐได้รับชัยชนะอย่างแน่นอน"
+  ],
+  [
+    "game_from",
+    "เกมจาก:"
+  ],
+  [
+    "subset_games",
+    "subset games"
+  ],
+  [
+    "created_by",
+    "สร้างโดย:"
+  ],
+  [
+    "matthew_justin",
+    "Matthew Davis และ Justin Ma"
+  ],
+  [
+    "addition_code",
+    "เขียนโปรแกรมเพิ่มเติม:"
+  ],
+  [
+    "andrew_church",
+    "Andrew Church"
+  ],
+  [
+    "music_by",
+    "ดนตรีและเสียงโดย:"
+  ],
+  [
+    "ben_prunty",
+    "Ben Prunty"
+  ],
+  [
+    "writing_by",
+    "ร่วมเขียนเรื่องโดย:"
+  ],
+  [
+    "tom_jubert",
+    "Tom Jubert"
+  ],
+  [
+    "guest_writer",
+    "นักเขียนรับเชิญพิเศษของ Advanced Edition:"
+  ],
+  [
+    "chris_a",
+    "Chris Avellone"
+  ],
+  [
+    "additional_art",
+    "ภาพและการออกแบบเพิ่มเติม:"
+  ],
+  [
+    "bryan_ma",
+    "Bryan Ma"
+  ],
+  [
+    "editing",
+    "การบรรณาธิการและออกแบบเพิ่มเติม:"
+  ],
+  [
+    "alison_w",
+    "Alison Waller"
+  ],
+  [
+    "additional_testing",
+    "การทดสอบ คำแนะนำ และความช่วยเหลืออันล้ำค่าเพิ่มเติม:"
+  ],
+  [
+    "family_friends",
+    "Alison, Maria, Bryan, Matthieu, Collin, Anton, Ethan, Andy, Xia Tai Yi, พ่อแม่ของเรา และอีกมากมาย"
+  ],
+  [
+    "credits_loc_riotloc",
+    "แปลและปรับภาษาโดย Riotloc"
+  ],
+  [
+    "credits_loc_project",
+    "ประสานงานโครงการ"
+  ],
+  [
+    "credits_loc_project_names",
+    "Vladimir Konoplitsky, Alexander Skakovsky"
+  ],
+  [
+    "credits_loc_fr",
+    "ฉบับภาษาฝรั่งเศส"
+  ],
+  [
+    "credits_loc_fr_names",
+    "Eric Holweck, Bérangère Holweck, Guillaume Pelletier"
+  ],
+  [
+    "credits_loc_it",
+    "ฉบับภาษาอิตาลี"
+  ],
+  [
+    "credits_loc_it_names",
+    "Alain Dellepiane, Fabio Bortolotti, Lorenzo Bertolucci, Matteo Scarabelli"
+  ]
+]

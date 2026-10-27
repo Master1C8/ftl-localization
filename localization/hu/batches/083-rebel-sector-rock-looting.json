@@ -1,0 +1,162 @@
+[
+  [
+    "text_NOTHING_REBEL_5",
+    "A közelben egy kis bolygó található elszórt településekkel. Egy kis lázadó flotta kering körülötte, és sok hajó ingázik ide-oda. Bizonyára egy nemrég „felszabadított” bolygó."
+  ],
+  [
+    "text_REBEL_AUTO_1",
+    "Felfedezed a lázadók egyik önműködő felderítőjét. A hajó mesterséges intelligenciája késlekedés nélkül megtámad."
+  ],
+  [
+    "text_REBEL_AUTO_2",
+    "Adás érkezik: „Ez egy automatikus üzenet. Értelmetlen ellenállni a hatalomátvételünknek. Készülj a halálra.” Úgy tűnik, ezt a lázadó hajót mesterséges intelligencia irányítja."
+  ],
+  [
+    "text_REBEL_AUTO_3",
+    "Egy lázadó önműködő felderítő vizsgálja ezt a jeladót. Megpróbálsz elrejtőzni egy közeli hold mögött, de a hajó megtalál, és támadni kezd."
+  ],
+  [
+    "text_REBEL_AUTO_4",
+    "Egy közeli kis lázadó felderítő mesterséges intelligenciája azonnal fenyegetésként azonosít, és megtámad."
+  ],
+  [
+    "text_REBEL_AUTO_5",
+    "Egy lázadó hajó támadni készül. Megpróbálsz kapcsolatba lépni vele, de rájössz, hogy ez hiábavaló, amikor meglátod, hogy mesterséges intelligencia irányítja."
+  ],
+  [
+    "text_REBEL_AUTO_6",
+    "Ez bizonyára a lázadók egyik legénység nélküli felderítőhajója. Úgy tűnik, nem kerülheted el a harcot."
+  ],
+  [
+    "text_REBEL_AUTO_7",
+    "Újabb legénység nélküli hajó járőrözik ezen a területen. Felkészíted a hajódat a harcra."
+  ],
+  [
+    "text_REBEL_AUTO_8",
+    "Ennél a jeladónál egy legénység nélküli felderítő járőrözik. A harc elkerülhetetlen."
+  ],
+  [
+    "text_REBEL_AUTO_9",
+    "Egy kis sikló jelenik meg a helyi radaron. Kiderül, hogy egy lázadó automata felderítő!"
+  ],
+  [
+    "text_START_BEACON_REBEL_1",
+    "Néhány éve még pezsgő élet zajlott ebben a szektorban. Most az ugrási jeladók több mint felét elpusztították, sok települést elhagytak, és a lázadók állandóan járőröznek."
+  ],
+  [
+    "text_START_BEACON_REBEL_2",
+    "Ezt a szektort súlyosan érintette a felkelés. Az itt található sok idegen települést és állomást most majdnem ugyanannyi lázadó bázis felügyeli, kemény kézzel „fenntartva a békét”."
+  ],
+  [
+    "text_START_BEACON_REBEL_3",
+    "Miután a föderációs erők szétszóródtak, a lázadók keményen lecsaptak az itteni lakosságra. Az „adószedők” és a katonai bázisok révén a lázadók jelenléte igen erős ebben a szektorban."
+  ],
+  [
+    "text_START_BEACON_REBEL_4",
+    "Egykor ez volt az egyik legforgalmasabb szektor. A lázadók ezt tudva több flottát állomásoztatnak itt. Légy óvatos."
+  ],
+  [
+    "text_START_BEACON_REBEL_5",
+    "Ebben a szektorban nagyon óvatosnak kell lenned. A lázadók teljesen az uralmuk alatt tartják, és kétségkívül téged keresnek."
+  ],
+  [
+    "text_STORE_REBEL_1",
+    "Felfedezel egy ellátóállomást, amelyet lázadók és civilek egyaránt használnak. Elküldöd a hamis hajóazonosítódat, és úgy tűnik, kivételesen nem ismerik fel a hajódat. Dokkoláshoz készülve próbálsz helybélinek látszani."
+  ],
+  [
+    "text_STORE_REBEL_2",
+    "Egy kis űrállomáshoz érkezel, amely széles sávban sugároz a feketepiac csatornáin. Kétled, hogy bárkitől is megtagadnák az üzletet, bármelyik oldalhoz tartozzon."
+  ],
+  [
+    "text_STORE_REBEL_3",
+    "Általános hirdetéseket fogsz egy közeli nyilvános hajógyárból. Úgy tűnik, bármilyen hajón hajlandók dolgozni, nem csak a lázadók színeit viselőkön."
+  ],
+  [
+    "event_ROCK_ATHIEST_GOOD_1_text",
+    "Ígéreteid felkeltik az érdeklődését, és beleegyezik, hogy egy ideig veled szolgáljon."
+  ],
+  [
+    "event_ROCK_ATHIEST_GOOD_2_text",
+    "Ajánlatod láthatóan csábítja, de úgy dönt, nem kockáztathatja meg, hogy ismét hazudjanak neki. Megszakítja a kapcsolatot, és elugrik."
+  ],
+  [
+    "event_ROCK_ATHIEST_c1_choice",
+    "Mondd, hogy az istene azért küldte ide, hogy csatlakozzon a legénységedhez."
+  ],
+  [
+    "event_ROCK_ATHIEST_c2_choice",
+    "Ígérd meg, hogy megosztod vele az elhallgatott igazságokat."
+  ],
+  [
+    "event_ROCK_ATHIEST_c3_choice",
+    "(Fejlesztett érzékelők) Vezesd az adatközpontodba."
+  ],
+  [
+    "event_ROCK_ATHIEST_c3_text",
+    "A kőlény kapitányra mély benyomást tesznek az összegyűjtött adataid, és beleegyezik, hogy veled marad, amíg megtalálja a helyét a galaxisban."
+  ],
+  [
+    "event_ROCK_ATHIEST_text",
+    "Egy kis járművel találkozol, amelynek alig van meghajtása; kőlény legénységi tagja elmagyarázza, hogy a kőlények anyavilágát a lakosságot féken tartó hazugságok és propaganda irányítják, és ő nem kér ebből."
+  ],
+  [
+    "event_ROCK_LOOTING_LEAVE_1_text",
+    "A kőlények nem arról híresek, hogy csapdákat állítanának, de azért sietve távozol."
+  ],
+  [
+    "event_ROCK_LOOTING_LEAVE_3_text",
+    "Mielőtt távozhatnál, egy kőlény járőrhajó érkezik, és elfogod a rádióbeszélgetésüket: „...úgy tűnik, végre megtaláltuk őket. Most véget vetünk az ámokfutásuknak!” Mielőtt bizonygathatnád az ártatlanságodat, támadásba lendülnek."
+  ],
+  [
+    "event_ROCK_LOOTING_SLUG_1_text",
+    "Kimented a hajóból, amit tudsz. A közelben nem észlelhető sem életforma, sem hajó."
+  ],
+  [
+    "event_ROCK_LOOTING_SLUG_2_text",
+    "Nekilátsz a mentésnek, de a legénységed hamarosan egy közeledő hajóra figyelmeztet. Sietve távozol, mielőtt lőtávolba érnének."
+  ],
+  [
+    "event_ROCK_LOOTING_STRIP_1_text",
+    "Kimented a hajóból, amit tudsz. A munkálatok közben senki sem zavar."
+  ],
+  [
+    "event_ROCK_LOOTING_STRIP_2_text",
+    "A hajó bontása közben egy kőlény járőrhajó ugrik be. Üzenetet küldenek: „Mocskos kalózok! Készüljetek a halálra!” Kétled, hogy küldetésed elmagyarázásával meggyőzhetnéd őket arról, mennyire szükséged van erre."
+  ],
+  [
+    "event_ROCK_LOOTING_c1_choice",
+    "Bontsd le a hajót."
+  ],
+  [
+    "event_ROCK_LOOTING_c2_choice",
+    "Hagyd békén."
+  ],
+  [
+    "event_ROCK_LOOTING_c3_choice",
+    "(Csiga legénységi tag) Keress életformákat, és figyeld a közeledő hajókat, amíg kifosztjátok a roncsot."
+  ],
+  [
+    "event_ROCK_LOOTING_text",
+    "Egy üzemképtelen kőlény szállítóhajót találsz a jeladó közelében lebegve. Fontolgatod, hogy leszeded róla a hasznos alkatrészeket, de nem tudod, egyáltalán miért van itt."
+  ],
+  [
+    "event_ROCK_MANTIS_FREIGHTER_LIST_1_text",
+    "Mindkét imádkozósáska hajót túlságosan lefoglalja egymás mészárlása ahhoz, hogy észrevegyenek. Végül a kisebb hajó kerekedik felül, de a támadás során bizonyára kiégett egy biztosítéka, mert a fegyverrendszere működésképtelen. Most kell támadni!"
+  ],
+  [
+    "event_ROCK_MANTIS_FREIGHTER_LIST_2_text",
+    "Lehetnek nézeteltéréseik az imádkozósáska hajóknak, de veled kapcsolatban egyetértenek. A kisebb hajón energiaellátási hiba lép fel, miközben harcba indul, a nagyobb viszont sortüzet zúdít rád, és támad!"
+  ],
+  [
+    "event_ROCK_MANTIS_FREIGHTER_c1_choice",
+    "Várj, majd támadd meg az életben maradó imádkozósáskákat."
+  ],
+  [
+    "event_ROCK_MANTIS_FREIGHTER_c2_choice",
+    "Hagyd figyelmen kívül őket."
+  ],
+  [
+    "event_ROCK_MANTIS_FREIGHTER_c2_text",
+    "Itt már így is épp elég a csetepaté: készülj a fénysebességre."
+  ]
+]

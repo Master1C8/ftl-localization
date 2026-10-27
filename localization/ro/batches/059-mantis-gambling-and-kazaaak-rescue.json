@@ -1,0 +1,202 @@
+[
+  [
+    "event_MANTIS_CREW_LIST_3_text",
+    "Un bărbat țâșnește din capsula de salvare țipând și se târăște într-un colț. Unul dintre puținii supraviețuitori ai captivității la Mantis. După ce se liniștește, supraviețuitorul se oferă să intre în echipajul tău pentru o vreme."
+  ],
+  [
+    "event_MANTIS_CREW_c1_choice",
+    "Ejectează capsula."
+  ],
+  [
+    "event_MANTIS_CREW_c1_text",
+    "Trimiți capsula înapoi în spațiu prin ecluză. Nu te păcălește nimeni așa ușor."
+  ],
+  [
+    "event_MANTIS_CREW_c2_choice",
+    "Forțeaz-o să se deschidă."
+  ],
+  [
+    "event_MANTIS_CREW_text",
+    "Detectezi și recuperezi o capsulă de salvare care plutește în apropiere. Te gândești să o trimiți înapoi în spațiu când afli că este de origine Mantis."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_AVOID_1_text",
+    "Oprești sistemele neesențiale și aștepți să se încarce propulsorul FTL. Fie nu vor să lupte, fie nu ți-au observat nava; a doua variantă este mai probabilă."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_AVOID_2_text",
+    "Înainte să ai ocazia să te strecori departe, nava Mantis te observă și își alimentează armele."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_AVOID_3_text",
+    "Oprești sistemele neesențiale, încercând să nu atragi atenția. Par pe punctul de a pleca, dar deodată se întorc și se îndreaptă spre tine, cu armele alimentate."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_CLOAK_1_text",
+    "Camuflezi rapid nava și ieși din raza imediată de scanare. Se pare că ai scăpat fără să-ți fie detectată nava."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_CLOAK_2_text",
+    "Activezi camuflajul și oprești sistemele neesențiale. În scurt timp, nava Mantis pleacă prin salt, fără îndoială în căutarea prăzii."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_CLOAK_3_text",
+    "Camuflezi rapid nava, dar nu destul de repede. Te observă și se apropie pentru a începe lupta."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_c1_choice",
+    "Atacă nava."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_c2_choice",
+    "Încearcă să nu atragi atenția."
+  ],
+  [
+    "event_MANTIS_FIGHT_CHOICE_c3_choice",
+    "(Camuflaj) Activează camuflajul ca să păstrezi nava ascunsă."
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_1_text",
+    "Cel vopsit în albastru este împins într-un colț, dar atacă în ultima clipă, decapitându-și adversarul. Îți încasezi câștigul!"
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_2_c1_choice",
+    "Plătește ce datorezi."
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_2_c1_text",
+    "Transferi fierul vechi pe care l-ai pariat și te retragi cât încă mai ai o navă cu care să pleci."
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_2_c2_choice",
+    "(Motoare avansate) Fugi de datorie și alimentează motoarele."
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_2_c2_text",
+    "Reușești să ieși din raza de tragere a crucișătorului înainte să poată reacționa. Totuși, o navă mai mică se desprinde dintr-o patrulă și se apropie pentru a începe lupta."
+  ],
+  [
+    "event_MANTIS_GAMBLE_BLUE_2_text",
+    "Individul Mantis albastru pare sigur de victorie, lovindu-și adversarul de nenumărate ori. Totuși, cel roșu încheie lupta cu o singură lovitură decisivă."
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_1_text",
+    "Individul Mantis albastru pare sigur de victorie, lovindu-și adversarul de nenumărate ori. Totuși, cel roșu încheie lupta cu o singură lovitură decisivă. Îți încasezi câștigul!"
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_2_c1_choice",
+    "Plătește ce datorezi."
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_2_c1_text",
+    "Transferi fierul vechi pe care l-ai pariat și te retragi cât încă mai ai o navă cu care să pleci."
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_2_c2_choice",
+    "(Motoare avansate) Fugi de datorie și alimentează motoarele."
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_2_c2_text",
+    "Retragi fierul vechi pe care te pregăteai să-l trimiți și reușești să ieși din raza de tragere a crucișătorului înainte să poată reacționa. Totuși, o navă mai mică se desprinde dintr-o patrulă și se apropie pentru a începe lupta."
+  ],
+  [
+    "event_MANTIS_GAMBLE_RED_2_text",
+    "Cel vopsit în albastru este împins într-un colț, dar atacă în ultima clipă, decapitându-și adversarul."
+  ],
+  [
+    "event_MANTIS_GAMBLE_c1_choice",
+    "Nu pariezi cu escroci. Pregătește-te de salt."
+  ],
+  [
+    "event_MANTIS_GAMBLE_c2_choice",
+    "Pariază 50 de unități de fier vechi pe războinicul vopsit în albastru."
+  ],
+  [
+    "event_MANTIS_GAMBLE_c2_text",
+    "Urmărești pe ecran cum doi tineri Mantis sunt puși să lupte unul împotriva celuilalt."
+  ],
+  [
+    "event_MANTIS_GAMBLE_c3_choice",
+    "Pariază 50 de unități de fier vechi pe războinicul vopsit în roșu."
+  ],
+  [
+    "event_MANTIS_GAMBLE_text",
+    "La acest nod se află acum o navă de agrement Mantis: un loc cu bordeluri și arene de luptă, unde războinicii se pot descărca. După ce îți scanează inventarul, cei de la bord îți spun că îndeplinești condițiile pentru a participa la un mare joc de noroc."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c1_choice",
+    "Apropie-te ca să-i golești nava de bunuri."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c1_text",
+    "Pare aproape păcat ca un adversar atât de feroce să moară într-un mod atât de lipsit de măreție. Treci peste asta și iei tot ce poți."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c1_choice",
+    "Curmă-i suferința."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c1_text",
+    "Așa se încheie viața vestitului căpitan KazaaakplethKilik... Te întrebi ce secrete a dus cu el în mormânt în timp ce îi jefuiești temeinic nava."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c2_choice",
+    "Ascultă ce are de spus."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c2_text",
+    "În ultimele clipe, îți dezvăluie locul ascunzătorii sale secrete. Golești nava de bunuri, întrebându-te ce alte secrete a dus cu el în mormânt."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c3_c1_choice",
+    "Acceptă."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c3_c1_text",
+    "KazaaakplethKilik intră în echipajul tău, oferă coordonatele unei ascunzători din apropiere cu bunuri militare furate și transmite coordonatele unui crucișător personalizat la care a lucrat. Trimiți informația Federației, având încredere că o poate folosi cu succes."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c3_choice",
+    "(Infirmerie avansată) Teleportează-l rapid înapoi la infirmerie."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c3_text",
+    "Graba ta a dat roade și reușești să-l aduci înapoi din pragul morții. Când își revine, spune: „Nu credeam că voi vedea vreodată ziua asta, dar... sunt dispus să mă dedic cauzei voastre, împreună cu navele mele.”"
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c4_choice",
+    "(Cameră de clonare avansată) Configurează rapid Camera de clonare ca să-l salvezi."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_c4_text",
+    "Graba ta a dat roade și îl înregistrezi în baza de date a Camerei de clonare. După ce moare, este reconstruit rapid la bordul navei tale. Când își revine, spune: „Nu credeam că voi vedea vreodată ziua asta, dar... sunt dispus să mă dedic cauzei voastre, împreună cu navele mele.”"
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_choice",
+    "(Teleportor) Teleportează rapid întăriri din echipaj și caută supraviețuitori."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c2_text",
+    "Îl găsești pe KazaaakplethKilik prăbușit într-un colț, pe moarte."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c3_c1_choice",
+    "Lasă-l să moară."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c3_c2_choice",
+    "Andochează și încearcă să vorbești cu el."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c3_c3_choice",
+    "(Infirmerie avansată) Andochează și du-l rapid înapoi la infirmerie."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c3_choice",
+    "(Senzori) Scanează rapid nava lor în căutare de supraviețuitori."
+  ],
+  [
+    "event_MANTIS_NAMED_THIEF_DEFEAT_c3_text",
+    "Îl detectezi pe KazaaakplethKilik prăbușit într-un colț, pe moarte."
+  ]
+]

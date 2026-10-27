@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "locale": "id",
+  "status": "reviewed",
+  "reviewer": "author; gpt-6.1-sol/high; independent review pending",
+  "supplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+  "primaryRegistrySha256": "2163322f4577aaafea43bf75f7c482a21c887cc6f5194ae1de985133c1da8779",
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "glossarySha256": "8b16372384671929a506db5dc621550e60e5816242dc022799a738001e2386d2",
+  "cases": [
+    {
+      "id": "ftl-humanitis-cult-wordplay",
+      "reviewed": true,
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[350]/text()",
+          "alias": "text_NOTHING_LANIUS_6",
+          "source": "You come across a human civilian ship preparing to leave the sector. They message you, \"We're getting out of here! There was some cult rambling about the spreading of the disease, Humanitis. They forcefully boarded our ship and tried to open all of our airlocks, shouting, \"Be purged!\" Is nowhere safe anymore?\"",
+          "target": "Anda bertemu kapal sipil manusia yang bersiap meninggalkan sektor ini. Mereka menghubungi Anda, \"Kami mau keluar dari sini! Ada sekte yang mengoceh soal penyebaran penyakit Manusiaitis. Mereka menyerbu kapal kami secara paksa dan mencoba membuka semua pintu kedap udara sambil berteriak, 'Dimurnikanlah kalian!' Apa sudah tidak ada tempat yang aman?\""
+        }
+      ],
+      "understandingAndEffect": "Manusiaitis combines manusia with the disease suffix -itis. The fleeing human civilians report a cult treating humanity as contamination; no actual epidemic or cult species is established. Existing complete wording was actually read against the source and actual NOTHING_LANIUS XML text list in this continuation and accepted unchanged.",
+      "identityAndAdapterContract": "One named text-list value, no lexical condition comparison, placeholder, password, or dynamic branch. Shared writer replaces this exact stable ID. Weighted list repetitions remain in protected source topology.",
+      "positiveAcceptance": [
+        "Manusiaitis remains a recognizable Human-species disease pun; the civilians quote the cult accusation and purge cry.",
+        "Mereka menyerbu kapal kami secara paksa dan mencoba membuka semua pintu kedap udara retains boarder/victim agency, attempted action, and ALL airlocks."
+      ],
+      "negativeAcceptance": [
+        "Do not turn the term into an actual contagious disease diagnosis.",
+        "Do not invent the cult species, canonical name, or affiliation.",
+        "Do not reveal an alleged Lanius cult as established fact.",
+        "Completed opening, singular airlock, or reversed victim/boarder agency fails."
+      ],
+      "runtimeStatus": "not-run"
+    }
+  ],
+  "mandatoryAdditionalIds": [
+    "data/text_events.xml#/FTL[1]/text[350]/text()",
+    "data/text_events.xml#/FTL[1]/text[1585]/text()",
+    "data/text_events.xml#/FTL[1]/text[1586]/text()",
+    "data/text_events.xml#/FTL[1]/text[1587]/text()",
+    "data/text_events.xml#/FTL[1]/text[1588]/text()",
+    "data/text_events.xml#/FTL[1]/text[1589]/text()",
+    "data/text_events.xml#/FTL[1]/text[1590]/text()",
+    "data/text_events.xml#/FTL[1]/text[1591]/text()"
+  ],
+  "knownSourceFinding": {
+    "id": "TH-SOURCE-001",
+    "status": "adjudicated-preserve-source-with-unverified-native-effect",
+    "decision": "Translate pinned English faithfully; preserve signs, controls and branch identities. Native effect/reachability unverified, not a wording blocker."
+  },
+  "wordingChanged": false,
+  "independentReview": "pending",
+  "runtime": "not-run"
+}

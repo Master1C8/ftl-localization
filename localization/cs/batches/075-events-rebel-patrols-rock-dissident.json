@@ -1,0 +1,194 @@
+[
+  [
+    "event_REBEL_TRANSPORT_c1_choice",
+    "Požadovat vydání jejich zboží."
+  ],
+  [
+    "event_REBEL_TRANSPORT_c1_text",
+    "Připravujete se zmocnit jejich nákladu silou."
+  ],
+  [
+    "event_REBEL_TRANSPORT_c2_choice",
+    "Vyhnout se lodi."
+  ],
+  [
+    "event_REBEL_TRANSPORT_c2_text",
+    "Drží se mimo dostřel vašich zbraní a nakonec odskáčou."
+  ],
+  [
+    "event_REBEL_TRANSPORT_text",
+    "Nedaleko spatříte malou povstaleckou loď. Zdá se, že ji přestavěli spíše pro přepravu než pro boj. Zřejmě se s vámi a vaší lodí nechce pustit do křížku."
+  ],
+  [
+    "event_SQUAT_REFUEL_STATION_c1_choice",
+    "Zasáhnout na obranu stanice."
+  ],
+  [
+    "event_SQUAT_REFUEL_STATION_c1_text",
+    "Povstalec odpoví na vaši hrozbu: „Nevím, kdo jste, ale povstalecké flotile se nikdo nebude vzpírat!“ Vyrážejí do boje."
+  ],
+  [
+    "event_SQUAT_REFUEL_STATION_c2_choice",
+    "Vyhnout se konfliktu."
+  ],
+  [
+    "event_SQUAT_REFUEL_STATION_c2_text",
+    "Povstalecká loď vypálí několik varovných výstřelů, ale nakonec vypne zbraně. Stanice jim zřejmě vydala, co požadovali."
+  ],
+  [
+    "event_SQUAT_REFUEL_STATION_text",
+    "Zaznamenáte povstaleckého průzkumníka blížícího se k malé tankovací stanici v útočném kurzu. Má nabité zbraně, ale zatím nestřílí."
+  ],
+  [
+    "event_SQUAT_WARNING_text",
+    "Narazíte na předsunutého průzkumníka povstalecké flotily."
+  ],
+  [
+    "ship_FLASHSHIP_CONSTRUCTION_SHIP_deadCrew_c1_choice",
+    "Vydrancovat zásoby lodi."
+  ],
+  [
+    "ship_FLASHSHIP_CONSTRUCTION_SHIP_deadCrew_text",
+    "Na nedokončené vlajkové lodi už nezachytáváte žádné známky života. U tak velké lodi byste čekali více bezpečnostních opatření, ale její počítačové systémy možná ještě nejsou hotové."
+  ],
+  [
+    "text_BOARDERS_REBEL_SHIP_1",
+    "Dostáváte zprávu z nedaleké povstalecké stanice: „Máte pořádnou kuráž, když prolétáte naším prostorem, to vám musím nechat.“ Mluvčí se otočí a vydá rozkaz: „Zabijte jim posádku, tu loď chci nepoškozenou.“"
+  ],
+  [
+    "text_BOARDERS_REBEL_SHIP_2",
+    "Senzory vás varují před blížící se povstaleckou lodí právě ve chvíli, kdy zaslechnete typický zvuk teleportéru. Z útrob lodi se ozve výsměch: „Tak co, připraveni zemřít? Já už se na povýšení nemůžu dočkat!“"
+  ],
+  [
+    "text_BOARDERS_REBEL_SHIP_3",
+    "Příchozí zpráva: „Zdravím, kapitáne,“ pronese povstalec v důstojnické uniformě. „Jak velkorysé, že se sami vzdáváte. Připravte se na náš výsadek. Pokud půjdete po dobrém, možná budeme shovívaví.“"
+  ],
+  [
+    "text_BOARDERS_REBEL_SHIP_4",
+    "Na nízkofrekvenčním kanálu přijmete zprávu. „Jste obklíčeni, stejně jako zbytek vašich federačních přátel. Tak už konečně chcípněte.“ Nepřítel se teleportoval na vaši loď!"
+  ],
+  [
+    "text_NOTHING_REBEL_1",
+    "Vstupujete do soustavy kypící povstaleckou aktivitou. Vedle několika těžkých válečných lodí vypadají zásobovací nákladní lodě i stanice nepatrně. Malým křižníkům naštěstí zřejmě nikdo nevěnuje pozornost. Žádná loď vás neskenuje ani vám neposílá zprávy."
+  ],
+  [
+    "text_NOTHING_REBEL_2",
+    "Přilétáte k malému povstaleckému skladu paliva. Vaši loď opakovaně skenují, takže vás jistě poznali, ale v okolí zřejmě nejsou žádné bojeschopné lodě. Jediná zpráva, kterou dostanete, je zamítnutí vaší žádosti o připojení ke skladu."
+  ],
+  [
+    "text_NOTHING_REBEL_3",
+    "V okolí není mnoho zajímavého. Malé vzdálené slunce a několik planet obíhajících v nedalekém prostoru toho moc zajímavého nenabízí."
+  ],
+  [
+    "text_NOTHING_REBEL_4",
+    "U tohoto majáku nejsou žádné další lodě, ale zaznamenáte malé komunikační relé. Bez potíží se na něj napojíte; komunikace není šifrovaná. Většina hovoru se točí kolem přesunů vojsk a flotil, nic zvlášť zajímavého."
+  ],
+  [
+    "text_NOTHING_REBEL_5",
+    "Nedaleko leží malá planeta s roztroušenými osadami. Na oběžné dráze je malá povstalecká flotila a mnoho lodí přelétá sem a tam. Planetu zřejmě „osvobodili“ teprve nedávno."
+  ],
+  [
+    "text_REBEL_AUTO_1",
+    "Objevíte jednoho z autonomních povstaleckých průzkumníků. Lodní umělá inteligence neztrácí čas a útočí na vaši loď."
+  ],
+  [
+    "text_REBEL_AUTO_2",
+    "Vaše loď přijímá volání: „Toto je automatická zpráva. Odpor proti našemu převzetí moci je marný. Připravte se zemřít.“ Tuto povstaleckou loď zřejmě řídí umělá inteligence."
+  ],
+  [
+    "text_REBEL_AUTO_3",
+    "Povstalecký autonomní průzkumník prozkoumává tento maják. Pokusíte se skrýt za nedalekým měsícem, ale loď vás najde a zahájí útok."
+  ],
+  [
+    "text_REBEL_AUTO_4",
+    "Umělá inteligence nedalekého malého povstaleckého průzkumníka vás okamžitě označí za hrozbu a zaútočí."
+  ],
+  [
+    "text_REBEL_AUTO_5",
+    "Povstalecká loď vyráží do boje. Pokusíte se navázat spojení, ale když zjistíte, že loď řídí umělá inteligence, uvědomíte si marnost svého počínání."
+  ],
+  [
+    "text_REBEL_AUTO_6",
+    "Tohle musí být jedna z povstaleckých průzkumných lodí bez posádky. Zdá se, že boji se nevyhnete."
+  ],
+  [
+    "text_REBEL_AUTO_7",
+    "V této oblasti hlídkuje další loď bez posádky. Připravujete loď k boji."
+  ],
+  [
+    "text_REBEL_AUTO_8",
+    "U tohoto majáku hlídkuje průzkumník bez posádky. Boj je nevyhnutelný."
+  ],
+  [
+    "text_REBEL_AUTO_9",
+    "Na místním radaru se objeví malý raketoplán. Ukáže se, že je to povstalecký automatický průzkumník!"
+  ],
+  [
+    "text_START_BEACON_REBEL_1",
+    "Ještě před několika lety tento sektor kypěl ruchem. Nyní je více než polovina skokových majáků zničená, mnoho osad opuštěných a Povstalci neustále hlídkují."
+  ],
+  [
+    "text_START_BEACON_REBEL_2",
+    "Tento sektor povstání těžce zasáhlo. Na zdejší četné mimozemské osady a stanice nyní dohlíží téměř stejný počet povstaleckých základen, které tvrdou rukou „udržují mír“."
+  ],
+  [
+    "text_START_BEACON_REBEL_3",
+    "Jakmile byly federační síly rozprášeny, Povstalci na zdejší obyvatele tvrdě dolehli. Díky „výběrčím daní“ i vojenským základnám je povstalecká přítomnost v tomto sektoru silná."
+  ],
+  [
+    "text_START_BEACON_REBEL_4",
+    "Kdysi to byl jeden z nejfrekventovanějších sektorů. Povstalci to vědí, a proto tu rozmístili několik flotil. Buďte opatrní."
+  ],
+  [
+    "text_START_BEACON_REBEL_5",
+    "V tomto sektoru budete muset být velmi opatrní. Povstalci ho mají plně pod kontrolou a nepochybně po vás pátrají."
+  ],
+  [
+    "text_STORE_REBEL_1",
+    "Objevíte zásobovací stanici, kterou využívají Povstalci i civilisté. Odešlete falešnou identifikaci lodi a pro jednou se zdá, že vás nepoznali. Při přípravě k připojení se snažíte působit jako místní."
+  ],
+  [
+    "text_STORE_REBEL_2",
+    "Přilétáte k malé vesmírné stanici, která vysílá v širokém pásmu na kanálech černého trhu. Pochybujete, že by odmítla jakýkoli obchod bez ohledu na příslušnost zákazníka."
+  ],
+  [
+    "text_STORE_REBEL_3",
+    "Přijímáte běžné reklamy z nedaleké veřejné loděnice. Zdá se, že jsou ochotní pracovat na jakékoli lodi, nejen na těch v povstaleckých barvách."
+  ],
+  [
+    "event_ROCK_ATHIEST_GOOD_1_text",
+    "Vaše sliby zaujmou a skalňák souhlasí, že s vámi bude nějakou dobu sloužit."
+  ],
+  [
+    "event_ROCK_ATHIEST_GOOD_2_text",
+    "Nabídka skalňáka zřejmě láká, ale riziko dalších lží je příliš velké. Ukončí spojení a odskočí pryč."
+  ],
+  [
+    "event_ROCK_ATHIEST_c1_choice",
+    "Říct skalňákovi, že ho sem jeho bůh poslal přidat se k vaší posádce."
+  ],
+  [
+    "event_ROCK_ATHIEST_c2_choice",
+    "Slíbit skalňákovi, že se podělíte o pravdy, které mu byly upírány."
+  ],
+  [
+    "event_ROCK_ATHIEST_c3_choice",
+    "(Vylepšené senzory) Ukázat skalňákovi své datové pracoviště."
+  ],
+  [
+    "event_ROCK_ATHIEST_c3_text",
+    "Na osobu velící lodi skalňáků udělají údaje, které jste shromáždili, velký dojem. Souhlasí, že s vámi zůstane, dokud se v galaxii nezorientuje."
+  ],
+  [
+    "event_ROCK_ATHIEST_text",
+    "Potkáte malé plavidlo s minimálním pohonem; skalňák z jeho posádky vysvětluje, že domovský svět skalňáků ovládají lži a propaganda, které drží obyvatelstvo na uzdě, a že s tím nechce mít nic společného."
+  ],
+  [
+    "text_ROCK_ATHIEST_BAD_1",
+    "Skalňák sotva vyslechne vaše naléhání a už křičí: „Právě před těmito lžemi prchám!“ Vypadá to, že nabíjí zbraně!"
+  ],
+  [
+    "text_ROCK_ATHIEST_BAD_2",
+    "Skalňák vyslechne vaše naléhání a zašeptá: „Zrádci pravdy. Nejste o nic lepší než oni!“ Následuje chaos."
+  ]
+]

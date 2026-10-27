@@ -1,0 +1,76 @@
+{
+  "matchingTravelConcepts": [
+    {
+      "id": "ftl-029",
+      "source": {
+        "id": "ftl-029",
+        "priority": "P0",
+        "term": "FTL Drive",
+        "meaning": "Faster-than-light propulsion used for jumps between beacons.",
+        "category": "System / travel"
+      },
+      "target": {
+        "term": "Penggerak FTL",
+        "meaning": "Penggerak lebih cepat daripada cahaya yang digunakan untuk lompatan antarsuar."
+      }
+    },
+    {
+      "id": "ftl-030",
+      "source": {
+        "id": "ftl-030",
+        "priority": "P0",
+        "term": "FTL Fuel",
+        "meaning": "Consumable for the FTL Drive; one unit per jump.",
+        "category": "Resource"
+      },
+      "target": {
+        "term": "Bahan Bakar FTL",
+        "meaning": "Bahan habis pakai untuk Penggerak FTL; satu unit per lompatan."
+      }
+    },
+    {
+      "id": "ftl-088",
+      "source": {
+        "id": "ftl-088",
+        "priority": "P1",
+        "term": "FTL Recharge Booster",
+        "meaning": "Augmentation speeding FTL Drive charging.",
+        "category": "Augmentation"
+      },
+      "target": {
+        "term": "Penguat Pengisian FTL",
+        "meaning": "Augmentasi yang mempercepat pengisian Penggerak FTL."
+      }
+    },
+    {
+      "id": "ftl-089",
+      "source": {
+        "id": "ftl-089",
+        "priority": "P1",
+        "term": "FTL Jammer",
+        "meaning": "Augmentation delaying enemy FTL charging.",
+        "category": "Augmentation"
+      },
+      "target": {
+        "term": "Pengacau FTL",
+        "meaning": "Augmentasi yang menunda pengisian FTL musuh."
+      }
+    },
+    {
+      "id": "ftl-090",
+      "source": {
+        "id": "ftl-090",
+        "priority": "P1",
+        "term": "Adv. FTL Navigation",
+        "meaning": "Augmentation allowing jumps directly to previously visited beacons.",
+        "category": "Augmentation"
+      },
+      "target": {
+        "term": "Navigasi FTL Lanjutan",
+        "meaning": "Augmentasi yang memungkinkan lompatan langsung ke suar yang pernah dikunjungi."
+      }
+    }
+  ],
+  "sourceGlossarySha256": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7",
+  "targetGlossarySha256": "8b16372384671929a506db5dc621550e60e5816242dc022799a738001e2386d2"
+}

@@ -1,0 +1,294 @@
+[
+  [
+    "event_DISTRESS_ENGI_REACTOR_DRONE_1_c0_clone",
+    "May thay, thành viên thủy thủ đoàn ở đủ gần tàu để khoang nhân bản hồi sinh họ."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_DRONE_1_text",
+    " Đội của bạn mang hàng trở về, nhưng khi họ đang chuyển sang tàu, một vụ nổ nhỏ phá tung khoang khí và một thủy thủ bị hút ra ngoài không gian!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_DRONE_2_text",
+    "Engi không cảm nhận giống các loài khác. Họ hẳn muốn công nghệ được cứu. Thủy thủ đoàn an toàn trở về khoang khí cùng bộ điều khiển drone, rồi bạn đưa tàu ra xa trạm trước khi nó nổ tung."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_ENGI_1_c0_clone",
+    "Bản sao của thành viên thủy thủ đoàn dũng cảm bước hiên ngang ra khỏi khoang nhân bản, khá tự mãn sau hành động anh hùng ấy."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_ENGI_1_c1_text",
+    "Engi được cứu đề nghị gia nhập thủy thủ đoàn của bạn."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_ENGI_1_text",
+    "Một thủy thủ dũng cảm tóm lấy Engi và ném vào khoang khí ngay trước khi lò phản ứng nổ tung và các cửa chống nổ tự động đóng sập. Bạn đành thương tiếc sự hy sinh của thủy thủ ấy rồi đi tiếp."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_ENGI_2_text",
+    "Thủy thủ đoàn an toàn trở về khoang khí cùng Engi bị thương, rồi bạn đưa tàu ra xa trạm trước khi nó nổ tung. Ấn tượng với thủy thủ đoàn của bạn, Engi tình nguyện gia nhập."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_1_text",
+    "Bạn cử một đội sang điều tra, nhưng chẳng còn gì ngoài mùi chua khét của các bộ phận Engi cháy rụi. Nơi này không còn sự sống."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_c1_choice",
+    "Cứu Engi!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_c2_choice",
+    "Cứu bản thiết kế drone."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_c3_choice",
+    "Tự cứu lấy mình!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_c3_text",
+    "Đó là mệnh lệnh khó khăn, nhưng mạng sống thủy thủ đoàn phải được ưu tiên. Họ bỏ lại mọi thứ và trở về tàu bình an. Bạn đưa tàu ra xa trạm trước khi nó nổ tung."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_LIST1_2_text",
+    "Đội của bạn báo tìm thấy một Engi bị thương và một bản thiết kế drone dùng được. Rồi có tiếng ai đó hét lên. Lò phản ứng của trạm đang quá tải và họ sắp hết thời gian!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_c1_choice",
+    "Cứu Engi!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_c1_text",
+    "Đội của bạn đi thẳng tới chỗ Engi và trở về khi vẫn còn dư thời gian. Bạn đưa tàu ra xa trạm trước khi nó nổ tung, còn Engi ấn tượng đến mức tình nguyện gia nhập thủy thủ đoàn!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_c2_choice",
+    "Cứu Bản Thiết Kế Drone!"
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_c2_text",
+    "Engi không cảm nhận giống các loài khác. Họ hẳn muốn công nghệ được cứu. Đội của bạn đi thẳng tới chỗ hàng và trở về khi vẫn còn dư thời gian. Bạn đưa tàu ra xa trạm trước khi nó nổ tung."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_SCAN_text",
+    "Kết quả quét cho thấy lò phản ứng của trạm đang quá tải! Không chỉ vậy, một Engi bị thương và một bản thiết kế drone dùng được vẫn còn trên trạm! Không đủ thời gian cứu cả hai..."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c1_choice",
+    "Lên trạm."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c2_choice",
+    "Phớt lờ nó."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c2_text",
+    "Nơi này trông tồi tàn, có lẽ chẳng còn gì hữu ích. Đến lúc đi tiếp."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c3_choice",
+    "(Cảm Biến Cải Tiến) Quét lại."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c4_choice",
+    "(Máy Quét Tầm Xa) Quét lại."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_text",
+    "Bạn đến một trạm nghiên cứu Engi đang âm ỉ cháy, lời cầu cứu không được đáp lại; có lẽ nó bị hải tặc hoặc Bọ Ngựa tấn công. Có thể vẫn còn người sống sót, hoặc thứ gì đó giá trị trên trạm."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_LIST1_1_text",
+    "Họ dùng từ \"Nhu cầu = đã đáp ứng\", nhưng bạn hiểu đó là lời cảm ơn. Họ thực hiện cú nhảy tiếp theo trên hành trình dài về nhà."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_LIST1_2_text",
+    "Các Engi rất biết ơn. Họ không có vật tư hay vũ khí dư, nhưng vẫn gửi sang một bộ phân tán robot y tế tự dịch chuyển mà họ hy vọng sẽ không cần đến."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_LIST1_3_text",
+    "Các Engi rất biết ơn. Họ không có nhiều vật tư, nhưng đề nghị tặng bạn một bản thiết kế drone để dùng."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_LIST2_text",
+    "Với trang bị ấy, họ chẳng đi nổi quá vài cú nhảy. Bạn cung cấp đủ đạn dược và vật tư cần thiết cho hành trình về nhà của họ. \"Mức độ hào phóng ngoài dự đoán. Lỗi cú pháp trạng thái an vui [giá trị quá cao]. Xin nhận món quà này.\""
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_c1_choice",
+    "Cho họ 25 phế liệu."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_c2_choice",
+    "Cho họ 40 phế liệu, 2 tên lửa và 2 nhiên liệu."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_c3_choice",
+    "Không cho gì cả."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_c3_text",
+    "Engi không biết sợ, nên họ không oán trách khi bạn giải thích rằng mình không muốn giúp. Họ lên đường và bạn cũng vậy."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_text",
+    "Tàu Engi hóa ra được trang bị rất tệ, thật ra chỉ vừa đủ làm tàu đi lại quãng ngắn. Họ đang cố chạy thoát Quân Nổi Dậy và cần mọi sự giúp đỡ có thể có."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_text",
+    "Tín hiệu cầu cứu phát ra từ một tàu Engi nhỏ đang bị chiến đấu cơ Quân Nổi Dậy tấn công; nhưng khi thấy phù hiệu Liên Bang, chúng quay sang tấn công bạn!"
+  ],
+  [
+    "event_ENGI_FLEET_DELAY_c1_choice",
+    "Gài bẫy kho cất giấu."
+  ],
+  [
+    "event_ENGI_FLEET_DELAY_c1_text",
+    "Bạn chuyển xuống một số đầu đạn tên lửa, các Engi bố trí cho chúng phát nổ rồi bật tín hiệu cầu cứu để thu hút sự chú ý của hạm đội."
+  ],
+  [
+    "event_ENGI_FLEET_DELAY_c2_choice",
+    "Thu hồi kho cất giấu."
+  ],
+  [
+    "event_ENGI_FLEET_DELAY_c2_text",
+    "Bạn nhờ các Engi hoàn tất việc khai quật rồi mang vật tư lên tàu."
+  ],
+  [
+    "event_ENGI_FLEET_DELAY_text",
+    "Bạn nhận thấy một thuộc địa Engi ẩn ở phía bên kia mặt trăng gần đó. Hóa ra họ đang khai quật một kho thiết bị từ Chiến tranh Liên Bang–Bọ Ngựa và gợi ý dùng nó làm mồi nhử hạm đội Quân Nổi Dậy đang truy đuổi."
+  ],
+  [
+    "event_ENGI_MONSTER_c1_choice",
+    "Nhảy đi càng sớm càng tốt."
+  ],
+  [
+    "event_ENGI_MONSTER_c2_choice",
+    "(Cảm Biến Cải Tiến) Quét con quái vật."
+  ],
+  [
+    "event_ENGI_MONSTER_c2_text",
+    "Bạn phát hiện một dạng sóng phụ yếu, không đều nhịp. Liệu sinh vật này có đang giao tiếp? Bạn chuyển những gì quan sát được cho tàu Engi, và họ cảm ơn bạn."
+  ],
+  [
+    "event_ENGI_MONSTER_c3_choice",
+    "(Máy Quét Tầm Xa) Quét con quái vật."
+  ],
+  [
+    "event_ENGI_MONSTER_text",
+    "Khi bạn nhảy đến, một tàu khoa học Engi ở phía xa khẩn cấp gọi: \"Chúng tôi phỏng đoán các vị không thấy sinh vật đó.\" Máy quét chẳng hiện gì, và lúc ấy bạn nhận ra mình không thấy sinh vật đó vì đang ở bên trong nó!"
+  ],
+  [
+    "event_ENGI_PIRATE_FIGHT_text",
+    "Hẳn trước khi chiến tranh nổ ra, hải tặc đã kiếm chác được rất nhiều ở vùng này. Tên hải tặc bạn gặp trông tàn tạ nhưng vẫn đói mồi. Bạn phải chiến đấu!"
+  ],
+  [
+    "event_ENGI_REBEL_FIGHT_text",
+    "Chiến đấu cơ Quân Nổi Dậy ở đây dường như cho thấy một số thành phần hạm đội của chúng đã bắt đầu xâm nhập vùng không gian Engi. Bạn tiến đến giao chiến."
+  ],
+  [
+    "event_ENGI_STATION_DISTRESS_LIST_1_text",
+    "Bạn nhận thêm tin nhắn từ con tàu, lần này là một Bọ Ngựa ở bảng liên lạc. \"Lũ bao thịt ngu xuẩn,\" hắn hét lên. Cảm biến báo tàu đang tiến đến tấn công, còn quân đổ bộ dịch chuyển từ trạm sang."
+  ],
+  [
+    "event_ENGI_STATION_DISTRESS_LIST_2_text",
+    "Bạn đến gần và thấy một tàu Bọ Ngựa đang tấn công trạm không gian Engi nhỏ. Bạn chuẩn bị chiến đấu!"
+  ],
+  [
+    "event_ENGI_STATION_DISTRESS_c1_choice",
+    "Đáp lời cầu cứu và tiến đến hỗ trợ."
+  ],
+  [
+    "event_ENGI_STATION_DISTRESS_c2_choice",
+    "Giữ khoảng cách."
+  ],
+  [
+    "event_ENGI_STATION_DISTRESS_text",
+    "Bạn nhận lời cầu cứu từ tàu Engi gần đó. \"Yêu cầu hỗ trợ. Có nguy hiểm. Sắp bị hủy diệt.\""
+  ],
+  [
+    "event_ENGI_SURRENDER_LIST_1_text",
+    "Các Engi có vẻ nhẹ nhõm và nóng lòng lên đường. Họ rời đi không chào tạm biệt."
+  ],
+  [
+    "event_ENGI_SURRENDER_LIST_2_text",
+    "Các Engi hài lòng với lời giải thích. \"Có lợi. Mục tiêu đối tượng: hành trình dài, rất dài. Vẫn tương thích với việc chuyển hàng hóa từ Engi.\" Họ tự nguyện gửi thiết bị sang, khiến bạn cảm thấy dễ chịu hơn."
+  ],
+  [
+    "event_ENGI_SURRENDER_c1_choice",
+    "Giải thích rằng bạn thân thiện."
+  ],
+  [
+    "event_ENGI_SURRENDER_c2_choice",
+    "Chấp nhận đề nghị đầu hàng của họ."
+  ],
+  [
+    "event_ENGI_SURRENDER_c2_text",
+    "Các Engi ngoan ngoãn chuyển hàng hóa sang rồi lên đường. Tự nhiên được của."
+  ],
+  [
+    "event_ENGI_SURRENDER_text",
+    "Một tàu Engi gần đó thấy bạn nhảy đến, được trang bị vũ khí tận răng, liền phát lời đầu hàng: \"Mục tiêu đối tượng: của cải. Động lực Engi: sống sót. Chuyển hàng hóa có được chấp nhận?\""
+  ],
+  [
+    "ship_DISTRESS_ENGI_REBEL_destroyed_text",
+    "Quân Nổi Dậy đã bị tiêu diệt, bạn vét những gì còn lại trên tàu chúng và chờ tàu Engi nhỏ đuổi kịp."
+  ],
+  [
+    "ship_MANTIS_ENGI_STATION_deadCrew_text",
+    "Không còn phát hiện dấu hiệu sự sống trên tàu Bọ Ngựa. Bạn vội liên lạc với các Engi."
+  ],
+  [
+    "ship_MANTIS_ENGI_STATION_destroyed_c1_choice",
+    "Thử liên lạc với các Engi."
+  ],
+  [
+    "ship_MANTIS_ENGI_STATION_destroyed_text",
+    "Tàu Bọ Ngựa vỡ tan."
+  ],
+  [
+    "event_SAVE_ENGI_STATION_1_text",
+    "Trạm Engi đã bị vét sạch và có dấu vết của một trận chiến dữ dội. Hẳn Bọ Ngựa đã để lời cầu cứu tiếp tục phát nhằm dụ tàu khác vào bẫy."
+  ],
+  [
+    "event_SAVE_ENGI_STATION_2_text",
+    "Trạm đang được sơ tán. Một số dân thường Engi cảm ơn bạn trong lúc hoàn tất chuẩn bị rời đi. Họ tặng ít nhiên liệu làm phần thưởng."
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c1_choice",
+    "Xin nhiên liệu."
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c1_text",
+    "\"Yêu cầu được chấp thuận. Đang chuyển nhiên liệu.\""
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c2_choice",
+    "Xin vũ khí."
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c2_text",
+    "\"Yêu cầu được chấp thuận. Đang chuyển vũ khí.\""
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c3_choice",
+    "Xin drone."
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c3_text",
+    "\"Yêu cầu được chấp thuận. Đang chuyển bản thiết kế drone.\""
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c4_choice",
+    "(Thủy Thủ Engi) Mối đe dọa chưa giải quyết. Mệnh lệnh nhiệm vụ hiện tại: Giao thức 52.34."
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_c4_text",
+    "Họ đáp: \"Đã hiểu. Tái lập Liên Bang có tầm quan trọng cao nhất. Đang truyền tọa độ căn cứ bí mật. Đang sửa thân tàu và lắp vũ khí đối hạm.\""
+  ],
+  [
+    "event_SAVE_ENGI_STATION_3_text",
+    "Trạm gọi bạn: \"Cảm tạ. Xác suất bị đánh bại dự kiến nếu không được hỗ trợ... 86.2 phần trăm. Hãy yêu cầu phần thưởng phù hợp.\""
+  ],
+  [
+    "event_SAVE_ENGI_STATION_4_text",
+    "Họ cảm ơn bạn đã hỗ trợ, và khi nghe bạn nói về nhiệm vụ, một Engi hỏi liệu anh ấy có thể giúp thủy thủ đoàn không. Bạn chào đón anh ấy lên tàu."
+  ]
+]

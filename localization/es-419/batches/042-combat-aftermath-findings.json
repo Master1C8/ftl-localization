@@ -1,0 +1,322 @@
+[
+  [
+    "ship_DONOR_BLACK_RAVEN_deadCrew_text",
+    "El antes temido pirata Nights ha muerto y procedes a saquear su nave."
+  ],
+  [
+    "ship_DONOR_BLACK_RAVEN_destroyed_text",
+    "El Cuervo Negro se hace pedazos y recuperas lo que puedes de sus restos."
+  ],
+  [
+    "ship_DONOR_BLACK_RAVEN_surrender_c1_choice",
+    "Aceptar su rendición."
+  ],
+  [
+    "ship_DONOR_BLACK_RAVEN_surrender_c1_text",
+    "Te transfiere los bienes y empieza a reparar su nave."
+  ],
+  [
+    "ship_DONOR_BLACK_RAVEN_surrender_c2_choice",
+    "Ignorarlo y atacar."
+  ],
+  [
+    "ship_DONOR_BLACK_RAVEN_surrender_c2_text",
+    "\"¡Essspera! No hace falta ssser...\". Cortas la transmisión y te preparas para disparar."
+  ],
+  [
+    "ship_DONOR_MANTIS_CHASE1_deadCrew_text",
+    "Sin tripulación a bordo, puedes recuperar libremente lo que puedas de los restos."
+  ],
+  [
+    "ship_DONOR_MANTIS_CHASE1_destroyed_text",
+    "Su nave se hace pedazos y te acercas para recuperar chatarra de los restos."
+  ],
+  [
+    "ship_DONOR_MANTIS_CHASE1_escape_text",
+    "Captas más conversaciones de la nave enemiga: \"¿Saben qué?... Olvídenlo. ¡Prepárense para retirarse!\". ¡Parece que se preparan para huir a toda prisa!"
+  ],
+  [
+    "ship_DONOR_MANTIS_CHASE1_gotaway_c1_choice",
+    "¡Tras ellos!"
+  ],
+  [
+    "ship_DONOR_MANTIS_CHASE1_gotaway_c1_text",
+    "Introduces sus coordenadas en tu mapa y te preparas para seguirlos."
+  ],
+  [
+    "ship_DONOR_MANTIS_CHASE1_gotaway_c2_choice",
+    "Dejarlo pasar."
+  ],
+  [
+    "ship_DONOR_MANTIS_CHASE1_gotaway_c2_text",
+    "No valen la pena. Te preparas para partir."
+  ],
+  [
+    "ship_DONOR_MANTIS_CHASE1_gotaway_text",
+    "La nave hizo un salto FTL de emergencia, pero parece que no ocultaron su rastro. Podrías seguirlos fácilmente si quisieras."
+  ],
+  [
+    "ship_DONOR_MANTIS_CHASE2_deadCrew_text",
+    "Encuentras un arma intacta en su nave, ahora vacía. Recuperas toda la chatarra que puedes de las naves."
+  ],
+  [
+    "ship_DONOR_MANTIS_CHASE2_destroyed_text",
+    "Su nave se hace pedazos y recuperas materiales de ambas naves."
+  ],
+  [
+    "ship_DONOR_MANTIS_CHASE2_escape_text",
+    "Parece que intentan escapar otra vez. Dudas que esta vez olviden ocultar la señal de su salto."
+  ],
+  [
+    "ship_DONOR_MANTIS_CHASE2_gotaway_text",
+    "Parece que escaparon. Al menos puedes recuperar chatarra de su caza abandonado."
+  ],
+  [
+    "ship_DONOR_MANTIS_CHASE2_surrender_c1_choice",
+    "Dejarlos vivir."
+  ],
+  [
+    "ship_DONOR_MANTIS_CHASE2_surrender_c1_text",
+    "\"Gracias. Pero ¿tienes idea de cuánto nos costará reparar DOS naves?...\". Qué mantis tan peculiar. Te preparas para partir."
+  ],
+  [
+    "ship_DONOR_MANTIS_CHASE2_surrender_c2_choice",
+    "Acabar con ellos."
+  ],
+  [
+    "ship_DONOR_MANTIS_CHASE2_surrender_c2_text",
+    "\"¡No! ¡Rápido, sáquennos de aquí! ¡Están locos!\". Cortas las transmisiones."
+  ],
+  [
+    "ship_DONOR_MANTIS_CHASE2_surrender_text",
+    "\"Mira, ya demostraste lo que querías. No queremos morir... Toma esto y déjanos ir. ¿Por favor?\"."
+  ],
+  [
+    "ship_MANTIS_LANDING_PARTY_deadCrew_text",
+    "Tras encargarte de la patrullera, te apresuras a partir. Las otras naves no tardarán en alcanzarte."
+  ],
+  [
+    "ship_MANTIS_LANDING_PARTY_destroyed_text",
+    "Con la patrullera destruida, te apresuras a partir. Las otras naves no tardarán en alcanzarte."
+  ],
+  [
+    "ship_PIRATE_QUEST_CREWDEAD_deadCrew_text",
+    "Aseguras la nave y esperas a que lleguen los comerciantes. Al llegar, te envían un mensaje: \"Buen trabajo. Preferiríamos que no hablaras de esto con nadie\"."
+  ],
+  [
+    "ship_PIRATE_QUEST_CREWDEAD_destroyed_text",
+    "La explosión sacude la nave pirata y una luz intensa comienza a brillar entre los restos. Antes de que puedas reaccionar, una enorme cadena de explosiones consume la nave y te lanza sin control hacia un planeta cercano. Luchas por apagar los incendios mientras tu piloto intenta desesperadamente recuperar los controles antes de que caigan hacia la superficie. Al parecer, tenían buenas razones para insistir en que no destruyeras la nave..."
+  ],
+  [
+    "ship_PIRATE_STATION_CROPS_destroyed_text",
+    "Revisas los restos y contactas al asentamiento."
+  ],
+  [
+    "ship_PIRATE_STATION_CROPS_escape_text",
+    "Parece que no quieren luchar. Intentan escapar."
+  ],
+  [
+    "ship_PIRATE_STATION_CROPS_surrender_c1_choice",
+    "Dejarlos ir."
+  ],
+  [
+    "ship_PIRATE_STATION_CROPS_surrender_c2_choice",
+    "La piratería no se puede perdonar. ¡Atacar!"
+  ],
+  [
+    "ship_PIRATE_STATION_CROPS_surrender_text",
+    "\"¡Está bien! ¡Nos rendimos! De todos modos, somos pésimos para esto de la piratería...\"."
+  ],
+  [
+    "ship_TUTORIAL_PIRATE_deadCrew_text",
+    "¡Mataste a todos los piratas! Al recuperar los materiales obtienes, de izquierda a derecha, combustible, misiles, chatarra y otra arma. Observa que los iconos de recursos de la recompensa corresponden a tus reservas en la parte superior de la pantalla."
+  ],
+  [
+    "ship_TUTORIAL_PIRATE_destroyed_text",
+    "Destruiste la nave pirata. Al recuperar los materiales obtienes, de izquierda a derecha, combustible, misiles, chatarra y otra arma. Observa que los iconos de recursos de la recompensa corresponden a tus reservas en la parte superior de la pantalla."
+  ],
+  [
+    "text_FIND_DRONE_1",
+    "Al pedir ayuda a una estación cercana, ¡alguien que trabaja en programación te entrega amablemente los esquemas de un dron!"
+  ],
+  [
+    "text_FIND_DRONE_2",
+    "Una estación espacial abandonada orbita un planeta solitario. Una revisión rápida revela los esquemas de un dron. Los llevas a bordo."
+  ],
+  [
+    "text_FIND_DRONE_3",
+    "Unos simpatizantes de la Federación te contactan al llegar. \"Sabemos que tu misión debería ser secreta, así que no preguntes cómo nos enteramos. Toma este esquema; es todo lo que podemos hacer para ayudar\"."
+  ],
+  [
+    "text_FIND_DRONE_4",
+    "Una pequeña nave de investigación engi intenta repeler a una nave mantis. Te acercas para intervenir, pero, tras un escaneo rápido de tu nave, los mantis se retiran. Los engi te ofrecen un esquema de dron en agradecimiento por tu oportuna llegada."
+  ],
+  [
+    "text_FIND_DRONE_5",
+    "Encuentras una estación minera abandonada en una luna cercana. Un escaneo rápido no detecta formas de vida; sin embargo, ¡descubres un esquema de dron utilizable!"
+  ],
+  [
+    "text_FIND_DRONE_6",
+    "Recibes un mensaje de banda ancha: \"¡Muestras gratuitas de esquemas! ¡No olvides visitar nuestra nueva tienda de drones de grado militar, que abrirá en el sector XR1-45!\"."
+  ],
+  [
+    "text_FIND_WEAPON_1",
+    "¡Carajo! ¡Hay un arma flotando en el espacio!"
+  ],
+  [
+    "text_FIND_WEAPON_2",
+    "Informas a una estación cercana que huyes de los rebeldes. Ofrecen equipar tu nave con un arma y te desean lo mejor."
+  ],
+  [
+    "text_FIND_WEAPON_3",
+    "Un asentamiento aún leal a la Federación contacta a tu nave. Han preparado un arma para ayudarte a escapar de los rebeldes."
+  ],
+  [
+    "text_FIND_WEAPON_4",
+    "En cuanto llegas, una pequeña nave mantis se separa de unos restos y salta para alejarse. ¡Debes de haber interrumpido su recuperación de materiales, porque encuentras un arma lista para instalar!"
+  ],
+  [
+    "text_FIND_WEAPON_5",
+    "Una pequeña nave mercante te envía un mensaje: \"Todos los canales clandestinos de la Federación hablan de tu misión 'secreta'. Déjanos instalarte un arma para ayudar. ¡Buena suerte!\"."
+  ],
+  [
+    "text_FIND_WEAPON_6",
+    "Los escombros de una batalla están esparcidos por este sistema. Algunos fragmentos rebotan contra tu nave. ¡Un escaneo pasivo revela que entre ellos hay un arma funcional!"
+  ],
+  [
+    "text_FREE_ITEMS_1",
+    "Llegas a un sistema y enseguida descubres una nave pirata cercana. Extrañamente, los escáneres indican que no hay formas de vida a bordo. Recuperas todo lo útil, pero no encuentras pistas sobre el paradero de la antigua tripulación."
+  ],
+  [
+    "text_FREE_ITEMS_2",
+    "No queda mucho en este sistema abandonado; sin embargo, los escáneres revelan una plataforma minera cercana con materiales recuperables."
+  ],
+  [
+    "text_FREE_ITEMS_3",
+    "Al llegar al sistema, un asentamiento leal a la Federación te contacta. Cuando se enteran de tu misión, te ofrecen suministros."
+  ],
+  [
+    "text_FREE_ITEMS_4",
+    "Los restos de una batalla olvidada aún orbitan el gigante gaseoso de este sistema. Quizá todavía se pueda aprovechar algo."
+  ],
+  [
+    "text_FREE_ITEMS_5",
+    "Recibes un mensaje de una estación cercana: \"¿Un crucero de la Federación saltando a territorio rebelde? Una jugada bastante audaz\". Te apresuras a preparar las armas, pero él continúa: \"Por suerte para ti, no todos apoyamos la Rebelión. Quizá estos suministros te ayuden a llegar con vida a un territorio más amistoso\"."
+  ],
+  [
+    "text_FREE_ITEMS_6",
+    "Encuentras los restos de una estación espacial. Ya se llevaron casi todo, pero parece que quedan algunos materiales que te ayudarán en tu misión."
+  ],
+  [
+    "text_FRIENDLY_BEACON_1",
+    "\"¡Saludos! ¡Qué gusto verte! Llevamos semanas sin combustible, flotando por aquí. Nos aterraba que los piratas o esos malditos rebeldes nos encontraran primero. ¿Podrías darnos algo de combustible?\"."
+  ],
+  [
+    "text_FRIENDLY_BEACON_2",
+    "Al llegar, encuentras una nave flotando entre los escombros. \"Hola. Nuestros motores de impulso están destrozados y no podemos saltar. ¿Podrías darnos algo de combustible?\"."
+  ],
+  [
+    "text_FRIENDLY_BEACON_3",
+    "Una pequeña nave civil se acerca en cuanto llegas. Te preparas para luchar, pero solo te informa que se quedó sin combustible FTL y no puede saltar."
+  ],
+  [
+    "text_FRIENDLY_BEACON_4",
+    "\"Hola. Usamos lo último de nuestro combustible FTL para saltar a esta estación\". Señalan una estructura calcinada de escombros y metal retorcido. \"Como ves, la guerra debe de haber llegado a este sector. Desde entonces estamos varados\"."
+  ],
+  [
+    "text_FRIENDLY_BEACON_5",
+    "La nave que emite la señal de la baliza de auxilio te envía un mensaje: \"Perdona la molestia, pero nos quedamos sin combustible y no podemos salir de este sector desolado. ¿Podrías ayudarnos?\"."
+  ],
+  [
+    "text_FUEL_FOR_DRONE_1",
+    "Una estación espacial cercana te contacta: \"¡Saludos! Tu llegada es muy oportuna. Hace poco conseguimos unos drones de más. Si tienes combustible, ¿quizá podamos hacer un trato?\"."
+  ],
+  [
+    "text_FUEL_FOR_DRONE_2",
+    "Una nave extraña se acerca. En tu pantalla aparece un mensaje digital: \"Este es un comerciante automático. Reabastezca esta nave con combustible y recibirá drones\"."
+  ],
+  [
+    "text_FUEL_FOR_DRONE_3",
+    "Llegas al sector y te recibe una nave científica que espera junto a la baliza. Te contactan: \"Nos queda poco combustible y tenemos una propuesta\"."
+  ],
+  [
+    "text_GAMEOVER_1",
+    "La última esperanza de la Federación muere mientras tu nave se hace pedazos."
+  ],
+  [
+    "text_GHOST_SHIP_TEXT_1",
+    "Esta baliza está en una zona vacía del espacio. Casi sigues adelante antes de ver una nave muy dañada a la deriva cerca de ti. No reconoces sus insignias."
+  ],
+  [
+    "text_GHOST_SHIP_TEXT_2",
+    "Solo hay otra nave junto a esta baliza, pero parece antigua y abandonada desde hace mucho tiempo."
+  ],
+  [
+    "text_GHOST_SHIP_TEXT_3",
+    "Otra nave está saltando para irse justo cuando llegas. Antes de completar el salto, envía un mensaje rápido: \"Esa mole en ruinas trae más problemas de lo que vale\". Ves una nave abandonada a la deriva cerca de ti."
+  ],
+  [
+    "text_GHOST_SHIP_TEXT_4",
+    "Hay una nave muy dañada en esta baliza. Captas brevemente una comunicación muy distorsionada procedente de ella, pero no logras entenderla. Tus sensores no detectan señales de vida."
+  ],
+  [
+    "text_MERCENARY_1",
+    "Encuentras a alguien que ofrece servicios mercenarios en esta baliza. Sus habilidades particulares pueden resultar útiles en ocasiones."
+  ],
+  [
+    "text_MERCENARY_2",
+    "Alguien que ofrece servicios mercenarios te contacta: \"¡Saludos, colega! Hemos oído hablar de tu misión y venimos a ofrecer nuestros valiosos servicios\"."
+  ],
+  [
+    "text_MERCENARY_3",
+    "Una nave con insignias piratas orbita el planeta cercano. Recibes una llamada: \"Todo es posible por el precio adecuado\"."
+  ],
+  [
+    "text_MERCENARY_4",
+    "El capitán de esta nave afirma que puede ofrecer 'servicios' siempre que tengas chatarra."
+  ],
+  [
+    "text_MERCENARY_5",
+    "Ahora los mercenarios abundan por toda la galaxia, sabiendo que sus servicios de dudosa legalidad tienen demanda en esta época de disturbios. Uno espera en esta baliza y te contacta."
+  ],
+  [
+    "text_MERCENARY_6",
+    "Una nave te contacta: \"¡Muy buenas! Parece que tienes problemas con los rebeldes. Me gustaría ayudarte, pero no puedo pagar el mantenimiento de esta chatarra en la que vuelo... ¿Quizá podamos llegar a un acuerdo?\"."
+  ],
+  [
+    "text_NOTHING_1",
+    "Tu salto solo te lleva al espacio vacío. Esta baliza de salto no tiene otra función que servir de conexión."
+  ],
+  [
+    "text_NOTHING_2",
+    "Saltas a un sistema sin nada especial. No se detectan señales de vida dentro del alcance de los escáneres."
+  ],
+  [
+    "text_NOTHING_3",
+    "Tus escáneres revelan una base minera abandonada hace mucho en un planeta cercano. No se detectan señales de vida."
+  ],
+  [
+    "text_NOTHING_4",
+    "Tus escáneres revelan una refinería de minerales y varias fábricas, todas inactivas y vacías. No se detectan señales de vida."
+  ],
+  [
+    "text_NOTHING_5",
+    "Descubres un planeta cercano cubierto de asentamientos, aunque ninguno responde a tus llamadas."
+  ],
+  [
+    "text_NOTHING_6",
+    "Esta baliza se construyó para una estación espacial civil cercana. Nadie contacta a tu nave."
+  ],
+  [
+    "text_NOTHING_7",
+    "El planeta cercano muestra señales de estar habitado y una gran belleza. Un rudimentario sistema automático de defensa planetaria repite su mensaje al espacio: \"¡Advertencia! Cuarentena de nivel 5 en vigor según la Ley FHA 22, artículo 11.2. ¡Advertencia! Cuarentena de nivel 5...\"."
+  ],
+  [
+    "text_NOTHING_8",
+    "Tu salto te lleva a un sistema estelar binario totalmente común. No hay nada más alrededor."
+  ],
+  [
+    "text_NOTHING_9",
+    "Tu salto te lleva a un sistema estelar binario extraordinario. La vista es hermosa, pero no hay nada más alrededor."
+  ]
+]

@@ -1,0 +1,262 @@
+[
+  [
+    "warning_no_drones",
+    "HAKUNA DRONI"
+  ],
+  [
+    "warning_ftl_charging",
+    "FTL YA ADUI INACHAJI"
+  ],
+  [
+    "warning_ftl_delayed",
+    "FTL YA ADUI IMECHELEWESHWA"
+  ],
+  [
+    "warning_ftl_imminent",
+    "MRUKO UNAKARIBIA"
+  ],
+  [
+    "target_window",
+    "SHABAHA"
+  ],
+  [
+    "neutral",
+    "Isiyoegemea Upande Wowote"
+  ],
+  [
+    "hostile",
+    "Yenye Uadui"
+  ],
+  [
+    "engines_hacked",
+    "Injini Zimedukuliwa"
+  ],
+  [
+    "pilot_hacked",
+    "Uendeshaji Umedukuliwa"
+  ],
+  [
+    "oxygen_hacked",
+    "Oksijeni Imedukuliwa"
+  ],
+  [
+    "ion_intruder",
+    "Droni ya Uvamizi ya Ioni"
+  ],
+  [
+    "crew_repair_drone",
+    "Droni ya Ukarabati"
+  ],
+  [
+    "anti_person_drone",
+    "Droni ya Kupambana na Watu"
+  ],
+  [
+    "boarder_drone",
+    "Droni ya Uvamizi"
+  ],
+  [
+    "hacking_tooltip",
+    "Haiwezi kulengwa. Droni ya udukuzi."
+  ],
+  [
+    "repair_tooltip",
+    "Haiwezi kulengwa. Droni ya ukarabati wa meli."
+  ],
+  [
+    "boarding_tooltip",
+    "Haiwezi kulengwa. Droni ya uvamizi."
+  ],
+  [
+    "shield_tooltip",
+    "Haiwezi kulengwa. Kijazaji cha Ziada cha Ngao."
+  ],
+  [
+    "map_title",
+    "RAMANI YA VINARA"
+  ],
+  [
+    "map_sector",
+    "SEKTA"
+  ],
+  [
+    "map_icon_base",
+    "KITUO"
+  ],
+  [
+    "map_icon_distress",
+    "MSAADA"
+  ],
+  [
+    "map_icon_exit",
+    "TOKA"
+  ],
+  [
+    "map_icon_quest",
+    "LENGO"
+  ],
+  [
+    "map_icon_repair",
+    "UKARABATI"
+  ],
+  [
+    "map_icon_store",
+    "DUKA"
+  ],
+  [
+    "button_nextsector",
+    "SEKTA INAYOFUATA"
+  ],
+  [
+    "button_wait",
+    "SUBIRI"
+  ],
+  [
+    "button_distress_off",
+    "IMEZIMWA"
+  ],
+  [
+    "button_distress_on",
+    "IMEWASHWA"
+  ],
+  [
+    "map_nofuel",
+    "HAKUNA MAFUTA"
+  ],
+  [
+    "map_waiting",
+    "Inasubiri..."
+  ],
+  [
+    "sector_title",
+    "RAMANI YA SEKTA"
+  ],
+  [
+    "sector_legend_civilian",
+    "Ya Raia"
+  ],
+  [
+    "sector_legend_hostile",
+    "Yenye Uadui"
+  ],
+  [
+    "sector_legend_nebula",
+    "Nebula"
+  ],
+  [
+    "sector_civilian",
+    "Sekta ya Raia Isiyotambuliwa"
+  ],
+  [
+    "sector_hostile",
+    "Sekta Yenye Uadui Isiyotambuliwa"
+  ],
+  [
+    "sector_nebula",
+    "Sekta ya Nebula Isiyotambuliwa"
+  ],
+  [
+    "sector_unknown",
+    "Sekta Isiyotambuliwa"
+  ],
+  [
+    "boss_jumps",
+    "Zamu hadi kituo kiangamizwe"
+  ],
+  [
+    "ipad_boss",
+    "Meli Kuu itakiangamiza Kituo cha Shirikisho ikikaa hapo kwa zamu tatu mfululizo. Alama nyekundu inayozunguka ya Meli Kuu inaonyesha mahali ilipo. Mstari wa mruko kutoka melini ukiwa haujakatikakatika, itaruka hadi kwenye kinara kinachoonyeshwa katika zamu hiyo. Vituo vya ukarabati hukarabati sehemu ya uharibifu bila malipo."
+  ],
+  [
+    "final_sector_wait",
+    "Subiri mahali ulipo sasa."
+  ],
+  [
+    "map_current_loc",
+    "Mahali ulipo sasa."
+  ],
+  [
+    "map_boss_loc",
+    "Meli Kuu ya Waasi"
+  ],
+  [
+    "map_base_loc",
+    "Hiki ndicho Kituo cha Shirikisho."
+  ],
+  [
+    "map_exit_loc",
+    "Hiki ndicho kinara cha kutoka. Nenda hapa kusafiri hadi sekta inayofuata."
+  ],
+  [
+    "map_rebels_loc",
+    "Waasi wanakaribia kukidhibiti kinara hiki!"
+  ],
+  [
+    "map_store_loc",
+    "Ulipata duka mahali hapa hapo awali."
+  ],
+  [
+    "map_repair_loc",
+    "Kituo cha Ukarabati cha Shirikisho. Hukarabati ganda na kutoa vifaa."
+  ],
+  [
+    "map_fleet_loc",
+    "Waasi wanadhibiti mahali hapa. Ni hatari sana."
+  ],
+  [
+    "map_hostile_loc",
+    "Adui mwenye uadui aliachwa mahali hapa."
+  ],
+  [
+    "map_nothing_loc",
+    "Mahali palipochunguzwa. Hakuna kilichobaki cha kuvutia."
+  ],
+  [
+    "map_distress_loc",
+    "Kinara cha kuomba msaada. Huenda kuna anayehitaji msaada."
+  ],
+  [
+    "map_ship_loc",
+    "Hakujatembelewa. Huenda meli imegunduliwa."
+  ],
+  [
+    "map_quest_loc",
+    "Hakujatembelewa. Mahali pa lengo la tukio."
+  ],
+  [
+    "map_merchant_loc",
+    "Hakujatembelewa. Mahali pa mfanyabiashara paliporipotiwa."
+  ],
+  [
+    "map_unvisited_loc",
+    "Mahali pasipotembelewa."
+  ],
+  [
+    "map_nebula_fleet_loc",
+    "Kundi la Meli za Waasi lilijiandaa kwa nebula katika sekta hii, hivyo haitakuwa na ufanisi mkubwa kama sehemu ya kujificha."
+  ],
+  [
+    "map_nebula_loc",
+    "Nebula iliyo hapa itapunguza kasi ya ufuatiliaji wa kundi la meli, lakini itavuruga vihisi vyako."
+  ],
+  [
+    "map_asteroid_loc",
+    "Eneo la asteroidi limegunduliwa mahali hapa."
+  ],
+  [
+    "map_sun_loc",
+    "Viwianishi vya kinara vinaonekana kuwa karibu sana na jua lililo jirani."
+  ],
+  [
+    "map_ion_loc",
+    "Sehemu hii ya nebula ina dhoruba ya ioni."
+  ],
+  [
+    "map_pulsar_loc",
+    "Pulsari inajaza eneo hili nguvu hatari za sumakuumeme."
+  ],
+  [
+    "map_pds_fleet",
+    "Mizinga ya kupambana na meli ya kundi hilo la meli itakufyatulia mahali hapa."
+  ]
+]

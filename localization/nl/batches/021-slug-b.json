@@ -1,0 +1,182 @@
+[
+  [
+    "event_FLOATING_CARGO_LIST_4_text",
+    "Je brengt de vracht aan boord. Voordat je die kunt openen, duikt een piratenschip uit zijn schuilplaats op en valt aan. Tegelijk vliegen de kratten open. Indringers aan boord!"
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_1_text",
+    "De vracht lijkt weinig interessants te bevatten. Je bergt wat schroot uit het vernietigde schip."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_2_text",
+    "Je geavanceerde sensoren kunnen door de beschermende barrière heen dringen en de vracht scannen. Die blijkt vol militaire voorraden te zitten! Je neemt alles wat je kunt gebruiken."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_c1_choice",
+    "Vernietig de kratten om te voorkomen dat een ander schip slachtoffer wordt."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_c1_text",
+    "Je vuurt op de kratten, breekt ze open en verspreidt de piraten door de lege ruimte. Uit het niets verschijnt een piratenschip met een bericht: \"Dat zul je boeten!\""
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_c2_choice",
+    "Laat het met rust en maak je klaar om te springen."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_text",
+    "Je geavanceerde sensoren pikken zwakke levenstekenen in de vracht op. De levensvormen lijken gewapend. Dit ziet eruit als een voorbereide piratenhinderlaag."
+  ],
+  [
+    "event_FLOATING_CARGO_c1_choice",
+    "Breng het aan boord."
+  ],
+  [
+    "event_FLOATING_CARGO_c2_choice",
+    "Laat het met rust, dit ziet er verdacht uit."
+  ],
+  [
+    "event_FLOATING_CARGO_c2_text",
+    "Je laat de vracht met rust en maakt je klaar om te springen."
+  ],
+  [
+    "event_FLOATING_CARGO_c3_choice",
+    "(Geavanceerde sensoren) Voer een geavanceerde scan van de kratten uit."
+  ],
+  [
+    "event_FLOATING_CARGO_c4_choice",
+    "(Langeafstandsscanners) Voer een geavanceerde scan van de kratten uit."
+  ],
+  [
+    "event_FLOATING_CARGO_text",
+    "Niet ver van het baken detecteer je een vernietigd vrachtschip. De vracht ligt er intact omheen verspreid."
+  ],
+  [
+    "ship_JELLY_PIRATE_WITHBOARDERS_gotaway_text",
+    "De piraat is weggesprongen op zoek naar zwakkere doelwitten."
+  ],
+  [
+    "ship_JELLY_STATUS_HACKING_deadCrew_text",
+    "Nu hun bemanning dood is, schakel je snel hun hackmodule uit en werkt je systeem weer normaal. Je stript het schip."
+  ],
+  [
+    "ship_JELLY_STATUS_HACKING_destroyed_text",
+    "Het Slug-schip valt uiteen en hun hackmodule wordt vernietigd. Je verzamelt wat je kunt."
+  ],
+  [
+    "ship_JELLY_STATUS_OXYGEN_deadCrew_text",
+    "Nu hun bemanning dood is, schakel je snel hun hackmodule uit en werken je systemen weer normaal. Je stript het schip."
+  ],
+  [
+    "ship_JELLY_STATUS_OXYGEN_destroyed_text",
+    "Het Slug-schip valt uiteen en je systemen werken weer normaal. Je verzamelt wat je kunt."
+  ],
+  [
+    "ship_JELLY_STATUS_SHIELDS_deadCrew_text",
+    "Nu hun bemanning dood is, schakel je snel hun hackmodule uit en werken je schilden weer normaal. Je stript het schip."
+  ],
+  [
+    "ship_JELLY_STATUS_SHIELDS_destroyed_text",
+    "Het Slug-schip valt uiteen en je schilden werken weer normaal. Je verzamelt wat je kunt."
+  ],
+  [
+    "ship_JELLY_STATUS_WEAPONS_deadCrew_text",
+    "Nu hun bemanning dood is, schakel je snel hun hackmodule uit en werkt je wapensysteem weer normaal. Je stript het schip."
+  ],
+  [
+    "ship_JELLY_STATUS_WEAPONS_destroyed_text",
+    "Het Slug-schip valt uiteen en je wapensysteem werkt weer normaal. Je verzamelt wat je kunt."
+  ],
+  [
+    "ship_QUEST_SLUG_PIRATE_TRAP1_surrender_c2_text",
+    "De piraat is te zwaar beschadigd om je te achtervolgen en je haalt de Slugs in voordat ze springen. \"Ah, natuurlijk, we zouden nooit vertrekken zonder de afgesssproken buit te geven.\" Ze sturen een behoorlijk deel van de opbrengst over en vertrekken."
+  ],
+  [
+    "ship_SLUG_DISTRESS_MANTIS_deadCrew_text",
+    "Nu de Mantis verslagen zijn, leg je contact met het verzwakte Slug-schip. \"Je ziet het\", beginnen ze, \"we zijn zeer dankbaar, maar, dat wil zeggen, we bessschikken momenteel niet over de liquide middelen om je nu te belonen.\""
+  ],
+  [
+    "ship_SLUG_DISTRESS_MANTIS_destroyed_text",
+    "Nu de Mantis verslagen zijn, leg je contact met het verzwakte Slug-schip. \"Je ziet het\", beginnen ze, \"we zijn zeer dankbaar, maar, dat wil zeggen, we bessschikken momenteel niet over de liquide middelen om je nu te belonen.\""
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c1_choice",
+    "Schilden."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c1_text",
+    "\"Heel goed dan!\" Het vermogen van je schilden daalt plotseling en ze vallen aan."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c2_choice",
+    "Zuurstof."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c2_text",
+    "\"Een wezen dat voor verssstikking kiest? Wie ben ik om te oordelen...\" Je levensondersteuning wordt gesaboteerd en ze gaan tot de aanval over."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c3_choice",
+    "Wapens."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c3_text",
+    "\"Dat je de dood aanvaardt isss bijna bewonderenssswaardig... Bijna.\" Je wapensysteem registreert een hackmodule. Je hebt amper tijd om te reageren voordat ze aanvallen."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c4_choice",
+    "Bied 35 schroot om je met rust te laten."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c4_text",
+    "\"Ik ben echt in een vrijgevige ssstemming...\" Ze nemen het schroot aan en vertrekken."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c5_choice",
+    "(Hacksysteem) Weer elke hackpoging af."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c5_text",
+    "\"Ssstilte bessschermt je niet. Dan kiesss ik zelf wel... Wacht. Waarom werkt dit niet?\" Je verbreekt de transmissie en gaat tot de aanval over."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_text",
+    "Je wordt meteen opgeroepen door een gevaarlijk ogend schip dat een station bewaakt. \"Ik voel me vandaag gul. Je mag je eigen dood kiezen. Wat mis je het minssst: ssschilden, zuurssstof of wapensss?\""
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LEAVING_1_text",
+    "\"Goed dan... Ongeduldige buitenaardsssen...\" Je maakt je klaar om te springen."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LEAVING_2_text",
+    "Je maakt je klaar om te vertrekken, maar hoort geluiden in je schip. Blijkbaar probeerde de handelaar je op te houden terwijl ze je systemen hackten. Je hebt amper tijd om rood alarm af te kondigen voordat een militair schip door de wolken vliegt om je te vernietigen!"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LIST_1_text",
+    "\"Prima. Laat me je onze waar laten zien. Ik ontmoet niet vaak geduldige buitenaardsssen; neem deze brandssstof er gratis bij.\""
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LIST_2_text",
+    "\"Tijdensss onsss gesssprek heeft mijn man de vrijheid genomen je wapensss uit te ssschakelen, om complicatiesss bij het afronden van onze... transssactie... te voorkomen.\" Plotseling registreer je meerdere wapens die op je zijn vergrendeld, maar je eigen wapens reageren niet. Wegwezen!"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LIST_3_text",
+    "\"Dank je. Alsss je me nog één dienssst wilt bewijzen... sssterf alsjeblieft stilletjes.\" Plotseling hoor je schoten aan boord. Hij moet tijd hebben gerekt terwijl ze je schip enterden!"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c1_choice",
+    "Weiger."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c1_text",
+    "\"Nou ja... Dan blijven we hier dusss wachten.\" Je brengt voorzichtig afstand tussen jullie schepen voordat je je op een sprong voorbereidt."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c1_c1_choice",
+    "Geen probleem."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c1_c2_choice",
+    "Laat maar zitten."
+  ]
+]

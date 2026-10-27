@@ -1,0 +1,242 @@
+[
+  [
+    "ship_JELLY_STATUS_WEAPONS_deadCrew_text",
+    "Miután a legénységük meghalt, gyorsan lekapcsolod a rendszerfeltörő moduljukat, és a fegyverrendszered visszatér a normális működéshez. Kifosztod a hajót."
+  ],
+  [
+    "ship_JELLY_STATUS_WEAPONS_destroyed_text",
+    "A csiga hajó szétesik, és a fegyverrendszered visszatér a normális működéshez. Összegyűjtöd, amit tudsz."
+  ],
+  [
+    "ship_QUEST_SLUG_PIRATE_TRAP1_surrender_c2_text",
+    "A kalóz hajója túlságosan megsérült ahhoz, hogy üldözzön, te pedig utoléred a csigákat, mielőtt elugranának. „Ó, persze, sosem távoznánk anélkül, hogy átadnánk a zsákmányból a megbessszélt részt.” Átutalnak egy tisztes részt a nyereségből, majd továbbindulnak."
+  ],
+  [
+    "ship_SLUG_DISTRESS_MANTIS_deadCrew_text",
+    "Az imádkozósáskák legyőzése után kapcsolatba lépsz a meggyengült csiga hajóval. „Tudod – kezdik –, roppant hálássszak vagyunk, de, vagyis, jelenleg nem rendelkezünk likvid essszközökkel, hogy most megjutalmazzunk.”"
+  ],
+  [
+    "ship_SLUG_DISTRESS_MANTIS_destroyed_text",
+    "Az imádkozósáskák legyőzése után kapcsolatba lépsz a meggyengült csiga hajóval. „Tudod – kezdik –, roppant hálássszak vagyunk, de, vagyis, jelenleg nem rendelkezünk likvid essszközökkel, hogy most megjutalmazzunk.”"
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c1_choice",
+    "Pajzsok."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c1_text",
+    "„Nagyon helyes!” A pajzsaid teljesítménye hirtelen visszaesik, ők pedig rohamra indulnak."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c2_choice",
+    "Oxigén."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c2_text",
+    "„Egy lény, aki a fulladást válasssztja? Ugyan ki vagyok én, hogy ítélkezzem...” Szabotálják az életfenntartó rendszeredet, majd támadásba lendülnek."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c3_choice",
+    "Fegyverek."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c3_text",
+    "„Szinte csodálatra méltó, ahogy elfogadod a halált... Szszinte.” Fegyverrendszered rendszerfeltörő modult észlel. Alig van időd reagálni, máris támadnak."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c4_choice",
+    "Ajánlj fel 35 ócskavasat, hogy békén hagyjanak."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c4_text",
+    "„Ma valóban szszívesen adakozom...” Elveszik az ócskavasat, és távoznak."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c5_choice",
+    "(Rendszerfeltörés) Háríts el minden feltörési kísérletet."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c5_text",
+    "„A csend nem ment meg. Akkor magam válasssztok... Várj. Miért nem működik ez?” Megszakítod az adást, és támadásba lendülsz."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_text",
+    "Azonnal hív egy veszélyesnek tűnő hajó, amely egy állomást őriz. „Ma nagylelkű kedvemben vagyok. Megengedem, hogy magad válasssz halálnemet. Melyiket szereted a legkevésbé: a pajzsokat, az oxigént vagy a fegyvereket?”"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LEAVING_1_text",
+    "„Rendben... Türelmetlen idegen népssség...” Készülsz az ugrásra."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LEAVING_2_text",
+    "Távozni készülsz, de zajokra figyelsz fel a hajódban. Úgy tűnik, a kereskedő csak az időt húzta, amíg feltörték a rendszereidet. Alig van időd vörös riadót elrendelni, máris egy hadihajó tör át a felhőkön, hogy elpusztítson!"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LIST_1_text",
+    "„Remek. Hadd mutassam meg a késsszletünket. Ritkán találkozom türelmes idegenekkel, fogadd el ezt az ajándék üzemanyagot is.”"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LIST_2_text",
+    "„Beszélgetésünk alatt a beosztottam vette a bátorságot, és kikapcsolta a fegyvereiteket, hogy elkerüljünk minden bonyodalmat az... üzletünk... lezárásssza során...” Hirtelen több rád irányuló fegyverbemérést is észlelsz, a saját fegyvereid viszont nem reagálnak. Tűnés innen!"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LIST_3_text",
+    "„Köszönöm. Ha még egy szszívességet megtennél... kérlek, csendben halj meg.” Hirtelen lövéseket hallasz a hajó fedélzetén. Biztosan az időt húzta, amíg a többiek a hajódra jutottak!"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c1_choice",
+    "Utasítsd vissza."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c1_text",
+    "„Nos jó... Akkor itt lessszünk és várunk.” Óvatosan eltávolodsz tőlük, mielőtt felkészülnél az ugrásra."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c1_c1_choice",
+    "Nem probléma."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c1_c2_choice",
+    "Hagyjuk az egészet."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c1_choice",
+    "Értettem."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c1_text",
+    "„Az eladás után megsérült termékekért nem vállalunk felelőssszéget. Nem nyújtunk biztosítást vagy ügyfélszszolgálatot. Nem probléma?”"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c2_text",
+    "„Rendben... Nem mindenki értékeli a jó üzletet, úgy látszszik...”"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c3_choice",
+    "(Csiga legénység) A csigánk érzékel valakit a hajó fedélzetén. Járj utána."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c3_text",
+    "Úgy tűnik, a kereskedő csak az időt húzta, amíg valaki a fedélzetre teleportált. Elkapjátok a behatolót, mielőtt végezhetne, mire elteleportál. Azonnal harcra készültök."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_choice",
+    "Tovább."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_text",
+    "„Előszször is... Nincs csere, kupon vagy vissszatérítés. A vásárlás végleges. Érthető?”"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_choice",
+    "Kérd meg, hogy mutassa meg az árut."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_text",
+    "„Mielőtt előreszaladnánk, el kell magyaráznom üzletünk néhány alapszszabályát. Veszélyes időket élünk, nem igaz?”"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_text",
+    "Egy csiga szállítóhajó állomásozik a jeladó közelében, egy katonai kísérőhajó társaságában. Üzenetet küldenek: „Már örökkévalóságok óta várunk vásárlóra. Megnéznéd a késsszletünket?”"
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_REQUEST_1_text",
+    "„Ááá. Egy üzletember kolléga. Tíz sérüléspontot javítunk ötven ócskavassszért.”"
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_REQUEST_2_text",
+    "Közvetlenül az adás megszakadása előtt ezt hallod: „Nem dőlnek be. Csak öljétek meg a legénységet, és kiszszedhetjük...” Úgy tűnik, innen nem jutsz ki harc nélkül."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_1_c1_text",
+    "Átküldöd az üzemanyagot, és elengedik a hajódat. „Beszszéljetek rólunk a barátaitoknak!” Hordozható állomásuk eltűnik a felhők között."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_1_c2_text",
+    "„Ezt szszomorúan hallom.” Megnyom egy gombot, és robbanás rázza meg a hajót. Biztosan bombát helyeztek el a „javítás” közben! Készülj a harcra!"
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_1_text",
+    "„Örülünk, hogy elégedett voltál a szszolgáltatásainkkal. Talán némi üzemanyag megfelelő fizetszszég lenne?”"
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_2_c1_text",
+    "Átküldöd az ócskavasat, és elengedik a hajódat. „Beszszéljetek rólunk a barátaitoknak!” Hordozható állomásuk eltűnik a felhők között."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_RESULT2_2_text",
+    "„Örülünk, hogy elégedett voltál a szszolgáltatásainkkal. Most a fizetségről. Hogy biztossítsuk az együttműködésedet, vettük a bátorságot, és korlátozót szereltünk a fegyverrendszeredre.”"
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_c1_text",
+    "„Milyen kár! A bizalom manapszszág ritka portéka.” Készülsz az ugrásra."
+  ],
+  [
+    "event_NEBULA_SLUG_HULLFIX_text",
+    "Érkezéskor egy kis csiga javítóállomást találsz. „Szszervusz, utazó! Szükséged van javításra? Könnyedén befoltozhatnánk néhány sérülést.”"
+  ],
+  [
+    "event_QUEST_SLUG_PIRATE_TRAP2_c1_c2_text",
+    "Amikor látja, hogy a rejtekhely felé tartasz, a csiga kapitány hív: „Ostoba idegenek, semmi érzéketek a haszonhoz. Sok szszerencsét.” Elugranak, téged pedig magadra hagynak a kalózzal!"
+  ],
+  [
+    "event_QUEST_SLUG_PIRATE_TRAP2_c1_text",
+    "Hirtelen lángba borul az első hajó, és sürgős hívás érkezik a megmaradt csigáktól. „Azt javasoljuk, hogy vonjátok el a kalózhajó figyelmét, amíg mi elhozzuk az értékeket. Fele-fele arányban oszsztozunk.”"
+  ],
+  [
+    "event_SLUG_DISTRESS_MANTIS_SURRENDER_2_text",
+    "A csiga kapitány hív: „Tévedés! Egyszszerű tévedés. Persze hogy tudunk fizetni! Látod? Egy hajókiegészítőt már át is küldtünk.” Megengeded, hogy élve távozzanak."
+  ],
+  [
+    "event_SLUG_DISTRESS_MANTIS_text",
+    "A vészjelzés a jelek szerint egy csiga hajóról érkezik, amelyet a nyílt űrben elkapott egy imádkozósáska portyázó. A vészfrekvenciákon keresnek: „Kérlek, mindenünket odaadjuk, ha megmentesssz minket!”"
+  ],
+  [
+    "event_SLUG_DISTRESS_RESCUE_LIST_1_text",
+    "Bekapcsolod az FTL-hajtóművet, mire a csiga sürgető könyörgésbe kezd. „Kérlek, látom, hogy ravasssz kapitány vagy. Nálad az előny. Rendben. Csatlakozom a legénységedhez, csak kérlek, vigyél el erről a szszikláról!”"
+  ],
+  [
+    "event_SLUG_DISTRESS_RESCUE_c1_text",
+    "„Látom, hogy bölcs kapitány vagy. Élvezni fogom essszt a kalandot.” Slocknog mélyen a bőrredői közé rejti az ócskavasat, és csatlakozik a legénységedhez."
+  ],
+  [
+    "event_SLUG_DISTRESS_RESCUE_text",
+    "Életjeleket észlelsz egy közeli holdon: egy magányos csiga rekedt a felszínén. „Á, egy értelmes faj, ennyi idő után! Slocknog vagyok, kalandot kereső vándorhős. Csekély össszegért felbérelhetsz.”"
+  ],
+  [
+    "event_SLUG_DISTRESS_TRICK_text",
+    "Megtalálod a vészjelzést sugárzó csiga hajót, és kapcsolatba lépsz velük. „Á, igen, gondjaink vannak az oxigéntermelő egységünkkel. Talán a legénységed segíthetne rendbe hozni a rendszszert?”"
+  ],
+  [
+    "event_SLUG_DRINK_text",
+    "Egy csiga kapitány hív, majd meghívatja magát a hajódra, hogy átadjon egy palacknyi nyálkás valamit. „Nos, kegyes kapitányom, kérlek, most igyál velem a szszövetségünkre!”"
+  ],
+  [
+    "event_SLUG_SURRENDER_LIST_1_text",
+    "„Tessszék! Rengeteg üzemanyagunk van! Vidd az egészet!”"
+  ],
+  [
+    "event_SLUG_SURRENDER_LIST_3_text",
+    "„Vidd el, ésss hagyj minket békén.”"
+  ],
+  [
+    "event_SLUG_SURRENDER_text",
+    "„Legyőztél minket! Elfogadod a késsszleteinket az életünkért cserébe?”"
+  ],
+  [
+    "event_SLUG_UNLOCK_SURRENDER_c1_c2_text",
+    "Megkérdezed, hová szállították a fegyvert. „Ha elmondjuk, valószszínűleg ugyanúgy meghalunk... Na jó.” Megadják egy prototípus cirkáló mozgó építőplatformjának koordinátáit."
+  ],
+  [
+    "event_SLUG_UNLOCK_SURRENDER_c1_text",
+    "„Vidd ezt az újonnan kifejlesztett fegyvert, amelyet szszállítunk... Nem fognak örülni, hogy odaadtuk, az biztossz...”"
+  ],
+  [
+    "event_SLUG_UNLOCK_SURRENDER_text",
+    "„Legyőztél minket! Elfogadod a késsszleteinket az életünkért cserébe?”"
+  ],
+  [
+    "text_NEBULA_SLUG_FIGHT_3",
+    "Egy csiga utasszállító hív: „Kérünk, méltóssszágos idegen felségek, fegyvertelenek vagyunk, és menedéket keresünk.” Óvatosan megközelíted őket, mire a hajótestükből azonnal fegyverek pattannak elő!"
+  ]
+]

@@ -1,0 +1,326 @@
+[
+  [
+    "weapon_ARTILLERY_FED_title",
+    "Artilleriestraal"
+  ],
+  [
+    "weapon_ARTILLERY_FED_short",
+    "Artillerie"
+  ],
+  [
+    "weapon_ARTILLERY_FED_desc",
+    "Voedt een trage, krachtige straal die alle schilden doorboort en één schade per getroffen kamer aanricht. Meer stroom betekent een kortere afkoeltijd."
+  ],
+  [
+    "weapon_ARTILLERY_FED_tooltip",
+    "Artillerie: vuurt automatisch een straal af die 1 schade aanricht en alle schilden doorboort"
+  ],
+  [
+    "weapon_ARTILLERY_FED_C_title",
+    "Schervenartillerie"
+  ],
+  [
+    "weapon_ARTILLERY_FED_C_short",
+    "Schervenart."
+  ],
+  [
+    "weapon_ARTILLERY_FED_C_flavorType",
+    "Salvo fysieke projectielen"
+  ],
+  [
+    "weapon_ARTILLERY_FED_C_desc",
+    "Voedt een traag, krachtig schervenkanon dat zeven projectielen afvuurt. Meer stroom betekent een kortere afkoeltijd."
+  ],
+  [
+    "weapon_ARTILLERY_FED_C_tooltip",
+    "Artillerie: schervenkanon dat automatisch 7 projectielen afvuurt."
+  ],
+  [
+    "weapon_BEAM_1_title",
+    "Ministraal"
+  ],
+  [
+    "weapon_BEAM_1_short",
+    "Ministraal"
+  ],
+  [
+    "weapon_BEAM_1_desc",
+    "Extreem goedkoop en zwak straalwapen."
+  ],
+  [
+    "weapon_BEAM_1_tooltip",
+    "Straalwapen dat één schade per kamer aanricht."
+  ],
+  [
+    "weapon_BEAM_2_title",
+    "Hellebaardstraal"
+  ],
+  [
+    "weapon_BEAM_2_short",
+    "Hellebaardstraal"
+  ],
+  [
+    "weapon_BEAM_2_desc",
+    "Traag maar betrouwbaar krachtig standaardstraalwapen."
+  ],
+  [
+    "weapon_BEAM_2_tooltip",
+    "Straalwapen, 2 schade per kamer."
+  ],
+  [
+    "weapon_BEAM_3_title",
+    "Glevestraal"
+  ],
+  [
+    "weapon_BEAM_3_short",
+    "Glevestraal"
+  ],
+  [
+    "weapon_BEAM_3_desc",
+    "Een van de krachtigste oorlogswapens ooit gemaakt. Het staat erom bekend sommige schepen met één schot uit te schakelen."
+  ],
+  [
+    "weapon_BEAM_3_tooltip",
+    "Grote straal die 3 schade per kamer aanricht."
+  ],
+  [
+    "weapon_BEAM_BIO_title",
+    "Antibiostraal"
+  ],
+  [
+    "weapon_BEAM_BIO_short",
+    "Antibiostraal"
+  ],
+  [
+    "weapon_BEAM_BIO_desc",
+    "Deze angstaanjagende straal richt geen fysieke schade aan, maar scheurt door organisch materiaal en brengt bemanningsleden zware schade toe."
+  ],
+  [
+    "weapon_BEAM_BIO_tooltip",
+    "Straalwapen dat 2 stroom verbruikt en vijandelijke bemanning zware schade toebrengt."
+  ],
+  [
+    "weapon_BEAM_FIRE_title",
+    "Brandstraal"
+  ],
+  [
+    "weapon_BEAM_FIRE_short",
+    "Brandstraal"
+  ],
+  [
+    "weapon_BEAM_FIRE_desc",
+    "Deze angstaanjagende straal richt geen fysieke schade aan, maar sticht branden."
+  ],
+  [
+    "weapon_BEAM_FIRE_tooltip",
+    "Straalwapen dat branden sticht."
+  ],
+  [
+    "weapon_BEAM_HULL_title",
+    "Rompstraal"
+  ],
+  [
+    "weapon_BEAM_HULL_short",
+    "Rompstraal"
+  ],
+  [
+    "weapon_BEAM_HULL_desc",
+    "Deze straal is het krachtigst wanneer je hem op grote, lege delen van de romp richt."
+  ],
+  [
+    "weapon_BEAM_HULL_tooltip",
+    "Straalwapen; 1 schade; dubbele schade in kamers zonder systeem."
+  ],
+  [
+    "weapon_BEAM_LONG_title",
+    "Piekstraal"
+  ],
+  [
+    "weapon_BEAM_LONG_short",
+    "Piekstraal"
+  ],
+  [
+    "weapon_BEAM_LONG_desc",
+    "Kan door hele schepen snijden, zolang er geen schild is dat hem tegenhoudt."
+  ],
+  [
+    "weapon_BEAM_LONG_tooltip",
+    "Straalwapen met een verlengde lijn. 1 schade per kamer."
+  ],
+  [
+    "weapon_BOMB_1_title",
+    "Kleine bom"
+  ],
+  [
+    "weapon_BOMB_1_short",
+    "Kl. bom"
+  ],
+  [
+    "weapon_BOMB_1_desc",
+    "Zelfteleporterend explosief dat systemen en bemanning beschadigt, maar de romp niet. Kan op je eigen schip worden gericht."
+  ],
+  [
+    "weapon_BOMB_1_tooltip",
+    "Bomwapen; kost een raket; richt 2 schade aan, maar beschadigt alleen systemen, niet de romp. Kan op je eigen schip worden gericht."
+  ],
+  [
+    "weapon_BOMB_BREACH_1_title",
+    "Romplekbom Mark I"
+  ],
+  [
+    "weapon_BOMB_BREACH_1_short",
+    "Romplek I"
+  ],
+  [
+    "weapon_BOMB_BREACH_1_desc",
+    "Zelfteleporterend explosief dat is ontworpen om systemen te beschadigen en een romplek te veroorzaken. Kan op je eigen schip worden gericht."
+  ],
+  [
+    "weapon_BOMB_BREACH_1_tooltip",
+    "Bomwapen; kost een raket; richt 1 schade aan systemen aan en veroorzaakt een romplek. Kan op je eigen schip worden gericht."
+  ],
+  [
+    "weapon_BOMB_BREACH_2_title",
+    "Romplekbom Mark II"
+  ],
+  [
+    "weapon_BOMB_BREACH_2_short",
+    "Romplek II"
+  ],
+  [
+    "weapon_BOMB_BREACH_2_desc",
+    "Trager dan Mark I, maar richt meer schade aan systemen en bemanning aan. Kan op je eigen schip worden gericht."
+  ],
+  [
+    "weapon_BOMB_BREACH_2_tooltip",
+    "Bomwapen; kost een raket; richt 3 schade aan systemen aan en veroorzaakt een romplek. Kan op je eigen schip worden gericht."
+  ],
+  [
+    "weapon_BOMB_FIRE_title",
+    "Brandbom"
+  ],
+  [
+    "weapon_BOMB_FIRE_short",
+    "Brandbom"
+  ],
+  [
+    "weapon_BOMB_FIRE_desc",
+    "Zelfteleporterend explosief dat is ontworpen om bemanningsleden schade toe te brengen en branden te stichten. Kan op je eigen schip worden gericht."
+  ],
+  [
+    "weapon_BOMB_FIRE_tooltip",
+    "Bomwapen; kost een raket; richt geen schade aan, maar sticht branden. Kan op je eigen schip worden gericht."
+  ],
+  [
+    "weapon_BOMB_HEAL_title",
+    "Genezingspuls"
+  ],
+  [
+    "weapon_BOMB_HEAL_short",
+    "Geneespuls"
+  ],
+  [
+    "weapon_BOMB_HEAL_desc",
+    "Zelfteleporterende genezingseenheid die alle bevriende bemanningsleden in de kamer direct geneest. Kan op je eigen schip worden gericht."
+  ],
+  [
+    "weapon_BOMB_HEAL_tooltip",
+    "Bomwapen; kost een raket; geneest bemanningsleden in de buurt. Kan op je eigen schip worden gericht."
+  ],
+  [
+    "weapon_BOMB_HEAL_SYSTEM_title",
+    "Reparatiepuls"
+  ],
+  [
+    "weapon_BOMB_HEAL_SYSTEM_short",
+    "Repar.puls"
+  ],
+  [
+    "weapon_BOMB_HEAL_SYSTEM_desc",
+    "Zelfteleporterende eenheid die een kamer vult met nanobots die alle systeemschade volledig kunnen repareren."
+  ],
+  [
+    "weapon_BOMB_HEAL_SYSTEM_tooltip",
+    "Bomwapen; kost een raket; repareert een systeem volledig. Kan op je eigen schip worden gericht."
+  ],
+  [
+    "weapon_BOMB_ION_title",
+    "Ionenbom"
+  ],
+  [
+    "weapon_BOMB_ION_short",
+    "Ionenbom"
+  ],
+  [
+    "weapon_BOMB_ION_desc",
+    "Zelfteleporterend explosief dat ionschade gebruikt om systemen uit te schakelen. Kan op je eigen schip worden gericht."
+  ],
+  [
+    "weapon_BOMB_ION_tooltip",
+    "Bomwapen; kost een raket; richt geen gewone schade aan, maar wel 4 ionschade. Kan op je eigen schip worden gericht."
+  ],
+  [
+    "weapon_BOMB_LOCK_title",
+    "Kristalafsluitbom"
+  ],
+  [
+    "weapon_BOMB_LOCK_short",
+    "Afsluitbom"
+  ],
+  [
+    "weapon_BOMB_LOCK_desc",
+    "Zelfteleporterend explosief dat geen schade aanricht, maar een dichte wand vormt die voorkomt dat iemand de kamer in of uit gaat. Kan op je eigen schip worden gericht."
+  ],
+  [
+    "weapon_BOMB_LOCK_tooltip",
+    "Bomwapen; kost een raket; richt geen schade aan; voorkomt beweging de kamer in of uit. Kan op je eigen schip worden gericht."
+  ],
+  [
+    "weapon_BOMB_STUN_title",
+    "Verdovingsbom"
+  ],
+  [
+    "weapon_BOMB_STUN_short",
+    "Verdov.bom"
+  ],
+  [
+    "weapon_BOMB_STUN_desc",
+    "Zelfteleporterend explosief dat 1 ionschade aanricht en alle bemanning in de kamer verdooft. Kan op je eigen schip worden gericht."
+  ],
+  [
+    "weapon_BOMB_STUN_tooltip",
+    "Bomwapen; kost een raket; richt 1 ionschade aan. Verdooft alle bemanning in de kamer. Kan op je eigen schip worden gericht."
+  ],
+  [
+    "weapon_CRYSTAL_BURST_1_title",
+    "Kristalsalvo Mark I"
+  ],
+  [
+    "weapon_CRYSTAL_BURST_1_short",
+    "Kristals. I"
+  ],
+  [
+    "weapon_CRYSTAL_BURST_1_desc",
+    "Aangepast projectielwapen dat 2 schilddoorborende kristallen afvuurt."
+  ],
+  [
+    "weapon_CRYSTAL_BURST_1_tooltip",
+    "Doorboort 1 schild; vuurt 2 kristallen af die elk 1 schade aanrichten."
+  ],
+  [
+    "weapon_CRYSTAL_BURST_2_title",
+    "Kristalsalvo Mark II"
+  ],
+  [
+    "weapon_CRYSTAL_BURST_2_short",
+    "Kristals. II"
+  ],
+  [
+    "weapon_CRYSTAL_BURST_2_desc",
+    "Aangepast projectielwapen dat 3 schilddoorborende kristallen afvuurt."
+  ],
+  [
+    "weapon_CRYSTAL_BURST_2_tooltip",
+    "Doorboort 1 schild; vuurt 3 kristallen af die elk 1 schade aanrichten."
+  ]
+]

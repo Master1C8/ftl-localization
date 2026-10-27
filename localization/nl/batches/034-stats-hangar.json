@@ -1,0 +1,402 @@
+[
+  [
+    "keycap_up",
+    "OMHOOG"
+  ],
+  [
+    "stats_shipbest",
+    "BESTE PER SCHIP"
+  ],
+  [
+    "stats_topscores",
+    "TOPSCORES"
+  ],
+  [
+    "stats_achievements",
+    "PRESTATIES"
+  ],
+  [
+    "stats_stats",
+    "STATISTIEKEN"
+  ],
+  [
+    "defeated_stat",
+    "Verslagen schepen"
+  ],
+  [
+    "beacons_stat",
+    "Verkende bakens"
+  ],
+  [
+    "scrap_stat",
+    "Verzameld schroot"
+  ],
+  [
+    "crew_stat",
+    "Ingehuurde bemanning"
+  ],
+  [
+    "most_defeated_stat",
+    "Meeste verslagen schepen"
+  ],
+  [
+    "most_beacons_stat",
+    "Meeste verkende bakens"
+  ],
+  [
+    "most_scrap_stat",
+    "Meeste verzamelde schroot"
+  ],
+  [
+    "most_crew_stat",
+    "Meeste ingehuurde bemanning"
+  ],
+  [
+    "total_defeated_stat",
+    "Totaal verslagen schepen"
+  ],
+  [
+    "total_beacons_stat",
+    "Totaal verkende bakens"
+  ],
+  [
+    "total_scrap_stat",
+    "Totaal verzameld schroot"
+  ],
+  [
+    "total_crew_stat",
+    "Totaal ingehuurde bemanning"
+  ],
+  [
+    "crew_evasions",
+    "Ontwijkingen als piloot"
+  ],
+  [
+    "crew_repairs",
+    "Reparaties"
+  ],
+  [
+    "crew_kills",
+    "Gedode vijanden in gevechten"
+  ],
+  [
+    "crew_jumps",
+    "Overleefde sprongen"
+  ],
+  [
+    "crew_masteries",
+    "Behaalde vaardigheidsbeheersingen"
+  ],
+  [
+    "most_crew_evasions",
+    "Meeste ontwijkingen als piloot"
+  ],
+  [
+    "most_crew_repairs",
+    "Meeste reparaties"
+  ],
+  [
+    "most_crew_kills",
+    "Meeste gedode vijanden in gevechten"
+  ],
+  [
+    "most_crew_jumps",
+    "Meeste overleefde sprongen"
+  ],
+  [
+    "most_crew_masteries",
+    "Meeste behaalde vaardigheidsbeheersingen"
+  ],
+  [
+    "records_heading",
+    "Spelrecords:"
+  ],
+  [
+    "crew_heading",
+    "Bemanningsrecords:"
+  ],
+  [
+    "stats_heading",
+    "Spelstatistieken:"
+  ],
+  [
+    "total_heading",
+    "Totalen:"
+  ],
+  [
+    "final_score",
+    "Eindscore"
+  ],
+  [
+    "total_games",
+    "Totaal gespeelde spellen"
+  ],
+  [
+    "total_victories",
+    "Totaal overwinningen"
+  ],
+  [
+    "progression_heading",
+    "Algemene voortgang:"
+  ],
+  [
+    "distance_heading",
+    "De eindstreep halen:"
+  ],
+  [
+    "skill_heading",
+    "Prestaties met vaardigheden en uitrusting:"
+  ],
+  [
+    "new_crew",
+    "Nieuw!"
+  ],
+  [
+    "new_achievement",
+    "Nieuw!"
+  ],
+  [
+    "new_score",
+    "Nieuw!"
+  ],
+  [
+    "type_a",
+    "Type A"
+  ],
+  [
+    "type_b",
+    "Type B"
+  ],
+  [
+    "type_c",
+    "Type C"
+  ],
+  [
+    "ach_unlocked",
+    "Prestatie behaald!"
+  ],
+  [
+    "layout_unlocked",
+    "Indeling vrijgespeeld!"
+  ],
+  [
+    "ship_unlocked",
+    "Schip vrijgespeeld!"
+  ],
+  [
+    "ach_easy",
+    "Vrijgespeeld op MAKKELIJK"
+  ],
+  [
+    "ach_normal",
+    "Vrijgespeeld op NORMAAL"
+  ],
+  [
+    "ach_hard",
+    "Vrijgespeeld op MOEILIJK"
+  ],
+  [
+    "victory",
+    "Overwinning"
+  ],
+  [
+    "advanced",
+    "Geavanceerd"
+  ],
+  [
+    "easy",
+    "Makkelijk"
+  ],
+  [
+    "normal",
+    "Normaal"
+  ],
+  [
+    "hard",
+    "Moeilijk"
+  ],
+  [
+    "new_high",
+    "Nieuwe topscore!"
+  ],
+  [
+    "list_tutorial",
+    "Dit is de schepenlijst. Hier krijg je een overzicht van al je prestaties en zie je je voortgang bij het vrijspelen van alle speelbare schepen."
+  ],
+  [
+    "list_tutorial_2_demo",
+    "Omdat dit slechts de demoversie van FTL is, kun je geen extra schepen vrijspelen. De volledige versie heeft echter 10 speelbare schepen, elk met meerdere unieke indelingen."
+  ],
+  [
+    "hangar_frame_ship",
+    "SCHIP"
+  ],
+  [
+    "hangar_frame_layout",
+    "INDELING"
+  ],
+  [
+    "hangar_frame_crew",
+    "BEMANNING"
+  ],
+  [
+    "hangar_achievements_title",
+    "Behaal er 2 voor indeling B"
+  ],
+  [
+    "hangar_advanced_title",
+    "Advanced Edition-inhoud"
+  ],
+  [
+    "start_button",
+    "START"
+  ],
+  [
+    "hangar_exit_button",
+    "HOOFDMENU"
+  ],
+  [
+    "easy_button",
+    "MAKKELIJK"
+  ],
+  [
+    "easy_title",
+    "Makkelijke modus"
+  ],
+  [
+    "easy_text",
+    "Meer schroot als beloning en makkelijker te verslaan gegenereerde vijanden."
+  ],
+  [
+    "normal_button",
+    "NORMAAL"
+  ],
+  [
+    "normal_title",
+    "Normale modus"
+  ],
+  [
+    "hard_button",
+    "MOEILIJK"
+  ],
+  [
+    "hard_title",
+    "Moeilijke modus"
+  ],
+  [
+    "advanced_on_button",
+    "INGESCHAKELD"
+  ],
+  [
+    "advanced_on_title",
+    "Geavanceerde inhoud"
+  ],
+  [
+    "advanced_on_text",
+    "Nieuwe systemen, wapens, een buitenaardse soort en meer! Aanbevolen voor ervaren spelers."
+  ],
+  [
+    "advanced_on_demo_text",
+    "NIET BESCHIKBAAR IN DEMO"
+  ],
+  [
+    "advanced_off_button",
+    "UITGESCHAKELD"
+  ],
+  [
+    "advanced_off_title",
+    "Standaardinhoud"
+  ],
+  [
+    "advanced_off_text",
+    "De standaardervaring van Faster Than Light."
+  ],
+  [
+    "ship_rename_button",
+    "NAAM WIJZIGEN"
+  ],
+  [
+    "ship_list_button",
+    "LIJST"
+  ],
+  [
+    "ship_random_button",
+    "WILLEKEURIG SCHIP"
+  ],
+  [
+    "typebutton_a",
+    "A"
+  ],
+  [
+    "typebutton_b",
+    "B"
+  ],
+  [
+    "typebutton_c",
+    "C"
+  ],
+  [
+    "ship_showrooms_button",
+    "KAMERS TONEN"
+  ],
+  [
+    "ship_hiderooms_button",
+    "KAMERS VERBERGEN"
+  ],
+  [
+    "crewbox_customize",
+    "AANPASSEN"
+  ],
+  [
+    "crewbox_rename",
+    "NAAM WIJZIGEN"
+  ],
+  [
+    "crewbox_accept",
+    "BEVESTIGEN"
+  ],
+  [
+    "shiplist_title",
+    "KIES JE SCHIP"
+  ],
+  [
+    "typebutton_type_a",
+    "TYPE A"
+  ],
+  [
+    "typebutton_type_b",
+    "TYPE B"
+  ],
+  [
+    "typebutton_type_c",
+    "TYPE C"
+  ],
+  [
+    "no_type_c",
+    "Geen type C"
+  ],
+  [
+    "shiplist_accept_button",
+    "BEVESTIGEN"
+  ],
+  [
+    "alt_unlock_crystal",
+    "Versla het vlaggenschip met type A en type B van elk ander schip (behalve de Lanius-kruiser)"
+  ],
+  [
+    "unidentified",
+    "Onbekende kruiser"
+  ],
+  [
+    "status_hull",
+    "ROMP"
+  ],
+  [
+    "status_shields",
+    "SCHILDEN"
+  ],
+  [
+    "button_jump",
+    "SPRINGEN"
+  ]
+]

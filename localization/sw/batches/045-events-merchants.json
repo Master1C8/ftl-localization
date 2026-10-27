@@ -1,0 +1,142 @@
+[
+  [
+    "event_MERCHANT_DELIVER_LIST_1_c2_choice",
+    "Kiache."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_1_c3_choice",
+    "(Droni ya Kupambana na Watu) Tumia Droni ya Kupambana na Watu kuchunguza."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_1_text",
+    "Unapata kituo kidogo cha utafiti na kugundua kwamba kinatoa ishara ya kuomba msaada. Cha ajabu, hakuna anayejibu miito yako."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c1_choice",
+    "Kubali malipo duni."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c1_text",
+    "Unashusha vipuri na kuchukua malipo yako."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c2_choice",
+    "Kataa na ubaki na vipuri vya droni."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c3_c1_choice",
+    "Kubali pendekezo jipya."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c3_c2_choice",
+    "Ondoka."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c3_choice",
+    "(Udhibiti wa Akili) Mshawishi kwamba 'hatendi kwa haki'."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c3_text",
+    "\"Sitendi kwa haki. Mmefanya kazi na vipuri vimefika hapa salama salimini. Hiki hapa kiasi tulichokubaliana.\""
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c4_choice",
+    "(Silaha) Kaa kimya lakini uwashe silaha zako."
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_c4_text",
+    "\"Mnatoa hoja nzuri. Mmesafiri hadi hapa kutimiza ombi letu, licha ya kile ambacho bila shaka kilikuwa... hali ngumu iliyosababisha kuchelewa hivyo. Haya, hata tutawapa bakshishi kwa usumbufu ambao bila shaka mlipitia...\""
+  ],
+  [
+    "event_MERCHANT_DELIVER_LIST_2_text",
+    "Unapata kituo nao wanajibu miito yako mara moja, wakisema, \"Mmechelewa sana! Kwa sasa karibu hatuna matumizi navyo... Nakataa kulipa bei kamili, chukueni hiki na muache mizigo kwenye sehemu zetu za mizigo.\""
+  ],
+  [
+    "event_MERCHANT_DELIVER_text",
+    "Unafika mahali ulipoelekezwa na mfanyabiashara. Unapaswa kupeleka vipuri vya droni kwenye kituo hapa."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_CARGO_LIST_1_text",
+    "Mizigo ilikuwa chakula na vifaa vya matibabu, hakuna unachohitaji sasa hivi. Unaandika mahali pa kupeleka mizigo iwapo utataka kuifikisha ili kupata malipo."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_CARGO_LIST_2_text",
+    "Unapata silaha ya majaribio ndani. Unaiweka melini upesi."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_CARGO_LIST_3_text",
+    "Kulikuwa na vifaa vya jumla vya kijeshi katika masanduku ya mizigo. Unachukua unachoweza kutumia."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_DELIVER_text",
+    "Unapata kituo kilichoagiza mizigo yako. Unaishusha nao wanajibu, \"Tukiachilia mbali ukweli kwamba hii imechelewa kwa siku kadhaa, tunathamini sana mlivyofikisha vifaa vyetu. Tunajua jinsi sekta hii ilivyo hatari siku hizi. Chukueni hiki kama malipo.\""
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_1_c1_choice",
+    "Chukua mizigo na uelekee ilikokusudiwa awali kutafuta zawadi."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_1_c2_choice",
+    "Jitwalie mizigo."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_1_text",
+    "Unapata mabaki ya meli. Inaonekana kuwa na uharibifu mkubwa wa nje, lakini huwezi kubaini chanzo. Sehemu kubwa ya mizigo yake inaonekana salama. Unafanikiwa kutambua mahali meli ilipokusudia kwenda."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_2_c1_choice",
+    "Ahidi kufikisha mizigo na uulize kama kuna anayetaka kujiunga na wahudumu wako."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_2_c1_text",
+    "Wakiwa melini, wanapakia taarifa za mahali pa kupeleka mizigo. Mmoja anakubali pendekezo lako, na unawashusha wengine kwenye kituo kilicho karibu."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_2_c2_choice",
+    "Chukua mizigo lakini uwashushe kwenye kituo kilicho karibu."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_2_c3_choice",
+    "(Kisafirishaji cha Papo Hapo) Safirisha mizigo papo hapo kuingia melini na uwaache wakabiliane na hatima yao."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_2_text",
+    "Unapata meli iliyoharibika vibaya ikielea miongoni mwa mabaki. Wahudumu wanakuita, \"Siamini kwamba bahili yule mshenzi alituma mtu kutufuata! Nilidhani tungekufa kwa baridi. Mkitusaidia kufikisha mizigo, tutagawana zawadi na kujiunga na wahudumu wenu.\""
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_3_text",
+    "Baada ya uchanganuzi mfupi, unapata meli inayofukuzwa na haramia. Bila shaka hii ndiyo meli iliyopotea ya kubeba mizigo! Unakaribia kuwaokoa."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_text",
+    "Unafika mahali pa mwisho palipojulikana pa usafirishaji wa mfanyabiashara. Unaanza kuchanganua kutafuta meli iliyopotea."
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_1_c1_choice",
+    "Kubali."
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_1_c1_text",
+    "\"Vizuri sana! Nimepakia mahali walipo kwenye ramani yenu ya nyota. Chaguo zangu zinakaribia kuisha, kwa hiyo sina la kufanya ila kuamini kwamba mtatimiza mlichokubali kufanya.\""
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_1_c2_choice",
+    "Kataa."
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_1_c2_text",
+    "\"Sawa, nitaendelea kutafuta mtu anayetaka kupata pesa kwa urahisi...\""
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_1_text",
+    "\"Vizuri sana, nilikuwa na wasiwasi kwamba hakuna atakayeitikia. Msafirishaji wangu wa kawaida amechelewa kwa siku kadhaa. Nahitaji mpeleke shehena hii ya vipuri vya droni kwenye kituo kidogo kilicho miruko michache kutoka hapa. Hatuwezi kumudu kumlipa msafirishaji mwingine, lakini bila shaka watawapa bakshishi kubwa.\""
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_2_c1_text",
+    "\"Angalau mna kujiamini, hata kama hakuna manufaa makubwa katika hilo. Hapa ndipo walipokuwa mara ya mwisho tulipojua.\""
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_2_c2_text",
+    "\"Angalau NINYI mko tayari kukiri kutoweza kwenu. Asanteni kwa kuniokoa gharama ya kulipa wapumbavu zaidi waende kufa.\""
+  ]
+]

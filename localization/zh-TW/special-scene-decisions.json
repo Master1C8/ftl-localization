@@ -1,0 +1,4791 @@
+{
+  "locale": "zh-TW",
+  "registrySha256": "2163322f4577aaafea43bf75f7c482a21c887cc6f5194ae1de985133c1da8779",
+  "glossarySha256": "541df0680cb9078b1c017de700238732dca1a25f6c5a037ed97482d53f0a8150",
+  "status": "reviewed",
+  "reviewBoundary": "Author preparatory special-scene reads and complete semantic-001 source-to-target pass. Corrected wording and exact branch/adapter contracts reviewed by the author; independent acceptance pending.",
+  "cases": [
+    {
+      "id": "ftl-password-abadoth",
+      "reviewed": true,
+      "understandingAndEffect": "The audience must distinguish three visually similar password options and remember the correct one. Actual targets retain ABADOTH, ANODYNE and ABATODH verbatim, including the correct Engi-assisted route; no transliteration collapses the puzzle. Ordinary dialogue around the password is Traditional Chinese.",
+      "identityAndAdapterContract": "Only display text is replaced. ABADOTH option remains bound to its successful XML branch; ANODYNE and ABATODH remain the two wrong branches. The Engi choice retains its species prerequisite and successful load. All choice order, load IDs, reward and hostile flags stay exact. Actual complete password XML and all 21 target units were read during batch 001 author editing.",
+      "positiveAcceptance": "Static author check: compare the clue containing ABADOTH with the ABADOTH answer and the successful response; they agree. The Engi option remains a distinct correct route. These target readings are accepted as author decisions, not independent acceptance.",
+      "negativeAcceptance": "Static author check: ANODYNE and ABATODH are still visibly different from ABADOTH and still refer to wrong-answer outcomes. A spelling correction that makes ABATODH equal ABADOTH, or a swap of either outcome, must fail.",
+      "runtimeStatus": "not-run; compiled choice consumption, CJK rendering and in-game reachability unverified",
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2511]/text()",
+          "target": "讓這名倖存者在最後的時刻過得舒服些。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2512]/text()",
+          "target": "彌留之際，倖存者用沙啞的聲音說出一組座標，懇求你前往那裡。你試著詢問原因，對方卻只說了「ABADOTH」，便嚥下最後一口氣。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2513]/text()",
+          "target": "（進階醫療艙）快把傷者送進醫療艙！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2514]/text()",
+          "target": "藉助升級後的醫療艙，你治好了倖存者的傷，對方很快就康復了。為了感謝救命之恩，這名倖存者願意加入你的船員，盡力提供協助。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2515]/text()",
+          "target": "（複製艙）趁還來得及，試著複製這名倖存者。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2516]/text()",
+          "target": "你複製了這名倖存者，讓本體就此逝去。複製人決定加入你，儘管其實也沒什麼選擇。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2517]/text()",
+          "target": "你將倖存者帶上船，卻發現對方傷勢極重，已經活不了多久。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2607]/text()",
+          "target": "說明你找到那名已故船員的經過。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2608]/text()",
+          "target": "一陣沉默後，佐爾坦船突然進入匿蹤。想必是說錯話了……現在只能迎戰了！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2609]/text()",
+          "target": "（恩吉族船員）說出 ABADOTH。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2610]/text()",
+          "target": "你的恩吉族船員輕鬆從記憶庫中找出死者說過的字詞。一陣沉默後，對方艦長鄭重感謝你帶來這項消息。他祝你旅途順利，並提供幾項升級來幫助你，回報你為佐爾坦族所做的事。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2611]/text()",
+          "target": "說出 ANODYNE。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2612]/text()",
+          "target": "說出 ABADOTH。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2613]/text()",
+          "target": "一陣沉默後，對方艦長鄭重感謝你帶來這項消息。他祝你旅途順利，並提供幾項升級來幫助你，回報你為佐爾坦族所做的事。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2614]/text()",
+          "target": "說出 ABATODH。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2615]/text()",
+          "target": "一艘佐爾坦船解除匿蹤，厲聲質問你來這裡的原因！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2616]/text()",
+          "target": "（蛞蝓族船員）請蛞蝓族船員掃描生命體。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2617]/text()",
+          "target": "全面掃描這個星系，雖然這肯定會讓叛軍拉近一些距離。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2618]/text()",
+          "target": "你開始進行艱鉅的星系全面掃描。但願這一切值得。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2619]/text()",
+          "target": "你抵達了那名已故船員給你的座標；你曾試圖救他。這裡似乎什麼也沒有，沒有行星、沒有船艦，也沒有任何線索能解釋他為何要你來這裡。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[3]/text()",
+          "target": "繼續……"
+        }
+      ]
+    },
+    {
+      "id": "ftl-slug-moons",
+      "reviewed": true,
+      "understandingAndEffect": "The reader must count the mentioned moons and select the matching number despite the Slug's distraction. Targets retain the 5, 6, 7 and 11 alternatives and a short audible 嘶 in the Slug's speech. No hint is added that discloses the correct choice.",
+      "identityAndAdapterContract": "All 14 units and complete quiz XML were read during batch 001. Answer positions 1/2/3/4 retain counts 5/6/7/11 respectively; success and wrong-answer responses remain on their source branches. XML conditions and order are untouched. Overlap with Slug voice uses identical target strings.",
+      "positiveAcceptance": "Static author check: read each numerical clue and its matching answer, then its successful response. All four numerical possibilities remain representable without changing the source answer mapping.",
+      "negativeAcceptance": "Static author check: each nonmatching answer remains wrong. Do not normalize 11 to 7, change the number of moons in the clue, or let Slug speech decoration obscure a count.",
+      "runtimeStatus": "not-run; no interactive quiz execution or rendering evidence",
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2638]/text()",
+          "target": "「這答覆嘶……不正確。」而且，我趁你不夠機警，傳送到你船上偷了你的東西！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2639]/text()",
+          "target": "五顆。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2640]/text()",
+          "target": "六顆。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2641]/text()",
+          "target": "七顆。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2642]/text()",
+          "target": "十一顆。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2643]/text()",
+          "target": "前去調查。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2644]/text()",
+          "target": "你緩緩靠近時，一名被困在衛星表面的蛞蝓族聯絡了你。「我說嘶，只要你能回答這個簡單的問題嘶，我就加入你的船員。這裡的軌道上總共有幾顆衛星？」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2645]/text()",
+          "target": "你費了一番工夫追蹤求救信標，來到藏在星雲中的一顆行星旁。訊號來自它五顆衛星中的一顆。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2646]/text()",
+          "target": "你費了一番工夫追蹤求救信標，來到藏在星雲中的一顆行星旁。訊號來自它六顆衛星中的一顆。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2647]/text()",
+          "target": "你費了一番工夫追蹤求救信標，來到藏在星雲中的一顆行星旁。訊號來自它七顆衛星中的一顆。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2648]/text()",
+          "target": "你費了一番工夫追蹤求救信標，來到藏在星雲中的一顆行星旁。訊號來自它十一顆衛星中的一顆。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2649]/text()",
+          "target": "「這答覆嘶……正確。你真讓我吃驚嘶。是人類，對吧？是嘶……我們可以當夥伴。」蛞蝓族傳送上船，加入了你的船員！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2650]/text()",
+          "target": "繼續。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2651]/text()",
+          "target": "你抵達求救信標訊號附近。"
+        }
+      ]
+    },
+    {
+      "id": "ftl-lanius-miscommunication",
+      "reviewed": true,
+      "understandingAndEffect": "Communication is initially unreliable, sometimes comic and sometimes dangerous. The translation deliberately retains fragments and incompatible concepts rather than repairing the speaker's meaning. 'lazy solder' is 懶焊料, a metal/material term; the delete/flower/proposition sequence remains nonsensical. The paid translator seems to be a device until the purchase reveals a living Lanius.",
+      "identityAndAdapterContract": "All 144 units are bound. Batches 006–008 and the shared continue/name units were read with the complete related Lanius roots. Buying the translator costs 40 scrap; the text calls it 翻譯器 before the living being is delivered, then identifies the Lanius only when the source does. No gender is assigned. Weighted repeated event-list entries, ship loads, oxygen effects, reward variants and species requirements remain exact XML.",
+      "positiveAcceptance": "Static author check: follow the 40-scrap purchase through delivery and recruitment; the joke is preserved without an early reveal. Read metal consumption and salvage exchanges as material transactions. Broken translation retains its broken cadence while understandable crew-assisted alternatives remain distinct.",
+      "negativeAcceptance": "Static author check: 懶焊料 does not become a lazy soldier; nonsense is not converted into a sensible threat; the translator is not described as a person before purchase. Repeated weighted branches are neither removed nor conflated. Good, hostile and refused-trade outcomes keep their own agency.",
+      "runtimeStatus": "not-run; native translator-name consumption, scene execution and CJK rendering unverified",
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[9]/text()",
+          "target": "翻譯器"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[57]/text()",
+          "target": "給他們 30 廢料。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[58]/text()",
+          "target": "你把材料從氣閘排到船外，拉尼厄斯族迅速收集起來，開始熔解。他們感謝你的幫助，送來一件船艦強化配件。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[59]/text()",
+          "target": "離開。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[60]/text()",
+          "target": "一段冗長的訊息過後，翻譯器只吐出「危急……必須……金屬……」。你只能猜測，他們迫切需要廢料。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[61]/text()",
+          "target": "你開始傳訊給對方，但那艘船立刻防備地啟動武器。它似乎功能完好，而且正想找人打架！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[62]/text()",
+          "target": "你準備盡快躍遷。要是他們弄壞了這個信標，你可不想還留在這裡。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[63]/text()",
+          "target": "你正準備躍遷，卻驚見拉尼厄斯船離開信標，朝你駛來。它似乎完全能正常運作！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[64]/text()",
+          "target": "你把材料從氣閘排到船外，拉尼厄斯族迅速收集起來，開始熔解。他們感謝你的幫助，送來一件船艦強化配件。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[65]/text()",
+          "target": "你把廢料從氣閘排到船外，他們貪婪地收集起來。沒過多久，他們的脈衝引擎閃爍著啟動了，接著又為武器供電。看來你還沒滿足他們對金屬的渴望！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[66]/text()",
+          "target": "詢問他們是否需要協助。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[67]/text()",
+          "target": "送給他們 30 廢料。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[68]/text()",
+          "target": "離開。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[69]/text()",
+          "target": "給他們 30 廢料。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[70]/text()",
+          "target": "你把材料從氣閘排到船外，拉尼厄斯族迅速收集起來，開始熔解。他們感謝你的幫助，送來一件船艦強化配件。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[71]/text()",
+          "target": "給他們 6 枚飛彈。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[72]/text()",
+          "target": "給他們 6 個無人機零件。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[73]/text()",
+          "target": "拒絕。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[74]/text()",
+          "target": "（拉尼厄斯族船員）詢問他們是否需要協助。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[75]/text()",
+          "target": "過了一會兒，你得知他們的船受了損，因缺乏金屬而無法修復。他們願意拿一件船上裝備，交換一些廢料或其他有用的材料。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[76]/text()",
+          "target": "（船體維修無人機）派一架無人機去幫忙。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[77]/text()",
+          "target": "無人機剛靠近，一名使用某種太空漫步機動裝置的拉尼厄斯族就抓住它，立刻拆解以取得金屬。你準備迎戰，對方卻似乎非常感謝這個舉動。他們開始用那些金屬修復船上的關鍵部位。就你能從翻譯器理解的內容來看，似乎有一名船員想加入你。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[78]/text()",
+          "target": "你偵測到一艘受損船艦停靠在躍遷信標旁。拉尼厄斯族似乎正在吸收信標的金屬，冒著將它毀掉、使自己受困的風險。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[81]/text()",
+          "target": "攻擊拉尼厄斯船。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[82]/text()",
+          "target": "你為武器充能，很快就引起了拉尼厄斯船的注意。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[83]/text()",
+          "target": "避開衝突。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[84]/text()",
+          "target": "遺憾的是，你的任務並不是拯救每一個受到這場戰爭或拉尼厄斯族入侵波及的人。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[92]/text()",
+          "target": "經過一番翻譯器無法理解的交談，敵艦關閉了武器。你得知船員成功提醒了他們：他們的論著中承諾不侵犯有知覺外星人的財產。如果這是該種族普遍遵守的規範，看來仍有許多成員並不認同。如今安全了，你試著呼叫民用船。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[93]/text()",
+          "target": "那艘船拒絕所有呼叫，連同族的呼叫也不理會。看來它已完全不受約束。你還來不及反應，它就開始瞄準你的船。準備戰鬥。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[94]/text()",
+          "target": "與拉尼厄斯船交戰。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[95]/text()",
+          "target": "你上前攔截那艘船。察覺到更大的威脅後，拉尼厄斯族準備迎戰。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[96]/text()",
+          "target": "避開衝突。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[97]/text()",
+          "target": "船員似乎不滿你讓平民落得這種下場，但你試著以顧全大局說服他們。至於你自己心裡的疑慮，你隻字未提。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[98]/text()",
+          "target": "（拉尼厄斯族船員）請船員勸誡對方艦長。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[99]/text()",
+          "target": "抵達信標後，你立刻進行短程掃描。訊號似乎來自一艘正遭拉尼厄斯船砲擊的小型民用船。並非所有拉尼厄斯族都滿足於回收過往戰役留下的殘骸。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[144]/text()",
+          "target": "你盡力向他們說明，逼近中的叛軍艦隊有無數自動化船艦負責偵察。不過，不是翻譯裝置出了問題，就是他們根本不感興趣。他們切斷頻道，繼續吸收那些船艦。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[145]/text()",
+          "target": "你盡力向他們說明，逼近中的叛軍艦隊有無數自動化船艦負責偵察。你不確定他們是否誤會了你的意思，但對方似乎對這項提議嗤之以鼻。大部分船繼續原本的工作，只有一艘轉而向你挑戰。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[146]/text()",
+          "target": "你盡力向他們說明，逼近中的叛軍艦隊有無數自動化船艦負責偵察。他們感謝你提供情報，準備往你來時的方向躍遷。但願這能拖延艦隊。你回收了叛軍太空站剩下的殘骸。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[147]/text()",
+          "target": "試著利用他們拖延叛軍。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[148]/text()",
+          "target": "別打擾他們。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[149]/text()",
+          "target": "你決定還是別打擾他們比較好。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[150]/text()",
+          "target": "（拉尼厄斯族船員）試著利用他們拖延叛軍。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[151]/text()",
+          "target": "你的船員告訴他們，艦隊正逐步逼近，還有大批自動化船艦在前方偵察。他們感謝你提供情報，準備往你來時的方向躍遷。但願這能拖延艦隊。你回收了叛軍太空站剩下的殘骸。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[152]/text()",
+          "target": "你注意到幾艘拉尼厄斯船正在吸收一座叛軍前線基地及其自動偵察艦。他們似乎沒有敵意。或許他們對金屬的渴望能派上用場？"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[180]/text()",
+          "target": "他們感謝你的貢獻，送給你一些先前研究過的拉尼厄斯裝備。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[181]/text()",
+          "target": "「某個貨艙裡應該還有些多餘的廢金屬……」他們送來廢料後，你向他們道謝，準備繼續前進。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[182]/text()",
+          "target": "「我們工作時常用無人機，手邊還有些多餘的零件。」他們把零件送過來，你感謝他們的慷慨。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[183]/text()",
+          "target": "「我們之前在研究一些拉尼厄斯武器。希望你用不上，不過也許能幫你完成任務。」你向他們道謝，準備繼續前進。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[184]/text()",
+          "target": "「抱歉，我們實在沒帶多少軍用船艦派得上用場的裝備。」你向他們道謝，準備繼續前進。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[185]/text()",
+          "target": "問問他們有沒有能幫助你完成任務的東西。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[186]/text()",
+          "target": "（拉尼厄斯族船員）提議提供翻譯器的完整資料副本。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[187]/text()",
+          "target": "你的拉尼厄斯族船員調整過船上的翻譯器，讓它能隨時間逐步自我改進。你與拉尼厄斯族互動時收集的資料，可能對這些科學家大有幫助。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[188]/text()",
+          "target": "離開。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[189]/text()",
+          "target": "你祝他們順利，準備躍遷。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[190]/text()",
+          "target": "一艘聯邦科學船與幾艘拉尼厄斯船停靠在一起。你呼叫他們，詢問發生了什麼事。「你們好！我們一直試著了解本區域的新訪客——拉尼厄斯族，不過在破解他們語言方面，進展一直不大。」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[209]/text()",
+          "target": "岩石族傳來一則翻譯生硬的訊息，似乎是在表達感謝。隨後他們便躍遷離去，沒再多說一句。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[210]/text()",
+          "target": "岩石族船在戰鬥中躍遷離去，卻留下許多漂浮的船體碎片和備用零件。你盡可能回收物資，準備躍遷。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[211]/text()",
+          "target": "攻擊拉尼厄斯船。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[212]/text()",
+          "target": "岩石族需要你的幫助。你瞄準拉尼厄斯船，神情凝重地準備戰鬥。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[213]/text()",
+          "target": "讓岩石族自生自滅。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[214]/text()",
+          "target": "你逃離時，岩石族船的引擎爆炸了。你看著拉尼厄斯船緩緩吞食殘骸，還有船員。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[215]/text()",
+          "target": "這個星系裡，一艘岩石族船的求救信標正微弱地閃動……拉尼厄斯族把他們的船體（還有船員）當成礦物開採，雷射和武器不斷撕裂船艦！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[216]/text()",
+          "target": "你問他們想要什麼，翻譯器嘰嘰作響地傳達回覆：「探索。評估貿易潛力。」看來這是一艘試圖與其他種族建立聯繫的商船。那艘民用船想必只是嚇得不敢問。你查看他們目前有什麼可賣。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[217]/text()",
+          "target": "你問他們在這裡做什麼，但翻譯器顯然處理不了這個問題。它嘰嘰作響地傳達回覆：「刪除……花卉……命題……」你試著釐清他們的回答，卻徒勞無功。你和拉尼厄斯艦長都垂頭喪氣地結束通訊。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[218]/text()",
+          "target": "你問他們在這裡做什麼，但翻譯器顯然處理不了這個問題。拉尼厄斯族似乎因某種不明原因被激怒。他們切斷通訊，為武器供電。看來終究還是得打！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[219]/text()",
+          "target": "攻擊拉尼厄斯船。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[220]/text()",
+          "target": "你攔住那艘船的去路，用武器鎖定它，民用船則倉皇撤離。對方轉向，準備戰鬥。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[221]/text()",
+          "target": "別插手。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[222]/text()",
+          "target": "你無視那艘船的求救，看著它倉皇逃離。奇怪的是，拉尼厄斯船絲毫沒有追趕的意思。你不禁懷疑，他們究竟是否曾構成威脅。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[223]/text()",
+          "target": "不理會他們，繼續。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[224]/text()",
+          "target": "試著聯絡拉尼厄斯船。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[225]/text()",
+          "target": "你沒有啟動武器，直接靠近那艘船。民用船喊道：「別再靠近了！直接殺了他們！」隨後便倉皇撤離。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[226]/text()",
+          "target": "（拉尼厄斯族船員）試著聯絡那艘船。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[227]/text()",
+          "target": "你的船員與他們開啟通訊頻道。他們似乎正在替一個商人公會探路，該公會希望與其他有知覺的種族建立聯繫。你建議他們花點時間研究更好的翻譯器，並詢問他們目前有沒有東西可賣。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[228]/text()",
+          "target": "你抵達信標，發現一艘民用船正逃離一艘單獨行動的拉尼厄斯船。民用船向你傳訊：「救命！金屬怪物要來熔掉我們的船了！」奇怪的是，並未偵測到任何啟動中的武器訊號。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[235]/text()",
+          "target": "你的船員呼叫對方，詢問有沒有多餘的回收物資。對方船員似乎很樂意分享。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[236]/text()",
+          "target": "你的船員呼叫對方，詢問有沒有多餘的廢料。他們表示自己也極為缺乏，分不出任何廢料。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[237]/text()",
+          "target": "攻擊那艘船。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[238]/text()",
+          "target": "你靠近並為武器供電。察覺威脅後，他們停下手邊的工作，準備戰鬥。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[239]/text()",
+          "target": "離開。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[240]/text()",
+          "target": "你無視他們嘲諷的語氣，準備躍遷。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[241]/text()",
+          "target": "他們譏笑你船員的請求，說了句話，翻譯出來是：「自己去找，懶焊料。」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[242]/text()",
+          "target": "攻擊那艘船。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[243]/text()",
+          "target": "你靠近並為武器供電。察覺威脅後，他們停下手邊的工作，準備戰鬥。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[244]/text()",
+          "target": "別打擾他們。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[245]/text()",
+          "target": "你不理會那艘船，準備躍遷。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[246]/text()",
+          "target": "（拉尼厄斯族船員）索取一些廢料。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[250]/text()",
+          "target": "交易完成後，他們一言不發地離開了。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[251]/text()",
+          "target": "同意交換。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[252]/text()",
+          "target": "拒絕。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[253]/text()",
+          "target": "他們一言不發地離開了。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[254]/text()",
+          "target": "花 40 廢料購買翻譯器。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[255]/text()",
+          "target": "兩艘船對接後，剛才與你交談的那名拉尼厄斯族登上你的船，讓你大吃一驚。看來你買的「裝置」，其實是他們之中一名學會了你語言的成員。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[256]/text()",
+          "target": "再次拒絕。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[257]/text()",
+          "target": "「無妨。這個不介意這艘船。」他們駛離，留下你琢磨那句話的意思。或許翻譯裝置還不夠完善？"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[258]/text()",
+          "target": "拒絕，但詢問他們的翻譯裝置。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[259]/text()",
+          "target": "「是。品質好。我們船含有過剩。想購買？」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[260]/text()",
+          "target": "一名拉尼厄斯商人似乎有了大幅改良的翻譯器，因為你能清楚理解訊息。「金屬含量綽綽有餘。貴船願以資源交換我們多餘的金屬嗎？」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[281]/text()",
+          "target": "拉尼厄斯船上已偵測不到生命跡象。你趕緊聯絡民用船。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[282]/text()",
+          "target": "聯絡民用船。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[283]/text()",
+          "target": "拉尼厄斯船解體了。你趕緊聯絡民用船。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[293]/text()",
+          "target": "船上已沒有任何生命跡象。你拆下有用的材料。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[294]/text()",
+          "target": "聯絡岩石族。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[295]/text()",
+          "target": "那艘船爆炸了，留下一批有用的廢料。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[296]/text()",
+          "target": "拉尼厄斯船逃走了。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[303]/text()",
+          "target": "你一抵達就收到訊息：「救命！這些金屬混帳發瘋了！」通訊來自一艘被拆解了一部分的船體，四周還散布著其他毀壞的船艦。造成這場殺戮的兇暴拉尼厄斯船正朝倖存者逼近。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[304]/text()",
+          "target": "抵達星系後，你掃描了附近區域。一艘拉尼厄斯船正高速追趕一艘沒有武裝的民用船。由於對方武器並未充能，很難說是否真的構成威脅。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[305]/text()",
+          "target": "你抵達一處剛發生過戰鬥的地點。從殘骸判斷，一些拓荒者曾試圖擊退幾艘小型拉尼厄斯船，但無從得知是誰先挑起衝突。遠處還看得見零星戰鬥，不過更引人注目的是，一艘拉尼厄斯船正向嚴重受損的民用船開火。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[306]/text()",
+          "target": "感測器顯示，一艘小型拉尼厄斯巡洋艦正在回收另一艘小型拉尼厄斯船。你還沒來得及思索他們為何自相殘殺，倖存的那艘船便發現了你，上前攻擊。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[307]/text()",
+          "target": "你偶然撞見了一支採礦隊。可惜，礦工是拉尼厄斯族，而他們選中了你的船作為目標！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[308]/text()",
+          "target": "你抵達後不久，一艘拉尼厄斯船躍遷到信標附近，開始緩緩朝你靠近。你開啟寬頻通訊頻道，試圖聯絡。然而對方不是不理你，就是收不到訊息。他們愈來愈近，你下令為武器充能，發現他們也採取了同樣行動。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[309]/text()",
+          "target": "你在寬頻頻率上收到一則訊息，來源是一艘正靠近的拉尼厄斯船。訊息似乎不是發給你的，但翻譯器仍盡力翻譯：「……金屬機會……取得……武力……」看來免不了一戰了。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[310]/text()",
+          "target": "你剛躍遷抵達，一艘拉尼厄斯軍艦便停止拆用一顆廢棄衛星。它封鎖所有呼叫，為武器供電。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[311]/text()",
+          "target": "信標周圍有許多微型拉尼厄斯船，看體積肯定只能容納一名乘員。或許它們是某種尋找「金屬機會」的前哨偵察船？你正思索時，一艘大得多的拉尼厄斯船前來與你交戰，偵察船則四散而去。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[312]/text()",
+          "target": "你抵達時，看見一艘武裝精良的拉尼厄斯船正準備回收一艘嚴重受損的叛軍巡邏船。注意到你的到來後，拉尼厄斯族貪婪地上前攔截今天的第二個目標。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[313]/text()",
+          "target": "剛進入星系，近距離警報便尖聲大作：一艘拉尼厄斯船就在你身旁！你還來不及呼叫，他們便開火了！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[314]/text()",
+          "target": "你還在辨認方位，另一艘船突然抵達信標。是拉尼厄斯族，他們已把你的船列為回收目標！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[315]/text()",
+          "target": "起初一切似乎很平靜，接著掃描器發現一艘船高速逼近。拉尼厄斯族偵測到你的到來，正在為武器供電！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[330]/text()",
+          "target": "你遇到一艘獨自回收小型民用船的拉尼厄斯船。你無法判斷那艘民用船是遭他們攻擊，還是被他們偶然發現。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[331]/text()",
+          "target": "這裡留有一場激戰的殘跡。小型拉尼厄斯船散布在船骸之間，緩緩拆解殘骸。其中一艘離你夠近，你或許能攻擊它，而不會立刻驚動其他船。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[332]/text()",
+          "target": "抵達信標時，你發現這裡必定是一場大戰的遺跡。不過，船艦上絕大多數金屬已被剝除，只剩各種塑膠和其他材料在行星周圍漂成一圈。一艘拉尼厄斯船獨自在殘骸間穿梭，尋找更多可回收物資。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[333]/text()",
+          "target": "這個躍遷信標附近有一小片小行星帶。那裡肯定礦物豐富，因為一艘拉尼厄斯船正停靠在一塊大岩石上，慢慢吸收其中的物質。要引起他們注意應該很容易。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[334]/text()",
+          "target": "一艘拉尼厄斯船正緩緩回收一座小型研究站的殘骸。很難說那座站是被棄置，還是遭了拉尼厄斯族攻擊。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[335]/text()",
+          "target": "螢幕上出現一名沉默的拉尼厄斯艦長，接著顯示他們貨物充足的貨艙影像。你判斷他們正試著用物資換取停火。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[336]/text()",
+          "target": "拉尼厄斯船呼叫你。翻譯器吃力地吐出：「防止死亡……慈悲……懺悔……」你認為他們正在投降。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[337]/text()",
+          "target": "你收到那艘船的呼叫，接著一個粗糙的翻譯裝置吐出：「停。停。停。」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[338]/text()",
+          "target": "你收到對方艦長的影像，船上滿目瘡痍的景象映襯著那道身影。艦長向前鞠躬，身上的金屬附肢也隨之彎下。對方似乎正在乞求憐憫。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[339]/text()",
+          "target": "通訊系統收到一段影像，敵艦船員正揮舞臨時拼湊的小白旗。看來他們把研究到的你們文化習俗照本宣科地搬了出來。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[340]/text()",
+          "target": "你收到敵艦傳來的訊息，翻譯器吃力地解讀：「懺悔為金屬。奉獻意圖。」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[341]/text()",
+          "target": "你收到敵艦傳來的簡短訊息：「投降。」你猜他們是在請求投降，而不是命令你投降。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[342]/text()",
+          "target": "附近一艘拉尼厄斯拾荒船藉著改裝過的翻譯器向你傳訊：「金屬充足。請求交換。」看來還是有些拉尼厄斯族希望與其他種族友善往來。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[343]/text()",
+          "target": "一艘小型拉尼厄斯船靠近。你準備迎戰，卻發現他們似乎沒有攜帶武器。片刻後，他們傳來訊息，雖然翻譯器對這種陌生方言處理得很吃力。看來他們想要交易。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[344]/text()",
+          "target": "你抵達後，發現一艘大型拉尼厄斯船滿載剛收集的金屬。他們顯然正提議交換自己缺乏的物資。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1970]/text()",
+          "target": "歡迎上船！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1971]/text()",
+          "target": "倖存者登上了船。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1972]/text()",
+          "target": "拒絕對方的請求。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1973]/text()",
+          "target": "你救下的船在戰鬥中嚴重受損。大部分船員接受了你送他們到附近太空站的提議，其中一名則表示願意加入你的船員。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1974]/text()",
+          "target": "看來剛才遭攻擊的是一艘科學船。他們感謝你救了大家，提供一份小小的報酬。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1975]/text()",
+          "target": "船員似乎都沒能在攻擊中倖存。你從船骸中拿走能用的東西。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1976]/text()",
+          "target": "艦長提議替你的船安裝一件裝備。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1977]/text()",
+          "target": "他們回覆：「幸好你及時趕到，否則我們現在都死了。我是造船師，希望像你幫我一樣，回頭幫你一把。」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1978]/text()",
+          "target": "「這個星區對聯邦的朋友來說，愈來愈危險了。我想我的船員能替你修補部分船體損傷，以表謝意。」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1979]/text()",
+          "target": "當你牽制敵艦時，民用船明智地迅速撤離了。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[3]/text()",
+          "target": "繼續……"
+        }
+      ],
+      "semantic001CorrectionReview": {
+        "job": "author-zh-TW-004",
+        "model": "gpt-6.1-sol",
+        "reasoningEffort": "high",
+        "changedIds": [
+          "data/text_events.xml#/FTL[1]/text[92]/text()"
+        ],
+        "reviewed": true,
+        "reasons": [
+          "Pinned English says treatise (a written exposition), not treaty. 條約 silently interprets it as a treaty. Preserve the written promise as 論著中承諾 unless concrete source/context evidence supports another sense. No protected-source or gameplay repair."
+        ],
+        "contract": "Only complete display fields change; exact choice/branch/load/adapter identities and late reveals remain unchanged. The complete group was actually read in semantic-001. Static author review only; independent acceptance pending; runtime not-run."
+      }
+    },
+    {
+      "id": "ftl-dynamic-crew",
+      "reviewed": true,
+      "understandingAndEffect": "Names and pronouns are selected dynamically. Chinese surrounding text avoids invented species, gender, relationships and identities. All case-sensitive native tokens remain intact; some bound English pronoun tokens still depend on native locale output. Tuco remains Latin under the owner's explicit decision. Kaaazthwak must also remain Latin with third-person self-reference when its ordinary scene is authored; no glossary is changed.",
+      "identityAndAdapterContract": "All 54 registered units are present, including overlapping scenes. Complete associated XML and macro-bearing source fields were read for batch 009 and prior special groups. Tokens such as %crew_his and %req_He retain exact spelling and delimiter order. The English contraction suffix outside %req_He is translated as ordinary grammar. Placeholders do not become fixed names or a forced Human species. Adapter substitutes only whole display fields, never macro definitions or event controls.",
+      "positiveAcceptance": "Static author check: the same target can refer to different crew selections without assigning a fixed gender or species. Named Tuco remains Tuco. Possessive clauses retain who owns the life or item, and action clauses retain who acts on whom. Literal token preservation passed the shared parser.",
+      "negativeAcceptance": "Static author check: no placeholder has been replaced with a guessed name, no generic crew member is labelled 人類 solely because English says person, and no possessive direction is reversed. Native English token output would still be an unverified runtime limitation, not evidence of successful Chinese grammar.",
+      "runtimeStatus": "not-run; macro substitutions and native pronoun localization explicitly unverified",
+      "targetRows": [
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/event[1]/text[1]/text()",
+          "target": "一艘帶有海盜標記的船呼叫你：「你好，我們知道 %crew 在你船上。懸賞 %crew_his 人頭的賞金可不少，把 %crew_him 交出來，我們就分你一份。」"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/event[1]/choice[1]/text[1]/text()",
+          "target": "這筆賞金可能攸關我們的存亡，交出 %crew。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/event[1]/choice[1]/event[1]/text[1]/text()",
+          "target": "%loss1 毫無怨言地離去，明白你的任務比 %loss1_his 性命更重要。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/event[1]/choice[2]/text[1]/text()",
+          "target": "你不向海盜的要求屈服。為武器供電，準備戰鬥。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/event[1]/choice[3]/text[1]/text()",
+          "target": "%req 說 %req_he 發現對方船艦感測器的漏洞，能加以利用，讓紅隼號不戰而逃。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/event[1]/choice[3]/event[1]/text[1]/text()",
+          "target": "你聽見所有頻道都傳來呼叫：「該死，你跑哪去了！？%crew，這事還沒完！」"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/event[2]/text[1]/text()",
+          "target": "這似乎是個空無一物的星雲信標。%crew 受不了這份寂靜，便透過船上的揚聲器播放死亡金屬樂，讓 %crew_himself 分散注意力。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/event[3]/text[1]/text()",
+          "target": "哇！一件船艦強化裝置就這樣漂浮在太空中。%crew 似乎對這件東西特別興奮。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/event[4]/text[1]/text()",
+          "target": "一艘小型單人接駁艇正直直朝你駛來。你反覆呼叫，卻沒有回應。你對此有種奇怪的預感。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/event[4]/choice[1]/text[1]/text()",
+          "target": "擊落它。也許只是艘廢棄船，但小心總比後悔好。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/event[4]/choice[1]/event[1]/text[1]/text()",
+          "target": "接駁艇毫無防禦，在你的猛烈砲火下解體。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/event[4]/choice[2]/text[1]/text()",
+          "target": "再等一會兒。也許有人需要幫忙。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/eventList[1]/event[1]/text[1]/text()",
+          "target": "它靠近後，你得以掃描生命跡象。船上似乎沒人。你取走僅有的一點燃料，繼續前進。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/eventList[1]/event[2]/text[1]/text()",
+          "target": "等了幾分鐘，接駁艇愈來愈近，你終於收到呼叫：「你們是聯邦的嗎？我是 %add1，能找到你們真是太好了。我受僱偵察這個星區，可是船被摧毀了。如果能讓我搭個便船，我會很感激。」你讓 %add1_him 傳送上船。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/eventList[1]/event[3]/text[1]/text()",
+          "target": "它靠近後，你偵測到船上有多個生命跡象。等你發現那是叛軍船時，已經太遲，他們已傳送上船。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/eventList[1]/event[4]/text[1]/text()",
+          "target": "你偵測到傳送訊號！接駁艇在自毀前，將多個爆炸裝置傳送到紅隼號上。紅隼號只受到輕微損傷，但 %loss1 被其中一次爆炸波及而身亡。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/eventList[2]/event[1]/text[1]/text()",
+          "target": "掃描顯示，船內沒有生物殘骸；那是艘無人船……真奇怪。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/eventList[2]/event[2]/text[1]/text()",
+          "target": "你在殘骸裡偵測到多具人類遺骸，但也發現了加密的叛軍通訊系統。這下又少一艘需要擔心的敵艦了。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/eventList[2]/event[3]/text[1]/text()",
+          "target": "一艘叛軍船抵達信標。「啊！看來你替我們幹了髒活。沒有比恩吉難民更糟的了。給你些多餘的物資當謝禮吧，我們追那些聯邦走狗追了兩個星區。」幸好，他們太感激你的幫忙，沒注意到你的身分。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/event[5]/choice[1]/text[1]/text()",
+          "target": "試著從殘骸中回收能用的東西。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/event[5]/choice[2]/text[1]/text()",
+          "target": "（恩吉族）%req 不確定這樣是否安全。%req_He 請你再給 %req_him 一些時間進行更多掃描。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/event[5]/choice[3]/text[1]/text()",
+          "target": "誰知道殘骸裡藏了什麼危險？反正你也不缺物資。繼續趕路。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/textList[1]/text[1]/text()",
+          "target": "你偶然發現一場近期戰鬥的殘跡。附近有艘船看起來可能還有些值錢的資源。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/textList[1]/text[2]/text()",
+          "target": "一艘廢棄的塞爾茲級貨船漂浮在信標附近，裡面可能有值錢的東西。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/textList[1]/text[3]/text()",
+          "target": "一座巨大的太空站正繞著附近的衛星運行。初步掃描顯示，那裡空無一人，已被棄置。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/eventList[3]/event[1]/text[1]/text()",
+          "target": "一場爆炸震動你的船，看來殘骸被裝了詭雷。你不明白為何有人要做出這麼惡毒的事……"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/eventList[3]/event[2]/text[1]/text()",
+          "target": "你靠近到足以開始回收殘骸時，系統偵測到一則向外發送的訊息。看來叛軍在這裡設了機關，好在你抵達時通知他們。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/eventList[3]/event[3]/text[1]/text()",
+          "target": "你發現殘骸裡有大量可用廢料，甚至還有武器！"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/eventList[4]/event[1]/text[1]/text()",
+          "target": "%req 發現那艘船被裝了詭雷，只要靠得太近就會爆炸。還是避開殘骸，繼續趕路比較好。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/eventList[4]/event[2]/text[1]/text()",
+          "target": "%req 在殘骸上找到隱藏的叛軍發信器！%req_He 成功遠端停用它，讓你能拆解船艦，回收有價值的物資。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/eventList[4]/event[3]/text[1]/text()",
+          "target": "%req 沒發現這處殘骸有什麼異常。你開始盡可能回收物資。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/event[6]/text[1]/text()",
+          "target": "你遇到一艘載著恩吉族難民、正逃避叛軍追擊的貨船。他們的船嚴重受損，顯然需要幫助。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/event[6]/choice[1]/text[1]/text()",
+          "target": "你實在沒有裝備或時間幫忙。我們祝他們好運，讓他們繼續上路。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/event[6]/choice[2]/text[1]/text()",
+          "target": "你拿出負擔得起的廢料，協助他們修船。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/event[6]/choice[2]/event[1]/text[1]/text()",
+          "target": "他們連聲道謝，祝你順利完成任務。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/event[6]/choice[3]/text[1]/text()",
+          "target": "（恩吉族）你的船員想登上對方船艦，看看能否親自幫上忙，並請你提供一些廢料供維修使用。"
+        },
+        {
+          "id": "data/nameEvents.xml#/FTL[1]/event[6]/choice[3]/event[1]/text[1]/text()",
+          "target": "船員帶著好消息回來了，不僅改善了對方的引擎，還說服一名船員加入你的事業。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1984]/text()",
+          "target": "你躍遷進入星系時，一艘海盜船朝你逼近。他們拒絕所有呼叫。準備戰鬥。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1985]/text()",
+          "target": "抵達星系後不久，一艘小型巡洋艦呼叫你。「真幸運，居然在這裡碰上。沒有私人恩怨，不過你有我們需要的情報！」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1986]/text()",
+          "target": "起初，你似乎抵達了一個空蕩蕩的星系，卻有艘船從行星後方出現並呼叫你：「哈哈！我是令人聞風喪膽的海盜 Tuco，準備受死吧！」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1987]/text()",
+          "target": "信標旁唯一的另一艘船向你傳訊：「等了好幾個月，終於有人掉進我們的陷阱了！」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1988]/text()",
+          "target": "你幾乎還來不及察覺躍遷已完成，船上就響起警告：一艘武器已就緒的船正向你逼近。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2105]/text()",
+          "target": "有人呼叫你的船。「終於找到你了。準備受死吧！」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2106]/text()",
+          "target": "一艘叛軍船守著這個信標。你下令追擊，準備再添一筆擊毀紀錄。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2107]/text()",
+          "target": "一艘小型叛軍船停靠在小型太空站旁。你試著低調通過，卻被它發現了。為武器供電！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2108]/text()",
+          "target": "一艘叛軍船一直在這一帶巡邏。你一抵達，它便發動攻勢。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2109]/text()",
+          "target": "一艘叛軍船呼叫你：「聯邦的渣滓！我們等這一刻很久了！」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2110]/text()",
+          "target": "你收到一則傳訊：「抱歉，長官。我們並沒有私人恩怨，只是奉命行事。」叛軍船的武器進入戰鬥狀態。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2111]/text()",
+          "target": "等你發現信標後的叛軍船時，已經來不及避開戰鬥了。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2112]/text()",
+          "target": "一艘叛軍船呼叫你。「我們打這場仗，可不是為了讓區區一艘聯邦船毀掉我們對更美好銀河的夢想！」他鎖定了武器目標。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2113]/text()",
+          "target": "一艘叛軍船謹慎地靠近。「就我個人而言，」艦長說，「我本來會留在聯邦。但長官，我是個軍人，沒有仗可打，我就毫無用處。升起你們的護盾吧！」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2114]/text()",
+          "target": "一艘叛軍船呼叫你：「等起義成功，你就會見識到我們帶來的安全世界。好吧，你是看不到了，但你懂我的意思。」他們啟動武器。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2399]/text()",
+          "target": "海盜躍遷逃走了。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[3]/text()",
+          "target": "繼續……"
+        }
+      ],
+      "semantic001CorrectionReview": {
+        "job": "author-zh-TW-004",
+        "model": "gpt-6.1-sol",
+        "reasoningEffort": "high",
+        "changedIds": [
+          "data/nameEvents.xml#/FTL[1]/event[6]/text[1]/text()"
+        ],
+        "reviewed": true,
+        "reasons": [
+          "滿載 asserts a full load, whereas the source only identifies a freighter carrying Engi refugees. 載著 preserves presence without adding load quantity."
+        ],
+        "contract": "Only complete display fields change; exact choice/branch/load/adapter identities and late reveals remain unchanged. The complete group was actually read in semantic-001. Static author review only; independent acceptance pending; runtime not-run."
+      }
+    },
+    {
+      "id": "ftl-ui-format",
+      "reviewed": true,
+      "understandingAndEffect": "Formatted UI must retain the same values, warnings and instructions. All 262 templates have authored target wording. Literal newlines, numbered values, printf types and ordering are preserved. Tutorial mouse and touch variants remain separate, including right-to-left versus top-to-bottom weapon depowering.",
+      "identityAndAdapterContract": "Batches 013–015 cover all format templates; complete tutorial XML was read and PC/iPad bindings checked. The adapter reads authored whole-field strings and preserves escaped controls. Return teleport sends enemy-room crew back to our teleporter; send teleport goes in the opposite direction. A two-bar shield increase still grants one layer; 2-power capacity cannot run the 3-power new weapon. Automatic writer/readback compared exact XML fields, corpus and overlay for every current authored unit; it does not prove rendered width or native interpolation.",
+      "positiveAcceptance": "Static author check: prompts explain the exact lost progress, crew or replacement system; clonebay replaces medbay and vice versa. Mouse left/right and touch up/down/hold actions remain tied to the correct tutorial variants. Formatting-only rows deliberately keep their source symbols and substitution slots, with individual unchanged justifications.",
+      "negativeAcceptance": "Static author check: none of the values can be dropped, renumbered or swapped. An actual newline must not replace the literal backslash-n control. Retrieval must not be translated as sending. The PC toolbar must not use the iPad top-to-bottom direction. No runtime UI fit claim follows from the parser.",
+      "runtimeStatus": "not-run; substitutions, UI width, line wrapping, input-platform behavior and CJK font coverage unverified",
+      "targetRows": [
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[1]/text()",
+          "target": "-\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[4]/text()",
+          "target": "歡迎來到 FTL: Faster Than Light！\\n\\n強烈建議你先花點時間玩教學。我們已盡力讓教學簡短扼要！\\n\\n希望你玩得開心。\\n\\n-- Subset Games"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[5]/text()",
+          "target": "歡迎來到 FTL 試玩版！\\n\\n強烈建議你先花點時間玩教學。我們已盡力讓教學簡短扼要！\\n\\n希望你玩得開心。\\n\\n-- Subset Games"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[6]/text()",
+          "target": "版本 \\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[7]/text()",
+          "target": "試玩版版本 \\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[29]/text()",
+          "target": "按左鍵或拖曳\\n以選取船員。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[30]/text()",
+          "target": "按右鍵移動\\n選取的船員。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[31]/text()",
+          "target": "船員會自動維修所在房間的系統，\\n或與房內的入侵者戰鬥。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[32]/text()",
+          "target": "點選一名船員即可選取，\\n或按住並拖曳，\\n選取多名船員。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[33]/text()",
+          "target": "點選房間，讓選取的\\n船員移動到那裡。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[34]/text()",
+          "target": "船員會自動在所在房間\\n進行維修或戰鬥。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[37]/text()",
+          "target": "暫停期間仍可\\n下達指令與命令。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[38]/text()",
+          "target": "按右下角的暫停按鈕，\\n即可暫停遊戲。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[39]/text()",
+          "target": "暫停期間仍可\\n下達指令與命令。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[40]/text()",
+          "target": "遊戲在某些情況下會自動暫停\\n（可在選項選單中\\n停用此功能）。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[43]/text()",
+          "target": "按左鍵\\n增加電力。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[44]/text()",
+          "target": "按右鍵\\n減少電力。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[45]/text()",
+          "target": "手指向上／下拖曳，\\n增加／減少系統電力。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[46]/text()",
+          "target": "反應爐須有足夠電力，\\n才能為系統供電。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[49]/text()",
+          "target": "按左鍵\\n為武器供電。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[50]/text()",
+          "target": "再按一次左鍵\\n啟用武器。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[51]/text()",
+          "target": "在敵艦上\\n按左鍵，\\n指定目標。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[53]/text()",
+          "target": "系統受損時，最右邊的\\n項目會優先斷電。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[54]/text()",
+          "target": "點選\\n武器\\n系統。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[55]/text()",
+          "target": "點選武器供電，\\n再點一次\\n啟用武器。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[56]/text()",
+          "target": "點選\\n目標房間。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[57]/text()",
+          "target": "連點武器兩次，\\n即可為該武器\\n啟用自動開火。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[58]/text()",
+          "target": "按住並拖曳，即可調整\\n武器／無人機的順序。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[59]/text()",
+          "target": "系統受損時，\\n最上面的項目\\n會優先斷電。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[75]/text()",
+          "target": "全螢幕：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[80]/text()",
+          "target": "垂直同步：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[81]/text()",
+          "target": "影格率上限：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[82]/text()",
+          "target": "動態背景：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[83]/text()",
+          "target": "色盲模式：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[87]/text()",
+          "target": "事件選項選取方式：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[91]/text()",
+          "target": "滑鼠移上時顯示信標路徑：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[92]/text()",
+          "target": "觸碰時顯示信標路徑：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[93]/text()",
+          "target": "成就彈出通知：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[94]/text()",
+          "target": "視窗失去焦點時自動暫停：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[95]/text()",
+          "target": "觸控下令時自動暫停：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[99]/text()",
+          "target": "刪除\\n玩家檔案"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[258]/text()",
+          "target": "#\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[297]/text()",
+          "target": " \\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[298]/text()",
+          "target": "\\1的勝利"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[299]/text()",
+          "target": "使用\\1的任一配置擊敗旗艦"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[300]/text()",
+          "target": "\\1任務"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[301]/text()",
+          "target": "完成\\1的解鎖任務"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[302]/text()",
+          "target": "使用\\1達成（\\2）"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[311]/text()",
+          "target": "分數     \\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[312]/text()",
+          "target": "星區     \\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[313]/text()",
+          "target": "分數：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[318]/text()",
+          "target": "歡迎來到聯邦機庫！\\n\\n在這裡，你可以選擇船艦，替船艦和船員命名。目前你只能使用紅隼，但隨著遊玩，就能解鎖更多船艦。\\n\\n你可以在右上角調整難度。如果是新手，不妨先試試簡單難度。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[319]/text()",
+          "target": "歡迎來到聯邦機庫！\\n\\n在這裡，你可以選擇船艦，替船艦和船員命名。目前你只能使用紅隼，但隨著遊玩，就能解鎖更多船艦。\\n\\n你可以在畫面右側調整難度。如果是新手，不妨先試試簡單難度。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[320]/text()",
+          "target": "你解鎖了一艘新船！\\n\\n按下清單按鈕，查看目前擁有的船艦，並了解如何解鎖更多船艦。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[322]/text()",
+          "target": "解鎖新船有兩種方式：\\n\\n在遊戲世界中找到並完成特殊任務。這些任務通常從「母星區」開始。\\n\\n另一種方式是使用清單中前一艘船通關，解鎖下一艘船。\\n\\n將滑鼠移到任一船艦上，即可查看更多資訊！"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[324]/text()",
+          "target": "解鎖新船有兩種方式：\\n\\n在遊戲世界中找到並完成特殊任務。這些任務通常從「母星區」開始。\\n\\n另一種方式是使用清單中前一艘船通關，解鎖下一艘船。\\n\\n點選任一船艦，即可查看更多資訊！"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[330]/text()",
+          "target": "啟用進階版內容\\n即可使用"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[338]/text()",
+          "target": "標準廢料獎勵與敵人。\\n\\n你的分數提高百分之 25。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[341]/text()",
+          "target": "廢料獎勵較少，敵人更強。\\n\\n你的分數提高百分之 50。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[366]/text()",
+          "target": "使用\\1的任一配置擊敗旗艦，即可解鎖\\2"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[367]/text()",
+          "target": "使用\\1的任一配置抵達第五星區，即可解鎖\\2"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[368]/text()",
+          "target": "其他解鎖方式：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[369]/text()",
+          "target": "使用\\1的任一配置擊敗旗艦"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[370]/text()",
+          "target": "使用\\1的任一配置擊敗旗艦（未解鎖）"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[383]/text()",
+          "target": "自動\\n開火"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[388]/text()",
+          "target": "全部\\n關閉"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[389]/text()",
+          "target": "全部\\n開啟"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[393]/text()",
+          "target": "按\\1繼續"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[416]/text()",
+          "target": "恆星耀斑\\n即將爆發！"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[417]/text()",
+          "target": "離子脈衝\\n即將來襲！"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[418]/text()",
+          "target": "反艦炮台\\n已鎖定目標！"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[419]/text()",
+          "target": "偵測到\\n能量激增"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[428]/text()",
+          "target": "偵測到\\n入侵者"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[431]/text()",
+          "target": "沒有\\n敵方\\n船艦"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[432]/text()",
+          "target": "沒有\\n足夠\\n電力"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[433]/text()",
+          "target": "電力\\n太\\n低"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[434]/text()",
+          "target": "系統\\n損壞"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[435]/text()",
+          "target": "需要\\n升級\\n系統"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[436]/text()",
+          "target": "系統電力\\n不足"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[437]/text()",
+          "target": "超級\\n護盾\\n阻擋心靈\\n控制"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[438]/text()",
+          "target": "超級\\n護盾\\n阻止\\n駭入"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[439]/text()",
+          "target": "超級\\n護盾\\n阻止\\n傳送"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[441]/text()",
+          "target": "超光速\\n充能中"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[443]/text()",
+          "target": "超光速\\n延遲"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[445]/text()",
+          "target": "超光速\\n躍遷\\n即將啟動"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[446]/text()",
+          "target": "旗艦\\n躍遷中"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[448]/text()",
+          "target": "艦級：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[449]/text()",
+          "target": "關係：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[454]/text()",
+          "target": "目前閃避率：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[456]/text()",
+          "target": "目前氧氣：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[465]/text()",
+          "target": "你的戰鬥無人機：\\n反覆攻擊敵艦。會持續運作，直到被摧毀或你躍遷離開。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[466]/text()",
+          "target": "敵方戰鬥無人機：\\n反覆攻擊你的船。損壞敵艦的無人機系統，即可使其停止運作。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[467]/text()",
+          "target": "你的防禦無人機：\\n擊落飛彈與小行星。會持續運作，直到被摧毀或你躍遷離開。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[468]/text()",
+          "target": "防禦無人機：\\n擊落飛彈與小行星。損壞敵艦的無人機系統，即可使其停止運作。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[469]/text()",
+          "target": "你的防禦無人機 II 型：\\n擊落所有類型的彈體。會持續運作，直到被摧毀或你躍遷離開。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[470]/text()",
+          "target": "防禦無人機 II 型：\\n擊落所有類型的彈體。損壞敵艦的無人機系統，即可使其停止運作。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[471]/text()",
+          "target": "你的反戰鬥無人機：\\n射擊敵方戰鬥無人機，使其暈眩，也可能將其摧毀。會持續運作，直到被摧毀或你躍遷離開。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[472]/text()",
+          "target": "敵方反戰鬥無人機：\\n射擊你的戰鬥無人機，使其暈眩，也可能將其摧毀。損壞敵艦的無人機系統，即可使其停止運作。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[483]/text()",
+          "target": "求救\\n信標"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[497]/text()",
+          "target": "旗艦若連續三回合停留在聯邦基地，就會摧毀基地。\\n\\n紅色旋轉旗艦圖示標示其位置。從旗艦延伸的躍遷線若為實線，表示它將在該回合躍遷至所指信標。\\n\\n維修站會免費修復部分損傷。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[530]/text()",
+          "target": "\\1 格電力"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[539]/text()",
+          "target": "將一名\\n船員拖曳\\n至此方框，\\n即可解雇。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[540]/text()",
+          "target": "超出\\n容量"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[541]/text()",
+          "target": "你必須解雇\\n一名船員，\\n才能繼續。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[542]/text()",
+          "target": "超出\\n容量"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[543]/text()",
+          "target": "此物品將\\n在你躍遷時\\n被留下。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[544]/text()",
+          "target": "拖放即可\\n交換物品。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[545]/text()",
+          "target": "超出\\n容量"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[546]/text()",
+          "target": "此強化配件將\\n在你躍遷時\\n被留下。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[547]/text()",
+          "target": "拖放即可\\n交換強化配件。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[559]/text()",
+          "target": "目前\\n船體"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[570]/text()",
+          "target": "將裝備\\n或強化配件\\n拖曳至此方框，\\n即可出售。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[578]/text()",
+          "target": "購買即贈\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[595]/text()",
+          "target": "匿蹤：\\1 秒"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[596]/text()",
+          "target": "冷卻 \\1 秒"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[597]/text()",
+          "target": "閃避：\\1／超光速：\\2 倍"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[598]/text()",
+          "target": "治療增幅：\\1 倍"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[600]/text()",
+          "target": "氧氣補充增幅：\\1 倍"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[605]/text()",
+          "target": "干擾 \\1 秒"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[609]/text()",
+          "target": "提供 \\1 點額外電力"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[610]/text()",
+          "target": "複製需 \\1 秒"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[611]/text()",
+          "target": "複製需 \\1 秒＋每次躍遷恢復 \\2 點生命值"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[617]/text()",
+          "target": "等級 \\1：\\2"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[618]/text()",
+          "target": "有人操作：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[636]/text()",
+          "target": "增加電力：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[637]/text()",
+          "target": "減少電力：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[638]/text()",
+          "target": "減少電力：Shift + \\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[651]/text()",
+          "target": "每次躍遷為所有船員恢復 \\1 點生命值。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[653]/text()",
+          "target": "閃避率 +\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[654]/text()",
+          "target": "閃避率 +\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[655]/text()",
+          "target": "充能速度提高 \\1%"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[656]/text()",
+          "target": "充能速度提高 \\1%"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[658]/text()",
+          "target": "船員傷害提高 \\1%"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[660]/text()",
+          "target": "維修速度提高 \\1%"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[661]/text()",
+          "target": "生命值：\\1/\\2"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[663]/text()",
+          "target": "已就緒：點擊以特殊能力封鎖房間\\n快捷鍵：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[665]/text()",
+          "target": "駕駛技能：\\n\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[666]/text()",
+          "target": "引擎技能：\\n\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[667]/text()",
+          "target": "護盾技能：\\n\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[668]/text()",
+          "target": "武器技能：\\n\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[669]/text()",
+          "target": "戰鬥技能：\\n\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[670]/text()",
+          "target": "維修技能：\\n\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[671]/text()",
+          "target": "下一級：\\1/\\2"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[673]/text()",
+          "target": "操作駕駛系統時，\\1。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[674]/text()",
+          "target": "操作引擎時，\\1。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[675]/text()",
+          "target": "操作護盾時，\\1。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[676]/text()",
+          "target": "操作武器時，\\1。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[677]/text()",
+          "target": "\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[678]/text()",
+          "target": "\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[679]/text()",
+          "target": "所需電力：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[682]/text()",
+          "target": "連鎖傷害上限：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[683]/text()",
+          "target": "連鎖充能極限：\\1 秒"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[684]/text()",
+          "target": "充能時間：\\1 秒"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[686]/text()",
+          "target": "每次充能發射數：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[687]/text()",
+          "target": "最大蓄能發射數：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[688]/text()",
+          "target": "一般傷害：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[689]/text()",
+          "target": "每個命中房間的傷害：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[690]/text()",
+          "target": "護盾穿透：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[691]/text()",
+          "target": "起火機率：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[692]/text()",
+          "target": "破艙機率：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[693]/text()",
+          "target": "暈眩機率：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[694]/text()",
+          "target": "離子傷害：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[695]/text()",
+          "target": "暈眩：\\1 秒"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[696]/text()",
+          "target": "船員傷害：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[697]/text()",
+          "target": "系統傷害：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[699]/text()",
+          "target": "可能效果：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[707]/text()",
+          "target": "類型：\\1\\n\\2"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[722]/text()",
+          "target": "無視護盾\\n需要飛彈"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[751]/text()",
+          "target": "提供干擾能力：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[752]/text()",
+          "target": "啟動干擾能力：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[801]/text()",
+          "target": "\\1提升了 \\2 級"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[802]/text()",
+          "target": "無法升級\\1，已達最高級"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[803]/text()",
+          "target": "無法升級\\1，未安裝此系統"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[840]/text()",
+          "target": "警告：新增一個系統後，你將剩下 \\1 個系統欄位。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[845]/text()",
+          "target": "\\1已離去"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[846]/text()",
+          "target": "\\1現在是敵人"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[848]/text()",
+          "target": "已移除物品：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[849]/text()",
+          "target": "船體受到 \\1 點傷害"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[850]/text()",
+          "target": "已修復 \\1 點船體"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[852]/text()",
+          "target": "艦隊延遲 \\1 次躍遷"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[854]/text()",
+          "target": "艦隊追擊速度加倍，持續\\1次躍遷"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[921]/text()",
+          "target": "自動開火已開啟。武器預設會持續向目標開火。\\n\\n準備武器時點按兩次，即可切換該武器的個別模式。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[922]/text()",
+          "target": "自動開火已關閉。武器只會向目標開火一次。\\n\\n準備武器時點按兩次，即可切換該武器的個別模式。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[923]/text()",
+          "target": "生命值：\\1/\\2"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[925]/text()",
+          "target": "儲存目前船員的位置\\n快捷鍵：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[926]/text()",
+          "target": "讓船員返回已儲存的位置\\n快捷鍵：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[927]/text()",
+          "target": "開啟船艦資訊畫面。船艦處於危險狀態時無法使用。\\n快捷鍵：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[928]/text()",
+          "target": "重新開啟目前位置的商店。\\n快捷鍵：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[932]/text()",
+          "target": "快捷鍵：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[933]/text()",
+          "target": "開啟星圖以選擇躍遷位置。\\n快捷鍵：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[934]/text()",
+          "target": "啟動備用電池，提供額外的反應爐電力格數\\n快捷鍵：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[935]/text()",
+          "target": "暫時將敵人變成盟友。\\n快捷鍵：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[936]/text()",
+          "target": "發射駭入無人機；消耗1個無人機零件。\\n快捷鍵：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[938]/text()",
+          "target": "開啟船上所有艙門。\\n快捷鍵：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[939]/text()",
+          "target": "關閉船上所有艙門。\\n快捷鍵：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[940]/text()",
+          "target": "將敵艦指定艙室的船員接回我方傳送室。\\n快捷鍵：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[941]/text()",
+          "target": "將我方傳送室的船員送往敵艦指定艙室。\\n快捷鍵：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[942]/text()",
+          "target": "暫時讓船艦匿蹤，使敵方武器停止充能，並提高閃避率60\\n快捷鍵：\\1"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[951]/text()",
+          "target": "確定嗎？\\n複製艙將取代醫療艙。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[952]/text()",
+          "target": "這是船艦最後一個系統欄位。\\n確定嗎？"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[953]/text()",
+          "target": "確定嗎？\\n醫療艙將取代複製艙。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[954]/text()",
+          "target": "這名船員\\n將永遠\\n離開。\\n確定嗎？"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[955]/text()",
+          "target": "確定嗎？\\n所有進度都將遺失。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[956]/text()",
+          "target": "確定嗎？\\n你的船員\\n仍在\\n敵艦上。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[957]/text()",
+          "target": "警告：\\n確定要開始新遊戲嗎？之前的進度將會遺失。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[958]/text()",
+          "target": "要重設所有\\n按鍵設定嗎？"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[959]/text()",
+          "target": "確定嗎？\\n你將失去\\n所有已解鎖船艦、\\n成就\\n及統計資料。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[965]/text()",
+          "target": "很抱歉，FTL 無法以指定的自訂解析度（\\1 x \\2）啟動。影像設定已自動還原為視窗模式。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[969]/text()",
+          "target": "你剛剛變更了顯示設定。要保留這些設定嗎？\\n\\n將於\\1後結束遊戲並自動還原"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[970]/text()",
+          "target": "\\1秒"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[988]/text()",
+          "target": "光束武器可以擊中多個艙室。瞄準時，拖曳手指以畫出初始路徑。\\n\\n畫好後，繼續以單指拖曳可改變角度，改用雙指則可移動位置。多試幾次，找出最佳瞄準路徑！"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[992]/text()",
+          "target": "「FTL: Faster Than Light」無法儲存進度。\\n\\n請結束遊戲，並檢查防毒軟體是否封鎖了遊戲。\\n\\n若問題持續發生，請寄信至 contact@subsetgames.com 與我們聯絡"
+        },
+        {
+          "id": "data/text_tooltips.xml#/FTL[1]/text[51]/text()",
+          "target": "切換武器自動開火的開關。\\n快捷鍵：\\1\\n\\n\\2 + 瞄準可強制讓該武器採用與目前設定相反的模式"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[2]/text()",
+          "target": "畫面底部的圓形圖示代表船艦的主要系統。\\n\\n系統會使用反應爐供應的電力（箭頭所指的位置）。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[3]/text()",
+          "target": "這些是船艦的子系統。\\n\\n與主要系統不同，子系統不需要反應爐供電。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[4]/text()",
+          "target": "將滑鼠移到任一系統圖示上，即可查看該系統的更多資訊。\\n\\n各系統所對應的艙室也會亮起。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[5]/text()",
+          "target": "左上角顯示船體耐久度、護盾層數及目前的資源。\\n\\n船體耐久度降到零時，船艦就會爆炸。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[6]/text()",
+          "target": "該出發了，不過你的引擎似乎還沒供電。\\n\\n綠色的系統格代表已供電。白色則代表未供電，無法為紅隼號發揮任何作用！"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[7]/text()",
+          "target": "在引擎系統圖示上按滑鼠左鍵，就能將反應爐的電力供給引擎。\\n\\n盡量讓重要系統維持滿額供電。想把電力轉供別處時，按滑鼠右鍵即可減少系統的供電！"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[8]/text()",
+          "target": "在引擎系統上向上拖曳，就能將反應爐的電力供給引擎。\\n\\n盡量讓重要系統維持滿額供電。想把電力轉供別處時，向下拖曳即可減少系統的供電！"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[9]/text()",
+          "target": "在系統上向右拖曳，即可開啟資訊面板（如資訊箭頭所示）。\\n\\n這裡會更詳細地說明系統的用途及狀態。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[10]/text()",
+          "target": "糟了！引擎室受到2點傷害！系統圖示變成紅色，表示系統已損壞。\\n\\n船體耐久度也減少了2點。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[11]/text()",
+          "target": "船員無法修復船體，但可以修好引擎！\\n\\n按滑鼠左鍵選取船員。按住左鍵拖曳則可選取多名船員。\\n\\n請選取船員以繼續。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[12]/text()",
+          "target": "船員無法修復船體，但可以修好引擎！\\n\\n點按船員即可選取，拖曳框選則可選取多名船員。\\n\\n請選取船員以繼續。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[13]/text()",
+          "target": "選取船員後，在艙室上按滑鼠右鍵，即可派船員前往。\\n\\n試著把船員派到引擎室。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[14]/text()",
+          "target": "選取船員後，點按艙室即可派船員前往。\\n\\n試著把船員派到引擎室。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[15]/text()",
+          "target": "船員會自動修理所在艙室的系統、滅火、修補破口，並對抗入侵者。\\n\\n戰鬥、缺氧及火焰都會傷害船員。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[16]/text()",
+          "target": "太好了，引擎修好了！\\n\\n注意，修好的系統會自動嘗試恢復到先前的供電狀態。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[17]/text()",
+          "target": "部分系統可由船員操作，獲得少量加成。只要艙室中的系統正常運作，船員就會自動操作。\\n\\n電力格上方的人形圖示會顯示系統是否有人操作。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[18]/text()",
+          "target": "糟了！右舷氣閘起火了！你可以派船員去滅火，不過這次來利用氣閘吧。\\n\\n點按右下角的艙門系統，即可控制船上的艙門。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[19]/text()",
+          "target": "點按艙門即可開關。拖曳經過多扇艙門，可快速一併開啟或關閉。\\n\\n現在試著打開氣閘的艙門。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[20]/text()",
+          "target": "糟了！右舷氣閘起火了！你可以派船員去滅火，不過這次來利用氣閘吧。\\n\\n用滑鼠左鍵點擊其中一扇氣閘艙門，將它打開。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[21]/text()",
+          "target": "開啟艙門可排空船艦部分區域的氧氣，藉此滅火。\\n\\n氧氣流失時，艙室會變成粉紅色。漏氣處封好後，氧氣系統會慢慢補足船內的氧氣。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[23]/text()",
+          "target": "每次躍遷消耗1單位燃料。沒有燃料就會受困，無法躍遷。此外，躍遷還需要一名船員操作駕駛系統，且引擎系統必須有供電。\\n\\n點擊「躍遷」按鈕以繼續。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[24]/text()",
+          "target": "每次躍遷消耗1單位燃料。沒有燃料就會受困，無法躍遷。此外，躍遷還需要一名船員操作駕駛系統，且引擎系統必須有供電。\\n\\n點按「躍遷」按鈕以繼續。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[25]/text()",
+          "target": "這是信標地圖。船艦圖示標示你目前的位置。\\n\\n將滑鼠移到某個位置上，即可查看該處的更多資訊。\\n\\n現在用滑鼠左鍵點擊相連的節點，前往該處。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[26]/text()",
+          "target": "這是信標地圖。船艦圖示標示你目前的位置。\\n\\n點按某個位置，即可查看該處的更多資訊。\\n\\n現在選取相鄰的位置，點按「躍遷」前往該處。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[27]/text()",
+          "target": "歡迎進入戰鬥！隨時按空白鍵或滑鼠中鍵，都能暫停遊戲，讓你擬定策略、下達指令或重新分配電力。\\n\\n現在試著暫停遊戲。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[28]/text()",
+          "target": "歡迎進入戰鬥！隨時點按暫停按鈕，都能暫停遊戲，讓你擬定策略、下達指令或重新分配電力。\\n\\n現在試著暫停遊戲。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[29]/text()",
+          "target": "你會注意到，畫面一次只聚焦一艘船。點按任一船艦，就能切換焦點並放大該船。\\n\\n準備好後，點按武器系統，準備開火！"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[30]/text()",
+          "target": "必須先為武器供電才能戰鬥。武器方框內會顯示所需的電力（如下方標示）。\\n\\n用滑鼠左鍵點擊武器即可供電（已供電的武器會變成白色）。按滑鼠右鍵則會停止供電。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[31]/text()",
+          "target": "必須先為武器供電才能戰鬥。武器方框內會顯示所需的電力。\\n\\n點按武器即可供電（已供電的武器會變成白色）。點按「關閉」則會停止供電。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[32]/text()",
+          "target": "用滑鼠左鍵點擊已供電的武器，使其準備就緒，再用左鍵點擊敵艦艙室來指定目標。也可以用快捷鍵1至4選取武器。\\n\\n武器就緒後便會開火。請確認遊戲已解除暫停（按空白鍵或滑鼠中鍵）。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[33]/text()",
+          "target": "武器現在已供電。再點按一次武器，使其準備就緒，接著點按敵艦艙室來指定目標。\\n\\n武器就緒後便會開火。請確認遊戲已解除暫停（以右下角按鈕切換）。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[34]/text()",
+          "target": "糟了！你的雙發雷射無法突破海盜的2層護盾，不過幸好對方也無法突破你的護盾。\\n\\n（注意：護盾系統每供電2格，就能多產生1層護盾。）"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[35]/text()",
+          "target": "阿提米絲飛彈已自動裝入空的武器欄位。發射時會消耗庫存的飛彈，但飛彈能穿透敵方所有護盾。\\n\\n用飛彈破壞敵方護盾系統，之後雷射也能突破防護。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[36]/text()",
+          "target": "你會注意到，敵方系統受損時圖示會變成橘色，完全損壞時則變成紅色。\\n\\n持續攻擊紅色系統，不會對該系統造成額外傷害，但仍會傷害敵艦船體。將船體耐久度降至零，敵艦就會爆炸。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[37]/text()",
+          "target": "如果忘了敵方各系統圖示的意思，可以將滑鼠移到目標框底部的綠色符號上查看。\\n\\n請謹慎選擇目標，武器和護盾通常是不錯的選擇。現在擊敗海盜吧！"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[38]/text()",
+          "target": "如果忘了敵方各系統圖示的意思，可以用手指長按目標框底部的綠色符號查看。\\n\\n請謹慎選擇目標，武器和護盾通常是不錯的選擇。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[39]/text()",
+          "target": "武器或無人機的對應系統沒有空位時，新取得的裝備會放進貨艙。\\n\\n用滑鼠左鍵點擊船艦資訊按鈕，來裝備新武器。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[40]/text()",
+          "target": "武器或無人機的對應系統沒有空位時，新取得的裝備會放進貨艙。\\n\\n點按船艦資訊按鈕，來裝備新武器。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[41]/text()",
+          "target": "這是裝備畫面。將滑鼠移到武器、無人機或強化配件上，即可查看詳細資訊。\\n\\n按住新的戰戟光束，拖到阿提米絲飛彈上，將兩者交換。接著按「確定」。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[42]/text()",
+          "target": "這是裝備畫面。點按武器、無人機或強化配件，即可查看詳細資訊。\\n\\n按住新的戰戟光束，拖到阿提米絲飛彈上，將兩者交換。接著點按「確定」。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[43]/text()",
+          "target": "糟糕，武器系統的升級程度還不夠，最多只能提供2格電力，無法支援需要3格電力的新武器。\\n\\n再次開啟船艦畫面，來解決這個問題。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[44]/text()",
+          "target": "這是升級畫面。你可以查看各系統的詳細資訊，並花費廢料進行升級。\\n\\n也可以在選單底部升級反應爐，這對維持所有設備的充足供電非常重要。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[46]/text()",
+          "target": "點按武器系統將其選取，再點按右側的「升級」按鈕，花費廢料強化系統。\\n\\n完成後點按「確定」，關閉升級畫面。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[47]/text()",
+          "target": "現在為新武器供電。\\n\\n你可能需要停止供電給另一把武器，才有足夠電力（按滑鼠右鍵可停止武器供電）。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[48]/text()",
+          "target": "現在為新武器供電。\\n\\n你可能需要停止供電給另一把武器，才有足夠電力（點按「關閉」可停止武器供電）。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[49]/text()",
+          "target": "最後一個提示：你可以在武器系統工具列上按住武器拖曳，重新排列順序。\\n\\n武器系統受損時，武器會依這個順序從右至左停止供電。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[50]/text()",
+          "target": "最後一個提示：你可以在武器系統工具列上按住武器拖曳，重新排列順序。\\n\\n武器系統受損時，武器會依這個順序從上至下停止供電。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[51]/text()",
+          "target": "基本教學到此結束。祝你一路順利。\\n\\n按「繼續」離開本教學。"
+        },
+        {
+          "id": "data/text_tutorial.xml#/FTL[1]/text[52]/text()",
+          "target": "基本教學到此結束。祝你一路順利。\\n\\n點按「繼續」離開本教學。"
+        }
+      ],
+      "semantic001CorrectionReview": {
+        "job": "author-zh-TW-004",
+        "model": "gpt-6.1-sol",
+        "reasoningEffort": "high",
+        "changedIds": [
+          "data/text_misc.xml#/FTL[1]/text[433]/text()"
+        ],
+        "reviewed": true,
+        "reasons": [
+          "低落 normally describes morale, mood or decline and is unnatural for the available-power level in this short warning. 太低 directly preserves POWER TOO LOW and its three-line control structure. No power threshold or behavior changes."
+        ],
+        "contract": "Only complete display fields change; exact choice/branch/load/adapter identities and late reveals remain unchanged. The complete group was actually read in semantic-001. Static author review only; independent acceptance pending; runtime not-run."
+      }
+    },
+    {
+      "id": "ftl-slug-hiss",
+      "reviewed": true,
+      "understandingAndEffect": "Slug dialogue has a recognizable soft hiss, rendered with short 嘶 at readable dialogue pauses. Narration remains ordinary Chinese. Source lines with no elongated s are not mechanically decorated. The legacy hiss-only display is a long hiss, not a lookup key. Boss diagnostic ssss and Fsss preserve the hiss and the opaque F prefix without inventing weapon information.",
+      "identityAndAdapterContract": "All 135 units are bound, including overlap with moon feedback and dynamic lines. Batches 016–017 read all pending sources, the 27 registry dependency roots and the 20 additional direct memberships of pending IDs. The BOARDERS_PIRATE textList label and event IDs are unchanged; its display value becomes a hiss. Station infection, cargo and boarder branches remain in the group because the source registry's named loads include them. Slug repairs retain 10 hull for 50 scrap, and the choose-death escape offer retains 35 scrap. Status-clear targets remain system-specific. Names use 奈茲船長, 黑渡鴉號 and 斯洛克諾格.",
+      "positiveAcceptance": "Static author check: moon dialogue, merchant bargaining, surrender and rescue speech share the short hiss convention without making whole sentences unreadable. Fake-store goods can genuinely appear on one branch; sabotage is disclosed only on the bad branches. The powerless weapon outcome, boarding outcome, fuel payment and scrap payment remain distinct.",
+      "negativeAcceptance": "Static author check: the long hiss is not silently deleted as unreachable NOLOC text; F is not expanded into invented content. No narrator or unrelated scientist is given a Slug accent. Merchant betrayal is not announced before its source reveal. The terminal statement in a non-hissing source is not arbitrarily expanded into a lisp.",
+      "runtimeStatus": "not-run; legacy reachability unknown, CJK rendering and audible reader interpretation unverified in game",
+      "targetRows": [
+        {
+          "id": "data/blueprints.xml#/FTL[1]/weaponBlueprint[1]/desc[1]/text()",
+          "target": "嘶嘶嘶嘶"
+        },
+        {
+          "id": "data/blueprints.xml#/FTL[1]/weaponBlueprint[1]/tooltip[1]/text()",
+          "target": "F嘶嘶嘶"
+        },
+        {
+          "id": "data/events_pirate.xml#/FTL[1]/textList[7]/text[1]/text()",
+          "target": "嘶嘶嘶嘶嘶嘶嘶嘶嘶嘶嘶嘶嘶嘶嘶嘶嘶"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[433]/text()",
+          "target": "在躍遷離開這座敵對太空站之前，你的感測器都無法使用。不過，還是先處理這些入侵者吧！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[434]/text()",
+          "target": "（駭入系統）反制遠端駭入。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[435]/text()",
+          "target": "駭入系統自動反制了這次數位攻擊。感測器閃爍著恢復運作，你準備迎戰入侵者。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[436]/text()",
+          "target": "感測器突然關閉前，你瞥見太空站傳來一個奇怪的訊號。正當你發現感測器遭到干擾，便聽見敵人傳送到船上的聲音。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[549]/text()",
+          "target": "奈茲的臉痛苦地扭曲著，承認自己輸了：「嘶……你手下竟有這種實力，我們根本不可能打贏你。拿去吧，讓我們羞愧地離開。」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[553]/text()",
+          "target": "「原來如此，嘶……不過這事可由不得你！」他們逼近並發動攻擊。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[556]/text()",
+          "target": "「我聽說過你，得親眼看看你是不是像傳聞中那麼危險，嘶……我要向你挑戰！」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[557]/text()",
+          "target": "剛躍遷抵達，你立刻看見一艘氣派的蛞蝓族海盜船，船側漆著「黑渡鴉號」。對方向你呼叫：「你好，嘶……我是令人聞風喪膽的海盜，奈茲船長。你一定怕得要命吧？你聽過我的大名……對吧？」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[861]/text()",
+          "target": "你派反人員無人機探索太空站，結果令人不安……似乎有什麼東西讓科學家和守衛彼此撕成了碎片。擔心有傳染的風險，你將無人機留在太空站。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[862]/text()",
+          "target": "無人機一進入太空站，立刻遭到發狂的科學家和守衛圍攻。它最後被暴徒撕成碎片，卻替你爭取到足夠的時間脫離太空站，逃往空曠的太空。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[863]/text()",
+          "target": "反人員無人機上的攝影機傳回一片混亂的景象。不見任何人影，船內卻明顯留有不久前戰鬥的痕跡。你指示無人機帶回一些有用的物資，再行離開。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[864]/text()",
+          "target": "裡面滿是激烈搏鬥的痕跡；科學家們倒斃在原地，屍體被殘忍地肢解。你抓起門旁桌上幾個研究用的無人機零件，迅速離開。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[865]/text()",
+          "target": "準備戰鬥！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[866]/text()",
+          "target": "（醫療艙）讓進階醫療艙分析他們的狀況。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[867]/text()",
+          "target": "你一邊抵擋他們，一邊退入醫療艙。進階系統判定，某種外星神經毒素是他們發狂的原因，於是合成解毒劑，釋放到艙室中。過了一段時間，科學家們恢復正常。其中一位自願加入，以報答你的救命之恩。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[868]/text()",
+          "target": "你與太空站對接，看見一個驚慌失措的人拍打著氣閘門。他一進入你的船就癱倒在地，說道：「我的……朋友……他們全瘋了……他們來了！」你遞給他一把爆能槍，轉身便看見一群人正衝向船艦。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[869]/text()",
+          "target": "把這名船員拖回船上，準備戰鬥。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[870]/text()",
+          "target": "你剛回到船上，受傷的同伴就爬起來，尖叫著攻擊你。其他船員措手不及，連連後退，而那些科學家也一路攻上了船。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[871]/text()",
+          "target": "（傳送器）使用傳送器接回船員。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[872]/text()",
+          "target": "你將外勤小隊傳送回船上，脫離太空站。船艦雖然安全了，受感染的船員卻很快陷入瘋狂，發動攻擊。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[873]/text()",
+          "target": "（醫療艙）把這名船員拖回醫療艙。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[874]/text()",
+          "target": "你壓制住這名船員，醫療艙成功阻止船上那種不明神經毒素徹底感染船員。等同伴恢復後，你便準備擊退那些已無藥可救的科學家。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[875]/text()",
+          "target": "（進階醫療艙）讓進階醫療艙分析他們的狀況。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[876]/text()",
+          "target": "你一邊抵擋他們，一邊退入醫療艙。進階系統判定，是某種外星神經毒素讓你的船員發狂，於是合成解毒劑，釋放到船內。過了一段時間，發狂的科學家們恢復正常，其中一位自願幫忙，以報答你的救命之恩。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[877]/text()",
+          "target": "你探索基地時，聽見瘋狂的尖叫聲。小隊撤回船艦，一群武裝科學家緊追在後。其中一名隊員開始咳嗽，倒地抽搐。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[878]/text()",
+          "target": "感測器顯示，雖然大多數人員已死亡，仍有零星的生命跡象。然而，倖存者的生理訊號顯示他們暴力且不穩定。你認為繼續前進，總比冒險接觸剩餘人員來得好。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[879]/text()",
+          "target": "船上似乎有不少人員的遺體，卻偵測不到生命跡象。看來空氣中沒有傳染物，於是船員迅速搜集能回收的物資，再行離開。你只能猜想，這座太空站究竟遭遇了什麼。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[880]/text()",
+          "target": "與太空站對接，進行調查。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[881]/text()",
+          "target": "不要理會。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[882]/text()",
+          "target": "（反人員無人機）使用反人員無人機調查。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[883]/text()",
+          "target": "（生命掃描器）進行進階生命掃描。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[884]/text()",
+          "target": "抵達後，你發現一座小型研究站正在發出求救訊號，卻沒有回應你的呼叫。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[938]/text()",
+          "target": "「看來傳聞是真的，嘶……我認輸，我們不是你的對手。拿去吧，讓我們羞愧地離開。」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[967]/text()",
+          "target": "一艘看似民用的船艦友善地向你呼叫。你靠近時，偵測到傳送器訊號，卻已經太遲……入侵者傳送上船了！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[968]/text()",
+          "target": "一艘嚴重受損的船艦漂浮在信標附近。你收到通訊：「你好！真高興你能過來。你也看到了，我們的船早已風光不再。你的船倒是挺不錯，我想我們現在就接收了。」入侵者傳送上船。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[969]/text()",
+          "target": "你竟然在信標本體上偵測到生命跡象！傳送器訊號發出警告，卻已為時太晚。對方已從信標傳送到你的船上，似乎打算奪取船艦。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[970]/text()",
+          "target": "船艦偵測到附近一顆衛星上傳來微弱的求救訊號。你靠近那塊岩體時，警示燈突然閃爍：敵人從某個隱藏的地點傳送上船了。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[971]/text()",
+          "target": "抵達後，你發現信標附近有個小型叛軍前哨站。你幾乎還來不及下令，一支小隊就傳送到了船上。他們一定早就在等你……"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1908]/text()",
+          "target": "你抵達後，發現自己離恆星極近。一艘海盜船傳來訊息：「真高興你來了；我們的船壞了，都快絕望了……希望你不介意我們拿走你的船。」船上偵測到敵人！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1909]/text()",
+          "target": "裡面似乎裝滿了軍用物資！你取走所有用得上的東西，把其餘的拋出船外。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1910]/text()",
+          "target": "貨物主要是民生用品和衣物，沒有特別有用的東西。你設法搜集了一些廢料。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1911]/text()",
+          "target": "你剛把貨物搬上船，一名海盜便從箱子裡跳出來，說道：「呃……裡面快擠死我了。喔，對了！受死吧！」這聲戰吼剛落，船內便響起此起彼落的破箱聲……"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1912]/text()",
+          "target": "你把貨物搬上船。還沒來得及打開，一艘海盜船便從藏身處現身，衝了過來。同時，貨箱紛紛彈開。船上有入侵者！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1913]/text()",
+          "target": "貨物裡似乎沒有什麼值得注意的東西。你從被毀的船艦上回收了一些廢料。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1914]/text()",
+          "target": "進階感測器穿透了防護屏障，成功掃描貨物。裡面似乎裝滿了軍用物資！你取走所有用得上的東西。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1915]/text()",
+          "target": "摧毀箱子，以免其他船艦受害。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1916]/text()",
+          "target": "你朝箱子開火，將它們打碎，海盜們四散飄入空曠的太空。一艘海盜船突然現身，傳來訊息：「你會付出代價！」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1917]/text()",
+          "target": "不要理會，準備躍遷。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1918]/text()",
+          "target": "進階感測器在貨物中捕捉到微弱的生命訊號。那些生物似乎帶著武器。這看來是海盜策劃的伏擊。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1919]/text()",
+          "target": "搬上船。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1920]/text()",
+          "target": "不要理會，看起來很可疑。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1921]/text()",
+          "target": "你不去碰那些貨物，準備躍遷。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1922]/text()",
+          "target": "（進階感測器）對箱子進行進階掃描。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1923]/text()",
+          "target": "（遠程掃描器）對箱子進行進階掃描。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1924]/text()",
+          "target": "在距離信標不遠的地方，你偵測到一艘被毀的貨船，完好無損的貨物散落在附近。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1984]/text()",
+          "target": "你躍遷進入星系時，一艘海盜船朝你逼近。他們拒絕所有呼叫。準備戰鬥。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1985]/text()",
+          "target": "抵達星系後不久，一艘小型巡洋艦呼叫你。「真幸運，居然在這裡碰上。沒有私人恩怨，不過你有我們需要的情報！」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1986]/text()",
+          "target": "起初，你似乎抵達了一個空蕩蕩的星系，卻有艘船從行星後方出現並呼叫你：「哈哈！我是令人聞風喪膽的海盜 Tuco，準備受死吧！」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1987]/text()",
+          "target": "信標旁唯一的另一艘船向你傳訊：「等了好幾個月，終於有人掉進我們的陷阱了！」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1988]/text()",
+          "target": "你幾乎還來不及察覺躍遷已完成，船上就響起警告：一艘武器已就緒的船正向你逼近。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2333]/text()",
+          "target": "海盜躍遷離開，去尋找更弱的目標。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2340]/text()",
+          "target": "敵方船員全數死亡後，你迅速關閉對方的駭入模組，系統恢復正常。你拆取了船上的物資。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2341]/text()",
+          "target": "蛞蝓族船艦解體，駭入模組也隨之被毀。你搜集了能回收的物資。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2346]/text()",
+          "target": "敵方船員全數死亡後，你迅速關閉對方的駭入模組，各系統恢復正常。你拆取了船上的物資。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2347]/text()",
+          "target": "蛞蝓族船艦解體，你的各系統恢復正常。你搜集了能回收的物資。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2350]/text()",
+          "target": "敵方船員全數死亡後，你迅速關閉對方的駭入模組，護盾恢復正常。你拆取了船上的物資。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2351]/text()",
+          "target": "蛞蝓族船艦解體，你的護盾恢復正常。你搜集了能回收的物資。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2352]/text()",
+          "target": "敵方船員全數死亡後，你迅速關閉對方的駭入模組，武器系統恢復正常。你拆取了船上的物資。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2353]/text()",
+          "target": "蛞蝓族船艦解體，你的武器系統恢復正常。你搜集了能回收的物資。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2399]/text()",
+          "target": "海盜躍遷逃走了。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2404]/text()",
+          "target": "海盜船受損太重，無法追擊，你趕在蛞蝓族躍遷前追上了他們。「啊，當然，嘶……我們怎麼會沒分給你說好的戰利品就離開呢？」他們交出一筆可觀的收益後便啟程了。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2452]/text()",
+          "target": "擊敗螳螂族後，你聯絡上虛弱的蛞蝓族船艦。「你看，嘶……」對方開口說，「我們非常感激，不過，就是說，我們目前沒有可變現的資產能拿來報答你。」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2456]/text()",
+          "target": "擊敗螳螂族後，你聯絡上虛弱的蛞蝓族船艦。「你看，嘶……」對方開口說，「我們非常感激，不過，就是說，我們目前沒有可變現的資產能拿來報答你。」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2524]/text()",
+          "target": "護盾。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2525]/text()",
+          "target": "「那就好！」你的護盾電力突然下降，對方衝了過來。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2526]/text()",
+          "target": "氧氣。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2527]/text()",
+          "target": "「竟有生物選擇窒息而死，嘶……我又有什麼資格評斷呢……」你的維生設備遭到破壞，對方逼近並發動攻擊。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2528]/text()",
+          "target": "武器。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2529]/text()",
+          "target": "「你坦然赴死的態度，幾乎令人佩服，嘶……幾乎。」武器系統偵測到駭入模組。你幾乎還來不及反應，對方就發動了攻擊。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2530]/text()",
+          "target": "提出支付35廢料，請對方放過你。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2531]/text()",
+          "target": "「我今天確實很大方，嘶……」他們拿走廢料後離開。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2532]/text()",
+          "target": "（駭入系統）反制一切駭入企圖。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2533]/text()",
+          "target": "「沉默可保護不了你，嘶……我自己選好了……等等。怎麼不管用？」你切斷通訊，逼近並發動攻擊。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2534]/text()",
+          "target": "一艘守衛太空站、看來很危險的船艦立刻向你呼叫。「我今天心情好，嘶……就讓你自己選個死法吧。護盾、氧氣、武器，你最不喜歡哪個？」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2538]/text()",
+          "target": "「好吧……沒耐心的外星人，嘶……」你準備躍遷。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2539]/text()",
+          "target": "你準備離開，卻注意到船內有異響。看來商人一直在拖延時間，好讓他們駭入你的系統。你才剛來得及下令進入紅色警戒，一艘軍艦就穿過雲霧，意圖將你摧毀！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2540]/text()",
+          "target": "「太好了。讓我帶你看看貨品，嘶……難得遇到有耐心的外星人，這些免費燃料也送你吧。」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2541]/text()",
+          "target": "「我們談話時，我的手下擅自停用了你的武器，免得我們完成這筆……交易時……節外生枝，嘶……」你突然偵測到多個武器鎖定訊號，自己的武器卻毫無反應。快離開這裡！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2542]/text()",
+          "target": "「謝謝。能否再幫我一個忙，嘶……請安靜地去死。」船內突然響起槍聲。他一定一直在拖延時間，好讓同夥登船！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2543]/text()",
+          "target": "婉拒。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2544]/text()",
+          "target": "「好吧……那我們就在這裡等，嘶……」你小心地拉開兩船距離，準備躍遷。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2545]/text()",
+          "target": "沒問題。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2546]/text()",
+          "target": "算了。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2547]/text()",
+          "target": "了解。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2548]/text()",
+          "target": "「售出後的商品損壞，我們概不負責，嘶……我們不提供保險，也沒有客服。沒問題吧？」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2549]/text()",
+          "target": "「好吧……不是每個人都懂得把握便宜，嘶……」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2550]/text()",
+          "target": "（蛞蝓族船員）我方蛞蝓族感應到有人在船上。進行調查。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2551]/text()",
+          "target": "看來商人一直在拖延時間，好讓人傳送上船。你在那人完成任務前逮到他，他隨即傳送逃走。你立刻準備戰鬥。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2552]/text()",
+          "target": "繼續。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2553]/text()",
+          "target": "「首先，嘶……不接受以物易物、優惠券或退款。貨物售出，概不退換。明白嗎？」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2554]/text()",
+          "target": "要求看看貨品。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2555]/text()",
+          "target": "「先別急，嘶……我得先說明交易的幾項基本規則。現在世道險惡，是吧？」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2556]/text()",
+          "target": "一艘蛞蝓族運輸船停在信標附近，旁邊有軍艦護衛。對方傳來訊息：「我們等客人等好久了，嘶……想看看我們的貨品嗎？」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2561]/text()",
+          "target": "「啊，同行啊。我們可以修復10點損傷，收你50廢料，嘶……」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2562]/text()",
+          "target": "通訊切斷前，你聽見一句：「他們不上當。乾脆殺光船員，我們就能拆取……嘶……」看來不打一場是走不了了。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2568]/text()",
+          "target": "你交出燃料，對方便放開你的船。「記得向朋友推薦我們，嘶……！」他們的移動太空站滑入雲霧中。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2570]/text()",
+          "target": "「真遺憾，嘶……」他按下一個按鈕，一陣爆炸震撼了船艦。他們一定在「維修」時放了炸彈！準備戰鬥！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2571]/text()",
+          "target": "「很高興你喜歡我們的服務，嘶……拿些燃料當報酬，應該很合適吧？」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2573]/text()",
+          "target": "你交出廢料，對方便放開你的船。「記得向朋友推薦我們，嘶……！」他們的移動太空站滑入雲霧中。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2576]/text()",
+          "target": "「很高興你喜歡我們的服務，嘶……現在該付款了。為確保你配合，我們擅自在你的武器系統上裝了限制器。」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2578]/text()",
+          "target": "「真可惜！如今信任可是稀有商品，嘶……」你準備躍遷。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2581]/text()",
+          "target": "抵達後，你發現一座小型蛞蝓族維修站。「你好啊，旅人，嘶……要修一修嗎？我們很輕鬆就能幫你補好部分損傷。」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2599]/text()",
+          "target": "看見你朝藏寶處前進，蛞蝓族艦長向你呼叫：「愚蠢的外星人，一點都不懂賺錢。祝你好運，嘶……」他們躍遷離開，留下你獨自面對海盜！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2600]/text()",
+          "target": "第一艘船突然陷入火海，其餘蛞蝓族急忙來電：「我們建議你牽制海盜船，我們去取財物，嘶……五五分帳。」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2621]/text()",
+          "target": "蛞蝓族艦長向你呼叫：「誤會！只是個誤會，嘶……我們當然付得起！你看，強化配件已經送過去了。」你放他們一條生路。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2627]/text()",
+          "target": "求救訊號似乎來自一艘蛞蝓族船艦，在空曠太空遭到螳螂族掠奪船攔截。對方透過緊急頻道聯絡你：「求求你，救救我們，嘶……我們願意獻上所有東西！」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2638]/text()",
+          "target": "「這答覆嘶……不正確。」而且，我趁你不夠機警，傳送到你船上偷了你的東西！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2644]/text()",
+          "target": "你緩緩靠近時，一名被困在衛星表面的蛞蝓族聯絡了你。「我說嘶，只要你能回答這個簡單的問題嘶，我就加入你的船員。這裡的軌道上總共有幾顆衛星？」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2649]/text()",
+          "target": "「這答覆嘶……正確。你真讓我吃驚嘶。是人類，對吧？是嘶……我們可以當夥伴。」蛞蝓族傳送上船，加入了你的船員！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2656]/text()",
+          "target": "你啟動超光速引擎，蛞蝓族立刻急切地懇求：「拜託，我看出你是位精明的艦長，嘶……優勢在你手上。好吧，我加入你的船員——只求你帶我離開這塊石頭！」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2658]/text()",
+          "target": "「看得出你是位明智的艦長，嘶……這趟冒險一定很有趣。」斯洛克諾格把廢料塞進皮膚皺褶深處，加入了你的船員。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2660]/text()",
+          "target": "你在附近的衛星上偵測到生命跡象——一名蛞蝓族孤零零地受困於地表。「啊，等了這麼久，終於有智慧生物了，嘶……我是斯洛克諾格，四處尋找冒險的流浪英雄。只要一點小錢，你就能雇用我。」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2681]/text()",
+          "target": "你找到發出求救訊號的蛞蝓族船艦，與對方聯絡。「啊，是的，嘶……我們的製氧設備出了問題。也許你的船員能幫忙修理？」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2690]/text()",
+          "target": "一名蛞蝓族艦長向你呼叫，不請自來地登上你的船，拿出一瓶黏稠的東西。「那麼，慷慨的艦長，嘶……請務必與我共飲，為我們的同盟乾杯！」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2693]/text()",
+          "target": "「給你！我們有很多燃料！全拿去吧，嘶……！」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2695]/text()",
+          "target": "「拿去，放過我們，嘶……」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2698]/text()",
+          "target": "「你贏了，嘶……願意收下我們的庫存，換我們一條命嗎？」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2716]/text()",
+          "target": "你問他們要把武器運去哪裡。「告訴你的話，我們多半還是會死，嘶……唉，算了。」他們交給你一座原型巡洋艦移動建造平台的座標。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2718]/text()",
+          "target": "「這是我們正在運送的新研發武器，拿去吧，嘶……我們把它交出去，他們肯定不會高興的……」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2720]/text()",
+          "target": "「你贏了，嘶……願意收下我們的庫存，換我們一條命嗎？」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2729]/text()",
+          "target": "一艘蛞蝓族客船向你呼叫：「求求你們，尊貴的外星殿下，嘶……我們手無寸鐵，只是來尋求庇護。」你小心地靠近，武器立刻從對方船體中彈出！"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[3]/text()",
+          "target": "繼續……"
+        }
+      ]
+    },
+    {
+      "id": "ftl-names-wordplay",
+      "reviewed": true,
+      "understandingAndEffect": "All 406 name, achievement, ship and related description units are authored. Approved named ships and characters use the glossary. Achievement wordplay is adapted into concise Chinese while retaining the required action, quantities, exclusivity and difficulty conditions. Kickstarter credited names/handles and ambiguous romanized Asian names are deliberately retained with individual reasons, not treated as untranslated fallback.",
+      "identityAndAdapterContract": "Batches 010–012 plus previous named special units were read and edited against English. Achievement XML and bounded ship blueprint display/crew/weapon/augment context were inspected. English-only name-list evidence establishes donor credit names. DA-SR 12 and Simo-H retain their exact stylized identifiers. No technical blueprint, achievement ID, unlock condition, ship class binding or credited spelling is changed. Read-scope-note.json records an accidental multilingual context exposure; those translations were not used as sources.",
+      "positiveAcceptance": "Static author check: ship labels agree with glossary terms and their own descriptions; numerical and negative achievement requirements are still stated, including single-run and weapon restrictions. Full and short credit-name forms retain the supplied credit spelling. The seven retained romanized names avoid inventing original Chinese characters.",
+      "negativeAcceptance": "Static author check: names do not assign an unstated gender, reveal an anonymous speaker, or translate a donor handle as ordinary prose. A humorous title does not replace or weaken its achievement requirement. No inaccessible/test display unit is omitted. Individual unchanged reasons live in unchanged-justifications.json.",
+      "runtimeStatus": "not-run; names, achievement display, unlock behavior, font coverage and fit unverified",
+      "targetRows": [
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[1]/text()",
+          "target": "柯比"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[2]/text()",
+          "target": "Ma Fan"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[3]/text()",
+          "target": "喬恩"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[4]/text()",
+          "target": "比約恩"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[5]/text()",
+          "target": "賈斯汀"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[6]/text()",
+          "target": "麥特"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[7]/text()",
+          "target": "歐尼"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[8]/text()",
+          "target": "傑克"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[9]/text()",
+          "target": "馬庫斯"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[10]/text()",
+          "target": "阿德南"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[11]/text()",
+          "target": "赫克托"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[12]/text()",
+          "target": "Liu Jun"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[13]/text()",
+          "target": "荷西"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[14]/text()",
+          "target": "連恩"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[15]/text()",
+          "target": "歐文"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[16]/text()",
+          "target": "馬克爾"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[17]/text()",
+          "target": "奈森"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[18]/text()",
+          "target": "托馬斯"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[19]/text()",
+          "target": "菲利普"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[20]/text()",
+          "target": "尼古拉"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[21]/text()",
+          "target": "馬克西姆"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[22]/text()",
+          "target": "阿爾喬姆"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[23]/text()",
+          "target": "米哈伊爾"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[24]/text()",
+          "target": "Tai Yi"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[25]/text()",
+          "target": "Junpeng"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[26]/text()",
+          "target": "史蒂芬"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[27]/text()",
+          "target": "費里"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[28]/text()",
+          "target": "塞姆"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[29]/text()",
+          "target": "Tee Lek"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[30]/text()",
+          "target": "馬修"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[31]/text()",
+          "target": "金恩"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[32]/text()",
+          "target": "葛拉芬"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[33]/text()",
+          "target": "赫茲"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[34]/text()",
+          "target": "阿崔尤"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[35]/text()",
+          "target": "布萊恩"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[36]/text()",
+          "target": "札斯"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[1]/name[37]/text()",
+          "target": "畢格比"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[2]/name[1]/text()",
+          "target": "提登"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[2]/name[2]/text()",
+          "target": "蕾拉"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[2]/name[3]/text()",
+          "target": "吉兒"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[2]/name[4]/text()",
+          "target": "艾莉森"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[2]/name[5]/text()",
+          "target": "蕾克西"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[2]/name[6]/text()",
+          "target": "Aki"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[2]/name[7]/text()",
+          "target": "瑪莉亞"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[2]/name[8]/text()",
+          "target": "蘿倫"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[2]/name[9]/text()",
+          "target": "伊莉莎白"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[2]/name[10]/text()",
+          "target": "娜齊雅"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[2]/name[11]/text()",
+          "target": "艾蜜莉"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[2]/name[12]/text()",
+          "target": "薇蘿"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[2]/name[13]/text()",
+          "target": "Xin Xin"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[2]/name[14]/text()",
+          "target": "費莉西蒂"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[2]/name[15]/text()",
+          "target": "愛麗兒"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[2]/name[16]/text()",
+          "target": "艾莎"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[2]/name[17]/text()",
+          "target": "瑪儂"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[2]/name[18]/text()",
+          "target": "艾瑪"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[2]/name[19]/text()",
+          "target": "蘇菲亞"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[2]/name[20]/text()",
+          "target": "蕾貝卡"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[2]/name[21]/text()",
+          "target": "莉珊德拉"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[2]/name[22]/text()",
+          "target": "皮帕盧克"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[2]/name[23]/text()",
+          "target": "拉娜"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[2]/name[24]/text()",
+          "target": "諾艾米"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[2]/name[25]/text()",
+          "target": "瓦萊莉雅"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[2]/name[26]/text()",
+          "target": "葛蕾西"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[3]/name[1]/text()",
+          "target": "Beth"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[3]/name[2]/text()",
+          "target": "Debbie"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[3]/name[3]/text()",
+          "target": "Kara"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[1]/text()",
+          "target": "Alex Rigopulos"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[2]/@short",
+          "target": "Mort"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[2]/text()",
+          "target": "Mortraven"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[3]/text()",
+          "target": "Notch"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[4]/text()",
+          "target": "Steven"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[5]/@short",
+          "target": "WaiShing"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[5]/text()",
+          "target": "Wai-Shing"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[6]/text()",
+          "target": "Kadreal"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[7]/text()",
+          "target": "Starger"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[8]/text()",
+          "target": "Andrew Fenn"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[9]/text()",
+          "target": "Mr Buga"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[10]/text()",
+          "target": "Borman"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[11]/text()",
+          "target": "Scott Kletzkin"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[12]/text()",
+          "target": "Fleischy"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[13]/text()",
+          "target": "Joel"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[14]/text()",
+          "target": "Shelton"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[15]/text()",
+          "target": "Tach"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[16]/text()",
+          "target": "Logan Johnson"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[17]/text()",
+          "target": "Enzo Martin"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[18]/text()",
+          "target": "Jax"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[19]/text()",
+          "target": "Jeff Baars"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[20]/text()",
+          "target": "Ohm"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[21]/text()",
+          "target": "Ihlay Caris"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[22]/text()",
+          "target": "Gumpo"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[23]/text()",
+          "target": "Zerimar"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[24]/text()",
+          "target": "Bomfy M"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[25]/text()",
+          "target": "Nekose"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[26]/text()",
+          "target": "Scoops"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[27]/text()",
+          "target": "Remo"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[28]/text()",
+          "target": "Berko"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[29]/text()",
+          "target": "Jorlack"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[30]/text()",
+          "target": "Hassifa"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[31]/@short",
+          "target": "Magmar"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[31]/text()",
+          "target": "Magmaros"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[32]/text()",
+          "target": "Butters"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[33]/text()",
+          "target": "Josh Cubbin"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[34]/text()",
+          "target": "Vitas Varnas"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[35]/text()",
+          "target": "Monsvik"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[36]/text()",
+          "target": "Grozoly"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[37]/text()",
+          "target": "Sean O'Regan"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[38]/text()",
+          "target": "Tom Banks"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[39]/text()",
+          "target": "Nikmi"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[40]/text()",
+          "target": "Mullett"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[41]/text()",
+          "target": "Vivimord"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[42]/text()",
+          "target": "Craig Dolan"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[43]/text()",
+          "target": "Dre Kozar"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[44]/text()",
+          "target": "Nick Lanng"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[45]/text()",
+          "target": "Giles"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[46]/text()",
+          "target": "CY Heng"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[47]/@short",
+          "target": "Narth"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[47]/text()",
+          "target": "Narthollis"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[48]/@short",
+          "target": "Schultze"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[48]/text()",
+          "target": "Norwyn Schultze"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[49]/@short",
+          "target": "Chriz"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[49]/text()",
+          "target": "Christoph Z"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[50]/text()",
+          "target": "Bruce Geryk"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[51]/text()",
+          "target": "Chris Phillips"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[52]/text()",
+          "target": "Mikael Olofsson"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[53]/text()",
+          "target": "James Pomeroy"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[54]/text()",
+          "target": "Mike Weston"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[55]/text()",
+          "target": "Jason Bovee"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[56]/text()",
+          "target": "Xemu"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[57]/text()",
+          "target": "Nick Breckon"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[58]/text()",
+          "target": "Kapalka"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[59]/text()",
+          "target": "Stick"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[60]/text()",
+          "target": "Roper"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[61]/@short",
+          "target": "Frederic"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[61]/text()",
+          "target": "Frederick"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[62]/text()",
+          "target": "Henrik Aasted"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[63]/text()",
+          "target": "Firedihm"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[64]/text()",
+          "target": "Triko"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[65]/@short",
+          "target": "Mara"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[65]/text()",
+          "target": "Maradine"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[66]/@short",
+          "target": "Swamps"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[66]/text()",
+          "target": "Swampson"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[67]/text()",
+          "target": "Arries"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[68]/text()",
+          "target": "Elnubnub"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[69]/text()",
+          "target": "Ken"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[70]/text()",
+          "target": "Randy Walker"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[71]/text()",
+          "target": "Declan"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[72]/text()",
+          "target": "Luaan Ti"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[73]/text()",
+          "target": "Kirkner"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[74]/text()",
+          "target": "Lombard"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[75]/text()",
+          "target": "Feras"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[76]/text()",
+          "target": "Yeoz"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[77]/text()",
+          "target": "Ryan Maniscalco"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[78]/text()",
+          "target": "GM Faux"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[79]/text()",
+          "target": "O. Williams"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[80]/text()",
+          "target": "Yevon Si"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[81]/text()",
+          "target": "Johnny Maloney"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[82]/text()",
+          "target": "Will"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[83]/text()",
+          "target": "Maxwell"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[84]/text()",
+          "target": "Thomas Bloch"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[85]/text()",
+          "target": "Rynhart"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[86]/text()",
+          "target": "Cremity"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[87]/text()",
+          "target": "AJ Hager"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[88]/text()",
+          "target": "Stephen Eckman"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[89]/text()",
+          "target": "Jan Magne"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[90]/text()",
+          "target": "Jack Shirai"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[91]/text()",
+          "target": "Julian Rafn"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[92]/text()",
+          "target": "Markand"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[93]/text()",
+          "target": "Steven Dengler"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[94]/text()",
+          "target": "Nelis"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[95]/text()",
+          "target": "Chris Malott"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[96]/text()",
+          "target": "Davion"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[97]/text()",
+          "target": "Jon Caldwell"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[98]/text()",
+          "target": "Kusy"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[99]/text()",
+          "target": "Lagardi"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[100]/text()",
+          "target": "Vincent"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[101]/text()",
+          "target": "Kevin Fish"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[102]/text()",
+          "target": "Turing"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[103]/text()",
+          "target": "Stelly"
+        },
+        {
+          "id": "data/names.xml#/FTL[1]/nameList[4]/name[104]/text()",
+          "target": "Teldarin"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[1]/text()",
+          "target": "才剛開始"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[2]/text()",
+          "target": "抵達第 5 星區。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[3]/text()",
+          "target": "聯邦基地就在前方"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[4]/text()",
+          "target": "抵達第 8 星區。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[5]/text()",
+          "target": "聯邦的勝利（簡單）"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[6]/text()",
+          "target": "在簡單難度擊敗頭目。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[7]/text()",
+          "target": "聯邦的勝利（普通）"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[8]/text()",
+          "target": "在普通難度擊敗頭目。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[9]/text()",
+          "target": "你的專屬艦隊"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[10]/text()",
+          "target": "解鎖所有可用船艦的 A 型配置。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[11]/text()",
+          "target": "第十條：貪婪永不止息"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[12]/text()",
+          "target": "在所有遊戲中累計收集 10,000 廢料。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[13]/text()",
+          "target": "戰爭霸主"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[14]/text()",
+          "target": "在所有遊玩紀錄中累計擊敗 1000 艘船。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[15]/text()",
+          "target": "我才不需要什麼鬼升級！"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[16]/text()",
+          "target": "不升級任何系統或反應爐，抵達第 5 星區。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[17]/text()",
+          "target": "和平主義之旅，出發！"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[18]/text()",
+          "target": "不開一槍、不使用攻擊型無人機，也不進行傳送，抵達第 5 星區。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[19]/text()",
+          "target": "靠一片機翼和一聲祈禱"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[20]/text()",
+          "target": "不在商店維修，抵達第 5 星區。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[21]/text()",
+          "target": "彈道恐懼症"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[22]/text()",
+          "target": "不使用飛彈或炸彈，抵達第 8 星區。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[23]/text()",
+          "target": "科技恐懼症"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[24]/text()",
+          "target": "不使用無人機，抵達第 8 星區。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[25]/text()",
+          "target": "就地取材"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[26]/text()",
+          "target": "不在商店購物，抵達第 8 星區（可以維修）。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[27]/text()",
+          "target": "這裡沒有紅衫砲灰"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[28]/text()",
+          "target": "不損失任何船員，抵達第 8 星區。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[29]/text()",
+          "target": "有些人就是喜歡看船燃燒"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[30]/text()",
+          "target": "燒個精光"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[31]/text()",
+          "target": "讓一艘敵艦的每一格同時起火。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[32]/text()",
+          "target": "天文級的低機率"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[33]/text()",
+          "target": "在引擎升至最高級且完全供電的情況下，連續 5 發攻擊都未能閃避。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[34]/text()",
+          "target": "他們連反應都來不及"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[35]/text()",
+          "target": "使用武器預點火器強化配件，在敵艦開出第一槍之前，以一輪齊射將其摧毀。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[36]/text()",
+          "target": "登艦目標執行成功"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[37]/text()",
+          "target": "讓單一登艦無人機在同一艘船上殺死 4 名船員。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[38]/text()",
+          "target": "值得信賴的自動駕駛"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[39]/text()",
+          "target": "在己方全體船員都登上敵艦的情況下，擊敗該敵艦。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[40]/text()",
+          "target": "切片切丁"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[41]/text()",
+          "target": "在不到 5 秒內，以至少一道光束命中一艘船的每個房間。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[42]/text()",
+          "target": "窒息致勝"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[43]/text()",
+          "target": "耗盡一艘非自動化敵對船艦的氧氣（整體含氧量低於百分之 5）。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[44]/text()",
+          "target": "團結的聯邦"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[45]/text()",
+          "target": "在紅隼巡洋艦上同時擁有六種不同種族的船員。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[46]/text()",
+          "target": "裝備齊全"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[47]/text()",
+          "target": "在紅隼巡洋艦上同時安裝 11 個系統。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[48]/text()",
+          "target": "小船也很硬朗"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[49]/text()",
+          "target": "使用紅隼巡洋艦，在船體僅剩 1 點生命值時，將其完全修復。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[50]/text()",
+          "target": "護盾屹立不搖"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[51]/text()",
+          "target": "在敵艦突破佐爾坦護盾前將其摧毀。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[52]/text()",
+          "target": "艦長，已經全力以赴了！"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[53]/text()",
+          "target": "使用佐爾坦巡洋艦，使各系統的總供電量同時達到 29。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[54]/text()",
+          "target": "人力發電"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[55]/text()",
+          "target": "使用佐爾坦巡洋艦，不升級反應爐，抵達第 5 星區。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[56]/text()",
+          "target": "猛禽出擊"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[57]/text()",
+          "target": "使用匿蹤巡洋艦，在單次匿蹤期間摧毀一艘原本船體完整的船。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[58]/text()",
+          "target": "相位轉移"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[59]/text()",
+          "target": "使用匿蹤巡洋艦，在單次匿蹤期間避開 9 點傷害。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[60]/text()",
+          "target": "戰術航線"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[61]/text()",
+          "target": "使用匿蹤巡洋艦，不躍遷至任何具有環境危害的信標，抵達第 8 星區。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[62]/text()",
+          "target": "機器人戰爭"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[63]/text()",
+          "target": "使用恩吉巡洋艦，讓 3 架無人機同時運作。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[64]/text()",
+          "target": "幾乎不費吹灰之力"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[65]/text()",
+          "target": "使用恩吉巡洋艦，僅靠無人機摧毀一艘敵艦（不使用武器）。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[66]/text()",
+          "target": "砲火……停下來了"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[67]/text()",
+          "target": "使用恩吉巡洋艦，使敵方 4 個系統或子系統同時受到離子作用。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[68]/text()",
+          "target": "這裡是不是有點熱？"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[69]/text()",
+          "target": "使用岩石巡洋艦，讓你的船員在敵艦上殺死一名身處火中的敵人。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[70]/text()",
+          "target": "防禦無人機，防不住也擋不了！"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[71]/text()",
+          "target": "飛彈之雨"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[72]/text()",
+          "target": "使用岩石巡洋艦，僅用飛彈摧毀一艘已部署防禦無人機的敵艦。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[73]/text()",
+          "target": "追溯祖源"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[74]/text()",
+          "target": "使用岩石巡洋艦找到秘密星區。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[75]/text()",
+          "target": "不留俘虜！"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[76]/text()",
+          "target": "使用螳螂巡洋艦，最遲在抵達第 6 星區時殺光 20 艘船的船員。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[77]/text()",
+          "target": "站住，你們這群卑鄙的狗東西！"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[78]/text()",
+          "target": "使用螳螂巡洋艦，在一場戰鬥中殺死 5 名敵方船員，同時不受船體傷害，也不損失任何船員。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[79]/text()",
+          "target": "大逃殺"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[80]/text()",
+          "target": "使用螳螂巡洋艦，讓己方最後一名船員在敵艦上殺死最後一名敵人。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[81]/text()",
+          "target": "我們已就定位！"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[82]/text()",
+          "target": "使用蛞蝓巡洋艦，在感測器無法運作的情況下，看見敵艦每個房間的內部。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[83]/text()",
+          "target": "甜蜜的家"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[84]/text()",
+          "target": "在抵達第 8 星區之前，躍遷至 30 處星雲地點。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[85]/text()",
+          "target": "瓦解射線"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[86]/text()",
+          "target": "使用蛞蝓巡洋艦，以反生物光束的一次射擊殺死 3 名敵方船員。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[87]/text()",
+          "target": "耐心大師"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[88]/text()",
+          "target": "僅用光束火炮摧毀一艘敵艦，同時不受任何船體傷害。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[89]/text()",
+          "target": "外交豁免權"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[90]/text()",
+          "target": "使用聯邦巡洋艦，最遲在抵達第 5 星區時，利用船員選擇 4 次特殊藍色事件選項。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[91]/text()",
+          "target": "火炮大師"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[92]/text()",
+          "target": "使用聯邦巡洋艦，不升級武器系統，抵達第 5 星區。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[93]/text()",
+          "target": "甜蜜的復仇"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[94]/text()",
+          "target": "以水晶復仇強化配件（水晶巡洋艦獨有）產生的碎片摧毀一艘敵艦。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[95]/text()",
+          "target": "無處可逃"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[96]/text()",
+          "target": "使用水晶巡洋艦，以水晶生命體的能力或封鎖炸彈，將 4 名敵方船員困在同一個房間。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[97]/text()",
+          "target": "泰坦之戰"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[98]/text()",
+          "target": "使用水晶巡洋艦摧毀 10 艘岩石族船艦（海盜也算）。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[99]/text()",
+          "target": "進階大師"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[100]/text()",
+          "target": "同時啟用駭入、心靈控制和電池。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[101]/text()",
+          "target": "廢料囤積狂"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[102]/text()",
+          "target": "在船艦倉庫中持有至少 600 廢料。"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[103]/text()",
+          "target": "艙壓流失"
+        },
+        {
+          "id": "data/text_achievements.xml#/FTL[1]/text[104]/text()",
+          "target": "在船內整體含氧量不超過百分之 20 的情況下抵達第 8 星區（從第一次躍遷後開始計算）。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[233]/text()",
+          "target": "克魯奧斯號"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[234]/text()",
+          "target": "拉尼厄斯巡洋艦"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[235]/text()",
+          "target": "鋒利如刀的結構讓拉尼厄斯船艦格外引人注目。這艘巡洋艦經過改裝，可供聯邦其他種族使用。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[236]/text()",
+          "target": "以一支價值不菲的艦隊吸引拉尼厄斯族。除了紅隼巡洋艦之外，再解鎖 4 艘船，即可解鎖此船。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[237]/text()",
+          "target": "伯勞號"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[238]/text()",
+          "target": "拉尼厄斯巡洋艦"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[239]/text()",
+          "target": "拉尼厄斯族的種族能力讓他們成為狹小空間中可怕的戰士。再搭配心靈控制系統，這艘船的戰力不容小覷。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[240]/text()",
+          "target": "完成拉尼厄斯巡洋艦 3 項成就中的 2 項，即可解鎖此船。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[241]/text()",
+          "target": "環面號"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[242]/text()",
+          "target": "恩吉巡洋艦"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[243]/text()",
+          "target": "雖然外觀看來像是一堆勉強拼湊的垃圾，這艘設計精良的船卻能依靠無人機與離子武器作戰。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[244]/text()",
+          "target": "使用紅隼的任一配置抵達第 5 星區，即可解鎖這艘恩吉船。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[245]/text()",
+          "target": "布拉維號"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[246]/text()",
+          "target": "水晶巡洋艦"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[247]/text()",
+          "target": "這艘強大船艦以失落水晶生命體的祕密科技驅動。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[248]/text()",
+          "target": "前往銀河中失落的星區，尋找這艘強大船艦。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[249]/text()",
+          "target": "紅玉髓號"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[250]/text()",
+          "target": "水晶巡洋艦"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[251]/text()",
+          "target": "獨特的種族能力讓水晶生命體非常擅長登艦作戰。這艘船正是為這類突擊小隊打造。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[252]/text()",
+          "target": "完成此巡洋艦 3 項成就中的 2 項，即可解鎖此船。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[253]/text()",
+          "target": "裁決者號"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[254]/text()",
+          "target": "佐爾坦巡洋艦"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[255]/text()",
+          "target": "佐爾坦族先進的護盾科技，讓這艘船在每場戰鬥中都佔有優勢。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[256]/text()",
+          "target": "向佐爾坦族學習：有時外交確實有效。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[257]/text()",
+          "target": "諾特號"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[258]/text()",
+          "target": "佐爾坦巡洋艦"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[259]/text()",
+          "target": "這艘船起始時的護盾系統較弱，必須依賴超級護盾。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[260]/text()",
+          "target": "完成佐爾坦巡洋艦 3 項成就中的 2 項，即可解鎖此船。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[261]/text()",
+          "target": "切倫科夫號"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[262]/text()",
+          "target": "佐爾坦巡洋艦"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[263]/text()",
+          "target": "這艘船的設計者不願花錢買一座像樣的反應爐，轉而依賴佐爾坦族船員與備用電池。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[264]/text()",
+          "target": "啟用進階模式，使用佐爾坦巡洋艦 B 型抵達第 8 星區，即可解鎖此船。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[265]/text()",
+          "target": "渦旋號"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[266]/text()",
+          "target": "恩吉巡洋艦"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[267]/text()",
+          "target": "這艘船人手嚴重不足，得靠無人機維持運作。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[268]/text()",
+          "target": "完成恩吉巡洋艦 3 項成就中的 2 項，即可解鎖此船。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[269]/text()",
+          "target": "四邊形號"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[270]/text()",
+          "target": "恩吉巡洋艦"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[271]/text()",
+          "target": "面對駭入科技的突然興起，恩吉族迅速適應；這艘船就是他們的研究成果。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[272]/text()",
+          "target": "啟用進階模式，使用恩吉巡洋艦 B 型抵達第 8 星區，即可解鎖此船。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[273]/text()",
+          "target": "魚鷹號"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[274]/text()",
+          "target": "聯邦巡洋艦"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[275]/text()",
+          "target": "這艘船搭載聯邦最新科技：能穿透護盾的先進光束武器。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[276]/text()",
+          "target": "傳聞叛軍要塞正在建造先進船艦……"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[277]/text()",
+          "target": "尼索斯號"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[278]/text()",
+          "target": "聯邦巡洋艦"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[279]/text()",
+          "target": "這艘船起始時擁有較高的火炮電力，適合高度倚重光束的打法。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[280]/text()",
+          "target": "完成聯邦巡洋艦 3 項成就中的 2 項，即可解鎖此船。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[281]/text()",
+          "target": "軍艦鳥號"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[282]/text()",
+          "target": "聯邦巡洋艦"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[283]/text()",
+          "target": "配備破片火炮與改良複製艙，只有最不要命的步兵才會選擇搭乘這艘船。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[284]/text()",
+          "target": "啟用進階模式，使用聯邦巡洋艦 B 型抵達第 8 星區，即可解鎖此船。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[285]/text()",
+          "target": "戰艦號"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[286]/text()",
+          "target": "蛞蝓巡洋艦"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[287]/text()",
+          "target": "這艘巡洋艦專為星雲內使用而設計，沒有感測器，改以蛞蝓族的詭計與機智應敵。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[288]/text()",
+          "target": "某艘蛞蝓船肯定知道這艘先進巡洋艦的消息。或許你可以「說服」他們透露。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[289]/text()",
+          "target": "風暴行者號"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[290]/text()",
+          "target": "蛞蝓巡洋艦"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[291]/text()",
+          "target": "這艘登艦作戰船沒有醫療設施，必須妥善管理爆炸物，才能讓船員活下來。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[292]/text()",
+          "target": "完成蛞蝓巡洋艦 3 項成就中的 2 項，即可解鎖此船。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[293]/text()",
+          "target": "阿里奧利馬克斯號"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[294]/text()",
+          "target": "蛞蝓巡洋艦"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[295]/text()",
+          "target": "蛞蝓族往往擅長誤導與操弄。這艘船配備駭入及心靈控制系統，充分發揮了這項特長。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[296]/text()",
+          "target": "啟用進階模式，使用蛞蝓巡洋艦 B 型抵達第 8 星區，即可解鎖此船。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[297]/text()",
+          "target": "紅隼號"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[298]/text()",
+          "target": "紅隼巡洋艦"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[299]/text()",
+          "target": "這個艦級多年前就已自聯邦退役。經過多次改裝與更新，這艘經典船艦已準備重返戰場。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[300]/text()",
+          "target": "紅尾號"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[301]/text()",
+          "target": "紅隼巡洋艦"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[302]/text()",
+          "target": "這艘改裝紅隼級船艦出自一名雷射武器愛好者之手。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[303]/text()",
+          "target": "完成紅隼巡洋艦 3 項成就中的 2 項，即可解鎖此船。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[304]/text()",
+          "target": "燕子號"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[305]/text()",
+          "target": "紅隼巡洋艦"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[306]/text()",
+          "target": "海盜改造了這個型號，以運用新發現的科技。它能複製死去的船員，並使敵人暈眩。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[307]/text()",
+          "target": "啟用進階模式，使用紅隼巡洋艦 B 型抵達第 8 星區，即可解鎖此船。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[308]/text()",
+          "target": "希拉毒蜥號"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[309]/text()",
+          "target": "螳螂巡洋艦"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[310]/text()",
+          "target": "這艘戰艦的設計旨在強化船員執行近戰任務的能力。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[311]/text()",
+          "target": "這艘船屬於知名螳螂族盜賊卡札克普勒斯基利克。你得「說服」他幫忙。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[312]/text()",
+          "target": "巴西利斯克號"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[313]/text()",
+          "target": "螳螂巡洋艦"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[314]/text()",
+          "target": "這艘戰艦適合派出大批登艦小隊，同時維持強大的防禦。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[315]/text()",
+          "target": "完成螳螂巡洋艦 3 項成就中的 2 項，即可解鎖此船。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[316]/text()",
+          "target": "忒修斯號"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[317]/text()",
+          "target": "螳螂巡洋艦"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[318]/text()",
+          "target": "這艘船擁有大型傳送器與專門阻礙敵方船員的武器，交給能幹的登艦小隊便能發揮致命威力。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[319]/text()",
+          "target": "啟用進階模式，使用螳螂巡洋艦 B 型抵達第 8 星區，即可解鎖此船。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[320]/text()",
+          "target": "堡壘號"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[321]/text()",
+          "target": "岩石巡洋艦"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[322]/text()",
+          "target": "如同它的設計者，這艘密度極高的龐然大物以蠻力壓倒敵人。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[323]/text()",
+          "target": "向岩石族證明自己的實力，即可獲得這艘強大的巡洋艦。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[324]/text()",
+          "target": "希凡號"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[325]/text()",
+          "target": "岩石巡洋艦"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[326]/text()",
+          "target": "這艘船沒有氣閘，必須完全依靠岩石族船員滅火。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[327]/text()",
+          "target": "完成岩石巡洋艦 3 項成就中的 2 項，即可解鎖此船。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[328]/text()",
+          "target": "玻隕石號"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[329]/text()",
+          "target": "岩石巡洋艦"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[330]/text()",
+          "target": "與水晶族建立聯繫後，這艘巡洋艦作為兩個姊妹種族外交磋商的一環，贈予了聯邦。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[331]/text()",
+          "target": "啟用進階模式，使用岩石巡洋艦 B 型抵達第 8 星區，即可解鎖此船。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[332]/text()",
+          "target": "涅薩西奧號"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[333]/text()",
+          "target": "匿蹤巡洋艦"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[334]/text()",
+          "target": "這艘船由恩吉族為聯邦建造，設計上以匿蹤科技與速度深入敵後。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[335]/text()",
+          "target": "這艘船正在恩吉母星區附近建造。要解鎖它，你得幫助他們，但他們只信任同族。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[336]/text()",
+          "target": "DA-SR 12"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[337]/text()",
+          "target": "匿蹤巡洋艦"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[338]/text()",
+          "target": "這艘船如同玻璃大砲，威力強大卻脆弱，操控不易。如果匿蹤能保護它撐到武器充能完成，幾乎沒有巡洋艦能承受它的威力。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[339]/text()",
+          "target": "完成匿蹤巡洋艦 3 項成就中的 2 項，即可解鎖此船。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[340]/text()",
+          "target": "Simo-H"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[341]/text()",
+          "target": "匿蹤巡洋艦"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[342]/text()",
+          "target": "這艘船是恩吉族研發節能版佐爾坦護盾的實驗成果之一。可惜，為此必須移除匿蹤系統。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[343]/text()",
+          "target": "啟用進階模式，使用匿蹤巡洋艦 B 型抵達第 8 星區，即可解鎖此船。"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[344]/text()",
+          "target": "紅隼號"
+        },
+        {
+          "id": "data/text_blueprints.xml#/FTL[1]/text[345]/text()",
+          "target": "紅隼"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1]/text()",
+          "target": "阿莉雅德妮"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2]/text()",
+          "target": "查理"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[3]/text()",
+          "target": "瓊斯博士"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[4]/text()",
+          "target": "使節"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[5]/text()",
+          "target": "卡札克"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[6]/text()",
+          "target": "羅伯特・史密斯"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[7]/text()",
+          "target": "魯文"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[8]/text()",
+          "target": "斯洛克諾格"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[9]/text()",
+          "target": "翻譯器"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[10]/text()",
+          "target": "病毒"
+        }
+      ],
+      "semantic001CorrectionReview": {
+        "job": "author-zh-TW-004",
+        "model": "gpt-6.1-sol",
+        "reasoningEffort": "high",
+        "changedIds": [
+          "data/text_achievements.xml#/FTL[1]/text[76]/text()",
+          "data/text_achievements.xml#/FTL[1]/text[77]/text()",
+          "data/text_achievements.xml#/FTL[1]/text[90]/text()"
+        ],
+        "reviewed": true,
+        "reasons": [
+          "Source by sector 6 sets a deadline at reaching sector 6. Before arriving excludes the boundary; preserve the inclusive source deadline without inventing native achievement logic.",
+          "Scurvy dogs is pirate-register abuse, not a diagnosis that the dogs have scurvy. 壞血病狗 is unnatural literal disease wording; 卑鄙的狗東西 preserves the nautical insult effect with the halt command.",
+          "Source by sector 5 versus target before arriving has the same possible boundary narrowing as Mantis achievement. Inspect all by/before variants together before applying a consolidated correction."
+        ],
+        "contract": "Only complete display fields change; exact choice/branch/load/adapter identities and late reveals remain unchanged. The complete group was actually read in semantic-001. Static author review only; independent acceptance pending; runtime not-run."
+      }
+    },
+    {
+      "id": "ftl-crystal-translator",
+      "reviewed": true,
+      "understandingAndEffect": "Crystal speech reflects long-disused machine translation. Chinese deliberately preserves broken order and the necessary/not-necessary contradiction between variants, instead of rewriting both into a smooth greeting. The uncertainty belongs to the failing translation, not a new narrator explanation.",
+      "identityAndAdapterContract": "All six variants and complete Crystal translator XML were read in batch 002. Variant 4 contains 沒必要; variant 6 contains 必要. The weighted repeated entries remain separately bound in source order. Only display strings change; no event-list repetition, load or condition is edited.",
+      "positiveAcceptance": "Static author check: both variants remain understandable as awkward translated speech, and the negation is visible in variant 4 but absent in variant 6. The other four variants retain their own source content.",
+      "negativeAcceptance": "Static author check: smoothing every variant into the same grammatical greeting, removing 沒 from 4, adding it to 6, or deduplicating weighted source entries fails the intended distinction.",
+      "runtimeStatus": "not-run; event weighting and rendered broken-speech effect not tested in game",
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1282]/text()",
+          "target": "你抵達一片水晶族船艦與太空站熙來攘往的區域。一名商人立刻傳來訊息：「你們是外面來的，對吧？這對我們雙方都是大好機會！有什麼想賣或交換的嗎？」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1283]/text()",
+          "target": "「啊！外星人，你們好。」通訊畫面上一名圓胖的水晶生命體說道。「我一直盼著能遇到你們。我是外星文物收藏家，希望你們有裝備可以拿來交換！」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1284]/text()",
+          "target": "你抵達一處貿易集散站，找到一家願意與你通訊的商店。「我以前確實沒和你們這種族交易過，不過或許我們能商量出某種交換方式。」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1285]/text()",
+          "target": "你收到一則傳訊，但內容似乎嚴重混亂。你最後才明白，那是一家裝備店的廣告。好不容易接通了影像，店主說：「抱歉。很久從使用通用翻譯器沒必要。請，買，買！」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1286]/text()",
+          "target": "你抵達一處貿易集散站，找到一家願意與你通訊的商店。「我以前確實沒和你們這種族交易過，不過或許我們能商量出某種交換方式？」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1287]/text()",
+          "target": "你收到一則傳訊，但內容似乎嚴重混亂。你最後才明白，那是一家裝備店的廣告。好不容易接通了影像，店主說：「抱歉。很久從使用通用翻譯器必要。請，買，買！」"
+        }
+      ]
+    },
+    {
+      "id": "ftl-engi-union",
+      "reviewed": true,
+      "understandingAndEffect": "The first sight appears to be a collision. The later discovery is an embarrassing Engi union, and only the subsequent aftermath reveals new-ship construction. Chinese uses 達成結合 without asserting an unsupported gender or explaining reproduction early.",
+      "identityAndAdapterContract": "All 11 units and complete linked Engi XML were read in batch 002, including the shared continue. Apparent impact remains uncertain initially. Investigation, intervention and later construction outcomes retain their individual XML branch and load. The new vessel is mentioned only where the English mentions it.",
+      "positiveAcceptance": "Static author check: a reader entering at the first prompt can believe this is an accident; reading further supplies the embarrassing reinterpretation; the later construction line supplies the final explanation.",
+      "negativeAcceptance": "Static author check: no early collision line calls it mating, reproduction or shipbuilding as established fact. The union is not changed into hostility. No fixed couple gender is supplied.",
+      "runtimeStatus": "not-run; reveal timing checked only against static XML and text",
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1334]/text()",
+          "target": "看來，你打斷的是兩艘船某種相當於「結合」的過程：它們正在用彼此的零件建造一艘新船。恩吉族並非真的懷有敵意，只是瞄準電腦尚未調整完畢。如今已無法挽回。你把殘骸留給倖存的那艘船。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1335]/text()",
+          "target": "試著把兩艘船撬開，幫助它們脫困。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1336]/text()",
+          "target": "出乎意料，一艘恩吉船發動了攻擊！那艘船自行脫離，竟然仍相當完整，接著便開火了。看來它不知怎地把你判定成了敵人！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1337]/text()",
+          "target": "不理會受損的船艦。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1338]/text()",
+          "target": "你決定讓兩艘恩吉船繼續……忙它們的「私事」。不過，在詢問恩吉族船員後，你還是從周邊盡可能回收了些廢棄零件，雖然這麼做讓你覺得有點不乾淨。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1339]/text()",
+          "target": "（恩吉族船員）請恩吉族船員呼叫對方，評估損壞情況。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1340]/text()",
+          "target": "你的恩吉族船員拒絕了。恩吉族船員吞吞吐吐地拼湊著形容詞和名詞，接著又配上幾段全息動畫，解釋這兩艘船正在……利用彼此，粗略翻譯就是「達成結合」。不知為何，這種船艦物質的結合聽起來既尷尬又私密。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1341]/text()",
+          "target": "原以為是一艘受損的船，實際上卻是兩艘撞在一起的船……通訊訊號雜亂，船艦也有損壞，很難判斷發生了什麼。這些船似乎是……恩吉族的？它們看來因撞擊卡在一起，無法自行脫困。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1414]/text()",
+          "target": "那艘船失去行動能力後，剩下的恩吉船急切地呼叫你，向你解釋情況。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[1415]/text()",
+          "target": "那艘船被摧毀後，剩下的恩吉船急切地呼叫你，向你解釋情況。"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[3]/text()",
+          "target": "繼續……"
+        }
+      ]
+    },
+    {
+      "id": "ftl-zoltan-peace-test",
+      "reviewed": true,
+      "understandingAndEffect": "Success requires listening, reconciliation and progress without bloodshed. Aggressive, exclusionary and superficially cooperative answers remain unsuccessful where the source says so. The disguise is revealed late; the apparent encounter is not labelled a test at the opening.",
+      "identityAndAdapterContract": "All 46 units and nine full related roots were read in batch 005, with shared continue bound. Peaceful successful choices and hostile/failed choices retain their separate XML loads and rewards. The envoy is 使節. Millions and billions remain distinct quantities. The faction identity revealed in the ending is not projected back into earlier narration.",
+      "positiveAcceptance": "Static author check: following listening and reconciliation choices leads through the source's nonviolent successful route; the late explanation changes how the earlier encounter is understood without preannouncing it.",
+      "negativeAcceptance": "Static author check: exile, threats and the unsuccessful unity answer do not become alternate winning answers through softened wording. No answer promises peace through violence, and no disguise is revealed in the first description.",
+      "runtimeStatus": "not-run; no branch execution, reward or ship-unlock verification",
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[4]/text()",
+          "target": "使節"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2105]/text()",
+          "target": "有人呼叫你的船。「終於找到你了。準備受死吧！」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2106]/text()",
+          "target": "一艘叛軍船守著這個信標。你下令追擊，準備再添一筆擊毀紀錄。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2107]/text()",
+          "target": "一艘小型叛軍船停靠在小型太空站旁。你試著低調通過，卻被它發現了。為武器供電！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2108]/text()",
+          "target": "一艘叛軍船一直在這一帶巡邏。你一抵達，它便發動攻勢。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2109]/text()",
+          "target": "一艘叛軍船呼叫你：「聯邦的渣滓！我們等這一刻很久了！」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2110]/text()",
+          "target": "你收到一則傳訊：「抱歉，長官。我們並沒有私人恩怨，只是奉命行事。」叛軍船的武器進入戰鬥狀態。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2111]/text()",
+          "target": "等你發現信標後的叛軍船時，已經來不及避開戰鬥了。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2112]/text()",
+          "target": "一艘叛軍船呼叫你。「我們打這場仗，可不是為了讓區區一艘聯邦船毀掉我們對更美好銀河的夢想！」他鎖定了武器目標。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2113]/text()",
+          "target": "一艘叛軍船謹慎地靠近。「就我個人而言，」艦長說，「我本來會留在聯邦。但長官，我是個軍人，沒有仗可打，我就毫無用處。升起你們的護盾吧！」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2114]/text()",
+          "target": "一艘叛軍船呼叫你：「等起義成功，你就會見識到我們帶來的安全世界。好吧，你是看不到了，但你懂我的意思。」他們啟動武器。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2484]/text()",
+          "target": "你開始拆解他們的船，卻找不到任何跡象顯示他們執行的不是和平任務。或許你太草率了。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2485]/text()",
+          "target": "翻找殘骸時，你不禁有些內疚。那多半是個陷阱……對吧？"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2486]/text()",
+          "target": "徹底消滅他們。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2487]/text()",
+          "target": "你繼續攻擊。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2488]/text()",
+          "target": "放他們走。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2489]/text()",
+          "target": "你關閉武器，過了一陣子，那艘船才拖著傷痕累累的船體緩緩離去。他們拒絕所有通訊。你不禁有些內疚。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2490]/text()",
+          "target": "他們顯然沒有還手。你確定要摧毀他們嗎？"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2491]/text()",
+          "target": "你擊敗了來襲者，但和平使節船已趁混亂躍遷離去。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2823]/text()",
+          "target": "攻擊。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2824]/text()",
+          "target": "你為武器供電，準備戰鬥。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2825]/text()",
+          "target": "銀河這麼大，你們大可到別處實踐理想，不必造成這些破壞。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2826]/text()",
+          "target": "「不！我們不會只因不符合你們的『聯邦理想』，就被趕到宇宙的窮鄉僻壤！」他們衝了過來。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2827]/text()",
+          "target": "唯有不流血，才能實現真正的進步。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2828]/text()",
+          "target": "突然，叛軍船的一切跡象全都消失，四周出現一支佐爾坦艦隊。先前遇過的那名艦長現身於你的艦橋。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2829]/text()",
+          "target": "「或許我們不必訴諸戰爭，也能調和彼此的理想？」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2830]/text()",
+          "target": "「我們的理想差異太大，不可能這麼容易調和。你以為除了戰爭，還有其他解決方式嗎？」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2831]/text()",
+          "target": "「投降吧。你們終究難逃毀滅。我們一路上已經消滅了大批叛軍。」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2832]/text()",
+          "target": "他們切斷通訊，立刻開戰。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2833]/text()",
+          "target": "「你們的叛亂害死了數百萬條生命。你們的信念正讓銀河分裂。團結是唯一的選擇！」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2834]/text()",
+          "target": "「在懦弱的聯邦裡，人類竟被當作和外星人『平等』。只要能讓我們發揮全部潛能，就算犧牲數十億外星人或人類的性命，也完全值得！」他們衝了過來。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2835]/text()",
+          "target": "試著呼叫他們。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2836]/text()",
+          "target": "他們接通通訊：「我想不出你還能說什麼來救自己的命。叛軍必須消滅所有仍效忠那個過時聯邦的人。」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2837]/text()",
+          "target": "你抵達熱愛和平的佐爾坦族指定的地點，附近卻只有一艘叛軍船，正快速逼近！「找到你了！這次你逃不掉了！」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2838]/text()",
+          "target": "你為武器充能，雖然這一仗應該不費吹灰之力。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2839]/text()",
+          "target": "正當你準備攻擊時，偵測到附近的躍遷訊號。一艘佐爾坦防衛船前來支援他們！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2840]/text()",
+          "target": "「雖然你們的方法粗糙，而且肯定沒什麼成效，但顯然你將我們上次的會面放在了心上。如果你的船代表聯邦願意改變，我們會盡力協助聯邦作戰。這項科技應能幫助你完成使命。」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2841]/text()",
+          "target": "「雖然你們的方法粗糙，而且肯定沒什麼成效，但顯然你將我們上次的會面放在了心上。如果你的船代表聯邦願意改變，我們會盡力協助聯邦作戰。我將親自提供協助。」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2842]/text()",
+          "target": "攻擊他們。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2843]/text()",
+          "target": "他們最後說：「請將開悟之道傳給尚未聽聞的人。完成後，請聯絡我們的同胞。」他們傳來了所謂「同胞」的座標。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2844]/text()",
+          "target": "聽他們說完。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2845]/text()",
+          "target": "他們繼續說：「我們將你的沉默視為饒有興致的深思。」他們滔滔不絕地談論和平與和諧，但不是這番話超出了你簡單的腦袋所能理解的範圍，就是根本全是胡言亂語。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2846]/text()",
+          "target": "離開。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2847]/text()",
+          "target": "銀河正處於戰爭之中，哪有時間談和平。你不回應他們的呼叫，開始為躍遷引擎充能。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2848]/text()",
+          "target": "一艘沒有武裝的佐爾坦運輸船正緩緩駛向這裡的信標。他們呼叫你：「我們是佐爾坦和平使節。我們沒有攜帶武器，也沒有護盾，全憑他人的慈悲來傳達我們的理念。」"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[3]/text()",
+          "target": "繼續……"
+        }
+      ],
+      "semantic001CorrectionReview": {
+        "job": "author-zh-TW-004",
+        "model": "gpt-6.1-sol",
+        "reasoningEffort": "high",
+        "changedIds": [
+          "data/text_events.xml#/FTL[1]/text[2836]/text()"
+        ],
+        "reviewed": true,
+        "reasons": [
+          "The apparent Rebel speaker names the same Rebel faction, approved 叛軍; 起義軍 introduces a different faction label. Preserve the late Zoltan-disguise reveal and every other sentence. Same bounded faction-name defect class as 3793, not a change to historical rebellion as an event noun."
+        ],
+        "contract": "Only complete display fields change; exact choice/branch/load/adapter identities and late reveals remain unchanged. The complete group was actually read in semantic-001. Static author review only; independent acceptance pending; runtime not-run."
+      }
+    },
+    {
+      "id": "ftl-robert-bug-reveal",
+      "reviewed": true,
+      "understandingAndEffect": "Robert's computer-bug/debugging request is initially a technical problem, not an insect joke disclosed by the narrator. The Mantis identity appears only at the source reveal. Family statements preserve the older brother and engineering history. A belief that Robert is human is phrased as a belief, not an omniscient fact.",
+      "identityAndAdapterContract": "All 24 units and complete scene XML were read in batch 003, with shared continue. The opening uses 奇怪的錯誤 and 除錯. The name is 羅伯特・史密斯. Older brother is 哥哥. Generic crew at risk remain species/gender neutral; Robert's established identity does not determine a dynamic victim's identity. Branches and requirements remain unchanged.",
+      "positiveAcceptance": "Static author check: the initial technical request is plausible without prior knowledge of a Mantis; the later reveal supplies the new fact. Subsequent family dialogue preserves older-versus-younger relation and who tells the story.",
+      "negativeAcceptance": "Static author check: opening bug does not become an explicit insect, the narrator does not declare the supposed Human identity true, and the older brother is not translated as a younger brother or generic sibling. No unrelated crew gender is inferred.",
+      "runtimeStatus": "not-run; delayed reveal verified only in the static source path",
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[6]/text()",
+          "target": "羅伯特・史密斯"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2920]/text()",
+          "target": "經過一小時的勸說，螳螂族終於冷靜下來，自我介紹說名叫羅伯特・史密斯。他解釋自己來自附近的人類殖民地，希望你能送他回去。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2921]/text()",
+          "target": "你回到船上時，那名船員的複製人已在等候。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2922]/text()",
+          "target": "你才一靠近，走投無路、驚恐萬分的螳螂族就發動攻擊。其他人還來不及制止他，一名船員就被開膛剖肚了。恩吉族對你的損失深表歉意。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2923]/text()",
+          "target": "你才一靠近，走投無路、驚恐萬分的螳螂族就發動攻擊。你成功制服他，將他送到鄰近星系的螳螂族殖民地。對於他的歸來，那裡的居民似乎既不高興，也不感激。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2924]/text()",
+          "target": "邀請他到你的船上任職。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2925]/text()",
+          "target": "他欣然接受，因為他一直都想為聯邦效力。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2926]/text()",
+          "target": "問問他們能不能幫忙看看你的引擎。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2927]/text()",
+          "target": "他們很樂意幫忙檢查，並提出了一些改良建議。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2928]/text()",
+          "target": "這個殖民地專門開採超光速燃料。羅伯特的家人是這裡的工程主管，看到他非常興奮，也十分感激你送他回來。原來他為了像哥哥一樣「加入聯邦」而離家出走，卻始終沒有船願意收留他。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2929]/text()",
+          "target": "派遣一艘接駁艇，載外勤小隊前去協助。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2930]/text()",
+          "target": "不管他們，走投無路的螳螂族太危險了。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2931]/text()",
+          "target": "送他回家。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2932]/text()",
+          "target": "（人類船員）派人類船員去和這名螳螂族溝通。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2933]/text()",
+          "target": "螳螂族很慶幸見到「另一個人類」，並自我介紹說名叫羅伯特・史密斯。他解釋自己來自附近的人類殖民地，希望你能送他回去。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2934]/text()",
+          "target": "（螳螂族船員）派螳螂族船員去和這名螳螂族溝通。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2935]/text()",
+          "target": "這名螳螂族一見到你的船員便嚇壞了。他立刻攻擊救了他的恩吉族，你的船員只得殺死他。恩吉族感謝你的幫忙，給了你一份小小的報酬。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2936]/text()",
+          "target": "（心靈控制）用心靈控制系統讓他冷靜下來。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2937]/text()",
+          "target": "螳螂族冷靜下來，向恩吉族和你表達謝意，感謝你們幫忙。他請你把他送到附近一顆行星上，那裡有他長大的人類殖民地。居民感激你送他回來，給了你一份報酬。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2938]/text()",
+          "target": "聽聽他們遇到了什麼問題。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2939]/text()",
+          "target": "「發現故障螳螂族。自認是人類。只接收人類輸入。危險評估：極高。請提供協助。」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2940]/text()",
+          "target": "解釋你不會寫程式，然後離開。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2941]/text()",
+          "target": "剛躍遷進入星系，你就收到附近一艘恩吉族民用船的呼叫。對方艦長出現在螢幕上：「奇怪的錯誤。能協助除錯嗎？」"
+        },
+        {
+          "id": "data/text_misc.xml#/FTL[1]/text[3]/text()",
+          "target": "繼續……"
+        }
+      ]
+    },
+    {
+      "id": "ftl-zoltan-delirium",
+      "reviewed": true,
+      "understandingAndEffect": "The delirious speech stays incoherent. The Chinese keeps the odd rotation/day language and emaciation/fever imagery rather than deriving a coherent mission or prophecy. The reader should recognize confused speech, not a repaired logical argument.",
+      "identityAndAdapterContract": "All seven units and complete corresponding Zoltan XML were read in batch 004. No scene branch, reward, class or identity is changed. The target retains the source speaker's uncertainty and the separate responses available to the player.",
+      "positiveAcceptance": "Static author check: the unusual imagery survives in the actual target, while the surrounding choice labels remain understandable as choices. The target has not silently converted the delirium into reliable facts.",
+      "negativeAcceptance": "Static author check: supplying a sensible causal explanation, a new objective, or a definite diagnosis absent from the source would fail. Nonsense is not omitted as an apparent English error.",
+      "runtimeStatus": "not-run; CJK display and reader effect not evaluated in game",
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2900]/text()",
+          "target": "一艘佐爾坦船與你聯絡。「白晝的本性是旋轉。熱病瘦骨嶙峋。理由是——」他們染上了某種嚴重的深空失智症。你還沒來得及考慮替他們找人幫忙，他們便開火了。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2901]/text()",
+          "target": "一艘停著不動的佐爾坦船突然開火，令你大吃一驚。看來即使是「開明之士」之中，也有好勇鬥狠之徒。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2902]/text()",
+          "target": "你收到一則訊息：「此處為禁區。交出船艦，接受處置。」這個孤零零的信標只有一艘守衛船。你決定殺出一條路。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2903]/text()",
+          "target": "你發現幾艘佐爾坦民用船正在抵禦海盜。不幸的是，其中一艘誤會你的來意，轉而向你攻來！他們拒絕一切通訊，你別無選擇，只能迎戰。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2904]/text()",
+          "target": "如同佐爾坦領域的許多地方，這個星區的居民早已為銀河戰爭做好準備。這裡的軍方似乎放棄了和外來者講理，寧願一見面就攻擊！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2905]/text()",
+          "target": "一艘佐爾坦船在信標旁等候。他們要求你表明身分，但這個星系的恆星輻射干擾了通訊。他們把你的沉默視為敵意，前來攻擊。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2906]/text()",
+          "target": "在這一帶巡邏的佐爾坦船呼叫你：「此處為禁區。保密至關重要。」他們為武器供電。"
+        }
+      ]
+    },
+    {
+      "id": "ftl-great-eye",
+      "reviewed": true,
+      "understandingAndEffect": "The Great Eye is 巨眼. The anonymous voice and elder retain uncertain identity. Outcomes involving aging, disappearance or apparent transcendence are not collapsed into a single literal death or explained as cloning. The scene remains mystical and ambiguous. Semantic-001 correction: 應得的一切 replaces punishment-leaning 應得的報應, retaining deservedness across both rewards and hostile outcomes without identifying the anonymous voice.",
+      "identityAndAdapterContract": "All nine units and complete related XML were read in batch 004. Anonymous voice and elder use neutral wording; the source's divergent outcomes remain distinct. Reverse aging uses 返老還童. Any statement about surpassing physical existence remains qualified rather than guaranteed. Whole-field replacements preserve branch/load and crew-loss controls.",
+      "positiveAcceptance": "Static author check: each source outcome has its own Chinese result, and the reader can distinguish rejuvenation from uncertain disappearance. Neither the voice nor the elder receives a guessed name, gender or species.",
+      "negativeAcceptance": "Static author check: do not identify the voice with the elder, force every result to be death, promise reincarnation, or add a cloning explanation. The completed author semantic pass corrected deserved-outcome wording; independent review remains pending.",
+      "runtimeStatus": "not-run; actual outcomes, clone behavior and visual display unverified",
+      "targetRows": [
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2754]/text()",
+          "target": "你靠近時，一道古老的外星聲音對你說：「你的使命為你帶來慘烈的戰役，也帶來慘重的損失。這能稍減你的痛苦。」幾分鐘後，有人回報船上出現了醫療設備！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2755]/text()",
+          "target": "你靠近行星，靜靜等待，卻什麼也沒發生。佐爾坦族呼叫你：「而在將臨之時，巨石若不向一人開言，此人便無未來，所求亦終不得。」"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2756]/text()",
+          "target": "你小心地靠近行星，盡力避免船艦在軌道上解體。那塊巨石，不管它到底是什麼，想必也感應到了，因為轉眼間，你就有了足夠修補損傷、甚至還有剩的廢料！"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2757]/text()",
+          "target": "你檢查複製艙，卻發現它毫無動靜。不管剛才那名船員遭遇了什麼，看來都無法逆轉。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2758]/text()",
+          "target": "你靠近時，觀景螢幕上充滿萬花筒般的色彩，一名船員開始飛快地返老還童，最後消失無蹤。但願那名船員是超脫了肉身的存在，而不只是被迫失去了它。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2759]/text()",
+          "target": "把船開得更近。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2760]/text()",
+          "target": "離開。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2761]/text()",
+          "target": "你的使命是拯救聯邦，不是探索銀河中的新奇觀。你準備躍遷。"
+        },
+        {
+          "id": "data/text_events.xml#/FTL[1]/text[2762]/text()",
+          "target": "你在星雲中偵測到一顆漂流於太空的流浪行星，表面有一塊巨大石碑，即使相隔這麼遠，肉眼也看得見。一名佐爾坦長者從行星上呼叫你。「無論出於機緣或本意，你已發現巨眼。凝視其深處，領受你應得的一切。」"
+        }
+      ],
+      "semantic001CorrectionReview": {
+        "job": "author-zh-TW-004",
+        "model": "gpt-6.1-sol",
+        "reasoningEffort": "high",
+        "changedIds": [
+          "data/text_events.xml#/FTL[1]/text[2762]/text()"
+        ],
+        "reviewed": true,
+        "reasons": [
+          "Actual complete Great Eye source/target group read at 3803-3811 with NEBULA_ZOLTAN_EYE and NEBULA_ZOLTAN_EYE_LIST XML. Outcomes include healing equipment and abundant scrap as well as hostile/no-future and disappearing-crew branches. Contemporary 報應 narrows the elder’s deserved outcome to punishment; 應得的一切 preserves deservedness without selecting good/bad or identifying the voice. This concrete divergent-outcome context adjudicates the earlier preparatory concern; retain all other sentences and uncertainty."
+        ],
+        "contract": "Only complete display fields change; exact choice/branch/load/adapter identities and late reveals remain unchanged. The complete group was actually read in semantic-001. Static author review only; independent acceptance pending; runtime not-run."
+      }
+    }
+  ],
+  "semanticCompletionEvidence": "localization/zh-TW/audit/semantic-001-complete/manifest.json"
+}

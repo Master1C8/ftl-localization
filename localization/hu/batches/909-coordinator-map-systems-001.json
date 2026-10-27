@@ -1,0 +1,502 @@
+[
+  [
+    "button_distress_on",
+    "BE"
+  ],
+  [
+    "map_nofuel",
+    "NINCS ÜZEMANYAG"
+  ],
+  [
+    "map_waiting",
+    "Várakozás..."
+  ],
+  [
+    "sector_title",
+    "SZEKTORTÉRKÉP"
+  ],
+  [
+    "sector_legend_civilian",
+    "Civil"
+  ],
+  [
+    "sector_legend_hostile",
+    "Ellenséges"
+  ],
+  [
+    "sector_legend_nebula",
+    "Köd"
+  ],
+  [
+    "sector_civilian",
+    "Azonosítatlan civil szektor"
+  ],
+  [
+    "sector_hostile",
+    "Azonosítatlan ellenséges szektor"
+  ],
+  [
+    "sector_nebula",
+    "Azonosítatlan ködszektor"
+  ],
+  [
+    "sector_unknown",
+    "Azonosítatlan szektor"
+  ],
+  [
+    "boss_jumps",
+    "Körök a bázis pusztulásáig"
+  ],
+  [
+    "ipad_boss",
+    "A zászlóshajó elpusztítja a Föderáció bázisát, ha három egymást követő kört tölt ott. A forgó vörös zászlóshajóikon jelzi a helyzetét. Ha a hajóból induló ugrásvonal folytonos, abban a körben a jelzett jeladóhoz ugrik. A javítóállomások ingyenes részleges javítást végeznek."
+  ],
+  [
+    "final_sector_wait",
+    "Várj a jelenlegi helyeden."
+  ],
+  [
+    "map_current_loc",
+    "Jelenlegi helyzeted."
+  ],
+  [
+    "map_boss_loc",
+    "Lázadó zászlóshajó"
+  ],
+  [
+    "map_base_loc",
+    "Ez a Föderáció bázisa."
+  ],
+  [
+    "map_exit_loc",
+    "Ez a kijárati jeladó. Itt utazhatsz a következő szektorba."
+  ],
+  [
+    "map_rebels_loc",
+    "A lázadók hamarosan átveszik az irányítást ennél a jeladónál!"
+  ],
+  [
+    "map_store_loc",
+    "Korábban boltot találtál ezen a helyen."
+  ],
+  [
+    "map_repair_loc",
+    "Föderációs javítóállomás. Hajótestet javít, és ellátmányt ad."
+  ],
+  [
+    "map_fleet_loc",
+    "Ezt a helyet a lázadók uralják. Nagyon veszélyes."
+  ],
+  [
+    "map_hostile_loc",
+    "Ezen a helyen ellenséges ellenfelet hagytál hátra."
+  ],
+  [
+    "map_nothing_loc",
+    "Felfedezett hely. Nincs már itt semmi érdekes."
+  ],
+  [
+    "map_distress_loc",
+    "Vészjeladó. Valakinek segítségre lehet szüksége."
+  ],
+  [
+    "map_ship_loc",
+    "Még nem jártál itt. Lehetséges hajót észleltél."
+  ],
+  [
+    "map_quest_loc",
+    "Még nem jártál itt. Küldetéscél."
+  ],
+  [
+    "map_merchant_loc",
+    "Még nem jártál itt. Jelentett kereskedői helyszín."
+  ],
+  [
+    "map_unvisited_loc",
+    "Még nem látogatott hely."
+  ],
+  [
+    "map_nebula_fleet_loc",
+    "A lázadó flotta felkészült a szektor ködjére, ezért kevésbé hatékony búvóhely."
+  ],
+  [
+    "map_nebula_loc",
+    "Az itteni köd lassítja az üldöző flottát, de megzavarja az érzékelőidet."
+  ],
+  [
+    "map_asteroid_loc",
+    "Aszteroidamezőt észleltél ezen a helyen."
+  ],
+  [
+    "map_sun_loc",
+    "A jeladó koordinátái egy közeli nap közvetlen közelébe esnek."
+  ],
+  [
+    "map_ion_loc",
+    "A ködnek ezen a részén ionvihar tombol."
+  ],
+  [
+    "map_pulsar_loc",
+    "Egy pulzár veszélyes elektromágneses erőkkel árasztja el ezt a területet."
+  ],
+  [
+    "map_pds_fleet",
+    "A flotta hajóelhárító ütegei lőni fognak rád ezen a helyen."
+  ],
+  [
+    "map_pds_loc",
+    "Bolygófelszíni hajóelhárító ütegeket észleltél ebben a rendszerben."
+  ],
+  [
+    "upgrade_frame_systems",
+    "RENDSZEREK"
+  ],
+  [
+    "upgrade_frame_subsystems",
+    "ALRENDSZEREK"
+  ],
+  [
+    "upgrade_frame_reactor",
+    "REAKTOR"
+  ],
+  [
+    "button_accept",
+    "ELFOGADÁS"
+  ],
+  [
+    "button_undo",
+    "VISSZAVONÁS"
+  ],
+  [
+    "button_upgrade",
+    "FEJLESZTÉS"
+  ],
+  [
+    "upgrade_max",
+    "MAX"
+  ],
+  [
+    "crewbox_dismiss",
+    "ELBOCSÁTÁS"
+  ],
+  [
+    "rename_note",
+    "Megjegyzés: a legénység bármely nevére kattintva átnevezheted a tagot."
+  ],
+  [
+    "equipment_frame_weapons",
+    "FEGYVEREK"
+  ],
+  [
+    "equipment_frame_drones",
+    "DRÓNOK"
+  ],
+  [
+    "equipment_frame_cargo",
+    "RAKTÉR"
+  ],
+  [
+    "equipment_frame_augments",
+    "HAJÓKIEGÉSZÍTŐK"
+  ],
+  [
+    "equipment_no_system",
+    "RENDSZER NINCS TELEPÍTVE"
+  ],
+  [
+    "dismiss_box_title",
+    "ELBOCSÁTÁS"
+  ],
+  [
+    "store_tab_buy",
+    "VÁSÁRLÁS"
+  ],
+  [
+    "store_tab_sell",
+    "ELADÁS"
+  ],
+  [
+    "store_tab_page1",
+    "1. OLDAL"
+  ],
+  [
+    "store_tab_page2",
+    "2. OLDAL"
+  ],
+  [
+    "store_title_items",
+    "TÁRGYAK"
+  ],
+  [
+    "store_title_repair",
+    "JAVÍTÁS"
+  ],
+  [
+    "store_title_augments",
+    "HAJÓKIEGÉSZÍTŐK"
+  ],
+  [
+    "store_title_crew",
+    "LEGÉNYSÉG FELBÉRLÉSE"
+  ],
+  [
+    "store_title_drones",
+    "DRÓNOK"
+  ],
+  [
+    "store_title_systems",
+    "RENDSZEREK"
+  ],
+  [
+    "store_title_weapons",
+    "FEGYVEREK"
+  ],
+  [
+    "button_buy",
+    "VÁSÁRLÁS"
+  ],
+  [
+    "button_sell",
+    "ELADÁS"
+  ],
+  [
+    "repair_all_button",
+    "TELJES JAVÍTÁS"
+  ],
+  [
+    "repair_all_title",
+    "Teljes hajótest javítása"
+  ],
+  [
+    "repair_all_desc",
+    "Vásárolj javítást, amely a hajótest épségét a maximumra állítja vissza."
+  ],
+  [
+    "repair_one_button",
+    "1 JAVÍTÁS"
+  ],
+  [
+    "repair_one_title",
+    "Részleges hajótestjavítás"
+  ],
+  [
+    "repair_one_desc",
+    "Vásárolj javítást, amely egy ponttal növeli a hajótest épségét."
+  ],
+  [
+    "repair_max",
+    "MAX"
+  ],
+  [
+    "sell_box_title",
+    "TÁRGY ELADÁSA"
+  ],
+  [
+    "sell_value",
+    "ELADÁSI ÉRTÉK"
+  ],
+  [
+    "max_augments",
+    "A hajódon legfeljebb 3 hajókiegészítő fér el."
+  ],
+  [
+    "have_augment",
+    "Ez a hajókiegészítő már megvan, és a hatása nem halmozható."
+  ],
+  [
+    "max_crew",
+    "A hajód megtelt, nem fér el több legénységi tag!"
+  ],
+  [
+    "max_drones",
+    "A hajód raktere megtelt, nem fér el több drón!"
+  ],
+  [
+    "max_weapons",
+    "A hajód raktere megtelt, nem fér el több fegyver!"
+  ],
+  [
+    "system_drones",
+    "Energiával látja el a hajó drónjait."
+  ],
+  [
+    "sys_full",
+    "Elérted a rendszerek számának korlátját"
+  ],
+  [
+    "artillery_1",
+    "50 másodperc újratöltés"
+  ],
+  [
+    "artillery_2",
+    "40 másodperc újratöltés"
+  ],
+  [
+    "artillery_3",
+    "30 másodperc újratöltés"
+  ],
+  [
+    "artillery_4",
+    "20 másodperc újratöltés"
+  ],
+  [
+    "door_1",
+    "Normál ajtók"
+  ],
+  [
+    "door_2",
+    "Páncélajtók"
+  ],
+  [
+    "door_3",
+    "Fejlesztett páncélajtók"
+  ],
+  [
+    "door_4",
+    "Szuperpáncélajtók"
+  ],
+  [
+    "pilot_1",
+    "Működéséhez pilóta kell"
+  ],
+  [
+    "pilot_2",
+    "Automata: 50 százalék kitérés"
+  ],
+  [
+    "pilot_3",
+    "Automata: 80 százalék kitérés"
+  ],
+  [
+    "sensor_1",
+    "Saját hajóbelső látható"
+  ],
+  [
+    "sensor_2",
+    "Ellenséges hajóbelső látható"
+  ],
+  [
+    "sensor_3",
+    "Ellenséges fegyvertöltés látható"
+  ],
+  [
+    "sensor_4",
+    "Ellenséges energiahasználat látható"
+  ],
+  [
+    "system_power",
+    "Több rendszerenergia"
+  ],
+  [
+    "shields_0",
+    "Egy pajzsréteg"
+  ],
+  [
+    "shields_1",
+    "Két pajzsréteg"
+  ],
+  [
+    "shields_2",
+    "Három pajzsréteg"
+  ],
+  [
+    "shields_3",
+    "Négy pajzsréteg"
+  ],
+  [
+    "mind_1",
+    "Egy személy elmeirányítása"
+  ],
+  [
+    "mind_2",
+    "Növeli az életerőt és a sebzést"
+  ],
+  [
+    "mind_3",
+    "Növeli az erősítést"
+  ],
+  [
+    "upgrade_reactor",
+    "Reaktor"
+  ],
+  [
+    "reactor_desc",
+    "Energiával látja el a hajó összes rendszerét. Minden energiasáv egy egység energiát adhat egy rendszernek. Az alrendszerek nem igényelnek reaktorenergiát."
+  ],
+  [
+    "reactor_desc_short",
+    "Energiával látja el a hajó összes rendszerét."
+  ],
+  [
+    "weak_warning",
+    "Gyenge rendszer – az első fejlesztésekhez több ócskavas kell"
+  ],
+  [
+    "nano_warning",
+    "Megjegyzés: működéséhez energiával ellátott gyengélkedő kell."
+  ],
+  [
+    "status",
+    "Állapot:"
+  ],
+  [
+    "subsystem_manned",
+    "+1 rendszerszint"
+  ],
+  [
+    "full_powered",
+    "Teljes energiaellátás"
+  ],
+  [
+    "full_functional",
+    "Teljesen működőképes"
+  ],
+  [
+    "partial_powered",
+    "Részleges energiaellátás"
+  ],
+  [
+    "partial_functional",
+    "Részben működőképes"
+  ],
+  [
+    "unpowered",
+    "Nincs energiaellátás"
+  ],
+  [
+    "unmanned",
+    "Nincs kezelő"
+  ],
+  [
+    "zoltan",
+    "Zoltán bónuszenergia"
+  ],
+  [
+    "zoltan_rearrange_weapon",
+    "Zoltán bónuszenergia: mindig az első helyen lévő fegyvert látja el energiával; kattintással és húzással rendezheted át a fegyvereket"
+  ],
+  [
+    "zoltan_rearrange_drone",
+    "Zoltán bónuszenergia: mindig az első helyen lévő drónt látja el energiával; kattintással és húzással rendezheted át a drónokat"
+  ],
+  [
+    "destroyed",
+    "Megsemmisült"
+  ],
+  [
+    "damaged",
+    "Sérült"
+  ],
+  [
+    "temp_disabled",
+    "Az ellenség vagy a helyszín ideiglenesen kikapcsolta"
+  ],
+  [
+    "ioned",
+    "Ionhatás zárolja"
+  ],
+  [
+    "on_fire",
+    "Lángol"
+  ]
+]

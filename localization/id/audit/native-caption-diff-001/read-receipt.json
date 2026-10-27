@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "kind": "actual-independent-native-caption-delta-read",
+  "locale": "id",
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "high",
+  "session": "01a17aa0-0dea-7022-b208-64333ce8c357",
+  "actualModelEvidence": {
+    "path": "/Users/antonkrutov/.codex/sessions/2026/10/27/rollout-2026-10-27T06-51-12-01a17aa0-0dea-7022-b208-64333ce8c357.jsonl",
+    "recordType": "turn_context",
+    "timestamp": "2026-10-26T23:51:14.008Z",
+    "ordinal": 9,
+    "turnId": "01a17aa0-0e16-72b1-b92c-3edf527e4959",
+    "modelField": "gpt-6.1-sol",
+    "effortField": "high",
+    "verifiedBeforeEditorialRead": true
+  },
+  "independent": true,
+  "noInheritedHistory": true,
+  "nestedModelOrAgentCalls": 0,
+  "packetManifestSha256": "bdf13cf0f5e67ce7dd27a0e63dd1bc788f36189318128f162fae6edc844d55d8",
+  "generatedManifestSha256": "0e3f78f102b110d81128309fd75396bb241a33160b156552d0a15b44f5d4d1b8",
+  "generatedSnapshot": "f51cf1e9b37636a94538cd5a554553b97468b7db4b9ddda51e5cedb14ecff654",
+  "pairsSha256": "a376866f4410ceb05065a241d84823a126eeeb593babe31d27c9dcb4200390d8",
+  "glossaryContextSha256": "63341fa5ff0ee9eaa9d64b53dea34e6d8b29757f6ead553e2e1ff67d55b264da",
+  "actualReadUnits": 10,
+  "actualReadIds": [
+    "data/text_misc.xml#/FTL[1]/text[134]/text()",
+    "data/text_misc.xml#/FTL[1]/text[274]/text()",
+    "data/text_misc.xml#/FTL[1]/text[279]/text()",
+    "data/text_misc.xml#/FTL[1]/text[375]/text()",
+    "data/text_misc.xml#/FTL[1]/text[376]/text()",
+    "data/text_misc.xml#/FTL[1]/text[377]/text()",
+    "data/text_misc.xml#/FTL[1]/text[378]/text()",
+    "data/text_misc.xml#/FTL[1]/text[446]/text()",
+    "data/text_misc.xml#/FTL[1]/text[496]/text()",
+    "data/text_misc.xml#/FTL[1]/text[933]/text()"
+  ],
+  "actualGlossaryContextReadUnits": 5,
+  "actualGlossaryContextReadIds": [
+    "ftl-029",
+    "ftl-030",
+    "ftl-088",
+    "ftl-089",
+    "ftl-090"
+  ],
+  "rows": [
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[134]/text()",
+      "alias": "hotkey_jump",
+      "sourceSha256": "c999279e2f4edb044772d28b2aee647180a6c84dca916eb039ede647a939eab9",
+      "previousTargetSha256": "d64838f41800d6709c40a1071d783435cefaec262852405cd9b70ff7f3703984",
+      "targetSha256": "d64838f41800d6709c40a1071d783435cefaec262852405cd9b70ff7f3703984",
+      "changed": false,
+      "result": "clean",
+      "assessment": "FTL jump noun phrase remains Lompatan FTL; retained glossary concept and travel meaning."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[274]/text()",
+      "alias": "crew_jumps",
+      "sourceSha256": "44da0030af70e279c656b89d77e1149689c4042ad134b260ae3e1ad03aeac9fd",
+      "previousTargetSha256": "bdb77d8dec4e097b2ccf30c7794a2d6dd6b5f7c75444df473835dbacd19e3c94",
+      "targetSha256": "bdb77d8dec4e097b2ccf30c7794a2d6dd6b5f7c75444df473835dbacd19e3c94",
+      "changed": false,
+      "result": "clean",
+      "assessment": "Survived jumps remains a count of jumps survived; no participant or survival condition changed."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[279]/text()",
+      "alias": "most_crew_jumps",
+      "sourceSha256": "df68032fceefa0d6b00c07a3ae57f336a88d256439ad44e2bafaaf195f7575d7",
+      "previousTargetSha256": "01f39040b0f889f88cfb8b650177f5c928b0b827dcac7766ee179d5e57f59818",
+      "targetSha256": "01f39040b0f889f88cfb8b650177f5c928b0b827dcac7766ee179d5e57f59818",
+      "changed": false,
+      "result": "clean",
+      "assessment": "Most jumps survived remains the highest survived-jump count."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[375]/text()",
+      "alias": "button_jump",
+      "sourceSha256": "f8b3c726c4df49d1b82f9e2cfea52441557a3bda1d34abd0971ec63752ac799c",
+      "previousTargetSha256": "048780b9e90f400ddfa56ca0efbda944554c90a5e48b65e0e0bd8372928db38d",
+      "targetSha256": "d0b34556989bc4d403c279757bd23c813bfe64a0a4a456edf27a85e5aa223778",
+      "changed": true,
+      "result": "clean",
+      "assessment": "Lompat is a complete natural Indonesian imperative for the jump action. Capitalization changes presentation only; no word, action or grammatical meaning is omitted. Lowercase continuation is acceptable for this UI adaptation. Native fit/readability is not tested."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[376]/text()",
+      "alias": "ftl_drive",
+      "sourceSha256": "dfd55f8ecf75ddc32f3c442de7caeed72f9c15457c10e2705c0d43338d6fd6a7",
+      "previousTargetSha256": "98b144a34718d70e0401f1dfa813eae3d3c3c0bda7be41dabb4fff608ececacb",
+      "targetSha256": "98b144a34718d70e0401f1dfa813eae3d3c3c0bda7be41dabb4fff608ececacb",
+      "changed": false,
+      "result": "clean",
+      "assessment": "Penggerak FTL exactly matches approved terminology."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[377]/text()",
+      "alias": "ftl_charging",
+      "sourceSha256": "5b5203bb77df8bd035361b1b8b5e7ed9b8cf770eb0c9f5b44cc478d6ee8883a2",
+      "previousTargetSha256": "920e3b1a9ab2a8199ef0740492dd183c2a971f9bd7ef9b0e8b92a7c8fb376a5d",
+      "targetSha256": "920e3b1a9ab2a8199ef0740492dd183c2a971f9bd7ef9b0e8b92a7c8fb376a5d",
+      "changed": false,
+      "result": "clean",
+      "assessment": "MENGISI DAYA retains the current charging process."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[378]/text()",
+      "alias": "ftl_ready",
+      "sourceSha256": "65cb86ea40a10f285bbacaa45df854052f126981819b0fd64b8c2eed4f6dc648",
+      "previousTargetSha256": "fcbe1f2d3fd1d2c33a3b13dfdedfa67c14d404aa9d34ff2ee7eadb8546908436",
+      "targetSha256": "fcbe1f2d3fd1d2c33a3b13dfdedfa67c14d404aa9d34ff2ee7eadb8546908436",
+      "changed": false,
+      "result": "clean",
+      "assessment": "SIAP! retains readiness and exclamation."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[446]/text()",
+      "alias": "warning_boss_jump",
+      "sourceSha256": "d2c8374c9f4f12bcbc976519da4a505388862e47d3ea366e936fae1d19bbf54a",
+      "previousTargetSha256": "1c9761396105317728b2d6ae59b687b58d9c88a2bc7f85da8a26b4d6595d788c",
+      "targetSha256": "1c9761396105317728b2d6ae59b687b58d9c88a2bc7f85da8a26b4d6595d788c",
+      "changed": false,
+      "result": "clean",
+      "assessment": "KAPAL BENDERA\\nMELOMPAT retains flagship subject, jump process and exact newline escape."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[496]/text()",
+      "alias": "boss_jumps",
+      "sourceSha256": "3823c48b32c622211db77cd2430449d2bb5c9352f1c9e1581d837ca62f8015af",
+      "previousTargetSha256": "e609f2cb97e996a305106ead5b1b0c62aa6186045e49741709f51d3a0a3adced",
+      "targetSha256": "e609f2cb97e996a305106ead5b1b0c62aa6186045e49741709f51d3a0a3adced",
+      "changed": false,
+      "result": "clean",
+      "assessment": "Giliran hingga pangkalan hancur retains turns remaining until base destruction; internal alias does not change displayed meaning."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[933]/text()",
+      "alias": "jump_button",
+      "sourceSha256": "320d66c8fd58f3be8a30bf719f1dbfd9a8c636933339c96131db896eba5a8c57",
+      "previousTargetSha256": "9fc082930ffce8f5681e97a1173a6dd99cdd4e6252a77972ced80b8979d9d982",
+      "targetSha256": "9fc082930ffce8f5681e97a1173a6dd99cdd4e6252a77972ced80b8979d9d982",
+      "changed": false,
+      "result": "clean",
+      "assessment": "Tooltip retains opening star map, choosing jump location and hotkey binding; literal \\n and \\1 remain exact."
+    }
+  ],
+  "newFullCorpusSemanticReadUnits": 0,
+  "retainedEvidenceBoundary": "5495 unchanged targets retain verified prior applicable semantic evidence; 2609 independent closure receipts and2005 mandatory regression receipts verified against exact previous snapshot. These are historical reads, not newly read semantic text. Nine unchanged closure rows were actually read again within this10-row packet.",
+  "usage": {
+    "source": "own-session cumulative total_token_usage; no inherited history or pre-assignment model requests",
+    "session": "01a17aa0-0dea-7022-b208-64333ce8c357",
+    "cutoffTimestamp": "2026-10-26T23:54:08.932Z",
+    "cutoffOrdinal": 140,
+    "requestRecordsThroughCutoff": 17,
+    "input": 1081689,
+    "cachedInput": 1009920,
+    "output": 6734,
+    "reasoning": 728,
+    "total": 1088423,
+    "unmeasuredReportingTail": true,
+    "tailNote": "This writing request, subsequent validation/reporting and platform overhead after cutoff are unmeasured here. Cached input is included in input; reasoning is included in output. Parent orchestration is separate and unknown to this reviewer."
+  },
+  "runtime": "not-run",
+  "visual": "not-run",
+  "fonts": "not-run",
+  "nativeReadability": "not-run",
+  "install": "not-run"
+}

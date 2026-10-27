@@ -13,9 +13,9 @@
   "correctedUnitsThisContinuation": 37,
   "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
   "glossarySha256": "8b16372384671929a506db5dc621550e60e5816242dc022799a738001e2386d2",
-  "generatedManifest": "localization/id/generated/manifest.json",
-  "generatedManifestSha256": "dcbaee6cdefa2ef30390a88ebc317f9278d19bbd35021bf7288acd5f70393963",
-  "generatedSnapshot": "localization/id/generated-runs/7ad6e7016ca4c5cf8740fec00e1da26e33fa3516e8f491b6f3afed9f9bb577ff",
+  "generatedManifest": "localization/id/generated-runs/f51cf1e9b37636a94538cd5a554553b97468b7db4b9ddda51e5cedb14ecff654/manifest.json",
+  "generatedManifestSha256": "0e3f78f102b110d81128309fd75396bb241a33160b156552d0a15b44f5d4d1b8",
+  "generatedSnapshot": "f51cf1e9b37636a94538cd5a554553b97468b7db4b9ddda51e5cedb14ecff654",
   "semanticEvidence": "localization/id/audit/semantic-001",
   "semanticSnapshotManifestSha256": "10e178f21044dd91cc57c21a1ebad4becbb138a3a6d32d439b638fde83b3ca75",
   "semanticRowsSha256": "cbf89bc29e987e4e776a14367b5f68c8f0bbe281e0e3b80aa6a4107d5a253118",
@@ -802,7 +802,7 @@
     }
   ],
   "knownSourceUncertainty": "TH-SOURCE-001 preserves pinned English and XML signs; native effect remains unverified. Source Boss Beam breachChance/text mismatch preserved.",
-  "independentReview": "pending",
+  "independentReview": "clean; actual caption delta plus exact retained prior acceptance",
   "runtime": "not-run",
   "visual": "not-run",
   "fonts": "not-run",
@@ -846,5 +846,15 @@
   "sourceAdjudication": {
     "path": "localization/source-findings-mine-wire-001.json",
     "sha256": "7d557fa6baf95f505c72ccf2e355c8553c1c5b50ef4a68c4573802b2cef7e4ef"
+  },
+  "nativeCaptionCorrection": {
+    "packet": "localization/id/audit/native-caption-diff-001/manifest.json",
+    "changedUnits": 1,
+    "authorReadClosureUnits": 10,
+    "independent": "clean",
+    "review": "localization/id/audit/native-caption-diff-001/independent-result.json",
+    "reviewSha256": "d9db0448e09c67832236a567132803710fc92ad6febfde01fbd91244acb2d752",
+    "newSourceTargetPairsRead": 10,
+    "retainedExactUnchangedUnits": 5495
   }
 }

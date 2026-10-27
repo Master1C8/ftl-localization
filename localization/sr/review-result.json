@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 1,
+  "locale": "sr",
+  "job": "review-sr-001-continuation-010",
+  "reviewer": "01a175b1-24cb-72a2-b3fb-b295a243020b",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "status": "clean",
+  "scope": "Independent first-cycle2440-unit closure plus mandatory primary/supplement catalog; static text only",
+  "authorStatus": "author-complete",
+  "sourceUnits": 5496,
+  "fullSemanticReviewedUnits": 5496,
+  "fullSemanticCoverageAttribution": "Verified author receipts only; not claimed as this reviewer reads",
+  "assignedReviewUnits": 2440,
+  "independentReviewedUnits": 2440,
+  "remainingReviewUnits": 0,
+  "mandatoryRegressionUnits": 2005,
+  "mandatoryRegressionReviewedUnits": 2005,
+  "mandatoryRegressionStatus": "clean;2005/2005 actual-read on unchanged hashes",
+  "firstUnreadClosureOrdinal": null,
+  "firstUnreadId": null,
+  "firstUnreadAlias": null,
+  "readReceipts": {
+    "localization/sr/audit/independent-001/reads/0001-0030.json": "74cd67f60145cffa938208ac0e4289a2d050d6eeddc6f94262a568ed878d2a23",
+    "localization/sr/audit/independent-001/reads/0031-0065.json": "ed599e98b5e255c72f50ab28394102848c5422ad3f95fb9a682b95f2164a0609",
+    "localization/sr/audit/independent-001/reads/0066-0180.json": "9f797a257c5d6aaac14114903dd3f9ee24b42d3dd052cf6a8205e84ab7c86be0",
+    "localization/sr/audit/independent-001/reads/0181-0330.json": "a2b6137bf1ea0daf785446931bde92628c4097fdb02614fd0ad61e5fc548c284",
+    "localization/sr/audit/independent-001/reads/0331-0355.json": "7dd12a0cef74ca485b2b8f7882140b79527f53c3addb88b4ce049d272e799536",
+    "localization/sr/audit/independent-001/reads/0356-0375.json": "e180487e9af0eea4dda8a25b8ce93332368504dff6584226bb3b586e710bf931",
+    "localization/sr/audit/independent-001/reads/0376-0400.json": "21e2a3d0c9f58cd954b41242bc6db9e860066e5fb017b565179dd57aab873d10",
+    "localization/sr/audit/independent-001/reads/0401-0425.json": "d228020f7036e068fc3d3ce286274863ff49b81f9715e9db550c3709547f55d2",
+    "localization/sr/audit/independent-001/reads/0426-0450.json": "8d95fbe8681acbada31b5fc929ce3bb1de1c00e64436de7298d2222fe4216172",
+    "localization/sr/audit/independent-001/reads/0451-0475.json": "69f131031e02210aad22b475016c19440924890535dd21c44a728ccd3ad46191",
+    "localization/sr/audit/independent-001/reads/0476-0500.json": "840736e4553c55271c26ed80f1e4ea7920f05f5bee87b1d93de0033ae888c159",
+    "localization/sr/audit/independent-001/reads/0501-0520.json": "78825fca67d5739acb56caac3836be2a3ffd96f0d6beae5e4ab2ba4a3f5e8c88",
+    "localization/sr/audit/independent-001/reads/0521-0545.json": "0c07c56c04085eb81bd2209e12d8f27746822df38d95c871a9a7402094c9c1d5",
+    "localization/sr/audit/independent-001/reads/0546-0570.json": "dcf29ab23ec3b61a3ca9a1d81e012ad0b00d93f3a19ed58bc7c3b195f8c9d1be",
+    "localization/sr/audit/independent-001/reads/0571-0600.json": "171982b610b349d874a83bb3a673e530509738e7da0e9a506e9a79bc10c550e0",
+    "localization/sr/audit/independent-001/reads/0601-0625.json": "331e69d83f994dbfacda4233fc3f9fbfbec35f913b7446f23f5c378070989baf",
+    "localization/sr/audit/independent-001/reads/0626-0650.json": "726ba81e6b12a08728d53465f54cfa21bdc47b4a339723a0750633d6ab14f23b",
+    "localization/sr/audit/independent-001/reads/0651-0675.json": "3fedbcc139a0cc9c3c4fb79bb146b22c78d4046f156a24e077e7b3757e83f9a7",
+    "localization/sr/audit/independent-001/reads/0676-0700.json": "eb06f35a863190930a806fb09c2055630109c019fa7a6870af76380645e2ea6b",
+    "localization/sr/audit/independent-001/reads/0701-0725.json": "202a476f5602d540b027b912cb64924cb36545bae8c216e02c2063de8b1362c7",
+    "localization/sr/audit/independent-001/reads/0726-0750.json": "65ec01c3041d768b59380e15b84f49c95325d0dd5495bf2878c0ddb4cad3ca23",
+    "localization/sr/audit/independent-001/reads/0751-0775.json": "9ab6d795277609788a732476519497353d26265e71c9b4bd628211b760cccce7",
+    "localization/sr/audit/independent-001/reads/0776-0800.json": "26e05bf0ca1d0d3831da4d3dc6e13444a184bb5bca261d54b6da8f19869e5855",
+    "localization/sr/audit/independent-001/reads/0801-0825.json": "fcd131891a7ba7f9228e730d0f0a8dd6694376c8d16e9364306df0f146656d86",
+    "localization/sr/audit/independent-001/reads/0826-0850.json": "af5fe5fbcbcace42d390b70960d6f5cd742947e510bc5c2fd43716ae1cfc74f5",
+    "localization/sr/audit/independent-001/reads/0851-0875.json": "15999eb0a3b411d408fabdbd5e38ef1b5c704fa2aeb9ac23f26067507c2e2aa6",
+    "localization/sr/audit/independent-001/reads/0876-0900.json": "d20a96d276e27d4f09ca2bd645c0a74b3c9a72b61e9f98dcba4088adfd999462",
+    "localization/sr/audit/independent-001/reads/0901-0925.json": "989f92df819f2b0ebffb2477dcf21f27ee494c24138fe8b45e385b912325e0f3",
+    "localization/sr/audit/independent-001/reads/0926-0950.json": "7c8789408683f6f3f34d24ce770665b606c5f90fb857978faa6f6ef1ece653cb",
+    "localization/sr/audit/independent-001/reads/0951-0975.json": "aff9c036e2ba40ae35e6043776f80e6700a779196a47b7dc8bfcad07b0945cb7",
+    "localization/sr/audit/independent-001/reads/0976-1000.json": "3e8e6eed23ea41e0c7706fa0d8f6dde14bf646a2313cf35e8fa5304725295ee4",
+    "localization/sr/audit/independent-001/reads/1001-1025.json": "ab5e6d5b1cfa8d122d2bb68280b104d759a6b6ce01b05e064190d2d07df52248",
+    "localization/sr/audit/independent-001/reads/1026-1050.json": "6f7210db9fd2bf258cf895af0278ed6cbbf51854c41b9b3ccbe082dfedb22677",
+    "localization/sr/audit/independent-001/reads/1051-1075.json": "146141e3cd5e583691ca1192f10e54620fa2ce4c05510ce65a94d4ef6858f289",
+    "localization/sr/audit/independent-001/reads/1076-1100.json": "001ccd763c50666e02a444a754f2d6d19a10a76b6a300092aa2d087721085c05",
+    "localization/sr/audit/independent-001/reads/1101-1125.json": "e98e81592323a6241910f6b6f72a862a1f37bb2b130a4c7fc9d99caf0fa9d170",
+    "localization/sr/audit/independent-001/reads/1126-1150.json": "60f234d21dba7a33b15450bb6e4b3f9c8830735bde43ca6718b7bc17ba288150",
+    "localization/sr/audit/independent-001/reads/1151-1175.json": "0f2b39de9f0abf7eda4164162fc8904588ea1fdfb17a9d9fc3ebbff503f8612c",
+    "localization/sr/audit/independent-001/reads/1176-1200.json": "c31b72b31946ec9e9f4dc51896f533b46b2f44beb617116209ce179013b7f926",
+    "localization/sr/audit/independent-001/reads/1201-1225.json": "3e8ea77f92b2e2d478e7a2ad1a1cbb750ed085a82c9670b31efc0c44f9dbac8a",
+    "localization/sr/audit/independent-001/reads/1226-1250.json": "f4b494f76432c61071f08b3b2ecade68dcb0ee482650373fc443e0d0fff8eb63",
+    "localization/sr/audit/independent-001/reads/1251-1275.json": "59732a2c340a380afb02af7b1e75ffd7535a25f26cbab1bdfd96d8352279422a",
+    "localization/sr/audit/independent-001/reads/1276-1300.json": "4e5b40c4adc03cfb64a8efc3c1941412d0cfd1e9010c3d128a57791cc453f9cb",
+    "localization/sr/audit/independent-001/reads/1301-1340.json": "9ab12b7758a58b4c0f9b0c847d6387fa1f0872829d7ca1ef02b57d51d16a5ba3",
+    "localization/sr/audit/independent-001/reads/1341-1390.json": "99d0a1368554fb53096f6c672187f84fe27c376bac700a300101acfa702c78e1",
+    "localization/sr/audit/independent-001/reads/1391-1440.json": "e396da00034be4e2ba0e608172c79b89f50e214945a2bf4448c05a37047dda9f",
+    "localization/sr/audit/independent-001/reads/1441-1500.json": "29c7238eb777a6d897f8262ba125ecdbfebc3acc0a1b8c634443a11731732098",
+    "localization/sr/audit/independent-001/reads/1501-1560.json": "4b176785c8da006355d73212e3fae7b454b3b5844c0a322adc33381357daf09f",
+    "localization/sr/audit/independent-001/reads/1561-1610.json": "47e09742b6a30d0ee13504793724221300cbeabb9f644aee9c659af74891aeda",
+    "localization/sr/audit/independent-001/reads/1611-1660.json": "319c696a0a44696f8c2f74c4da5ff64ffa32d9ce45530a4175337747faa021b7",
+    "localization/sr/audit/independent-001/reads/1661-1710.json": "98818378a61b1d8d943e033371f3107704b40cbdf08436ca734481f41e2effb6",
+    "localization/sr/audit/independent-001/reads/1711-1760.json": "0d8d6b876ca428a9f868fac81c2384eb6fa11404c4433155ac8b6276555a5acb",
+    "localization/sr/audit/independent-001/reads/1761-1810.json": "56613c0ac31e6e8dcfa7a4a73d5da0cf4029576600e8e68c65829a1ef18d6fa4",
+    "localization/sr/audit/independent-001/reads/1811-1860.json": "ce8b311ee878e269f7341f9d4073e0864d677eb67e7cf74019122240cb322483",
+    "localization/sr/audit/independent-001/reads/1861-1910.json": "c4e69fcffb7ca4b9593557c3d3da5fee84afd1cacdaaca421c754badbe568f04",
+    "localization/sr/audit/independent-001/reads/1911-1960.json": "d853b76ed9ff110d6abab0c2073870ddf828ebecbc1ce7e5b842d0e1006cbc89",
+    "localization/sr/audit/independent-001/reads/1961-2010.json": "561c098945ecb7ae22b07ce5a0744360e9d533d8f3e80ea6419bf8989f505ace",
+    "localization/sr/audit/independent-001/reads/2011-2060.json": "e2097a8fc7f7a8ec198501ce2608f88ad13e97b106f774185c7c476485192019",
+    "localization/sr/audit/independent-001/reads/2061-2110.json": "155ffe46085fd2cca13c012d735f3fa01a5026d1428ca4564c15e1053b8ca157",
+    "localization/sr/audit/independent-001/reads/2111-2160.json": "7c6e9a162a94c994aa0e8a8e87f7888aef8775c595497d7e7a250b401ba8c6fc",
+    "localization/sr/audit/independent-001/reads/2161-2210.json": "5211d42f1e3698f9706794ac18cb4a662b525166d4d1f7d15654cd6d377bb0f3",
+    "localization/sr/audit/independent-001/reads/2211-2260.json": "af944f27ef2a63bc589c36c163a31965fe9aed0a8e0f4b31562ec0ffe0f38056",
+    "localization/sr/audit/independent-001/reads/2261-2310.json": "6c5a6ce7fc6faa12d3442ad28dca852cb810b94547426d8921bfa65afea436bb",
+    "localization/sr/audit/independent-001/reads/2311-2360.json": "52c1d8e9a3ef844c6996a8f79216314a8fdbdd58f5ac17ddb2b5ce6261317917",
+    "localization/sr/audit/independent-001/reads/2361-2400.json": "0ca45e0d5904e997bbdc4194ffecd7f7ff7a9a4f10f891229b03daf52bc3e9c7",
+    "localization/sr/audit/independent-001/reads/2401-2440.json": "1c4b74ddec10e5a7d7eff5353f591e97e5e3206e849bfe95052a080e396b3b85"
+  },
+  "reviewedIds": "localization/sr/audit/independent-001/reviewed-ids.txt",
+  "reviewedIdsSha256": "cb44d9f5c201fc1ecf00825f4f369341fba67532570385f1d88d163359610288",
+  "remainingIds": "localization/sr/audit/independent-001/remaining-ids.txt",
+  "remainingIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "additionalContextReadReceipts": {
+    "localization/sr/audit/independent-001/additional-context-read-001.json": "535b9bfefcd4831b1255687e30cb26720c18ce5663bd8ae9240328f9c6398fc7",
+    "localization/sr/audit/independent-001/additional-context-read-002.json": "d97ef250a212f149f9f53f98caaad786dc443e66260f4873ab4294f4f4874c48",
+    "localization/sr/audit/independent-001/additional-context-read-003.json": "802dcf93509a9f1e9134e376c39577c0e09bf8e0d4808d29bb6139d2ae8d8683"
+  },
+  "additionalNonPacketXmlRootCount": 0,
+  "provenanceVerificationSha256": "159d27b2dfe1c1b48b547dbec9f32f7ed04d85862ec79a695e3598688aa9f690",
+  "artifactCorpusSha256": "ec82cf2052aa31fc1d881c5db78b806309380039d16e8a98208130c53509e449",
+  "actualReadXmlRootCount": 532,
+  "unreadXmlRootCount": 0,
+  "unreadXmlRoots": "localization/sr/audit/independent-001/unread-context-roots.txt",
+  "proposals": "localization/sr/audit/independent-001/proposals.json",
+  "proposalsSha256": "19d555e320c9bd10a423cdc09fbc3e6f9b9b2fb5d9e69f96dda83da5a5fb20a3",
+  "unresolvedObjectiveFindings": [],
+  "dismissedCandidateCount": 1,
+  "closureManifestSha256": "30192446b1550f1b8dbb5046e6a53b550d7761873e1ab9426b8353116816b9bc",
+  "closureIdsSha256": "cb44d9f5c201fc1ecf00825f4f369341fba67532570385f1d88d163359610288",
+  "reviewRowsSha256": "522d58fa889d604a87603cc3771cb8ba76582f6fec8a49d52f9c28a81be0f267",
+  "artifactManifest": "localization/sr/generated-runs/6c2fb1e7fc9ca9beba2a4fa32a9ee8d2936f5f05730ddf80b4405ce7904c07a3/manifest.json",
+  "artifactManifestSha256": "9e52a3534ab86225308dea0b5a2518dbe1aaa3151cb11f976e41091bceb6d94d",
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "glossarySha256": "8c8d7c151c1a1606b9bdc859aabcd7a01d7866e0ec09d100d906ff1293a2cf59",
+  "englishGlossarySha256": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7",
+  "supplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+  "supplementDecisionsSha256": "170da4791ff9b4cf44478e74d61eda940973767ac9e9933c4360137594e46504",
+  "knownSourceFindings": [
+    {
+      "id": "SR-SOURCE-001",
+      "status": "reported-source-discrepancy; faithful target retained",
+      "stableId": "data/blueprints.xml#/FTL[1]/weaponBlueprint[3]/tooltip[1]/text()",
+      "alias": "u00014",
+      "source": "Beam weapon, 2 damage per room with small breach chance.",
+      "target": "Оружје са зраком, 2 поена оштећења по просторији уз малу вероватноћу пробоја.",
+      "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+      "contextFile": "resource-inspection/source-data/data/blueprints.xml",
+      "contextFileSha256": "42e78e0c664d8f5d3ab22061f57c1bdd969998008b56f4563ec67e081571677b",
+      "contextLocator": "/FTL[1]/weaponBlueprint[3] (ARTILLERY_BOSS_3, NOLOC=1)",
+      "evidence": "Tooltip says small breach chance while the same XML weapon root has breachChance=0.",
+      "disposition": "Preserve the pinned English meaning and XML control. No gameplay/source repair requested or performed. Coordinator/source adjudication remains visible; runtime reachability and native effect are unverified.",
+      "translationBlocker": false,
+      "runtime": "not-run"
+    },
+    {
+      "id": "SR-SOURCE-002",
+      "status": "reported-source-discrepancy; faithful target retained",
+      "stableId": "data/text_events.xml#/FTL[1]/text[1935]/text()",
+      "alias": "event_PIRATE_BRIBER_WIN_1_c1_choice",
+      "source": "Destroy the ship and salvage it.",
+      "target": "Уништите брод и покупите употребљиве остатке.",
+      "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+      "contextFile": "resource-inspection/source-data/data/events_pirate.xml",
+      "contextFileSha256": "cd20b30cbb44d36647c6b973d1185ca39592500d5c2f73ca5f927f2e108db641",
+      "contextLocator": "/FTL[1]/eventList[8]/event[1]/choice[1] (PIRATE_BRIBER_WIN)",
+      "evidence": "Choice says destroy ship and salvage; result event_PIRATE_BRIBER_WIN_1_c1_text says strip useful items and leave crew hoping for help. The XML choice has autoReward only, no explicit victim ship destruction command.",
+      "disposition": "Translate both pinned display fields faithfully; do not reconcile them by deleting crew survival or weakening destroy choice. Native interpretation/reachability unverified.",
+      "translationBlocker": false,
+      "runtime": "not-run"
+    },
+    {
+      "id": "SR-SOURCE-003",
+      "status": "reported-source-discrepancy; faithful target retained",
+      "stableId": "data/text_events.xml#/FTL[1]/text[1531]/text()",
+      "alias": "event_FUEL_SELLER_DISTRESS_c1_text",
+      "source": "\"This ship has registered that your one-time complimentary emergency fuel allowance has been consumed.\"",
+      "target": "„Овај брод је забележио да је ваша једнократна бесплатна количина горива за хитне случајеве потрошена.“",
+      "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+      "contextFile": "resource-inspection/source-data/data/events_fuel.xml",
+      "contextFileSha256": "9b72eb8052bec0ad00dbf29de0d7c6e6a1ee9c2d62aa406d802557c7f6cbe895",
+      "contextLocator": "/FTL[1]/event[10]/choice[1] (FUEL_SELLER_DISTRESS)",
+      "evidence": "Display says one-time complimentary emergency fuel allowance has been consumed, while this result also calls autoReward LOW fuel_only. Message may describe the just-consumed allowance; native sequence not run.",
+      "disposition": "Keep consumed (not already unavailable) wording and original reward/control. Do not invent refusal or omit fuel reward. Source/native-engine uncertainty only.",
+      "translationBlocker": false,
+      "runtime": "not-run"
+    },
+    {
+      "id": "TH-SOURCE-001",
+      "status": "adjudicated-preserve-source-with-unverified-native-effect",
+      "sourceEvidence": "The pinned XML uses modifyPursuit +1 for FUEL_FLEET_DISTRESS and -1 for FUEL_FLEET_DELAY; source text variants describe tracking difficulty/delay. Native engine interpretation and reachability were not run.",
+      "decision": "Keep the canonical English meaning and all original XML controls, signs and branch identities. This is a recorded source/engine uncertainty, not permission to reverse target wording or repair the game. Faithful text is not blocked solely by this known source uncertainty.",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[1585]/text()",
+        "data/text_events.xml#/FTL[1]/text[1586]/text()",
+        "data/text_events.xml#/FTL[1]/text[1587]/text()",
+        "data/text_events.xml#/FTL[1]/text[1588]/text()",
+        "data/text_events.xml#/FTL[1]/text[1589]/text()",
+        "data/text_events.xml#/FTL[1]/text[1590]/text()",
+        "data/text_events.xml#/FTL[1]/text[1591]/text()"
+      ],
+      "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+      "supplement": "localization-assets/special-scenes-supplement-001.json",
+      "supplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+      "disposition": "Keep the canonical English meaning and all original XML controls, signs and branch identities. This is a recorded source/engine uncertainty, not permission to reverse target wording or repair the game. Faithful text is not blocked solely by this known source uncertainty.",
+      "translationBlocker": false,
+      "runtime": "not-run"
+    }
+  ],
+  "selectorReview": "Clean static dependency assessment: all52 corrections,363 context,52 repetitions,47 glossary/referent,216 runtime-binding and2005 mandatory component IDs reproduced in2440 union. All532 XML roots,117 named-load edges and36 assembly records read across retained/new receipts. No missing invalidated dependency or source/glossary/parser/binding restart trigger found.",
+  "preflight": "Final validate,decisions-check,build,verify-export all exit0 on unchanged6c2fb1e7... inputs; packet verify reproduces397 components byte-for-byte. Semantic acceptance comes from actual receipts, not these commands.",
+  "evidenceDirectory": "localization/sr/audit/independent-001",
+  "runtime": "not-run",
+  "visual": "not-run",
+  "fonts": "not-run",
+  "textures": "not-run",
+  "release": "not-run",
+  "authorTargetsChanged": false,
+  "nextAction": "Coordinator verification and canonical Git integration",
+  "usage": {
+    "sessionId": "01a175b1-24cb-72a2-b3fb-b295a243020b",
+    "model": "gpt-6.1-sol",
+    "reasoning": "high",
+    "inputTokens": 13455905,
+    "cachedInputTokens": 13113600,
+    "outputTokens": 19067,
+    "reasoningTokens": 5718,
+    "totalTokens": 13474972,
+    "measurementCutoff": "2026-10-26T01:04:28.208Z",
+    "source": "Own fresh CLI session latest event_msg token_count.info.total_token_usage; no parent/other-session counters.",
+    "scope": "Whole worker session: instructions/preparation, provenance verification, semantic review, validation and reporting mixed; no phase split claimed.",
+    "tail": "Model requests and reporting after cutoff unmeasured; this report cannot measure itself. Cached input is included in input; reasoning in output.",
+    "coordinatorUsage": "Unknown to this worker; parent owns separate orchestration accounting."
+  },
+  "updatedAt": "2026-10-26T01:05:22.855756+00:00",
+  "reviewerSessions": [
+    "01a1759f-f9d6-7011-9bb6-07ea7e365afc",
+    "01a175b1-24cb-72a2-b3fb-b295a243020b"
+  ],
+  "independent": true,
+  "closureAssessment": "localization/sr/audit/independent-001/closure-assessment-010.json",
+  "closureAssessmentSha256": "82e5309a1e6d4b8c60cf17c0a3a65f47a17fd80e0b7272dc112d3f41a7fb0c5b",
+  "staticVerification": "localization/sr/audit/independent-001/final-static-verification-010.json",
+  "staticVerificationSha256": "5048250ace2a12a0a4e89ec8108463cb2abb9f6258ec0ef66da7edebda6ad2e0",
+  "continuationVerification": "localization/sr/audit/independent-001/continuation-verification-010.json",
+  "continuationVerificationSha256": "564711e19d9ad66607f5e19417d143e8f249a74945fdf2079a391aba75ed5af8",
+  "reviewedThisContinuation": 1440,
+  "priorVerifiedIndependentUnits": 1000,
+  "retainedAuthorSemanticEvidence": {
+    "unmodifiedFinalUnits": 5444,
+    "correctedFinalUnitsWithAuthorDelta": 52,
+    "sourceTargetTotal": 5496,
+    "completion": "localization/sr/audit/semantic-001/completion.json",
+    "completionSha256": "be704186bf7ce4957b3d3f622bc236e014a183640ac1637c169281e57de58dfd",
+    "delta": "localization/sr/audit/corrections-001/author-delta-read.json",
+    "deltaSha256": "d524ae885218a0a13faa9a4df8be7e2263a68d22ecbddc75edaadd8881246f2e",
+    "provenance": "localization/sr/audit/independent-001/provenance-verification.json",
+    "provenanceSha256": "159d27b2dfe1c1b48b547dbec9f32f7ed04d85862ec79a695e3598688aa9f690",
+    "boundary": "Verified author5496-unit original semantic receipts plus52 final correction reads; distinct independent closure receipts do not claim a second full corpus pass."
+  },
+  "sourceContextFilesRecheckedUnchanged": 103,
+  "inputFingerprint": "6c2fb1e7fc9ca9beba2a4fa32a9ee8d2936f5f05730ddf80b4405ce7904c07a3",
+  "artifactOutputs": {
+    "corpus.jsonl": {
+      "sha256": "ec82cf2052aa31fc1d881c5db78b806309380039d16e8a98208130c53509e449",
+      "bytes": 2165622
+    },
+    "platform-macos-sr.json": {
+      "sha256": "fcf80618d33ec3fcebbd558668e2e303838010b216b34d86e5d980ce738286e0",
+      "bytes": 175
+    },
+    "source-field-replacements/data/blueprints.xml": {
+      "sha256": "9672ba6e226214a2a4343d7184170b8b33474007bf6a88ae9675facd5fe8a0d0",
+      "bytes": 135679
+    },
+    "source-field-replacements/data/dlcBlueprints.xml": {
+      "sha256": "160fc9406e02dea8afdee1538432e11af6eee3480ee31c00b796e1cf6914de3f",
+      "bytes": 40792
+    },
+    "source-field-replacements/data/dlcEvents.xml": {
+      "sha256": "813734d2a0e7650c1893ad9676d4ab7d77b02467812d6b2f0d12eb5f03d26f46",
+      "bytes": 7030
+    },
+    "source-field-replacements/data/events.xml": {
+      "sha256": "73f7eb7e0cef6994c04c7209b4fde7f9a084d25a1df801c735bc8178abb66faf",
+      "bytes": 99392
+    },
+    "source-field-replacements/data/events_pirate.xml": {
+      "sha256": "1ca15720f232d3229812066cf9e3ff49cb9841b9302169de7d407d6454a4d33a",
+      "bytes": 14504
+    },
+    "source-field-replacements/data/events_ships.xml": {
+      "sha256": "7792b506766e7be4b229ea7a8725e849ddda5ad601b06c19bfd55a2098b3d9f1",
+      "bytes": 51111
+    },
+    "source-field-replacements/data/nameEvents.xml": {
+      "sha256": "bd58076c23a5984602bf642e21f9027955ecae9f9e77167d50770a33b3ad7579",
+      "bytes": 11452
+    },
+    "source-field-replacements/data/names.xml": {
+      "sha256": "760bc8a37a8b616c041a0b497c135121ffa5643f6e1c0bab2fb81a165a960d7c",
+      "bytes": 46254
+    },
+    "source-field-replacements/data/newEvents.xml": {
+      "sha256": "64214688f278c6226bd6eca9fb6a8d20c87efba7918d97d545a6a2065167d772",
+      "bytes": 61900
+    },
+    "source-field-replacements/data/text_achievements.xml": {
+      "sha256": "df97a7ebf1b508e4de169ae581ad2a3eb89bf2f463ffef8e9227f0d8d93d1933",
+      "bytes": 13546
+    },
+    "source-field-replacements/data/text_blueprints.xml": {
+      "sha256": "a848cba5d39ddae57e483c35dabac68fcc83eb28f4b3cbcb8c8b8b81ca8dec0a",
+      "bytes": 78967
+    },
+    "source-field-replacements/data/text_events.xml": {
+      "sha256": "e109e85cb73f251e0feb12946db28cd9d2e4c000284536bf60e9f31efd8ff08c",
+      "bytes": 842754
+    },
+    "source-field-replacements/data/text_misc.xml": {
+      "sha256": "fcb2c7a72ed15d93251b707bc7e26a7920f9e60d554a456f6951580003f640ef",
+      "bytes": 119109
+    },
+    "source-field-replacements/data/text_sectorname.xml": {
+      "sha256": "1bbe90fba2353b44ee94d61545e02871756695b3a77b2309fc7893a6afc3a4f1",
+      "bytes": 3619
+    },
+    "source-field-replacements/data/text_tooltips.xml": {
+      "sha256": "e05fe103f7ca0ca2ffd5a62b3dc1273850e6b0b7f18ceee6988f1c8fe16891fe",
+      "bytes": 11466
+    },
+    "source-field-replacements/data/text_tutorial.xml": {
+      "sha256": "6ebfcbd7bd48cc3805343daa03e14edaaa1bda74086788b24c970e6289f00b71",
+      "bytes": 19348
+    },
+    "text-sr.vnrevival.xml": {
+      "sha256": "dc3cf2b0d09c8031d789a210174b9c267b84daea29ab7b12f5ec340f928034ce",
+      "bytes": 1127083
+    }
+  },
+  "protectionEvidence": {
+    "sourcePreflight": "localization/sr/evidence/source-preflight-005.json",
+    "sourcePreflightSha256": "e4c37b9661c0309917a3042cf82de3644e1569a0ff748ecef0b67d347c0e30b4",
+    "sourceProtectedRecords": 131593,
+    "sharedSourceFiles": 207,
+    "sourceInventoryUnits": 5493,
+    "platformEnglishUnits": 3,
+    "unresolvedSourceDisplayReferences": 0,
+    "finalReadback": "Build/verify-export compare source XML protected candidates exactly and read every exported target back; immutable source preflight retained on unchanged hashes.",
+    "boundary": "Static extraction/reinsertion only; native archive/game integration not-run."
+  },
+  "priorIndependentWorkerUsage": {
+    "sessionId": "01a1759f-f9d6-7011-9bb6-07ea7e365afc",
+    "model": "gpt-6.1-sol",
+    "reasoning": "high",
+    "inputTokens": 9586039,
+    "cachedInputTokens": 9295360,
+    "outputTokens": 28339,
+    "reasoningTokens": 13582,
+    "totalTokens": 9614378,
+    "measurementCutoff": "2026-10-26T00:48:14.044Z",
+    "source": "Current fresh CLI session event_msg token_count.info.total_token_usage, read once at reporting milestone; no inherited parent/other session counters.",
+    "scope": "Whole worker session through cutoff: instructions/preparation, provenance, semantic review, tools and reporting mixed. No per-phase attribution claimed.",
+    "tail": "Actions, model requests and reporting after cutoff are unmeasured here; final report does not measure itself. Cached input is included in input; reasoning is included in output.",
+    "coordinatorUsage": "Unavailable to this worker; parent owns separate coordinator/orchestration accounting."
+  },
+  "usageAggregation": "Prior worker and current fresh session usage kept separate; no coordinator usage or monetary cost inferred."
+}

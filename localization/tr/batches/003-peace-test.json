@@ -1,0 +1,182 @@
+[
+  [
+    "name_Envoy",
+    "Elçi"
+  ],
+  [
+    "text_REBEL_1",
+    "Geminize çağrı geliyor. \"Sonunda sizi bulduk. Ölmeye hazır olun!\""
+  ],
+  [
+    "text_REBEL_10",
+    "Bu işaret noktasını bir Asi gemisi koruyor. Takip rotası emrediyor ve bir gemiyi daha saf dışı bırakmaya hazırlanıyorsunuz."
+  ],
+  [
+    "text_REBEL_2",
+    "Küçük bir Asi gemisi, küçük bir istasyona yanaşmış. Göze çarpmamaya çalışıyorsunuz, ama sizi fark ediyor. Silahlara güç verin!"
+  ],
+  [
+    "text_REBEL_3",
+    "Bir Asi gemisi bu bölgede devriye geziyormuş. Siz gelir gelmez saldırıya geçiyor."
+  ],
+  [
+    "text_REBEL_4",
+    "Bir Asi gemisi sizi çağırıyor: \"Federasyon pislikleri! Bu anı uzun zamandır bekliyorduk!\""
+  ],
+  [
+    "text_REBEL_5",
+    "Bir ileti alıyorsunuz: \"Üzgünüm efendim, kişisel bir şey değil, ama emir aldık.\" Asi gemisinin silahları ateşe hazır hâle geliyor."
+  ],
+  [
+    "text_REBEL_6",
+    "İşaret noktasının arkasındaki Asi gemisini fark ettiğinizde çatışmadan kaçınmak için artık çok geç."
+  ],
+  [
+    "text_REBEL_7",
+    "Bir Asi gemisi sizi çağırıyor. \"Tek bir Federasyon gemisinin daha iyi bir galaksi hayallerimizi yıkmasına izin vermek için savaşmadık!\" Konuşan kişi silahlarını hedefe kilitliyor."
+  ],
+  [
+    "text_REBEL_8",
+    "Bir Asi gemisi temkinle yaklaşıyor. Kaptan, \"Şahsen Federasyon'da kalırdım,\" diyor. \"Ama ben bir askerim efendim; savaşacak bir savaş olmadan hiçbir işe yaramam. Kalkanlarınızı kaldırın!\""
+  ],
+  [
+    "text_REBEL_9",
+    "Bir Asi gemisi sizi çağırıyor: \"İsyan tamamlandığında sağladığımız daha güvenli dünyayı göreceksiniz. Gerçi siz göremeyeceksiniz, ama ne demek istediğim anlaşıldı.\" Silahlarını hazırlıyorlar."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_deadCrew_text",
+    "Gemilerini sökmeye başlıyorsunuz; barışçıl bir görevden başka bir şey yaptıklarını gösterecek hiçbir şey bulamıyorsunuz. Belki de fazla aceleci davrandınız."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_destroyed_text",
+    "Enkazı ararken kendinizi biraz suçlu hissetmekten alamıyorsunuz. Muhtemelen tuzaktı... değil mi?"
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c1_choice",
+    "İşlerini bitirin."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c1_text",
+    "Saldırıya devam ediyorsunuz."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c2_choice",
+    "Gitmelerine izin verin."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_c2_text",
+    "Silahlarınızın gücünü kesiyorsunuz. Bir süre sonra gemi ağır aksak uzaklaşıyor. Her türlü iletişimi reddediyorlar. Kendinizi biraz suçlu hissetmekten alamıyorsunuz."
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK1_surrender_text",
+    "Karşı koymadıkları açıkça görülüyor. Onları yok etmek istediğinizden emin misiniz?"
+  ],
+  [
+    "ship_ZOLTAN_PEACE_QUEST_ATTACK2_destroyed_text",
+    "Saldırganı yeniyorsunuz, ancak barış gemisi kargaşada atlayıp gitmiş."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c1_choice",
+    "Saldırın."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c1_text",
+    "Silahlarınıza güç verip savaşmaya hazırlanıyorsunuz."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_c1_choice",
+    "Galaksi çok büyük; bu yıkıma yol açmadan, ideallerinize başka bir yerde yer bulabilirsiniz."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_c1_text",
+    "\"Hayır! Sırf sizin 'Federasyon ideallerinize' uymuyoruz diye uzayın ücra köşelerine sürülmeyi kabul etmeyeceğiz!\" Üzerinize geliyorlar."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_c2_choice",
+    "Gerçek ilerleme ancak kan dökülmeden sağlanabilir."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_c2_text",
+    "Birden Asi gemisine dair bütün izler siliniyor ve geminizin çevresinde bir Zoltan filosu beliriyor. Daha önce karşılaştığınız geminin kaptanı köprünüzde ortaya çıkıyor."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_choice",
+    "\"Belki ideallerimizi savaşmadan uzlaştırabiliriz?\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c1_text",
+    "\"İdeallerimiz bu kadar kolay uzlaştırılamayacak kadar farklı. Bunun savaştan başka türlü sona erebileceğini mi sanıyorsunuz?\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c2_choice",
+    "\"Teslim olun. Sonunda yok olmanız kaçınılmaz. Arkamızda onlarca yok edilmiş Asi bıraktık.\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c2_text",
+    "İletişimi kesip hemen saldırıya geçiyorlar."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c3_choice",
+    "\"İsyanınız milyonlarca ölüme yol açıyor. İnançlarınız galaksiyi bölüyor. Tek seçenek birlik!\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_c3_text",
+    "\"Zayıf Federasyon'da İnsanlar uzaylılarla 'eşit' sayılıyor. Tam potansiyelimize ulaşacaksak MİLYARLARCA uzaylının veya insanın hayatını feda etmek haklıdır!\" Üzerinize geliyorlar."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_choice",
+    "Onlarla iletişim kurmayı deneyin."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_c2_text",
+    "İletişimi açıyorlar: \"Sizi kurtaracak herhangi bir şey söyleyebileceğinizi sanmıyorum. İsyan, miadını doldurmuş Federasyon'a hâlâ sadık olanları yok etmeli.\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST2_text",
+    "Barışsever Zoltanların belirttiği konuma varıyorsunuz, ama yakınlardaki tek şey hızla yaklaşan bir Asi gemisi! \"Sizi bulduk! Bu kez kaçamayacaksınız!\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_ATTACK_1_text",
+    "Silahlarınızı şarj ediyorsunuz; gerçi bunun için fazla güç gerekmeyecek."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_ATTACK_2_text",
+    "Tam saldırmaya hazırlanırken yakınlarda bir atlama izi tespit ediyorsunuz. Bir Zoltan savunma gemisi yardımlarına geliyor!"
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_REWARD_1_text",
+    "\"Yöntemleriniz kaba ve kesinlikle etkisiz olsa da önceki görüşmemizi ciddiye aldığınız belli. Geminiz Federasyon'un uyum sağlama isteğini temsil ediyorsa mücadelelerine yardım etmek için elimizden geleni yapacağız. Bu teknoloji görevinizde yardımcı olacaktır.\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_REWARD_2_text",
+    "\"Yöntemleriniz kaba ve kesinlikle etkisiz olsa da önceki görüşmemizi ciddiye aldığınız belli. Geminiz Federasyon'un uyum sağlama isteğini temsil ediyorsa mücadelelerine yardım etmek için elimizden geleni yapacağız. Bizzat yardım edeceğim.\""
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c1_choice",
+    "Onlara saldırın."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c2_c1_text",
+    "Sözlerini şöyle bitiriyorlar: \"Lütfen aydınlanma öğretisini henüz duymamış olanlara yayın. Bunu yaptıktan sonra kardeşlerimizle iletişime geçin.\" 'Kardeşlerimiz' dedikleri kişilerin koordinatlarını gönderiyorlar."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c2_choice",
+    "Sözlerini sonuna kadar dinleyin."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c2_text",
+    "Devam ediyorlar. \"Sessizliğinizi ilgiyle düşünmenize yoruyoruz.\" Barış ve uyum üzerine uzun uzun konuşuyorlar, ama ya anlattıkları sizin basit aklınızı aşıyor ya da hepsi saçmalık."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c3_choice",
+    "Ayrılın."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_c3_text",
+    "Galaksi savaşta; barıştan söz etmeye vakit yok. Çağrılarını yanıtsız bırakıp atlama motorunu şarj ediyorsunuz."
+  ],
+  [
+    "event_ZOLTAN_PEACE_QUEST_text",
+    "Silahsız bir Zoltan nakliye gemisi, buradaki işaret noktasına doğru ağır ağır ilerliyor. Sizi çağırıyorlar: \"Biz Zoltan barış elçileriyiz. Ne silahımız ne de kalkanımız var; mesajımızı iletebilmek için başkalarının merhametine güveniyoruz.\""
+  ]
+]

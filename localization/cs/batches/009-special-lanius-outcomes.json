@@ -1,0 +1,98 @@
+[
+  [
+    "text_LANIUS_SOLO_SALVAGE_TEXT_2",
+    "Zůstaly tu pozůstatky zuřivé bitvy. Mezi trupy lodí jsou roztroušená malá plavidla laniů a pomalu rozebírají vraky. Jedna z lodí je dost blízko, abyste na ni nejspíš mohli zaútočit, aniž byste hned upozornili ostatní."
+  ],
+  [
+    "text_LANIUS_SOLO_SALVAGE_TEXT_3",
+    "Po příletu k majáku objevíte něco, co muselo být pozůstatky velké bitvy. Z lodí však už zmizela naprostá většina kovu; v prstenci kolem planety plují jen různé plasty a další materiály. Mezi troskami se pohybuje osamělá loď laniů a hledá další materiál."
+  ],
+  [
+    "text_LANIUS_SOLO_SALVAGE_TEXT_4",
+    "U tohoto skokového majáku je malý pás asteroidů. Musí být bohatý na nerosty, protože k velkému balvanu je připojená loď laniů a pomalu pohlcuje jeho části. Jejich pozornost byste nejspíš upoutali docela snadno."
+  ],
+  [
+    "text_LANIUS_SOLO_SALVAGE_TEXT_5",
+    "Loď laniů pomalu rozebírá zbytky malé výzkumné stanice. Těžko říct, zda byla opuštěná, nebo na ni laniové zaútočili."
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_1",
+    "Na monitoru se objeví mlčící postava velící laniuské lodi. Následují záběry jejich dobře zaplněného nákladového prostoru. Dojdete k závěru, že se pokoušejí vyjednat příměří výměnou za náklad."
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_2",
+    "Ozve se vám loď laniů. Překladač se trápí a chrlí: „Zabránit smrt... Milosrdné... Kajícný...“ Domníváte se, že se vzdávají."
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_3",
+    "Z lodi přijde volání a pak hrubý překladač vychrlí: „Stop. Stop. Stop.“"
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_4",
+    "Přijmete obraz postavy velící jejich lodi, jejíž silueta vystupuje na pozadí zkázy na palubě. Ukloní se dopředu a kovové výběžky kolem jejího těla udělají totéž. Zřejmě žádá o milost."
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_5",
+    "Váš komunikační systém přijme video posádky nepřátelské lodi, která mává malými provizorními bílými vlajkami. Zřejmě vzali výsledky průzkumu zvyklostí vaší kultury docela doslova."
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_6",
+    "Z nepřátelské lodi přijmete zprávu, s jejímž výkladem má váš překladač potíže: „Pokání za kov. Nabízení úmysl.“"
+  ],
+  [
+    "text_LANIUS_SURRENDER_TEXT_7",
+    "Z nepřátelské lodi dostanete jednoslovnou zprávu: „Kapitulace.“ Předpokládáte, že žádají o možnost vzdát se, nikoli vaši kapitulaci."
+  ],
+  [
+    "text_LANIUS_TRADER_TEXT_1",
+    "Nedaleká sběračská loď laniů vám s pomocí upraveného překladače pošle zprávu: „Kov dostatečný. Požadavek výměna.“ Zdá se, že někteří laniové mají zájem o přátelské styky s ostatními druhy."
+  ],
+  [
+    "text_LANIUS_TRADER_TEXT_2",
+    "Přiblíží se malé plavidlo laniů. Chystáte se k boji, ale zdá se, že nemají žádné zbraně. Za chvíli vám pošlou zprávu, i když váš překladač zápolí s neznámým nářečím. Zřejmě chtějí obchodovat."
+  ],
+  [
+    "text_LANIUS_TRADER_TEXT_3",
+    "Po příletu najdete velké plavidlo laniů naložené čerstvě sesbíraným kovem. Zřejmě ho nabízejí výměnou za zásoby, které jim chybí."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_1_c1_choice",
+    "Vítejte na palubě!"
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_1_c1_text",
+    "Přeživší osoba nastoupí na palubu lodi."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_1_c2_choice",
+    "Odmítnout žádost."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_1_text",
+    "Loď, kterou jste zachránili, byla v bitvě těžce poškozena. Většina posádky přijme nabídku vysazení na nedaleké stanici. Jedna osoba se nabídne, že se přidá k vaší posádce."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_2_text",
+    "Napadená loď byla zřejmě vědeckým plavidlem. Poděkují vám za záchranu a nabídnou malou odměnu."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_3_text",
+    "Zdá se, že posádka útok nepřežila. Ze zbytků lodi vezmete, co můžete."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_4_c1_choice",
+    "Osoba velící lodi nabízí, že na vaši loď nainstaluje kus vybavení."
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_4_text",
+    "Odpoví: „Ještě že jste přiletěli právě tehdy; jinak už bychom byli mrtví. Živím se stavbou lodí a chci vám pomoci tak, jako jste vy pomohli mně.“"
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_5_text",
+    "„Tenhle sektor je pro přátele Federace čím dál nebezpečnější. Myslím, že by moje posádka mohla na poděkování opravit část škod na vašem trupu.“"
+  ],
+  [
+    "event_SAVE_CIVILIAN_LIST_6_text",
+    "Civilní loď moudře využila chvíle, kdy jste odlákali pozornost nepřátelské lodi, a rychle ustoupila."
+  ]
+]

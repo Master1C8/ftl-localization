@@ -1,0 +1,298 @@
+[
+  [
+    "event_FEDERATION_BASE_ASSIST_1_text",
+    "Bạn đến khu vực và thấy một tiền đồn nhỏ đang bị một drone tự động oanh tạc. Hẳn đây là căn cứ Liên Bang mà bạn được nghe nói đến!"
+  ],
+  [
+    "event_FEDERATION_PLANET_SIGNAL_LIST_1_text",
+    "Bạn tìm thấy một tiền đồn bí mật của Liên Bang. Đáng tiếc là họ đã hết vật tư, nhưng rất muốn chỉ cho bạn một căn cứ bí mật khác. Họ đưa bạn tọa độ."
+  ],
+  [
+    "event_FEDERATION_PLANET_SIGNAL_LIST_2_text",
+    "Bạn tìm thấy một tiền đồn ẩn của Liên Bang. Họ nhắn: \"Nhanh lên, chúng tôi vừa nhận tin một tiền đồn cùng phe đã bị Quân Nổi Dậy phát hiện và đang bị tấn công! Nếu bạn vẫn trung thành với Liên Bang, hãy đi cứu họ!\""
+  ],
+  [
+    "event_FEDERATION_PLANET_SIGNAL_LIST_3_text",
+    "Bạn tìm thấy một tiền đồn bí mật của Liên Bang... nhưng có vẻ Quân Nổi Dậy đã tìm ra trước bạn; nơi này trống rỗng, với những vết máu mờ trong khu sinh hoạt. Bạn tìm được máy phát tín hiệu mã hóa và tắt nó trước khi rời đi."
+  ],
+  [
+    "event_FEDERATION_PLANET_SIGNAL_LIST_4_text",
+    "Bạn tìm thấy một kho vật tư nhỏ, chắc chắn được để lại cho các tàu trung thành với Liên Bang đang gặp khó khăn. Bạn lấy đủ những gì mình cần, để lại một ít cho người khác tìm thấy."
+  ],
+  [
+    "event_FEDERATION_PLANET_SIGNAL_LIST_5_text",
+    "Khi đến gần tín hiệu, bạn nhận được tin nhắn trên kênh Quân Nổi Dậy: \"Ta biết dùng tín hiệu này sẽ câu được vài con cá Liên Bang mà. Chuẩn bị đón quân đổ bộ đi, lũ cặn bã!\""
+  ],
+  [
+    "event_FEDERATION_PLANET_SIGNAL_c1_choice",
+    "Cử một đội rời tàu đi điều tra."
+  ],
+  [
+    "event_FEDERATION_PLANET_SIGNAL_c2_choice",
+    "Có thể là bẫy. Đi tiếp thôi."
+  ],
+  [
+    "event_FEDERATION_PLANET_SIGNAL_text",
+    "Một tín hiệu mã hóa của Liên Bang đang được phát từ hành tinh gần đó."
+  ],
+  [
+    "event_FINISH_BEACON_NEBULA_text",
+    "Điểm Hiệu Tầm Xa này gần như bị che khuất trong tinh vân. Khi Động Cơ FTL nạp xong, bạn có thể nhảy sang Khu Vực tiếp theo."
+  ],
+  [
+    "event_FINISH_BEACON_text",
+    "Bạn đã đến Điểm Hiệu Tầm Xa. Khi Động Cơ FTL nạp xong, bạn có thể nhảy sang Khu Vực tiếp theo."
+  ],
+  [
+    "event_FLEET_EASY_BEACON_DLC_text",
+    "Bạn đã tìm thấy điểm hiệu lối ra, nhưng Quân Nổi Dậy đến trước! Bạn phải sống sót đủ lâu để nhảy sang khu vực tiếp theo."
+  ],
+  [
+    "event_FLEET_EASY_BEACON_text",
+    "Bạn đã tìm thấy điểm hiệu lối ra, nhưng Quân Nổi Dậy đến trước! Bạn phải sống sót đủ lâu để nhảy sang khu vực tiếp theo."
+  ],
+  [
+    "event_FLEET_EASY_DLC_text",
+    "Hạm Đội Nổi Dậy đã tìm ra bạn, và một tàu trinh sát gần đó quay sang giao chiến. Những tuần dương hạm phía xa đang bắn vào bạn!"
+  ],
+  [
+    "event_FLEET_EASY_text",
+    "Hạm Đội Nổi Dậy đã tìm ra bạn, và một tàu trinh sát gần đó quay sang giao chiến. Những tuần dương hạm phía xa đang bắn vào bạn!"
+  ],
+  [
+    "event_FLEET_HARD_text",
+    "Hạm Đội Nổi Dậy đã tìm ra bạn, và một tàu trinh sát gần đó quay sang giao chiến. Bạn phải chạy thoát trước khi các tuần dương hạm của họ khai hỏa!"
+  ],
+  [
+    "event_FLEET_EASY_NEBULA_text",
+    "Một tàu săn đuổi tiên tiến của Quân Nổi Dậy dễ dàng tìm thấy tàu bạn. Bạn không nhìn thấy nó qua tinh vân, nhưng có thể đoán hạm đội đã ở ngay sát mình. Bạn cần nhanh chóng thoát thân."
+  ],
+  [
+    "event_FRIENDLY_BEACON_c1_choice",
+    "Cho họ nhiên liệu."
+  ],
+  [
+    "event_FRIENDLY_BEACON_c1_text",
+    "Bạn cho họ nhiên liệu."
+  ],
+  [
+    "event_FRIENDLY_BEACON_c2_choice",
+    "Xin lỗi, chúc họ may mắn rồi đi tiếp."
+  ],
+  [
+    "event_FRIENDLY_BEACON_c2_text",
+    "\"Chúng tôi hiểu... Nếu gặp ai đáng tin, xin hãy nhờ họ đến giúp chúng tôi.\""
+  ],
+  [
+    "event_FUEL_ESCAPE_ASTEROIDS_text",
+    "Trong lúc chờ đợi, bạn đã ra được khỏi bãi tiểu hành tinh chỉ bằng động cơ xung lực."
+  ],
+  [
+    "event_FUEL_ESCAPE_STORM_text",
+    "Bão ion đã dịu xuống, để tàu bạn được yên trong lúc chờ trợ giúp."
+  ],
+  [
+    "event_FUEL_ESCAPE_SUN_text",
+    "Trong lúc chờ trợ giúp, bạn dùng cạn chút năng lượng còn lại để lùi ra khoảng cách an toàn với mặt trời."
+  ],
+  [
+    "event_FUEL_FOR_DRONE_c1_choice",
+    "Chấp nhận đề nghị."
+  ],
+  [
+    "event_FUEL_FOR_DRONE_c2_choice",
+    "Từ chối đề nghị của họ."
+  ],
+  [
+    "event_GHOST_BOARDED_text",
+    "Những bóng ma theo thủy thủ đoàn trở lại tàu của bạn!"
+  ],
+  [
+    "event_GHOST_BOARDING_1_text",
+    "Việc thu hồi vật liệu kết thúc suôn sẻ. Bạn đón thủy thủ đoàn về tàu và chuẩn bị nhảy đi."
+  ],
+  [
+    "event_GHOST_BOARDING_2_c1_choice",
+    "Ra lệnh cho thủy thủ mang theo những gì có thể và rút về tàu."
+  ],
+  [
+    "event_GHOST_BOARDING_2_c2_choice",
+    "Ra lệnh giữ vững vị trí, họ hẳn đối phó được vài bóng ma."
+  ],
+  [
+    "event_GHOST_BOARDING_2_text",
+    "Ngay khi sắp thu hồi vật liệu xong, thủy thủ báo rằng họ đang bị tấn công bởi thứ họ cho là hồn ma của thủy thủ đoàn trước đây. Tuy vậy, họ có vẻ tự tin đối phó được."
+  ],
+  [
+    "event_GHOST_DOCK_1_c1_choice",
+    "Họ thật vô lý. Làm xong việc đi."
+  ],
+  [
+    "event_GHOST_DOCK_1_c2_choice",
+    "Họ đã thu đủ vật tư. Đi thôi."
+  ],
+  [
+    "event_GHOST_DOCK_1_c3_choice",
+    "(Cảm Biến) Khoan, cảm biến đang phát hiện điều gì đó lạ..."
+  ],
+  [
+    "event_GHOST_DOCK_1_c3_text",
+    "Cảm biến phát hiện hoạt động rất nhẹ nhưng bất thường, cứ như con tàu đang từ từ kích hoạt. Bạn rút mọi người về tàu mình cùng những gì họ đã thu gom."
+  ],
+  [
+    "event_GHOST_DOCK_1_text",
+    "Thủy thủ phàn nàn rằng họ nghe thấy những giọng nói lạ khi làm việc. Một người xin kết thúc việc thu hồi vật liệu sớm."
+  ],
+  [
+    "event_GHOST_SCRAP_text",
+    "Bạn thu hồi những gì có thể rồi chuẩn bị nhảy đi."
+  ],
+  [
+    "event_GHOST_SHIP_c1_choice",
+    "Đây là cơ hội tốt. Hãy ghép bến xem có tìm được vật tư giá trị không."
+  ],
+  [
+    "event_GHOST_SHIP_c2_choice",
+    "Chúng ta đang vội, chỉ tháo nhanh ít phế liệu từ tàu thôi."
+  ],
+  [
+    "event_GHOST_SHIP_c3_choice",
+    "Có gì đó không ổn ở đây. Cứ rời đi thôi."
+  ],
+  [
+    "event_GHOST_SPACE_1_text",
+    "Xác tàu bỗng bật nguồn. Vẫn không phát hiện dấu hiệu sự sống. Bạn không biết ai đang lái tàu, nhưng rõ ràng nó đã trở nên thù địch."
+  ],
+  [
+    "event_GHOST_SPACE_2_c1_choice",
+    "Bạn nghe lời con tàu trống và rời đi."
+  ],
+  [
+    "event_GHOST_SPACE_2_c2_choice",
+    "Con tàu này có thể gây nguy hiểm cho những người đi qua sau này. Chúng ta nên phá hủy nó."
+  ],
+  [
+    "event_GHOST_SPACE_2_text",
+    "Bạn nhận được tín hiệu từ con tàu: \"Các người đã lấy được thứ mình muốn rồi. Giờ để chúng tôi yên!\" Vẫn không phát hiện dấu hiệu sự sống."
+  ],
+  [
+    "event_GHOST_STAND_1_text",
+    "Trận chiến diễn ra không thuận lợi. Cuối cùng, thủy thủ đoàn buộc phải bỏ vật tư và tự ý rút lui."
+  ],
+  [
+    "event_GHOST_STAND_2_text",
+    "Những bóng ma còn yếu hơn bạn tưởng. Thủy thủ nhanh chóng quét sạch chúng và mang về một kho vật tư lớn."
+  ],
+  [
+    "event_GHOST_STAND_3_c1_choice",
+    "Tất cả rút lui hoàn toàn."
+  ],
+  [
+    "event_GHOST_STAND_3_c2_c0_clone",
+    "Trở về, bạn thấy thủy thủ đã được nhân bản, nhưng vẫn bực bội vì những quyết định chỉ huy dẫn đến cái chết của mình."
+  ],
+  [
+    "event_GHOST_STAND_3_c2_choice",
+    "Rút lui nếu có thể, nhưng bảo vệ con tàu là mục tiêu hàng đầu."
+  ],
+  [
+    "event_GHOST_STAND_3_c2_text",
+    "Bạn mất một thủy thủ trong trận chiến nhưng thoát được tàu ma cùng những kẻ sống trên đó."
+  ],
+  [
+    "event_GHOST_STAND_3_text",
+    "Thủy thủ đoàn đang thua trước những bóng ma. Nếu cứ tiếp diễn, bạn sẽ mất tất cả họ."
+  ],
+  [
+    "event_HIDDEN_FEDERATION_BASE_LIST_1_text",
+    "Bạn tìm thấy hành tinh tại tọa độ đã cho. Lượt quét đầu tiên cho thấy hành tinh cằn cỗi và không có sự sống, nhưng bạn lập tức được trả lời khi phát trên tần số Liên Bang. \"Xin chào! Thật vui khi gặp bạn bè. Chúng tôi sẽ mang ít vật tư lên cho bạn.\""
+  ],
+  [
+    "event_HIDDEN_FEDERATION_BASE_LIST_2_text",
+    "Theo chỉ dẫn nhận được, bạn tìm thấy một tiền đồn được ngụy trang kỹ. Một gương mặt thân thiện chào đón bạn và đề nghị gia nhập thủy thủ đoàn để hỗ trợ nhiệm vụ của bạn."
+  ],
+  [
+    "event_HIDDEN_FEDERATION_BASE_LIST_3_text",
+    "Sau khi tìm kiếm nhanh, bạn phát hiện ụ tàu không gian bí mật của Liên Bang. Họ tặng bạn vật tư và sửa chữa hoàn toàn tàu của bạn."
+  ],
+  [
+    "event_HIDDEN_FEDERATION_BASE_LIST_4_c1_choice",
+    "Rời đi."
+  ],
+  [
+    "event_HIDDEN_FEDERATION_BASE_LIST_4_c2_choice",
+    "(Cảm Biến Cải Tiến) Thực hiện lượt quét thứ hai."
+  ],
+  [
+    "event_HIDDEN_FEDERATION_BASE_LIST_4_c2_text",
+    "Cảm Biến Nâng Cao bắt được tín hiệu yếu ớt từ thứ có vẻ là một kho chứa ẩn dưới lớp đá. Bạn tìm được lối vào và phát hiện kho vật tư có máy phát tín hiệu Liên Bang bị hỏng."
+  ],
+  [
+    "event_HIDDEN_FEDERATION_BASE_LIST_4_c3_choice",
+    "(Cảm Biến Nâng Cao) Thực hiện lượt quét thứ hai."
+  ],
+  [
+    "event_HIDDEN_FEDERATION_BASE_LIST_4_c3_text",
+    "Cảm biến nâng cao bắt được tín hiệu yếu ớt từ thứ có vẻ là một kho chứa ẩn dưới lớp đá. Bạn tìm được lối vào và phát hiện kho vũ khí có máy phát tín hiệu Liên Bang bị hỏng."
+  ],
+  [
+    "event_HIDDEN_FEDERATION_BASE_LIST_4_c4_choice",
+    "(Máy Quét Tầm Xa) Thực hiện lượt quét thứ hai."
+  ],
+  [
+    "event_HIDDEN_FEDERATION_BASE_LIST_4_c4_text",
+    "Máy quét cải tiến bắt được tín hiệu yếu ớt từ thứ có vẻ là một kho chứa ẩn dưới lớp đá. Bạn tìm được lối vào và phát hiện kho vũ khí có máy phát tín hiệu Liên Bang bị hỏng."
+  ],
+  [
+    "event_HIDDEN_FEDERATION_BASE_LIST_4_text",
+    "Bạn tìm quanh tọa độ được chỉ nhưng không có kết quả. Có lẽ họ đã nhầm."
+  ],
+  [
+    "text_FRIENDLY_BEACON_1",
+    "\"Xin chào! Thật mừng khi gặp bạn! Chúng tôi hết nhiên liệu và trôi dạt ở đây mấy tuần rồi. Chúng tôi sợ hải tặc hoặc lũ Quân Nổi Dậy khốn kiếp sẽ tìm ra mình trước. Bạn cho chúng tôi ít nhiên liệu được không?\""
+  ],
+  [
+    "text_FRIENDLY_BEACON_2",
+    "Đến nơi, bạn thấy một tàu trôi giữa mảnh vỡ. \"Xin chào. Động cơ xung lực của chúng tôi hỏng rồi và chúng tôi không thể nhảy. Bạn cho chúng tôi ít nhiên liệu được không?\""
+  ],
+  [
+    "text_FRIENDLY_BEACON_3",
+    "Một tàu dân sự nhỏ bay đến ngay khi bạn xuất hiện. Bạn sẵn sàng chiến đấu, nhưng họ chỉ báo rằng đã hết nhiên liệu FTL và không thể nhảy."
+  ],
+  [
+    "text_FRIENDLY_BEACON_4",
+    "\"Xin chào. Chúng tôi dùng phần nhiên liệu FTL cuối cùng để nhảy đến trạm này.\" Họ chỉ vào xác cháy trơ lại cùng kim loại cong vênh. \"Như bạn thấy, hẳn chiến tranh đã lan đến khu vực này. Chúng tôi mắc kẹt từ đó đến giờ.\""
+  ],
+  [
+    "text_FRIENDLY_BEACON_5",
+    "Con tàu phát tín hiệu cầu cứu nhắn cho bạn: \"Xin lỗi đã làm phiền, nhưng chúng tôi hết nhiên liệu và không thể ra khỏi khu vực cằn cỗi này. Bạn giúp chúng tôi được không?\""
+  ],
+  [
+    "text_FUEL_FOR_DRONE_1",
+    "Một trạm không gian gần đó gọi bạn. \"Xin chào! Bạn đến thật đúng lúc. Gần đây chúng tôi kiếm được vài drone dư. Nếu bạn có nhiên liệu, có lẽ chúng ta có thể trao đổi?\""
+  ],
+  [
+    "text_FUEL_FOR_DRONE_2",
+    "Một con tàu lạ tiến đến. Thông điệp kỹ thuật số hiện trên màn hình: \"Đây là thương nhân tự động. Tiếp nhiên liệu cho tàu này để nhận drone.\""
+  ],
+  [
+    "text_FUEL_FOR_DRONE_3",
+    "Bạn đến khu vực và được một tàu khoa học đang chờ bên điểm hiệu chào đón. Họ gọi bạn: \"Chúng tôi đang thiếu nhiên liệu và có một đề nghị.\""
+  ],
+  [
+    "text_GHOST_SHIP_TEXT_1",
+    "Điểm hiệu này nằm trong một vùng không gian trống. Bạn suýt đi tiếp thì thấy một tàu hư hại nặng trôi gần đó. Dấu hiệu trên tàu rất lạ."
+  ],
+  [
+    "text_GHOST_SHIP_TEXT_2",
+    "Ở điểm hiệu này, ngoài bạn chỉ có một con tàu khác, nhưng nó có vẻ rất cổ và đã bị bỏ hoang từ lâu."
+  ],
+  [
+    "text_GHOST_SHIP_TEXT_3",
+    "Một tàu khác đang nhảy đi đúng lúc bạn đến. Họ gửi lời nhắn nhanh trước khi hoàn tất cú nhảy: \"Cái xác tàu đó chỉ tổ rước họa vào thân, chẳng đáng đâu.\" Bạn thấy một con tàu bỏ hoang trôi gần đó."
+  ],
+  [
+    "text_GHOST_SHIP_TEXT_4",
+    "Có một tàu hư hại nặng ở điểm hiệu này. Bạn thoáng bắt được tín hiệu liên lạc méo mó từ tàu nhưng không thể hiểu. Cảm biến không phát hiện dấu hiệu sự sống."
+  ]
+]

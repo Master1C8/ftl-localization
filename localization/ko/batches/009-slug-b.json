@@ -1,0 +1,182 @@
+[
+  [
+    "event_FLOATING_CARGO_LIST_4_text",
+    "화물을 함내로 가져옵니다. 열어 보기도 전에 숨어 있던 해적선이 나타나 돌진합니다. 동시에 상자들이 벌컥 열립니다. 함내에 침입자입니다!"
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_1_text",
+    "화물에는 별로 흥미로운 것이 없는 듯합니다. 파괴된 함선에서 스크랩을 조금 회수합니다."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_2_text",
+    "고급 센서가 보호 차폐를 뚫고 화물을 탐색합니다. 군수품이 가득한 듯합니다! 쓸 수 있는 것은 모두 챙깁니다."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_c1_choice",
+    "다른 함선이 희생되지 않도록 상자를 파괴한다."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_c1_text",
+    "상자를 포격해 부수자 안의 해적들이 빈 우주로 흩어집니다. 어디선가 해적선이 나타나 메시지를 보냅니다. \"대가를 치르게 해 주마!\""
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_c2_choice",
+    "내버려 두고 도약을 준비한다."
+  ],
+  [
+    "event_FLOATING_CARGO_SCAN_LIST_3_text",
+    "고급 센서가 화물 안에서 희미한 생명 신호를 포착합니다. 생명체들은 무장한 듯합니다. 해적이 계획한 매복으로 보입니다."
+  ],
+  [
+    "event_FLOATING_CARGO_c1_choice",
+    "함내로 가져온다."
+  ],
+  [
+    "event_FLOATING_CARGO_c2_choice",
+    "수상하니 내버려 둔다."
+  ],
+  [
+    "event_FLOATING_CARGO_c2_text",
+    "화물을 내버려 두고 도약을 준비합니다."
+  ],
+  [
+    "event_FLOATING_CARGO_c3_choice",
+    "(고급 센서) 상자들을 정밀 탐색한다."
+  ],
+  [
+    "event_FLOATING_CARGO_c4_choice",
+    "(장거리 탐지기) 상자들을 정밀 탐색한다."
+  ],
+  [
+    "event_FLOATING_CARGO_text",
+    "신호소에서 그리 멀지 않은 곳에 파괴된 화물선이 감지됩니다. 화물은 멀쩡한 채 근처에 흩어져 있습니다."
+  ],
+  [
+    "ship_JELLY_PIRATE_WITHBOARDERS_gotaway_text",
+    "해적이 더 약한 표적을 찾아 도약해 떠났습니다."
+  ],
+  [
+    "ship_JELLY_STATUS_HACKING_deadCrew_text",
+    "적 선원들이 죽자 재빨리 상대의 해킹 모듈을 끕니다. 당신의 시스템이 정상으로 돌아옵니다. 함선에서 쓸 만한 것을 뜯어냅니다."
+  ],
+  [
+    "ship_JELLY_STATUS_HACKING_destroyed_text",
+    "슬러그 함선이 산산이 부서지며 해킹 모듈도 파괴됩니다. 회수할 수 있는 것을 챙깁니다."
+  ],
+  [
+    "ship_JELLY_STATUS_OXYGEN_deadCrew_text",
+    "적 선원들이 죽자 재빨리 상대의 해킹 모듈을 끕니다. 당신의 시스템들이 정상으로 돌아옵니다. 함선에서 쓸 만한 것을 뜯어냅니다."
+  ],
+  [
+    "ship_JELLY_STATUS_OXYGEN_destroyed_text",
+    "슬러그 함선이 산산이 부서지고 당신의 시스템들이 정상으로 돌아옵니다. 회수할 수 있는 것을 챙깁니다."
+  ],
+  [
+    "ship_JELLY_STATUS_SHIELDS_deadCrew_text",
+    "적 선원들이 죽자 재빨리 상대의 해킹 모듈을 끕니다. 당신의 보호막이 정상으로 돌아옵니다. 함선에서 쓸 만한 것을 뜯어냅니다."
+  ],
+  [
+    "ship_JELLY_STATUS_SHIELDS_destroyed_text",
+    "슬러그 함선이 산산이 부서지고 당신의 보호막이 정상으로 돌아옵니다. 회수할 수 있는 것을 챙깁니다."
+  ],
+  [
+    "ship_JELLY_STATUS_WEAPONS_deadCrew_text",
+    "적 선원들이 죽자 재빨리 상대의 해킹 모듈을 끕니다. 당신의 무기 시스템이 정상으로 돌아옵니다. 함선에서 쓸 만한 것을 뜯어냅니다."
+  ],
+  [
+    "ship_JELLY_STATUS_WEAPONS_destroyed_text",
+    "슬러그 함선이 산산이 부서지고 당신의 무기 시스템이 정상으로 돌아옵니다. 회수할 수 있는 것을 챙깁니다."
+  ],
+  [
+    "ship_QUEST_SLUG_PIRATE_TRAP1_surrender_c2_text",
+    "해적선은 너무 심하게 손상되어 당신을 쫓지 못합니다. 당신은 슬러그들이 도약하기 전에 따라잡습니다. \"아, 물론이지요. 약속한 전리품도 드리지 않고 떠날 리가 있겠쓰습니까.\" 그들은 수익의 상당 부분을 넘겨주고 떠납니다."
+  ],
+  [
+    "ship_SLUG_DISTRESS_MANTIS_deadCrew_text",
+    "맨티스를 물리친 뒤 쇠약해진 슬러그 함선과 접촉합니다. 그들이 입을 엽니다. \"그러니까요, 정말 감사하긴 한데, 저, 지금은 보상해 드릴 유동 자산이 없쓰습니다.\""
+  ],
+  [
+    "ship_SLUG_DISTRESS_MANTIS_destroyed_text",
+    "맨티스를 물리친 뒤 쇠약해진 슬러그 함선과 접촉합니다. 그들이 입을 엽니다. \"그러니까요, 정말 감사하긴 한데, 저, 지금은 보상해 드릴 유동 자산이 없쓰습니다.\""
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c1_choice",
+    "보호막."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c1_text",
+    "\"좋습니다!\" 보호막 전력이 갑자기 떨어지고 상대가 돌진합니다."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c2_choice",
+    "산소 공급실."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c2_text",
+    "\"질식을 고르는 생명체라니? 내가 뭐라고 판단하겠쓰습니까...\" 생명 유지 장치가 교란되고 상대가 공격하러 다가옵니다."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c3_choice",
+    "무기."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c3_text",
+    "\"죽음을 받아들이는 태도는 존경스럽다고 할 수도 있겠쓰습니다... 거의 그렇다는 거지요.\" 무기 시스템에서 해킹 모듈이 감지됩니다. 대응할 틈도 없이 상대가 공격합니다."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c4_choice",
+    "내버려 두는 대가로 스크랩 35를 제안한다."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c4_text",
+    "\"오늘은 정말 관대한 기분이군요... 쓰으...\" 그들은 스크랩을 받고 떠납니다."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c5_choice",
+    "(해킹 시스템) 모든 해킹 시도를 막는다."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_c5_text",
+    "\"침묵해도 소용없쓰습니다. 내가 직접 고르지요... 잠깐. 이게 왜 안 되지?\" 당신은 통신을 끊고 공격하러 다가갑니다."
+  ],
+  [
+    "event_NEBULA_SLUG_CHOOSE_DEATH_text",
+    "정거장을 지키던 위험해 보이는 함선이 곧바로 교신해 옵니다. \"오늘은 관대한 기분이니 죽는 방법을 직접 고르게 해 드리겠쓰습니다. 보호막, 산소, 무기 중 무엇이 제일 싫으십쓰니까?\""
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LEAVING_1_text",
+    "\"알겠쓰습니다... 성미 급한 외계인들...\" 도약을 준비합니다."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LEAVING_2_text",
+    "떠날 준비를 하는데 함내에서 소음이 들립니다. 그들이 당신의 시스템을 해킹하는 동안 상인은 시간을 끌려고 했던 모양입니다. 적색경보를 명령할 틈도 없이 당신을 파괴하려는 군함이 구름을 뚫고 날아옵니다!"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LIST_1_text",
+    "\"좋쓰습니다. 물건을 보여 드리지요. 참을성 있는 외계인은 좀처럼 못 만나는데, 이 연료도 무료로 받으십쓰시오.\""
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LIST_2_text",
+    "\"우리가 이야기하는 동안 제 부하가 무기를 꺼 두었쓰습니다. 우리의... 거래를 마무리할 때 문제가 생기면 곤란하니까요...\" 갑자기 여러 무기에 조준당했다는 경고가 뜨지만 당신의 무기는 반응하지 않습니다. 어서 벗어나십시오!"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_LIST_3_text",
+    "\"감사합니다. 한 가지 더 부탁드려도 되겠쓰습니까... 조용히 죽어 주십쓰시오.\" 갑자기 함내에서 총성이 들립니다. 상인은 그들이 함선에 침투하는 동안 시간을 끌었던 모양입니다!"
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c1_choice",
+    "거절한다."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c1_text",
+    "\"아, 그럼... 우리는 여기서 기다리겠쓰습니다.\" 조심스럽게 함선 사이의 거리를 벌린 뒤 도약을 준비합니다."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c1_c1_choice",
+    "문제없다."
+  ],
+  [
+    "event_NEBULA_SLUG_FAKE_STORE_c2_c1_c1_c2_choice",
+    "그만둔다."
+  ]
+]

@@ -1,0 +1,402 @@
+[
+  [
+    "text_GENERIC_HIDE_TEXT_2",
+    "Kapcsolj le minden nem létfontosságú rendszert, és maradj rejtve."
+  ],
+  [
+    "text_GENERIC_HIDE_TEXT_3",
+    "Maradj csendben, és reméld, hogy nem vesznek észre."
+  ],
+  [
+    "text_GENERIC_HIDE_TEXT_4",
+    "Kerüld el őket, és töltsd fel az FTL-hajtóművet."
+  ],
+  [
+    "text_REBEL_BRIBE_TEXT_1",
+    "Ezeket a lázadókat könnyen meggyőzi a további ócskavas lehetősége. Elengedik a civil hajókat, és mindenki szabadon távozhat."
+  ],
+  [
+    "text_REBEL_BRIBE_TEXT_2",
+    "Mint a legtöbb lázadó, ők is csak emberek, akik megpróbálnak boldogulni ebben a kegyetlen galaxisban. Elveszik az ócskavasadat, és mindenkit útjára engednek."
+  ],
+  [
+    "text_REBEL_BRIBE_TEXT_3",
+    "Mivel az ellenőrzésre várók amúgy is mind emberek, a lázadók elengedik őket. Elveszik az ócskavasadat, és felszólítanak, hogy siess tovább."
+  ],
+  [
+    "text_REBEL_BRIBE_TEXT_4",
+    "Lelkesen elfogadják a kenőpénzt. Nyilván alulfizetik a forradalmárokat. A civil hajók sorra elugranak."
+  ],
+  [
+    "text_REBEL_CHECKPOINT_TEXT_1",
+    "Úgy tűnik, ennél a jeladónál lázadó ellenőrzőpont működik. Minden áthaladó hajót megállítanak és átkutatnak. A civileket zaklatják, a föderációsokat pedig őrizetbe veszik. A lázadók még nem vettek észre."
+  ],
+  [
+    "text_REBEL_CHECKPOINT_TEXT_2",
+    "Ezt a helyet egy újabb lázadó ellenőrzőpont figyeli. Több civil hajó vár ellenőrzésre; bármelyikük lehet a Föderáció híve. A lázadók még nem vettek észre."
+  ],
+  [
+    "text_REBEL_CHECKPOINT_TEXT_3",
+    "Egy lázadó űrállomás és egyetlen vadászgép figyeli a jeladónál a föderációs tevékenységet. Több civil hajó dokkolt, amelyek lázadó ellenőrzésre várnak. Ha a Föderáció híveinek bizonyulnak, őrizetbe vehetik őket. A lázadók még nem vettek észre."
+  ],
+  [
+    "text_REBEL_CHECKPOINT_TEXT_4",
+    "Elég nagy civil flotta vesztegel ennél a jeladónál. Úgy tűnik, lázadó ellenőrzőpont: mindenkit átvizsgálnak, nincs-e köze a Föderációhoz. Téged még senki sem vett észre."
+  ],
+  [
+    "text_REBEL_HELPERS_TEXT_1",
+    "Egy lázadó hajóra bukkansz, amely ellátmányt oszt a helyi civil kolóniáknak. Valószínűleg nem katonai felszerelés, de minden apróság jól jön..."
+  ],
+  [
+    "text_REBEL_HELPERS_TEXT_2",
+    "Egy lázadó hadihajót találsz, amelyet sürgősségi ellátmányszállításra vezényeltek át. A helyi civileknek nyilván segítségre van szükségük, és a lázadók helytállnak."
+  ],
+  [
+    "text_REBEL_HELPERS_TEXT_3",
+    "Ebben a rendszerben a lázadók a helyi űrállomásokat látják el. Ezek a civilek valószínűleg hónapok óta nem kaptak utánpótlást a háború miatt, és kétségbeejtő helyzetben vannak."
+  ],
+  [
+    "text_REBEL_HELPERS_TEXT_4",
+    "Egy közeli bolygón a lázadók ügyéhez hű civil telepesek élnek. Úgy tűnik, éppen ellátmányszállítmányt kapnak. Hasznos lehetne."
+  ],
+  [
+    "text_REBEL_HELPERS_TEXT_5",
+    "A háború több ezer telepes utánpótlási útvonalait vágta el, súlyos helyzetbe sodorva őket. Úgy tűnik, ebben a rendszerben a lázadók együttéreznek velük, és szétosztják azt a kevés ellátmányt, amelyet nélkülözni tudnak."
+  ],
+  [
+    "text_REBEL_HELPER_NO_SUPPLIES_TEXT_1",
+    "Készülsz az indulásra. Az egyik civil vezető kapcsolatba lép veled: „Az a lázadó volt az egyetlen ellátási forrásunk. Mindannyiunkat halálra ítéltél.”"
+  ],
+  [
+    "text_REBEL_HELPER_NO_SUPPLIES_TEXT_2",
+    "A civileknél hagyod a készleteket, bár az őket ellátó lázadó nélkül nem valószínű, hogy sokáig életben maradnak."
+  ],
+  [
+    "text_REBEL_HELPER_NO_SUPPLIES_TEXT_3",
+    "Azon tűnődsz, akad-e még lázadó, aki segít ezeknek a világ végén élő civileknek. Sebaj, neked néhány további halott lázadó többet ér ezer telepes életénél."
+  ],
+  [
+    "text_REBEL_HELPER_NO_SUPPLIES_TEXT_4",
+    "Mielőtt feltöltődne az FTL-hajtóműved, hívást kapsz: „A fiam azon a hajón volt. Csak azért segítette a lázadókat, mert nekik számított annyit a sorsunk, hogy segítsenek rajtunk. Ha ő nem szerez nekünk ellátmányt, valószínűleg elfelejtenek minket, és itt halunk meg.”"
+  ],
+  [
+    "text_ROGUE_REBEL_TEXT_1",
+    "Egy civil csillagrendszer jeladójához érkezel. Egy közeli kolónia kapcsolatba lép veled: „Egy önállósult lázadó hajó zaklatja a rendszerünket. Van időd megkeresni?”"
+  ],
+  [
+    "text_ROGUE_REBEL_TEXT_2",
+    "Érkezéskor azonnal föderációs titkosítású üzenetet kapsz: egy lázadó hajó terrorizálja a rendszer helyi civiljeit. Arra kérnek, keresd meg és semmisítsd meg."
+  ],
+  [
+    "text_ROGUE_REBEL_TEXT_3",
+    "Tölteni kezded az FTL-hajtóművet, és gyorsan átvizsgálsz egy helyi bolygót. A felszínen egy nemrég elpusztított föderációs kolónia romjait találod. Biztosan van egy lázadó hajó a közelben..."
+  ],
+  [
+    "text_ROGUE_REBEL_TEXT_4",
+    "Törmelékmezőbe ugrasz. Úgy tűnik, nemrég csata zajlott itt, és a vesztes egy civil hajó volt. Megsemmisülése előtt ismétlődő üzenetet hagyott: „Lázadók támadnak, kérünk segítséget!” A felelős lázadók valószínűleg még a közelben vannak."
+  ],
+  [
+    "text_TAVERN_HIRE_TEXT_1",
+    "Egy utazókat kiszolgáló űrállomást találsz. Az állomás jegyzékét böngészve felbérelhető zsoldosokkal teli kocsmára bukkansz. Lehetséges legénységi tagok után nézel."
+  ],
+  [
+    "text_TAVERN_HIRE_TEXT_2",
+    "Több hajó állomásozik egy pihenőhely körül. Azonnal üzenetet kapsz: „Ha legénységi tagokat keresel a hajódra, jó helyen jársz!”"
+  ],
+  [
+    "text_TAVERN_HIRE_TEXT_3",
+    "Ez a jeladó a helyi forgalom találkozóhelyének tűnik. Úgy látszik, találhatsz itt olyanokat, akik harcolnának a hajódon... ha megfizeted őket."
+  ],
+  [
+    "text_TIPS_LIST_1",
+    "TIPP: Halál – Ne feledd, a vereség is a szórakozás része! ... Nem, komolyan..."
+  ],
+  [
+    "text_TIPS_LIST_10",
+    "TIPP: Átszállók – Ha gondod akad az átszállókkal, harcolj a gyengélkedőben. Ha minden kötél szakad, engedd ki az oxigént a hajó többi részéből!"
+  ],
+  [
+    "text_TIPS_LIST_11",
+    "TIPP: Oxigén – Ha a hajó egy helyiségének színe homokszínűről vörösre vált, fogy az oxigén. A vörös veszélycsíkos helyiségekben a legénység sérül, a tüzek pedig kialszanak."
+  ],
+  [
+    "text_TIPS_LIST_12",
+    "TIPP: Pajzsátütés – A rakéták figyelmen kívül hagyják a pajzsokat. Használd őket az erős hajók pajzsrendszerének megrongálására. De ne feledd, a védődrónok lelőhetik a rakétákat!"
+  ],
+  [
+    "text_TIPS_LIST_13",
+    "TIPP: Döntések – A legtöbb választásnak többféle kimenetele lehet. Sosem tudhatod biztosan, mi fog történni."
+  ],
+  [
+    "text_TIPS_LIST_14",
+    "TIPP: Automatikus tüzelés – Automatikus tüzeléskor a fegyver megtartja a célpontját. Csak figyelj a rakétáid számára!"
+  ],
+  [
+    "text_TIPS_LIST_15",
+    "TIPP: Kitérés – Az ellenséges lövések elkerülése létfontosságú, de működő hajtóművek ÉS pilóta kellenek hozzá. Ha valaki a hajtóműveket kezeli, az is növeli a kitérést."
+  ],
+  [
+    "text_TIPS_LIST_16",
+    "TIPP: Érzékelők – Ha elsötétül a hajó, ne ess pánikba. Csak javítsd meg az érzékelők alrendszerét."
+  ],
+  [
+    "text_TIPS_LIST_17",
+    "TIPP: Drónok – Ha meggyűlik a bajod az ellenséges drónokkal, célozd a drónrendszert, hogy ideiglenesen kikapcsold őket."
+  ],
+  [
+    "text_TIPS_LIST_18",
+    "TIPP: Sugarak – A sugárfegyverek sebzése az eltalált helyiségek számától függ. Minden pajzsréteg 1 sugársebzést fog fel, ezért akkor érdemes sugarat használni, amikor az ellenség pajzsai nem működnek."
+  ],
+  [
+    "text_TIPS_LIST_19",
+    "TIPP: Tűz – Ha terjed a tűz, érdemes kinyitni a légzsilipeket és az ajtókat, hogy kiengedd az oxigént a hajó egyes részeiből. O2 nélkül a tűz gyorsan kialszik."
+  ],
+  [
+    "text_TIPS_LIST_2",
+    "TIPP: Szektorok kiaknázása – Érdemes lehet minél tovább egy szektorban maradni és fejleszteni a hajót, mert minden új szektor nehezebb."
+  ],
+  [
+    "text_TIPS_LIST_20",
+    "TIPP: Életerő – Figyelj a legénység életerejére! A gyengélkedőben gyógyíttasd meg őket."
+  ],
+  [
+    "text_TIPS_LIST_21",
+    "TIPP: Fejlesztések – Ne felejtsd el fejleszteni a hajódat! Gyakran a pajzsok a legfontosabbak, de ne becsüld alá az alrendszerek hasznát."
+  ],
+  [
+    "text_TIPS_LIST_22",
+    "TIPP: Üzemanyag – Minden ugrás egy egység üzemanyagot fogyaszt, ezért figyelj a készleteidre. Vásárolj üzemanyagot a boltokban, nehogy valahol rekedj."
+  ],
+  [
+    "text_TIPS_LIST_23",
+    "TIPP: Hang – A beállítások menüben be- és kikapcsolhatod a hangeffektusokat és a zenét."
+  ],
+  [
+    "text_TIPS_LIST_24",
+    "TIPP: Aszteroidák – Veszélyes aszteroidamezőben harcolni, de fordítsd az előnyödre. Iktasd ki az ellenség pajzsait, és bízd a többit a sziklákra."
+  ],
+  [
+    "text_TIPS_LIST_25",
+    "TIPP: Ködök – A ködön áthaladva ideiglenesen lelassíthatod a flotta előrenyomulását, de a ködöknek megvannak a maguk sajátos veszélyei."
+  ],
+  [
+    "text_TIPS_LIST_26",
+    "TIPP: Napkitörések – A napkitörések a tüzek mellett hajótestsérülést is okoznak. Legyenek aktívak a pajzsaid, hogy enyhítsd ezt a hatást."
+  ],
+  [
+    "text_TIPS_LIST_27",
+    "TIPP: Pontszám – Pontszámod a legyőzött hajók számától, a felfedezett jeladóktól és az összegyűjtött összes ócskavastól függ."
+  ],
+  [
+    "text_TIPS_LIST_28",
+    "TIPP: Hajókiegészítők – A hajódon legfeljebb 3 hajókiegészítő fér el. Egyedi előnyöket nyújtanak egy rendszernek, a legénységnek vagy az egész hajónak."
+  ],
+  [
+    "text_TIPS_LIST_29",
+    "TIPP: Léksérülések – Ha egy lékes helyiségben nincs oxigén, próbáld kinyitni a környező ajtókat, hogy kevésbé legyen veszélyes."
+  ],
+  [
+    "text_TIPS_LIST_3",
+    "TIPP: Kijáratok – Csábító egyenesen a szektor kijárata felé sietni, de csak felfedezéssel fejlesztheted a hajódat. Próbáld a lehető legtöbbet kihozni minden szektorból."
+  ],
+  [
+    "text_TIPS_LIST_30",
+    "TIPP: Lázadó flotta – A lázadó flotta, amelyet a térképen vörös kör jelöl, minden ugrásoddal közelebb kerül hozzád. Bizonyos események lassíthatják vagy gyorsíthatják a mozgását."
+  ],
+  [
+    "text_TIPS_LIST_31",
+    "TIPP: Ionfegyverek – Az ionfegyverek átmenetileg elveszik egy rendszer energiáját, és zárolják azt. Ha az ellenség pajzsait találják el, bénító sebzésüket közvetlenül a pajzsrendszernek okozzák."
+  ],
+  [
+    "text_TIPS_LIST_32",
+    "TIPP: Bombafegyverek – A bombák közvetlenül bármelyik hajó fedélzetére teleportálnak. Megkerülik a pajzsokat ÉS a védődrónokat. Viszont csak a legénységre és a rendszerekre hatnak; a hajótestet nem sebzik."
+  ],
+  [
+    "text_TIPS_LIST_33",
+    "TIPP: Ajtók alrendszere – Az ajtók fejlesztése jelentősen csökkenti a tűz helyiségek közötti terjedésének esélyét, és erősen lassítja az átszállókat."
+  ],
+  [
+    "text_TIPS_LIST_4",
+    "TIPP: Célpontok – Harcban állíts fel fontossági sorrendet. A fegyverek és a pajzsok általában a legjobb célpontok, de ha az ellenség menekül, a hajtóműveit vagy a kormányzását támadd, hogy ne szökhessen el."
+  ],
+  [
+    "text_TIPS_LIST_5",
+    "TIPP: Rejtett választások – Ha egy eseménynél kék választási lehetőséget látsz, az egy különleges opció, amelyet a jelenlegi felszerelésed tett elérhetővé."
+  ],
+  [
+    "text_TIPS_LIST_6",
+    "TIPP: Rendszersérülés – Ha egy rendszer tűz vagy átszállók miatt teljesen tönkremegy, a hajótest is elszenved egy sebzést."
+  ],
+  [
+    "text_TIPS_LIST_7",
+    "TIPP: Energiasávok – A fejlesztett rendszerek akkor is hasznosak lehetnek, ha nincs elég reaktorenergiád a működtetésükhöz: így is felfognak egy sebzést."
+  ],
+  [
+    "text_TIPS_LIST_8",
+    "TIPP: Fegyverek – Már a fegyver feltöltődése előtt kijelölheted a támadást. Amint feltöltött, tüzelni fog."
+  ],
+  [
+    "text_TIPS_LIST_9",
+    "TIPP: Álcázás – Álcázás közben az ellenség nem lőhet a hajódra, és nem töltheti a fegyvereit. Emellett az alap kitérésedet is növeli 60-nal."
+  ],
+  [
+    "text_TIPS_LIST_IPAD_1",
+    "TIPP: Szünet – A SZÜNET gombbal bármikor megállíthatod a játékot. Szünet közben is adhatsz parancsokat a legénységnek, és módosíthatod a rendszerek energiaellátását."
+  ],
+  [
+    "text_TIPS_LIST_IPAD_2",
+    "TIPP: Eladás – A fegyvereket, drónokat és hajókiegészítőket a vételár 1/2-éért adhatod el a boltokban. Érintsd meg felül az ELADÁS fület."
+  ],
+  [
+    "text_TIPS_LIST_IPAD_3",
+    "TIPP: Fegyversorrend – A fegyverek és drónok tervrajzait húzással rendezheted a kívánt helyre. Ha megsérül a rendszer, a legalsó helyen lévő kapcsol ki utoljára."
+  ],
+  [
+    "text_TIPS_LIST_PC_1",
+    "TIPP: Szünet – A SZÓKÖZ megnyomásával bármikor megállíthatod a játékot. Szünet közben is adhatsz parancsokat a legénységnek, és módosíthatod a rendszerek energiaellátását."
+  ],
+  [
+    "text_TIPS_LIST_PC_2",
+    "TIPP: Eladás – A fegyvereket, drónokat és hajókiegészítőket a vételár 1/2-éért adhatod el a boltokban. Kattints felül az ELADÁS fülre."
+  ],
+  [
+    "text_TIPS_LIST_PC_3",
+    "TIPP: Gyorsbillentyűk – A számbillentyűkkel töltheted vagy élesítheted a fegyvereket: a fegyverhelyek az 1–4, a drónok az 5–7 billentyűkhöz tartoznak. Ez a beállításokban módosítható."
+  ],
+  [
+    "text_TIPS_LIST_PC_4",
+    "TIPP: Betűméret – A +/- billentyűkkel módosíthatod az eseményszöveg méretét. A billentyűk a beállításokban átállíthatók."
+  ],
+  [
+    "text_TIPS_LIST_PC_5",
+    "TIPP: Fegyversorrend – A fegyverek és drónok tervrajzait húzással rendezheted a kívánt helyre. Ha megsérül a rendszer, a bal szélső helyen lévő kapcsol ki utoljára."
+  ],
+  [
+    "text_TRADER_UPGRADES_EXCHANGE_TEXT_1",
+    "„Katonai hajónak tűnsz. Mi próbálunk élve hazajutni. Mérnök vagyok, és megpróbálhatnék fejleszteni a reaktorodon, ha van fölösleges ellátmányod.”"
+  ],
+  [
+    "text_TRADER_UPGRADES_EXCHANGE_TEXT_2",
+    "Egy kis konvoj üzenetét veszed. Katonai ellátmányt keresnek, és cserébe felajánlják, hogy megpróbálnak fejleszteni a reaktorodon."
+  ],
+  [
+    "text_TRADER_UPGRADES_TEXT_1",
+    "Érkezéskor azonnal hív egy mozgó dokkolóplatform: „Üdv Joe bácsi javítóműhelyében! Ráférne egy kis karbantartás? Mi megoldjuk!”"
+  ],
+  [
+    "text_TRADER_UPGRADES_TEXT_2",
+    "A környéken több magántulajdonú hajóépítő platform működik. Találsz egyet, ahol azonnal hozzá tudnak fogni a munkához."
+  ],
+  [
+    "text_TRADER_UPGRADES_TEXT_3",
+    "Egy közeli űrállomás automatikus üzenetét fogod. Úgy tűnik, egy helyi hajóépítő sürgős munkálatokat vállal katonai hajókon."
+  ],
+  [
+    "text_TRADER_UPGRADES_TEXT_4",
+    "Egy kis menekültkonvoj üzenetét kapod: „Üdv. Szeretnénk segíteni a küldetésedben, de nem sokat tudunk felajánlani. Ha van fölösleges fémed, talán dolgozhatnánk a hajódon?”"
+  ],
+  [
+    "text_WRECKAGE_TEXT_1",
+    "Ami elsőre egyszerű ködnek tűnik, valójában tele van több hajó kegyetlen összecsapásának törmelékeivel. Roncsok úsznak el a képernyőiden, majd a köd mélyére sodródva eltűnnek a szemed elől. Közelebbi vizsgálat nélkül nehéz megállapítani, kik harcoltak itt."
+  ],
+  [
+    "text_WRECKAGE_TEXT_2",
+    "Több hajó kegyetlen összecsapásának tűnő csata helyszínére ugrasz. Roncsok úsznak el a képernyőiden, és még látod a pusztuló hajók szikrázó, széthulló maradványait. Közelebbi vizsgálat nélkül nehéz megállapítani, kik harcoltak itt."
+  ],
+  [
+    "button_close",
+    "BEZÁRÁS"
+  ],
+  [
+    "mainmenu_continue",
+    "FOLYTATÁS"
+  ],
+  [
+    "mainmenu_newgame",
+    "ÚJ JÁTÉK"
+  ],
+  [
+    "mainmenu_tutorial",
+    "OKTATÓMÓD"
+  ],
+  [
+    "mainmenu_stats",
+    "STATISZTIKÁK"
+  ],
+  [
+    "mainmenu_options",
+    "BEÁLLÍTÁSOK"
+  ],
+  [
+    "mainmenu_credits",
+    "STÁBLISTA"
+  ],
+  [
+    "mainmenu_quit",
+    "KILÉPÉS"
+  ],
+  [
+    "no_load",
+    "Nincs korábbi játék"
+  ],
+  [
+    "new_player",
+    "Új játékos jelentkezett be a Game Centerbe. Visszatérés a címképernyőre."
+  ],
+  [
+    "escape_continue",
+    "FOLYTATÁS"
+  ],
+  [
+    "escape_mainmenu",
+    "FŐMENÜ"
+  ],
+  [
+    "escape_hangar",
+    "HANGÁR"
+  ],
+  [
+    "escape_reset",
+    "ÚJRAKEZDÉS"
+  ],
+  [
+    "escape_options",
+    "BEÁLLÍTÁSOK"
+  ],
+  [
+    "escape_controls",
+    "IRÁNYÍTÁS"
+  ],
+  [
+    "escape_save",
+    "MENTÉS+KILÉPÉS"
+  ],
+  [
+    "menu_status_difficulty",
+    "Nehézség"
+  ],
+  [
+    "menu_status_ae_content",
+    "AE-tartalom"
+  ],
+  [
+    "menu_status_achievements",
+    "Jelenlegi hajó teljesítményei"
+  ],
+  [
+    "help_crew_title",
+    "LEGÉNYSÉG IRÁNYÍTÁSA"
+  ],
+  [
+    "help_crew_text_top",
+    "Parancsok kiadása:"
+  ],
+  [
+    "help_pause_title",
+    "SZÜNET"
+  ],
+  [
+    "help_pause_text_pc_1",
+    "A szünethez nyomd meg a szóközt."
+  ]
+]

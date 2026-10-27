@@ -1,0 +1,362 @@
+[
+  [
+    "warning_boss_jump",
+    "ZÁSZLÓSHAJÓ\\nUGRÁS KÖZBEN"
+  ],
+  [
+    "combat_class",
+    "Osztály: \\1"
+  ],
+  [
+    "combat_relationship",
+    "Viszony: \\1"
+  ],
+  [
+    "current_evasion",
+    "Jelenlegi kitérés: \\1"
+  ],
+  [
+    "current_oxygen",
+    "Jelenlegi oxigén: \\1"
+  ],
+  [
+    "combat_friendly",
+    "Saját harci drónod:\\nIsmételten támadja az ellenséges hajót. Addig működik, amíg el nem pusztul vagy el nem ugrasz."
+  ],
+  [
+    "combat_enemy",
+    "Ellenséges harci drón:\\nIsmételten támadja a hajódat. Az ellenséges hajó drónrendszerének megrongálásával kikapcsolható."
+  ],
+  [
+    "defense_friendly",
+    "Saját védődrónod:\\nLelövi a rakétákat és aszteroidákat. Addig működik, amíg el nem pusztul vagy el nem ugrasz."
+  ],
+  [
+    "defense_enemy",
+    "Védődrón:\\nLelövi a rakétákat és aszteroidákat. Az ellenséges hajó drónrendszerének megrongálásával kikapcsolható."
+  ],
+  [
+    "defense_2_friendly",
+    "Saját védődrónod II:\\nBármilyen lövedéket lelő. Addig működik, amíg el nem pusztul vagy el nem ugrasz."
+  ],
+  [
+    "defense_2_enemy",
+    "Védődrón II:\\nBármilyen lövedéket lelő. Az ellenséges hajó drónrendszerének megrongálásával kikapcsolható."
+  ],
+  [
+    "anti_combat_friendly",
+    "Saját harci drón elleni drónod:\\nLövéseivel megbénítja, esetleg elpusztítja az ellenséges harci drónokat. Addig működik, amíg el nem pusztul vagy el nem ugrasz."
+  ],
+  [
+    "anti_combat_enemy",
+    "Ellenséges harci drón elleni drón:\\nLövéseivel megbénítja, esetleg elpusztítja a harci drónjaidat. Az ellenséges hajó drónrendszerének megrongálásával kikapcsolható."
+  ],
+  [
+    "map_distress_beacon",
+    "VÉSZ-\\nJELADÓ"
+  ],
+  [
+    "pc_boss",
+    "A zászlóshajó elpusztítja a föderációs bázist, ha három egymást követő kört tölt ott.\\n\\nA zászlóshajó helyét a piros, forgó zászlóshajóikon jelzi. Ha a hajóból kiinduló ugrásvonal folytonos, abban a körben a jelzett jeladóhoz ugrik.\\n\\nA javítóállomások ingyenes részleges javítást végeznek."
+  ],
+  [
+    "upgrade_reactor_power",
+    "\\1 ENERGIASÁV"
+  ],
+  [
+    "dismiss_box_text",
+    "Húzz egy\\nlegénységi tagot\\nebbe a mezőbe\\naz elbocsátáshoz."
+  ],
+  [
+    "overcapacity_crew_title",
+    "TÚL\\nSOKAN"
+  ],
+  [
+    "overcapacity_crew_text",
+    "A folytatáshoz\\nel kell bocsátanod\\negy legénységi tagot."
+  ],
+  [
+    "overcapacity_item_title",
+    "TÚL\\nSOK TÁRGY"
+  ],
+  [
+    "overcapacity_item_text1",
+    "Ezt a tárgyat\\nhátrahagyod,\\namikor elugrasz."
+  ],
+  [
+    "overcapacity_item_text2",
+    "Húzd át a tárgyakat\\na cseréjükhöz."
+  ],
+  [
+    "overcapacity_aug_title",
+    "TÚL SOK\\nKIEGÉSZÍTŐ"
+  ],
+  [
+    "overcapacity_aug_text1",
+    "Ezt a kiegészítőt\\nhátrahagyod,\\namikor elugrasz."
+  ],
+  [
+    "overcapacity_aug_text2",
+    "Húzd át a kiegészítőket\\na cseréjükhöz."
+  ],
+  [
+    "store_current_hull",
+    "JELENLEGI\\nHAJÓTEST"
+  ],
+  [
+    "sell_box_text",
+    "Húzz felszerelést\\nvagy hajókiegészítőt\\nebbe a mezőbe\\naz eladáshoz."
+  ],
+  [
+    "free_drone",
+    "A vásárláshoz ingyen jár: \\1"
+  ],
+  [
+    "cloak",
+    "Álcázás: \\1 másodperc"
+  ],
+  [
+    "teleporter_on",
+    "\\1 mp újratöltés"
+  ],
+  [
+    "engine",
+    "Kitérés: \\1 / FTL: \\2x"
+  ],
+  [
+    "medbay_healing",
+    "Gyógyítási szorzó: \\1x"
+  ],
+  [
+    "oxygen_on",
+    "O2-utántöltési szorzó: \\1x"
+  ],
+  [
+    "hacking_duration",
+    "\\1 másodperc zavarás"
+  ],
+  [
+    "battery_power",
+    "\\1 többletenergiát ad"
+  ],
+  [
+    "clone",
+    "\\1 mp klónozás"
+  ],
+  [
+    "clone_full",
+    "\\1 mp klónozás + \\2 életerő/ugrás"
+  ],
+  [
+    "level",
+    "\\1. szint: \\2"
+  ],
+  [
+    "manning_bonus",
+    "Kezelővel: \\1"
+  ],
+  [
+    "add_power",
+    "Energia hozzáadása: \\1"
+  ],
+  [
+    "remove_power",
+    "Energia elvétele: \\1"
+  ],
+  [
+    "remove_power_alt",
+    "Energia elvétele: Shift + \\1"
+  ],
+  [
+    "clonebay_health",
+    "Minden ugráskor \\1 életerőt gyógyít minden legénységi tagnak."
+  ],
+  [
+    "pilot_skill",
+    "Kitérés +\\1"
+  ],
+  [
+    "engine_skill",
+    "Kitérés +\\1"
+  ],
+  [
+    "shield_skill",
+    "Újratöltési gyorsulás: \\1%"
+  ],
+  [
+    "weapon_skill",
+    "Töltési gyorsulás: \\1%"
+  ],
+  [
+    "combat_skilled",
+    "Legénységi sebzéstöbblet: \\1%"
+  ],
+  [
+    "repair_skilled",
+    "Javítási gyorsulás: \\1%"
+  ],
+  [
+    "health",
+    "Életerő: \\1/\\2"
+  ],
+  [
+    "power_ready",
+    "Kész: kattints a helyiség lezárásához a különleges képességgel\\nGyorsbillentyű: \\1"
+  ],
+  [
+    "pilot_skill_tooltip",
+    "Kormányzási készség:\\n\\1"
+  ],
+  [
+    "engines_skill_tooltip",
+    "Hajtóműkezelési készség:\\n\\1"
+  ],
+  [
+    "shields_skill_tooltip",
+    "Pajzskezelési készség:\\n\\1"
+  ],
+  [
+    "weapons_skill_tooltip",
+    "Fegyverkezelési készség:\\n\\1"
+  ],
+  [
+    "combat_skill_tooltip",
+    "Harci készség:\\n\\1"
+  ],
+  [
+    "repair_skill_tooltip",
+    "Javítási készség:\\n\\1"
+  ],
+  [
+    "next_level",
+    "Következő szint: \\1/\\2"
+  ],
+  [
+    "pilot_skill_infobox",
+    "\\1 a kormányzás kezelésekor."
+  ],
+  [
+    "engines_skill_infobox",
+    "\\1 a hajtóművek kezelésekor."
+  ],
+  [
+    "shields_skill_infobox",
+    "\\1 a pajzsok kezelésekor."
+  ],
+  [
+    "weapons_skill_infobox",
+    "\\1 a fegyverek kezelésekor."
+  ],
+  [
+    "combat_skill_infobox",
+    "\\1"
+  ],
+  [
+    "repair_skill_infobox",
+    "\\1"
+  ],
+  [
+    "required_power",
+    "Szükséges energia: \\1"
+  ],
+  [
+    "damage_cap",
+    "Láncsebzés felső határa: \\1"
+  ],
+  [
+    "speed_cap",
+    "Lánctöltési idő határa: \\1 másodperc"
+  ],
+  [
+    "charge_time",
+    "Töltési idő: \\1 másodperc"
+  ],
+  [
+    "shots",
+    "Lövés töltésenként: \\1"
+  ],
+  [
+    "charge",
+    "Tárolható lövések száma: \\1"
+  ],
+  [
+    "damage_shot",
+    "Normál sebzés: \\1"
+  ],
+  [
+    "damage_room",
+    "Sebzés eltalált helyiségenként: \\1"
+  ],
+  [
+    "shield_piercing",
+    "Pajzsátütés: \\1"
+  ],
+  [
+    "fire_chance",
+    "Tűz esélye: \\1"
+  ],
+  [
+    "breach_chance",
+    "Lék esélye: \\1"
+  ],
+  [
+    "stun_chance",
+    "Kábítás esélye: \\1"
+  ],
+  [
+    "ion_damage",
+    "Ionsebzés: \\1"
+  ],
+  [
+    "stun_damage",
+    "Kábítás: \\1 másodperc"
+  ],
+  [
+    "personnel_damage",
+    "Legénységi sebzés: \\1"
+  ],
+  [
+    "system_damage",
+    "Rendszersebzés: \\1"
+  ],
+  [
+    "chance_of",
+    "Lehetséges hatás: \\1"
+  ],
+  [
+    "type_desc",
+    "Típus: \\1\\n\\2"
+  ],
+  [
+    "type_missile_effect",
+    "Figyelmen kívül hagyja a pajzsokat\\nRakétát igényel"
+  ],
+  [
+    "hack_potential",
+    "Zavarási képességet ad: \\1"
+  ],
+  [
+    "hack_activate",
+    "Zavarási képességet indít: \\1"
+  ],
+  [
+    "upgrade_success",
+    "Fejlesztve: \\1, ennyivel: \\2"
+  ],
+  [
+    "upgrade_fail_max",
+    "Nem fejleszthető: \\1, már maximális szintű"
+  ],
+  [
+    "upgrade_fail_missing",
+    "Nem fejleszthető: \\1, nincs telepítve"
+  ],
+  [
+    "new_system_update",
+    "Figyelem: új rendszer hozzáadása után \\1 rendszerhelyed marad."
+  ],
+  [
+    "dead_crew",
+    "\\1 odaveszett"
+  ]
+]

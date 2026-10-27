@@ -1,0 +1,234 @@
+[
+  [
+    "event_MERCHANT_INVESTIGATE_CARGO_LIST_1_text",
+    "Hàng hóa gồm thực phẩm và vật tư y tế, không có gì bạn cần lúc này. Bạn ghi lại điểm giao hàng, phòng khi muốn mang hàng đến để nhận thù lao."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_CARGO_LIST_2_text",
+    "Bạn tìm thấy một vũ khí nguyên mẫu bên trong. Bạn nhanh chóng lắp nó lên tàu."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_CARGO_LIST_3_text",
+    "Trong các thùng hàng là vật tư quân sự thông thường. Bạn lấy những gì mình dùng được."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_DELIVER_text",
+    "Bạn tìm thấy trạm đã đặt số hàng đang chở. Bạn giao hàng và họ đáp: \"Bỏ qua chuyện chậm mấy ngày, chúng tôi rất cảm kích vì bạn đã chuyển vật tư đến. Chúng tôi hiểu khu vực này nguy hiểm thế nào trong thời gian gần đây. Hãy nhận khoản thù lao này.\""
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_1_c1_choice",
+    "Lấy hàng và đến điểm giao ban đầu để tìm kiếm phần thưởng."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_1_c2_choice",
+    "Lấy hàng cho mình."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_1_text",
+    "Bạn tìm thấy xác tàu. Bề ngoài có vẻ hư hại nghiêm trọng, nhưng bạn không xác định được nguyên nhân. Phần lớn hàng hóa có vẻ còn nguyên. Bạn tìm ra đích đến dự kiến của tàu."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_2_c1_choice",
+    "Hứa giao hàng và hỏi xem có ai muốn gia nhập thủy thủ đoàn không."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_2_c1_text",
+    "Sau khi lên tàu, họ tải lên điểm giao hàng. Một người nhận lời mời của bạn, còn những người khác được bạn đưa đến một trạm gần đó."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_2_c2_choice",
+    "Lấy hàng nhưng đưa họ đến một trạm gần đó."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_2_c3_choice",
+    "(Máy Dịch Chuyển) Dịch chuyển hàng lên tàu và bỏ mặc họ cho số phận."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_2_text",
+    "Bạn tìm thấy một tàu hư hại nghiêm trọng trôi giữa mảnh vỡ. Thủy thủ đoàn gọi bạn: \"Không ngờ tên keo kiệt đó lại cử người đi tìm chúng tôi! Tôi tưởng chúng tôi sẽ chết cóng rồi. Nếu bạn giúp giao xong hàng, chúng tôi sẽ chia phần thưởng và gia nhập thủy thủ đoàn của bạn.\""
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_LIST_3_text",
+    "Quét nhanh một lượt, bạn tìm thấy một tàu đang bị hải tặc truy đuổi. Hẳn đây là tàu giao hàng mất tích! Bạn tiến vào giải cứu họ."
+  ],
+  [
+    "event_MERCHANT_INVESTIGATE_text",
+    "Bạn đến vị trí cuối cùng được biết của tàu giao hàng cho thương nhân. Bạn bắt đầu quét tìm con tàu mất tích."
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_1_c1_choice",
+    "Chấp nhận."
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_1_c1_text",
+    "\"Tuyệt! Tôi đã tải vị trí của họ lên bản đồ sao của bạn. Tôi sắp hết cách rồi, nên đành tin rằng bạn sẽ làm đúng điều đã thỏa thuận.\""
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_1_c2_choice",
+    "Từ chối."
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_1_c2_text",
+    "\"Được thôi, tôi sẽ tìm tiếp người muốn kiếm tiền dễ dàng...\""
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_1_text",
+    "\"Tuyệt, tôi cứ lo chẳng ai đáp lại. Bên vận chuyển quen của tôi chậm mấy ngày rồi. Tôi cần bạn giao lô linh kiện drone này đến một trạm nhỏ cách đây vài cú nhảy. Chúng tôi không đủ tiền trả cho bên vận chuyển khác, nhưng chắc chắn họ sẽ thưởng hậu hĩnh cho bạn.\""
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_2_c1_text",
+    "\"Ít ra bạn cũng tự tin, dù điều đó chẳng đáng bao nhiêu. Đây là vị trí cuối cùng được biết của họ.\""
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_2_c2_text",
+    "\"Ít ra BẠN cũng chịu thừa nhận sự bất tài. Cảm ơn đã giúp tôi khỏi phải trả tiền cho thêm một lũ ngốc đi tìm cái chết.\""
+  ],
+  [
+    "event_MERCHANT_REQUEST_LIST_2_text",
+    "\"Tàu bạn có vẻ được trang bị khá ổn... Một tàu chở hàng của tôi đã chậm một tuần. Lũ ngốc ấy vì vội mà bay qua khu vực đầy hải tặc, và tôi lo cho sự an toàn của hàng hóa. Tôi đang tìm một thuyền trưởng bớt bất tài hơn để điều tra.\""
+  ],
+  [
+    "event_MERCHANT_REQUEST_c1_choice",
+    "Có."
+  ],
+  [
+    "event_MERCHANT_REQUEST_c2_choice",
+    "Không."
+  ],
+  [
+    "event_MERCHANT_REQUEST_text",
+    "Bạn đến một khu vực có dân cư. Một thương nhân có vẻ đang phát rộng rãi lời tìm kiếm tàu đánh thuê để giúp mình. Chúng ta có đáp lại không?"
+  ],
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_c1_choice",
+    "Đồng ý chiếm con tàu."
+  ],
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_c1_text",
+    "\"Tuyệt, chúng tôi sẽ chuyển tọa độ của chúng cho bạn. Nhớ, KHÔNG được phá hủy tàu đó! Nhớ nhé, chúng tôi sẽ theo ngay sau bạn.\""
+  ],
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_c2_choice",
+    "Từ chối."
+  ],
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_c2_text",
+    "\"Chúng tôi hiểu. Hy vọng chúng tôi có thể tự tìm được cách giải quyết.\" Bạn chuẩn bị nhảy."
+  ],
+  [
+    "event_QUEST_CREWDEAD_CONTINUE_text",
+    "Họ quét nhanh tàu bạn rồi nói: \"Có vẻ bạn giúp được đấy. Bọn cướp đã mang đi một số hàng rất quan trọng, dù tôi nghi chúng chẳng hiểu mình đã lấy thứ gì. Chúng tôi cần bạn chiếm con tàu nguyên vẹn.\""
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c1_choice",
+    "Đề nghị giúp sức."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c1_text",
+    "Họ quét sơ tàu bạn rồi báo rằng bạn không được 'trang bị phù hợp' cho loại nhiệm vụ này."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c2_choice",
+    "Để họ yên."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c2_text",
+    "Nếu muốn bạn giúp, chắc chắn họ đã hỏi rồi. Bạn chuẩn bị rời đi."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c3_choice",
+    "(Máy Dịch Chuyển) Đề nghị đổ bộ lên tàu địch."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c4_choice",
+    "(Tia Diệt Sinh Vật) Đề nghị 'loại bỏ' thủy thủ đoàn của địch."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_c5_choice",
+    "(Bom Gây Cháy) Đề nghị dùng lửa diệt thủy thủ đoàn địch."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_2_text",
+    "Nghe lỏm cuộc trò chuyện, có vẻ họ cần chiếm nguyên vẹn một tàu địch."
+  ],
+  [
+    "event_QUEST_CREWDEAD_START_text",
+    "Đến nơi, bạn thấy một số tàu tụ quanh một trạm. Các tàu trao đổi vài chuyện không mã hóa, bạn dò vào kênh để nghe xem có gì thú vị."
+  ],
+  [
+    "event_QUEST_CREWDEAD_text",
+    "Bạn tìm thấy con tàu được yêu cầu chiếm nguyên vẹn. Bạn không rõ tại sao, nhưng họ nhấn mạnh rằng việc giết thủy thủ đoàn mà KHÔNG phá hủy con tàu là vô cùng quan trọng."
+  ],
+  [
+    "event_QUEST_ESCORT_ARRIVE_1_text",
+    "Bạn hộ tống con tàu đến điểm hiệu được yêu cầu. Thật kinh hoàng, một tàu Nổi Dậy phục kích bạn. Bạn đã sa ngay vào bẫy của chúng!"
+  ],
+  [
+    "event_QUEST_ESCORT_ARRIVE_2_text",
+    "Không lâu sau khi bạn đến, tàu được hộ tống nhảy đến gần đó. Họ cảm ơn sự giúp đỡ và tặng bạn phần thưởng."
+  ],
+  [
+    "event_QUEST_ESCORT_ARRIVE_3_text",
+    "Tàu được hộ tống cảm ơn bạn: \"Tôi nghĩ không có bạn giúp thì chúng tôi chẳng đến được đây. Hãy để bạn bè tôi vá bớt thân tàu và giới thiệu hàng hóa cho bạn.\""
+  ],
+  [
+    "event_QUEST_ESCORT_ARRIVE_4_text",
+    "Bạn đến nơi, tàu được hộ tống nhảy vào phía sau. \"Cảm ơn đã giúp. Chúng tôi làm việc tại nhà máy điện nhiệt hạch gần đây, chúng tôi có thể thử tăng công suất lò phản ứng của bạn để đền đáp.\""
+  ],
+  [
+    "event_QUEST_ESCORT_c1_choice",
+    "Chấp nhận."
+  ],
+  [
+    "event_QUEST_ESCORT_c1_text",
+    "\"Tuyệt. Hãy nhận chút nhiên liệu này làm tiền ứng trước. Chúng tôi sẽ theo ngay sau bạn, lần theo dấu vết cú nhảy. Giờ đâu ai muốn mạo hiểm, phải không?\""
+  ],
+  [
+    "event_QUEST_ESCORT_c2_choice",
+    "Từ chối."
+  ],
+  [
+    "event_QUEST_ESCORT_c2_text",
+    "\"Chúng tôi hiểu. Không phải ai cũng tự tin sống sót trong thời buổi đầy thù địch này, nói gì đến việc nhận trách nhiệm bảo vệ người khác.\""
+  ],
+  [
+    "event_QUEST_STORE_RESCUE_c1_choice",
+    "Giao chiến với tàu Nổi Dậy và cứu ụ tàu không gian."
+  ],
+  [
+    "event_QUEST_STORE_RESCUE_c2_choice",
+    "Tránh giao chiến."
+  ],
+  [
+    "event_QUEST_STORE_RESCUE_c2_text",
+    "Sau một lúc, con tàu tắt vũ khí rồi nhảy đi. Không phát hiện dấu hiệu sự sống trên mặt trăng."
+  ],
+  [
+    "event_QUEST_STORE_RESCUE_text",
+    "Vừa đến điểm hiệu, bạn phát hiện một tàu trinh sát Nổi Dậy đang tấn công một khu công trình trên mặt trăng hoang vắng gần đó."
+  ],
+  [
+    "event_QUEST_STORE_text",
+    "Bạn theo chỉ dẫn và tìm thấy ụ tàu không gian bí mật. Chủ nơi này gọi bạn: \"Tôi đã nhận tin bạn sẽ đến. Thường thì tôi không bán hàng cho người lạ, nhưng lần này sẽ ngoại lệ. Cứ xem đi.\""
+  ],
+  [
+    "ship_PIRATE_QUEST_CREWDEAD_deadCrew_text",
+    "Bạn kiểm soát con tàu và chờ các thương nhân đến. Khi tới nơi, họ nhắn: \"Làm tốt lắm. Chúng tôi mong bạn không kể chuyện này với bất kỳ ai.\""
+  ],
+  [
+    "ship_PIRATE_QUEST_CREWDEAD_destroyed_text",
+    "Vụ nổ làm rung chuyển tàu hải tặc, rồi ánh sáng chói lòa bắt đầu tỏa ra từ xác tàu. Trước khi bạn kịp phản ứng, con tàu chìm trong chuỗi vụ nổ khổng lồ khiến tàu bạn văng về phía một hành tinh gần đó. Bạn chật vật dập lửa, còn người lái tuyệt vọng cố khôi phục hệ thống điều khiển trước khi tàu bị kéo xuống bề mặt. Hóa ra họ có lý do chính đáng khi bảo không được phá hủy con tàu..."
+  ],
+  [
+    "ship_JELLY_PIRATE_MERCHANT_destroyed_text",
+    "Bạn liên lạc với tàu giao hàng, họ rất cảm kích sự giúp đỡ của bạn. Họ tặng bạn phần thưởng vì đã cứu họ."
+  ],
+  [
+    "ship_SQUAT_STORE_RESCUE_deadCrew_text",
+    "Tiền đồn gọi bạn: \"Cảm ơn! Tôi không biết chúng tôi đã làm gì khiến Quân Nổi Dậy tức giận, nhưng chúng sẵn sàng giết chúng tôi. Tôi sẽ cho bạn xem hàng hóa và vá thân tàu giúp bạn.\""
+  ],
+  [
+    "ship_SQUAT_STORE_RESCUE_destroyed_text",
+    "Tiền đồn gọi bạn: \"Cảm ơn! Tôi không biết chúng tôi đã làm gì khiến Quân Nổi Dậy tức giận, nhưng chúng sẵn sàng giết chúng tôi. Tôi sẽ cho bạn xem hàng hóa và vá thân tàu giúp bạn.\""
+  ]
+]

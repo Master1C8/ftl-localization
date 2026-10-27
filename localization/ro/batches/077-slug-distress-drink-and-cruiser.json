@@ -1,0 +1,222 @@
+[
+  [
+    "event_SLUG_DISTRESS_PILOTING_c1_choice",
+    "Jură credință."
+  ],
+  [
+    "event_SLUG_DISTRESS_PILOTING_c2_choice",
+    "Niciodată!"
+  ],
+  [
+    "event_SLUG_DISTRESS_PILOTING_c2_text",
+    "Limaxul nu este impresionat de bravada ta și se apropie să atace. Ridică scuturile, ești o țintă lipsită de apărare cu propulsoarele de manevră defecte!"
+  ],
+  [
+    "event_SLUG_DISTRESS_PILOTING_c3_choice",
+    "(Pilotaj îmbunătățit) Preia controlul de la el."
+  ],
+  [
+    "event_SLUG_DISTRESS_PILOTING_c3_text",
+    "Refaci rapid conexiunile printr-un modul secundar de control. Când își dau seama că probabil nu le vei accepta cererile, se apropie să atace."
+  ],
+  [
+    "event_SLUG_DISTRESS_PILOTING_c4_choice",
+    "(Sistem de piratare) Contracarează piratarea de la distanță."
+  ],
+  [
+    "event_SLUG_DISTRESS_PILOTING_c4_text",
+    "Sistemul tău de piratare contracarează automat atacul digital și te apropii pentru a lupta cu nava."
+  ],
+  [
+    "event_SLUG_DISTRESS_PILOTING_text",
+    "Semnalul de ajutor provine de la o baliză de salt modificată. O navă a limacșilor sosește prin salt, iar cel de la bord anunță că ți-a piratat sistemul de motoare. „Desigur, dacă voi, una dintre puținele nave rămase ale Federației, jurați credință Imperiului limacșilor, veți putea pleca.”"
+  ],
+  [
+    "event_SLUG_DISTRESS_RESCUE_LIST_1_c1_choice",
+    "Salvează-l."
+  ],
+  [
+    "event_SLUG_DISTRESS_RESCUE_LIST_1_c1_text",
+    "Când vede naveta îndreptându-se spre poziția lui, limaxul îți mulțumește cu ceea ce pare sinceritate. Se alătură bucuros echipajului tău."
+  ],
+  [
+    "event_SLUG_DISTRESS_RESCUE_LIST_1_c2_choice",
+    "Lasă-l acolo."
+  ],
+  [
+    "event_SLUG_DISTRESS_RESCUE_LIST_1_c2_text",
+    "Închizi frecvența și continui pregătirile de salt. Dacă limaxul acesta e un asemenea erou, va găsi singur o cale să plece de pe luna aceea."
+  ],
+  [
+    "event_SLUG_DISTRESS_RESCUE_c1_choice",
+    "Angajează-l pe Slocknog."
+  ],
+  [
+    "event_SLUG_DISTRESS_RESCUE_c2_choice",
+    "Ignoră-l pe Slocknog."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_AVOID_1_text",
+    "Nu ai nicio dorință să-i provoci pe limacși pe propriul lor teritoriu. Îi lași în pace."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_AVOID_2_text",
+    "Nu ai nicio dorință să-i provoci pe limacși pe propriul lor teritoriu. Îi lași în pace."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_AVOID_3_text",
+    "După ce limacșii pătrund la bordul navei, vezi cu surprindere cum nava stâncarilor prinde viață și o nimicește pe cealaltă. Îți transmit: „Jalnic. Ori vă lipsește curajul, ori sunteți aliați ai limacșilor. Oricum, nu meritați să trăiți.”"
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_FIGHT_1_text",
+    "Îți încarci armele și limacșii dau imediat înapoi. Când te întorci la cargou, stâncarii și-au reparat deja cele mai grave avarii și pleacă prin salt fără alt cuvânt."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_FIGHT_2_text",
+    "Îți încarci armele și limacșii schimbă rapid cursul pentru a-ți întâmpina atacul."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_RESULT_1_text",
+    "Se pare că nava stâncarilor a plecat în timpul luptei tale. Te îndoiești că ar fi putut arăta mai multă nerecunoștință pentru ajutorul primit."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_RESULT_2_text",
+    "După luptă, nava stâncarilor te apelează. Căpitanul spune doar „Mulțumim.” și pleacă prin salt. Este destul de amabil din partea lor, având în vedere reputația stâncarilor."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_RESULT_3_text",
+    "Se pare că nava stâncarilor a fost abandonată cu mult timp în urmă. Iei tot ce poți din ea."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_c1_choice",
+    "Intră în luptă cu nava limacșilor."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_c2_choice",
+    "Ignoră-i."
+  ],
+  [
+    "event_SLUG_DISTRESS_ROCK_text",
+    "La sosire, găsești o navă a limacșilor în plină operațiune de abordaj asupra unui cargou al stâncarilor scos din funcțiune."
+  ],
+  [
+    "event_SLUG_DISTRESS_TRICK_LIST_1_text",
+    "De îndată ce urcați la bordul navei lor, intențiile lor ostile devin clare. Deși este în inferioritate numerică, echipajul tău reușește să scape din capcana limacșilor și să-și croiască drum luptând până la ecluză. Te desprinzi de nava inamică, dar nu înainte ca niște limacși să ajungă la bord."
+  ],
+  [
+    "event_SLUG_DISTRESS_TRICK_LIST_2_c0_clone",
+    "Din fericire, Camera de clonare a readus imediat la viață persoana pierdută din echipaj."
+  ],
+  [
+    "event_SLUG_DISTRESS_TRICK_LIST_2_text",
+    "De îndată ce urcați la bordul navei lor, intențiile lor ostile devin clare. Pe drumul de întoarcere spre ecluză, o lovitură bine țintită de blaster a unui limax ucide o persoană din echipajul tău."
+  ],
+  [
+    "event_SLUG_DISTRESS_TRICK_LIST_3_text",
+    "Urcați cu prudență la bordul navei lor și simțiți imediat mirosul aerului stătut al unui sistem de susținere a vieții defect. Reușiți să remediați problema cât ai clipi și plecați din nou, cu ceva fier vechi în plus în cală."
+  ],
+  [
+    "event_SLUG_DISTRESS_TRICK_c1_choice",
+    "Trimite câțiva membri ai echipajului să ajute."
+  ],
+  [
+    "event_SLUG_DISTRESS_TRICK_c2_choice",
+    "Ignoră-i."
+  ],
+  [
+    "event_SLUG_DISTRESS_TRICK_c2_text",
+    "Știi prea bine că nu trebuie să ai încredere în limacși. Întrerupi comunicația și te pregătești de salt."
+  ],
+  [
+    "event_SLUG_DISTRESS_TRICK_c3_choice",
+    "(Echipaj Mantis) Cere membrului Mantis al echipajului să supravegheze reparațiile."
+  ],
+  [
+    "event_SLUG_DISTRESS_TRICK_c3_text",
+    "Odată ajuns la bord, echipajul constată că sistemul lor de O2 nu are nimic. Aproape așteptându-se la asta, membrul Mantis al echipajului tău reacționează calm la capcană. După ce doi dintre limacși ajung împrăștiați pe pereții navei lor, restul se predau."
+  ],
+  [
+    "event_SLUG_DRINK_DRINK_1_text",
+    "Iei o înghițitură prudentă. E oribilă, dar nu provoacă niciun rău de durată. Șansele sunt de una la o mie, dar limaxul acesta chiar pare de încredere. Sărbătorește degajat noua voastră încredere reparând o parte din navă și oferindu-se să-ți vândă mărfurile sale."
+  ],
+  [
+    "event_SLUG_DRINK_DRINK_2_text",
+    "Iei o înghițitură și te trezești împreună cu restul echipajului în cală... care conține vizibil mai puțin fier vechi decât înainte."
+  ],
+  [
+    "event_SLUG_DRINK_ROCK_1_text",
+    "Chiar dacă băutura ar conține ceva răuvoitor, te îndoiești că ar afecta sistemul digestiv al stâncarilor. Limaxul sărbătorește degajat noua voastră încredere reparând o parte din navă și oferindu-se să-ți vândă mărfurile sale."
+  ],
+  [
+    "event_SLUG_DRINK_ROCK_2_text",
+    "Membrul echipajului tău identifică un anestezic puternic în ploscă atunci când se simte ușor somnoros (sistemul digestiv al stâncarilor este foarte robust). Cu șiretlicul descoperit, limaxul se întoarce imediat la nava sa și deschide focul."
+  ],
+  [
+    "event_SLUG_DRINK_c1_choice",
+    "Bea."
+  ],
+  [
+    "event_SLUG_DRINK_c2_choice",
+    "Refuză."
+  ],
+  [
+    "event_SLUG_DRINK_c2_text",
+    "Limaxul se preface jignit de refuzul tău, dar simți că îți respectă prudența. Asta nu-l împiedică însă să se întoarcă la nava sa și să deschidă focul."
+  ],
+  [
+    "event_SLUG_DRINK_c3_choice",
+    "(Echipaj stâncar) Cere persoanei stâncare din echipaj să se dea drept căpitan."
+  ],
+  [
+    "event_SLUG_FIGHT_text",
+    "Limacșii rămân rareori expuși în spațiul deschis pentru mult timp; nava de aici s-ar putea să se fi rătăcit sau doar să fie în trecere, dar în ambele cazuri se apropie să atace!"
+  ],
+  [
+    "event_SLUG_MANTIS_text",
+    "Interceptezi comunicațiile unei nave Mantis care se apropie. „Uite. Nava asta nu pare să fie a celor moi. Poate n-or să miroasă așa de rău când îi spintecăm.” Se apropie de poziția ta."
+  ],
+  [
+    "event_SLUG_SURRENDER_LIST_2_text",
+    "Transferă o cantitate neînsemnată de materiale. „Poftim... acum țineți-vă cuvântul...”"
+  ],
+  [
+    "event_SLUG_SURRENDER_c1_choice",
+    "Cruță-i."
+  ],
+  [
+    "event_SLUG_SURRENDER_c2_choice",
+    "Nu vom accepta capitularea!"
+  ],
+  [
+    "event_SLUG_UNLOCK_1_c1_choice",
+    "Atacă-i înainte să scape."
+  ],
+  [
+    "event_SLUG_UNLOCK_1_c1_text",
+    "Când te apropii, nava de asalt se năpustește pe o traiectorie de interceptare. Pregătește-te de luptă!"
+  ],
+  [
+    "event_SLUG_UNLOCK_1_c2_choice",
+    "Încearcă să-i urmărești fără să te observe."
+  ],
+  [
+    "event_SLUG_UNLOCK_1_text",
+    "La sosire, descoperi un crucișător impresionant la care lucrează câteva nave mai mici și care este păzit de o navă de asalt. Platforma mobilă de construcție se strecoară încet printre nori. Nu te-au observat încă."
+  ],
+  [
+    "event_SLUG_UNLOCK_2_c1_choice",
+    "Zboară încet spre ultima lor poziție cunoscută."
+  ],
+  [
+    "event_SLUG_UNLOCK_2_c1_text",
+    "Înaintezi încet când, deodată, nava de asalt țâșnește dintre nori. Trebuie să fi reușit să te detecteze prin telepatie!"
+  ],
+  [
+    "event_SLUG_UNLOCK_2_c2_choice",
+    "Așteaptă și speră că escorta pleacă."
+  ],
+  [
+    "event_SLUG_UNLOCK_2_c2_text",
+    "Aștepți o vreme înainte să încerci să înaintezi spre platformă. Însă, după căutări înfrigurate, nu-ți dai seama dacă au plecat sau doar ți-ai calculat greșit traiectoria... Renunți la căutare și te pregătești de plecare."
+  ]
+]

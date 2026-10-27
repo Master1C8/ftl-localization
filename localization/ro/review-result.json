@@ -1,0 +1,300 @@
+{
+  "status": "clean",
+  "locale": "ro",
+  "game": "FTL 1.6.13 / Steam build 4710954",
+  "job": "review-ro-007",
+  "reviewerIdentity": "01a175ef-52c7-76f3-9e22-a597fb13af55",
+  "model": "gpt-6.1-sol",
+  "reasoning": "high",
+  "authorSessionDifferent": true,
+  "authorJob": "repair-ro-006",
+  "sourceUnits": 5496,
+  "authorFullSemanticReviewedUnits": 5496,
+  "assignedReviewIds": 2006,
+  "independentReviewedIds": 2006,
+  "independentUnreadIds": 0,
+  "mandatoryRegressionReviewedIds": 2005,
+  "mandatoryRegressionTotalIds": 2005,
+  "changedReviewedIds": 3,
+  "changedTotalIds": 3,
+  "objectiveProposals": 0,
+  "proposalsComplete": true,
+  "proposalsApplied": false,
+  "proposals": "localization/ro/audit/independent-001/delta-004-review-ro-007/proposals.json",
+  "proposalsSha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "reviewedIds": "localization/ro/audit/independent-001/delta-004-review-ro-007/reviewed-ids.txt",
+  "reviewedIdsSha256": "ee78fb90168b0488783d477f751d56ba79c391ff1fa68a2b39fe70a37107e599",
+  "unreadIds": "localization/ro/audit/independent-001/delta-004-review-ro-007/unread-ids.txt",
+  "unreadIdsSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "coverage": "localization/ro/audit/independent-001/delta-004-review-ro-007/coverage.json",
+  "coverageSha256": "cb6abdd89f659abb09628cfa8f52119470d4b9abc6308fd7b2ace09538adf06a",
+  "evidenceDirectory": "localization/ro/audit/independent-001/delta-004-review-ro-007",
+  "packet": "localization/ro/audit/diff-004",
+  "packetManifestSha256": "0d8e79246be5912facde16937d8785d3b033213ea4ef6690f6f15d266579863c",
+  "closureIdsSha256": "3a4ea40c3f011c193e2a707224d1c0a3b473fdd2f2a27cc9abd87912e2fa933f",
+  "assignedIdsSha256": "ee78fb90168b0488783d477f751d56ba79c391ff1fa68a2b39fe70a37107e599",
+  "reviewRowsSha256": "5a0c02af4809ded43086e1f22407728d28dde8dcfc0b137bb8343513a7c3e6bd",
+  "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+  "platformInventorySha256": "076f1a1f933a915078313ccdaa75e11b2252660b4d025c3ce28b0caf9a5e7918",
+  "sourceGlossarySha256": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7",
+  "glossarySha256": "2132b44f4bf86325104bcfbd5cac00cbd3e2fbfabb1e1a83bcfdf15c474a3910",
+  "sourcePins": {
+    "localization-assets/english.jsonl": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+    "localization-assets/platform-macos.jsonl": "076f1a1f933a915078313ccdaa75e11b2252660b4d025c3ce28b0caf9a5e7918",
+    "localization-assets/special-scenes.json": "2163322f4577aaafea43bf75f7c482a21c887cc6f5194ae1de985133c1da8779",
+    "localization-assets/manifest.json": "37a1a925db520782c6680fca0c73a4c92ac446610f5683c644ebadab21753cff",
+    "localization/glossary/en.json": "b3e1f0a4b391a1875c3871f6debae527562b9fd2040a47ad147de2e6498decb7",
+    "localization/PROCESS.md": "50423d5e1065b12f7b0729579f737b0347cff339cc13fbf8884824e13028f047",
+    "tools/localize_locale.py": "3f1c88c6062437ce5f11282cc81b2f13e97cb5d03c45df9858b3a3d10c99a47c",
+    "tools/localize_text.py": "4f87828626fc3021a785d2c83d8c6a4676e618726707a6a46718e6b49ba3c600",
+    "tools/extract_assets.py": "5bff63f19a4090c188c478d10153c62988a7a5e42151aef03d6265fec613f2e8",
+    "tools/review_context.py": "01308e188e792b1914e2a7302a1a78baa225f8469f6ba54e204c64301b22de30",
+    "localization-assets/fields.jsonl": "aaa7a5aa9eeac98f5bcea89e68d5eb821444e8a10be536c76f75ba22ce6568ba",
+    "localization-assets/source-topology.json": "dbc138ff287a228a8a96376b73d02527b4be19a5ccc8c2040821f5a6fcd6a4a1",
+    "localization-assets/regression-catalog.json": "26bfe7303c564de558399d5a7f0513ac170888c31052a0567f4f23a4126b220a",
+    "localization/feasibility-multilingual.json": "b0a69399cb30550bf268fb43c75011f826c677b018c05097afa3c82f9abc8516",
+    "localization/glossary/locales/ro.json": "2132b44f4bf86325104bcfbd5cac00cbd3e2fbfabb1e1a83bcfdf15c474a3910",
+    "localization/glossary/acceptance/ro.json": "334fadf9d7e7fb59ea2163ae4ac19b43d6db04df74c6755ca5eea8e9fb427b44",
+    "/Users/antonkrutov/.codex/instructions/sitefor-mods.md": "d79826050374557f6dd9b945090859aaba23f9a92f6dee3635bbbf500091a5ed",
+    "/Users/antonkrutov/.codex/instructions/game-localization-prompt.md": "ff9d350389685ea11ee91f404c014c702c0d46fbb2fa4ac0f5a6b3652c66dd48",
+    "/Users/antonkrutov/.codex/instructions/game-localization-audit-workflow.md": "d48c07764d092293837d679bf9ccdba082c5d7b665b7db43d0e23e080e3af4b6",
+    "/Users/antonkrutov/.codex/skills/vn-game-localize/references/CHECKPOINT.md": "de6fcd0119aceda9edeed0850eaa659b10aaf8e7cfc7e7c22ce7c627c9849b25",
+    "localization-assets/special-scenes-supplement-001.json": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b"
+  },
+  "generatedSnapshot": "localization/ro/generated-runs/3c965693118e550591c9c679a001f63cb322b7f5bcb4c0a9a9913658ae40a80f",
+  "generatedManifestSha256": "c091a0ccbd9fd9b44f41e86d225beef6457a39a309ab1456a64799708338593e",
+  "generatedOutputs": {
+    "corpus.jsonl": {
+      "sha256": "e77a191832a09f26e5c64fcbf8c42a3ac310d315900d262393c746c8b75d3eef",
+      "bytes": 1882799
+    },
+    "platform-macos-ro.json": {
+      "sha256": "3a9be5a498a6b0c412740951455db065f2ab1e4046656371e276f092954b8511",
+      "bytes": 139
+    },
+    "source-field-replacements/data/blueprints.xml": {
+      "sha256": "b049de8b492d66f4569c8fb1391cdecc5232a4c65660c2f345f57abd40a61715",
+      "bytes": 134576
+    },
+    "source-field-replacements/data/dlcBlueprints.xml": {
+      "sha256": "90986e016663d8f9594167434c384456fae87b60ac1139fe01a92fba3b57644b",
+      "bytes": 40593
+    },
+    "source-field-replacements/data/dlcEvents.xml": {
+      "sha256": "87725d9451c3bd8faed5ad51cb9701dc057c5a8babf9aa6499b89a999dbc2d66",
+      "bytes": 6761
+    },
+    "source-field-replacements/data/events.xml": {
+      "sha256": "1886d92c5712071202d070250e4f8a3939622b17e3b7645d19ba2de0a6ee9bea",
+      "bytes": 99165
+    },
+    "source-field-replacements/data/events_pirate.xml": {
+      "sha256": "cd20b30cbb44d36647c6b973d1185ca39592500d5c2f73ca5f927f2e108db641",
+      "bytes": 14487
+    },
+    "source-field-replacements/data/events_ships.xml": {
+      "sha256": "0d14a9c0ef2810ddace9fba51aa56abd7a5b475eda26e73bd00f5feb4c3b5916",
+      "bytes": 51074
+    },
+    "source-field-replacements/data/nameEvents.xml": {
+      "sha256": "43244b543482419d3fb425785e5e82fb6962af5ca8b5826494af67e368a34563",
+      "bytes": 8757
+    },
+    "source-field-replacements/data/names.xml": {
+      "sha256": "231cc8aff5ccc114051e8b7b093e111d2e4e18c503c9b56d7a1969f3ca5c2425",
+      "bytes": 45941
+    },
+    "source-field-replacements/data/newEvents.xml": {
+      "sha256": "fbeaeeed9a7428944f602d2b1fd45c89536d420dbbb8ca001c82c361ab7ac0f8",
+      "bytes": 61526
+    },
+    "source-field-replacements/data/text_achievements.xml": {
+      "sha256": "349409a2c44b623902bde5ad2f8021f686e7e40f3c26a7c0ab1fb2c58c377a9b",
+      "bytes": 10233
+    },
+    "source-field-replacements/data/text_blueprints.xml": {
+      "sha256": "74b99db4f5846916aa9b82dcf980b7a72c7cc17c56232afc523cf8ce8d23322f",
+      "bytes": 61903
+    },
+    "source-field-replacements/data/text_events.xml": {
+      "sha256": "c608356452fc4145cc2c7c9119a2780cf4f407c4c738ca7b47d7efeb54dda730",
+      "bytes": 617590
+    },
+    "source-field-replacements/data/text_misc.xml": {
+      "sha256": "7c6fdfde12581f4147b07de50bded7ac8c68b4984508e2c88b88e4e041b36154",
+      "bytes": 96923
+    },
+    "source-field-replacements/data/text_sectorname.xml": {
+      "sha256": "3de0223159797aa107784cff0a7d532a308a72136c4abd40c43d490c4cb3b3c7",
+      "bytes": 2839
+    },
+    "source-field-replacements/data/text_tooltips.xml": {
+      "sha256": "8c85e6d7bdce1b65e58617d3c08d8d2e010686ef552368c8060d739558d402c6",
+      "bytes": 8354
+    },
+    "source-field-replacements/data/text_tutorial.xml": {
+      "sha256": "f3dea83115801e313e97338ac688e56bdb82fb374149423f53562d5bcea4ad1e",
+      "bytes": 13414
+    },
+    "text-ro.vnrevival.xml": {
+      "sha256": "f3ca2afe7862b87aba62f4e04bc102f3c33d369eb16880fe01b06a67f5f9d366",
+      "bytes": 849530
+    }
+  },
+  "supplementSha256": "2778aa2bfbd8171d1e250cbd3bb8d818d98bca27eb749152877dca2eacdb236b",
+  "supplementDecisionsSha256": "570002dd8add803984fc3c51502a521d7c89115d13d2ba98142d6178c7cd1ea2",
+  "knownSourceFindings": [
+    {
+      "id": "TH-SOURCE-001",
+      "status": "adjudicated-preserve-source-with-unverified-native-effect",
+      "sourceEvidence": "The pinned XML uses modifyPursuit +1 for FUEL_FLEET_DISTRESS and -1 for FUEL_FLEET_DELAY; source text variants describe tracking difficulty/delay. Native engine interpretation and reachability were not run.",
+      "decision": "Keep the canonical English meaning and all original XML controls, signs and branch identities. This is a recorded source/engine uncertainty, not permission to reverse target wording or repair the game. Faithful text is not blocked solely by this known source uncertainty.",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[1585]/text()",
+        "data/text_events.xml#/FTL[1]/text[1586]/text()",
+        "data/text_events.xml#/FTL[1]/text[1587]/text()",
+        "data/text_events.xml#/FTL[1]/text[1588]/text()",
+        "data/text_events.xml#/FTL[1]/text[1589]/text()",
+        "data/text_events.xml#/FTL[1]/text[1590]/text()",
+        "data/text_events.xml#/FTL[1]/text[1591]/text()"
+      ],
+      "runtime": "not-run"
+    },
+    {
+      "id": "RO-SOURCE-DELTA-002-001",
+      "status": "preserve-pinned-source-and-controls; native effect unverified",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[486]/text()"
+      ],
+      "sourceEvidence": "DISTRESS_INFESTATION c5 source says creatures burst into flame; actual choice requires BEAM_BIO. BEAM_BIO weapon blueprint has fireChance=0, damage=0, persDamage=4.",
+      "controlEvidence": [
+        "data/events.xml#/FTL[1]/event[46]/choice[5]",
+        "data/blueprints.xml#/FTL[1]/weaponBlueprint[26]"
+      ],
+      "disposition": "Preserve the English event flame description and exact BEAM_BIO controls. Event narration may differ from ordinary weapon effects; no gameplay correction or target defect inferred. Native behavior/reachability not tested.",
+      "runtime": "not-run"
+    },
+    {
+      "id": "RO-SOURCE-DELTA-002-002",
+      "status": "preserve-pinned-source-shorthand; native interpretation unverified",
+      "affectedSourceIds": [
+        "data/text_blueprints.xml#/FTL[1]/text[459]/text()",
+        "data/text_blueprints.xml#/FTL[1]/text[460]/text()"
+      ],
+      "sourceEvidence": "Fire Bomb description explicitly damages crew and starts fires; tooltip says no damage but lights fires. Exact BOMB_FIRE controls damage=0, sysDamage=0, persDamage=2, fireChance=10.",
+      "controlEvidence": [
+        "data/blueprints.xml#/FTL[1]/weaponBlueprint[37]"
+      ],
+      "disposition": "Retain both faithful source fields and all controls. Tooltip no damage may be shorthand for physical ship damage; do not silently rewrite English, gameplay or Romanian to erase the distinction.",
+      "runtime": "not-run"
+    },
+    {
+      "id": "RO-SOURCE-DELTA-002-003",
+      "status": "preserve-pinned-source-and-controls; native effect unverified",
+      "affectedSourceIds": [
+        "data/blueprints.xml#/FTL[1]/weaponBlueprint[3]/tooltip[1]/text()"
+      ],
+      "sourceEvidence": "ARTILLERY_BOSS_3 tooltip: Beam weapon, 2 damage per room with small breach chance. Romanian retains șansă mică de breșă. Full pinned weaponBlueprint[3] XML has damage=2, fireChance=0, breachChance=0, NOLOC=1.",
+      "controlEvidence": [
+        "data/blueprints.xml#/FTL[1]/weaponBlueprint[3]"
+      ],
+      "disposition": "Preserve both the pinned tooltip meaning and zero breach control exactly. The source/native discrepancy does not establish a Romanian defect or authorize gameplay/English repair; native reachability/effect remains untested.",
+      "runtime": "not-run"
+    },
+    {
+      "id": "RO-SOURCE-DELTA-003-001",
+      "status": "preserve-pinned-source-and-controls; native interpretation unverified",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[655]/text()",
+        "data/text_events.xml#/FTL[1]/text[656]/text()",
+        "data/text_events.xml#/FTL[1]/text[1922]/text()"
+      ],
+      "sourceEvidence": "HIDDEN_FEDERATION_BASE_LIST choice c2 says Improved Sensors but response c2 text says Advanced Sensors; both source meanings are retained in Romanian. FLOATING_CARGO option says Advanced Sensors while actual sensors requirement is lvl=2.",
+      "controlEvidence": [
+        "data/events.xml#/FTL[1]/eventList[35]/event[4]/choice[2]",
+        "data/events_pirate.xml#/FTL[1]/event[16]/choice[3]"
+      ],
+      "disposition": "Retain display tiers, all XML requirements and original source values exactly. No target or gameplay repair inferred.",
+      "runtime": "not-run"
+    },
+    {
+      "id": "RO-SOURCE-DELTA-003-002",
+      "status": "preserve-pinned-source-and-controls; native reachability unverified",
+      "affectedSourceIds": [
+        "data/text_events.xml#/FTL[1]/text[2411]/text()"
+      ],
+      "sourceEvidence": "ship_REBEL_AUTO_CIVILIAN_deadCrew_text says no more life signs on pirate ship; owning ship REBEL_AUTO_CIVILIAN uses auto_blueprint=SHIPS_AUTO. Romanian faithfully retains pirate ship text.",
+      "controlEvidence": [
+        "data/events_ships.xml#/FTL[1]/ship[22]"
+      ],
+      "disposition": "Retain source text and automated ship/control binding. No target defect inferred from source/native uncertainty, and no reachability claim.",
+      "runtime": "not-run"
+    },
+    {
+      "id": "RO-SOURCE-DELTA-003-003",
+      "status": "preserve-pinned-generic-tip-and-controls; native interpretation unverified",
+      "affectedSourceIds": [
+        "data/text_misc.xml#/FTL[1]/text[744]/text()",
+        "data/text_misc.xml#/FTL[1]/text[746]/text()"
+      ],
+      "sourceEvidence": "tip_defense says Defense Drones protect the ship while powered and consume one part per new location. The same tip is bound to ANTI_DRONE (target DRONES), DRONE_SHIELD and DRONE_SHIELD_PLAYER (type SHIELD). tip_crew says Crew Drones require 1 drone and stay on ship until destroyed; it is also bound to SHIP_REPAIR (type SHIP_REPAIR). These are unchanged pinned generic English tips, faithfully retained in Romanian.",
+      "controlEvidence": [
+        "data/dlcBlueprints.xml#/FTL[1]/droneBlueprint[3]",
+        "data/dlcBlueprints.xml#/FTL[1]/droneBlueprint[6]",
+        "data/dlcBlueprints.xml#/FTL[1]/droneBlueprint[7]",
+        "data/blueprints.xml#/FTL[1]/droneBlueprint[6]"
+      ],
+      "disposition": "Keep both canonical display wording and exact type/target/tip controls. No claim that native variants display or implement the generic tip literally; no gameplay/source/target repair authorized by this discrepancy.",
+      "runtime": "not-run"
+    }
+  ],
+  "unresolvedFindings": [],
+  "metadataFindings": [],
+  "metadataReconciliation": "localization/ro/evidence/repair-006/metadata-reconciliation.json",
+  "preflight": "localization/ro/audit/independent-001/delta-004-review-ro-007/static-checks.json",
+  "closureCompleteness": "Exact normal generator reproduced. Current closure 2733; corrected set 3; new dependencies 0; retired 189 with stated reason; exact next set 2006 = changed union 2005 mandatory regressions. All 727 unchanged closure rows outside current assignment have exact source/current-target independent receipts, verified individually. Full semantic receipt evidence retained, not reread.",
+  "finalDeterministicGate": "localization/ro/audit/independent-001/delta-004-review-ro-007/final-static-checks.json",
+  "authorArtifactUnchanged": true,
+  "editorialAcceptance": "clean for authorized static text scope; cumulative 5496 author semantic reads and clean exact independent closure/delta evidence verified",
+  "runtime": "not-run",
+  "visual": "not-run",
+  "fonts": "not-run",
+  "textures": "excluded",
+  "nativeWiring": "unverified",
+  "nativeMacroAdapter": "not-run; static scalar text only",
+  "installation": "not-run",
+  "publication": "not-run",
+  "release": "not-run",
+  "package": "Static exports verified; ZIP remains coordinator handoff after independent acceptance",
+  "integration": "Coordinator only; worker did not mutate Git",
+  "nextReviewIndex": null,
+  "nextAlias": null,
+  "nextId": null,
+  "nextAction": "Coordinator verification and canonical Git integration",
+  "stopReason": "Assigned independent review complete and clean on unchanged artifact hashes",
+  "updatedAt": "2026-10-26T02:12:57.792392+00:00",
+  "newActualReadsThisJob": 2006,
+  "retainedUnchangedClosureReads": 727,
+  "tokenUsage": {
+    "session": "01a175ef-52c7-76f3-9e22-a597fb13af55",
+    "job": "review-ro-007",
+    "model": "gpt-6.1-sol",
+    "reasoning": "high",
+    "cutoff": "2026-10-26T02:11:27.946Z",
+    "totalTokenUsage": {
+      "input_tokens": 11743698,
+      "cached_input_tokens": 11447680,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 20336,
+      "reasoning_output_tokens": 5011,
+      "total_tokens": 11764034
+    },
+    "scope": "Entire distinct fresh reviewer session: instructions/glossary/intake, 2006 actual assigned reads, explicit corrected Crystal context, verification, two bounded helper-schema failures, final static gate and evidence preparation. No nested models or agents. Earlier worker and parent dispatcher requests excluded.",
+    "subsets": "Cached input is a subset of input; reasoning output is a subset of output; total=input+output counted once.",
+    "parentDispatcherOrchestration": "unknown; outside this distinct worker session",
+    "unmeasuredTail": "Final coverage/result/checkpoint serialization, manifest freeze and report after cutoff; current report cannot measure itself. Platform overhead unavailable."
+  },
+  "usage": "localization/ro/audit/independent-001/delta-004-review-ro-007/usage-at-cutoff.json",
+  "independentEvidenceManifest": "localization/ro/audit/independent-001/delta-004-review-ro-007/manifest.json",
+  "independentEvidenceManifestSha256": "723718c82ad92027d84c287584b87773bca90d6ab3654597173c5e700c29662d"
+}

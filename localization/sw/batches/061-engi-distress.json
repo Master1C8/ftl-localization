@@ -1,0 +1,162 @@
+[
+  [
+    "event_DISTRESS_ENGI_REACTOR_c2_text",
+    "Mahali hapa panaonekana kuwa katika hali mbaya, huenda hakuna kitu cha manufaa hapo. Ni wakati wa kuendelea na safari."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c3_choice",
+    "(Vihisi Vilivyoboreshwa) Changanua tena."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_c4_choice",
+    "(Vichanganuzi vya Masafa Marefu) Changanua tena."
+  ],
+  [
+    "event_DISTRESS_ENGI_REACTOR_text",
+    "Unafika kwenye kituo cha utafiti cha Engi kinachotoa moshi; ombi lake la msaada halijajibiwa. Yaelekea kilishambuliwa na maharamia au Mantis. Huenda kuna mtu aliyebaki hai, au kitu cha thamani kilichobaki ndani."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_LIST1_1_text",
+    "Maneno wanayotumia ni \"Hitaji = limetimizwa\", lakini unaelewa kuwa ni shukrani. Wanafanya mruko unaofuata katika safari yao ndefu ya kurudi nyumbani."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_LIST1_2_text",
+    "Engi wanashukuru. Hawana vifaa wala silaha za ziada za kutoa, lakini wanakutumia kisambazaji cha roboti za matibabu kinachojisafirisha papo hapo, ambacho wanatumaini hawatakihitaji."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_LIST1_3_text",
+    "Engi wanashukuru. Hawana vifaa vingi, lakini wanakupa mchoro wa droni uutumie."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_LIST2_text",
+    "Kwa vifaa hivyo wasingefika mbali zaidi ya miruko michache. Unawapa risasi na vifaa vyote wanavyopaswa kuhitaji kwa safari ya kurudi nyumbani. \"Kiwango cha ukarimu hakikutabiriwa. Hitilafu ya sintaksia ya ustawi [thamani kubwa mno]. Kubali zawadi hii ya shukrani.\""
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_c1_choice",
+    "Wape vyuma chakavu 25."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_c2_choice",
+    "Wape vyuma chakavu 40, makombora 2 na vipimo 2 vya mafuta."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_c3_choice",
+    "Usiwape chochote."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_c3_text",
+    "Engi hawawezi kuhisi hofu, hivyo hawakuchukii unapowaeleza kuwa hutaki kusaidia. Wanaanza safari yao, nawe unaanza yako."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_RESULT_text",
+    "Inabainika kwamba meli ya Engi ina vifaa duni sana; kwa kweli, ni kama chombo kidogo tu cha safari fupi. Wanajaribu kuwatoroka Waasi, na wanahitaji msaada wowote wanaoweza kupata."
+  ],
+  [
+    "event_DISTRESS_ENGI_REBEL_text",
+    "Ishara ya kuomba msaada inatoka kwenye meli ndogo ya Engi inayoshambuliwa na meli ya mapigano ya Waasi, lakini Waasi wanapoona alama za Shirikisho wanageuka kukushambulia!"
+  ],
+  [
+    "event_ENGI_FLEET_DELAY_c1_choice",
+    "Tega vilipuzi katika hifadhi."
+  ],
+  [
+    "event_ENGI_FLEET_DELAY_c1_text",
+    "Unatuma vichwa kadhaa vya makombora chini, na Engi wanaviandaa kuwa mtego wa kulipuka. Kisha wanawasha ishara ya kuomba msaada ili kuvuta hisia za kundi la meli."
+  ],
+  [
+    "event_ENGI_FLEET_DELAY_c2_choice",
+    "Chukua vilivyomo katika hifadhi."
+  ],
+  [
+    "event_ENGI_FLEET_DELAY_c2_text",
+    "Unawaagiza Engi wamalize uchimbaji wao na kuleta vifaa melini."
+  ],
+  [
+    "event_ENGI_FLEET_DELAY_text",
+    "Unaona koloni la Engi lililojificha upande wa pili wa mwezi ulio karibu. Inabainika kuwa wanachimbua hifadhi ya vifaa ya wakati wa Vita vya Shirikisho na Mantis, na wanapendekeza itumiwe kulivutia kundi la meli za Waasi linalokufuatilia."
+  ],
+  [
+    "event_ENGI_MONSTER_c1_choice",
+    "Ruka uondoke haraka iwezekanavyo."
+  ],
+  [
+    "event_ENGI_MONSTER_c2_choice",
+    "(Vihisi Vilivyoboreshwa) Changanua jitu hilo."
+  ],
+  [
+    "event_ENGI_MONSTER_c2_text",
+    "Unatambua mpangilio hafifu wa mawimbi ya chini usio na mdundo wa kawaida. Je, huenda kiumbe huyo anawasiliana? Unatuma ulichobaini kwa meli ya Engi, nao wanakushukuru."
+  ],
+  [
+    "event_ENGI_MONSTER_c3_choice",
+    "(Vichanganuzi vya Masafa Marefu) Changanua jitu hilo."
+  ],
+  [
+    "event_ENGI_MONSTER_text",
+    "Unapowasili kwa mruko, meli ya kisayansi ya Engi iliyo mbali inakuita kwa dharura. \"Tunapendekeza kwamba humwoni kiumbe huyo.\" Hakuna kitu kwenye kichanganuzi, ndipo unapotambua kuwa humwoni kiumbe huyo kwa sababu umo ndani yake!"
+  ],
+  [
+    "event_ENGI_PIRATE_FIGHT_text",
+    "Lazima kulikuwa na mawindo mengi ya thamani kwa maharamia hapa kabla ya vita kuanza. Haramia unayekutana naye hapa anaonekana kuchakaa, lakini ana njaa ya kupora. Itabidi upigane!"
+  ],
+  [
+    "event_ENGI_REBEL_FIGHT_text",
+    "Meli ya mapigano ya Waasi iliyo hapa inaashiria kuwa baadhi ya vikosi vya kundi la meli za Waasi tayari vinaingia katika anga la Engi. Unasonga kwenda kupambana nayo."
+  ],
+  [
+    "event_ENGI_STATION_DISTRESS_LIST_1_text",
+    "Unapokea ujumbe mwingine kutoka melini, safari hii Mantis akiwa kwenye kifaa cha mawasiliano. \"Mifuko ya nyama ya kipumbavu,\" anapiga kelele. Vihisi vinaonyesha kuwa meli inasogea kushambulia, na wavamizi wanasafirishwa papo hapo kutoka kituoni."
+  ],
+  [
+    "event_ENGI_STATION_DISTRESS_LIST_2_text",
+    "Unakaribia na kukuta meli ya Mantis ikishambulia kituo kidogo cha angani cha Engi. Unajiandaa kupigana!"
+  ],
+  [
+    "event_ENGI_STATION_DISTRESS_c1_choice",
+    "Jibu ombi na usogee kusaidia."
+  ],
+  [
+    "event_ENGI_STATION_DISTRESS_c2_choice",
+    "Baki mbali."
+  ],
+  [
+    "event_ENGI_STATION_DISTRESS_text",
+    "Unapokea ombi la msaada kutoka kwenye meli ya Engi iliyo karibu. \"Msaada unaombwa. Hatari ipo. Maangamizi yanakaribia.\""
+  ],
+  [
+    "event_ENGI_SURRENDER_LIST_1_text",
+    "Engi wanaonekana kutulia, na wana hamu ya kuendelea na safari. Wanaondoka bila kuaga."
+  ],
+  [
+    "event_ENGI_SURRENDER_LIST_2_text",
+    "Engi wameridhika na maelezo yako. \"Yenye manufaa. Lengo la mhusika: safari ndefu, ndefu. Bado linaendana na kuhamisha bidhaa kutoka kwa Engi.\" Wanakutumia vifaa kwa hiari, nawe unajisikia vizuri zaidi kwa hilo."
+  ],
+  [
+    "event_ENGI_SURRENDER_c1_choice",
+    "Eleza kuwa wewe ni rafiki."
+  ],
+  [
+    "event_ENGI_SURRENDER_c2_choice",
+    "Kubali ombi lao la kujisalimisha."
+  ],
+  [
+    "event_ENGI_SURRENDER_c2_text",
+    "Engi wanakutumia bidhaa kwa utiifu na kuendelea na safari yao. Pesa bila jasho."
+  ],
+  [
+    "event_ENGI_SURRENDER_text",
+    "Meli ya Engi iliyo karibu, ikikuona unawasili kwa mruko ukiwa na silaha tele, mara moja inatangaza kujisalimisha: \"Lengo la mhusika: utajiri. Msukumo wa Engi: kuendelea kuishi. Uhamisho wa bidhaa unakubalika?\""
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c1_choice",
+    "Watumie ujumbe na uulize kama unaweza kusaidia."
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c1_text",
+    "Akiwa ameshtushwa kidogo na swali lako, kiongozi wao anajibu haraka, \"Pendekezo limekataliwa kwa shukrani za kuomba radhi. Mada ya mazungumzo ni jambo la faragha, haihusu Shirikisho.\""
+  ],
+  [
+    "event_ENGI_UNLOCK_1_c2_choice",
+    "Puuza na uendelee na safari."
+  ]
+]
