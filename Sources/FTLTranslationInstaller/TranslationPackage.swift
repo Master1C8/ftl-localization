@@ -18,8 +18,9 @@ struct TranslationPackage: Codable, Sendable {
 
     static func load(from url: URL) throws -> Self {
         let value = try JSONDecoder().decode(Self.self, from: Data(contentsOf: url))
-        guard value.schemaVersion == 1, value.siteLocale == "ru", value.runtimeCode == "ru-vnrevival",
-              value.languageCodes == ["ru-vnrevival"], value.nativeLanguageName == "русский VN",
+        let legacy = value.schemaVersion == 1 && value.siteLocale == "ru" && value.languageCodes == ["ru-vnrevival"] && value.nativeLanguageName == "русский VN"
+        let multilingual = value.schemaVersion == 2 && value.siteLocale == "en" && value.languageCodes.count == 22 && Set(value.languageCodes).count == 22 && value.languageCodes.contains("ru-vnrevival") && value.languageCodes.allSatisfy { $0.hasSuffix("-vnrevival") }
+        guard legacy || multilingual, value.runtimeCode == "ru-vnrevival",
               value.uniqueID == "VNRevival.FTL.Russian", value.steamAppID == "212680",
               value.gameVersion == "1.6.13", value.sourceArchiveSha256.count == 64, value.sourceExecutableSha256.count == 64 else {
             throw InstallerError.invalid("The FTL language configuration does not match the package.")
@@ -35,6 +36,10 @@ struct PayloadManifest: Codable {
     let members: [Member]
     let executablePatch: Member
     let translatedSourceUnits: Int
+    var additionalMembers: [Member]? = nil
+    var runtimeFiles: [Member]? = nil
+    var languageCodes: [String]? = nil
+    var expectedInstalledArchiveSha256: String? = nil
 }
 
 struct ExecutablePatch: Codable {

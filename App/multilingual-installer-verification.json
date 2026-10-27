@@ -1,0 +1,102 @@
+{
+  "package": {
+    "config": "/Users/antonkrutov/Desktop/FTL/dist/FTL VN Revival Installer 1.2.1.app/Contents/Resources/FTLTranslationInstaller_FTLTranslationInstaller.bundle/PackageConfig.json",
+    "language": "VN Revival",
+    "members": "19",
+    "payload": "/Users/antonkrutov/Desktop/FTL/dist/FTL VN Revival Installer 1.2.1.app/Contents/Resources/FTLTranslationInstaller_FTLTranslationInstaller.bundle/ModPayload",
+    "status": "verified"
+  },
+  "scenarios": {
+    "fresh": {
+      "legacy": null,
+      "installed": {
+        "status": "installed",
+        "archiveSha256": "b32eb3244190e771a73c1e8afd89944439898433a4c33cc5b3bd4cdd361310b3",
+        "language": "VN Revival",
+        "languageCount": 22
+      },
+      "repeat": {
+        "status": "installed",
+        "archiveSha256": "b32eb3244190e771a73c1e8afd89944439898433a4c33cc5b3bd4cdd361310b3",
+        "language": "VN Revival",
+        "languageCount": 22
+      },
+      "fourDeliveredComponentsExact": true,
+      "repeatHashesAndMtimesExact": true,
+      "saveSentinelPreserved": true,
+      "legacyOriginalBackupsPreserved": "not-applicable",
+      "originalBackupsVerified": true
+    },
+    "legacy-upgrade": {
+      "legacy": {
+        "status": "installed",
+        "archiveSha256": "29521d8f83e07acffd530ed53f6bd4d0338ff3f66132ba108d0d9a6181fc5949",
+        "language": "русский VN"
+      },
+      "installed": {
+        "status": "installed",
+        "archiveSha256": "b32eb3244190e771a73c1e8afd89944439898433a4c33cc5b3bd4cdd361310b3",
+        "language": "VN Revival",
+        "languageCount": 22
+      },
+      "repeat": {
+        "status": "installed",
+        "archiveSha256": "b32eb3244190e771a73c1e8afd89944439898433a4c33cc5b3bd4cdd361310b3",
+        "language": "VN Revival",
+        "languageCount": 22
+      },
+      "fourDeliveredComponentsExact": true,
+      "repeatHashesAndMtimesExact": true,
+      "saveSentinelPreserved": true,
+      "legacyOriginalBackupsPreserved": true,
+      "originalBackupsVerified": true
+    }
+  },
+  "ownerProfileFilesPreserved": 5,
+  "installedGameUnchanged": true,
+  "runtime": "No game process launched; fixture CLI verifies delivered installer, not rendering. Rendering acceptance is bound separately to the same four component hashes.",
+  "schemaVersion": 1,
+  "releaseVersion": "1.2.1",
+  "build": {
+    "app": "/Users/antonkrutov/Desktop/FTL/dist/FTL VN Revival Installer 1.2.1.app",
+    "appBytes": 28066249,
+    "architectures": "x86_64 arm64",
+    "zip": "/Users/antonkrutov/Desktop/FTL/dist/FTL-VN-Installer-1.2.1-macOS.zip",
+    "zipBytes": 5779732,
+    "zipSha256": "52c6be7af5b31f91137510e42db06b5cdf192904c390b0bf371cbc7c955fcf57",
+    "payloadManifestSha256": "2c96bdb4a7a2facc90ca2e2423815c1709f0abddcff12024809df96f3e1b3349",
+    "codesign": "ad-hoc, verified",
+    "runtime": "not-run",
+    "distribution": "local macOS app; no publication"
+  },
+  "nativeAcceptance": "native/verification.json",
+  "screenshots": {
+    "count": 84,
+    "size": [
+      1280,
+      720
+    ],
+    "scope": "Accepted macOS native frames; separate hosted-WebP review pending"
+  },
+  "limitation": "macOS installer only. No new Windows renderer or Windows multilingual runtime acceptance is claimed.",
+  "preservation": {
+    "foreignTrackedExact": {
+      "README.md": "671e00fec934ee15bac902eee61772e181f5698779d23c04d26c8659e1e6b8b5",
+      "localization/fil/author-result.json": "a1e4c5a8235a7a745aa2064e5535d4582b188acde580e6b408fc10e36a90a6a5",
+      "tools/ru_acl_runtime_review.py": "c663d416ccc2e65fd87e6dad5a9244efc22cf4de279fa410ae3c410d51fefed7"
+    },
+    "ownerProfileFiles": 5,
+    "gameImageMembersUnchanged": 2837,
+    "evidence": "native/verification.json"
+  },
+  "nativeSourceCommit": "335d197075421c3460e7d7bbd26984e2f498cdfd",
+  "installerSourceCommit": null,
+  "siteUpload": {
+    "platform": "macos",
+    "status": "attached-to-latest-draft",
+    "archiveSha256": "52c6be7af5b31f91137510e42db06b5cdf192904c390b0bf371cbc7c955fcf57",
+    "evidence": "/Users/antonkrutov/Desktop/FTL/dist/validation/installer-site-update-20261027/macos-upload-apply.log",
+    "publicationChanged": false,
+    "deployed": false
+  }
+}

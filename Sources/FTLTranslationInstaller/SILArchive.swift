@@ -40,12 +40,18 @@ struct SILArchive {
 
     func bytes(_ entry: Entry) -> Data.SubSequence { data[entry.start..<(entry.start + entry.length)] }
 
-    func replacing(_ replacements: [String: Data]) throws -> Data {
+    func replacing(_ replacements: [String: Data], orderedPaths: [String]? = nil) throws -> Data {
         guard Set(replacements.keys).isSubset(of: Set(entries.map(\.name))) else {
             throw InstallerError.invalid("A translation member is absent from this FTL version.")
         }
         var result = data
-        for entry in entries {
+        let selected: [Entry]
+        if let orderedPaths {
+            guard orderedPaths.count == Set(orderedPaths).count, Set(orderedPaths) == Set(replacements.keys) else { throw InstallerError.invalid("Invalid archive stage order.") }
+            let byName = Dictionary(uniqueKeysWithValues: entries.map { ($0.name, $0) })
+            selected = orderedPaths.map { byName[$0]! }
+        } else { selected = entries }
+        for entry in selected {
             guard let value = replacements[entry.name], value != bytes(entry) else { continue }
             result.append(contentsOf: repeatElement(UInt8(0), count: (4 - result.count % 4) % 4))
             let start = result.count

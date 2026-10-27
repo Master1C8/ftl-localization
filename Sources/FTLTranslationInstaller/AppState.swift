@@ -109,7 +109,9 @@ enum InstallerCLI {
                 guard manifest.uniqueID == package.uniqueID, manifest.languageName == package.nativeLanguageName else {
                     throw InstallerError.invalid("The bundled translation does not match its configuration.")
                 }
-                for member in manifest.members + [manifest.executablePatch] {
+                guard manifest.schemaVersion == package.schemaVersion,
+                      manifest.schemaVersion == 1 || manifest.languageCodes == package.languageCodes else { throw InstallerError.invalid("Incomplete packaged locale configuration.") }
+                for member in manifest.members + (manifest.additionalMembers ?? []) + (manifest.runtimeFiles ?? []) + [manifest.executablePatch] {
                     guard !member.file.contains("/"), !member.file.contains("\\"), !member.file.hasPrefix(".") else {
                         throw InstallerError.invalid("Unsafe bundled payload path.")
                     }
@@ -118,6 +120,7 @@ enum InstallerCLI {
                         throw InstallerError.invalid("The bundled translation checksum failed.")
                     }
                 }
+                _ = try NativeRuntimePayload(payload: resources.payload, members: manifest.runtimeFiles ?? [], languageCodes: package.languageCodes, core: InstallerCore())
                 let info = ["status": "verified", "language": package.nativeLanguageName, "config": resources.config.path,
                             "payload": resources.payload.path, "members": String(manifest.members.count)]
                 print(String(decoding: try JSONSerialization.data(withJSONObject: info, options: [.sortedKeys]), as: UTF8.self))
@@ -130,7 +133,7 @@ enum InstallerCLI {
             } else { installation = core.detectInstallation() }
             guard let installation else { throw InstallerError.invalid("FTL was not found.") }
             let hash = try core.install(payload: resources.payload, package: package, into: installation)
-            print("{\"status\":\"installed\",\"archiveSha256\":\"\(hash)\",\"language\":\"русский VN\"}")
+            print("{\"status\":\"installed\",\"archiveSha256\":\"\(hash)\",\"language\":\"\(package.nativeLanguageName)\",\"languageCount\":\(package.languageCodes.count)}")
             exit(0)
         } catch {
             FileHandle.standardError.write(Data((error.localizedDescription + "\n").utf8))

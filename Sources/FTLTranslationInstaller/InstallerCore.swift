@@ -15,6 +15,8 @@ struct InstallReceipt: Codable {
     var installedExecutableSha256: String? = nil
     var previousArchiveSha256: String? = nil
     var previousExecutableSha256: String? = nil
+    var runtimeHashes: [String: String]? = nil
+    var previousRuntimeHashes: [String: String]? = nil
 }
 
 struct InstallerCore {
@@ -95,14 +97,15 @@ struct InstallerCore {
     }
 
     func install(payload: URL, package: TranslationPackage, into installation: GameInstallation,
-                 failAfterReplacement: Bool = false, failAfterExecutableReplacement: Bool = false) throws -> String {
+                 failAfterReplacement: Bool = false, failAfterExecutableReplacement: Bool = false,
+                 failAfterRuntimeComponent: Int? = nil) throws -> String {
         guard let installation = resolveInstallation(installation.root) else { throw InstallerError.invalid("Select FTL 1.6.13.") }
         try refuseRunningGame(installation)
         try regularFile(installation.archive)
         try regularFile(installation.executable)
         let manifestBytes = try Data(contentsOf: payload.appendingPathComponent("manifest.json"))
         let manifest = try JSONDecoder().decode(PayloadManifest.self, from: manifestBytes)
-        guard manifest.schemaVersion == 1, manifest.uniqueID == package.uniqueID,
+        guard manifest.schemaVersion == package.schemaVersion, [1, 2].contains(manifest.schemaVersion), manifest.uniqueID == package.uniqueID,
               manifest.sourceArchiveSha256 == package.sourceArchiveSha256,
               manifest.runtimeCode == package.runtimeCode, manifest.languageName == package.nativeLanguageName,
               manifest.translatedSourceUnits == 5496, !manifest.members.isEmpty,
@@ -110,11 +113,18 @@ struct InstallerCore {
             throw InstallerError.invalid("The translation payload does not match this FTL package.")
         }
         var replacements: [String: Data] = [:]
+        var additionalReplacements: [String: Data] = [:]
+        if manifest.schemaVersion == 2 {
+            guard manifest.languageCodes == package.languageCodes, manifest.additionalMembers?.count == 2,
+                  manifest.expectedInstalledArchiveSha256?.count == 64, manifest.runtimeFiles?.count == 2 else {
+                throw InstallerError.invalid("Incomplete multilingual payload.")
+            }
+        }
         let fontPaths: Set<String> = ["HL1.font", "HL2.font", "JustinFont10.font", "JustinFont11Bold.font",
                                       "JustinFont12Bold.font", "JustinFont8.font", "c&c.font", "c&cnew.font", "num_font.font"]
             .reduce(into: Set<String>()) { $0.insert("fonts/" + $1) }
         for member in manifest.members {
-            guard (member.path.hasPrefix("data/") || fontPaths.contains(member.path)), !member.path.split(separator: "/").contains(".."),
+            guard (member.path.hasPrefix("data/") || fontPaths.contains(member.path)), !member.path.hasPrefix("data/text-"), !member.path.split(separator: "/").contains(".."),
                   !member.file.contains("/"), !member.file.contains("\\"), !member.file.hasPrefix(".") else {
                 throw InstallerError.invalid("Unsafe translation payload path.")
             }
@@ -126,6 +136,16 @@ struct InstallerCore {
             }
             replacements[member.path] = bytes
         }
+        for member in manifest.additionalMembers ?? [] {
+            guard ["data/text_misc.xml", "data/names.xml"].contains(member.path), additionalReplacements[member.path] == nil,
+                  !member.file.isEmpty, !member.file.contains("/"), !member.file.contains("\\"), !member.file.hasPrefix(".") else { throw InstallerError.invalid("Unsafe multilingual text member.") }
+            let file = payload.appendingPathComponent(member.file)
+            try regularFile(file)
+            let data = try Data(contentsOf: file)
+            guard data.count == member.bytes, digest(data) == member.sha256 else { throw InstallerError.invalid("Multilingual text checksum failed.") }
+            additionalReplacements[member.path] = data
+        }
+        let runtimePayload = try NativeRuntimePayload(payload: payload, members: manifest.runtimeFiles ?? [], languageCodes: package.languageCodes, core: self)
         let nativeMember = manifest.executablePatch
         guard nativeMember.path == "Contents/MacOS/FTL", !nativeMember.file.contains("/"),
               !nativeMember.file.contains("\\"), !nativeMember.file.hasPrefix(".") else {
@@ -163,7 +183,7 @@ struct InstallerCore {
         if fileManager.fileExists(atPath: receiptURL.path) {
             try regularFile(receiptURL)
             let receipt = try JSONDecoder().decode(InstallReceipt.self, from: Data(contentsOf: receiptURL))
-            guard [1, 2].contains(receipt.schemaVersion), receipt.uniqueID == package.uniqueID,
+            guard [1, 2, 3].contains(receipt.schemaVersion), receipt.uniqueID == package.uniqueID,
                   receipt.gameArchivePath == installation.archive.path,
                   receipt.originalSha256 == package.sourceArchiveSha256,
                   receipt.backupFile == "original-\(package.sourceArchiveSha256).dat",
@@ -171,10 +191,12 @@ struct InstallerCore {
             previous = receipt
         }
         guard currentHash == package.sourceArchiveSha256 || currentHash == previous?.installedSha256
+                || currentHash == manifest.expectedInstalledArchiveSha256
                 || (previous?.state == "prepared" && currentHash == previous?.previousArchiveSha256) else {
             throw InstallerError.invalid("FTL resources differ from the supported original or our recorded installation. Other mods will not be overwritten.")
         }
         guard currentExecutableHash == package.sourceExecutableSha256 || currentExecutableHash == previous?.installedExecutableSha256
+                || currentExecutableHash == native.patchedExecutableSha256
                 || (previous?.state == "prepared" && currentExecutableHash == previous?.previousExecutableSha256) else {
             throw InstallerError.invalid("FTL executable differs from the supported original or our recorded native patch. Other native mods will not be overwritten.")
         }
@@ -190,8 +212,11 @@ struct InstallerCore {
             try source.write(to: backup, options: .withoutOverwriting)
             guard digest(try Data(contentsOf: backup)) == package.sourceArchiveSha256 else { throw InstallerError.invalid("FTL backup verification failed.") }
         }
-        let patched = try SILArchive(source).replacing(replacements)
+        var runtime = try NativeRuntimeInstallation(root: installation.root, payload: runtimePayload, receipt: previous, core: self)
+        var patched = try SILArchive(source).replacing(replacements)
+        if !additionalReplacements.isEmpty { patched = try SILArchive(patched).replacing(additionalReplacements, orderedPaths: manifest.additionalMembers!.map(\.path)) }
         let installedHash = digest(patched)
+        if let expected = manifest.expectedInstalledArchiveSha256, installedHash != expected { throw InstallerError.invalid("Complete multilingual archive checksum failed.") }
         let executableBackup = directory.appendingPathComponent("original-executable-\(package.sourceExecutableSha256).bin")
         let sourceExecutable: Data
         if fileManager.fileExists(atPath: executableBackup.path) {
@@ -214,16 +239,18 @@ struct InstallerCore {
         try fileManager.setAttributes([.posixPermissions: 0o755], ofItemAtPath: stagedExecutable.path)
         try verifyNativeSignature(stagedExecutable)
         if currentHash == installedHash, currentExecutableHash == installedExecutableHash,
-           previous?.state == "installed", previous?.payloadSha256 == digest(manifestBytes) {
+           previous?.state == "installed", previous?.payloadSha256 == digest(manifestBytes), runtime.matches {
             return installedHash // Verified backup, payload and installed bytes; no repeated writes.
         }
         let oldReceipt = try? Data(contentsOf: receiptURL)
-        var receipt = InstallReceipt(schemaVersion: 2, uniqueID: package.uniqueID, gameArchivePath: installation.archive.path,
+        var receipt = InstallReceipt(schemaVersion: manifest.schemaVersion == 2 ? 3 : 2, uniqueID: package.uniqueID, gameArchivePath: installation.archive.path,
                                      originalSha256: package.sourceArchiveSha256, installedSha256: installedHash,
                                      backupFile: backup.lastPathComponent, payloadSha256: digest(manifestBytes), state: "prepared")
         receipt.installedExecutableSha256 = installedExecutableHash
         receipt.previousArchiveSha256 = currentHash
         receipt.previousExecutableSha256 = currentExecutableHash
+        receipt.runtimeHashes = runtimePayload.hashes
+        receipt.previousRuntimeHashes = runtime.previous.mapValues { digest($0) }
         try JSONEncoder().encode(receipt).write(to: receiptURL, options: .atomic)
         var replaced = false
         var executableReplaced = false
@@ -241,11 +268,13 @@ struct InstallerCore {
                 executableReplaced = true
             }
             if failAfterExecutableReplacement { throw InstallerError.invalid("Injected failure after executable replacement.") }
+            try runtime.apply(core: self, failAfter: failAfterRuntimeComponent)
             guard digest(try Data(contentsOf: installation.archive)) == installedHash else { throw InstallerError.invalid("Installed FTL checksum failed.") }
             guard digest(try Data(contentsOf: installation.executable)) == installedExecutableHash else { throw InstallerError.invalid("Installed FTL executable checksum failed.") }
             receipt.state = "installed"
             try JSONEncoder().encode(receipt).write(to: receiptURL, options: .atomic)
         } catch {
+            try runtime.rollback(core: self)
             if executableReplaced {
                 guard digest(try Data(contentsOf: installation.executable)) == installedExecutableHash else {
                     throw InstallerError.invalid("FTL executable was externally changed after replacement; original backups retained and automatic rollback withheld.")
@@ -269,7 +298,7 @@ struct InstallerCore {
         let staging = destination.deletingLastPathComponent().appendingPathComponent(".vnrevival-ftl-\(UUID().uuidString).stage")
         try data.write(to: staging, options: .withoutOverwriting)
         defer { try? fileManager.removeItem(at: staging) }
-        let permissions = try fileManager.attributesOfItem(atPath: destination.path)[.posixPermissions]
+        let permissions = (try? fileManager.attributesOfItem(atPath: destination.path))?[.posixPermissions]
         if let permissions { try fileManager.setAttributes([.posixPermissions: permissions], ofItemAtPath: staging.path) }
         let handle = try FileHandle(forWritingTo: staging)
         try handle.synchronize()

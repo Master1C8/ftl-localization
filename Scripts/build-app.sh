@@ -4,8 +4,8 @@ project_dir="${0:A:h:h}"
 cd "$project_dir"
 version="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' App/Info.plist)"
 [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || exit 1
-app="$project_dir/dist/FTL русский VN Installer $version.app"
-archive="$project_dir/dist/FTL-ru-VN-Installer-$version-macOS.zip"
+app="$project_dir/dist/FTL VN Revival Installer $version.app"
+archive="$project_dir/dist/FTL-VN-Installer-$version-macOS.zip"
 if [[ -e "$app" || -e "$archive" ]]; then
   print -u2 "Existing version retained; choose a new version before rebuilding."
   exit 1
@@ -18,8 +18,7 @@ export DEVELOPER_DIR="${DEVELOPER_DIR:-$(xcode-select -p)}"
 export CLANG_MODULE_CACHE_PATH="$project_dir/.build-ftl/arm64-apple-macosx/debug/ModuleCache"
 export SWIFT_MODULECACHE_PATH="$CLANG_MODULE_CACHE_PATH"
 export SWIFTPM_MODULECACHE_OVERRIDE="$CLANG_MODULE_CACHE_PATH"
-python3 tools/build_native_locale_patch.py
-python3 tools/prepare_installer_payload.py
+python3 tools/prepare_multilingual_installer_payload.py
 scratch_root="$project_dir/.build-ftl-release"
 for architecture in arm64 x86_64; do
   swift build --build-system native -c release --disable-sandbox \
@@ -34,6 +33,7 @@ cp App/Info.plist "$app/Contents/Info.plist"
 cp App/App.icns "$app/Contents/Resources/App.icns"
 codesign --force --deep --sign - "$app"
 codesign --verify --deep --strict "$app"
+"$app/Contents/MacOS/FTL Translation Installer" --check-package
 ditto -c -k --sequesterRsrc --keepParent "$app" "$archive"
 python3 - "$app" "$archive" <<'PY'
 from pathlib import Path
