@@ -26,6 +26,10 @@ final class AppState: ObservableObject {
     @Published private(set) var phase: InstallerPhase = .preparing
     @Published private(set) var message: String
     @Published private(set) var copy: InstallerCopy
+    @Published private(set) var languages: [GameLanguage] = []
+    @Published var selectedLanguage = ""
+    @Published private(set) var launchError: String?
+    @Published private(set) var isLaunching = false
     private var installation: GameInstallation?
     private var hasStarted = false
     private var package: TranslationPackage?
@@ -62,9 +66,16 @@ final class AppState: ObservableObject {
         do {
             let resources = try InstallerResources.urls()
             let selected = package
-            _ = try await Task.detached {
-                try InstallerCore().install(payload: resources.payload, package: selected, into: installation)
+            languages = try await Task.detached {
+                _ = try InstallerCore().install(payload: resources.payload, package: selected, into: installation)
+                return try GameLanguage.installed(in: installation, package: selected)
             }.value
+            selectedLanguage = package.runtimeCode
+            do {
+                if let current = try GameLanguageSettings().selectedLanguage(), languages.contains(where: { $0.id == current }) {
+                    selectedLanguage = current
+                }
+            } catch { launchError = error.localizedDescription }
             phase = .ready
             message = copy.installedMessage
         } catch { fail(error.localizedDescription) }
@@ -88,10 +99,17 @@ final class AppState: ObservableObject {
     }
 
     func launchGame() {
-        guard phase == .ready, let package, let url = URL(string: "steam://rungameid/\(package.steamAppID)"),
-              NSWorkspace.shared.open(url) else { return fail(copy.steamFailedMessage) }
-        message = copy.launchingMessage
-        DispatchQueue.main.asyncAfter(deadline: .now() + 1) { NSApplication.shared.terminate(nil) }
+        guard phase == .ready, !isLaunching, let package, let installation,
+              let url = URL(string: "steam://rungameid/\(package.steamAppID)") else { return }
+        launchError = nil
+        do {
+            try GameLanguageLauncher.launch(language: selectedLanguage, available: languages, settings: GameLanguageSettings(),
+                ensureGameClosed: { try core.refuseRunningGame(installation, action: "changing the game language") },
+                openSteam: { NSWorkspace.shared.open(url) })
+            isLaunching = true
+            message = copy.launchingMessage
+            DispatchQueue.main.asyncAfter(deadline: .now() + 1) { NSApplication.shared.terminate(nil) }
+        } catch { launchError = error.localizedDescription }
     }
 
     private func fail(_ text: String) { phase = .failed; message = text }

@@ -10,5 +10,13 @@
   "nativeCaptureDirectory": "/Users/antonkrutov/Desktop/FTL/dist/validation/multilingual-integration-20261026/rtl-caption-repair-20261027/screenshots-001",
   "nativeFrames": 12,
   "scope": "RTL TextButton caption centering in ar/fa/he; previous21-locale text/archive/native executable/icon preserved. Persian/Hebrew visual review held after transport failures.",
-  "releaseBuildBoundary": "Regular payload factory rejects pending review before writes; local candidate exists only through explicit prepare-only mode."
+  "releaseBuildBoundary": "Regular payload factory rejects pending review before writes; local candidate exists only through explicit prepare-only mode.",
+  "latestInstallerCandidate": {
+    "version": "1.2.2",
+    "build": "10204",
+    "receipt": "/Users/antonkrutov/Desktop/FTL/dist/releases/installer-1.2.2-10204-candidate/verification.json",
+    "receiptSha256": "86c415ae389260e01fe93eb521ab280803e21c17070a273592434dacd2ddae8f",
+    "publicationReady": false,
+    "change": "Installer launch-language selector; same native RTL runtime and translation payload as the prepared 10203 input."
+  }
 }

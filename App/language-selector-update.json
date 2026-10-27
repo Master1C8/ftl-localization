@@ -1,0 +1,26 @@
+{
+  "version": "1.2.2",
+  "build": "10204",
+  "status": "local-candidate-not-published",
+  "languages": 32,
+  "installedVNPacks": 22,
+  "sourceHashes": {
+    "Sources/FTLTranslationInstaller/AppState.swift": "cf59cbc059d8b20c24f13cc713013cff6e0af9193cf080b6d6214ab32932eab5",
+    "Sources/FTLTranslationInstaller/InstallerApp.swift": "09ba1f2a816421a19de28547fb9077f347ae9803f6111266a46a2b39f14dc2e0",
+    "Sources/FTLTranslationInstaller/InstallerCore.swift": "e2eacd8c96885fd56b9389d412a801b3316a97c669808d50b50025ee9d3b1f87",
+    "Sources/FTLTranslationInstaller/GameLanguage.swift": "0029e84f3eb468186e2a1f91db6d554ad40e92b195fca6e05d221cc0d99a73d5",
+    "Tests/FTLTranslationInstallerTests/GameLanguageTests.swift": "a8b082b99cb6877d473db818d1bc370b83e7ea685950e1ca4faccd4828f8bbbf",
+    "Tests/FTLTranslationInstallerTests/InstallerTests.swift": "bcbe2513065aae2b4374b873fbe62eed14426b963e39e07667f3cea3fa8c69b0",
+    "Scripts/build-app.sh": "b8e0e057793af3872edcb34c0b048e38164ab9ebfda09cf01a86ee7717e8752f",
+    "Scripts/copy-pending-candidate-resources.py": "10f39974a441654294b5e97dea3a03f72f8d666d943f89e20a486de2c5cd60fe",
+    "App/Info.plist": "10af247d756818aa63dbbb5af648216ef169f5d870247899d48eab6717fd2bce"
+  },
+  "buildReceipt": "/Users/antonkrutov/Desktop/FTL/dist/releases/installer-1.2.2-10204-candidate/verification.json",
+  "buildReceiptSha256": "86c415ae389260e01fe93eb521ab280803e21c17070a273592434dacd2ddae8f",
+  "fixtureReceipt": "/Users/antonkrutov/Desktop/FTL/dist/validation/installer-language-selector-20261027/verification.json",
+  "fixtureReceiptSha256": "4190b94cbfce0b27ab5edb42ea59442929060852ad365b8b08c9a3cf4095421d",
+  "swiftTests": 18,
+  "gameLaunch": "not-run",
+  "nativeInstallerUIInteraction": "not-run",
+  "website": "unchanged; RTL visual review still pending"
+}

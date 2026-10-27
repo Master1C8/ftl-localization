@@ -8,7 +8,7 @@ struct FTLTranslationInstallerApp: App {
     var body: some Scene {
         WindowGroup(state.copy.windowTitle) {
             ContentView(state: state)
-                .frame(width: 460, height: 350)
+                .frame(width: 460, height: 430)
         }
         .windowResizability(.contentSize)
     }
@@ -65,10 +65,27 @@ struct ContentView: View {
     private var controls: some View {
         switch state.phase {
         case .ready:
-            Button(state.copy.launchButton, action: state.launchGame)
-                .buttonStyle(.borderedProminent)
-                .controlSize(.large)
-                .keyboardShortcut(.defaultAction)
+            VStack(spacing: 14) {
+                Picker("Game language", selection: $state.selectedLanguage) {
+                    ForEach(state.languages) { language in
+                        Text(language.name).tag(language.id)
+                    }
+                }
+                .pickerStyle(.menu)
+                .frame(maxWidth: 380)
+                if let error = state.launchError {
+                    Text(error)
+                        .font(.caption)
+                        .foregroundStyle(.red)
+                        .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                Button(state.copy.launchButton, action: state.launchGame)
+                    .buttonStyle(.borderedProminent)
+                    .controlSize(.large)
+                    .keyboardShortcut(.defaultAction)
+            }
+            .disabled(state.isLaunching)
         case .failed:
             HStack {
                 Button(state.copy.chooseGameButton) {

@@ -74,7 +74,7 @@ struct InstallerCore {
         return nil
     }
 
-    func refuseRunningGame(_ installation: GameInstallation) throws {
+    func refuseRunningGame(_ installation: GameInstallation, action: String = "installing the translation") throws {
         let process = Process(), output = Pipe()
         process.executableURL = URL(fileURLWithPath: "/bin/ps")
         process.arguments = ["-axo", "comm="]
@@ -86,7 +86,7 @@ struct InstallerCore {
         let executable = installation.root.appendingPathComponent("Contents/MacOS/FTL").path
         guard !String(decoding: data, as: UTF8.self).split(separator: "\n").contains(where: {
             $0.trimmingCharacters(in: .whitespaces) == executable
-        }) else { throw InstallerError.invalid("Close FTL before installing the translation.") }
+        }) else { throw InstallerError.invalid("Close FTL before \(action).") }
     }
 
     func regularFile(_ path: URL) throws {

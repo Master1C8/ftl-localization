@@ -86,6 +86,25 @@ private struct Fixture {
     func clean() { try? FileManager.default.removeItem(at: root) }
 }
 
+@Test func installedLanguageCatalogReadsOfficialAndPackagedNativeXml() throws {
+    let fixture = try Fixture(multilingual: true); defer { fixture.clean() }
+    let resources = try InstallerResources.urls()
+    let manifest = try JSONDecoder().decode(PayloadManifest.self, from: Data(contentsOf: resources.payload.appendingPathComponent("manifest.json")))
+    let member = try #require(manifest.additionalMembers?.first { $0.path == "data/text_misc.xml" })
+    var members = [("data/text_misc.xml", try Data(contentsOf: resources.payload.appendingPathComponent(member.file)))]
+    for code in GameLanguage.officialCodes where !code.isEmpty {
+        members.append(("data/text-\(code).xml", Data("<FTL><text name=\"language_name\" language=\"\(code)\">Official \(code)</text></FTL>".utf8)))
+    }
+    try archive(members).write(to: fixture.game.archive)
+    let choices = try GameLanguage.installed(in: fixture.game, package: fixture.package)
+    #expect(choices.count == 32)
+    #expect(choices.first { $0.id == "ja" }?.name == "Official ja")
+    #expect(choices.first { $0.id == "ar-vnrevival" }?.name == "العربية VN")
+    members.removeLast()
+    try archive(members).write(to: fixture.game.archive)
+    #expect(throws: (any Error).self) { try GameLanguage.installed(in: fixture.game, package: fixture.package) }
+}
+
 @Test func knownFontMemberCommitsAndRollsBackWithTheArchive() throws {
     let fixture = try Fixture(fontPath: "fonts/c&c.font"); defer { fixture.clean() }
     let core = InstallerCore(verifyNativeSignature: { _ in })
