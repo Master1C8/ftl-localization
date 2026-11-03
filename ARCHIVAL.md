@@ -1,0 +1,70 @@
+# Source-only archival
+
+Owner confirmed FTL completed on 2026-11-03. The accepted release is macOS 1.2.2.
+Keep current Swift/C/Python tooling and tests, all 22 canonical authored batches,
+glossaries, special-scene decisions, original editable XML/font templates, source
+inventories and compact acceptance records. Every locale structurally loaded all
+5,496 source-bound targets with protected-token checks; no new editorial pass is
+claimed. Current unpublished Windows code, fonts/licenses and tests are retained
+for future work, without inventing a Windows release or runtime acceptance.
+
+## Restore and normal macOS build
+
+```sh
+Scripts/build-app.sh
+```
+
+Requires the macOS Command Line Tools/Swift 6.4 and matching SDK 27 used by the audit,
+Python 3 standard library and normal system packaging tools. The default normal
+builder validates/restores all 25 exact accepted payload files from the existing
+private GitHub 1.2.2 installer, then compiles both arm64 and x86_64 Swift components,
+checks the package, ad hoc signature, output size and archive readback. It no longer
+depends on hidden historical QA directories or an installed game for repackaging.
+Edited/mismatching recovered payloads are rejected without overwriting them.
+Use FTL_RELEASE_DIR and FTL_SWIFT_SCRATCH_PATH for fresh verification paths;
+existing app/archive paths are preserved. No installer is opened or game launched.
+The full original source payload factory also passed before retirement. Explicit
+FTL_REGENERATE_PAYLOAD=1 retains that development path, which requires the matching
+owned original game, prepared native build and the bound integration/review inputs.
+Translation/native behavior changes still follow their separate review gates.
+
+For source translation editing, restore the exact pinned field/control inventory:
+
+```sh
+python3 -B Scripts/restore_private_sources.py --group authoring-context
+python3 -B tools/localize_text.py validate
+```
+
+The complete field inventory is 103,662,902 bytes; its 7,668,638-byte private recovery
+ZIP is pinned in archival-sources.json. It is reproducible analysis, restored only
+when the existing multilingual loader requires it; it need not stay installed.
+The helper verifies archive/inventory/member hashes, preserves newer source and
+publishes missing files independently without replacing an edited file. Current
+XML templates, English/platform units, all 22 authored target batches and approved
+glossary/source pins stay in Git. The original game itself is not redistributed.
+
+## Recovery and historical evidence
+
+The existing unpublished draft working-source-snapshot-2026-11-03 in
+Master1C8/ftl-localization retains the current accepted Mac installer plus the
+minimal authoring-context and current-release evidence archives. Follow the exact
+hashes in archival-inputs.json, archival-sources.json and ARCHIVAL-EVIDENCE.json.
+The prior whole working-source snapshot is superseded only after curated canonical
+source is pushed and the smaller recovery inputs are independently downloaded and
+restored. Verification builds are not published; repository visibility/history stay
+unchanged and the repository remains writable.
+
+All available current 1.2.2 RTL-caption and installer-launch evidence is preserved
+with its exact existing judgments. The older 84-frame 046 originals and ZIP were
+already absent before archival; native/verification.json remains their historical
+summary, not a new claim that those raw originals were restored. No visual review,
+new screenshot, game launch, provider/model call or production operation is part
+of this archival audit.
+
+After cold restoration and normal build verification, retire dist/, .build*, all
+recovered ModPayload/field inventory copies, original non-source research exports,
+old helper/queue/audit snapshots and installed build environments. Preserve only
+canonical source, normal Git metadata and protected owner data. 88 historical QA
+save/profile files were preserved locally as 20 unique objects in a verified 23 KB
+PreservedSaves ZIP, with source-path/hash mappings. They are not uploaded and must
+never be automatically restored over a live owner profile.

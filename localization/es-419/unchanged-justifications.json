@@ -1,0 +1,2053 @@
+{
+  "locale": "es-419",
+  "scope": "Individually justified identical source/target fields across all 5496 authored units. Reasons are editorial decisions, not automated language detection.",
+  "rows": [
+    {
+      "id": "data/blueprints.xml#/FTL[1]/weaponBlueprint[1]/desc[1]/text()",
+      "alias": "u00005",
+      "source": "ssss",
+      "target": "ssss",
+      "reason": "A visible diagnostic sibilant string, not ordinary English prose; preserve the exact four lowercase s characters."
+    },
+    {
+      "id": "data/blueprints.xml#/FTL[1]/weaponBlueprint[1]/tooltip[1]/text()",
+      "alias": "u00006",
+      "source": "Fsss",
+      "target": "Fsss",
+      "reason": "A visible diagnostic token containing an uppercase F and three lowercase s characters; preserve its exact display shape."
+    },
+    {
+      "id": "data/blueprints.xml#/FTL[1]/weaponBlueprint[49]/short[1]/text()",
+      "alias": "u00037",
+      "source": "M. 0",
+      "target": "M. 0",
+      "reason": "The diagnostic drone missile short label is M. 0. M also abbreviates misil in Spanish; preserve its numeral, spacing and punctuation. The adjacent diagnostic prose is translated, including NOLOC display fields."
+    },
+    {
+      "id": "data/events_pirate.xml#/FTL[1]/textList[7]/text[1]/text()",
+      "alias": "u00093",
+      "source": "SSSSSSSSSSSSSSSSS",
+      "target": "SSSSSSSSSSSSSSSSS",
+      "reason": "The legacy BOARDERS_PIRATE display field is a run of uppercase S characters, not an English sentence; keep the exact diagnostic literal."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[1]/text()",
+      "alias": "u00132",
+      "source": "Kirby",
+      "target": "Kirby",
+      "reason": "Reviewed 'Kirby' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[2]/text()",
+      "alias": "u00133",
+      "source": "Ma Fan",
+      "target": "Ma Fan",
+      "reason": "Reviewed 'Ma Fan' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[3]/text()",
+      "alias": "u00134",
+      "source": "Jon",
+      "target": "Jon",
+      "reason": "Reviewed 'Jon' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[4]/text()",
+      "alias": "u00135",
+      "source": "Bjorn",
+      "target": "Bjorn",
+      "reason": "Reviewed 'Bjorn' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[5]/text()",
+      "alias": "u00136",
+      "source": "Justin",
+      "target": "Justin",
+      "reason": "Reviewed 'Justin' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[6]/text()",
+      "alias": "u00137",
+      "source": "Matt",
+      "target": "Matt",
+      "reason": "Reviewed 'Matt' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[7]/text()",
+      "alias": "u00138",
+      "source": "Oni",
+      "target": "Oni",
+      "reason": "Reviewed 'Oni' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[8]/text()",
+      "alias": "u00139",
+      "source": "Jack",
+      "target": "Jack",
+      "reason": "Reviewed 'Jack' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[9]/text()",
+      "alias": "u00140",
+      "source": "Markus",
+      "target": "Markus",
+      "reason": "Reviewed 'Markus' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[10]/text()",
+      "alias": "u00141",
+      "source": "Adnan",
+      "target": "Adnan",
+      "reason": "Reviewed 'Adnan' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[11]/text()",
+      "alias": "u00142",
+      "source": "Hector",
+      "target": "Hector",
+      "reason": "Reviewed 'Hector' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[12]/text()",
+      "alias": "u00143",
+      "source": "Liu Jun",
+      "target": "Liu Jun",
+      "reason": "Reviewed 'Liu Jun' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[13]/text()",
+      "alias": "u00144",
+      "source": "Jose",
+      "target": "Jose",
+      "reason": "Reviewed 'Jose' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[14]/text()",
+      "alias": "u00145",
+      "source": "Liam",
+      "target": "Liam",
+      "reason": "Reviewed 'Liam' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[15]/text()",
+      "alias": "u00146",
+      "source": "Eoin",
+      "target": "Eoin",
+      "reason": "Reviewed 'Eoin' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[16]/text()",
+      "alias": "u00147",
+      "source": "Markel",
+      "target": "Markel",
+      "reason": "Reviewed 'Markel' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[17]/text()",
+      "alias": "u00148",
+      "source": "Nathan",
+      "target": "Nathan",
+      "reason": "Reviewed 'Nathan' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[18]/text()",
+      "alias": "u00149",
+      "source": "Tomas",
+      "target": "Tomas",
+      "reason": "Reviewed 'Tomas' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[19]/text()",
+      "alias": "u00150",
+      "source": "Filip",
+      "target": "Filip",
+      "reason": "Reviewed 'Filip' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[20]/text()",
+      "alias": "u00151",
+      "source": "Nikola",
+      "target": "Nikola",
+      "reason": "Reviewed 'Nikola' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[21]/text()",
+      "alias": "u00152",
+      "source": "Maxim",
+      "target": "Maxim",
+      "reason": "Reviewed 'Maxim' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[22]/text()",
+      "alias": "u00153",
+      "source": "Artyom",
+      "target": "Artyom",
+      "reason": "Reviewed 'Artyom' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[23]/text()",
+      "alias": "u00154",
+      "source": "Mikhail",
+      "target": "Mikhail",
+      "reason": "Reviewed 'Mikhail' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[24]/text()",
+      "alias": "u00155",
+      "source": "Tai Yi",
+      "target": "Tai Yi",
+      "reason": "Reviewed 'Tai Yi' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[25]/text()",
+      "alias": "u00156",
+      "source": "Junpeng",
+      "target": "Junpeng",
+      "reason": "Reviewed 'Junpeng' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[26]/text()",
+      "alias": "u00157",
+      "source": "Steven",
+      "target": "Steven",
+      "reason": "Reviewed 'Steven' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[27]/text()",
+      "alias": "u00158",
+      "source": "Ferry",
+      "target": "Ferry",
+      "reason": "Reviewed 'Ferry' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[28]/text()",
+      "alias": "u00159",
+      "source": "Sem",
+      "target": "Sem",
+      "reason": "Reviewed 'Sem' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[29]/text()",
+      "alias": "u00160",
+      "source": "Tee Lek",
+      "target": "Tee Lek",
+      "reason": "Reviewed 'Tee Lek' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[30]/text()",
+      "alias": "u00161",
+      "source": "Matthieu",
+      "target": "Matthieu",
+      "reason": "Reviewed 'Matthieu' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[31]/text()",
+      "alias": "u00162",
+      "source": "King",
+      "target": "King",
+      "reason": "Reviewed 'King' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[32]/text()",
+      "alias": "u00163",
+      "source": "Graffin",
+      "target": "Graffin",
+      "reason": "Reviewed 'Graffin' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[33]/text()",
+      "alias": "u00164",
+      "source": "Hutz",
+      "target": "Hutz",
+      "reason": "Reviewed 'Hutz' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[34]/text()",
+      "alias": "u00165",
+      "source": "Atreyu",
+      "target": "Atreyu",
+      "reason": "Reviewed 'Atreyu' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[35]/text()",
+      "alias": "u00166",
+      "source": "Bryan",
+      "target": "Bryan",
+      "reason": "Reviewed 'Bryan' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[36]/text()",
+      "alias": "u00167",
+      "source": "Zas",
+      "target": "Zas",
+      "reason": "Reviewed 'Zas' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[37]/text()",
+      "alias": "u00168",
+      "source": "Bigby",
+      "target": "Bigby",
+      "reason": "Reviewed 'Bigby' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[1]/text()",
+      "alias": "u00169",
+      "source": "T'ten",
+      "target": "T'ten",
+      "reason": "Reviewed \"T'ten\" as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[2]/text()",
+      "alias": "u00170",
+      "source": "Layla",
+      "target": "Layla",
+      "reason": "Reviewed 'Layla' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[3]/text()",
+      "alias": "u00171",
+      "source": "Jill",
+      "target": "Jill",
+      "reason": "Reviewed 'Jill' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[4]/text()",
+      "alias": "u00172",
+      "source": "Alison",
+      "target": "Alison",
+      "reason": "Reviewed 'Alison' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[5]/text()",
+      "alias": "u00173",
+      "source": "Lexie",
+      "target": "Lexie",
+      "reason": "Reviewed 'Lexie' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[6]/text()",
+      "alias": "u00174",
+      "source": "Aki",
+      "target": "Aki",
+      "reason": "Reviewed 'Aki' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[7]/text()",
+      "alias": "u00175",
+      "source": "Maria",
+      "target": "Maria",
+      "reason": "Reviewed 'Maria' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[8]/text()",
+      "alias": "u00176",
+      "source": "Lauren",
+      "target": "Lauren",
+      "reason": "Reviewed 'Lauren' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[9]/text()",
+      "alias": "u00177",
+      "source": "Elizabeth",
+      "target": "Elizabeth",
+      "reason": "Reviewed 'Elizabeth' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[10]/text()",
+      "alias": "u00178",
+      "source": "Nazia",
+      "target": "Nazia",
+      "reason": "Reviewed 'Nazia' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[11]/text()",
+      "alias": "u00179",
+      "source": "Emily",
+      "target": "Emily",
+      "reason": "Reviewed 'Emily' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[12]/text()",
+      "alias": "u00180",
+      "source": "Willow",
+      "target": "Willow",
+      "reason": "Reviewed 'Willow' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[13]/text()",
+      "alias": "u00181",
+      "source": "Xin Xin",
+      "target": "Xin Xin",
+      "reason": "Reviewed 'Xin Xin' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[14]/text()",
+      "alias": "u00182",
+      "source": "Felicity",
+      "target": "Felicity",
+      "reason": "Reviewed 'Felicity' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[15]/text()",
+      "alias": "u00183",
+      "source": "Ariel",
+      "target": "Ariel",
+      "reason": "Reviewed 'Ariel' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[16]/text()",
+      "alias": "u00184",
+      "source": "Aisha",
+      "target": "Aisha",
+      "reason": "Reviewed 'Aisha' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[17]/text()",
+      "alias": "u00185",
+      "source": "Manon",
+      "target": "Manon",
+      "reason": "Reviewed 'Manon' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[18]/text()",
+      "alias": "u00186",
+      "source": "Emma",
+      "target": "Emma",
+      "reason": "Reviewed 'Emma' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[19]/text()",
+      "alias": "u00187",
+      "source": "Sophia",
+      "target": "Sophia",
+      "reason": "Reviewed 'Sophia' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[20]/text()",
+      "alias": "u00188",
+      "source": "Rebekah",
+      "target": "Rebekah",
+      "reason": "Reviewed 'Rebekah' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[21]/text()",
+      "alias": "u00189",
+      "source": "Lisandra",
+      "target": "Lisandra",
+      "reason": "Reviewed 'Lisandra' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[22]/text()",
+      "alias": "u00190",
+      "source": "Pipaluk",
+      "target": "Pipaluk",
+      "reason": "Reviewed 'Pipaluk' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[23]/text()",
+      "alias": "u00191",
+      "source": "Lana",
+      "target": "Lana",
+      "reason": "Reviewed 'Lana' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[24]/text()",
+      "alias": "u00192",
+      "source": "Noemi",
+      "target": "Noemi",
+      "reason": "Reviewed 'Noemi' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[25]/text()",
+      "alias": "u00193",
+      "source": "Valeriya",
+      "target": "Valeriya",
+      "reason": "Reviewed 'Valeriya' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[26]/text()",
+      "alias": "u00194",
+      "source": "Gracie",
+      "target": "Gracie",
+      "reason": "Reviewed 'Gracie' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[3]/name[1]/text()",
+      "alias": "u00195",
+      "source": "Beth",
+      "target": "Beth",
+      "reason": "Reviewed 'Beth' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[3]/name[2]/text()",
+      "alias": "u00196",
+      "source": "Debbie",
+      "target": "Debbie",
+      "reason": "Reviewed 'Debbie' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[3]/name[3]/text()",
+      "alias": "u00197",
+      "source": "Kara",
+      "target": "Kara",
+      "reason": "Reviewed 'Kara' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[1]/text()",
+      "alias": "u00198",
+      "source": "Alex Rigopulos",
+      "target": "Alex Rigopulos",
+      "reason": "Reviewed 'Alex Rigopulos' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[2]/@short",
+      "alias": "u00199",
+      "source": "Mort",
+      "target": "Mort",
+      "reason": "Reviewed 'Mort' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[2]/text()",
+      "alias": "u00200",
+      "source": "Mortraven",
+      "target": "Mortraven",
+      "reason": "Reviewed 'Mortraven' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[3]/text()",
+      "alias": "u00201",
+      "source": "Notch",
+      "target": "Notch",
+      "reason": "Reviewed 'Notch' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[4]/text()",
+      "alias": "u00202",
+      "source": "Steven",
+      "target": "Steven",
+      "reason": "Reviewed 'Steven' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[5]/@short",
+      "alias": "u00203",
+      "source": "WaiShing",
+      "target": "WaiShing",
+      "reason": "Reviewed 'WaiShing' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[5]/text()",
+      "alias": "u00204",
+      "source": "Wai-Shing",
+      "target": "Wai-Shing",
+      "reason": "Reviewed 'Wai-Shing' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[6]/text()",
+      "alias": "u00205",
+      "source": "Kadreal",
+      "target": "Kadreal",
+      "reason": "Reviewed 'Kadreal' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[7]/text()",
+      "alias": "u00206",
+      "source": "Starger",
+      "target": "Starger",
+      "reason": "Reviewed 'Starger' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[8]/text()",
+      "alias": "u00207",
+      "source": "Andrew Fenn",
+      "target": "Andrew Fenn",
+      "reason": "Reviewed 'Andrew Fenn' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[9]/text()",
+      "alias": "u00208",
+      "source": "Mr Buga",
+      "target": "Mr Buga",
+      "reason": "Reviewed 'Mr Buga' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[10]/text()",
+      "alias": "u00209",
+      "source": "Borman",
+      "target": "Borman",
+      "reason": "Reviewed 'Borman' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[11]/text()",
+      "alias": "u00210",
+      "source": "Scott Kletzkin",
+      "target": "Scott Kletzkin",
+      "reason": "Reviewed 'Scott Kletzkin' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[12]/text()",
+      "alias": "u00211",
+      "source": "Fleischy",
+      "target": "Fleischy",
+      "reason": "Reviewed 'Fleischy' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[13]/text()",
+      "alias": "u00212",
+      "source": "Joel",
+      "target": "Joel",
+      "reason": "Reviewed 'Joel' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[14]/text()",
+      "alias": "u00213",
+      "source": "Shelton",
+      "target": "Shelton",
+      "reason": "Reviewed 'Shelton' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[15]/text()",
+      "alias": "u00214",
+      "source": "Tach",
+      "target": "Tach",
+      "reason": "Reviewed 'Tach' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[16]/text()",
+      "alias": "u00215",
+      "source": "Logan Johnson",
+      "target": "Logan Johnson",
+      "reason": "Reviewed 'Logan Johnson' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[17]/text()",
+      "alias": "u00216",
+      "source": "Enzo Martin",
+      "target": "Enzo Martin",
+      "reason": "Reviewed 'Enzo Martin' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[18]/text()",
+      "alias": "u00217",
+      "source": "Jax",
+      "target": "Jax",
+      "reason": "Reviewed 'Jax' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[19]/text()",
+      "alias": "u00218",
+      "source": "Jeff Baars",
+      "target": "Jeff Baars",
+      "reason": "Reviewed 'Jeff Baars' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[20]/text()",
+      "alias": "u00219",
+      "source": "Ohm",
+      "target": "Ohm",
+      "reason": "Reviewed 'Ohm' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[21]/text()",
+      "alias": "u00220",
+      "source": "Ihlay Caris",
+      "target": "Ihlay Caris",
+      "reason": "Reviewed 'Ihlay Caris' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[22]/text()",
+      "alias": "u00221",
+      "source": "Gumpo",
+      "target": "Gumpo",
+      "reason": "Reviewed 'Gumpo' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[23]/text()",
+      "alias": "u00222",
+      "source": "Zerimar",
+      "target": "Zerimar",
+      "reason": "Reviewed 'Zerimar' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[24]/text()",
+      "alias": "u00223",
+      "source": "Bomfy M",
+      "target": "Bomfy M",
+      "reason": "Reviewed 'Bomfy M' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[25]/text()",
+      "alias": "u00224",
+      "source": "Nekose",
+      "target": "Nekose",
+      "reason": "Reviewed 'Nekose' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[26]/text()",
+      "alias": "u00225",
+      "source": "Scoops",
+      "target": "Scoops",
+      "reason": "Reviewed 'Scoops' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[27]/text()",
+      "alias": "u00226",
+      "source": "Remo",
+      "target": "Remo",
+      "reason": "Reviewed 'Remo' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[28]/text()",
+      "alias": "u00227",
+      "source": "Berko",
+      "target": "Berko",
+      "reason": "Reviewed 'Berko' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[29]/text()",
+      "alias": "u00228",
+      "source": "Jorlack",
+      "target": "Jorlack",
+      "reason": "Reviewed 'Jorlack' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[30]/text()",
+      "alias": "u00229",
+      "source": "Hassifa",
+      "target": "Hassifa",
+      "reason": "Reviewed 'Hassifa' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[31]/@short",
+      "alias": "u00230",
+      "source": "Magmar",
+      "target": "Magmar",
+      "reason": "Reviewed 'Magmar' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[31]/text()",
+      "alias": "u00231",
+      "source": "Magmaros",
+      "target": "Magmaros",
+      "reason": "Reviewed 'Magmaros' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[32]/text()",
+      "alias": "u00232",
+      "source": "Butters",
+      "target": "Butters",
+      "reason": "Reviewed 'Butters' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[33]/text()",
+      "alias": "u00233",
+      "source": "Josh Cubbin",
+      "target": "Josh Cubbin",
+      "reason": "Reviewed 'Josh Cubbin' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[34]/text()",
+      "alias": "u00234",
+      "source": "Vitas Varnas",
+      "target": "Vitas Varnas",
+      "reason": "Reviewed 'Vitas Varnas' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[35]/text()",
+      "alias": "u00235",
+      "source": "Monsvik",
+      "target": "Monsvik",
+      "reason": "Reviewed 'Monsvik' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[36]/text()",
+      "alias": "u00236",
+      "source": "Grozoly",
+      "target": "Grozoly",
+      "reason": "Reviewed 'Grozoly' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[37]/text()",
+      "alias": "u00237",
+      "source": "Sean O'Regan",
+      "target": "Sean O'Regan",
+      "reason": "Reviewed \"Sean O'Regan\" as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[38]/text()",
+      "alias": "u00238",
+      "source": "Tom Banks",
+      "target": "Tom Banks",
+      "reason": "Reviewed 'Tom Banks' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[39]/text()",
+      "alias": "u00239",
+      "source": "Nikmi",
+      "target": "Nikmi",
+      "reason": "Reviewed 'Nikmi' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[40]/text()",
+      "alias": "u00240",
+      "source": "Mullett",
+      "target": "Mullett",
+      "reason": "Reviewed 'Mullett' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[41]/text()",
+      "alias": "u00241",
+      "source": "Vivimord",
+      "target": "Vivimord",
+      "reason": "Reviewed 'Vivimord' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[42]/text()",
+      "alias": "u00242",
+      "source": "Craig Dolan",
+      "target": "Craig Dolan",
+      "reason": "Reviewed 'Craig Dolan' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[43]/text()",
+      "alias": "u00243",
+      "source": "Dre Kozar",
+      "target": "Dre Kozar",
+      "reason": "Reviewed 'Dre Kozar' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[44]/text()",
+      "alias": "u00244",
+      "source": "Nick Lanng",
+      "target": "Nick Lanng",
+      "reason": "Reviewed 'Nick Lanng' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[45]/text()",
+      "alias": "u00245",
+      "source": "Giles",
+      "target": "Giles",
+      "reason": "Reviewed 'Giles' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[46]/text()",
+      "alias": "u00246",
+      "source": "CY Heng",
+      "target": "CY Heng",
+      "reason": "Reviewed 'CY Heng' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[47]/@short",
+      "alias": "u00247",
+      "source": "Narth",
+      "target": "Narth",
+      "reason": "Reviewed 'Narth' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[47]/text()",
+      "alias": "u00248",
+      "source": "Narthollis",
+      "target": "Narthollis",
+      "reason": "Reviewed 'Narthollis' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[48]/@short",
+      "alias": "u00249",
+      "source": "Schultze",
+      "target": "Schultze",
+      "reason": "Reviewed 'Schultze' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[48]/text()",
+      "alias": "u00250",
+      "source": "Norwyn Schultze",
+      "target": "Norwyn Schultze",
+      "reason": "Reviewed 'Norwyn Schultze' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[49]/@short",
+      "alias": "u00251",
+      "source": "Chriz",
+      "target": "Chriz",
+      "reason": "Reviewed 'Chriz' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[49]/text()",
+      "alias": "u00252",
+      "source": "Christoph Z",
+      "target": "Christoph Z",
+      "reason": "Reviewed 'Christoph Z' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[50]/text()",
+      "alias": "u00253",
+      "source": "Bruce Geryk",
+      "target": "Bruce Geryk",
+      "reason": "Reviewed 'Bruce Geryk' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[51]/text()",
+      "alias": "u00254",
+      "source": "Chris Phillips",
+      "target": "Chris Phillips",
+      "reason": "Reviewed 'Chris Phillips' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[52]/text()",
+      "alias": "u00255",
+      "source": "Mikael Olofsson",
+      "target": "Mikael Olofsson",
+      "reason": "Reviewed 'Mikael Olofsson' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[53]/text()",
+      "alias": "u00256",
+      "source": "James Pomeroy",
+      "target": "James Pomeroy",
+      "reason": "Reviewed 'James Pomeroy' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[54]/text()",
+      "alias": "u00257",
+      "source": "Mike Weston",
+      "target": "Mike Weston",
+      "reason": "Reviewed 'Mike Weston' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[55]/text()",
+      "alias": "u00258",
+      "source": "Jason Bovee",
+      "target": "Jason Bovee",
+      "reason": "Reviewed 'Jason Bovee' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[56]/text()",
+      "alias": "u00259",
+      "source": "Xemu",
+      "target": "Xemu",
+      "reason": "Reviewed 'Xemu' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[57]/text()",
+      "alias": "u00260",
+      "source": "Nick Breckon",
+      "target": "Nick Breckon",
+      "reason": "Reviewed 'Nick Breckon' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[58]/text()",
+      "alias": "u00261",
+      "source": "Kapalka",
+      "target": "Kapalka",
+      "reason": "Reviewed 'Kapalka' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[59]/text()",
+      "alias": "u00262",
+      "source": "Stick",
+      "target": "Stick",
+      "reason": "Reviewed 'Stick' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[60]/text()",
+      "alias": "u00263",
+      "source": "Roper",
+      "target": "Roper",
+      "reason": "Reviewed 'Roper' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[61]/@short",
+      "alias": "u00264",
+      "source": "Frederic",
+      "target": "Frederic",
+      "reason": "Reviewed 'Frederic' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[61]/text()",
+      "alias": "u00265",
+      "source": "Frederick",
+      "target": "Frederick",
+      "reason": "Reviewed 'Frederick' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[62]/text()",
+      "alias": "u00266",
+      "source": "Henrik Aasted",
+      "target": "Henrik Aasted",
+      "reason": "Reviewed 'Henrik Aasted' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[63]/text()",
+      "alias": "u00267",
+      "source": "Firedihm",
+      "target": "Firedihm",
+      "reason": "Reviewed 'Firedihm' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[64]/text()",
+      "alias": "u00268",
+      "source": "Triko",
+      "target": "Triko",
+      "reason": "Reviewed 'Triko' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[65]/@short",
+      "alias": "u00269",
+      "source": "Mara",
+      "target": "Mara",
+      "reason": "Reviewed 'Mara' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[65]/text()",
+      "alias": "u00270",
+      "source": "Maradine",
+      "target": "Maradine",
+      "reason": "Reviewed 'Maradine' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[66]/@short",
+      "alias": "u00271",
+      "source": "Swamps",
+      "target": "Swamps",
+      "reason": "Reviewed 'Swamps' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[66]/text()",
+      "alias": "u00272",
+      "source": "Swampson",
+      "target": "Swampson",
+      "reason": "Reviewed 'Swampson' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[67]/text()",
+      "alias": "u00273",
+      "source": "Arries",
+      "target": "Arries",
+      "reason": "Reviewed 'Arries' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[68]/text()",
+      "alias": "u00274",
+      "source": "Elnubnub",
+      "target": "Elnubnub",
+      "reason": "Reviewed 'Elnubnub' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[69]/text()",
+      "alias": "u00275",
+      "source": "Ken",
+      "target": "Ken",
+      "reason": "Reviewed 'Ken' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[70]/text()",
+      "alias": "u00276",
+      "source": "Randy Walker",
+      "target": "Randy Walker",
+      "reason": "Reviewed 'Randy Walker' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[71]/text()",
+      "alias": "u00277",
+      "source": "Declan",
+      "target": "Declan",
+      "reason": "Reviewed 'Declan' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[72]/text()",
+      "alias": "u00278",
+      "source": "Luaan Ti",
+      "target": "Luaan Ti",
+      "reason": "Reviewed 'Luaan Ti' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[73]/text()",
+      "alias": "u00279",
+      "source": "Kirkner",
+      "target": "Kirkner",
+      "reason": "Reviewed 'Kirkner' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[74]/text()",
+      "alias": "u00280",
+      "source": "Lombard",
+      "target": "Lombard",
+      "reason": "Reviewed 'Lombard' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[75]/text()",
+      "alias": "u00281",
+      "source": "Feras",
+      "target": "Feras",
+      "reason": "Reviewed 'Feras' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[76]/text()",
+      "alias": "u00282",
+      "source": "Yeoz",
+      "target": "Yeoz",
+      "reason": "Reviewed 'Yeoz' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[77]/text()",
+      "alias": "u00283",
+      "source": "Ryan Maniscalco",
+      "target": "Ryan Maniscalco",
+      "reason": "Reviewed 'Ryan Maniscalco' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[78]/text()",
+      "alias": "u00284",
+      "source": "GM Faux",
+      "target": "GM Faux",
+      "reason": "Reviewed 'GM Faux' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[79]/text()",
+      "alias": "u00285",
+      "source": "O. Williams",
+      "target": "O. Williams",
+      "reason": "Reviewed 'O. Williams' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[80]/text()",
+      "alias": "u00286",
+      "source": "Yevon Si",
+      "target": "Yevon Si",
+      "reason": "Reviewed 'Yevon Si' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[81]/text()",
+      "alias": "u00287",
+      "source": "Johnny Maloney",
+      "target": "Johnny Maloney",
+      "reason": "Reviewed 'Johnny Maloney' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[82]/text()",
+      "alias": "u00288",
+      "source": "Will",
+      "target": "Will",
+      "reason": "Reviewed 'Will' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[83]/text()",
+      "alias": "u00289",
+      "source": "Maxwell",
+      "target": "Maxwell",
+      "reason": "Reviewed 'Maxwell' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[84]/text()",
+      "alias": "u00290",
+      "source": "Thomas Bloch",
+      "target": "Thomas Bloch",
+      "reason": "Reviewed 'Thomas Bloch' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[85]/text()",
+      "alias": "u00291",
+      "source": "Rynhart",
+      "target": "Rynhart",
+      "reason": "Reviewed 'Rynhart' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[86]/text()",
+      "alias": "u00292",
+      "source": "Cremity",
+      "target": "Cremity",
+      "reason": "Reviewed 'Cremity' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[87]/text()",
+      "alias": "u00293",
+      "source": "AJ Hager",
+      "target": "AJ Hager",
+      "reason": "Reviewed 'AJ Hager' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[88]/text()",
+      "alias": "u00294",
+      "source": "Stephen Eckman",
+      "target": "Stephen Eckman",
+      "reason": "Reviewed 'Stephen Eckman' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[89]/text()",
+      "alias": "u00295",
+      "source": "Jan Magne",
+      "target": "Jan Magne",
+      "reason": "Reviewed 'Jan Magne' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[90]/text()",
+      "alias": "u00296",
+      "source": "Jack Shirai",
+      "target": "Jack Shirai",
+      "reason": "Reviewed 'Jack Shirai' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[91]/text()",
+      "alias": "u00297",
+      "source": "Julian Rafn",
+      "target": "Julian Rafn",
+      "reason": "Reviewed 'Julian Rafn' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[92]/text()",
+      "alias": "u00298",
+      "source": "Markand",
+      "target": "Markand",
+      "reason": "Reviewed 'Markand' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[93]/text()",
+      "alias": "u00299",
+      "source": "Steven Dengler",
+      "target": "Steven Dengler",
+      "reason": "Reviewed 'Steven Dengler' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[94]/text()",
+      "alias": "u00300",
+      "source": "Nelis",
+      "target": "Nelis",
+      "reason": "Reviewed 'Nelis' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[95]/text()",
+      "alias": "u00301",
+      "source": "Chris Malott",
+      "target": "Chris Malott",
+      "reason": "Reviewed 'Chris Malott' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[96]/text()",
+      "alias": "u00302",
+      "source": "Davion",
+      "target": "Davion",
+      "reason": "Reviewed 'Davion' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[97]/text()",
+      "alias": "u00303",
+      "source": "Jon Caldwell",
+      "target": "Jon Caldwell",
+      "reason": "Reviewed 'Jon Caldwell' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[98]/text()",
+      "alias": "u00304",
+      "source": "Kusy",
+      "target": "Kusy",
+      "reason": "Reviewed 'Kusy' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[99]/text()",
+      "alias": "u00305",
+      "source": "Lagardi",
+      "target": "Lagardi",
+      "reason": "Reviewed 'Lagardi' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[100]/text()",
+      "alias": "u00306",
+      "source": "Vincent",
+      "target": "Vincent",
+      "reason": "Reviewed 'Vincent' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[101]/text()",
+      "alias": "u00307",
+      "source": "Kevin Fish",
+      "target": "Kevin Fish",
+      "reason": "Reviewed 'Kevin Fish' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[102]/text()",
+      "alias": "u00308",
+      "source": "Turing",
+      "target": "Turing",
+      "reason": "Reviewed 'Turing' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[103]/text()",
+      "alias": "u00309",
+      "source": "Stelly",
+      "target": "Stelly",
+      "reason": "Reviewed 'Stelly' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[104]/text()",
+      "alias": "u00310",
+      "source": "Teldarin",
+      "target": "Teldarin",
+      "reason": "Reviewed 'Teldarin' as this source crew/donor personal-name entry. Preserve its Latin spelling and exact characters; do not reinterpret it as an ordinary English noun or infer gender."
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[65]/text()",
+      "alias": "crew_anaerobic_title",
+      "source": "Lanius",
+      "target": "Lanius",
+      "reason": "The full crew species title uses the approved proper species name Lanius (ftl-023), unchanged in Spanish."
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[66]/text()",
+      "alias": "crew_anaerobic_short",
+      "source": "Lanius",
+      "target": "Lanius",
+      "reason": "The compact crew species label uses the approved proper species name Lanius (ftl-023); no additional abbreviation is needed."
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[77]/text()",
+      "alias": "crew_energy_title",
+      "source": "Zoltan",
+      "target": "Zoltan",
+      "reason": "The full crew species title uses the approved proper species name Zoltan (ftl-021), unchanged in Spanish."
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[78]/text()",
+      "alias": "crew_energy_short",
+      "source": "Zoltan",
+      "target": "Zoltan",
+      "reason": "The compact crew species label uses the approved proper species name Zoltan (ftl-021); retain its complete spelling."
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[83]/text()",
+      "alias": "crew_engi_title",
+      "source": "Engi",
+      "target": "Engi",
+      "reason": "The full crew species title uses the approved proper species name Engi (ftl-017), unchanged in Spanish."
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[84]/text()",
+      "alias": "crew_engi_short",
+      "source": "Engi",
+      "target": "Engi",
+      "reason": "The compact crew species label uses the approved proper species name Engi (ftl-017); retain its complete spelling."
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[92]/text()",
+      "alias": "crew_mantis_title",
+      "source": "Mantis",
+      "target": "Mantis",
+      "reason": "The full crew species title uses the approved species name Mantis (ftl-018), also the Spanish spelling."
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[93]/text()",
+      "alias": "crew_mantis_short",
+      "source": "Mantis",
+      "target": "Mantis",
+      "reason": "The compact crew species label uses the approved species name Mantis (ftl-018); no spelling change is required."
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[233]/text()",
+      "alias": "ship_PLAYER_SHIP_ANAEROBIC_name",
+      "source": "Kruos",
+      "target": "Kruos",
+      "reason": "Reviewed 'Kruos' as this approved ship proper name/designation. The accepted es-419 glossary retains this exact spelling; no technical ID or credited identity is translated."
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[245]/text()",
+      "alias": "ship_PLAYER_SHIP_CRYSTAL_name",
+      "source": "Bravais",
+      "target": "Bravais",
+      "reason": "Reviewed 'Bravais' as this approved ship proper name/designation. The accepted es-419 glossary retains this exact spelling; no technical ID or credited identity is translated."
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[257]/text()",
+      "alias": "ship_PLAYER_SHIP_ENERGY_2_name",
+      "source": "Noether",
+      "target": "Noether",
+      "reason": "Reviewed 'Noether' as this approved ship proper name/designation. The accepted es-419 glossary retains this exact spelling; no technical ID or credited identity is translated."
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[261]/text()",
+      "alias": "ship_PLAYER_SHIP_ENERGY_3_name",
+      "source": "Cerenkov",
+      "target": "Cerenkov",
+      "reason": "Reviewed 'Cerenkov' as this approved ship proper name/designation. The accepted es-419 glossary retains this exact spelling; no technical ID or credited identity is translated."
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[277]/text()",
+      "alias": "ship_PLAYER_SHIP_FED_2_name",
+      "source": "Nisos",
+      "target": "Nisos",
+      "reason": "Reviewed 'Nisos' as this approved ship proper name/designation. The accepted es-419 glossary retains this exact spelling; no technical ID or credited identity is translated."
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[293]/text()",
+      "alias": "ship_PLAYER_SHIP_JELLY_3_name",
+      "source": "Ariolimax",
+      "target": "Ariolimax",
+      "reason": "Reviewed 'Ariolimax' as this approved ship proper name/designation. The accepted es-419 glossary retains this exact spelling; no technical ID or credited identity is translated."
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[324]/text()",
+      "alias": "ship_PLAYER_SHIP_ROCK_2_name",
+      "source": "Shivan",
+      "target": "Shivan",
+      "reason": "Reviewed 'Shivan' as this approved ship proper name/designation. The accepted es-419 glossary retains this exact spelling; no technical ID or credited identity is translated."
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[336]/text()",
+      "alias": "ship_PLAYER_SHIP_STEALTH_2_name",
+      "source": "DA-SR 12",
+      "target": "DA-SR 12",
+      "reason": "Reviewed 'DA-SR 12' as this approved ship proper name/designation. The accepted es-419 glossary retains this exact spelling; no technical ID or credited identity is translated."
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[340]/text()",
+      "alias": "ship_PLAYER_SHIP_STEALTH_3_name",
+      "source": "Simo-H",
+      "target": "Simo-H",
+      "reason": "Reviewed 'Simo-H' as this approved ship proper name/designation. The accepted es-419 glossary retains this exact spelling; no technical ID or credited identity is translated."
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[546]/text()",
+      "alias": "weapon_LASER_CHAINGUN_2_short",
+      "source": "Vulcan",
+      "target": "Vulcan",
+      "reason": "The short weapon name retains Vulcan, the proper component of approved Vulcan en cadena (ftl-152). The expanded weapon title is translated separately."
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[582]/text()",
+      "alias": "weapon_MISSILES_1_short",
+      "source": "Leto",
+      "target": "Leto",
+      "reason": "The short weapon name retains Leto, the proper component of approved Misiles Leto (ftl-160). The expanded weapon title is translated separately."
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[594]/text()",
+      "alias": "weapon_MISSILES_3_short",
+      "source": "Hermes",
+      "target": "Hermes",
+      "reason": "The short weapon name retains Hermes, the proper component of approved Misil Hermes (ftl-162). The expanded weapon title is translated separately."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1]/text()",
+      "alias": "name_Ariadne",
+      "source": "Ariadne",
+      "target": "Ariadne",
+      "reason": "Reviewed 'Ariadne' as this approved character display name. Preserve the accepted spelling and identity; it is not untranslated narrative prose."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2]/text()",
+      "alias": "name_Charlie",
+      "source": "Charlie",
+      "target": "Charlie",
+      "reason": "Reviewed 'Charlie' as this approved character display name. Preserve the accepted spelling and identity; it is not untranslated narrative prose."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[3]/text()",
+      "alias": "name_DrJones",
+      "source": "Dr. Jones",
+      "target": "Dr. Jones",
+      "reason": "Reviewed 'Dr. Jones' as this approved character display name. Preserve the accepted spelling and identity; it is not untranslated narrative prose."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[5]/text()",
+      "alias": "name_Kazaaak",
+      "source": "Kazaaak",
+      "target": "Kazaaak",
+      "reason": "Reviewed 'Kazaaak' as this approved character display name. Preserve the accepted spelling and identity; it is not untranslated narrative prose."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[6]/text()",
+      "alias": "name_RobertSmith",
+      "source": "Robert Smith",
+      "target": "Robert Smith",
+      "reason": "Reviewed 'Robert Smith' as this approved character display name. Preserve the accepted spelling and identity; it is not untranslated narrative prose."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[7]/text()",
+      "alias": "name_Ruwen",
+      "source": "Ruwen",
+      "target": "Ruwen",
+      "reason": "Reviewed 'Ruwen' as this approved character display name. Preserve the accepted spelling and identity; it is not untranslated narrative prose."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[8]/text()",
+      "alias": "name_Slocknog",
+      "source": "Slocknog",
+      "target": "Slocknog",
+      "reason": "Reviewed 'Slocknog' as this approved character display name. Preserve the accepted spelling and identity; it is not untranslated narrative prose."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[10]/text()",
+      "alias": "name_Virus",
+      "source": "Virus",
+      "target": "Virus",
+      "reason": "Reviewed 'Virus' as this approved character display name. Preserve the accepted spelling and identity; it is not untranslated narrative prose."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[555]/text()",
+      "alias": "event_DONOR_BLACK_RAVEN_c1_choice",
+      "source": "No.",
+      "target": "No.",
+      "reason": "This refusal of the Black Raven offer is No. in Spanish as well as English. The negative answer and punctuation remain exact."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[736]/text()",
+      "alias": "event_MERCHANT_REQUEST_c2_choice",
+      "source": "No.",
+      "target": "No.",
+      "reason": "This refusal of the merchant request is naturally No. in Spanish; preserving the identical spelling retains the negative choice."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1149]/text()",
+      "alias": "event_CRYSTAL_CHATTY_c2_choice",
+      "source": "No.",
+      "target": "No.",
+      "reason": "This negative response in the Crystal conversation is No. in Spanish; it is an authored refusal, not an English fallback."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1252]/text()",
+      "alias": "event_CRYSTAL_SHIP_SURRENDER_7_c2_choice",
+      "source": "No.",
+      "target": "No.",
+      "reason": "This refusal of the Crystal surrender offer is No. in Spanish; it retains the negative branch and punctuation."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[1]/text()",
+      "alias": "bullet",
+      "source": "-\\1",
+      "target": "-\\1",
+      "reason": "Pure bullet/slot template: hyphen followed by backslash-1 is the complete display contract."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[258]/text()",
+      "alias": "stats_ranking",
+      "source": "#\\1",
+      "target": "#\\1",
+      "reason": "Rank number template: hash sign followed by backslash-1 remains the Spanish ranking convention."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[297]/text()",
+      "alias": "shipselect_type_suffix",
+      "source": " \\1",
+      "target": " \\1",
+      "reason": "The leading space and backslash-1 suffix are structural, with no translatable word."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[312]/text()",
+      "alias": "scorelist_sector",
+      "source": "SECTOR    \\1",
+      "target": "SECTOR    \\1",
+      "reason": "SECTOR is also the correct Spanish noun; preserve the four spaces and numeric slot."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[677]/text()",
+      "alias": "combat_skill_infobox",
+      "source": "\\1",
+      "target": "\\1",
+      "reason": "The complete field is a substitution slot, with no independent lexical wording."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[678]/text()",
+      "alias": "repair_skill_infobox",
+      "source": "\\1",
+      "target": "\\1",
+      "reason": "The complete field is a substitution slot, with no independent lexical wording."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2043]/text()",
+      "alias": "event_BROKEN_REBEL_DRONE_SENSORS_2_c2_choice",
+      "source": "No.",
+      "target": "No.",
+      "reason": "No. is the complete natural Spanish refusal, including the same full stop."
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2857]/text()",
+      "alias": "event_ZOLTAN_RIFT_FIGHT_c1_choice",
+      "source": "Mantis.",
+      "target": "Mantis.",
+      "reason": "Mantis is the approved species name and answer identity in this rift choice."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[10]/text()",
+      "alias": "mainmenu_tutorial",
+      "source": "TUTORIAL",
+      "target": "TUTORIAL",
+      "reason": "TUTORIAL is the natural Spanish menu noun with identical spelling."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[19]/text()",
+      "alias": "escape_hangar",
+      "source": "HANGAR",
+      "target": "HANGAR",
+      "reason": "HANGAR is the Spanish noun for the ship hangar; identical spelling is intentional."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[64]/text()",
+      "alias": "options_frame_video",
+      "source": "VIDEO",
+      "target": "VIDEO",
+      "reason": "VIDEO is the normal Latin American Spanish video label, with stress on the penultimate syllable."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[66]/text()",
+      "alias": "options_frame_audio",
+      "source": "AUDIO",
+      "target": "AUDIO",
+      "reason": "AUDIO is the Spanish audio category name, spelled identically."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[182]/text()",
+      "alias": "keycap_altgr",
+      "source": "ALT GR",
+      "target": "ALT GR",
+      "reason": "ALT GR is the physical AltGr key designation and must identify that exact modifier key."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[193]/text()",
+      "alias": "keycap_euro",
+      "source": "EURO",
+      "target": "EURO",
+      "reason": "EURO is the currency-key designation; the Spanish currency name is also euro."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[194]/text()",
+      "alias": "keycap_f1",
+      "source": "F1",
+      "target": "F1",
+      "reason": "F1 identifies that exact numbered physical function key; preserve its label and number."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[195]/text()",
+      "alias": "keycap_f2",
+      "source": "F2",
+      "target": "F2",
+      "reason": "F2 identifies that exact numbered physical function key; preserve its label and number."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[196]/text()",
+      "alias": "keycap_f3",
+      "source": "F3",
+      "target": "F3",
+      "reason": "F3 identifies that exact numbered physical function key; preserve its label and number."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[197]/text()",
+      "alias": "keycap_f4",
+      "source": "F4",
+      "target": "F4",
+      "reason": "F4 identifies that exact numbered physical function key; preserve its label and number."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[198]/text()",
+      "alias": "keycap_f5",
+      "source": "F5",
+      "target": "F5",
+      "reason": "F5 identifies that exact numbered physical function key; preserve its label and number."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[199]/text()",
+      "alias": "keycap_f6",
+      "source": "F6",
+      "target": "F6",
+      "reason": "F6 identifies that exact numbered physical function key; preserve its label and number."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[200]/text()",
+      "alias": "keycap_f7",
+      "source": "F7",
+      "target": "F7",
+      "reason": "F7 identifies that exact numbered physical function key; preserve its label and number."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[201]/text()",
+      "alias": "keycap_f8",
+      "source": "F8",
+      "target": "F8",
+      "reason": "F8 identifies that exact numbered physical function key; preserve its label and number."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[202]/text()",
+      "alias": "keycap_f9",
+      "source": "F9",
+      "target": "F9",
+      "reason": "F9 identifies that exact numbered physical function key; preserve its label and number."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[203]/text()",
+      "alias": "keycap_f10",
+      "source": "F10",
+      "target": "F10",
+      "reason": "F10 identifies that exact numbered physical function key; preserve its label and number."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[204]/text()",
+      "alias": "keycap_f11",
+      "source": "F11",
+      "target": "F11",
+      "reason": "F11 identifies that exact numbered physical function key; preserve its label and number."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[205]/text()",
+      "alias": "keycap_f12",
+      "source": "F12",
+      "target": "F12",
+      "reason": "F12 identifies that exact numbered physical function key; preserve its label and number."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[206]/text()",
+      "alias": "keycap_f13",
+      "source": "F13",
+      "target": "F13",
+      "reason": "F13 identifies that exact numbered physical function key; preserve its label and number."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[207]/text()",
+      "alias": "keycap_f14",
+      "source": "F14",
+      "target": "F14",
+      "reason": "F14 identifies that exact numbered physical function key; preserve its label and number."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[208]/text()",
+      "alias": "keycap_f15",
+      "source": "F15",
+      "target": "F15",
+      "reason": "F15 identifies that exact numbered physical function key; preserve its label and number."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[251]/text()",
+      "alias": "keycap_tab",
+      "source": "TAB",
+      "target": "TAB",
+      "reason": "TAB is the physical Tab key legend; preserve the familiar printed keyboard label."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[315]/text()",
+      "alias": "normal",
+      "source": "Normal",
+      "target": "Normal",
+      "reason": "Normal is the approved natural Spanish difficulty adjective, identical to English."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[336]/text()",
+      "alias": "normal_button",
+      "source": "NORMAL",
+      "target": "NORMAL",
+      "reason": "NORMAL is the Spanish difficulty button label, identical to English."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[352]/text()",
+      "alias": "typebutton_a",
+      "source": "A",
+      "target": "A",
+      "reason": "A identifies the exact Type A ship layout; it is not an English word."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[353]/text()",
+      "alias": "typebutton_b",
+      "source": "B",
+      "target": "B",
+      "reason": "B identifies the exact Type B ship layout; it is not an English word."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[354]/text()",
+      "alias": "typebutton_c",
+      "source": "C",
+      "target": "C",
+      "reason": "C identifies the exact Type C ship layout; it is not an English word."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[386]/text()",
+      "alias": "drones_label",
+      "source": "DRONES",
+      "target": "DRONES",
+      "reason": "DRONES is the plural of the established Spanish loanword dron in this equipment heading."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[450]/text()",
+      "alias": "neutral",
+      "source": "Neutral",
+      "target": "Neutral",
+      "reason": "Neutral is the natural Spanish relationship/status adjective, spelled identically."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[474]/text()",
+      "alias": "map_sector",
+      "source": "SECTOR",
+      "target": "SECTOR",
+      "reason": "SECTOR is the approved Spanish map noun, spelled identically."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[475]/text()",
+      "alias": "map_icon_base",
+      "source": "BASE",
+      "target": "BASE",
+      "reason": "BASE is the natural Spanish base map label, spelled identically."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[525]/text()",
+      "alias": "upgrade_frame_reactor",
+      "source": "REACTOR",
+      "target": "REACTOR",
+      "reason": "REACTOR is the approved Spanish power-source heading, spelled identically."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[534]/text()",
+      "alias": "equipment_frame_drones",
+      "source": "DRONES",
+      "target": "DRONES",
+      "reason": "DRONES is the natural Spanish equipment heading for multiple drones."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[556]/text()",
+      "alias": "store_title_drones",
+      "source": "DRONES",
+      "target": "DRONES",
+      "reason": "DRONES is the natural Spanish store category heading for drones."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[612]/text()",
+      "alias": "upgrade_reactor",
+      "source": "Reactor",
+      "target": "Reactor",
+      "reason": "Reactor is the approved Spanish system name, spelled identically."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[700]/text()",
+      "alias": "chance_of_separator",
+      "source": ", ",
+      "target": ", ",
+      "reason": "The comma and following space are a display-list separator; preserve both bytes and order."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[860]/text()",
+      "alias": "gameover_button_hangar",
+      "source": "HANGAR",
+      "target": "HANGAR",
+      "reason": "HANGAR is the Spanish ship-selection destination noun, with identical spelling."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[869]/text()",
+      "alias": "crewlist_comma",
+      "source": ", ",
+      "target": ", ",
+      "reason": "The comma and following space join dynamic crew names; retain the exact separator."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[875]/text()",
+      "alias": "subset_games",
+      "source": "subset games",
+      "target": "subset games",
+      "reason": "subset games is the credited studio brand; retain its original lowercase spelling."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[879]/text()",
+      "alias": "andrew_church",
+      "source": "Andrew Church",
+      "target": "Andrew Church",
+      "reason": "Andrew Church is a credited programmer; retain the exact personal name."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[881]/text()",
+      "alias": "ben_prunty",
+      "source": "Ben Prunty",
+      "target": "Ben Prunty",
+      "reason": "Ben Prunty is the credited music/sound creator; retain the exact personal name."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[883]/text()",
+      "alias": "tom_jubert",
+      "source": "Tom Jubert",
+      "target": "Tom Jubert",
+      "reason": "Tom Jubert is a credited writer; retain the exact personal name."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[885]/text()",
+      "alias": "chris_a",
+      "source": "Chris Avellone",
+      "target": "Chris Avellone",
+      "reason": "Chris Avellone is the credited Advanced Edition guest writer; retain the exact personal name."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[887]/text()",
+      "alias": "bryan_ma",
+      "source": "Bryan Ma",
+      "target": "Bryan Ma",
+      "reason": "Bryan Ma is credited for additional art/design; retain the exact personal name."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[889]/text()",
+      "alias": "alison_w",
+      "source": "Alison Waller",
+      "target": "Alison Waller",
+      "reason": "Alison Waller is credited for editing/design; retain the exact personal name."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[894]/text()",
+      "alias": "credits_loc_project_names",
+      "source": "Vladimir Konoplitsky, Alexander Skakovsky",
+      "target": "Vladimir Konoplitsky, Alexander Skakovsky",
+      "reason": "Project-coordination credit lists Vladimir Konoplitsky and Alexander Skakovsky; both original spellings and the comma are retained."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[896]/text()",
+      "alias": "credits_loc_fr_names",
+      "source": "Eric Holweck, Bérangère Holweck, Guillaume Pelletier",
+      "target": "Eric Holweck, Bérangère Holweck, Guillaume Pelletier",
+      "reason": "French-version credits list Eric Holweck, Bérangère Holweck and Guillaume Pelletier; preserve all three names and diacritics."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[898]/text()",
+      "alias": "credits_loc_it_names",
+      "source": "Alain Dellepiane, Fabio Bortolotti, Lorenzo Bertolucci, Matteo Scarabelli",
+      "target": "Alain Dellepiane, Fabio Bortolotti, Lorenzo Bertolucci, Matteo Scarabelli",
+      "reason": "Italian-version credits list Alain Dellepiane, Fabio Bortolotti, Lorenzo Bertolucci and Matteo Scarabelli; preserve all four names."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[900]/text()",
+      "alias": "credits_loc_de_names",
+      "source": "Ulrich Onken, Constanze Vogl, Roland Strube",
+      "target": "Ulrich Onken, Constanze Vogl, Roland Strube",
+      "reason": "German-version credits list Ulrich Onken, Constanze Vogl and Roland Strube; preserve all three names."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[902]/text()",
+      "alias": "credits_loc_es_names",
+      "source": "Alba Calvo, Ramón Méndez, Juan Ramón Acedo, Fernando Moreiras",
+      "target": "Alba Calvo, Ramón Méndez, Juan Ramón Acedo, Fernando Moreiras",
+      "reason": "Spanish-version credits list Alba Calvo, Ramón Méndez, Juan Ramón Acedo and Fernando Moreiras; preserve all four names and accents."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[904]/text()",
+      "alias": "credits_loc_pl_names",
+      "source": "Andrzej Wróblewski, Marcin Serkies, Maciej Kowalik",
+      "target": "Andrzej Wróblewski, Marcin Serkies, Maciej Kowalik",
+      "reason": "Polish-version credits list Andrzej Wróblewski, Marcin Serkies and Maciej Kowalik; preserve all three names and diacritics."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[906]/text()",
+      "alias": "credits_loc_pt_BR_names",
+      "source": "Bruno Dias, Caio Uliana, Diego Perez, Thierry Banhete",
+      "target": "Bruno Dias, Caio Uliana, Diego Perez, Thierry Banhete",
+      "reason": "Brazilian-Portuguese credits list Bruno Dias, Caio Uliana, Diego Perez and Thierry Banhete; preserve all four names."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[908]/text()",
+      "alias": "credits_loc_ru_names",
+      "source": "Alexander Skakovsky, Vladimir Emyshev, Mikhail Shvyryaev, Dmitry Usov, Irina Nechaeva",
+      "target": "Alexander Skakovsky, Vladimir Emyshev, Mikhail Shvyryaev, Dmitry Usov, Irina Nechaeva",
+      "reason": "Russian-version credits list Alexander Skakovsky, Vladimir Emyshev, Mikhail Shvyryaev, Dmitry Usov and Irina Nechaeva; preserve the English-source credited names, without consulting any translation."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[910]/text()",
+      "alias": "credits_loc_ja_84",
+      "source": "8-4, Ltd.",
+      "target": "8-4, Ltd.",
+      "reason": "8-4, Ltd. is the credited localization company; retain exact company spelling and punctuation."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[911]/text()",
+      "alias": "credits_loc_ja_names",
+      "source": "Kimitaka Ogawa, Hiroyuki Matsushita, Dermot Creegan, Graeme Howard, John Ricciardi",
+      "target": "Kimitaka Ogawa, Hiroyuki Matsushita, Dermot Creegan, Graeme Howard, John Ricciardi",
+      "reason": "Japanese-version credits list Kimitaka Ogawa, Hiroyuki Matsushita, Dermot Creegan, Graeme Howard and John Ricciardi; preserve all five names."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[917]/text()",
+      "alias": "rapidxml",
+      "source": "RapidXML (c) 2006, 2007 Marcin Kalicinski",
+      "target": "RapidXML (c) 2006, 2007 Marcin Kalicinski",
+      "reason": "RapidXML, (c), the years 2006 and 2007, and copyright holder Marcin Kalicinski are all proper legal/credit identifiers; no prose requires translation."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[950]/text()",
+      "alias": "confirm_no",
+      "source": "NO",
+      "target": "NO",
+      "reason": "NO is the natural Spanish negative confirmation button, identical to English."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[963]/text()",
+      "alias": "window_title",
+      "source": "FTL: Faster Than Light",
+      "target": "FTL: Faster Than Light",
+      "reason": "FTL: Faster Than Light is the exact game title, not a prose sentence to translate."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[989]/text()",
+      "alias": "tutorial_extra_crew_1",
+      "source": "Tom",
+      "target": "Tom",
+      "reason": "Tom is the tutorial extra crew name; retain the proper name without inferring gender."
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[990]/text()",
+      "alias": "tutorial_extra_crew_2",
+      "source": "Mona",
+      "target": "Mona",
+      "reason": "Mona is the tutorial extra crew name; retain the proper name without inferring gender."
+    },
+    {
+      "id": "platform/macos/en.lproj/SIL.strings#MACOSX_ERROR_TITLE",
+      "alias": "MACOSX_ERROR_TITLE",
+      "source": "Error",
+      "target": "Error",
+      "reason": "Error is the natural Spanish macOS error-dialog title, identical to English."
+    }
+  ],
+  "embeddedCreditPreservation": [
+    {
+      "alias": "matthew_justin",
+      "names": [
+        "Matthew Davis",
+        "Justin Ma"
+      ],
+      "reason": "Both creators retain exact names; only the coordinating conjunction is localized."
+    },
+    {
+      "alias": "family_friends",
+      "names": [
+        "Alison",
+        "Maria",
+        "Bryan",
+        "Matthieu",
+        "Collin",
+        "Anton",
+        "Ethan",
+        "Andy",
+        "Xia Tai Yi"
+      ],
+      "reason": "Every named supporter remains exact and in source order; only parents/and-many-more prose is localized."
+    },
+    {
+      "alias": "freetype",
+      "names": [
+        "The FreeType Project",
+        "David Turner",
+        "Robert Wilhelm",
+        "Werner Lemberg"
+      ],
+      "reason": "Retain project, credited people, copyright symbol and every source year; translate only connective prose."
+    },
+    {
+      "alias": "bass",
+      "names": [
+        "BASS",
+        "Un4seen Developments Ltd"
+      ],
+      "reason": "Retain library brand, rights holder, copyright and all source years while translating audio-library prose."
+    },
+    {
+      "alias": "font_halflife",
+      "names": [
+        "Half-Life 1 + 2",
+        "freakyfonts.de"
+      ],
+      "reason": "Preserve exact font title and credited permission domain."
+    },
+    {
+      "alias": "font_dotgothic",
+      "names": [
+        "DotGothic",
+        "Fontworks Inc."
+      ],
+      "reason": "Preserve exact font title and licensing company."
+    }
+  ]
+}

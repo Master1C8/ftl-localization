@@ -3,18 +3,28 @@ import hashlib
 import os
 import tempfile
 import ctypes
+import errno
+import shutil
 from pathlib import Path
 
 
 def clone_copy(source, target):
-    """Independent-inode APFS copy; later writes cannot mutate the source."""
+    """Independent-inode copy; use an APFS clone when both paths share a volume."""
     assert source.is_file() and not source.is_symlink() and not target.exists()
     library=ctypes.CDLL(None,use_errno=True)
     clone=library.clonefile
     clone.argtypes=[ctypes.c_char_p,ctypes.c_char_p,ctypes.c_int]
     clone.restype=ctypes.c_int
     if clone(os.fsencode(source),os.fsencode(target),0):
-        raise OSError(ctypes.get_errno(),os.strerror(ctypes.get_errno()))
+        code = ctypes.get_errno()
+        if code != errno.EXDEV:
+            raise OSError(code,os.strerror(code))
+        # CrossOver may reside on another mounted volume. Keep exclusive
+        # creation and independent ownership; never fall back to a hard link.
+        with source.open('rb') as reader, target.open('xb') as writer:
+            shutil.copyfileobj(reader,writer,length=1024*1024)
+            writer.flush();os.fsync(writer.fileno())
+        shutil.copystat(source,target,follow_symlinks=False)
     assert source.stat().st_ino!=target.stat().st_ino
 
 

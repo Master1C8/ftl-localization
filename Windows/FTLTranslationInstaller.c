@@ -7,7 +7,7 @@
 #include <stdio.h>
 #include <wchar.h>
 
-#define APP_TITLE L"FTL — русский VN"
+#define APP_TITLE L"FTL — VN Revival"
 #define WM_INSTALL_FINISHED (WM_APP + 1)
 #define ID_RETRY 1001
 #define ID_CHOOSE 1002
@@ -32,7 +32,7 @@ static void setControlFont(HWND control) {
 }
 
 static void showInstallingState(void) {
-    SetWindowTextW(statusLabel, L"Installing русский VN…");
+    SetWindowTextW(statusLabel, L"Installing translations…");
     ShowWindow(progressBar, SW_SHOW);
     SendMessageW(progressBar, PBM_SETMARQUEE, TRUE, 35);
     ShowWindow(retryButton, SW_HIDE);
@@ -50,7 +50,7 @@ static void showFailureState(const WCHAR *message) {
 }
 
 static void showSuccessState(void) {
-    SetWindowTextW(statusLabel, L"русский VN installed");
+    SetWindowTextW(statusLabel, L"Translations installed");
     SendMessageW(progressBar, PBM_SETMARQUEE, FALSE, 0);
     ShowWindow(progressBar, SW_HIDE);
     ShowWindow(retryButton, SW_HIDE);

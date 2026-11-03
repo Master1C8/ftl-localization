@@ -1,0 +1,3 @@
+# Original editable game templates and authored drafts are byte-exact source inputs.
+resource-inspection/source-data/** -text -whitespace
+localization/es-419/[0-9]*.txt -text -whitespace

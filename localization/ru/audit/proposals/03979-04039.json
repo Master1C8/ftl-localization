@@ -1,6 +1,0 @@
-[
- {"alias":"event_CONFUSED_MANTIS_c1_c3_choice","reason":"Avoid unnecessary personal masculine pronoun for variable player Human crew.","replacement":"(Член экипажа — человек) Послать поговорить с богомолом."},
- {"alias":"event_CONFUSED_MANTIS_c1_c4_choice","reason":"Avoid unnecessary personal masculine pronoun for variable player Mantis crew.","replacement":"(Член экипажа — богомол) Послать поговорить с богомолом."},
- {"alias":"event_CONTACT_PIRATE_SALESMAN_c3_choice","reason":"The Slug's perception is the reason supplied by the species-specific option; retain I sense rather than reducing it to generic buying advice.","replacement":"(Слизень) «Командир, стыковаться можно, но я чувствую, что лучше всё же что-нибудь купить…»"},
- {"alias":"event_EMPTY_STATION2_LIST_3_text","reason":"Показывает большую разрушенную часть корпуса is an unnatural construction and obscures the damage finding.","replacement":"Осмотр вблизи показывает, что значительная часть корпуса разрушена. Вы забираете немногие найденные припасы."}
-]

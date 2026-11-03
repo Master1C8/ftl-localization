@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "inputs": [
+    {
+      "id": "accepted-macos-1.2.2-payload",
+      "repository": "Master1C8/ftl-localization",
+      "releaseTag": "working-source-snapshot-2026-11-03",
+      "asset": "FTL-VN-Installer-1.2.2-macOS.zip",
+      "archiveSha256": "7045bda1bf69692e8ad1ac8e5963e60989656dd250a0f3fc75c1d8d20133310a",
+      "archivePrefix": "FTL VN Revival Installer 1.2.2.app/Contents/Resources/FTLTranslationInstaller_FTLTranslationInstaller.bundle/ModPayload/",
+      "destination": "Sources/FTLTranslationInstaller/Resources/ModPayload",
+      "files": {
+        "07-nameEvents.xml": "26a31e219a61671d9002cb35189e7917d03a49ec0cff0196fb6d0b84a82f84a5",
+        "11-HL1.font": "02284790e64d7947960cd22186ea57bfc7566f9ae38108688fb22bd664d9405f",
+        "18-c_and_cnew.font": "ec4e973031633304704cf8f36018ebe8bf29dfa506b15c289e0757e00de76e62",
+        "12-HL2.font": "3845fd596a3c38328e6df7305e5b069e95aa5ae7993b65749e00a3920dcdf906",
+        "14-JustinFont11Bold.font": "930a087fff77440e04b73c6e0188c37dc6d2890f54014028e00af215a0ba97cc",
+        "runtime-multilingual-native.json": "414b9f509e447b609d1eb5478a540e826618350f25995ee6e0311f8373243249",
+        "multilingual-names.xml": "86a0b28d97520389023595a04e781f10c70e52ecfb4d36fb75265170135057c6",
+        "runtime-FTLMultilingual.dylib": "1f9a523b565dda5351f77b0ce960262fb900ca653ec46dbfb38fc49b7cf574e2",
+        "16-JustinFont8.font": "dd258a5aba377204bc143e9351d8807295560eeebd58285a2aada6abce893796",
+        "09-newEvents.xml": "da720f710346484cea6977efd2f3002a2e4f62297d2ae4fe254e4404df4a0bf0",
+        "05-events_pirate.xml": "db277d20bdbef13627172f62f32dead077f22e19848e12c86a6b83e049f2668a",
+        "15-JustinFont12Bold.font": "f5a62d5477c66a9fdb3be4a6222ab28366b0bea6c9dc332f50fc96e77c5800a7",
+        "multilingual-text_misc.xml": "d9890fa67a38d5be0abbc3bb6adee1eba80d168999ec490b4ad0a13981474aa5",
+        "17-c_and_c.font": "cc921c8cadc096de5c3e9e94116b78dee52bd08604dcddf385b00911b554d9f0",
+        "19-num_font.font": "4dd11ba31377f4ddaa483efefbe0b0b3289e4e3cd9adb55acefa182402d40979",
+        "04-events.xml": "7d098240495a347c2ce004f7e92a575068ec87663cf698e71ee4127a60dd30f0",
+        "13-JustinFont10.font": "132f3a4422c6dc0d743ab417031636bcb83f1b391abc42a2d18e062a412409d2",
+        "08-names.xml": "7717ab1fa494e9476b45e555bba0a01494fb42e6a8c512d108fe494ab4146bc3",
+        "manifest.json": "d07a2fa7e25f6bae12f94121fd3f0343be8f782f9e9aeb64c8003da1ae647e01",
+        "06-events_ships.xml": "b3cf6e66769811a6752fb0aa6afb5ea6e81d9f9edae6411d788e829f4f1f3b9b",
+        "03-dlcEvents.xml": "23c28784986dfae8e9a279a4fd7648416264c6add6df0f178051d68c9e564a5e",
+        "native-locale-patch.json": "001d86d42ec36ac2f819da6bc88fbe3f81d438b9c00602075d2e1398253f97fc",
+        "01-blueprints.xml": "f204ed0bfb96ecf2feca02c67f4b826ddbae8cbc91bc1f2ebe2e4d85124b0e95",
+        "02-dlcBlueprints.xml": "511e2b74f5c325615ac716132d92a633cd0306a1ba9efcf6395ff418eadbc502",
+        "10-text_misc.xml": "78f736c50d41e884620d4201e983700d3894c4f6ec89698f7ae0152fbd372947"
+      }
+    }
+  ]
+}

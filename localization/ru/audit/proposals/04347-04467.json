@@ -1,4 +1,0 @@
-[
- {"alias":"help_crew_text_ipad_select","reason":"Avoid an unnecessary personal masculine pronoun in instructions selecting arbitrary player crew; preserve three literal line segments.","replacement":"Коснитесь члена экипажа для выбора\nили коснитесь и проведите пальцем,\nчтобы выбрать нескольких."},
- {"alias":"power_note","reason":"Shift + подача питания mixes a physical key with an action rather than identifying the combined hotkey. Explain the Power System key combination.","replacement":"Shift + клавиша питания системы также позволяет убрать её питание."}
-]

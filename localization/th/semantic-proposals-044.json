@@ -1,0 +1,3 @@
+[
+  ["TH-SEM-025",4419,"ต้องปิดแล้วเปิดเกมใหม่","This video-settings restart-required label is bound to restart_required_dialog, which explicitly requires restarting FTL for settings to apply. ต้องเริ่มเกมใหม่ can mean starting a new run (the menu has a distinct New Game/Restart). ต้องปิดแล้วเปิดเกมใหม่ makes application restart explicit and preserves required action. Final closure includes this label, the confirming dialog and conflicting run/menu restart terms via actual UI context."]
+]

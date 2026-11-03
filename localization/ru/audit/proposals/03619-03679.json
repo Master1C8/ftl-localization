@@ -1,9 +1,0 @@
-[
-  {"alias":"event_NEBULA_SLUG_MEDBAY_c2_choice","reason":"Extra power is additional power to restore the hacked system, not needless power.","replacement":"(Улучшенный медотсек) Попытаться подать системе дополнительную мощность."},
-  {"alias":"event_NEBULA_SLUG_OXYGEN_c2_choice","reason":"Extra power is additional power to restore the hacked system, not needless power.","replacement":"(Улучшенная система кислорода) Попытаться подать системе дополнительную мощность."},
-  {"alias":"event_NEBULA_SLUG_PIRATE_text","reason":"Stranded supplies the apparent reason for offering help; restore it without inventing the cause.","replacement":"Вы удивлены, обнаружив в такой глуши застрявший корабль без знаков слизней, и спешите помочь. Но пиратские эмблемы на корпусе быстро заставляют передумать."},
-  {"alias":"event_QUEST_SLUG_PIRATE_TRAP_c1_text","reason":"Infamous conveys a bad reputation, not neutral fame.","replacement":"Подслушав разговор, вы узнаёте о готовящемся налёте на печально известный и, вероятно, богатый пиратский корабль. Пара уходит в прыжок, а вы записываете координаты цели."},
-  {"alias":"event_SECRET_WORD_ABADOTH_c2_text","reason":"The second-person narration switches to an unintroduced first-person narrator. Keep the hopeful internal sentiment.","replacement":"Вы начинаете трудоёмкое полное сканирование системы. Хоть бы оно того стоило."},
-  {"alias":"event_SLUG_DISTRESS_MANTIS_c1_text","reason":"Weapons lock onto the Mantis ship, not directly onto individuals.","replacement":"Вы наводите оружие на корабль богомолов и вступаете в бой."},
-  {"alias":"event_SLUG_DISTRESS_MANTIS_text","reason":"Inanimate корабль requires который in this accusative construction, not которого.","replacement":"Похоже, сигнал бедствия идёт с корабля слизней, который застал в открытом космосе налётчик богомолов. На аварийной частоте вам передают: «Пожалуйс-с-ста, мы отдадим всё, только спас-с-сите нас-с-с!»"}
-]

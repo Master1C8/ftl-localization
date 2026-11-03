@@ -1,0 +1,1028 @@
+[
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[2]/text()",
+    "alias": "u00133",
+    "target": "Ma Fan",
+    "reason": "Ma Fan: romanized personal name; English source does not establish original Chinese characters."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[12]/text()",
+    "alias": "u00143",
+    "target": "Liu Jun",
+    "reason": "Liu Jun: retain supplied romanization rather than invent a Chinese given-name character."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[24]/text()",
+    "alias": "u00155",
+    "target": "Tai Yi",
+    "reason": "Tai Yi: romanized name has no source-established Chinese characters."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[25]/text()",
+    "alias": "u00156",
+    "target": "Junpeng",
+    "reason": "Junpeng: preserve source spelling rather than infer Chinese characters."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[29]/text()",
+    "alias": "u00160",
+    "target": "Tee Lek",
+    "reason": "Tee Lek: preserve the supplied personal-name spelling; original orthography is not established."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[2]/name[6]/text()",
+    "alias": "u00174",
+    "target": "Aki",
+    "reason": "Aki: preserve romanized name without inventing Japanese characters or a semantic name meaning."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[2]/name[13]/text()",
+    "alias": "u00181",
+    "target": "Xin Xin",
+    "reason": "Xin Xin: preserve supplied romanization rather than choose among unsupported Chinese homophones."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[3]/name[1]/text()",
+    "alias": "u00195",
+    "target": "Beth",
+    "reason": "Beth: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[3]/name[2]/text()",
+    "alias": "u00196",
+    "target": "Debbie",
+    "reason": "Debbie: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[3]/name[3]/text()",
+    "alias": "u00197",
+    "target": "Kara",
+    "reason": "Kara: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[1]/text()",
+    "alias": "u00198",
+    "target": "Alex Rigopulos",
+    "reason": "Alex Rigopulos: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[2]/@short",
+    "alias": "u00199",
+    "target": "Mort",
+    "reason": "Mort: explicitly retained Kickstarter contributor name/handle short display form from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[2]/text()",
+    "alias": "u00200",
+    "target": "Mortraven",
+    "reason": "Mortraven: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[3]/text()",
+    "alias": "u00201",
+    "target": "Notch",
+    "reason": "Notch: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[4]/text()",
+    "alias": "u00202",
+    "target": "Steven",
+    "reason": "Steven: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[5]/@short",
+    "alias": "u00203",
+    "target": "WaiShing",
+    "reason": "WaiShing: explicitly retained Kickstarter contributor name/handle short display form from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[5]/text()",
+    "alias": "u00204",
+    "target": "Wai-Shing",
+    "reason": "Wai-Shing: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[6]/text()",
+    "alias": "u00205",
+    "target": "Kadreal",
+    "reason": "Kadreal: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[7]/text()",
+    "alias": "u00206",
+    "target": "Starger",
+    "reason": "Starger: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[8]/text()",
+    "alias": "u00207",
+    "target": "Andrew Fenn",
+    "reason": "Andrew Fenn: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[9]/text()",
+    "alias": "u00208",
+    "target": "Mr Buga",
+    "reason": "Mr Buga: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[10]/text()",
+    "alias": "u00209",
+    "target": "Borman",
+    "reason": "Borman: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[11]/text()",
+    "alias": "u00210",
+    "target": "Scott Kletzkin",
+    "reason": "Scott Kletzkin: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[12]/text()",
+    "alias": "u00211",
+    "target": "Fleischy",
+    "reason": "Fleischy: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[13]/text()",
+    "alias": "u00212",
+    "target": "Joel",
+    "reason": "Joel: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[14]/text()",
+    "alias": "u00213",
+    "target": "Shelton",
+    "reason": "Shelton: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[15]/text()",
+    "alias": "u00214",
+    "target": "Tach",
+    "reason": "Tach: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[16]/text()",
+    "alias": "u00215",
+    "target": "Logan Johnson",
+    "reason": "Logan Johnson: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[17]/text()",
+    "alias": "u00216",
+    "target": "Enzo Martin",
+    "reason": "Enzo Martin: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[18]/text()",
+    "alias": "u00217",
+    "target": "Jax",
+    "reason": "Jax: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[19]/text()",
+    "alias": "u00218",
+    "target": "Jeff Baars",
+    "reason": "Jeff Baars: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[20]/text()",
+    "alias": "u00219",
+    "target": "Ohm",
+    "reason": "Ohm: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[21]/text()",
+    "alias": "u00220",
+    "target": "Ihlay Caris",
+    "reason": "Ihlay Caris: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[22]/text()",
+    "alias": "u00221",
+    "target": "Gumpo",
+    "reason": "Gumpo: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[23]/text()",
+    "alias": "u00222",
+    "target": "Zerimar",
+    "reason": "Zerimar: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[24]/text()",
+    "alias": "u00223",
+    "target": "Bomfy M",
+    "reason": "Bomfy M: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[25]/text()",
+    "alias": "u00224",
+    "target": "Nekose",
+    "reason": "Nekose: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[26]/text()",
+    "alias": "u00225",
+    "target": "Scoops",
+    "reason": "Scoops: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[27]/text()",
+    "alias": "u00226",
+    "target": "Remo",
+    "reason": "Remo: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[28]/text()",
+    "alias": "u00227",
+    "target": "Berko",
+    "reason": "Berko: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[29]/text()",
+    "alias": "u00228",
+    "target": "Jorlack",
+    "reason": "Jorlack: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[30]/text()",
+    "alias": "u00229",
+    "target": "Hassifa",
+    "reason": "Hassifa: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[31]/@short",
+    "alias": "u00230",
+    "target": "Magmar",
+    "reason": "Magmar: explicitly retained Kickstarter contributor name/handle short display form from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[31]/text()",
+    "alias": "u00231",
+    "target": "Magmaros",
+    "reason": "Magmaros: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[32]/text()",
+    "alias": "u00232",
+    "target": "Butters",
+    "reason": "Butters: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[33]/text()",
+    "alias": "u00233",
+    "target": "Josh Cubbin",
+    "reason": "Josh Cubbin: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[34]/text()",
+    "alias": "u00234",
+    "target": "Vitas Varnas",
+    "reason": "Vitas Varnas: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[35]/text()",
+    "alias": "u00235",
+    "target": "Monsvik",
+    "reason": "Monsvik: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[36]/text()",
+    "alias": "u00236",
+    "target": "Grozoly",
+    "reason": "Grozoly: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[37]/text()",
+    "alias": "u00237",
+    "target": "Sean O'Regan",
+    "reason": "Sean O'Regan: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[38]/text()",
+    "alias": "u00238",
+    "target": "Tom Banks",
+    "reason": "Tom Banks: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[39]/text()",
+    "alias": "u00239",
+    "target": "Nikmi",
+    "reason": "Nikmi: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[40]/text()",
+    "alias": "u00240",
+    "target": "Mullett",
+    "reason": "Mullett: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[41]/text()",
+    "alias": "u00241",
+    "target": "Vivimord",
+    "reason": "Vivimord: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[42]/text()",
+    "alias": "u00242",
+    "target": "Craig Dolan",
+    "reason": "Craig Dolan: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[43]/text()",
+    "alias": "u00243",
+    "target": "Dre Kozar",
+    "reason": "Dre Kozar: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[44]/text()",
+    "alias": "u00244",
+    "target": "Nick Lanng",
+    "reason": "Nick Lanng: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[45]/text()",
+    "alias": "u00245",
+    "target": "Giles",
+    "reason": "Giles: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[46]/text()",
+    "alias": "u00246",
+    "target": "CY Heng",
+    "reason": "CY Heng: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[47]/@short",
+    "alias": "u00247",
+    "target": "Narth",
+    "reason": "Narth: explicitly retained Kickstarter contributor name/handle short display form from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[47]/text()",
+    "alias": "u00248",
+    "target": "Narthollis",
+    "reason": "Narthollis: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[48]/@short",
+    "alias": "u00249",
+    "target": "Schultze",
+    "reason": "Schultze: explicitly retained Kickstarter contributor name/handle short display form from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[48]/text()",
+    "alias": "u00250",
+    "target": "Norwyn Schultze",
+    "reason": "Norwyn Schultze: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[49]/@short",
+    "alias": "u00251",
+    "target": "Chriz",
+    "reason": "Chriz: explicitly retained Kickstarter contributor name/handle short display form from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[49]/text()",
+    "alias": "u00252",
+    "target": "Christoph Z",
+    "reason": "Christoph Z: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[50]/text()",
+    "alias": "u00253",
+    "target": "Bruce Geryk",
+    "reason": "Bruce Geryk: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[51]/text()",
+    "alias": "u00254",
+    "target": "Chris Phillips",
+    "reason": "Chris Phillips: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[52]/text()",
+    "alias": "u00255",
+    "target": "Mikael Olofsson",
+    "reason": "Mikael Olofsson: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[53]/text()",
+    "alias": "u00256",
+    "target": "James Pomeroy",
+    "reason": "James Pomeroy: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[54]/text()",
+    "alias": "u00257",
+    "target": "Mike Weston",
+    "reason": "Mike Weston: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[55]/text()",
+    "alias": "u00258",
+    "target": "Jason Bovee",
+    "reason": "Jason Bovee: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[56]/text()",
+    "alias": "u00259",
+    "target": "Xemu",
+    "reason": "Xemu: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[57]/text()",
+    "alias": "u00260",
+    "target": "Nick Breckon",
+    "reason": "Nick Breckon: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[58]/text()",
+    "alias": "u00261",
+    "target": "Kapalka",
+    "reason": "Kapalka: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[59]/text()",
+    "alias": "u00262",
+    "target": "Stick",
+    "reason": "Stick: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[60]/text()",
+    "alias": "u00263",
+    "target": "Roper",
+    "reason": "Roper: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[61]/@short",
+    "alias": "u00264",
+    "target": "Frederic",
+    "reason": "Frederic: explicitly retained Kickstarter contributor name/handle short display form from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[61]/text()",
+    "alias": "u00265",
+    "target": "Frederick",
+    "reason": "Frederick: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[62]/text()",
+    "alias": "u00266",
+    "target": "Henrik Aasted",
+    "reason": "Henrik Aasted: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[63]/text()",
+    "alias": "u00267",
+    "target": "Firedihm",
+    "reason": "Firedihm: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[64]/text()",
+    "alias": "u00268",
+    "target": "Triko",
+    "reason": "Triko: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[65]/@short",
+    "alias": "u00269",
+    "target": "Mara",
+    "reason": "Mara: explicitly retained Kickstarter contributor name/handle short display form from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[65]/text()",
+    "alias": "u00270",
+    "target": "Maradine",
+    "reason": "Maradine: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[66]/@short",
+    "alias": "u00271",
+    "target": "Swamps",
+    "reason": "Swamps: explicitly retained Kickstarter contributor name/handle short display form from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[66]/text()",
+    "alias": "u00272",
+    "target": "Swampson",
+    "reason": "Swampson: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[67]/text()",
+    "alias": "u00273",
+    "target": "Arries",
+    "reason": "Arries: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[68]/text()",
+    "alias": "u00274",
+    "target": "Elnubnub",
+    "reason": "Elnubnub: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[69]/text()",
+    "alias": "u00275",
+    "target": "Ken",
+    "reason": "Ken: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[70]/text()",
+    "alias": "u00276",
+    "target": "Randy Walker",
+    "reason": "Randy Walker: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[71]/text()",
+    "alias": "u00277",
+    "target": "Declan",
+    "reason": "Declan: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[72]/text()",
+    "alias": "u00278",
+    "target": "Luaan Ti",
+    "reason": "Luaan Ti: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[73]/text()",
+    "alias": "u00279",
+    "target": "Kirkner",
+    "reason": "Kirkner: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[74]/text()",
+    "alias": "u00280",
+    "target": "Lombard",
+    "reason": "Lombard: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[75]/text()",
+    "alias": "u00281",
+    "target": "Feras",
+    "reason": "Feras: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[76]/text()",
+    "alias": "u00282",
+    "target": "Yeoz",
+    "reason": "Yeoz: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[77]/text()",
+    "alias": "u00283",
+    "target": "Ryan Maniscalco",
+    "reason": "Ryan Maniscalco: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[78]/text()",
+    "alias": "u00284",
+    "target": "GM Faux",
+    "reason": "GM Faux: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[79]/text()",
+    "alias": "u00285",
+    "target": "O. Williams",
+    "reason": "O. Williams: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[80]/text()",
+    "alias": "u00286",
+    "target": "Yevon Si",
+    "reason": "Yevon Si: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[81]/text()",
+    "alias": "u00287",
+    "target": "Johnny Maloney",
+    "reason": "Johnny Maloney: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[82]/text()",
+    "alias": "u00288",
+    "target": "Will",
+    "reason": "Will: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[83]/text()",
+    "alias": "u00289",
+    "target": "Maxwell",
+    "reason": "Maxwell: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[84]/text()",
+    "alias": "u00290",
+    "target": "Thomas Bloch",
+    "reason": "Thomas Bloch: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[85]/text()",
+    "alias": "u00291",
+    "target": "Rynhart",
+    "reason": "Rynhart: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[86]/text()",
+    "alias": "u00292",
+    "target": "Cremity",
+    "reason": "Cremity: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[87]/text()",
+    "alias": "u00293",
+    "target": "AJ Hager",
+    "reason": "AJ Hager: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[88]/text()",
+    "alias": "u00294",
+    "target": "Stephen Eckman",
+    "reason": "Stephen Eckman: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[89]/text()",
+    "alias": "u00295",
+    "target": "Jan Magne",
+    "reason": "Jan Magne: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[90]/text()",
+    "alias": "u00296",
+    "target": "Jack Shirai",
+    "reason": "Jack Shirai: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[91]/text()",
+    "alias": "u00297",
+    "target": "Julian Rafn",
+    "reason": "Julian Rafn: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[92]/text()",
+    "alias": "u00298",
+    "target": "Markand",
+    "reason": "Markand: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[93]/text()",
+    "alias": "u00299",
+    "target": "Steven Dengler",
+    "reason": "Steven Dengler: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[94]/text()",
+    "alias": "u00300",
+    "target": "Nelis",
+    "reason": "Nelis: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[95]/text()",
+    "alias": "u00301",
+    "target": "Chris Malott",
+    "reason": "Chris Malott: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[96]/text()",
+    "alias": "u00302",
+    "target": "Davion",
+    "reason": "Davion: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[97]/text()",
+    "alias": "u00303",
+    "target": "Jon Caldwell",
+    "reason": "Jon Caldwell: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[98]/text()",
+    "alias": "u00304",
+    "target": "Kusy",
+    "reason": "Kusy: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[99]/text()",
+    "alias": "u00305",
+    "target": "Lagardi",
+    "reason": "Lagardi: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[100]/text()",
+    "alias": "u00306",
+    "target": "Vincent",
+    "reason": "Vincent: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[101]/text()",
+    "alias": "u00307",
+    "target": "Kevin Fish",
+    "reason": "Kevin Fish: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[102]/text()",
+    "alias": "u00308",
+    "target": "Turing",
+    "reason": "Turing: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[103]/text()",
+    "alias": "u00309",
+    "target": "Stelly",
+    "reason": "Stelly: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[104]/text()",
+    "alias": "u00310",
+    "target": "Teldarin",
+    "reason": "Teldarin: explicitly retained Kickstarter contributor name/handle from English nameList 3/4; preserve credited spelling, not a descriptive label."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[336]/text()",
+    "alias": "ship_PLAYER_SHIP_STEALTH_2_name",
+    "target": "DA-SR 12",
+    "reason": "DA-SR 12 is a stylized ship designation; preserving exact Latin letters, hyphen and numeric suffix preserves the reference."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[340]/text()",
+    "alias": "ship_PLAYER_SHIP_STEALTH_3_name",
+    "target": "Simo-H",
+    "reason": "Simo-H is a stylized proper ship name/reference; do not expand or invent Chinese source characters."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[1]/text()",
+    "alias": "bullet",
+    "target": "-\\1",
+    "reason": "Display bullet prefix and the single numbered value placeholder only; no English wording exists."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[258]/text()",
+    "alias": "stats_ranking",
+    "target": "#\\1",
+    "reason": "Ranking marker # and numbered value only; localized value is supplied by the consumer."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[297]/text()",
+    "alias": "shipselect_type_suffix",
+    "target": " \\1",
+    "reason": "Intentional leading-space suffix with a single runtime value; retaining the delimiter is required."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[677]/text()",
+    "alias": "combat_skill_infobox",
+    "target": "\\1",
+    "reason": "Only the runtime substitution slot is present; there is no surrounding English prose to translate."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[678]/text()",
+    "alias": "repair_skill_infobox",
+    "target": "\\1",
+    "reason": "Only the runtime substitution slot is present; there is no surrounding English prose to translate."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[194]/text()",
+    "alias": "keycap_f1",
+    "target": "F1",
+    "reason": "F1 identifies physical function key 1, not English prose."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[195]/text()",
+    "alias": "keycap_f2",
+    "target": "F2",
+    "reason": "F2 identifies physical function key 2, not English prose."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[196]/text()",
+    "alias": "keycap_f3",
+    "target": "F3",
+    "reason": "F3 identifies physical function key 3, not English prose."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[197]/text()",
+    "alias": "keycap_f4",
+    "target": "F4",
+    "reason": "F4 identifies physical function key 4, not English prose."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[198]/text()",
+    "alias": "keycap_f5",
+    "target": "F5",
+    "reason": "F5 identifies physical function key 5, not English prose."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[199]/text()",
+    "alias": "keycap_f6",
+    "target": "F6",
+    "reason": "F6 identifies physical function key 6, not English prose."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[200]/text()",
+    "alias": "keycap_f7",
+    "target": "F7",
+    "reason": "F7 identifies physical function key 7, not English prose."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[201]/text()",
+    "alias": "keycap_f8",
+    "target": "F8",
+    "reason": "F8 identifies physical function key 8, not English prose."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[202]/text()",
+    "alias": "keycap_f9",
+    "target": "F9",
+    "reason": "F9 identifies physical function key 9, not English prose."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[203]/text()",
+    "alias": "keycap_f10",
+    "target": "F10",
+    "reason": "F10 identifies physical function key 10, not English prose."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[204]/text()",
+    "alias": "keycap_f11",
+    "target": "F11",
+    "reason": "F11 identifies physical function key 11, not English prose."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[205]/text()",
+    "alias": "keycap_f12",
+    "target": "F12",
+    "reason": "F12 identifies physical function key 12, not English prose."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[206]/text()",
+    "alias": "keycap_f13",
+    "target": "F13",
+    "reason": "F13 identifies physical function key 13, not English prose."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[207]/text()",
+    "alias": "keycap_f14",
+    "target": "F14",
+    "reason": "F14 identifies physical function key 14, not English prose."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[208]/text()",
+    "alias": "keycap_f15",
+    "target": "F15",
+    "reason": "F15 identifies physical function key 15, not English prose."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[352]/text()",
+    "alias": "typebutton_a",
+    "target": "A",
+    "reason": "Layout A button identity; actual XML requests a single character."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[353]/text()",
+    "alias": "typebutton_b",
+    "target": "B",
+    "reason": "Layout B button identity; actual XML requests a single character."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[354]/text()",
+    "alias": "typebutton_c",
+    "target": "C",
+    "reason": "Layout C button identity; actual XML requests a single character."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[875]/text()",
+    "alias": "subset_games",
+    "target": "subset games",
+    "reason": "Studio brand subset games retains its credited spelling."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[879]/text()",
+    "alias": "andrew_church",
+    "target": "Andrew Church",
+    "reason": "Programming credit: retain Andrew Church as supplied."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[881]/text()",
+    "alias": "ben_prunty",
+    "target": "Ben Prunty",
+    "reason": "Music and sound credit: retain Ben Prunty as supplied."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[883]/text()",
+    "alias": "tom_jubert",
+    "target": "Tom Jubert",
+    "reason": "Writing credit: retain Tom Jubert as supplied."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[885]/text()",
+    "alias": "chris_a",
+    "target": "Chris Avellone",
+    "reason": "Advanced Edition guest-writer credit: retain Chris Avellone as supplied."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[887]/text()",
+    "alias": "bryan_ma",
+    "target": "Bryan Ma",
+    "reason": "Art/design credit: retain Bryan Ma as supplied."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[889]/text()",
+    "alias": "alison_w",
+    "target": "Alison Waller",
+    "reason": "Editing/design credit: retain Alison Waller as supplied."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[894]/text()",
+    "alias": "credits_loc_project_names",
+    "target": "Vladimir Konoplitsky, Alexander Skakovsky",
+    "reason": "Project coordination credit: retain both personal names exactly."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[896]/text()",
+    "alias": "credits_loc_fr_names",
+    "target": "Eric Holweck, Bérangère Holweck, Guillaume Pelletier",
+    "reason": "French-version credit: retain all three names, including Bérangère’s accent."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[898]/text()",
+    "alias": "credits_loc_it_names",
+    "target": "Alain Dellepiane, Fabio Bortolotti, Lorenzo Bertolucci, Matteo Scarabelli",
+    "reason": "Italian-version credit: retain all four personal names exactly."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[900]/text()",
+    "alias": "credits_loc_de_names",
+    "target": "Ulrich Onken, Constanze Vogl, Roland Strube",
+    "reason": "German-version credit: retain all three personal names exactly."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[902]/text()",
+    "alias": "credits_loc_es_names",
+    "target": "Alba Calvo, Ramón Méndez, Juan Ramón Acedo, Fernando Moreiras",
+    "reason": "Spanish-version credit: retain all four names and their accents exactly."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[904]/text()",
+    "alias": "credits_loc_pl_names",
+    "target": "Andrzej Wróblewski, Marcin Serkies, Maciej Kowalik",
+    "reason": "Polish-version credit: retain all three personal names and diacritics exactly."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[906]/text()",
+    "alias": "credits_loc_pt_BR_names",
+    "target": "Bruno Dias, Caio Uliana, Diego Perez, Thierry Banhete",
+    "reason": "Brazilian Portuguese-version credit: retain all four personal names exactly."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[908]/text()",
+    "alias": "credits_loc_ru_names",
+    "target": "Alexander Skakovsky, Vladimir Emyshev, Mikhail Shvyryaev, Dmitry Usov, Irina Nechaeva",
+    "reason": "English-source Russian-version credit: retain all five personal names exactly; this is not borrowed translated content."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[910]/text()",
+    "alias": "credits_loc_ja_84",
+    "target": "8-4, Ltd.",
+    "reason": "Japanese-localization company credit: 8-4, Ltd. is its corporate name."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[911]/text()",
+    "alias": "credits_loc_ja_names",
+    "target": "Kimitaka Ogawa, Hiroyuki Matsushita, Dermot Creegan, Graeme Howard, John Ricciardi",
+    "reason": "Japanese-version credit: retain all five personal names exactly."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[917]/text()",
+    "alias": "rapidxml",
+    "target": "RapidXML (c) 2006, 2007 Marcin Kalicinski",
+    "reason": "RapidXML library copyright notice consists of project name, copyright symbol/dates and author Marcin Kalicinski; preserve attribution exactly."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[963]/text()",
+    "alias": "window_title",
+    "target": "FTL: Faster Than Light",
+    "reason": "Exact game title FTL: Faster Than Light, used as window title."
+  },
+  {
+    "id": "data/text_events.xml#/FTL[1]/text[1626]/text()",
+    "alias": "text_FUEL_TRADER_TEXT_LIST_5",
+    "retainedLiteral": "YT-1300",
+    "reason": "Exact freighter model designation in the English source; preserve its letters, digits and hyphen rather than interpret it as prose."
+  },
+  {
+    "id": "data/text_events.xml#/FTL[1]/text[1882]/text()",
+    "alias": "text_NEBULA_MANTIS_FIGHT_4",
+    "retainedLiteral": "Urggghtnag",
+    "reason": "Source clan proper name without an approved Traditional Chinese spelling or source pronunciation; preserve exact Latin spelling instead of inventing characters or an unsupported pronunciation."
+  },
+  {
+    "id": "data/text_events.xml#/FTL[1]/text[1727]/text()",
+    "alias": "text_MANTIS_FIGHT_20",
+    "retainedLiteral": "Kaaazthwak",
+    "reason": "Owner explicitly required Latin spelling and no inferred gender. Both third-person self-references retain Kaaazthwak."
+  },
+  {
+    "id": "data/text_events.xml#/FTL[1]/text[1478]/text()",
+    "alias": "event_FUEL_OFF_ENGI_DUBIOUS_LIST_1_text",
+    "retainedLiteral": "I/O",
+    "reason": "Standard input/output diagnostic abbreviation retained within fully translated visible diagnostic speech. Federation and void display meanings translated; no controls or comparison operands edited."
+  }
+]

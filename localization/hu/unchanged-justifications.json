@@ -1,0 +1,2148 @@
+{
+  "locale": "hu",
+  "stage": "Special preparation and ordinary immediate author editing; not full semantic audit",
+  "glossarySha256": "83acdefc2d5d10b4ef6c05b0308f88258fcd6eeb9932a0d2b3d8bddaff06ba84",
+  "rows": [
+    {
+      "id": "data/blueprints.xml#/FTL[1]/weaponBlueprint[1]/desc[1]/text()",
+      "alias": "u00005",
+      "source": "ssss",
+      "target": "ssss",
+      "sourceSha256": "28e51044f4a9cbae2bbd3d8a9d8c902ad1455d42208277ac4a913b003038a3dc",
+      "targetSha256": "28e51044f4a9cbae2bbd3d8a9d8c902ad1455d42208277ac4a913b003038a3dc",
+      "reason": "The exact visible 'ssss' is opaque diagnostic placeholder content in ARTILLERY_BOSS_1, not an English lexical instruction. Retain its original diagnostic spelling; keep its display ID despite NOLOC.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/blueprints.xml#/FTL[1]/weaponBlueprint[1]/tooltip[1]/text()",
+      "alias": "u00006",
+      "source": "Fsss",
+      "target": "Fsss",
+      "sourceSha256": "375373fd0a03b6245ed580951e4eb1ec5ce086bf13db939e0ba859799a8f05be",
+      "targetSha256": "375373fd0a03b6245ed580951e4eb1ec5ce086bf13db939e0ba859799a8f05be",
+      "reason": "The exact visible 'Fsss' is opaque diagnostic placeholder content in ARTILLERY_BOSS_1, not an English lexical instruction. Retain its original diagnostic spelling; keep its display ID despite NOLOC.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/events_pirate.xml#/FTL[1]/textList[7]/text[1]/text()",
+      "alias": "u00093",
+      "source": "SSSSSSSSSSSSSSSSS",
+      "target": "SSSSSSSSSSSSSSSSS",
+      "sourceSha256": "e98a3f3f3f1d2eaeff569c766047917b1a4f605e49ab07b528de309485a2d17e",
+      "targetSha256": "e98a3f3f3f1d2eaeff569c766047917b1a4f605e49ab07b528de309485a2d17e",
+      "reason": "The exact visible hiss-only string is the legacy BOARDERS_PIRATE text-list entry. Preserve its sibilant sound and exact length; reachability is unknown. It is not a lookup key.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[1]/text()",
+      "alias": "u00132",
+      "source": "Kirby",
+      "target": "Kirby",
+      "sourceSha256": "9415a6f0a2e52615770c2dfabac4e70ad371acc032590dd764e9dc73b549d617",
+      "targetSha256": "9415a6f0a2e52615770c2dfabac4e70ad371acc032590dd764e9dc73b549d617",
+      "reason": "'Kirby' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[2]/text()",
+      "alias": "u00133",
+      "source": "Ma Fan",
+      "target": "Ma Fan",
+      "sourceSha256": "fae51119c0f57aaaf1f720191d825eb807cc7a0f24659c1d393b39ecead47d11",
+      "targetSha256": "fae51119c0f57aaaf1f720191d825eb807cc7a0f24659c1d393b39ecead47d11",
+      "reason": "'Ma Fan' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[3]/text()",
+      "alias": "u00134",
+      "source": "Jon",
+      "target": "Jon",
+      "sourceSha256": "5f39b51ae9a4dacbb8d9538229d726bfb7e1a03633e37d64598c32989a8c1277",
+      "targetSha256": "5f39b51ae9a4dacbb8d9538229d726bfb7e1a03633e37d64598c32989a8c1277",
+      "reason": "'Jon' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[4]/text()",
+      "alias": "u00135",
+      "source": "Bjorn",
+      "target": "Bjorn",
+      "sourceSha256": "a09834ca0dbec5adaaf55ba15fe35e1884b8889acaf4829c45f68967a78ab98b",
+      "targetSha256": "a09834ca0dbec5adaaf55ba15fe35e1884b8889acaf4829c45f68967a78ab98b",
+      "reason": "'Bjorn' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[5]/text()",
+      "alias": "u00136",
+      "source": "Justin",
+      "target": "Justin",
+      "sourceSha256": "46df21c3bf897655ba14e556391adf6a78fc3c5cc681d883be97de47456488ed",
+      "targetSha256": "46df21c3bf897655ba14e556391adf6a78fc3c5cc681d883be97de47456488ed",
+      "reason": "'Justin' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[6]/text()",
+      "alias": "u00137",
+      "source": "Matt",
+      "target": "Matt",
+      "sourceSha256": "84a4b19e19aa4e2a562ae0286b1e188ef4f4f9a98a92b8730d20a1e0f2882523",
+      "targetSha256": "84a4b19e19aa4e2a562ae0286b1e188ef4f4f9a98a92b8730d20a1e0f2882523",
+      "reason": "'Matt' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[7]/text()",
+      "alias": "u00138",
+      "source": "Oni",
+      "target": "Oni",
+      "sourceSha256": "6147f60498bb2f3f1c632ec7737aab375d2192789cd76c0b057883c69296d0e5",
+      "targetSha256": "6147f60498bb2f3f1c632ec7737aab375d2192789cd76c0b057883c69296d0e5",
+      "reason": "'Oni' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[8]/text()",
+      "alias": "u00139",
+      "source": "Jack",
+      "target": "Jack",
+      "sourceSha256": "b5fd03dd91df1cfbd2f19c115d24d58bbda01a23fb01924bb78b2cc14f7ff1cb",
+      "targetSha256": "b5fd03dd91df1cfbd2f19c115d24d58bbda01a23fb01924bb78b2cc14f7ff1cb",
+      "reason": "'Jack' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[9]/text()",
+      "alias": "u00140",
+      "source": "Markus",
+      "target": "Markus",
+      "sourceSha256": "f00b1896cf1c0569b9bdcfdde4ed948a266bae9707b3567240211efc8ffc06a0",
+      "targetSha256": "f00b1896cf1c0569b9bdcfdde4ed948a266bae9707b3567240211efc8ffc06a0",
+      "reason": "'Markus' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[10]/text()",
+      "alias": "u00141",
+      "source": "Adnan",
+      "target": "Adnan",
+      "sourceSha256": "6b19e806f1f05d012841bb587444074e56802a2e9df28cffcf7e8651607145a8",
+      "targetSha256": "6b19e806f1f05d012841bb587444074e56802a2e9df28cffcf7e8651607145a8",
+      "reason": "'Adnan' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[11]/text()",
+      "alias": "u00142",
+      "source": "Hector",
+      "target": "Hector",
+      "sourceSha256": "2f7456a98b84e527f9a49c5f6db57aaf13b87d72b7e2cb1644365254642b8f9f",
+      "targetSha256": "2f7456a98b84e527f9a49c5f6db57aaf13b87d72b7e2cb1644365254642b8f9f",
+      "reason": "'Hector' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[12]/text()",
+      "alias": "u00143",
+      "source": "Liu Jun",
+      "target": "Liu Jun",
+      "sourceSha256": "6115da7accbb11de24d38e8f73e99eff59cc4a88b258be06b7c7a17158692310",
+      "targetSha256": "6115da7accbb11de24d38e8f73e99eff59cc4a88b258be06b7c7a17158692310",
+      "reason": "'Liu Jun' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[13]/text()",
+      "alias": "u00144",
+      "source": "Jose",
+      "target": "Jose",
+      "sourceSha256": "ae978aa10c628b27427ff2615ad925abdf4171fc7b4d1f7067bd35b23960d371",
+      "targetSha256": "ae978aa10c628b27427ff2615ad925abdf4171fc7b4d1f7067bd35b23960d371",
+      "reason": "'Jose' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[14]/text()",
+      "alias": "u00145",
+      "source": "Liam",
+      "target": "Liam",
+      "sourceSha256": "2c7b6821719d1bcebf550baaea32f9856c356b6b91e0303281d2e641ca91ed3b",
+      "targetSha256": "2c7b6821719d1bcebf550baaea32f9856c356b6b91e0303281d2e641ca91ed3b",
+      "reason": "'Liam' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[15]/text()",
+      "alias": "u00146",
+      "source": "Eoin",
+      "target": "Eoin",
+      "sourceSha256": "068b525cc8cebb28ec7f75c1814c9f9725ccb7a76e6f149049603f504ca5b668",
+      "targetSha256": "068b525cc8cebb28ec7f75c1814c9f9725ccb7a76e6f149049603f504ca5b668",
+      "reason": "'Eoin' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[16]/text()",
+      "alias": "u00147",
+      "source": "Markel",
+      "target": "Markel",
+      "sourceSha256": "e175e69a8312a66a7011c1dccfc2cf69823bc2c52f58ca516f60698f02daa1d6",
+      "targetSha256": "e175e69a8312a66a7011c1dccfc2cf69823bc2c52f58ca516f60698f02daa1d6",
+      "reason": "'Markel' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[17]/text()",
+      "alias": "u00148",
+      "source": "Nathan",
+      "target": "Nathan",
+      "sourceSha256": "9770c8d8bf2f05a2803df9e56aa2ca3218f65c203b4bf21b348563d8ee7ac66f",
+      "targetSha256": "9770c8d8bf2f05a2803df9e56aa2ca3218f65c203b4bf21b348563d8ee7ac66f",
+      "reason": "'Nathan' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[18]/text()",
+      "alias": "u00149",
+      "source": "Tomas",
+      "target": "Tomas",
+      "sourceSha256": "86c496b088a575d69a92159ee06bfb4dec33d649a5b4433d2c8c95f403a67d69",
+      "targetSha256": "86c496b088a575d69a92159ee06bfb4dec33d649a5b4433d2c8c95f403a67d69",
+      "reason": "'Tomas' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[19]/text()",
+      "alias": "u00150",
+      "source": "Filip",
+      "target": "Filip",
+      "sourceSha256": "ba72125deedd9001ec066ab49fd4f837bd3d2fd0d182b4245035359b9b49d652",
+      "targetSha256": "ba72125deedd9001ec066ab49fd4f837bd3d2fd0d182b4245035359b9b49d652",
+      "reason": "'Filip' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[20]/text()",
+      "alias": "u00151",
+      "source": "Nikola",
+      "target": "Nikola",
+      "sourceSha256": "42dfb4ef6c59dde75a7f3afbd84932f09690367b7c30b7a75aecfadf48d683ba",
+      "targetSha256": "42dfb4ef6c59dde75a7f3afbd84932f09690367b7c30b7a75aecfadf48d683ba",
+      "reason": "'Nikola' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[21]/text()",
+      "alias": "u00152",
+      "source": "Maxim",
+      "target": "Maxim",
+      "sourceSha256": "36d4c41c6103bc2b975df19062a2473363445432c17b296d4cf9c4510961e3d5",
+      "targetSha256": "36d4c41c6103bc2b975df19062a2473363445432c17b296d4cf9c4510961e3d5",
+      "reason": "'Maxim' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[22]/text()",
+      "alias": "u00153",
+      "source": "Artyom",
+      "target": "Artyom",
+      "sourceSha256": "8c525207785e8de5f9c8f9a8badd3173e9dec618769368ee1203c38cbed9cfcd",
+      "targetSha256": "8c525207785e8de5f9c8f9a8badd3173e9dec618769368ee1203c38cbed9cfcd",
+      "reason": "'Artyom' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[23]/text()",
+      "alias": "u00154",
+      "source": "Mikhail",
+      "target": "Mikhail",
+      "sourceSha256": "3f2db9a5d690c31e01fd7748766c0e870e15447a32839ea13996d8b9896dd20d",
+      "targetSha256": "3f2db9a5d690c31e01fd7748766c0e870e15447a32839ea13996d8b9896dd20d",
+      "reason": "'Mikhail' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[24]/text()",
+      "alias": "u00155",
+      "source": "Tai Yi",
+      "target": "Tai Yi",
+      "sourceSha256": "503e4299bb31914eb05e577703748422de42499f33683d458555ef328bbc2fdd",
+      "targetSha256": "503e4299bb31914eb05e577703748422de42499f33683d458555ef328bbc2fdd",
+      "reason": "'Tai Yi' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[25]/text()",
+      "alias": "u00156",
+      "source": "Junpeng",
+      "target": "Junpeng",
+      "sourceSha256": "5f99800519e5b46f4b50b38daea26d8a3f0a2b249739d112232b6c536add9d6e",
+      "targetSha256": "5f99800519e5b46f4b50b38daea26d8a3f0a2b249739d112232b6c536add9d6e",
+      "reason": "'Junpeng' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[26]/text()",
+      "alias": "u00157",
+      "source": "Steven",
+      "target": "Steven",
+      "sourceSha256": "8360721f93d2e7e21a8f4201f3515ec089bb2a95148d8a1aca453442c98484ca",
+      "targetSha256": "8360721f93d2e7e21a8f4201f3515ec089bb2a95148d8a1aca453442c98484ca",
+      "reason": "'Steven' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[27]/text()",
+      "alias": "u00158",
+      "source": "Ferry",
+      "target": "Ferry",
+      "sourceSha256": "be3152d00da37fd330a5087d07d48ed049eb7afe245ffa859c0347b9ccb083f7",
+      "targetSha256": "be3152d00da37fd330a5087d07d48ed049eb7afe245ffa859c0347b9ccb083f7",
+      "reason": "'Ferry' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[28]/text()",
+      "alias": "u00159",
+      "source": "Sem",
+      "target": "Sem",
+      "sourceSha256": "9c09740b8de3ff7938bd13bb559f1ed3d44e33230f36387deb8846d6559ba445",
+      "targetSha256": "9c09740b8de3ff7938bd13bb559f1ed3d44e33230f36387deb8846d6559ba445",
+      "reason": "'Sem' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[29]/text()",
+      "alias": "u00160",
+      "source": "Tee Lek",
+      "target": "Tee Lek",
+      "sourceSha256": "1b47a1c9eae2e19b378b95ea9e60a3c81b40248b0bee64ba178126d2321bfaaf",
+      "targetSha256": "1b47a1c9eae2e19b378b95ea9e60a3c81b40248b0bee64ba178126d2321bfaaf",
+      "reason": "'Tee Lek' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[30]/text()",
+      "alias": "u00161",
+      "source": "Matthieu",
+      "target": "Matthieu",
+      "sourceSha256": "a2b48b51d07f52ee9d7d8f2a74a6c61895b17870a1badfc27ee50039a9776fa9",
+      "targetSha256": "a2b48b51d07f52ee9d7d8f2a74a6c61895b17870a1badfc27ee50039a9776fa9",
+      "reason": "'Matthieu' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[31]/text()",
+      "alias": "u00162",
+      "source": "King",
+      "target": "King",
+      "sourceSha256": "13166b63aaa73022433839e2a56117c9d04bc638877b53f945c06c4f665e159d",
+      "targetSha256": "13166b63aaa73022433839e2a56117c9d04bc638877b53f945c06c4f665e159d",
+      "reason": "'King' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[32]/text()",
+      "alias": "u00163",
+      "source": "Graffin",
+      "target": "Graffin",
+      "sourceSha256": "d90675f83e6bc413775613cce7903a86560bde0dbb3f61ed583d1f5296157746",
+      "targetSha256": "d90675f83e6bc413775613cce7903a86560bde0dbb3f61ed583d1f5296157746",
+      "reason": "'Graffin' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[33]/text()",
+      "alias": "u00164",
+      "source": "Hutz",
+      "target": "Hutz",
+      "sourceSha256": "46ed8b02bde01982504090b1cb1b518f1854d9764793cdfbfd56ae86b2c6cd1e",
+      "targetSha256": "46ed8b02bde01982504090b1cb1b518f1854d9764793cdfbfd56ae86b2c6cd1e",
+      "reason": "'Hutz' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[34]/text()",
+      "alias": "u00165",
+      "source": "Atreyu",
+      "target": "Atreyu",
+      "sourceSha256": "82b1326edfcc48aa8a061b36554c6c26aa322ddece4ad30bcccd4615270b31d7",
+      "targetSha256": "82b1326edfcc48aa8a061b36554c6c26aa322ddece4ad30bcccd4615270b31d7",
+      "reason": "'Atreyu' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[35]/text()",
+      "alias": "u00166",
+      "source": "Bryan",
+      "target": "Bryan",
+      "sourceSha256": "674c1f08fac053e604366eb24f2123568e367479301d4dd14e6109ca85abda1b",
+      "targetSha256": "674c1f08fac053e604366eb24f2123568e367479301d4dd14e6109ca85abda1b",
+      "reason": "'Bryan' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[36]/text()",
+      "alias": "u00167",
+      "source": "Zas",
+      "target": "Zas",
+      "sourceSha256": "69293255a8e0b0cfd9ae0cdc054a6576c1a5e9e46c552c7cdacc0d6d4802c7ac",
+      "targetSha256": "69293255a8e0b0cfd9ae0cdc054a6576c1a5e9e46c552c7cdacc0d6d4802c7ac",
+      "reason": "'Zas' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[1]/name[37]/text()",
+      "alias": "u00168",
+      "source": "Bigby",
+      "target": "Bigby",
+      "sourceSha256": "1eac3cdd25454c147c2b9f2d3dbe8a7e265a4d06fe463197621a94bd84631787",
+      "targetSha256": "1eac3cdd25454c147c2b9f2d3dbe8a7e265a4d06fe463197621a94bd84631787",
+      "reason": "'Bigby' is an individual personal/backer name in the English human male roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[1]/text()",
+      "alias": "u00169",
+      "source": "T'ten",
+      "target": "T'ten",
+      "sourceSha256": "68f32dcf247730d22aa756d196d2adfe563f2ba8a82ef2c6e502698131e239ed",
+      "targetSha256": "68f32dcf247730d22aa756d196d2adfe563f2ba8a82ef2c6e502698131e239ed",
+      "reason": "\"T'ten\" is an individual personal/backer name in the English human female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[2]/text()",
+      "alias": "u00170",
+      "source": "Layla",
+      "target": "Layla",
+      "sourceSha256": "3f65cd3b48939db33a9291a9b592b05b452c878c9d287966fbfe06d39ea215fd",
+      "targetSha256": "3f65cd3b48939db33a9291a9b592b05b452c878c9d287966fbfe06d39ea215fd",
+      "reason": "'Layla' is an individual personal/backer name in the English human female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[3]/text()",
+      "alias": "u00171",
+      "source": "Jill",
+      "target": "Jill",
+      "sourceSha256": "c649a38986ad94059e9a471f5e82d23c9c5f3ba5b261f3467eccccaa8db5277e",
+      "targetSha256": "c649a38986ad94059e9a471f5e82d23c9c5f3ba5b261f3467eccccaa8db5277e",
+      "reason": "'Jill' is an individual personal/backer name in the English human female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[4]/text()",
+      "alias": "u00172",
+      "source": "Alison",
+      "target": "Alison",
+      "sourceSha256": "de0fb64d8ded93b920c86188c71137670e28a852904c8985389488e04905f20b",
+      "targetSha256": "de0fb64d8ded93b920c86188c71137670e28a852904c8985389488e04905f20b",
+      "reason": "'Alison' is an individual personal/backer name in the English human female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[5]/text()",
+      "alias": "u00173",
+      "source": "Lexie",
+      "target": "Lexie",
+      "sourceSha256": "362c2c28402e086d17380e20b3161dccfc39be3104d2bcc39552364b38479bdc",
+      "targetSha256": "362c2c28402e086d17380e20b3161dccfc39be3104d2bcc39552364b38479bdc",
+      "reason": "'Lexie' is an individual personal/backer name in the English human female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[6]/text()",
+      "alias": "u00174",
+      "source": "Aki",
+      "target": "Aki",
+      "sourceSha256": "0edfbec00848d74d77015fe2ba68b91cfbb4ce56e87bb5f891e3605af24269a9",
+      "targetSha256": "0edfbec00848d74d77015fe2ba68b91cfbb4ce56e87bb5f891e3605af24269a9",
+      "reason": "'Aki' is an individual personal/backer name in the English human female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[7]/text()",
+      "alias": "u00175",
+      "source": "Maria",
+      "target": "Maria",
+      "sourceSha256": "9ff18ebe7449349f358e3af0b57cf7a032c1c6b2272cb2656ff85eb112232f16",
+      "targetSha256": "9ff18ebe7449349f358e3af0b57cf7a032c1c6b2272cb2656ff85eb112232f16",
+      "reason": "'Maria' is an individual personal/backer name in the English human female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[8]/text()",
+      "alias": "u00176",
+      "source": "Lauren",
+      "target": "Lauren",
+      "sourceSha256": "093de0b0eeb1edce1def56262d4775111263d9a0a36bb4a1dc56c39301700fc4",
+      "targetSha256": "093de0b0eeb1edce1def56262d4775111263d9a0a36bb4a1dc56c39301700fc4",
+      "reason": "'Lauren' is an individual personal/backer name in the English human female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[9]/text()",
+      "alias": "u00177",
+      "source": "Elizabeth",
+      "target": "Elizabeth",
+      "sourceSha256": "248715109e6a2d0c23343a5dda82be162326e4715ec69bb8f24755848739d910",
+      "targetSha256": "248715109e6a2d0c23343a5dda82be162326e4715ec69bb8f24755848739d910",
+      "reason": "'Elizabeth' is an individual personal/backer name in the English human female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[10]/text()",
+      "alias": "u00178",
+      "source": "Nazia",
+      "target": "Nazia",
+      "sourceSha256": "9d71857ef0d072810b7f49f182d3e02738f48edbd5e1499b508d34209b021ee7",
+      "targetSha256": "9d71857ef0d072810b7f49f182d3e02738f48edbd5e1499b508d34209b021ee7",
+      "reason": "'Nazia' is an individual personal/backer name in the English human female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[11]/text()",
+      "alias": "u00179",
+      "source": "Emily",
+      "target": "Emily",
+      "sourceSha256": "048a2730d09826f3ea1008af47bd8f1209c0eeb3a3a2ef7d2531bd053ea1eebc",
+      "targetSha256": "048a2730d09826f3ea1008af47bd8f1209c0eeb3a3a2ef7d2531bd053ea1eebc",
+      "reason": "'Emily' is an individual personal/backer name in the English human female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[12]/text()",
+      "alias": "u00180",
+      "source": "Willow",
+      "target": "Willow",
+      "sourceSha256": "0a8a36409cd2a5534b6f36f0b45759ff7e098ffb1392b581562d836639def63e",
+      "targetSha256": "0a8a36409cd2a5534b6f36f0b45759ff7e098ffb1392b581562d836639def63e",
+      "reason": "'Willow' is an individual personal/backer name in the English human female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[13]/text()",
+      "alias": "u00181",
+      "source": "Xin Xin",
+      "target": "Xin Xin",
+      "sourceSha256": "11cfc9c6bc2994c3fd5c126b7c3b6648c6e13134100d4bad272b2c9ae2e6d42f",
+      "targetSha256": "11cfc9c6bc2994c3fd5c126b7c3b6648c6e13134100d4bad272b2c9ae2e6d42f",
+      "reason": "'Xin Xin' is an individual personal/backer name in the English human female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[14]/text()",
+      "alias": "u00182",
+      "source": "Felicity",
+      "target": "Felicity",
+      "sourceSha256": "4a0c93498ac5e20adfa5f129a1d604d4b59cf41bae2b3906f912020d340fb111",
+      "targetSha256": "4a0c93498ac5e20adfa5f129a1d604d4b59cf41bae2b3906f912020d340fb111",
+      "reason": "'Felicity' is an individual personal/backer name in the English human female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[15]/text()",
+      "alias": "u00183",
+      "source": "Ariel",
+      "target": "Ariel",
+      "sourceSha256": "48fbe7b6bce0cf488fb40f8430053b4ee7e1067488e15c1b6532cc655c02e2e5",
+      "targetSha256": "48fbe7b6bce0cf488fb40f8430053b4ee7e1067488e15c1b6532cc655c02e2e5",
+      "reason": "'Ariel' is an individual personal/backer name in the English human female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[16]/text()",
+      "alias": "u00184",
+      "source": "Aisha",
+      "target": "Aisha",
+      "sourceSha256": "38526c50d9803be8029d9f24afa4b2b900395fdb254b8b362df84910bf7d02e3",
+      "targetSha256": "38526c50d9803be8029d9f24afa4b2b900395fdb254b8b362df84910bf7d02e3",
+      "reason": "'Aisha' is an individual personal/backer name in the English human female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[17]/text()",
+      "alias": "u00185",
+      "source": "Manon",
+      "target": "Manon",
+      "sourceSha256": "190987e7c02f48b91221bc4914ee26eaec486dab371296a53a5e7e583cdfc663",
+      "targetSha256": "190987e7c02f48b91221bc4914ee26eaec486dab371296a53a5e7e583cdfc663",
+      "reason": "'Manon' is an individual personal/backer name in the English human female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[18]/text()",
+      "alias": "u00186",
+      "source": "Emma",
+      "target": "Emma",
+      "sourceSha256": "d9dacb3ee168be4dbc39386975b6964d353c438d8f57a68914a3228b5385fe69",
+      "targetSha256": "d9dacb3ee168be4dbc39386975b6964d353c438d8f57a68914a3228b5385fe69",
+      "reason": "'Emma' is an individual personal/backer name in the English human female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[19]/text()",
+      "alias": "u00187",
+      "source": "Sophia",
+      "target": "Sophia",
+      "sourceSha256": "f1908a7c45aa1249ba4e6e6ac0b380630e90ff67fa27235b4ed69e6f79c0df28",
+      "targetSha256": "f1908a7c45aa1249ba4e6e6ac0b380630e90ff67fa27235b4ed69e6f79c0df28",
+      "reason": "'Sophia' is an individual personal/backer name in the English human female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[20]/text()",
+      "alias": "u00188",
+      "source": "Rebekah",
+      "target": "Rebekah",
+      "sourceSha256": "7dd266f4eed4ced1a38c5f2d881711a806136d4790201f22fd624c0fe3296c5e",
+      "targetSha256": "7dd266f4eed4ced1a38c5f2d881711a806136d4790201f22fd624c0fe3296c5e",
+      "reason": "'Rebekah' is an individual personal/backer name in the English human female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[21]/text()",
+      "alias": "u00189",
+      "source": "Lisandra",
+      "target": "Lisandra",
+      "sourceSha256": "8e036b99fd2daba4afdf3d16b23d5ec4a660aa10f2dd4833b7577957d9f8250d",
+      "targetSha256": "8e036b99fd2daba4afdf3d16b23d5ec4a660aa10f2dd4833b7577957d9f8250d",
+      "reason": "'Lisandra' is an individual personal/backer name in the English human female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[22]/text()",
+      "alias": "u00190",
+      "source": "Pipaluk",
+      "target": "Pipaluk",
+      "sourceSha256": "82344eba05320df78d3f5fefeb3a1899304913fdd03333b4f4ce97912b054316",
+      "targetSha256": "82344eba05320df78d3f5fefeb3a1899304913fdd03333b4f4ce97912b054316",
+      "reason": "'Pipaluk' is an individual personal/backer name in the English human female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[23]/text()",
+      "alias": "u00191",
+      "source": "Lana",
+      "target": "Lana",
+      "sourceSha256": "6d43984578928e877eeb869b8392fe0a725a7274ab755ba6b43091047da87eda",
+      "targetSha256": "6d43984578928e877eeb869b8392fe0a725a7274ab755ba6b43091047da87eda",
+      "reason": "'Lana' is an individual personal/backer name in the English human female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[24]/text()",
+      "alias": "u00192",
+      "source": "Noemi",
+      "target": "Noemi",
+      "sourceSha256": "617e865b0a149f5dca79180460a7e50f0150799d7dcbe0fca8a9e9cfdf955f16",
+      "targetSha256": "617e865b0a149f5dca79180460a7e50f0150799d7dcbe0fca8a9e9cfdf955f16",
+      "reason": "'Noemi' is an individual personal/backer name in the English human female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[25]/text()",
+      "alias": "u00193",
+      "source": "Valeriya",
+      "target": "Valeriya",
+      "sourceSha256": "9274328941ed4c458e2123cdacd6d4b4f0e0ed6e86612bef72ed17ef15ea9e19",
+      "targetSha256": "9274328941ed4c458e2123cdacd6d4b4f0e0ed6e86612bef72ed17ef15ea9e19",
+      "reason": "'Valeriya' is an individual personal/backer name in the English human female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[2]/name[26]/text()",
+      "alias": "u00194",
+      "source": "Gracie",
+      "target": "Gracie",
+      "sourceSha256": "769ac2bc2be30449d0b2784d5e7fb1f3dd360067b0c007c0aca49fb285878c5a",
+      "targetSha256": "769ac2bc2be30449d0b2784d5e7fb1f3dd360067b0c007c0aca49fb285878c5a",
+      "reason": "'Gracie' is an individual personal/backer name in the English human female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[3]/name[1]/text()",
+      "alias": "u00195",
+      "source": "Beth",
+      "target": "Beth",
+      "sourceSha256": "efeccf10691c133c45a127e08416c4ddd4378ed1e25c06e7ee10bb739864e856",
+      "targetSha256": "efeccf10691c133c45a127e08416c4ddd4378ed1e25c06e7ee10bb739864e856",
+      "reason": "'Beth' is an individual personal/backer name in the English Kickstarter female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[3]/name[2]/text()",
+      "alias": "u00196",
+      "source": "Debbie",
+      "target": "Debbie",
+      "sourceSha256": "a9568a4adada5f7353120ce229ac4f1c1c95b77b2f6448494791d79818f51b74",
+      "targetSha256": "a9568a4adada5f7353120ce229ac4f1c1c95b77b2f6448494791d79818f51b74",
+      "reason": "'Debbie' is an individual personal/backer name in the English Kickstarter female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[3]/name[3]/text()",
+      "alias": "u00197",
+      "source": "Kara",
+      "target": "Kara",
+      "sourceSha256": "41f5946ca353af3142de56166e703d7c79796e2cbc951ac378f10806640be67c",
+      "targetSha256": "41f5946ca353af3142de56166e703d7c79796e2cbc951ac378f10806640be67c",
+      "reason": "'Kara' is an individual personal/backer name in the English Kickstarter female roster. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[1]/text()",
+      "alias": "u00198",
+      "source": "Alex Rigopulos",
+      "target": "Alex Rigopulos",
+      "sourceSha256": "867c777027bedcf8ea55c5049dbd6d15889e59d9945f9c3fe939b3914aa438e6",
+      "targetSha256": "867c777027bedcf8ea55c5049dbd6d15889e59d9945f9c3fe939b3914aa438e6",
+      "reason": "'Alex Rigopulos' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[2]/@short",
+      "alias": "u00199",
+      "source": "Mort",
+      "target": "Mort",
+      "sourceSha256": "d276db4c29e5fd8b58ef32a5b0598277ef501b01eb6d125e2188804098f116ad",
+      "targetSha256": "d276db4c29e5fd8b58ef32a5b0598277ef501b01eb6d125e2188804098f116ad",
+      "reason": "'Mort' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[2]/text()",
+      "alias": "u00200",
+      "source": "Mortraven",
+      "target": "Mortraven",
+      "sourceSha256": "9f575e14507d765071df65810d351c777b0cd29fb4e1aab7d412e2de29fb4a93",
+      "targetSha256": "9f575e14507d765071df65810d351c777b0cd29fb4e1aab7d412e2de29fb4a93",
+      "reason": "'Mortraven' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[3]/text()",
+      "alias": "u00201",
+      "source": "Notch",
+      "target": "Notch",
+      "sourceSha256": "ff4af7442839cc9646050dd2214a30c1b251b09b0ce9f519db8ac53ceb1d8021",
+      "targetSha256": "ff4af7442839cc9646050dd2214a30c1b251b09b0ce9f519db8ac53ceb1d8021",
+      "reason": "'Notch' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[4]/text()",
+      "alias": "u00202",
+      "source": "Steven",
+      "target": "Steven",
+      "sourceSha256": "8360721f93d2e7e21a8f4201f3515ec089bb2a95148d8a1aca453442c98484ca",
+      "targetSha256": "8360721f93d2e7e21a8f4201f3515ec089bb2a95148d8a1aca453442c98484ca",
+      "reason": "'Steven' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[5]/@short",
+      "alias": "u00203",
+      "source": "WaiShing",
+      "target": "WaiShing",
+      "sourceSha256": "b84a715bc7446b07bbaa34c5193c31bf5df1a33f2ce48a5332c31e2d381e20d8",
+      "targetSha256": "b84a715bc7446b07bbaa34c5193c31bf5df1a33f2ce48a5332c31e2d381e20d8",
+      "reason": "'WaiShing' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[5]/text()",
+      "alias": "u00204",
+      "source": "Wai-Shing",
+      "target": "Wai-Shing",
+      "sourceSha256": "b345eaacc69585db8891c1d5054e420e98d12682442021ec027f1db7fbe8684b",
+      "targetSha256": "b345eaacc69585db8891c1d5054e420e98d12682442021ec027f1db7fbe8684b",
+      "reason": "'Wai-Shing' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[6]/text()",
+      "alias": "u00205",
+      "source": "Kadreal",
+      "target": "Kadreal",
+      "sourceSha256": "ee3a26bbacd94ce604b6408b1a0af1e40d4df353b2c0ecd99932de8c24140d02",
+      "targetSha256": "ee3a26bbacd94ce604b6408b1a0af1e40d4df353b2c0ecd99932de8c24140d02",
+      "reason": "'Kadreal' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[7]/text()",
+      "alias": "u00206",
+      "source": "Starger",
+      "target": "Starger",
+      "sourceSha256": "53dd4ee8dfc153da388f7f93db08655fe77f5cf6366e6d4fbe9de6a4728d893a",
+      "targetSha256": "53dd4ee8dfc153da388f7f93db08655fe77f5cf6366e6d4fbe9de6a4728d893a",
+      "reason": "'Starger' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[8]/text()",
+      "alias": "u00207",
+      "source": "Andrew Fenn",
+      "target": "Andrew Fenn",
+      "sourceSha256": "f250e45f0c39b772c80c8387cce3478787921edd028956d780abb2df6c1aa530",
+      "targetSha256": "f250e45f0c39b772c80c8387cce3478787921edd028956d780abb2df6c1aa530",
+      "reason": "'Andrew Fenn' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[9]/text()",
+      "alias": "u00208",
+      "source": "Mr Buga",
+      "target": "Mr Buga",
+      "sourceSha256": "6dc9fef9635a09f293579dc67e1b67c304fc227e73803d7803ad4f1ae1214854",
+      "targetSha256": "6dc9fef9635a09f293579dc67e1b67c304fc227e73803d7803ad4f1ae1214854",
+      "reason": "'Mr Buga' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[10]/text()",
+      "alias": "u00209",
+      "source": "Borman",
+      "target": "Borman",
+      "sourceSha256": "efff856e95e0c650e402750af9af12f840366c3042dff55cbc78f3363946c650",
+      "targetSha256": "efff856e95e0c650e402750af9af12f840366c3042dff55cbc78f3363946c650",
+      "reason": "'Borman' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[11]/text()",
+      "alias": "u00210",
+      "source": "Scott Kletzkin",
+      "target": "Scott Kletzkin",
+      "sourceSha256": "f36392a9b57395e33721da9029117223dcf36220c5f1cb9a0287874499789baa",
+      "targetSha256": "f36392a9b57395e33721da9029117223dcf36220c5f1cb9a0287874499789baa",
+      "reason": "'Scott Kletzkin' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[12]/text()",
+      "alias": "u00211",
+      "source": "Fleischy",
+      "target": "Fleischy",
+      "sourceSha256": "463869ba1490a8c265a4a89ff5e82037bce91b420ce338c0c65a541436cd5160",
+      "targetSha256": "463869ba1490a8c265a4a89ff5e82037bce91b420ce338c0c65a541436cd5160",
+      "reason": "'Fleischy' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[13]/text()",
+      "alias": "u00212",
+      "source": "Joel",
+      "target": "Joel",
+      "sourceSha256": "0ec3a5c3a2226141d76557641569a5f01cefeb56a0be9dd2b5bd5ecc8b7194b7",
+      "targetSha256": "0ec3a5c3a2226141d76557641569a5f01cefeb56a0be9dd2b5bd5ecc8b7194b7",
+      "reason": "'Joel' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[14]/text()",
+      "alias": "u00213",
+      "source": "Shelton",
+      "target": "Shelton",
+      "sourceSha256": "67164674acec10449153bd1db04eeb1e8a1c715b91da17590046195b7b96151b",
+      "targetSha256": "67164674acec10449153bd1db04eeb1e8a1c715b91da17590046195b7b96151b",
+      "reason": "'Shelton' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[15]/text()",
+      "alias": "u00214",
+      "source": "Tach",
+      "target": "Tach",
+      "sourceSha256": "78e5c73de332f587d4478c138ad04bcca65ad77f351b1788f5606db56b004a46",
+      "targetSha256": "78e5c73de332f587d4478c138ad04bcca65ad77f351b1788f5606db56b004a46",
+      "reason": "'Tach' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[16]/text()",
+      "alias": "u00215",
+      "source": "Logan Johnson",
+      "target": "Logan Johnson",
+      "sourceSha256": "27ffb9914c9d064da44f318c1fbc0b38e11507483c37ecc828fd1b519c42baa9",
+      "targetSha256": "27ffb9914c9d064da44f318c1fbc0b38e11507483c37ecc828fd1b519c42baa9",
+      "reason": "'Logan Johnson' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[17]/text()",
+      "alias": "u00216",
+      "source": "Enzo Martin",
+      "target": "Enzo Martin",
+      "sourceSha256": "482a6456c45bda450d00f4aac4e44dfbf867f6398cd0db9084f00f64bbf58b19",
+      "targetSha256": "482a6456c45bda450d00f4aac4e44dfbf867f6398cd0db9084f00f64bbf58b19",
+      "reason": "'Enzo Martin' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[18]/text()",
+      "alias": "u00217",
+      "source": "Jax",
+      "target": "Jax",
+      "sourceSha256": "2ae9429087004a7400f2af9bc5e3e36d2db317cea243800aebc16cc42091bc21",
+      "targetSha256": "2ae9429087004a7400f2af9bc5e3e36d2db317cea243800aebc16cc42091bc21",
+      "reason": "'Jax' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[19]/text()",
+      "alias": "u00218",
+      "source": "Jeff Baars",
+      "target": "Jeff Baars",
+      "sourceSha256": "1f6034530f251782be33cd8cedce723e30f7ebd5b12c47f43266d5e7a8a990e4",
+      "targetSha256": "1f6034530f251782be33cd8cedce723e30f7ebd5b12c47f43266d5e7a8a990e4",
+      "reason": "'Jeff Baars' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[20]/text()",
+      "alias": "u00219",
+      "source": "Ohm",
+      "target": "Ohm",
+      "sourceSha256": "28f28bf65418253d9346aa06059fcad8ef3c0afba9c7bfcfd2b5f2729d39073a",
+      "targetSha256": "28f28bf65418253d9346aa06059fcad8ef3c0afba9c7bfcfd2b5f2729d39073a",
+      "reason": "'Ohm' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[21]/text()",
+      "alias": "u00220",
+      "source": "Ihlay Caris",
+      "target": "Ihlay Caris",
+      "sourceSha256": "9dc20e70e591d318398bf47a2b7a8552416fa6b62f66714ea95a9d792d20fc28",
+      "targetSha256": "9dc20e70e591d318398bf47a2b7a8552416fa6b62f66714ea95a9d792d20fc28",
+      "reason": "'Ihlay Caris' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[22]/text()",
+      "alias": "u00221",
+      "source": "Gumpo",
+      "target": "Gumpo",
+      "sourceSha256": "cf8c9df9db6b4981674d894692b28b2b254f81f33c01a38cec2cdd8531da2bc4",
+      "targetSha256": "cf8c9df9db6b4981674d894692b28b2b254f81f33c01a38cec2cdd8531da2bc4",
+      "reason": "'Gumpo' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[23]/text()",
+      "alias": "u00222",
+      "source": "Zerimar",
+      "target": "Zerimar",
+      "sourceSha256": "a86840df53c1322c8bfe3cf2500d435592d4a3a047d146114707d00070c583b0",
+      "targetSha256": "a86840df53c1322c8bfe3cf2500d435592d4a3a047d146114707d00070c583b0",
+      "reason": "'Zerimar' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[24]/text()",
+      "alias": "u00223",
+      "source": "Bomfy M",
+      "target": "Bomfy M",
+      "sourceSha256": "673521368197d469c15bf1abfa05e15de6420b42761452e3f2ac1122b983d24d",
+      "targetSha256": "673521368197d469c15bf1abfa05e15de6420b42761452e3f2ac1122b983d24d",
+      "reason": "'Bomfy M' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[25]/text()",
+      "alias": "u00224",
+      "source": "Nekose",
+      "target": "Nekose",
+      "sourceSha256": "b1382e5e1b6eb10b4505b945b72d219ead8e352181aae1dd50fec14e2f117620",
+      "targetSha256": "b1382e5e1b6eb10b4505b945b72d219ead8e352181aae1dd50fec14e2f117620",
+      "reason": "'Nekose' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[26]/text()",
+      "alias": "u00225",
+      "source": "Scoops",
+      "target": "Scoops",
+      "sourceSha256": "5c30c67bd5d816f1ddd66f25a878b7addc95c6a4bfed11e27d25b55f4e4f6775",
+      "targetSha256": "5c30c67bd5d816f1ddd66f25a878b7addc95c6a4bfed11e27d25b55f4e4f6775",
+      "reason": "'Scoops' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[27]/text()",
+      "alias": "u00226",
+      "source": "Remo",
+      "target": "Remo",
+      "sourceSha256": "b31801168118469d2f1ecc6c88e186a9d8e4786b5d6dd54fa9c1585702756234",
+      "targetSha256": "b31801168118469d2f1ecc6c88e186a9d8e4786b5d6dd54fa9c1585702756234",
+      "reason": "'Remo' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[28]/text()",
+      "alias": "u00227",
+      "source": "Berko",
+      "target": "Berko",
+      "sourceSha256": "b824c5e80a46c822a94f258cd864d9b1dffb73afd15ceb57a0978d5db16ae2e1",
+      "targetSha256": "b824c5e80a46c822a94f258cd864d9b1dffb73afd15ceb57a0978d5db16ae2e1",
+      "reason": "'Berko' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[29]/text()",
+      "alias": "u00228",
+      "source": "Jorlack",
+      "target": "Jorlack",
+      "sourceSha256": "d7e5e046bc5c3d69025f5ac4bb4a024a1b7ab4ec58fc8c3f167fc8befa7d0e2d",
+      "targetSha256": "d7e5e046bc5c3d69025f5ac4bb4a024a1b7ab4ec58fc8c3f167fc8befa7d0e2d",
+      "reason": "'Jorlack' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[30]/text()",
+      "alias": "u00229",
+      "source": "Hassifa",
+      "target": "Hassifa",
+      "sourceSha256": "f2321fde8c382f814fe7e9b901bd0d59d7672db8f949b46ee148eb7891f18d88",
+      "targetSha256": "f2321fde8c382f814fe7e9b901bd0d59d7672db8f949b46ee148eb7891f18d88",
+      "reason": "'Hassifa' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[31]/@short",
+      "alias": "u00230",
+      "source": "Magmar",
+      "target": "Magmar",
+      "sourceSha256": "401d7e07736d7329001cb8921500bb659536aaa05b1ae394e52f265e303e4a48",
+      "targetSha256": "401d7e07736d7329001cb8921500bb659536aaa05b1ae394e52f265e303e4a48",
+      "reason": "'Magmar' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[31]/text()",
+      "alias": "u00231",
+      "source": "Magmaros",
+      "target": "Magmaros",
+      "sourceSha256": "2c16eedfb763f7967bd67f1d03c46eb9dbbf9d8fc37cffcba3e07719b7c7c18b",
+      "targetSha256": "2c16eedfb763f7967bd67f1d03c46eb9dbbf9d8fc37cffcba3e07719b7c7c18b",
+      "reason": "'Magmaros' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[32]/text()",
+      "alias": "u00232",
+      "source": "Butters",
+      "target": "Butters",
+      "sourceSha256": "7978652e3a882f64c2d4e175059f4b886df93d272764f092fe59068f8dc60867",
+      "targetSha256": "7978652e3a882f64c2d4e175059f4b886df93d272764f092fe59068f8dc60867",
+      "reason": "'Butters' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[33]/text()",
+      "alias": "u00233",
+      "source": "Josh Cubbin",
+      "target": "Josh Cubbin",
+      "sourceSha256": "d641a0eb8b1e088c4551ceaa56609a393384f58fb630fac64a26df0a2aeb0284",
+      "targetSha256": "d641a0eb8b1e088c4551ceaa56609a393384f58fb630fac64a26df0a2aeb0284",
+      "reason": "'Josh Cubbin' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[34]/text()",
+      "alias": "u00234",
+      "source": "Vitas Varnas",
+      "target": "Vitas Varnas",
+      "sourceSha256": "d47c0a7c370c20b253e813a6699eba9fd275b7f41fddb9027fb34acdb754d8fa",
+      "targetSha256": "d47c0a7c370c20b253e813a6699eba9fd275b7f41fddb9027fb34acdb754d8fa",
+      "reason": "'Vitas Varnas' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[35]/text()",
+      "alias": "u00235",
+      "source": "Monsvik",
+      "target": "Monsvik",
+      "sourceSha256": "4378611ae1d8802ee22a41676486bc30d0293da7dd4aea906374a1d7d08ce5e8",
+      "targetSha256": "4378611ae1d8802ee22a41676486bc30d0293da7dd4aea906374a1d7d08ce5e8",
+      "reason": "'Monsvik' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[36]/text()",
+      "alias": "u00236",
+      "source": "Grozoly",
+      "target": "Grozoly",
+      "sourceSha256": "3f1f695ba99ebde24b04ec3e9a9e16d2a37610cf92ba8e5f0b2debd8cb9c8dc1",
+      "targetSha256": "3f1f695ba99ebde24b04ec3e9a9e16d2a37610cf92ba8e5f0b2debd8cb9c8dc1",
+      "reason": "'Grozoly' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[37]/text()",
+      "alias": "u00237",
+      "source": "Sean O'Regan",
+      "target": "Sean O'Regan",
+      "sourceSha256": "762803909e8d8cda3534a65208954f8c6c9df3c895c5abc6600bbaebfaa27dff",
+      "targetSha256": "762803909e8d8cda3534a65208954f8c6c9df3c895c5abc6600bbaebfaa27dff",
+      "reason": "\"Sean O'Regan\" is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[38]/text()",
+      "alias": "u00238",
+      "source": "Tom Banks",
+      "target": "Tom Banks",
+      "sourceSha256": "a0c346495eb7bf9f3e5c849e16a15ae0c9a6c253e7c78e1ef89b1e71326f7ade",
+      "targetSha256": "a0c346495eb7bf9f3e5c849e16a15ae0c9a6c253e7c78e1ef89b1e71326f7ade",
+      "reason": "'Tom Banks' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[39]/text()",
+      "alias": "u00239",
+      "source": "Nikmi",
+      "target": "Nikmi",
+      "sourceSha256": "56ce907f8eaeaea802f6445c178db043ae7a422e657c380277a119433f35757f",
+      "targetSha256": "56ce907f8eaeaea802f6445c178db043ae7a422e657c380277a119433f35757f",
+      "reason": "'Nikmi' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[40]/text()",
+      "alias": "u00240",
+      "source": "Mullett",
+      "target": "Mullett",
+      "sourceSha256": "d4ea8a2ca9405b3f6f6dc5676375c39899fbe3895086ab0fe13ff82bdd1abbcd",
+      "targetSha256": "d4ea8a2ca9405b3f6f6dc5676375c39899fbe3895086ab0fe13ff82bdd1abbcd",
+      "reason": "'Mullett' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[41]/text()",
+      "alias": "u00241",
+      "source": "Vivimord",
+      "target": "Vivimord",
+      "sourceSha256": "b15a6047ec9aa161c24e3ff5f95b1e25bddaf656544cdb1e68fa0dd2ee7147bd",
+      "targetSha256": "b15a6047ec9aa161c24e3ff5f95b1e25bddaf656544cdb1e68fa0dd2ee7147bd",
+      "reason": "'Vivimord' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[42]/text()",
+      "alias": "u00242",
+      "source": "Craig Dolan",
+      "target": "Craig Dolan",
+      "sourceSha256": "e97ffa183465ce6b9714277f8f1c31ad0fe7b6169484daeb33664d4e9048da91",
+      "targetSha256": "e97ffa183465ce6b9714277f8f1c31ad0fe7b6169484daeb33664d4e9048da91",
+      "reason": "'Craig Dolan' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[43]/text()",
+      "alias": "u00243",
+      "source": "Dre Kozar",
+      "target": "Dre Kozar",
+      "sourceSha256": "86e2e9882713c6128ec6b75c6f092a0892471d03ecf1197c604875d721931a5a",
+      "targetSha256": "86e2e9882713c6128ec6b75c6f092a0892471d03ecf1197c604875d721931a5a",
+      "reason": "'Dre Kozar' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[44]/text()",
+      "alias": "u00244",
+      "source": "Nick Lanng",
+      "target": "Nick Lanng",
+      "sourceSha256": "bd3ae462d4feec28f29b2a93245434224d8d04bd470f8b0785d54abef95b1ff2",
+      "targetSha256": "bd3ae462d4feec28f29b2a93245434224d8d04bd470f8b0785d54abef95b1ff2",
+      "reason": "'Nick Lanng' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[45]/text()",
+      "alias": "u00245",
+      "source": "Giles",
+      "target": "Giles",
+      "sourceSha256": "f50b132c9449bf54451d73221056579c5084163321a6d451bdb945581319b956",
+      "targetSha256": "f50b132c9449bf54451d73221056579c5084163321a6d451bdb945581319b956",
+      "reason": "'Giles' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[46]/text()",
+      "alias": "u00246",
+      "source": "CY Heng",
+      "target": "CY Heng",
+      "sourceSha256": "cbed0fcfff34537a5d4d516a49a8e202864c65716d6d13674626167d61ed450f",
+      "targetSha256": "cbed0fcfff34537a5d4d516a49a8e202864c65716d6d13674626167d61ed450f",
+      "reason": "'CY Heng' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[47]/@short",
+      "alias": "u00247",
+      "source": "Narth",
+      "target": "Narth",
+      "sourceSha256": "ab75b2bc77e4f9d4715715e0ba3e6beeed22d4f1efb706c8b00adbdf9aac0f09",
+      "targetSha256": "ab75b2bc77e4f9d4715715e0ba3e6beeed22d4f1efb706c8b00adbdf9aac0f09",
+      "reason": "'Narth' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[47]/text()",
+      "alias": "u00248",
+      "source": "Narthollis",
+      "target": "Narthollis",
+      "sourceSha256": "3ad943fd97a6f0a86fa4ff205a01dfd054cc66333d39c65a784aac0044e77b4d",
+      "targetSha256": "3ad943fd97a6f0a86fa4ff205a01dfd054cc66333d39c65a784aac0044e77b4d",
+      "reason": "'Narthollis' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[48]/@short",
+      "alias": "u00249",
+      "source": "Schultze",
+      "target": "Schultze",
+      "sourceSha256": "fe3fde197bb27778450c71b73fbbc46585cb1f29bb036e5426f56572c2dc13a4",
+      "targetSha256": "fe3fde197bb27778450c71b73fbbc46585cb1f29bb036e5426f56572c2dc13a4",
+      "reason": "'Schultze' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[48]/text()",
+      "alias": "u00250",
+      "source": "Norwyn Schultze",
+      "target": "Norwyn Schultze",
+      "sourceSha256": "6c66e58af735c6d1c160921366c3210afc4dd6b4d1e0e9660c83ff602295f275",
+      "targetSha256": "6c66e58af735c6d1c160921366c3210afc4dd6b4d1e0e9660c83ff602295f275",
+      "reason": "'Norwyn Schultze' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[49]/@short",
+      "alias": "u00251",
+      "source": "Chriz",
+      "target": "Chriz",
+      "sourceSha256": "c69459762167ed1c773c95b2213836760f1eae43d42f682368d547715120c474",
+      "targetSha256": "c69459762167ed1c773c95b2213836760f1eae43d42f682368d547715120c474",
+      "reason": "'Chriz' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[49]/text()",
+      "alias": "u00252",
+      "source": "Christoph Z",
+      "target": "Christoph Z",
+      "sourceSha256": "ada638324524a6b6f42bd62e0968ef9b7d23aef4d802b159485a120f191159f8",
+      "targetSha256": "ada638324524a6b6f42bd62e0968ef9b7d23aef4d802b159485a120f191159f8",
+      "reason": "'Christoph Z' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[50]/text()",
+      "alias": "u00253",
+      "source": "Bruce Geryk",
+      "target": "Bruce Geryk",
+      "sourceSha256": "1760e3050fea519efba112e3039ec5428e2685e020e0b464e780fdd6482582fd",
+      "targetSha256": "1760e3050fea519efba112e3039ec5428e2685e020e0b464e780fdd6482582fd",
+      "reason": "'Bruce Geryk' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[51]/text()",
+      "alias": "u00254",
+      "source": "Chris Phillips",
+      "target": "Chris Phillips",
+      "sourceSha256": "ad158ccbf568a033d69bbf48e8d0052c977ad5c1f97478343379ec3c1587fda9",
+      "targetSha256": "ad158ccbf568a033d69bbf48e8d0052c977ad5c1f97478343379ec3c1587fda9",
+      "reason": "'Chris Phillips' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[52]/text()",
+      "alias": "u00255",
+      "source": "Mikael Olofsson",
+      "target": "Mikael Olofsson",
+      "sourceSha256": "4633f77897b3d8f32693a72cdcfd9560785cb7da5b49ec2401340817b5048fa2",
+      "targetSha256": "4633f77897b3d8f32693a72cdcfd9560785cb7da5b49ec2401340817b5048fa2",
+      "reason": "'Mikael Olofsson' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[53]/text()",
+      "alias": "u00256",
+      "source": "James Pomeroy",
+      "target": "James Pomeroy",
+      "sourceSha256": "562f599c416249b58bc607037b34da9a4b0270d2c7f52a9bc7a1410e07729e0a",
+      "targetSha256": "562f599c416249b58bc607037b34da9a4b0270d2c7f52a9bc7a1410e07729e0a",
+      "reason": "'James Pomeroy' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[54]/text()",
+      "alias": "u00257",
+      "source": "Mike Weston",
+      "target": "Mike Weston",
+      "sourceSha256": "b889b0fd61a939a731ec4847d4149a3e10b4f711d349347a2afda35d543e1d36",
+      "targetSha256": "b889b0fd61a939a731ec4847d4149a3e10b4f711d349347a2afda35d543e1d36",
+      "reason": "'Mike Weston' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[55]/text()",
+      "alias": "u00258",
+      "source": "Jason Bovee",
+      "target": "Jason Bovee",
+      "sourceSha256": "e0cc1390ef018e9618858a3eb5cfeb9517cfd30774aa975519fee7d760dbb660",
+      "targetSha256": "e0cc1390ef018e9618858a3eb5cfeb9517cfd30774aa975519fee7d760dbb660",
+      "reason": "'Jason Bovee' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[56]/text()",
+      "alias": "u00259",
+      "source": "Xemu",
+      "target": "Xemu",
+      "sourceSha256": "9b87006e2c8d26c7b52ff5dd363dd627f91cdfa36217b00c61180efb99098541",
+      "targetSha256": "9b87006e2c8d26c7b52ff5dd363dd627f91cdfa36217b00c61180efb99098541",
+      "reason": "'Xemu' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[57]/text()",
+      "alias": "u00260",
+      "source": "Nick Breckon",
+      "target": "Nick Breckon",
+      "sourceSha256": "9662590dd8fc26b5a55bf3b07c9b37f9c38b35ce0c915d01b33d1f59c4e98758",
+      "targetSha256": "9662590dd8fc26b5a55bf3b07c9b37f9c38b35ce0c915d01b33d1f59c4e98758",
+      "reason": "'Nick Breckon' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[58]/text()",
+      "alias": "u00261",
+      "source": "Kapalka",
+      "target": "Kapalka",
+      "sourceSha256": "028aa00443b9a98e9ff7fdb20db701f8c902b1ddf586d45597e808dbb27780e6",
+      "targetSha256": "028aa00443b9a98e9ff7fdb20db701f8c902b1ddf586d45597e808dbb27780e6",
+      "reason": "'Kapalka' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[59]/text()",
+      "alias": "u00262",
+      "source": "Stick",
+      "target": "Stick",
+      "sourceSha256": "91f9a83a67761833c8c63aa3a9aaeecdd0d5a743e80b51e09e673fa2dfbc88be",
+      "targetSha256": "91f9a83a67761833c8c63aa3a9aaeecdd0d5a743e80b51e09e673fa2dfbc88be",
+      "reason": "'Stick' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[60]/text()",
+      "alias": "u00263",
+      "source": "Roper",
+      "target": "Roper",
+      "sourceSha256": "562615f09d86541e03bf7f9b296d7a93cbaa4329f2db3c5ad56ab3b9a0671991",
+      "targetSha256": "562615f09d86541e03bf7f9b296d7a93cbaa4329f2db3c5ad56ab3b9a0671991",
+      "reason": "'Roper' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[61]/@short",
+      "alias": "u00264",
+      "source": "Frederic",
+      "target": "Frederic",
+      "sourceSha256": "f843e5cdb15b3ea99d839cd3e8ad7693489d0bde3ab1d138afe005d9ebfd2dea",
+      "targetSha256": "f843e5cdb15b3ea99d839cd3e8ad7693489d0bde3ab1d138afe005d9ebfd2dea",
+      "reason": "'Frederic' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[61]/text()",
+      "alias": "u00265",
+      "source": "Frederick",
+      "target": "Frederick",
+      "sourceSha256": "a00d36bb2ee09567a1fb9294582f9f86537a0d2130079e5caa4fda39e1a2d8ab",
+      "targetSha256": "a00d36bb2ee09567a1fb9294582f9f86537a0d2130079e5caa4fda39e1a2d8ab",
+      "reason": "'Frederick' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[62]/text()",
+      "alias": "u00266",
+      "source": "Henrik Aasted",
+      "target": "Henrik Aasted",
+      "sourceSha256": "c3389368ad1d1eee99f72e8e4b116b8b74f90cd63c39d08a1964ee3cabda2cb9",
+      "targetSha256": "c3389368ad1d1eee99f72e8e4b116b8b74f90cd63c39d08a1964ee3cabda2cb9",
+      "reason": "'Henrik Aasted' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[63]/text()",
+      "alias": "u00267",
+      "source": "Firedihm",
+      "target": "Firedihm",
+      "sourceSha256": "3f871ae14120ab99ce13508ef781942cf54e61282ff1a962e757d25bad47da66",
+      "targetSha256": "3f871ae14120ab99ce13508ef781942cf54e61282ff1a962e757d25bad47da66",
+      "reason": "'Firedihm' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[64]/text()",
+      "alias": "u00268",
+      "source": "Triko",
+      "target": "Triko",
+      "sourceSha256": "236b10f611ec4e217814ed137e1ff337ae55f8c1d733537bac8d3f7085a27e7b",
+      "targetSha256": "236b10f611ec4e217814ed137e1ff337ae55f8c1d733537bac8d3f7085a27e7b",
+      "reason": "'Triko' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[65]/@short",
+      "alias": "u00269",
+      "source": "Mara",
+      "target": "Mara",
+      "sourceSha256": "d48c6c588f9a21165dd21fbccc19588d42016c92529029d66b4acb57075366d1",
+      "targetSha256": "d48c6c588f9a21165dd21fbccc19588d42016c92529029d66b4acb57075366d1",
+      "reason": "'Mara' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[65]/text()",
+      "alias": "u00270",
+      "source": "Maradine",
+      "target": "Maradine",
+      "sourceSha256": "4014a97a0bcf20fc6f75b5ac51dc6094c069612d00945ce3890d280dfc30fd2a",
+      "targetSha256": "4014a97a0bcf20fc6f75b5ac51dc6094c069612d00945ce3890d280dfc30fd2a",
+      "reason": "'Maradine' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[66]/@short",
+      "alias": "u00271",
+      "source": "Swamps",
+      "target": "Swamps",
+      "sourceSha256": "51803ee75f8b5248a341ab53fcd1914c4de496ed9496c2256366e490ff0737e7",
+      "targetSha256": "51803ee75f8b5248a341ab53fcd1914c4de496ed9496c2256366e490ff0737e7",
+      "reason": "'Swamps' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[66]/text()",
+      "alias": "u00272",
+      "source": "Swampson",
+      "target": "Swampson",
+      "sourceSha256": "adaa2750cc276569b236cbbbc6a89a0ff10690e72d2fde95b33abfa39dcb2ab6",
+      "targetSha256": "adaa2750cc276569b236cbbbc6a89a0ff10690e72d2fde95b33abfa39dcb2ab6",
+      "reason": "'Swampson' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[67]/text()",
+      "alias": "u00273",
+      "source": "Arries",
+      "target": "Arries",
+      "sourceSha256": "67e4aa85e50c38a0bb06231ff3799cf3114363ae10bcfd4d7a2a59733302a8c0",
+      "targetSha256": "67e4aa85e50c38a0bb06231ff3799cf3114363ae10bcfd4d7a2a59733302a8c0",
+      "reason": "'Arries' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[68]/text()",
+      "alias": "u00274",
+      "source": "Elnubnub",
+      "target": "Elnubnub",
+      "sourceSha256": "cedef26348efe0114ce4c2861d3975894cad09c382256a6dbac61e3c1527b387",
+      "targetSha256": "cedef26348efe0114ce4c2861d3975894cad09c382256a6dbac61e3c1527b387",
+      "reason": "'Elnubnub' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[69]/text()",
+      "alias": "u00275",
+      "source": "Ken",
+      "target": "Ken",
+      "sourceSha256": "b3cd90b170e623ff13c227330f5a3e0de0d3148801119ebcc4472b9e099dca36",
+      "targetSha256": "b3cd90b170e623ff13c227330f5a3e0de0d3148801119ebcc4472b9e099dca36",
+      "reason": "'Ken' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[70]/text()",
+      "alias": "u00276",
+      "source": "Randy Walker",
+      "target": "Randy Walker",
+      "sourceSha256": "e13001734714f8ba9025eec7eaf6a7f28009b0e61034869c98c005e7c5f50e90",
+      "targetSha256": "e13001734714f8ba9025eec7eaf6a7f28009b0e61034869c98c005e7c5f50e90",
+      "reason": "'Randy Walker' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[71]/text()",
+      "alias": "u00277",
+      "source": "Declan",
+      "target": "Declan",
+      "sourceSha256": "3aed202dc7d798311d6ec07f992ecf3dd472972fd9fee174dcb3582c7483bbe6",
+      "targetSha256": "3aed202dc7d798311d6ec07f992ecf3dd472972fd9fee174dcb3582c7483bbe6",
+      "reason": "'Declan' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[72]/text()",
+      "alias": "u00278",
+      "source": "Luaan Ti",
+      "target": "Luaan Ti",
+      "sourceSha256": "01928b9cc67912e6e3cfbd13228e076eb94268323c081d6f4c4e5c5c4c6d30b7",
+      "targetSha256": "01928b9cc67912e6e3cfbd13228e076eb94268323c081d6f4c4e5c5c4c6d30b7",
+      "reason": "'Luaan Ti' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[73]/text()",
+      "alias": "u00279",
+      "source": "Kirkner",
+      "target": "Kirkner",
+      "sourceSha256": "170fa7a8db264abafe7304da87b4e51cbd12f4a48c317b268a99607d1653bb19",
+      "targetSha256": "170fa7a8db264abafe7304da87b4e51cbd12f4a48c317b268a99607d1653bb19",
+      "reason": "'Kirkner' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[74]/text()",
+      "alias": "u00280",
+      "source": "Lombard",
+      "target": "Lombard",
+      "sourceSha256": "2cda7e5de441f871f925242b0c6008fee35f278e8ea4c4d3a8f531b797ee8152",
+      "targetSha256": "2cda7e5de441f871f925242b0c6008fee35f278e8ea4c4d3a8f531b797ee8152",
+      "reason": "'Lombard' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[75]/text()",
+      "alias": "u00281",
+      "source": "Feras",
+      "target": "Feras",
+      "sourceSha256": "a7f5c8fa7fd83796ff6c4ccf032bb245e1c17d0b43bc2d696b1d2a9679f54bc9",
+      "targetSha256": "a7f5c8fa7fd83796ff6c4ccf032bb245e1c17d0b43bc2d696b1d2a9679f54bc9",
+      "reason": "'Feras' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[76]/text()",
+      "alias": "u00282",
+      "source": "Yeoz",
+      "target": "Yeoz",
+      "sourceSha256": "24ae6fc9f3e7933f3ee110797894d63283cd185af8626f2f077901a0d4353d64",
+      "targetSha256": "24ae6fc9f3e7933f3ee110797894d63283cd185af8626f2f077901a0d4353d64",
+      "reason": "'Yeoz' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[77]/text()",
+      "alias": "u00283",
+      "source": "Ryan Maniscalco",
+      "target": "Ryan Maniscalco",
+      "sourceSha256": "f643e1c51a62914440dc1d322ef34e885a8442c64bfb02b8d4bf021182332d8d",
+      "targetSha256": "f643e1c51a62914440dc1d322ef34e885a8442c64bfb02b8d4bf021182332d8d",
+      "reason": "'Ryan Maniscalco' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[78]/text()",
+      "alias": "u00284",
+      "source": "GM Faux",
+      "target": "GM Faux",
+      "sourceSha256": "ed6aebd17db6ec56712169ee8340ecd7cc82e4d2dc0121d9c03eaae179adfbae",
+      "targetSha256": "ed6aebd17db6ec56712169ee8340ecd7cc82e4d2dc0121d9c03eaae179adfbae",
+      "reason": "'GM Faux' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[79]/text()",
+      "alias": "u00285",
+      "source": "O. Williams",
+      "target": "O. Williams",
+      "sourceSha256": "256263c8d1ed373441276ed400451f4ae477f236ac75f47d3faaa917b6c3593a",
+      "targetSha256": "256263c8d1ed373441276ed400451f4ae477f236ac75f47d3faaa917b6c3593a",
+      "reason": "'O. Williams' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[80]/text()",
+      "alias": "u00286",
+      "source": "Yevon Si",
+      "target": "Yevon Si",
+      "sourceSha256": "1b28fc8620f04f4e5d07ec8a2fb9264214acd4bff2e06e53eaf05d30bf034ebe",
+      "targetSha256": "1b28fc8620f04f4e5d07ec8a2fb9264214acd4bff2e06e53eaf05d30bf034ebe",
+      "reason": "'Yevon Si' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[81]/text()",
+      "alias": "u00287",
+      "source": "Johnny Maloney",
+      "target": "Johnny Maloney",
+      "sourceSha256": "25eab4279dd78181c076c1da8b973f5c30babaeb76aaae8a7c5fdd624f684c4d",
+      "targetSha256": "25eab4279dd78181c076c1da8b973f5c30babaeb76aaae8a7c5fdd624f684c4d",
+      "reason": "'Johnny Maloney' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[82]/text()",
+      "alias": "u00288",
+      "source": "Will",
+      "target": "Will",
+      "sourceSha256": "6cef4ccc1019d6cee6b9cad39d49cabf808ba2e0665d5832b70c44c09c2dfae0",
+      "targetSha256": "6cef4ccc1019d6cee6b9cad39d49cabf808ba2e0665d5832b70c44c09c2dfae0",
+      "reason": "'Will' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[83]/text()",
+      "alias": "u00289",
+      "source": "Maxwell",
+      "target": "Maxwell",
+      "sourceSha256": "06366e74a9cde6ab7adb323335a3cb4d13d985e45a22d4c164f0d5d4c2c75259",
+      "targetSha256": "06366e74a9cde6ab7adb323335a3cb4d13d985e45a22d4c164f0d5d4c2c75259",
+      "reason": "'Maxwell' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[84]/text()",
+      "alias": "u00290",
+      "source": "Thomas Bloch",
+      "target": "Thomas Bloch",
+      "sourceSha256": "f074f2881be8f261069801e8df62de112fe35c19fbf6b49e1a99d0cbaef6c549",
+      "targetSha256": "f074f2881be8f261069801e8df62de112fe35c19fbf6b49e1a99d0cbaef6c549",
+      "reason": "'Thomas Bloch' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[85]/text()",
+      "alias": "u00291",
+      "source": "Rynhart",
+      "target": "Rynhart",
+      "sourceSha256": "bc1a966ccd7b93d9fbf0e837678c9a23bbe259388ed6dceb34d559c3944bdf65",
+      "targetSha256": "bc1a966ccd7b93d9fbf0e837678c9a23bbe259388ed6dceb34d559c3944bdf65",
+      "reason": "'Rynhart' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[86]/text()",
+      "alias": "u00292",
+      "source": "Cremity",
+      "target": "Cremity",
+      "sourceSha256": "db2fdbba4a0ffbcc30dc553b372f1066e36bebad4b9e4221b508b864a2ad34ca",
+      "targetSha256": "db2fdbba4a0ffbcc30dc553b372f1066e36bebad4b9e4221b508b864a2ad34ca",
+      "reason": "'Cremity' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[87]/text()",
+      "alias": "u00293",
+      "source": "AJ Hager",
+      "target": "AJ Hager",
+      "sourceSha256": "2abc983edc3ecdd109504fa2e60d2ef956293884faa6efcd5e17d007ec922288",
+      "targetSha256": "2abc983edc3ecdd109504fa2e60d2ef956293884faa6efcd5e17d007ec922288",
+      "reason": "'AJ Hager' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[88]/text()",
+      "alias": "u00294",
+      "source": "Stephen Eckman",
+      "target": "Stephen Eckman",
+      "sourceSha256": "988379b5612a944a2a135cb4621f4cbc46606e524982f771a2d6f43ebfc76399",
+      "targetSha256": "988379b5612a944a2a135cb4621f4cbc46606e524982f771a2d6f43ebfc76399",
+      "reason": "'Stephen Eckman' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[89]/text()",
+      "alias": "u00295",
+      "source": "Jan Magne",
+      "target": "Jan Magne",
+      "sourceSha256": "1171c6d09b3e0fb0be95df8ad40134c05fdd6a07077aec272ef357e31383cad5",
+      "targetSha256": "1171c6d09b3e0fb0be95df8ad40134c05fdd6a07077aec272ef357e31383cad5",
+      "reason": "'Jan Magne' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[90]/text()",
+      "alias": "u00296",
+      "source": "Jack Shirai",
+      "target": "Jack Shirai",
+      "sourceSha256": "72955838890fc9c3a04be3df36f1b8c224bf4d458b37cf29029c62e9b4dd3261",
+      "targetSha256": "72955838890fc9c3a04be3df36f1b8c224bf4d458b37cf29029c62e9b4dd3261",
+      "reason": "'Jack Shirai' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[91]/text()",
+      "alias": "u00297",
+      "source": "Julian Rafn",
+      "target": "Julian Rafn",
+      "sourceSha256": "b0a15174cc7e6b1d6903a6f2d5cd0fd529c294651beea93310f865c1d6f53ab6",
+      "targetSha256": "b0a15174cc7e6b1d6903a6f2d5cd0fd529c294651beea93310f865c1d6f53ab6",
+      "reason": "'Julian Rafn' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[92]/text()",
+      "alias": "u00298",
+      "source": "Markand",
+      "target": "Markand",
+      "sourceSha256": "d031d349b0eb2472715168a66bb086e6abb9fc5736484f405d65b9d46a65f5cd",
+      "targetSha256": "d031d349b0eb2472715168a66bb086e6abb9fc5736484f405d65b9d46a65f5cd",
+      "reason": "'Markand' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[93]/text()",
+      "alias": "u00299",
+      "source": "Steven Dengler",
+      "target": "Steven Dengler",
+      "sourceSha256": "99914ec2c643840335e97ffb60238eebe531d44f91deec233045c351c4b52897",
+      "targetSha256": "99914ec2c643840335e97ffb60238eebe531d44f91deec233045c351c4b52897",
+      "reason": "'Steven Dengler' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[94]/text()",
+      "alias": "u00300",
+      "source": "Nelis",
+      "target": "Nelis",
+      "sourceSha256": "fcb716acd4c5bafcf6440651537152b38591b9905f8e89199f5c50307302f7e5",
+      "targetSha256": "fcb716acd4c5bafcf6440651537152b38591b9905f8e89199f5c50307302f7e5",
+      "reason": "'Nelis' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[95]/text()",
+      "alias": "u00301",
+      "source": "Chris Malott",
+      "target": "Chris Malott",
+      "sourceSha256": "eea531ee4bf40229fade317ce5038e529366acd6a3bb551123ad5c749aa91561",
+      "targetSha256": "eea531ee4bf40229fade317ce5038e529366acd6a3bb551123ad5c749aa91561",
+      "reason": "'Chris Malott' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[96]/text()",
+      "alias": "u00302",
+      "source": "Davion",
+      "target": "Davion",
+      "sourceSha256": "a41b5853ec1500bf9353a598da614cbd66ab984c9cf0697e6fc6fa721e60de61",
+      "targetSha256": "a41b5853ec1500bf9353a598da614cbd66ab984c9cf0697e6fc6fa721e60de61",
+      "reason": "'Davion' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[97]/text()",
+      "alias": "u00303",
+      "source": "Jon Caldwell",
+      "target": "Jon Caldwell",
+      "sourceSha256": "821f0f82abff61514984e1ee1191332e9a95ac0cc7052ed386ca618d7f92c041",
+      "targetSha256": "821f0f82abff61514984e1ee1191332e9a95ac0cc7052ed386ca618d7f92c041",
+      "reason": "'Jon Caldwell' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[98]/text()",
+      "alias": "u00304",
+      "source": "Kusy",
+      "target": "Kusy",
+      "sourceSha256": "dd27f3371fa5d8df2b5c896dafd2235198beb1e95aeba5ce0dac3ede1995e791",
+      "targetSha256": "dd27f3371fa5d8df2b5c896dafd2235198beb1e95aeba5ce0dac3ede1995e791",
+      "reason": "'Kusy' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[99]/text()",
+      "alias": "u00305",
+      "source": "Lagardi",
+      "target": "Lagardi",
+      "sourceSha256": "b69858b5f6330037e02d4de39367ecc914e07284a3c57e6cd6c81d3d7b4a072d",
+      "targetSha256": "b69858b5f6330037e02d4de39367ecc914e07284a3c57e6cd6c81d3d7b4a072d",
+      "reason": "'Lagardi' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[100]/text()",
+      "alias": "u00306",
+      "source": "Vincent",
+      "target": "Vincent",
+      "sourceSha256": "f44c4b0766fc9f085ee869651e9e435f80588520e3db0f08a2112891d29dc5ab",
+      "targetSha256": "f44c4b0766fc9f085ee869651e9e435f80588520e3db0f08a2112891d29dc5ab",
+      "reason": "'Vincent' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[101]/text()",
+      "alias": "u00307",
+      "source": "Kevin Fish",
+      "target": "Kevin Fish",
+      "sourceSha256": "83e2a976d13c739b4cab211d2e1cc2967e2301443ed7cc3b91b588bd656b942e",
+      "targetSha256": "83e2a976d13c739b4cab211d2e1cc2967e2301443ed7cc3b91b588bd656b942e",
+      "reason": "'Kevin Fish' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[102]/text()",
+      "alias": "u00308",
+      "source": "Turing",
+      "target": "Turing",
+      "sourceSha256": "9ecc4cfaa3d077611a88cad8fb12ace0ffbe3d2598423fdde40cb9726aca0d9f",
+      "targetSha256": "9ecc4cfaa3d077611a88cad8fb12ace0ffbe3d2598423fdde40cb9726aca0d9f",
+      "reason": "'Turing' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[103]/text()",
+      "alias": "u00309",
+      "source": "Stelly",
+      "target": "Stelly",
+      "sourceSha256": "d17441f30924ab8997bdb6d1992d651cd036b5e257cb43735eb4b7b487a10052",
+      "targetSha256": "d17441f30924ab8997bdb6d1992d651cd036b5e257cb43735eb4b7b487a10052",
+      "reason": "'Stelly' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/names.xml#/FTL[1]/nameList[4]/name[104]/text()",
+      "alias": "u00310",
+      "source": "Teldarin",
+      "target": "Teldarin",
+      "sourceSha256": "4afc8b276e16091903e54546a70e13ada4cc44b9218af1a9e093753ea99ce92a",
+      "targetSha256": "4afc8b276e16091903e54546a70e13ada4cc44b9218af1a9e093753ea99ce92a",
+      "reason": "'Teldarin' is an individual personal/backer name in the English Kickstarter male roster, including separate short forms. Preserve this exact Latin identity and spelling, including capitalization/punctuation; do not translate apparent common-word meanings or invent diacritics.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[233]/text()",
+      "alias": "ship_PLAYER_SHIP_ANAEROBIC_name",
+      "source": "Kruos",
+      "target": "Kruos",
+      "sourceSha256": "90c3644b95fe88886609bd5cdf7f01867a0ea47378d8d2f79974f9565dca2eba",
+      "targetSha256": "90c3644b95fe88886609bd5cdf7f01867a0ea47378d8d2f79974f9565dca2eba",
+      "glossaryIds": [
+        "ftl-196"
+      ],
+      "reason": "The approved Hungarian glossary retains 'Kruos' as this named entity. Preserve the exact accepted spelling rather than inventing a translated personal/ship name.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[245]/text()",
+      "alias": "ship_PLAYER_SHIP_CRYSTAL_name",
+      "source": "Bravais",
+      "target": "Bravais",
+      "sourceSha256": "c47ceaa19eace20ef27f7c19f7509db79e5fc7d0f6a6e2f04c2b45ddc5f5623d",
+      "targetSha256": "c47ceaa19eace20ef27f7c19f7509db79e5fc7d0f6a6e2f04c2b45ddc5f5623d",
+      "glossaryIds": [
+        "ftl-194"
+      ],
+      "reason": "The approved Hungarian glossary retains 'Bravais' as this named entity. Preserve the exact accepted spelling rather than inventing a translated personal/ship name.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[257]/text()",
+      "alias": "ship_PLAYER_SHIP_ENERGY_2_name",
+      "source": "Noether",
+      "target": "Noether",
+      "sourceSha256": "4bd7a0dafa7adf940477b060f3e52af5ed7ed8a18653a5a19cfd9115f6d20ef5",
+      "targetSha256": "4bd7a0dafa7adf940477b060f3e52af5ed7ed8a18653a5a19cfd9115f6d20ef5",
+      "glossaryIds": [
+        "ftl-180"
+      ],
+      "reason": "The approved Hungarian glossary retains 'Noether' as this named entity. Preserve the exact accepted spelling rather than inventing a translated personal/ship name.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[261]/text()",
+      "alias": "ship_PLAYER_SHIP_ENERGY_3_name",
+      "source": "Cerenkov",
+      "target": "Cerenkov",
+      "sourceSha256": "339330b427e063510679db5732675e76f9fcd67273d0ddaa1c2d4417e5a8b4b4",
+      "targetSha256": "339330b427e063510679db5732675e76f9fcd67273d0ddaa1c2d4417e5a8b4b4",
+      "glossaryIds": [
+        "ftl-181"
+      ],
+      "reason": "The approved Hungarian glossary retains 'Cerenkov' as this named entity. Preserve the exact accepted spelling rather than inventing a translated personal/ship name.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[269]/text()",
+      "alias": "ship_PLAYER_SHIP_ENGI_3_name",
+      "source": "Tetragon",
+      "target": "Tetragon",
+      "sourceSha256": "e818385b6e4a71c32a8f6edf5e1c257afdef3c75beac26ab48b879059cd80186",
+      "targetSha256": "e818385b6e4a71c32a8f6edf5e1c257afdef3c75beac26ab48b879059cd80186",
+      "glossaryIds": [
+        "ftl-175"
+      ],
+      "reason": "The approved Hungarian glossary retains 'Tetragon' as this named entity. Preserve the exact accepted spelling rather than inventing a translated personal/ship name.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[277]/text()",
+      "alias": "ship_PLAYER_SHIP_FED_2_name",
+      "source": "Nisos",
+      "target": "Nisos",
+      "sourceSha256": "ca064b1172b3199e3185054dd2a8ecbaed9d2c394bd98714235b77fa5572ace1",
+      "targetSha256": "ca064b1172b3199e3185054dd2a8ecbaed9d2c394bd98714235b77fa5572ace1",
+      "glossaryIds": [
+        "ftl-177"
+      ],
+      "reason": "The approved Hungarian glossary retains 'Nisos' as this named entity. Preserve the exact accepted spelling rather than inventing a translated personal/ship name.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[293]/text()",
+      "alias": "ship_PLAYER_SHIP_JELLY_3_name",
+      "source": "Ariolimax",
+      "target": "Ariolimax",
+      "sourceSha256": "a5812d707e3c1c66cb02b8d148e2f8a643ea2b7c8cb1964ce4a5ff57bb2e4586",
+      "targetSha256": "a5812d707e3c1c66cb02b8d148e2f8a643ea2b7c8cb1964ce4a5ff57bb2e4586",
+      "glossaryIds": [
+        "ftl-187"
+      ],
+      "reason": "The approved Hungarian glossary retains 'Ariolimax' as this named entity. Preserve the exact accepted spelling rather than inventing a translated personal/ship name.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[324]/text()",
+      "alias": "ship_PLAYER_SHIP_ROCK_2_name",
+      "source": "Shivan",
+      "target": "Shivan",
+      "sourceSha256": "9e04a0b05b3477cace4668df12c178dac0bf94d6f2c92b28c5a99444c9c51a0e",
+      "targetSha256": "9e04a0b05b3477cace4668df12c178dac0bf94d6f2c92b28c5a99444c9c51a0e",
+      "glossaryIds": [
+        "ftl-189"
+      ],
+      "reason": "The approved Hungarian glossary retains 'Shivan' as this named entity. Preserve the exact accepted spelling rather than inventing a translated personal/ship name.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[336]/text()",
+      "alias": "ship_PLAYER_SHIP_STEALTH_2_name",
+      "source": "DA-SR 12",
+      "target": "DA-SR 12",
+      "sourceSha256": "902b07553066dae3e7b4211436a04b86a3cd22575c50533b84a1050bd003f762",
+      "targetSha256": "902b07553066dae3e7b4211436a04b86a3cd22575c50533b84a1050bd003f762",
+      "glossaryIds": [
+        "ftl-192"
+      ],
+      "reason": "The approved Hungarian glossary retains 'DA-SR 12' as this named entity. Preserve the exact accepted spelling rather than inventing a translated personal/ship name.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[340]/text()",
+      "alias": "ship_PLAYER_SHIP_STEALTH_3_name",
+      "source": "Simo-H",
+      "target": "Simo-H",
+      "sourceSha256": "b9866c50060ef76bcde9d667490f67613ba0d61693847865576791180e5aae82",
+      "targetSha256": "b9866c50060ef76bcde9d667490f67613ba0d61693847865576791180e5aae82",
+      "glossaryIds": [
+        "ftl-193"
+      ],
+      "reason": "The approved Hungarian glossary retains 'Simo-H' as this named entity. Preserve the exact accepted spelling rather than inventing a translated personal/ship name.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1]/text()",
+      "alias": "name_Ariadne",
+      "source": "Ariadne",
+      "target": "Ariadne",
+      "sourceSha256": "1dca999bb90686dee3fc1bab598624fbc85f92d7c2b4f1bcf9207962d074f2a0",
+      "targetSha256": "1dca999bb90686dee3fc1bab598624fbc85f92d7c2b4f1bcf9207962d074f2a0",
+      "glossaryIds": [
+        "ftl-004"
+      ],
+      "reason": "The approved Hungarian glossary retains 'Ariadne' as this named entity. Preserve the exact accepted spelling rather than inventing a translated personal/ship name.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[2]/text()",
+      "alias": "name_Charlie",
+      "source": "Charlie",
+      "target": "Charlie",
+      "sourceSha256": "6e81b1255ad51bb201a2b8afa9b66653297ae0217f833b14b39b5231228bf968",
+      "targetSha256": "6e81b1255ad51bb201a2b8afa9b66653297ae0217f833b14b39b5231228bf968",
+      "glossaryIds": [
+        "ftl-014"
+      ],
+      "reason": "The approved Hungarian glossary retains 'Charlie' as this named entity. Preserve the exact accepted spelling rather than inventing a translated personal/ship name.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[3]/text()",
+      "alias": "name_DrJones",
+      "source": "Dr. Jones",
+      "target": "Dr. Jones",
+      "sourceSha256": "9ce384fd186fec5c3150d51251680683b7195da494ee62fff21c64262073ff9b",
+      "targetSha256": "9ce384fd186fec5c3150d51251680683b7195da494ee62fff21c64262073ff9b",
+      "glossaryIds": [
+        "ftl-015"
+      ],
+      "reason": "The approved Hungarian glossary retains 'Dr. Jones' as this named entity. Preserve the exact accepted spelling rather than inventing a translated personal/ship name.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[5]/text()",
+      "alias": "name_Kazaaak",
+      "source": "Kazaaak",
+      "target": "Kazaaak",
+      "sourceSha256": "80a8dca042913418d1d8c57eca287269f1423f813f1c34f6090382feacd4c53f",
+      "targetSha256": "80a8dca042913418d1d8c57eca287269f1423f813f1c34f6090382feacd4c53f",
+      "glossaryIds": [
+        "ftl-002"
+      ],
+      "reason": "Kazaaak is the recruited short name explicitly specified in the approved KazaaakplethKilik glossary meaning. Preserve this exact short personal name rather than substituting the long identity.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[6]/text()",
+      "alias": "name_RobertSmith",
+      "source": "Robert Smith",
+      "target": "Robert Smith",
+      "sourceSha256": "ac76c0d28220ea3b3de5224bb4a444bb0e6df25e7673c5f2978c2094b98bac0e",
+      "targetSha256": "ac76c0d28220ea3b3de5224bb4a444bb0e6df25e7673c5f2978c2094b98bac0e",
+      "glossaryIds": [
+        "ftl-006"
+      ],
+      "reason": "The approved Hungarian glossary retains 'Robert Smith' as this named entity. Preserve the exact accepted spelling rather than inventing a translated personal/ship name.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[7]/text()",
+      "alias": "name_Ruwen",
+      "source": "Ruwen",
+      "target": "Ruwen",
+      "sourceSha256": "4f8558c036aa1bd92d062e8d1274f326a94e3ff5c93b9720af4af92615e56e16",
+      "targetSha256": "4f8558c036aa1bd92d062e8d1274f326a94e3ff5c93b9720af4af92615e56e16",
+      "glossaryIds": [
+        "ftl-003"
+      ],
+      "reason": "The approved Hungarian glossary retains 'Ruwen' as this named entity. Preserve the exact accepted spelling rather than inventing a translated personal/ship name.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[8]/text()",
+      "alias": "name_Slocknog",
+      "source": "Slocknog",
+      "target": "Slocknog",
+      "sourceSha256": "06a7697c46495e4e6c62b315038d3311f5f81b2329deb8a03e6dd04fc22a7341",
+      "targetSha256": "06a7697c46495e4e6c62b315038d3311f5f81b2329deb8a03e6dd04fc22a7341",
+      "glossaryIds": [
+        "ftl-005"
+      ],
+      "reason": "The approved Hungarian glossary retains 'Slocknog' as this named entity. Preserve the exact accepted spelling rather than inventing a translated personal/ship name.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[1]/text()",
+      "alias": "bullet",
+      "source": "-\\1",
+      "target": "-\\1",
+      "sourceSha256": "dcd38bcd7b8f2c793b6ac5c53f6bd24e1bb995acb41f1db1bbdd39ff30826e0e",
+      "targetSha256": "dcd38bcd7b8f2c793b6ac5c53f6bd24e1bb995acb41f1db1bbdd39ff30826e0e",
+      "reason": "This whole display template consists only of protected interpolation and its existing punctuation/spacing. It contains no English wording to translate; preserve the exact value for bullet.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[258]/text()",
+      "alias": "stats_ranking",
+      "source": "#\\1",
+      "target": "#\\1",
+      "sourceSha256": "43c5c1bc672892fbee1ec24b0859edd0062c68a33ff0412a2b8638134e3c7e11",
+      "targetSha256": "43c5c1bc672892fbee1ec24b0859edd0062c68a33ff0412a2b8638134e3c7e11",
+      "reason": "This whole display template consists only of protected interpolation and its existing punctuation/spacing. It contains no English wording to translate; preserve the exact value for stats_ranking.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[297]/text()",
+      "alias": "shipselect_type_suffix",
+      "source": " \\1",
+      "target": " \\1",
+      "sourceSha256": "b044ce8d5316b0ca306ea451abebcf050107d1e9b83c45955bc30a524aa56a06",
+      "targetSha256": "b044ce8d5316b0ca306ea451abebcf050107d1e9b83c45955bc30a524aa56a06",
+      "reason": "This whole display template consists only of protected interpolation and its existing punctuation/spacing. It contains no English wording to translate; preserve the exact value for shipselect_type_suffix.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[677]/text()",
+      "alias": "combat_skill_infobox",
+      "source": "\\1",
+      "target": "\\1",
+      "sourceSha256": "146da586036684deee1acba1ae0520a79e7502da8b302dc4b683bd4f88f7c8e1",
+      "targetSha256": "146da586036684deee1acba1ae0520a79e7502da8b302dc4b683bd4f88f7c8e1",
+      "reason": "This whole display template consists only of protected interpolation and its existing punctuation/spacing. It contains no English wording to translate; preserve the exact value for combat_skill_infobox.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/text_misc.xml#/FTL[1]/text[678]/text()",
+      "alias": "repair_skill_infobox",
+      "source": "\\1",
+      "target": "\\1",
+      "sourceSha256": "146da586036684deee1acba1ae0520a79e7502da8b302dc4b683bd4f88f7c8e1",
+      "targetSha256": "146da586036684deee1acba1ae0520a79e7502da8b302dc4b683bd4f88f7c8e1",
+      "reason": "This whole display template consists only of protected interpolation and its existing punctuation/spacing. It contains no English wording to translate; preserve the exact value for repair_skill_infobox.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[65]/text()",
+      "alias": "crew_anaerobic_title",
+      "source": "Lanius",
+      "target": "Lanius",
+      "sourceSha256": "728afd2f22299458e51db73c82647a85f69e341128c282771c31fda648aaa77c",
+      "targetSha256": "728afd2f22299458e51db73c82647a85f69e341128c282771c31fda648aaa77c",
+      "reason": "Approved ftl-023 species term Lanius is unchanged in Hungarian; this is its full species label, not untranslated English prose.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[66]/text()",
+      "alias": "crew_anaerobic_short",
+      "source": "Lanius",
+      "target": "Lanius",
+      "sourceSha256": "728afd2f22299458e51db73c82647a85f69e341128c282771c31fda648aaa77c",
+      "targetSha256": "728afd2f22299458e51db73c82647a85f69e341128c282771c31fda648aaa77c",
+      "reason": "Approved ftl-023 Lanius species name is also the short display label and retains the same Latin spelling.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[83]/text()",
+      "alias": "crew_engi_title",
+      "source": "Engi",
+      "target": "Engi",
+      "sourceSha256": "8527d8d31a4e417727c8981c4b5d43980c62f3f1fc4fb140de94accbaf719584",
+      "targetSha256": "8527d8d31a4e417727c8981c4b5d43980c62f3f1fc4fb140de94accbaf719584",
+      "reason": "Approved ftl-017 species term Engi retains its Latin spelling as the full display label; no English lexical instruction is present.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[84]/text()",
+      "alias": "crew_engi_short",
+      "source": "Engi",
+      "target": "Engi",
+      "sourceSha256": "8527d8d31a4e417727c8981c4b5d43980c62f3f1fc4fb140de94accbaf719584",
+      "targetSha256": "8527d8d31a4e417727c8981c4b5d43980c62f3f1fc4fb140de94accbaf719584",
+      "reason": "Approved ftl-017 Engi species name also serves as the short display label and remains unchanged.",
+      "authorReviewed": true
+    },
+    {
+      "id": "data/text_blueprints.xml#/FTL[1]/text[546]/text()",
+      "alias": "weapon_LASER_CHAINGUN_2_short",
+      "source": "Vulcan",
+      "target": "Vulcan",
+      "sourceSha256": "31664dec712c08368ca6b6e1f9c5877a9fefcd2fc9e85a08abfba85fe0ec5b89",
+      "targetSha256": "31664dec712c08368ca6b6e1f9c5877a9fefcd2fc9e85a08abfba85fe0ec5b89",
+      "reason": "Approved ftl-152 Lánc-Vulcan retains the weapon proper name Vulcan in its short label; translate Chain in the full label without altering Vulcan.",
+      "authorReviewed": true
+    }
+  ]
+}

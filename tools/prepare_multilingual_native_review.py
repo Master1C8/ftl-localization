@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Freeze the complete restored 84-frame inventory and disjoint locale ledgers."""
+"""Freeze a complete restored capture scope and disjoint locale ledgers."""
 import argparse
 import hashlib
 import importlib.util
@@ -19,8 +19,17 @@ WRITE = lambda path, value: path.write_text(json.dumps(value, ensure_ascii=False
 def prepare(batch):
     check(batch)
     progress = json.loads((batch / 'progress.json').read_bytes())
-    assert progress['status'] == 'capture-restored-complete' and progress['captured'] == 84
     settings = json.loads((batch / 'manifest.json').read_bytes())
+    total=len(settings['locales'])*len(settings['scenes'])
+    assert total==settings['expectedImages'] and total>0
+    assert len(set(settings['locales']))==len(settings['locales'])
+    if settings.get('captureSettingsOnly'):
+        assert settings['scenes']==[{'order':1,'key':'settings','nativeScene':'settings'}]
+        scope=f"Complete affected settings scope: {len(settings['locales'])} locales, one settings original each. Other scenes retain separate acceptance gates."
+    else:
+        assert len(settings['locales'])==21 and len(settings['scenes'])==4 and total==84
+        scope='Complete requested FTL native set:21 locales x4 scenes =84 originals.'
+    assert progress['status'] == 'capture-restored-complete' and progress['captured'] == total
     destination = batch / 'review-001'
     destination.mkdir()
     (destination/'REVIEWER-REQUEST.md').write_bytes((ROOT/'native/SCREENSHOT_REVIEW.md').read_bytes())
@@ -36,7 +45,7 @@ def prepare(batch):
         'weapon_LASER_BURST_2_title','language_name','crewbox_customize',
         'paused_text','keycap_space','tip_weapon_drag','options_tab','button_close'}
     context = {
-        'scope': 'All21 requested locales, four actual native scenes each,1280x720 originals; no upload or published-gallery claim.',
+        'scope': scope+'1280x720 originals; no upload or published-gallery claim.',
         'artifact': {k: settings[k] for k in ['rendererSha256', 'registrySha256', 'nativeExecutableSha256', 'textArchiveSha256']},
         'scenes': settings['scenes'],
         'exceptions': [
@@ -49,7 +58,7 @@ def prepare(batch):
         ],
         'knownQuestion': 'Tiny native6/8px gray HUD/secondary tooltips had diagnostic readability uncertainty. Review each original independently; record concrete uncertainty as needs-review, never infer a pass from coverage or another frame. Larger speculative HUD redesign was not adopted.',
         'gate': 'Review full frame and every visible surface, glyphs/readability, layout, content, contamination; full RTL checklist on every ar/fa/he frame. No sampling, no image modifications; no automatically copied acceptance.',
-        'prerequisites': 'Coordinator read project/workstation instructions and mandatory SiteForMods references. Model gpt-6.1-sol/high verified. Text21/21 clean; source archive/image preservation, actual scene/tooltip, hashes, dimensions and all run restorations checked. Reviewer is read-only and receives only its bounded packet.'
+        'prerequisites': 'Coordinator read project/workstation instructions and mandatory SiteForMods references. Model gpt-6.1-sol/high verified. Text21/21 clean; source archive/image preservation, actual declared scene, applicable tooltip guards, hashes, dimensions and all run restorations checked. Reviewer is read-only and receives only its bounded packet.'
     }
     if settings.get('captureCompatibility'):
         context['captureCompatibility'] = settings['captureCompatibility']
@@ -118,7 +127,7 @@ def prepare(batch):
                          'direction': 'rtl' if locale in ['ar', 'fa', 'he'] else 'ltr',
                          'filename': name, 'sha256': SHA(path), 'width': 1280, 'height': 720})
     master = {'schemaVersion': 1, 'kind': 'native-screenshots',
-              'scope': 'Complete requested FTL native set:21 locales x4 scenes =84 originals, all attempts restored.',
+              'scope': scope+' All attempts restored.',
               'provenance': provenance, 'images': rows}
     master_path = destination / 'native-manifest.json'
     WRITE(master_path, master)
@@ -133,8 +142,8 @@ def prepare(batch):
                   'purpose':'Source-backed ambiguity reference only; not another full text audit. Native name presets/token choice/grapheme-safe period abbreviations are intentional.'}
         assert expected['strings']['weapon_MISSILES_2_title'] and expected['strings']['weapon_MISSILES_2_PLAYER_title']
         WRITE(folder/'expected-ui.json',expected)
-        native = {**master, 'scope': f'Complete four-frame native locale {locale}; parent manifest covers all84 requested slots.',
-                  'provenance': {**provenance, 'complete84': {'path': str(master_path), 'sha256': SHA(master_path)},'expectedUI':{'path':str(folder/'expected-ui.json'),'sha256':SHA(folder/'expected-ui.json')}},
+        native = {**master, 'scope': f"Complete declared native locale {locale}: {len(settings['scenes'])} scenes; parent manifest covers all{total} slots in this capture scope.",
+                  'provenance': {**provenance, 'completeCaptureScope': {'path': str(master_path), 'sha256': SHA(master_path)},'expectedUI':{'path':str(folder/'expected-ui.json'),'sha256':SHA(folder/'expected-ui.json')}},
                   'images': [row for row in rows if row['locale'] == locale]}
         manifest = folder / 'manifest.json';ledger = folder / 'review.json'
         WRITE(manifest, native)

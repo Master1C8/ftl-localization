@@ -3,6 +3,8 @@ set -euo pipefail
 project_dir="${0:A:h:h}"
 cd "$project_dir"
 prepare_only=0
+regenerate_payload="${FTL_REGENERATE_PAYLOAD:-0}"
+[[ "$regenerate_payload" == 0 || "$regenerate_payload" == 1 ]] || exit 2
 if [[ $# == 1 && "$1" == --prepare-only ]]; then
   prepare_only=1
 elif [[ $# != 0 ]]; then
@@ -11,7 +13,7 @@ elif [[ $# != 0 ]]; then
 fi
 version="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' App/Info.plist)"
 [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || exit 1
-output_directory="$project_dir/dist"
+output_directory="${FTL_RELEASE_DIR:-$project_dir/dist}"
 if (( prepare_only )); then
   build_number="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' App/Info.plist)"
   output_directory="$project_dir/dist/releases/installer-$version-$build_number-candidate"
@@ -27,18 +29,24 @@ python3 tools/check_ru_hangar_layout.py
 python3 tools/check_ru_ftl_hud.py
 python3 tools/check_ru_store_layout.py
 export DEVELOPER_DIR="${DEVELOPER_DIR:-$(xcode-select -p)}"
-export CLANG_MODULE_CACHE_PATH="$project_dir/.build-ftl/arm64-apple-macosx/debug/ModuleCache"
+scratch_root="${FTL_SWIFT_SCRATCH_PATH:-$project_dir/.build-ftl-release}"
+export CLANG_MODULE_CACHE_PATH="$scratch_root/ModuleCache"
 export SWIFT_MODULECACHE_PATH="$CLANG_MODULE_CACHE_PATH"
 export SWIFTPM_MODULECACHE_OVERRIDE="$CLANG_MODULE_CACHE_PATH"
 if (( prepare_only == 0 )); then
-  python3 tools/prepare_multilingual_installer_payload.py
+  if [[ "$regenerate_payload" == 1 ]]; then
+    python3 tools/prepare_multilingual_installer_payload.py
+  else
+    # Exact accepted runtime inputs are recovered independently of retired QA
+    # trees. Edited/mismatching payloads are preserved and rejected by the helper.
+    python3 -B Scripts/restore_archival_inputs.py --input accepted-macos-1.2.2-payload
+  fi
 else
   # Validate and stage the existing immutable candidate before compiling. The
   # regular payload/release gate remains unchanged and still rejects held QA.
   mkdir -p "$app/Contents/Resources"
   python3 Scripts/copy-pending-candidate-resources.py "$app/Contents/Resources" > "$output_directory/payload-source.json"
 fi
-scratch_root="$project_dir/.build-ftl-release"
 for architecture in arm64 x86_64; do
   swift build --build-system native -c release --disable-sandbox \
     --scratch-path "$scratch_root/$architecture" --triple "${architecture}-apple-macosx14.0"

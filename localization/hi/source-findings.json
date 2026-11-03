@@ -1,0 +1,18 @@
+[
+  {
+    "id": "HI-SOURCE-001",
+    "status": "coordinator-adjudication-pending",
+    "classification": "observed static source-text/control inconsistency; native effect unverified",
+    "sourceId": "data/blueprints.xml#/FTL[1]/weaponBlueprint[3]/tooltip[1]/text()",
+    "alias": "u00014",
+    "source": "Beam weapon, 2 damage per room with small breach chance.",
+    "authoredTarget": "किरण हथियार, हर कमरे को 2 क्षति और सेंध लगाने की कम संभावना।",
+    "contextRoot": "data/blueprints.xml#/FTL[1]/weaponBlueprint[3]",
+    "control": "breachChance=0",
+    "observation": "The English tooltip says small breach chance, whereas the same ARTILLERY_BOSS_3 root has breachChance 0. No gameplay interpretation or code repair is inferred.",
+    "decisionWithinWorkerScope": "Retain pinned English wording faithfully in Hindi and preserve XML numeric controls exactly; no glossary/source/shared repair made. This is not an unresolved Hindi wording choice.",
+    "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+    "contextFileSha256": "42e78e0c664d8f5d3ab22061f57c1bdd969998008b56f4563ec67e081571677b",
+    "evidence": "localization/hi/evidence/ordinary-read-001/receipt.json"
+  }
+]

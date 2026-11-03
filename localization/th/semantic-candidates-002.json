@@ -1,0 +1,252 @@
+{
+  "kind": "deterministic-risk-candidate-enumeration-not-semantic-review",
+  "locale": "th",
+  "frozenRowsSha256": "00b9811fba914dac2b9bdb99704b05fc4c489b1bb7eca9d20f7fa52fd164c680",
+  "sets": [
+    {
+      "key": "damage-vs-destruction",
+      "selector": "source word damage/damages/damaged/damaging AND Thai target contains destruction verb",
+      "count": 18,
+      "rows": [
+        {
+          "index": 109,
+          "id": "data/nameEvents.xml#/FTL[1]/eventList[1]/event[4]/text[1]/text()",
+          "alias": "u00110",
+          "file": "data/nameEvents.xml",
+          "source": "You detect a transporter signal! The shuttle transported multiple explosive devices to the Kestrel before self-destructing. The Kestrel is only lightly damaged, but %loss1 is caught in one of the explosions and dies.",
+          "target": "คุณตรวจพบสัญญาณเครื่องเคลื่อนย้าย! ยานรับส่งเคลื่อนย้ายวัตถุระเบิดหลายชิ้นมายังเหยี่ยวเคสเตรลก่อนทำลายตัวเอง เหยี่ยวเคสเตรลเสียหายเพียงเล็กน้อย แต่ %loss1 ถูกระเบิดลูกหนึ่งและเสียชีวิต",
+          "protectedTokens": [
+            "%loss1"
+          ]
+        },
+        {
+          "index": 404,
+          "id": "data/text_achievements.xml#/FTL[1]/text[88]/text()",
+          "alias": "ACH_FED_PATIENCE_desc",
+          "file": "data/text_achievements.xml",
+          "source": "Use only the Artillery Beam to destroy an enemy ship while taking no hull damage.",
+          "target": "ใช้เพียงปืนใหญ่ลำแสงทำลายยานศัตรู โดยตัวยานไม่ได้รับความเสียหาย",
+          "protectedTokens": []
+        },
+        {
+          "index": 851,
+          "id": "data/text_blueprints.xml#/FTL[1]/text[431]/text()",
+          "alias": "weapon_BEAM_BIO_desc",
+          "file": "data/text_blueprints.xml",
+          "source": "This terrifying beam does no physical damage but rips through organic material, dealing heavy damage to crewmembers.",
+          "target": "ลำแสงน่าสะพรึงกลัวนี้ไม่สร้างความเสียหายทางกายภาพ แต่ฉีกทำลายสารอินทรีย์ สร้างความเสียหายรุนแรงต่อลูกเรือ",
+          "protectedTokens": []
+        },
+        {
+          "index": 867,
+          "id": "data/text_blueprints.xml#/FTL[1]/text[447]/text()",
+          "alias": "weapon_BOMB_1_desc",
+          "file": "data/text_blueprints.xml",
+          "source": "Self-teleporting explosive that damages systems and crew but not the hull. Can target your own ship.",
+          "target": "ระเบิดที่เคลื่อนย้ายตัวเอง สร้างความเสียหายต่อระบบและลูกเรือแต่ไม่ทำลายตัวยาน เล็งยานของคุณเองได้",
+          "protectedTokens": []
+        },
+        {
+          "index": 868,
+          "id": "data/text_blueprints.xml#/FTL[1]/text[448]/text()",
+          "alias": "weapon_BOMB_1_tooltip",
+          "file": "data/text_blueprints.xml",
+          "source": "Bomb weapon; requires a missile; does 2 damage, but only damages system, not hull. Can target your own ship.",
+          "target": "อาวุธระเบิด ต้องใช้ขีปนาวุธ สร้างความเสียหาย 2 หน่วยต่อระบบเท่านั้น ไม่ทำลายตัวยาน เล็งยานของคุณเองได้",
+          "protectedTokens": []
+        },
+        {
+          "index": 871,
+          "id": "data/text_blueprints.xml#/FTL[1]/text[451]/text()",
+          "alias": "weapon_BOMB_BREACH_1_desc",
+          "file": "data/text_blueprints.xml",
+          "source": "Self-teleporting explosive designed to damage systems and cause a breach. Can target your own ship.",
+          "target": "ระเบิดที่เคลื่อนย้ายตัวเอง ออกแบบมาเพื่อทำลายระบบและสร้างรอยรั่ว เล็งยานของคุณเองได้",
+          "protectedTokens": []
+        },
+        {
+          "index": 1037,
+          "id": "data/text_blueprints.xml#/FTL[1]/text[617]/text()",
+          "alias": "weapon_SHOTGUN_desc",
+          "file": "data/text_blueprints.xml",
+          "source": "Fires a blast of debris across a random area doing up to 3 damage. Good at taking down shields but hard to aim.",
+          "target": "ยิงเศษวัสดุกระจายแบบสุ่มทั่วพื้นที่ สร้างความเสียหายได้สูงสุด 3 หน่วย ใช้ทำลายโล่ได้ดีแต่เล็งยาก",
+          "protectedTokens": []
+        },
+        {
+          "index": 1042,
+          "id": "data/text_blueprints.xml#/FTL[1]/text[622]/text()",
+          "alias": "weapon_SHOTGUN_2_desc",
+          "file": "data/text_blueprints.xml",
+          "source": "Fires a blast of debris across a random area doing up to 7 damage. Good at taking down shields but hard to aim.",
+          "target": "ยิงเศษวัสดุกระจายแบบสุ่มทั่วพื้นที่ สร้างความเสียหายได้สูงสุด 7 หน่วย ใช้ทำลายโล่ได้ดีแต่เล็งยาก",
+          "protectedTokens": []
+        },
+        {
+          "index": 1047,
+          "id": "data/text_blueprints.xml#/FTL[1]/text[627]/text()",
+          "alias": "weapon_SHOTGUN_PLAYER_desc",
+          "file": "data/text_blueprints.xml",
+          "source": "Fires a blast of debris across a random area doing up to 3 damage. Good at taking down shields but hard to aim.",
+          "target": "ยิงเศษวัสดุกระจายแบบสุ่มทั่วพื้นที่ สร้างความเสียหายได้สูงสุด 3 หน่วย ใช้ทำลายโล่ได้ดีแต่เล็งยาก",
+          "protectedTokens": []
+        },
+        {
+          "index": 1126,
+          "id": "data/text_events.xml#/FTL[1]/text[78]/text()",
+          "alias": "event_LANIUS_BEACON_EATER_text",
+          "file": "data/text_events.xml",
+          "source": "You detect a damaged vessel docked with the jump beacon. It appears the Lanius are absorbing metal from the beacon, risking destroying it and becoming stranded.",
+          "target": "คุณตรวจพบยานเสียหายจอดเชื่อมอยู่กับจุดสัญญาณกระโดด ดูเหมือนเลเนียสกำลังดูดซับโลหะจากจุดสัญญาณ เสี่ยงจะทำลายมันจนติดค้างอยู่ที่นี่",
+          "protectedTokens": []
+        },
+        {
+          "index": 1173,
+          "id": "data/text_events.xml#/FTL[1]/text[125]/text()",
+          "alias": "event_LANIUS_FREE_STUFF_text",
+          "file": "data/text_events.xml",
+          "source": "You stumble across a badly damaged Lanius craft. It jumps away as soon as it sees you. Looking around the area, you discover a number of destroyed Rebel automated ships. It must have been quite the fight. You scrap what remains.",
+          "target": "คุณบังเอิญพบยานเลเนียสที่เสียหายอย่างหนัก มันกระโดดหนีทันทีที่เห็นคุณ เมื่อสำรวจบริเวณรอบ ๆ คุณพบยานกบฏอัตโนมัติหลายลำที่ถูกทำลาย คงเป็นการรบที่ดุเดือดน่าดู คุณเก็บเศษวัสดุที่เหลืออยู่",
+          "protectedTokens": []
+        },
+        {
+          "index": 1409,
+          "id": "data/text_events.xml#/FTL[1]/text[361]/text()",
+          "alias": "event_ALISON_DEFECTOR_HELP_1_text",
+          "file": "data/text_events.xml",
+          "source": "The dishonorable Rebel has deceived you. He damages your engines and steals your flight data before teleporting away. The fleet will be able to track you with ease. If they can't kill you now, that is!",
+          "target": "กบฏไร้เกียรติหลอกคุณเสียแล้ว เขาทำลายเครื่องยนต์และขโมยข้อมูลการบินก่อนเคลื่อนย้ายหนีไป กองยานจะติดตามคุณได้อย่างง่ายดาย ถ้ามันฆ่าคุณตอนนี้ไม่ได้เสียก่อนน่ะนะ!",
+          "protectedTokens": []
+        },
+        {
+          "index": 1410,
+          "id": "data/text_events.xml#/FTL[1]/text[362]/text()",
+          "alias": "event_ALISON_DEFECTOR_HELP_2_1_text",
+          "file": "data/text_events.xml",
+          "source": "The dishonorable Rebel has deceived you. He damages your ship and steals ship information before teleporting away. The fleet will be able to track you with ease. If they can't kill you now, that is!",
+          "target": "กบฏไร้เกียรติหลอกคุณเสียแล้ว เขาทำลายยานและขโมยข้อมูลยานก่อนเคลื่อนย้ายหนีไป กองยานจะติดตามคุณได้อย่างง่ายดาย ถ้ามันฆ่าคุณตอนนี้ไม่ได้เสียก่อนน่ะนะ!",
+          "protectedTokens": []
+        },
+        {
+          "index": 1836,
+          "id": "data/text_events.xml#/FTL[1]/text[788]/text()",
+          "alias": "event_QUEST_MANTIS_INVASION_START_text",
+          "file": "data/text_events.xml",
+          "source": "You receive a request, \"All of our military ships have been destroyed or damaged during the rebellion. However, there have been reports of a Mantis war camp only a few jumps from us. Can you help?\"",
+          "target": "คุณได้รับคำขอ \"ยานทหารทั้งหมดของเราถูกทำลายหรือเสียหายระหว่างการกบฏ แต่มีรายงานว่ามีค่ายรบแมนทิสอยู่ห่างเราเพียงไม่กี่ครั้งกระโดด คุณช่วยได้ไหม?\"",
+          "protectedTokens": []
+        },
+        {
+          "index": 4301,
+          "id": "data/text_events.xml#/FTL[1]/text[3253]/text()",
+          "alias": "text_TIPS_LIST_12",
+          "file": "data/text_events.xml",
+          "source": "TIP: Shield Piercing -  Missiles ignore shields. Use missiles to damage a powerful ship's Shields System. Just remember that Defense Drones can shoot down missiles!",
+          "target": "เคล็ดลับ: การเจาะโล่ - ขีปนาวุธผ่านโล่ได้ ใช้ขีปนาวุธทำลายระบบโล่ของยานที่แข็งแกร่ง แต่อย่าลืมว่าโดรนป้องกันยิงสกัดขีปนาวุธได้!",
+          "protectedTokens": []
+        },
+        {
+          "index": 4818,
+          "id": "data/text_misc.xml#/FTL[1]/text[472]/text()",
+          "alias": "anti_combat_enemy",
+          "file": "data/text_misc.xml",
+          "source": "Enemy Anti-Combat Drone:\\nShoots to stun and possibly destroy your combat drones. Can be shut down by damaging the enemy ship's drone system.",
+          "target": "โดรนต่อต้านโดรนรบของศัตรู:\\nยิงให้โดรนรบของคุณหยุดชะงักและอาจทำลายได้ ทำให้หยุดทำงานได้โดยสร้างความเสียหายให้ระบบโดรนของยานศัตรู",
+          "protectedTokens": [
+            "\\n"
+          ]
+        },
+        {
+          "index": 5083,
+          "id": "data/text_misc.xml#/FTL[1]/text[737]/text()",
+          "alias": "tip_hull",
+          "file": "data/text_misc.xml",
+          "source": "Tip: Hull weapons deal double damage if they hit a room that does not have a system or a subsystem.",
+          "target": "เคล็ดลับ: อาวุธทำลายตัวยานสร้างความเสียหายสองเท่าหากยิงโดนห้องที่ไม่มีระบบหรือระบบย่อย",
+          "protectedTokens": []
+        },
+        {
+          "index": 5476,
+          "id": "data/text_tutorial.xml#/FTL[1]/text[36]/text()",
+          "alias": "tutorial_COMBAT_4_5",
+          "file": "data/text_tutorial.xml",
+          "source": "You'll notice as enemy systems are DAMAGED or DESTROYED, their icons turn ORANGE or RED respectively. \\n\\nRepeatedly attacking a RED system will do no additional damage to the system, but will still damage the enemy's HULL. Reduce their hull to zero, and they will explode.",
+          "target": "สังเกตว่าเมื่อระบบศัตรูเสียหายหรือถูกทำลาย ไอคอนจะเปลี่ยนเป็นสีส้มหรือสีแดงตามลำดับ \\n\\nการโจมตีระบบสีแดงซ้ำจะไม่ทำให้ระบบเสียหายเพิ่ม แต่ยังทำให้ตัวยานศัตรูเสียหายได้ ลดตัวยานของศัตรูให้เหลือศูนย์ แล้วมันจะระเบิด",
+          "protectedTokens": [
+            "\\n",
+            "\\n"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ftl-drive-named-term",
+      "selector": "Thai target contains the unapproved alternate FTL Drive term",
+      "count": 5,
+      "rows": [
+        {
+          "index": 2127,
+          "id": "data/text_events.xml#/FTL[1]/text[1079]/text()",
+          "alias": "text_BOSS_FLEETS_BOTH_2",
+          "file": "data/text_events.xml",
+          "source": "You arrive to find two fleets crashing against each other. Sensors are tracking the extent of the carnage. You quietly wait for the FTL drive to charge, knowing that the only way you can help is by completing your mission.",
+          "target": "คุณมาถึงและพบกองยานสองฝ่ายเข้าปะทะกัน เซนเซอร์กำลังติดตามความเสียหายล้มตายที่เกิดขึ้น คุณรอให้ระบบขับเคลื่อน FTL ชาร์จอย่างเงียบ ๆ โดยรู้ว่าทางเดียวที่จะช่วยได้คือทำภารกิจให้สำเร็จ",
+          "protectedTokens": []
+        },
+        {
+          "index": 2476,
+          "id": "data/text_events.xml#/FTL[1]/text[1428]/text()",
+          "alias": "text_NOTHING_ENGI_1",
+          "file": "data/text_events.xml",
+          "source": "The complex arrangements of ship hulls and FTL drive capacitors floating abandoned in space suggest the Engi were here not too long ago; but no longer.",
+          "target": "ตัวยานและตัวเก็บประจุระบบขับเคลื่อน FTL ที่เรียงตัวอย่างซับซ้อนและถูกทิ้งลอยอยู่ในอวกาศ บ่งชี้ว่าเอนจิเคยอยู่ที่นี่เมื่อไม่นานมานี้ แต่ตอนนี้ไม่อยู่แล้ว",
+          "protectedTokens": []
+        },
+        {
+          "index": 2520,
+          "id": "data/text_events.xml#/FTL[1]/text[1472]/text()",
+          "alias": "event_FUEL_EXPLORE_LIST_2_text",
+          "file": "data/text_events.xml",
+          "source": "You find a small outpost for local travelers, but it seems few ships in this area employ FTL drives. Their stock of fuel cells is small and their price high, but beggars can't be choosers...",
+          "target": "คุณพบด่านเล็ก ๆ สำหรับนักเดินทางท้องถิ่น แต่ดูเหมือนยานในบริเวณนี้จะใช้ระบบขับเคลื่อน FTL กันน้อยมาก เซลล์เชื้อเพลิงที่มีขายมีน้อยและราคาแพง แต่เมื่อจำเป็นก็คงเลือกมากไม่ได้...",
+          "protectedTokens": []
+        },
+        {
+          "index": 2699,
+          "id": "data/text_events.xml#/FTL[1]/text[1651]/text()",
+          "alias": "event_MANTIS_FIGHT_CHOICE_AVOID_1_text",
+          "file": "data/text_events.xml",
+          "source": "You power down non-essential systems and wait for the FTL drive to charge. They either don't want to fight or have failed to notice your ship, the latter being more likely.",
+          "target": "คุณปิดระบบที่ไม่จำเป็นและรอให้ระบบขับเคลื่อน FTL ชาร์จ พวกเขาอาจไม่อยากสู้ หรือไม่ก็ยังไม่เห็นยานของคุณ ซึ่งอย่างหลังน่าจะเป็นไปได้มากกว่า",
+          "protectedTokens": []
+        },
+        {
+          "index": 2920,
+          "id": "data/text_events.xml#/FTL[1]/text[1872]/text()",
+          "alias": "text_NEBULA_EMPTY_LIST_3",
+          "file": "data/text_events.xml",
+          "source": "As you wait for the FTL drive to charge, you half expect to be ambushed at any moment. However, no attack comes...",
+          "target": "ขณะรอระบบขับเคลื่อน FTL ชาร์จ คุณคอยหวั่นว่าจะถูกซุ่มโจมตีได้ทุกเมื่อ แต่ก็ไม่มีการโจมตีเกิดขึ้น...",
+          "protectedTokens": []
+        }
+      ]
+    },
+    {
+      "key": "fha-quarantine-referents",
+      "selector": "source contains FHA or Quarantine Level, case-insensitive",
+      "count": 1,
+      "rows": [
+        {
+          "index": 2063,
+          "id": "data/text_events.xml#/FTL[1]/text[1015]/text()",
+          "alias": "text_NOTHING_7",
+          "file": "data/text_events.xml",
+          "source": "The nearby planet shows sign of habitation and great beauty. A rudimentary automated planetary defense system is looping its message into space: \"Warning! Quarantine Level 5 in effect under FHA Act 22, article 11.2. Warning! Quarantine Level 5...\"",
+          "target": "ดาวใกล้ ๆ มีร่องรอยผู้อยู่อาศัยและงดงามอย่างยิ่ง ระบบป้องกันดาวอัตโนมัติอย่างง่ายส่งข้อความวนออกสู่อวกาศ: \"คำเตือน! กักกันระดับ 5 มีผลบังคับตามกฎหมาย FHA ฉบับที่ 22 มาตรา 11.2 คำเตือน! กักกันระดับ 5...\"",
+          "protectedTokens": []
+        }
+      ]
+    }
+  ],
+  "status": "Candidates require actual individual context reading and adjudication; no bulk substitution and no extra semantic coverage. These are candidate selectors, not final dependency closure. Source damage/destruction mixed clauses must be inspected to dismiss false positives."
+}

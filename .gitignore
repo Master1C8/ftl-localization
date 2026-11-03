@@ -3,12 +3,9 @@
 .build-ftl-*/
 Sources/FTLTranslationInstaller/Resources/ModPayload/
 __pycache__/
-resource-inspection/
 dist/
 Windows/Resources/
 localization-assets/fields.jsonl
-localization-assets/english.jsonl
-localization-assets/platform-macos.jsonl
 localization-assets/official/
 localization/ru/generated
 localization/ru/generated-runs/
@@ -24,3 +21,15 @@ localization/cli-runs/*/last-messages/
 localization/cli-runs/*/state.json
 localization/cli-runs/*/supervisor.log
 localization/cli-runs/*/supervisor.pid
+
+# Source-only restoration caches; editable XML/font templates are canonical source.
+/.build/
+resource-inspection/*
+!resource-inspection/source-data/
+resource-inspection/source-data/*
+!resource-inspection/source-data/data/
+!resource-inspection/source-data/fonts/
+resource-inspection/source-data/fonts/*
+!resource-inspection/source-data/fonts/*.font
+!resource-inspection/source-data/platform/
+/PreservedSaves/

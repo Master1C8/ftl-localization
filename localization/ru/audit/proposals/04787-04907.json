@@ -1,6 +1,0 @@
-[
- {"alias":"warning_ftl_imminent","reason":"Imminent means about to happen, not inevitable. The warning does not establish that escape can no longer be prevented.","replacement":"СКОРО ПРЫЖОК"},
- {"alias":"warning_ftl_imminent_ipad","reason":"Imminent means soon, not inevitable. Preserve three escaped display lines.","replacement":"СКОРО\\nСВЕРХСВЕТОВОЙ\\nПРЫЖОК"},
- {"alias":"current_oxygen","reason":"Текущий кислород is an unnatural Russian label for the current oxygen level.","replacement":"Уровень кислорода: \\1"},
- {"alias":"dismiss_box_text","reason":"Avoid an unnecessary personal masculine pronoun for arbitrary player crew. Retain the dismissal action and four escaped lines.","replacement":"Для увольнения\\nперетащите члена\\nэкипажа в это\\nполе."}
-]

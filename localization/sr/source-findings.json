@@ -1,0 +1,51 @@
+{
+  "locale": "sr",
+  "findings": [
+    {
+      "id": "SR-SOURCE-001",
+      "status": "reported-source-discrepancy; faithful target retained",
+      "stableId": "data/blueprints.xml#/FTL[1]/weaponBlueprint[3]/tooltip[1]/text()",
+      "alias": "u00014",
+      "source": "Beam weapon, 2 damage per room with small breach chance.",
+      "target": "Оружје са зраком, 2 поена оштећења по просторији уз малу вероватноћу пробоја.",
+      "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+      "contextFile": "resource-inspection/source-data/data/blueprints.xml",
+      "contextFileSha256": "42e78e0c664d8f5d3ab22061f57c1bdd969998008b56f4563ec67e081571677b",
+      "contextLocator": "/FTL[1]/weaponBlueprint[3] (ARTILLERY_BOSS_3, NOLOC=1)",
+      "evidence": "Tooltip says small breach chance while the same XML weapon root has breachChance=0.",
+      "disposition": "Preserve the pinned English meaning and XML control. No gameplay/source repair requested or performed. Coordinator/source adjudication remains visible; runtime reachability and native effect are unverified.",
+      "translationBlocker": false
+    },
+    {
+      "id": "SR-SOURCE-002",
+      "status": "reported-source-discrepancy; faithful target retained",
+      "stableId": "data/text_events.xml#/FTL[1]/text[1935]/text()",
+      "alias": "event_PIRATE_BRIBER_WIN_1_c1_choice",
+      "source": "Destroy the ship and salvage it.",
+      "target": "Уништите брод и покупите употребљиве остатке.",
+      "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+      "contextFile": "resource-inspection/source-data/data/events_pirate.xml",
+      "contextFileSha256": "cd20b30cbb44d36647c6b973d1185ca39592500d5c2f73ca5f927f2e108db641",
+      "contextLocator": "/FTL[1]/eventList[8]/event[1]/choice[1] (PIRATE_BRIBER_WIN)",
+      "evidence": "Choice says destroy ship and salvage; result event_PIRATE_BRIBER_WIN_1_c1_text says strip useful items and leave crew hoping for help. The XML choice has autoReward only, no explicit victim ship destruction command.",
+      "disposition": "Translate both pinned display fields faithfully; do not reconcile them by deleting crew survival or weakening destroy choice. Native interpretation/reachability unverified.",
+      "translationBlocker": false
+    },
+    {
+      "id": "SR-SOURCE-003",
+      "status": "reported-source-discrepancy; faithful target retained",
+      "stableId": "data/text_events.xml#/FTL[1]/text[1531]/text()",
+      "alias": "event_FUEL_SELLER_DISTRESS_c1_text",
+      "source": "\"This ship has registered that your one-time complimentary emergency fuel allowance has been consumed.\"",
+      "target": "„Овај брод је забележио да је ваша једнократна бесплатна количина горива за хитне случајеве потрошена.“",
+      "sourceInventorySha256": "0c022230880ea96080af14f8490245986f287065f844ecb7561a3bdc11644a95",
+      "contextFile": "resource-inspection/source-data/data/events_fuel.xml",
+      "contextFileSha256": "9b72eb8052bec0ad00dbf29de0d7c6e6a1ee9c2d62aa406d802557c7f6cbe895",
+      "contextLocator": "/FTL[1]/event[10]/choice[1] (FUEL_SELLER_DISTRESS)",
+      "evidence": "Display says one-time complimentary emergency fuel allowance has been consumed, while this result also calls autoReward LOW fuel_only. Message may describe the just-consumed allowance; native sequence not run.",
+      "disposition": "Keep consumed (not already unavailable) wording and original reward/control. Do not invent refusal or omit fuel reward. Source/native-engine uncertainty only.",
+      "translationBlocker": false
+    }
+  ],
+  "knownSharedSourceFinding": "TH-SOURCE-001 already adjudicated by shared supplement; preserve source and XML signs."
+}

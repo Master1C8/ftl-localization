@@ -1,0 +1,17 @@
+# Thai consolidated author repair handoff
+
+Repair job `repair-th-007`, `gpt-6.1-sol` / high. Author repair is complete; independent correction-delta acceptance is pending. No new reviewer task was launched by this worker.
+
+The corpus contains 5,496 authored and immediately edited units. The completed 5,496-unit semantic audit (140 actual receipts) and the 3,264-unit first independent closure (92 actual receipts) remain unchanged historical evidence. All five independent proposals were accepted against the source/context and applied together after actual shared parser/writer preflight. The other 5,491 units are unchanged from the previous artifact. The author additionally read 111 bounded risk candidates; this is not a new full semantic pass or independent review.
+
+Use `audit/diff-002/delta-review-rows.jsonl` and `audit/diff-002/review-ids.json`: 2,045 unique rows. The exact protocol delta has 41 IDs: 5 corrected plus 36 genuinely new dependencies; no other prior row is explicitly invalidated. Union this with the 2,005 mandatory regressions (one overlaps the delta). Current cumulative closure has 3,300 IDs and cumulative changes from the frozen semantic snapshot have 147 IDs. No earlier closure dependency was removed. The old `audit/diff-001/` and all read receipts remain intact.
+
+A DIFFERENT reviewer must verify packet `audit/diff-002/manifest.json` SHA-256 `edd3a5ecb882524d8b410b8f0e87e4d6412345593a1ff6fda177cfb0ca4da59e`, actual artifact manifest SHA-256 `875d1c84486ba9810eb635acc0255b1e197a6ff29defe051e5fb743aecfff386`, and prior closure SHA-256 `9f5cc755ea115b7ced3f6ca3d1cb788cb572cd73d968a75aa811ca84a2589e17`. Read the exact delta source/target fields with the approved glossary, required XML roots/load bridges, the language self-name consumer comment, and both source/locale supplement components. Full `review-rows.jsonl` is supplied for reproducibility; it is not a request to reread unchanged old closure rows.
+
+The recipe `generate-diff-002.py` and `closure-selectors-002.json` reproduced every packet byte in `audit/diff-002-reproduction-check/`. Run `PYTHONDONTWRITEBYTECODE=1 python3 localization/th/verify-repair-007.py` for read-only deterministic verification. This establishes structure, coverage receipts and reproducibility, not independent meaning acceptance.
+
+Both repaired static builds are identical. `verify-export` and full 5,496-unit readback passed. All five corrected exported source fields, overlay values and corpus values, plus all three macOS target prompts, were actually inspected. Current immutable generated resources: `generated-runs/2a770a85ff0c60a097d9235862f63d78cd0eddd128977d10595b8742c53e0812/`.
+
+Evidence and adjudication reasons: `audit/repair-007/manifest.json`, `accepted-findings.json`, `risk-adjudication-notes.json`, `actual-adjudication-reads.json`, and `final-verification.json`. Dismissed prior findings retain their reasons. No unresolved wording finding remains. TH-SOURCE-001 remains adjudicated preserve pinned English/XML, with native effect/reachability unverified; no gameplay repair or pending owner decision is inferred.
+
+Runtime, visuals and fonts are not-run. Textures/video/installation/game launch/publication/deployment are excluded. Static data is not an installer or proof of native Thai support. Final static ZIP may wait for independent acceptance. The coordinator owns Git integration and measured dispatcher usage; worker token telemetry is unavailable.

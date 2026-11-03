@@ -1,0 +1,1790 @@
+[
+  {
+    "id": "data/text_events.xml#/FTL[1]/text[6]/text()",
+    "alias": "name_RobertSmith",
+    "target": "Robert Smith",
+    "reason": "Approved personal name, glossary ftl-006 explicitly retains Latin Robert Smith; no translatable display prose in this unit."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[1]/text()",
+    "alias": "bullet",
+    "target": "-\\1",
+    "reason": "Formatting-only bullet dash plus unchanged engine argument; no lexical display wording."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[258]/text()",
+    "alias": "stats_ranking",
+    "target": "#\\1",
+    "reason": "Rank prefix # plus exact engine argument; language-independent notation."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[297]/text()",
+    "alias": "shipselect_type_suffix",
+    "target": " \\1",
+    "reason": "Exact leading space and engine argument joining a layout label; no lexical display wording."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[312]/text()",
+    "alias": "scorelist_sector",
+    "target": "SECTOR    \\1",
+    "reason": "SECTOR is the same Romanian noun and spelling; original padding and engine argument preserved."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[677]/text()",
+    "alias": "combat_skill_infobox",
+    "target": "\\1",
+    "reason": "Full display value is supplied by the engine argument; the field has no lexical text to translate."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[678]/text()",
+    "alias": "repair_skill_infobox",
+    "target": "\\1",
+    "reason": "Full display value is supplied by the engine argument; the field has no lexical text to translate."
+  },
+  {
+    "id": "data/blueprints.xml#/FTL[1]/weaponBlueprint[1]/desc[1]/text()",
+    "alias": "u00005",
+    "target": "ssss",
+    "reason": "Opaque display diagnostic ssss in NOLOC ARTILLERY_BOSS_1 description; not ordinary English wording and not omitted from corpus. Retained exact Latin s sequence, independent of unreachable status."
+  },
+  {
+    "id": "data/blueprints.xml#/FTL[1]/weaponBlueprint[1]/tooltip[1]/text()",
+    "alias": "u00006",
+    "target": "Fsss",
+    "reason": "Opaque display diagnostic Fsss in NOLOC ARTILLERY_BOSS_1 tooltip. No intelligible English phrase to translate; exact literal retained and counted."
+  },
+  {
+    "id": "data/events_pirate.xml#/FTL[1]/textList[7]/text[1]/text()",
+    "alias": "u00093",
+    "target": "SSSSSSSSSSSSSSSSS",
+    "reason": "Legacy hiss-only BOARDERS_PIRATE textList is visible display content, not a lookup key. Exact seventeen S characters preserve the hissing effect; reachability remains unverified."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[1]/text()",
+    "alias": "u00132",
+    "target": "Kirby",
+    "reason": "Kirby is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[2]/text()",
+    "alias": "u00133",
+    "target": "Ma Fan",
+    "reason": "Ma Fan is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[3]/text()",
+    "alias": "u00134",
+    "target": "Jon",
+    "reason": "Jon is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[4]/text()",
+    "alias": "u00135",
+    "target": "Bjorn",
+    "reason": "Bjorn is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. Do not infer an accented Björn spelling; pinned English uses Bjorn."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[5]/text()",
+    "alias": "u00136",
+    "target": "Justin",
+    "reason": "Justin is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[6]/text()",
+    "alias": "u00137",
+    "target": "Matt",
+    "reason": "Matt is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[7]/text()",
+    "alias": "u00138",
+    "target": "Oni",
+    "reason": "Oni is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[8]/text()",
+    "alias": "u00139",
+    "target": "Jack",
+    "reason": "Jack is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[9]/text()",
+    "alias": "u00140",
+    "target": "Markus",
+    "reason": "Markus is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[10]/text()",
+    "alias": "u00141",
+    "target": "Adnan",
+    "reason": "Adnan is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[11]/text()",
+    "alias": "u00142",
+    "target": "Hector",
+    "reason": "Hector is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. Personal Hector, not a new classical-name adaptation."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[12]/text()",
+    "alias": "u00143",
+    "target": "Liu Jun",
+    "reason": "Liu Jun is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[13]/text()",
+    "alias": "u00144",
+    "target": "Jose",
+    "reason": "Jose is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. Pinned Jose has no accent; no orthographic normalization from another language."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[14]/text()",
+    "alias": "u00145",
+    "target": "Liam",
+    "reason": "Liam is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[15]/text()",
+    "alias": "u00146",
+    "target": "Eoin",
+    "reason": "Eoin is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[16]/text()",
+    "alias": "u00147",
+    "target": "Markel",
+    "reason": "Markel is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[17]/text()",
+    "alias": "u00148",
+    "target": "Nathan",
+    "reason": "Nathan is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[18]/text()",
+    "alias": "u00149",
+    "target": "Tomas",
+    "reason": "Tomas is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. Retain Tomas rather than infer a Romanian or accented equivalent."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[19]/text()",
+    "alias": "u00150",
+    "target": "Filip",
+    "reason": "Filip is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[20]/text()",
+    "alias": "u00151",
+    "target": "Nikola",
+    "reason": "Nikola is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[21]/text()",
+    "alias": "u00152",
+    "target": "Maxim",
+    "reason": "Maxim is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[22]/text()",
+    "alias": "u00153",
+    "target": "Artyom",
+    "reason": "Artyom is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[23]/text()",
+    "alias": "u00154",
+    "target": "Mikhail",
+    "reason": "Mikhail is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[24]/text()",
+    "alias": "u00155",
+    "target": "Tai Yi",
+    "reason": "Tai Yi is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[25]/text()",
+    "alias": "u00156",
+    "target": "Junpeng",
+    "reason": "Junpeng is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[26]/text()",
+    "alias": "u00157",
+    "target": "Steven",
+    "reason": "Steven is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[27]/text()",
+    "alias": "u00158",
+    "target": "Ferry",
+    "reason": "Ferry is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. Ferry is the listed personal name, not a boat label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[28]/text()",
+    "alias": "u00159",
+    "target": "Sem",
+    "reason": "Sem is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[29]/text()",
+    "alias": "u00160",
+    "target": "Tee Lek",
+    "reason": "Tee Lek is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[30]/text()",
+    "alias": "u00161",
+    "target": "Matthieu",
+    "reason": "Matthieu is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[31]/text()",
+    "alias": "u00162",
+    "target": "King",
+    "reason": "King is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. King is a crew name here, not a royal title to translate."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[32]/text()",
+    "alias": "u00163",
+    "target": "Graffin",
+    "reason": "Graffin is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[33]/text()",
+    "alias": "u00164",
+    "target": "Hutz",
+    "reason": "Hutz is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[34]/text()",
+    "alias": "u00165",
+    "target": "Atreyu",
+    "reason": "Atreyu is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[35]/text()",
+    "alias": "u00166",
+    "target": "Bryan",
+    "reason": "Bryan is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[36]/text()",
+    "alias": "u00167",
+    "target": "Zas",
+    "reason": "Zas is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[37]/text()",
+    "alias": "u00168",
+    "target": "Bigby",
+    "reason": "Bigby is the personal display name in the original male Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[2]/name[1]/text()",
+    "alias": "u00169",
+    "target": "T'ten",
+    "reason": "T'ten is the personal display name in the original female Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[2]/name[2]/text()",
+    "alias": "u00170",
+    "target": "Layla",
+    "reason": "Layla is the personal display name in the original female Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[2]/name[3]/text()",
+    "alias": "u00171",
+    "target": "Jill",
+    "reason": "Jill is the personal display name in the original female Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[2]/name[4]/text()",
+    "alias": "u00172",
+    "target": "Alison",
+    "reason": "Alison is the personal display name in the original female Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[2]/name[5]/text()",
+    "alias": "u00173",
+    "target": "Lexie",
+    "reason": "Lexie is the personal display name in the original female Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[2]/name[6]/text()",
+    "alias": "u00174",
+    "target": "Aki",
+    "reason": "Aki is the personal display name in the original female Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[2]/name[7]/text()",
+    "alias": "u00175",
+    "target": "Maria",
+    "reason": "Maria is the personal display name in the original female Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[2]/name[8]/text()",
+    "alias": "u00176",
+    "target": "Lauren",
+    "reason": "Lauren is the personal display name in the original female Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[2]/name[9]/text()",
+    "alias": "u00177",
+    "target": "Elizabeth",
+    "reason": "Elizabeth is the personal display name in the original female Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[2]/name[10]/text()",
+    "alias": "u00178",
+    "target": "Nazia",
+    "reason": "Nazia is the personal display name in the original female Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[2]/name[11]/text()",
+    "alias": "u00179",
+    "target": "Emily",
+    "reason": "Emily is the personal display name in the original female Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[2]/name[12]/text()",
+    "alias": "u00180",
+    "target": "Willow",
+    "reason": "Willow is the personal display name in the original female Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. Willow is the personal name, not a tree label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[2]/name[13]/text()",
+    "alias": "u00181",
+    "target": "Xin Xin",
+    "reason": "Xin Xin is the personal display name in the original female Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[2]/name[14]/text()",
+    "alias": "u00182",
+    "target": "Felicity",
+    "reason": "Felicity is the personal display name in the original female Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[2]/name[15]/text()",
+    "alias": "u00183",
+    "target": "Ariel",
+    "reason": "Ariel is the personal display name in the original female Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[2]/name[16]/text()",
+    "alias": "u00184",
+    "target": "Aisha",
+    "reason": "Aisha is the personal display name in the original female Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[2]/name[17]/text()",
+    "alias": "u00185",
+    "target": "Manon",
+    "reason": "Manon is the personal display name in the original female Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[2]/name[18]/text()",
+    "alias": "u00186",
+    "target": "Emma",
+    "reason": "Emma is the personal display name in the original female Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[2]/name[19]/text()",
+    "alias": "u00187",
+    "target": "Sophia",
+    "reason": "Sophia is the personal display name in the original female Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[2]/name[20]/text()",
+    "alias": "u00188",
+    "target": "Rebekah",
+    "reason": "Rebekah is the personal display name in the original female Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. Preserve Rebekah rather than substitute a Romanian cognate."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[2]/name[21]/text()",
+    "alias": "u00189",
+    "target": "Lisandra",
+    "reason": "Lisandra is the personal display name in the original female Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. Pinned spelling is Lisandra; no invented alternate spelling."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[2]/name[22]/text()",
+    "alias": "u00190",
+    "target": "Pipaluk",
+    "reason": "Pipaluk is the personal display name in the original female Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[2]/name[23]/text()",
+    "alias": "u00191",
+    "target": "Lana",
+    "reason": "Lana is the personal display name in the original female Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[2]/name[24]/text()",
+    "alias": "u00192",
+    "target": "Noemi",
+    "reason": "Noemi is the personal display name in the original female Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[2]/name[25]/text()",
+    "alias": "u00193",
+    "target": "Valeriya",
+    "reason": "Valeriya is the personal display name in the original female Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[2]/name[26]/text()",
+    "alias": "u00194",
+    "target": "Gracie",
+    "reason": "Gracie is the personal display name in the original female Human pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[3]/name[1]/text()",
+    "alias": "u00195",
+    "target": "Beth",
+    "reason": "Beth is the personal display name in the female Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[3]/name[2]/text()",
+    "alias": "u00196",
+    "target": "Debbie",
+    "reason": "Debbie is the personal display name in the female Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[3]/name[3]/text()",
+    "alias": "u00197",
+    "target": "Kara",
+    "reason": "Kara is the personal display name in the female Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[1]/text()",
+    "alias": "u00198",
+    "target": "Alex Rigopulos",
+    "reason": "Alex Rigopulos is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[2]/@short",
+    "alias": "u00199",
+    "target": "Mort",
+    "reason": "Mort is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. Mort is the explicit short display of Mortraven; preserve that full/short relation."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[2]/text()",
+    "alias": "u00200",
+    "target": "Mortraven",
+    "reason": "Mortraven is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. Mortraven is a supporter/crew handle, not a descriptive raven phrase."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[3]/text()",
+    "alias": "u00201",
+    "target": "Notch",
+    "reason": "Notch is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. Notch is a supporter/crew handle, not the common-noun notch."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[4]/text()",
+    "alias": "u00202",
+    "target": "Steven",
+    "reason": "Steven is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[5]/@short",
+    "alias": "u00203",
+    "target": "WaiShing",
+    "reason": "WaiShing is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. WaiShing is the explicit no-hyphen short display; preserve its distinction from full Wai-Shing."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[5]/text()",
+    "alias": "u00204",
+    "target": "Wai-Shing",
+    "reason": "Wai-Shing is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. Wai-Shing is the full display paired with short WaiShing; preserve the hyphen here."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[6]/text()",
+    "alias": "u00205",
+    "target": "Kadreal",
+    "reason": "Kadreal is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[7]/text()",
+    "alias": "u00206",
+    "target": "Starger",
+    "reason": "Starger is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[8]/text()",
+    "alias": "u00207",
+    "target": "Andrew Fenn",
+    "reason": "Andrew Fenn is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[9]/text()",
+    "alias": "u00208",
+    "target": "Mr Buga",
+    "reason": "Mr Buga is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. Mr Buga is the submitted supporter/crew display identity, kept whole rather than translating the title fragment."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[10]/text()",
+    "alias": "u00209",
+    "target": "Borman",
+    "reason": "Borman is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[11]/text()",
+    "alias": "u00210",
+    "target": "Scott Kletzkin",
+    "reason": "Scott Kletzkin is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[12]/text()",
+    "alias": "u00211",
+    "target": "Fleischy",
+    "reason": "Fleischy is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[13]/text()",
+    "alias": "u00212",
+    "target": "Joel",
+    "reason": "Joel is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[14]/text()",
+    "alias": "u00213",
+    "target": "Shelton",
+    "reason": "Shelton is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[15]/text()",
+    "alias": "u00214",
+    "target": "Tach",
+    "reason": "Tach is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[16]/text()",
+    "alias": "u00215",
+    "target": "Logan Johnson",
+    "reason": "Logan Johnson is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[17]/text()",
+    "alias": "u00216",
+    "target": "Enzo Martin",
+    "reason": "Enzo Martin is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[18]/text()",
+    "alias": "u00217",
+    "target": "Jax",
+    "reason": "Jax is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[19]/text()",
+    "alias": "u00218",
+    "target": "Jeff Baars",
+    "reason": "Jeff Baars is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[20]/text()",
+    "alias": "u00219",
+    "target": "Ohm",
+    "reason": "Ohm is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. Ohm is a name in this pool, not an electrical unit label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[21]/text()",
+    "alias": "u00220",
+    "target": "Ihlay Caris",
+    "reason": "Ihlay Caris is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[22]/text()",
+    "alias": "u00221",
+    "target": "Gumpo",
+    "reason": "Gumpo is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[23]/text()",
+    "alias": "u00222",
+    "target": "Zerimar",
+    "reason": "Zerimar is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[24]/text()",
+    "alias": "u00223",
+    "target": "Bomfy M",
+    "reason": "Bomfy M is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[25]/text()",
+    "alias": "u00224",
+    "target": "Nekose",
+    "reason": "Nekose is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[26]/text()",
+    "alias": "u00225",
+    "target": "Scoops",
+    "reason": "Scoops is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. Scoops is a supporter/crew handle, not an action or utensil."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[27]/text()",
+    "alias": "u00226",
+    "target": "Remo",
+    "reason": "Remo is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[28]/text()",
+    "alias": "u00227",
+    "target": "Berko",
+    "reason": "Berko is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[29]/text()",
+    "alias": "u00228",
+    "target": "Jorlack",
+    "reason": "Jorlack is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[30]/text()",
+    "alias": "u00229",
+    "target": "Hassifa",
+    "reason": "Hassifa is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[31]/@short",
+    "alias": "u00230",
+    "target": "Magmar",
+    "reason": "Magmar is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. Magmar is the source short display for Magmaros, not a new unrelated name."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[31]/text()",
+    "alias": "u00231",
+    "target": "Magmaros",
+    "reason": "Magmaros is the personal display name in the male Human supporter pool. Its Latin spelling is retained in Romanian; no prose translation or inferred identity is added. Magmaros is the full name paired with short Magmar."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[32]/text()",
+    "alias": "u00232",
+    "target": "Butters",
+    "reason": "Butters is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. Butters is a supporter handle, not dairy goods."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[33]/text()",
+    "alias": "u00233",
+    "target": "Josh Cubbin",
+    "reason": "Josh Cubbin is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[34]/text()",
+    "alias": "u00234",
+    "target": "Vitas Varnas",
+    "reason": "Vitas Varnas is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[35]/text()",
+    "alias": "u00235",
+    "target": "Monsvik",
+    "reason": "Monsvik is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[36]/text()",
+    "alias": "u00236",
+    "target": "Grozoly",
+    "reason": "Grozoly is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[37]/text()",
+    "alias": "u00237",
+    "target": "Sean O'Regan",
+    "reason": "Sean O'Regan is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. Preserve the apostrophe in O'Regan."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[38]/text()",
+    "alias": "u00238",
+    "target": "Tom Banks",
+    "reason": "Tom Banks is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[39]/text()",
+    "alias": "u00239",
+    "target": "Nikmi",
+    "reason": "Nikmi is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[40]/text()",
+    "alias": "u00240",
+    "target": "Mullett",
+    "reason": "Mullett is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[41]/text()",
+    "alias": "u00241",
+    "target": "Vivimord",
+    "reason": "Vivimord is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[42]/text()",
+    "alias": "u00242",
+    "target": "Craig Dolan",
+    "reason": "Craig Dolan is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[43]/text()",
+    "alias": "u00243",
+    "target": "Dre Kozar",
+    "reason": "Dre Kozar is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[44]/text()",
+    "alias": "u00244",
+    "target": "Nick Lanng",
+    "reason": "Nick Lanng is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[45]/text()",
+    "alias": "u00245",
+    "target": "Giles",
+    "reason": "Giles is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[46]/text()",
+    "alias": "u00246",
+    "target": "CY Heng",
+    "reason": "CY Heng is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. Keep CY initials unexpanded."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[47]/@short",
+    "alias": "u00247",
+    "target": "Narth",
+    "reason": "Narth is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. Short Narth is paired with Narthollis."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[47]/text()",
+    "alias": "u00248",
+    "target": "Narthollis",
+    "reason": "Narthollis is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. Full Narthollis is paired with Narth."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[48]/@short",
+    "alias": "u00249",
+    "target": "Schultze",
+    "reason": "Schultze is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. Short Schultze is paired with Norwyn Schultze."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[48]/text()",
+    "alias": "u00250",
+    "target": "Norwyn Schultze",
+    "reason": "Norwyn Schultze is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. Keep the full Norwyn Schultze paired with Schultze."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[49]/@short",
+    "alias": "u00251",
+    "target": "Chriz",
+    "reason": "Chriz is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. Short Chriz is paired with Christoph Z."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[49]/text()",
+    "alias": "u00252",
+    "target": "Christoph Z",
+    "reason": "Christoph Z is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. Full Christoph Z is paired with Chriz; Z remains unexpanded."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[50]/text()",
+    "alias": "u00253",
+    "target": "Bruce Geryk",
+    "reason": "Bruce Geryk is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[51]/text()",
+    "alias": "u00254",
+    "target": "Chris Phillips",
+    "reason": "Chris Phillips is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[52]/text()",
+    "alias": "u00255",
+    "target": "Mikael Olofsson",
+    "reason": "Mikael Olofsson is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[53]/text()",
+    "alias": "u00256",
+    "target": "James Pomeroy",
+    "reason": "James Pomeroy is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[54]/text()",
+    "alias": "u00257",
+    "target": "Mike Weston",
+    "reason": "Mike Weston is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[55]/text()",
+    "alias": "u00258",
+    "target": "Jason Bovee",
+    "reason": "Jason Bovee is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[56]/text()",
+    "alias": "u00259",
+    "target": "Xemu",
+    "reason": "Xemu is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[57]/text()",
+    "alias": "u00260",
+    "target": "Nick Breckon",
+    "reason": "Nick Breckon is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[58]/text()",
+    "alias": "u00261",
+    "target": "Kapalka",
+    "reason": "Kapalka is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[59]/text()",
+    "alias": "u00262",
+    "target": "Stick",
+    "reason": "Stick is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. Stick is a supporter handle, not a wooden object."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[60]/text()",
+    "alias": "u00263",
+    "target": "Roper",
+    "reason": "Roper is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[61]/@short",
+    "alias": "u00264",
+    "target": "Frederic",
+    "reason": "Frederic is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. Short Frederic deliberately lacks final k; do not equalize it with Frederick."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[61]/text()",
+    "alias": "u00265",
+    "target": "Frederick",
+    "reason": "Frederick is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. Full Frederick retains final k, distinct from short Frederic."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[62]/text()",
+    "alias": "u00266",
+    "target": "Henrik Aasted",
+    "reason": "Henrik Aasted is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[63]/text()",
+    "alias": "u00267",
+    "target": "Firedihm",
+    "reason": "Firedihm is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[64]/text()",
+    "alias": "u00268",
+    "target": "Triko",
+    "reason": "Triko is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[65]/@short",
+    "alias": "u00269",
+    "target": "Mara",
+    "reason": "Mara is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. Mara is the explicit shortened Maradine, not an independently inferred identity."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[65]/text()",
+    "alias": "u00270",
+    "target": "Maradine",
+    "reason": "Maradine is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. Full Maradine stays paired with short Mara."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[66]/@short",
+    "alias": "u00271",
+    "target": "Swamps",
+    "reason": "Swamps is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. Swamps is the source short display for Swampson, not wetlands."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[66]/text()",
+    "alias": "u00272",
+    "target": "Swampson",
+    "reason": "Swampson is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. Full Swampson remains paired with Swamps."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[67]/text()",
+    "alias": "u00273",
+    "target": "Arries",
+    "reason": "Arries is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[68]/text()",
+    "alias": "u00274",
+    "target": "Elnubnub",
+    "reason": "Elnubnub is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[69]/text()",
+    "alias": "u00275",
+    "target": "Ken",
+    "reason": "Ken is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[70]/text()",
+    "alias": "u00276",
+    "target": "Randy Walker",
+    "reason": "Randy Walker is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[71]/text()",
+    "alias": "u00277",
+    "target": "Declan",
+    "reason": "Declan is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[72]/text()",
+    "alias": "u00278",
+    "target": "Luaan Ti",
+    "reason": "Luaan Ti is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[73]/text()",
+    "alias": "u00279",
+    "target": "Kirkner",
+    "reason": "Kirkner is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[74]/text()",
+    "alias": "u00280",
+    "target": "Lombard",
+    "reason": "Lombard is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[75]/text()",
+    "alias": "u00281",
+    "target": "Feras",
+    "reason": "Feras is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[76]/text()",
+    "alias": "u00282",
+    "target": "Yeoz",
+    "reason": "Yeoz is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[77]/text()",
+    "alias": "u00283",
+    "target": "Ryan Maniscalco",
+    "reason": "Ryan Maniscalco is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[78]/text()",
+    "alias": "u00284",
+    "target": "GM Faux",
+    "reason": "GM Faux is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. GM Faux is a submitted handle; do not translate Faux as false or expand GM."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[79]/text()",
+    "alias": "u00285",
+    "target": "O. Williams",
+    "reason": "O. Williams is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. O. is an initial, not a word to translate or expand."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[80]/text()",
+    "alias": "u00286",
+    "target": "Yevon Si",
+    "reason": "Yevon Si is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[81]/text()",
+    "alias": "u00287",
+    "target": "Johnny Maloney",
+    "reason": "Johnny Maloney is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[82]/text()",
+    "alias": "u00288",
+    "target": "Will",
+    "reason": "Will is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. Will is a personal name here, not the English future auxiliary."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[83]/text()",
+    "alias": "u00289",
+    "target": "Maxwell",
+    "reason": "Maxwell is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[84]/text()",
+    "alias": "u00290",
+    "target": "Thomas Bloch",
+    "reason": "Thomas Bloch is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[85]/text()",
+    "alias": "u00291",
+    "target": "Rynhart",
+    "reason": "Rynhart is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[86]/text()",
+    "alias": "u00292",
+    "target": "Cremity",
+    "reason": "Cremity is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[87]/text()",
+    "alias": "u00293",
+    "target": "AJ Hager",
+    "reason": "AJ Hager is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. AJ initials stay unexpanded."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[88]/text()",
+    "alias": "u00294",
+    "target": "Stephen Eckman",
+    "reason": "Stephen Eckman is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[89]/text()",
+    "alias": "u00295",
+    "target": "Jan Magne",
+    "reason": "Jan Magne is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[90]/text()",
+    "alias": "u00296",
+    "target": "Jack Shirai",
+    "reason": "Jack Shirai is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[91]/text()",
+    "alias": "u00297",
+    "target": "Julian Rafn",
+    "reason": "Julian Rafn is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[92]/text()",
+    "alias": "u00298",
+    "target": "Markand",
+    "reason": "Markand is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[93]/text()",
+    "alias": "u00299",
+    "target": "Steven Dengler",
+    "reason": "Steven Dengler is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[94]/text()",
+    "alias": "u00300",
+    "target": "Nelis",
+    "reason": "Nelis is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[95]/text()",
+    "alias": "u00301",
+    "target": "Chris Malott",
+    "reason": "Chris Malott is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[96]/text()",
+    "alias": "u00302",
+    "target": "Davion",
+    "reason": "Davion is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[97]/text()",
+    "alias": "u00303",
+    "target": "Jon Caldwell",
+    "reason": "Jon Caldwell is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[98]/text()",
+    "alias": "u00304",
+    "target": "Kusy",
+    "reason": "Kusy is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[99]/text()",
+    "alias": "u00305",
+    "target": "Lagardi",
+    "reason": "Lagardi is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[100]/text()",
+    "alias": "u00306",
+    "target": "Vincent",
+    "reason": "Vincent is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[101]/text()",
+    "alias": "u00307",
+    "target": "Kevin Fish",
+    "reason": "Kevin Fish is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. Fish is part of Kevin Fish, not an animal label."
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[102]/text()",
+    "alias": "u00308",
+    "target": "Turing",
+    "reason": "Turing is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[103]/text()",
+    "alias": "u00309",
+    "target": "Stelly",
+    "reason": "Stelly is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[104]/text()",
+    "alias": "u00310",
+    "target": "Teldarin",
+    "reason": "Teldarin is a personal display identity in the English male Human supporter pool; preserve its Latin spelling in Romanian, including the source short/full distinction. "
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[233]/text()",
+    "alias": "ship_PLAYER_SHIP_ANAEROBIC_name",
+    "target": "Kruos",
+    "reason": "Kruos is the approved ship proper name (ftl-196), retained in Latin spelling."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[245]/text()",
+    "alias": "ship_PLAYER_SHIP_CRYSTAL_name",
+    "target": "Bravais",
+    "reason": "Bravais is the approved ship proper name (ftl-194); preserve its Latin form."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[257]/text()",
+    "alias": "ship_PLAYER_SHIP_ENERGY_2_name",
+    "target": "Noether",
+    "reason": "Noether is the approved ship proper name (ftl-180), not a descriptive noun."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[261]/text()",
+    "alias": "ship_PLAYER_SHIP_ENERGY_3_name",
+    "target": "Cerenkov",
+    "reason": "Cerenkov is the approved ship proper name (ftl-181); do not replace its spelling with another scientific transliteration."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[269]/text()",
+    "alias": "ship_PLAYER_SHIP_ENGI_3_name",
+    "target": "Tetragon",
+    "reason": "Tetragon is the approved ship name (ftl-175) and also an intelligible Romanian geometric form."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[277]/text()",
+    "alias": "ship_PLAYER_SHIP_FED_2_name",
+    "target": "Nisos",
+    "reason": "Nisos is the approved ship proper name (ftl-177), retained in Latin."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[285]/text()",
+    "alias": "ship_PLAYER_SHIP_JELLY_name",
+    "target": "Man of War",
+    "reason": "Man of War is explicitly retained in approved glossary ftl-185; do not newly translate its naval/animal wordplay."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[293]/text()",
+    "alias": "ship_PLAYER_SHIP_JELLY_3_name",
+    "target": "Ariolimax",
+    "reason": "Ariolimax is the approved ship name (ftl-187), a Latin taxonomic-looking proper name rather than a prose slug label."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[324]/text()",
+    "alias": "ship_PLAYER_SHIP_ROCK_2_name",
+    "target": "Shivan",
+    "reason": "Shivan is the approved ship proper name (ftl-189), preserved unchanged."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[336]/text()",
+    "alias": "ship_PLAYER_SHIP_STEALTH_2_name",
+    "target": "DA-SR 12",
+    "reason": "DA-SR 12 is the exact approved alphanumeric ship name (ftl-192), including the hyphen, space and number."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[340]/text()",
+    "alias": "ship_PLAYER_SHIP_STEALTH_3_name",
+    "target": "Simo-H",
+    "reason": "Simo-H is the approved alphanumeric ship name (ftl-193), including the case and hyphen."
+  },
+  {
+    "id": "data/text_events.xml#/FTL[1]/text[1]/text()",
+    "alias": "name_Ariadne",
+    "target": "Ariadne",
+    "reason": "Approved personal name Ariadne (ftl-004), preserved without substitution; female evidence remains in glossary."
+  },
+  {
+    "id": "data/text_events.xml#/FTL[1]/text[2]/text()",
+    "alias": "name_Charlie",
+    "target": "Charlie",
+    "reason": "Approved recruitment name Charlie (ftl-014), not a translatable role; male branch facts stay separate."
+  },
+  {
+    "id": "data/text_events.xml#/FTL[1]/text[3]/text()",
+    "alias": "name_DrJones",
+    "target": "Dr. Jones",
+    "reason": "Approved full display name Dr. Jones (ftl-015); Dr. is also the standard Romanian doctor abbreviation and does not establish gender."
+  },
+  {
+    "id": "data/text_events.xml#/FTL[1]/text[5]/text()",
+    "alias": "name_Kazaaak",
+    "target": "Kazaaak",
+    "reason": "Kazaaak is the exact approved recruited short name under ftl-002; preserve its relation to KazaaakplethKilik."
+  },
+  {
+    "id": "data/text_events.xml#/FTL[1]/text[7]/text()",
+    "alias": "name_Ruwen",
+    "target": "Ruwen",
+    "reason": "Approved personal name Ruwen (ftl-003), with no inferred gender or added title."
+  },
+  {
+    "id": "data/text_events.xml#/FTL[1]/text[8]/text()",
+    "alias": "name_Slocknog",
+    "target": "Slocknog",
+    "reason": "Approved personal name Slocknog (ftl-005), retained in Latin spelling."
+  },
+  {
+    "id": "data/text_events.xml#/FTL[1]/text[10]/text()",
+    "alias": "name_Virus",
+    "target": "Virus",
+    "reason": "Approved recruit name Virus (ftl-007); Romanian also spells the common computer-virus noun virus, and name capitalization is preserved."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[65]/text()",
+    "alias": "crew_anaerobic_title",
+    "target": "Lanius",
+    "reason": "Lanius is the approved species title in ftl-023; Latin form preserved."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[66]/text()",
+    "alias": "crew_anaerobic_short",
+    "target": "Lanius",
+    "reason": "Lanius is also the explicit short species label; approved ftl-023 has the same Latin form."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[77]/text()",
+    "alias": "crew_energy_title",
+    "target": "Zoltan",
+    "reason": "Zoltan is the approved species title (ftl-021), not a generic power label."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[78]/text()",
+    "alias": "crew_energy_short",
+    "target": "Zoltan",
+    "reason": "Zoltan is the approved short species name (ftl-021), identical to the full title."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[83]/text()",
+    "alias": "crew_engi_title",
+    "target": "Engi",
+    "reason": "Engi is the approved species name (ftl-017); do not expand it into engineer."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[84]/text()",
+    "alias": "crew_engi_short",
+    "target": "Engi",
+    "reason": "Engi is the approved short species label (ftl-017), retained separately from its full-title occurrence."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[92]/text()",
+    "alias": "crew_mantis_title",
+    "target": "Mantis",
+    "reason": "Mantis is the approved species name (ftl-018); do not substitute the Romanian insect noun."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[93]/text()",
+    "alias": "crew_mantis_short",
+    "target": "Mantis",
+    "reason": "Mantis is also the approved short species label (ftl-018); same Latin name, distinct source ID."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[546]/text()",
+    "alias": "weapon_LASER_CHAINGUN_2_short",
+    "target": "Vulcan",
+    "reason": "Vulcan is the source short display name for Chain Vulcan and the proper-name portion of approved ftl-152 Vulcan în lanț; the short field deliberately omits the behavior modifier."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[582]/text()",
+    "alias": "weapon_MISSILES_1_short",
+    "target": "Leto",
+    "reason": "Approved Leto missile proper designation; no descriptive English noun remains in the short label."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[586]/text()",
+    "alias": "weapon_MISSILES_2_short",
+    "target": "Artemis",
+    "reason": "Approved Artemis missile proper designation for the enemy launcher; Latin proper name retained."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[590]/text()",
+    "alias": "weapon_MISSILES_2_PLAYER_short",
+    "target": "Artemis",
+    "reason": "Approved Artemis missile proper designation for the player launcher; distinct stable ID retained."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[594]/text()",
+    "alias": "weapon_MISSILES_3_short",
+    "target": "Hermes",
+    "reason": "Approved Hermes missile proper designation; no descriptive English noun remains in the short label."
+  },
+  {
+    "id": "data/text_events.xml#/FTL[1]/text[2857]/text()",
+    "alias": "event_ZOLTAN_RIFT_FIGHT_c1_choice",
+    "target": "Mantis.",
+    "reason": "Approved species name Mantis (ftl-018) has the same Romanian spelling; terminal period retained, no English prose fallback."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[10]/text()",
+    "alias": "mainmenu_tutorial",
+    "target": "TUTORIAL",
+    "reason": "TUTORIAL is the natural Romanian instructional UI noun with identical spelling; deliberately authored uppercase menu label."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[19]/text()",
+    "alias": "escape_hangar",
+    "target": "HANGAR",
+    "reason": "HANGAR is the Romanian noun for the ship hangar, with identical spelling; deliberately authored uppercase destination label."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[64]/text()",
+    "alias": "options_frame_video",
+    "target": "VIDEO",
+    "reason": "VIDEO is the standard Romanian audiovisual heading with identical spelling."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[182]/text()",
+    "alias": "keycap_altgr",
+    "target": "ALT GR",
+    "reason": "ALT GR is the printed/conventional name of the specific keyboard key keycap_altgr; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[183]/text()",
+    "alias": "keycap_backspace",
+    "target": "BACKSPACE",
+    "reason": "BACKSPACE is the printed/conventional name of the specific keyboard key keycap_backspace; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[184]/text()",
+    "alias": "keycap_break",
+    "target": "BREAK",
+    "reason": "BREAK is the printed/conventional name of the specific keyboard key keycap_break; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[185]/text()",
+    "alias": "keycap_capslock",
+    "target": "CAPS LOCK",
+    "reason": "CAPS LOCK is the printed/conventional name of the specific keyboard key keycap_capslock; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[186]/text()",
+    "alias": "keycap_clear",
+    "target": "CLEAR",
+    "reason": "CLEAR is the printed/conventional name of the specific keyboard key keycap_clear; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[187]/text()",
+    "alias": "keycap_compose",
+    "target": "COMPOSE",
+    "reason": "COMPOSE is the printed/conventional name of the specific keyboard key keycap_compose; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[188]/text()",
+    "alias": "keycap_delete",
+    "target": "DELETE",
+    "reason": "DELETE is the printed/conventional name of the specific keyboard key keycap_delete; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[190]/text()",
+    "alias": "keycap_end",
+    "target": "END",
+    "reason": "END is the printed/conventional name of the specific keyboard key keycap_end; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[191]/text()",
+    "alias": "keycap_enter",
+    "target": "ENTER",
+    "reason": "ENTER is the printed/conventional name of the specific keyboard key keycap_enter; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[192]/text()",
+    "alias": "keycap_escape",
+    "target": "ESCAPE",
+    "reason": "ESCAPE is the printed/conventional name of the specific keyboard key keycap_escape; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[193]/text()",
+    "alias": "keycap_euro",
+    "target": "EURO",
+    "reason": "EURO is the printed/conventional name of the specific keyboard key keycap_euro; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[194]/text()",
+    "alias": "keycap_f1",
+    "target": "F1",
+    "reason": "F1 is the printed/conventional name of the specific keyboard key keycap_f1; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[195]/text()",
+    "alias": "keycap_f2",
+    "target": "F2",
+    "reason": "F2 is the printed/conventional name of the specific keyboard key keycap_f2; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[196]/text()",
+    "alias": "keycap_f3",
+    "target": "F3",
+    "reason": "F3 is the printed/conventional name of the specific keyboard key keycap_f3; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[197]/text()",
+    "alias": "keycap_f4",
+    "target": "F4",
+    "reason": "F4 is the printed/conventional name of the specific keyboard key keycap_f4; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[198]/text()",
+    "alias": "keycap_f5",
+    "target": "F5",
+    "reason": "F5 is the printed/conventional name of the specific keyboard key keycap_f5; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[199]/text()",
+    "alias": "keycap_f6",
+    "target": "F6",
+    "reason": "F6 is the printed/conventional name of the specific keyboard key keycap_f6; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[200]/text()",
+    "alias": "keycap_f7",
+    "target": "F7",
+    "reason": "F7 is the printed/conventional name of the specific keyboard key keycap_f7; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[201]/text()",
+    "alias": "keycap_f8",
+    "target": "F8",
+    "reason": "F8 is the printed/conventional name of the specific keyboard key keycap_f8; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[202]/text()",
+    "alias": "keycap_f9",
+    "target": "F9",
+    "reason": "F9 is the printed/conventional name of the specific keyboard key keycap_f9; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[203]/text()",
+    "alias": "keycap_f10",
+    "target": "F10",
+    "reason": "F10 is the printed/conventional name of the specific keyboard key keycap_f10; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[204]/text()",
+    "alias": "keycap_f11",
+    "target": "F11",
+    "reason": "F11 is the printed/conventional name of the specific keyboard key keycap_f11; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[205]/text()",
+    "alias": "keycap_f12",
+    "target": "F12",
+    "reason": "F12 is the printed/conventional name of the specific keyboard key keycap_f12; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[206]/text()",
+    "alias": "keycap_f13",
+    "target": "F13",
+    "reason": "F13 is the printed/conventional name of the specific keyboard key keycap_f13; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[207]/text()",
+    "alias": "keycap_f14",
+    "target": "F14",
+    "reason": "F14 is the printed/conventional name of the specific keyboard key keycap_f14; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[208]/text()",
+    "alias": "keycap_f15",
+    "target": "F15",
+    "reason": "F15 is the printed/conventional name of the specific keyboard key keycap_f15; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[209]/text()",
+    "alias": "keycap_help",
+    "target": "HELP",
+    "reason": "HELP is the printed/conventional name of the specific keyboard key keycap_help; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[210]/text()",
+    "alias": "keycap_home",
+    "target": "HOME",
+    "reason": "HOME is the printed/conventional name of the specific keyboard key keycap_home; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[211]/text()",
+    "alias": "keycap_insert",
+    "target": "INSERT",
+    "reason": "INSERT is the printed/conventional name of the specific keyboard key keycap_insert; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[236]/text()",
+    "alias": "keycap_numlock",
+    "target": "NUM LOCK",
+    "reason": "NUM LOCK is the printed/conventional name of the specific keyboard key keycap_numlock; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[237]/text()",
+    "alias": "keycap_pagedown",
+    "target": "PAGE DOWN",
+    "reason": "PAGE DOWN is the printed/conventional name of the specific keyboard key keycap_pagedown; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[238]/text()",
+    "alias": "keycap_pageup",
+    "target": "PAGE UP",
+    "reason": "PAGE UP is the printed/conventional name of the specific keyboard key keycap_pageup; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[239]/text()",
+    "alias": "keycap_pause",
+    "target": "PAUSE",
+    "reason": "PAUSE is the printed/conventional name of the specific keyboard key keycap_pause; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[240]/text()",
+    "alias": "keycap_power",
+    "target": "POWER",
+    "reason": "POWER is the printed/conventional name of the specific keyboard key keycap_power; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[241]/text()",
+    "alias": "keycap_printscreen",
+    "target": "PRNT SCRN",
+    "reason": "PRNT SCRN is the printed/conventional name of the specific keyboard key keycap_printscreen; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[248]/text()",
+    "alias": "keycap_scrolllock",
+    "target": "SCROLL LOCK",
+    "reason": "SCROLL LOCK is the printed/conventional name of the specific keyboard key keycap_scrolllock; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[250]/text()",
+    "alias": "keycap_sysrq",
+    "target": "SYS RQ",
+    "reason": "SYS RQ is the printed/conventional name of the specific keyboard key keycap_sysrq; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[251]/text()",
+    "alias": "keycap_tab",
+    "target": "TAB",
+    "reason": "TAB is the printed/conventional name of the specific keyboard key keycap_tab; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[252]/text()",
+    "alias": "keycap_undo",
+    "target": "UNDO",
+    "reason": "UNDO is the printed/conventional name of the specific keyboard key keycap_undo; retain it to identify that hardware key, rather than translate it as a gameplay command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[315]/text()",
+    "alias": "normal",
+    "target": "Normal",
+    "reason": "Normal is the Romanian difficulty adjective with identical spelling."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[336]/text()",
+    "alias": "normal_button",
+    "target": "NORMAL",
+    "reason": "NORMAL is the Romanian difficulty adjective with identical spelling."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[352]/text()",
+    "alias": "typebutton_a",
+    "target": "A",
+    "reason": "The one-character ship layout identity A is the approved Type A label; not prose."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[353]/text()",
+    "alias": "typebutton_b",
+    "target": "B",
+    "reason": "The one-character ship layout identity B is the approved Type B label; not prose."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[354]/text()",
+    "alias": "typebutton_c",
+    "target": "C",
+    "reason": "The one-character ship layout identity C is the approved Type C label; not prose."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[474]/text()",
+    "alias": "map_sector",
+    "target": "SECTOR",
+    "reason": "SECTOR is the Romanian map-category noun with identical spelling."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[525]/text()",
+    "alias": "upgrade_frame_reactor",
+    "target": "REACTOR",
+    "reason": "REACTOR is the approved Romanian system noun with identical spelling."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[529]/text()",
+    "alias": "upgrade_max",
+    "target": "MAX",
+    "reason": "MAX is the Romanian-compatible maximum abbreviation for the fully upgraded state."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[568]/text()",
+    "alias": "repair_max",
+    "target": "MAX",
+    "reason": "MAX is the Romanian-compatible maximum abbreviation for full hull integrity."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[612]/text()",
+    "alias": "upgrade_reactor",
+    "target": "Reactor",
+    "reason": "Reactor is the approved Romanian system noun with identical spelling."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[700]/text()",
+    "alias": "chance_of_separator",
+    "target": ", ",
+    "reason": "Comma and space join the effect list; no lexical wording and delimiter preserved."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[710]/text()",
+    "alias": "type_laser",
+    "target": "Laser",
+    "reason": "Laser is the approved Romanian weapon type with identical spelling."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[860]/text()",
+    "alias": "gameover_button_hangar",
+    "target": "HANGAR",
+    "reason": "HANGAR is the Romanian building/menu noun with identical spelling."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[869]/text()",
+    "alias": "crewlist_comma",
+    "target": ", ",
+    "reason": "Comma and space separate displayed crew names; exact joining punctuation retained."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[875]/text()",
+    "alias": "subset_games",
+    "target": "subset games",
+    "reason": "The developer brand subset games retains its original credited lowercase spelling."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[879]/text()",
+    "alias": "andrew_church",
+    "target": "Andrew Church",
+    "reason": "Credit attribution names Andrew Church are proper personal/organization names, individually checked against English; spelling, accents, order and separators preserved."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[881]/text()",
+    "alias": "ben_prunty",
+    "target": "Ben Prunty",
+    "reason": "Credit attribution names Ben Prunty are proper personal/organization names, individually checked against English; spelling, accents, order and separators preserved."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[883]/text()",
+    "alias": "tom_jubert",
+    "target": "Tom Jubert",
+    "reason": "Credit attribution names Tom Jubert are proper personal/organization names, individually checked against English; spelling, accents, order and separators preserved."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[885]/text()",
+    "alias": "chris_a",
+    "target": "Chris Avellone",
+    "reason": "Credit attribution names Chris Avellone are proper personal/organization names, individually checked against English; spelling, accents, order and separators preserved."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[887]/text()",
+    "alias": "bryan_ma",
+    "target": "Bryan Ma",
+    "reason": "Credit attribution names Bryan Ma are proper personal/organization names, individually checked against English; spelling, accents, order and separators preserved."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[889]/text()",
+    "alias": "alison_w",
+    "target": "Alison Waller",
+    "reason": "Credit attribution names Alison Waller are proper personal/organization names, individually checked against English; spelling, accents, order and separators preserved."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[894]/text()",
+    "alias": "credits_loc_project_names",
+    "target": "Vladimir Konoplitsky, Alexander Skakovsky",
+    "reason": "Credit attribution names Vladimir Konoplitsky, Alexander Skakovsky are proper personal/organization names, individually checked against English; spelling, accents, order and separators preserved."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[896]/text()",
+    "alias": "credits_loc_fr_names",
+    "target": "Eric Holweck, Bérangère Holweck, Guillaume Pelletier",
+    "reason": "Credit attribution names Eric Holweck, Bérangère Holweck, Guillaume Pelletier are proper personal/organization names, individually checked against English; spelling, accents, order and separators preserved."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[898]/text()",
+    "alias": "credits_loc_it_names",
+    "target": "Alain Dellepiane, Fabio Bortolotti, Lorenzo Bertolucci, Matteo Scarabelli",
+    "reason": "Credit attribution names Alain Dellepiane, Fabio Bortolotti, Lorenzo Bertolucci, Matteo Scarabelli are proper personal/organization names, individually checked against English; spelling, accents, order and separators preserved."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[900]/text()",
+    "alias": "credits_loc_de_names",
+    "target": "Ulrich Onken, Constanze Vogl, Roland Strube",
+    "reason": "Credit attribution names Ulrich Onken, Constanze Vogl, Roland Strube are proper personal/organization names, individually checked against English; spelling, accents, order and separators preserved."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[902]/text()",
+    "alias": "credits_loc_es_names",
+    "target": "Alba Calvo, Ramón Méndez, Juan Ramón Acedo, Fernando Moreiras",
+    "reason": "Credit attribution names Alba Calvo, Ramón Méndez, Juan Ramón Acedo, Fernando Moreiras are proper personal/organization names, individually checked against English; spelling, accents, order and separators preserved."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[904]/text()",
+    "alias": "credits_loc_pl_names",
+    "target": "Andrzej Wróblewski, Marcin Serkies, Maciej Kowalik",
+    "reason": "Credit attribution names Andrzej Wróblewski, Marcin Serkies, Maciej Kowalik are proper personal/organization names, individually checked against English; spelling, accents, order and separators preserved."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[906]/text()",
+    "alias": "credits_loc_pt_BR_names",
+    "target": "Bruno Dias, Caio Uliana, Diego Perez, Thierry Banhete",
+    "reason": "Credit attribution names Bruno Dias, Caio Uliana, Diego Perez, Thierry Banhete are proper personal/organization names, individually checked against English; spelling, accents, order and separators preserved."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[908]/text()",
+    "alias": "credits_loc_ru_names",
+    "target": "Alexander Skakovsky, Vladimir Emyshev, Mikhail Shvyryaev, Dmitry Usov, Irina Nechaeva",
+    "reason": "Credit attribution names Alexander Skakovsky, Vladimir Emyshev, Mikhail Shvyryaev, Dmitry Usov, Irina Nechaeva are proper personal/organization names, individually checked against English; spelling, accents, order and separators preserved."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[910]/text()",
+    "alias": "credits_loc_ja_84",
+    "target": "8-4, Ltd.",
+    "reason": "Credit attribution names 8-4, Ltd. are proper personal/organization names, individually checked against English; spelling, accents, order and separators preserved."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[911]/text()",
+    "alias": "credits_loc_ja_names",
+    "target": "Kimitaka Ogawa, Hiroyuki Matsushita, Dermot Creegan, Graeme Howard, John Ricciardi",
+    "reason": "Credit attribution names Kimitaka Ogawa, Hiroyuki Matsushita, Dermot Creegan, Graeme Howard, John Ricciardi are proper personal/organization names, individually checked against English; spelling, accents, order and separators preserved."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[917]/text()",
+    "alias": "rapidxml",
+    "target": "RapidXML (c) 2006, 2007 Marcin Kalicinski",
+    "reason": "Complete attribution consists solely of library name, copyright symbol, years and credited person Marcin Kalicinski; all retained exactly."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[963]/text()",
+    "alias": "window_title",
+    "target": "FTL: Faster Than Light",
+    "reason": "FTL: Faster Than Light is the official game title, retained as a proper title."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[989]/text()",
+    "alias": "tutorial_extra_crew_1",
+    "target": "Tom",
+    "reason": "Tom is the source tutorial crew personal name; retained Latin spelling without inferring gender."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[990]/text()",
+    "alias": "tutorial_extra_crew_2",
+    "target": "Mona",
+    "reason": "Mona is the source tutorial crew personal name; retained Latin spelling without inferring gender."
+  }
+]

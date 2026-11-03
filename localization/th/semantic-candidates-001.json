@@ -1,0 +1,648 @@
+{
+  "kind": "deterministic-candidate-enumeration-not-semantic-review",
+  "selector": "'บีคอน' in frozen target",
+  "frozenRowsSha256": "00b9811fba914dac2b9bdb99704b05fc4c489b1bb7eca9d20f7fa52fd164c680",
+  "glossaryConcept": "ftl-060",
+  "acceptedTerm": "จุดสัญญาณ",
+  "count": 91,
+  "candidates": [
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[41]/text()",
+      "index": 1089,
+      "alias": "text_REBEL_PULSAR_TEXT_3",
+      "source": "You arrive at an infrequently used beacon close to a pulsar. Before long a Rebel ship happens to jump nearby. Looks like you'll have to fight.",
+      "target": "คุณมาถึงบีคอนที่ไม่ค่อยมีผู้ใช้ใกล้พัลซาร์ ไม่นานยานกบฏก็บังเอิญกระโดดมาถึงใกล้ ๆ ดูท่าคุณคงต้องสู้แล้ว"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[50]/text()",
+      "index": 1098,
+      "alias": "event_LANIUS_AUTO_REBEL_LIST_1_text",
+      "source": "You are able to retrieve a significant amount of data about the surrounding beacons from the scout before you scrap it.",
+      "target": "คุณดึงข้อมูลเกี่ยวกับบีคอนรอบ ๆ จากยานสอดแนมได้เป็นจำนวนมาก ก่อนจะรื้อยานเก็บเศษวัสดุ"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[100]/text()",
+      "index": 1148,
+      "alias": "event_LANIUS_DISTRESS_TOOLATE_text",
+      "source": "When you get to the beacon you quickly try to locate the source of the distress call. As you are looking, the signal blinks out. It is then that you notice the small fleet of scavenger ships absorbing debris from a large battle nearby. You can't help but wonder where the distress signal came from, but you decide not to risk pressuring the fleet.",
+      "target": "เมื่อถึงบีคอน คุณรีบพยายามหาต้นทางของสัญญาณขอความช่วยเหลือ ขณะที่กำลังค้นหา สัญญาณก็ดับไป ตอนนั้นเองคุณจึงสังเกตเห็นกองยานเก็บซากขนาดเล็กกำลังดูดกลืนเศษซากจากการรบครั้งใหญ่ใกล้ ๆ คุณอดสงสัยไม่ได้ว่าสัญญาณขอความช่วยเหลือมาจากที่ไหน แต่ตัดสินใจไม่เสี่ยงเข้าไปกดดันกองยานนั้น"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[123]/text()",
+      "index": 1171,
+      "alias": "event_LANIUS_FIGHT_ASTEROID_text",
+      "source": "This beacon appears to have been set up within an asteroid field to access a mining settlement. However, half of the settlement has been disassembled by a number of Lanius scavengers. Their military escort moves in to scare you off.",
+      "target": "ดูเหมือนบีคอนนี้จะตั้งอยู่ในแถบดาวเคราะห์น้อยเพื่อให้เข้าถึงชุมชนเหมืองแร่ แต่ครึ่งหนึ่งของชุมชนถูกกลุ่มเลเนียสเก็บซากรื้อไปแล้ว ยานทหารคุ้มกันของพวกเขาเคลื่อนเข้ามาขับไล่คุณ"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[126]/text()",
+      "index": 1174,
+      "alias": "event_LANIUS_FUELING_STATION_END_text",
+      "source": "It looks as if the Lanius were uninterested in the fuel reserves on the station, and there is a good amount of fuel left. You take what your ship can hold and prepare to jump to the next beacon.",
+      "target": "ดูเหมือนเลเนียสจะไม่สนใจเชื้อเพลิงสำรองบนสถานี และยังมีเชื้อเพลิงเหลืออยู่ไม่น้อย คุณนำไปเท่าที่จะบรรทุกได้ แล้วเตรียมกระโดดไปยังบีคอนถัดไป"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[143]/text()",
+      "index": 1191,
+      "alias": "event_LANIUS_FUELING_STATION_text",
+      "source": "You detect a refueling platform near the beacon, although its broadcast signal is garbled, and you can't make out the message.",
+      "target": "คุณตรวจพบแท่นเติมเชื้อเพลิงใกล้บีคอน แต่สัญญาณที่ส่งออกมาถูกรบกวนจนฟังข้อความไม่รู้เรื่อง"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[173]/text()",
+      "index": 1221,
+      "alias": "event_LANIUS_MANTIS_DISTRESS_text",
+      "source": "The Mantis ship in this system looks like its distress beacon is malfunctioning... likely due to the Lanius ship mining their hull and sub-systems! It doesn't look like the Mantis ship will last much longer.",
+      "target": "ดูเหมือนบีคอนขอความช่วยเหลือของยานแมนทิสในระบบดาวนี้จะทำงานผิดปกติ... น่าจะเป็นเพราะยานเลเนียสกำลังขุดกินตัวยานและระบบย่อยของพวกเขา! ดูท่ายานแมนทิสจะทนได้อีกไม่นาน"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[233]/text()",
+      "index": 1281,
+      "alias": "event_LANIUS_SLUG_DISTRESS_c2_text",
+      "source": "You leave the Lanius ship alone, and prepare to jump to the next beacon.",
+      "target": "คุณปล่อยยานเลเนียสไว้ตามเดิม แล้วเตรียมกระโดดไปยังบีคอนถัดไป"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[319]/text()",
+      "index": 1367,
+      "alias": "text_LANIUS_PIRATE_FIGHT_TEXT_1",
+      "source": "A pirate ship appears to be threatening a small refugee ship near the beacon. Upon seeing you jump in, it turns to approach. The civilian wastes no time and jumps away, but that appears only to harden the pirate's resolve.",
+      "target": "ดูเหมือนยานโจรสลัดกำลังข่มขู่ยานผู้ลี้ภัยลำเล็กใกล้บีคอน เมื่อเห็นคุณกระโดดเข้ามา มันก็หันเข้ามาหา ยานพลเรือนไม่รอช้าและกระโดดหนีไป แต่ดูเหมือนนั่นจะยิ่งทำให้โจรสลัดมุ่งมั่นขึ้นเท่านั้น"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[321]/text()",
+      "index": 1369,
+      "alias": "text_LANIUS_PIRATE_FIGHT_TEXT_3",
+      "source": "Debris from a number of battleships are scattered around the beacon. As you approach the area a pirate ship thrusts itself through the hulks to attack. It must be using the metal to lure the Lanius into a trap.",
+      "target": "เศษซากยานรบหลายลำกระจัดกระจายรอบบีคอน ขณะที่คุณเข้าใกล้บริเวณนั้น ยานโจรสลัดก็พุ่งฝ่าซากยานเข้ามาโจมตี มันคงใช้โลหะล่อเลเนียสให้มาติดกับ"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[325]/text()",
+      "index": 1373,
+      "alias": "text_LANIUS_REBEL_FIGHT_TEXT_2",
+      "source": "A Rebel scout patrols near the beacon. \"Hah! I knew you would try to sneak through this sector as soon as I heard it had become treacherous. Surrender!\"",
+      "target": "ยานสอดแนมกบฏลาดตระเวนใกล้บีคอน \"ฮ่า! ทันทีที่ได้ยินว่าเขตอวกาศนี้กลายเป็นพื้นที่อันตราย ฉันก็รู้ว่าแกจะพยายามแอบผ่านมาทางนี้ ยอมแพ้ซะ!\""
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[327]/text()",
+      "index": 1375,
+      "alias": "text_LANIUS_REBEL_FIGHT_TEXT_4",
+      "source": "You arrive at the beacon and notice a small Rebel ship chasing Lanius scavengers away from a wrecked Rebel battleship. As soon as the Rebel notices you and moves in to attack, the Lanius ships return to their prey like flies on garbage.",
+      "target": "เมื่อมาถึงบีคอน คุณสังเกตเห็นยานกบฏลำเล็กกำลังไล่พวกเลเนียสเก็บซากออกจากซากยานรบกบฏ ทันทีที่ฝ่ายกบฏสังเกตเห็นคุณและเคลื่อนเข้ามาโจมตี ยานเลเนียสก็กลับไปหาเหยื่อเหมือนแมลงวันตอมขยะ"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[357]/text()",
+      "index": 1405,
+      "alias": "text_STORE_LANIUS_3",
+      "source": "A trading depot is set up near the beacon. A surprising number of military ships guard the station. You pick up an advertisement on a wide band channel, \"Ship parts, repairs, refueling, souvenirs - we got it all. Check out the only store not afraid of scavengers this side of Omacron 6.\"",
+      "target": "มีศูนย์การค้าตั้งขึ้นใกล้บีคอน ยานทหารจำนวนมากจนน่าแปลกใจคุ้มกันสถานีอยู่ คุณรับโฆษณาทางช่องสื่อสารย่านกว้างได้ว่า \"อะไหล่ยาน ซ่อมแซม เติมเชื้อเพลิง ของที่ระลึก เรามีครบทุกอย่าง แวะมาชมร้านเดียวทางฝั่งนี้ของโอแมครอน 6 ที่ไม่กลัวพวกเก็บซาก\""
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[359]/text()",
+      "index": 1407,
+      "alias": "text_STORE_LANIUS_5",
+      "source": "This beacon is bustling with activity. It looks like some merchants decided to capitalize on the fact that dozens of refugee ships are using this location to recharge their FTL drives. You browse their wares.",
+      "target": "บีคอนนี้คึกคักไปด้วยกิจกรรม ดูเหมือนพ่อค้าบางรายจะตัดสินใจหากำไรจากการที่ยานผู้ลี้ภัยหลายสิบลำใช้ที่นี่ชาร์จเครื่องขับเคลื่อน FTL คุณเลือกดูสินค้า"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[382]/text()",
+      "index": 1430,
+      "alias": "event_ALISON_DEFECTOR_text",
+      "source": "A Rebel ship is patrolling this beacon, and immediately turns to engage. As your crew scramble to battle readiness, sensors detect a short-range teleporter signal. An intruder is on board!",
+      "target": "ยานกบฏกำลังลาดตระเวนบีคอนนี้ และหันเข้าโจมตีทันที ขณะที่ลูกเรือของคุณรีบเตรียมพร้อมรบ เซนเซอร์ก็ตรวจพบสัญญาณเครื่องเคลื่อนย้ายระยะสั้น มีผู้บุกรุกบนยาน!"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[426]/text()",
+      "index": 1474,
+      "alias": "event_AUTO_SUN_text",
+      "source": "You arrive at the beacon to find yourself dangerously close to a star. An automated Rebel ship, impervious to the heat, moves in to engage.",
+      "target": "เมื่อมาถึงบีคอน คุณพบว่าตัวเองอยู่ใกล้ดาวฤกษ์อย่างอันตราย ยานกบฏอัตโนมัติที่ไม่สะทกสะท้านต่อความร้อนเคลื่อนเข้ามาโจมตี"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[457]/text()",
+      "index": 1505,
+      "alias": "event_CIVILIAN_ASTEROIDS_BEACON_text",
+      "source": "You follow the distress beacon to a tiny asteroid belt. You find a small ship struggling to maneuver through the field.",
+      "target": "คุณตามบีคอนขอความช่วยเหลือมาถึงแถบดาวเคราะห์น้อยขนาดเล็ก พบยานลำเล็กพยายามบังคับฝ่าบริเวณนั้นอย่างยากลำบาก"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[547]/text()",
+      "index": 1595,
+      "alias": "event_DISTRESS_TRAPPED_MINER_text",
+      "source": "You arrive at the distress beacon near a small asteroid belt and find a ship with pirate markings partially crushed between two large rocks. It must have been illegally mining the belt without proper equipment.",
+      "target": "คุณมาถึงบีคอนขอความช่วยเหลือใกล้แถบดาวเคราะห์น้อยขนาดเล็ก และพบยานที่มีเครื่องหมายโจรสลัดถูกหินใหญ่สองก้อนหนีบจนเสียรูปบางส่วน คงลักลอบทำเหมืองในแถบนี้โดยไม่มีอุปกรณ์ที่เหมาะสม"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[597]/text()",
+      "index": 1645,
+      "alias": "event_ESCORT_BEACON_text",
+      "source": "Once you arrive at the location of the distress call a civilian ship hails you, \"Thanks for responding to our beacon. Our FTL navigation has gone haywire and we can't plot a course to the nearest depot to get it fixed. Could you lead us there?\"",
+      "target": "เมื่อคุณมาถึงพิกัดสัญญาณขอความช่วยเหลือ ยานพลเรือนติดต่อคุณมา \"ขอบคุณที่ตอบรับบีคอนของเรา ระบบนำทาง FTL ของเรารวน และวางเส้นทางไปอู่ที่ใกล้ที่สุดเพื่อซ่อมไม่ได้ คุณช่วยนำทางเราไปได้ไหม?\""
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[610]/text()",
+      "index": 1658,
+      "alias": "event_FINISH_BEACON_NEBULA_text",
+      "source": "This Long-Range Beacon is almost hidden within a nebula. When the FTL Drive is charged you can jump to the next Sector.",
+      "target": "บีคอนระยะไกลนี้แทบถูกเนบิวลาซ่อนไว้ทั้งหมด เมื่อเครื่องขับเคลื่อน FTL ชาร์จเสร็จ คุณจะกระโดดไปยังเขตอวกาศถัดไปได้"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[611]/text()",
+      "index": 1659,
+      "alias": "event_FINISH_BEACON_text",
+      "source": "You've arrived at the Long-Range Beacon. When the FTL Drive is charged you can jump to the next Sector.",
+      "target": "คุณมาถึงบีคอนระยะไกลแล้ว เมื่อเครื่องขับเคลื่อน FTL ชาร์จเสร็จ คุณจะกระโดดไปยังเขตอวกาศถัดไปได้"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[612]/text()",
+      "index": 1660,
+      "alias": "event_FLEET_EASY_BEACON_DLC_text",
+      "source": "You've found the exit beacon but the Rebels got here first! You must survive long enough to be able to jump to the next sector.",
+      "target": "คุณพบบีคอนทางออกแล้ว แต่ฝ่ายกบฏมาถึงก่อน! คุณต้องเอาชีวิตรอดให้นานพอที่จะกระโดดไปยังเขตอวกาศถัดไป"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[613]/text()",
+      "index": 1661,
+      "alias": "event_FLEET_EASY_BEACON_text",
+      "source": "You've found the exit beacon but the Rebels got here first! You must survive long enough to be able to jump to the next sector.",
+      "target": "คุณพบบีคอนทางออกแล้ว แต่ฝ่ายกบฏมาถึงก่อน! คุณต้องเอาชีวิตรอดให้นานพอที่จะกระโดดไปยังเขตอวกาศถัดไป"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[745]/text()",
+      "index": 1793,
+      "alias": "event_PIRATE_CIVILIAN_BEACON_text",
+      "source": "The distress beacon is coming from a civilian ship. It appears it is being chased by a pirate.",
+      "target": "บีคอนขอความช่วยเหลือมาจากยานพลเรือน ดูเหมือนกำลังถูกโจรสลัดไล่ล่า"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[776]/text()",
+      "index": 1824,
+      "alias": "event_QUEST_ESCORT_ARRIVE_1_text",
+      "source": "You escort the ship to the requested beacon. Much to your dismay you are ambushed by a Rebel ship. You walked right into their trap!",
+      "target": "คุณคุ้มกันยานมาถึงบีคอนที่ขอไว้ แต่ต้องตกใจเมื่อถูกยานกบฏซุ่มโจมตี คุณเดินเข้ากับดักของพวกเขาเต็ม ๆ!"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[799]/text()",
+      "index": 1847,
+      "alias": "event_QUEST_STORE_RESCUE_text",
+      "source": "Once you arrive at the beacon you detect a Rebel scout assaulting a compound on a nearby desolate moon.",
+      "target": "เมื่อมาถึงบีคอน คุณตรวจพบยานสอดแนมกบฏกำลังโจมตีกลุ่มอาคารบนดวงจันทร์รกร้างใกล้ ๆ"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[826]/text()",
+      "index": 1874,
+      "alias": "event_REFUEL_STATION_text",
+      "source": "A ship refueling station is stationed at this beacon. We can purchase fuel here.",
+      "target": "มีสถานีเติมเชื้อเพลิงยานประจำอยู่ที่บีคอนนี้ เราซื้อเชื้อเพลิงที่นี่ได้"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[858]/text()",
+      "index": 1906,
+      "alias": "event_START_BEACON_text",
+      "source": "Welcome to a new sector! Get to the exit beacon and jump to the next sector before the pursuing Rebels catch you!",
+      "target": "ยินดีต้อนรับสู่เขตอวกาศใหม่! ไปให้ถึงบีคอนทางออกแล้วกระโดดไปเขตอวกาศถัดไป ก่อนที่ฝ่ายกบฏซึ่งไล่ตามจะจับคุณได้!"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[903]/text()",
+      "index": 1951,
+      "alias": "event_STRANDED_BEACON_text",
+      "source": "It appears the distress beacon is coming from the surface of a nearby moon. Your sensors are picking up a single life form.",
+      "target": "ดูเหมือนบีคอนขอความช่วยเหลือจะมาจากพื้นผิวดวงจันทร์ใกล้ ๆ เซนเซอร์ของคุณตรวจพบสิ่งมีชีวิตเพียงหนึ่งชีวิต"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[916]/text()",
+      "index": 1964,
+      "alias": "event_TUTORIAL_START_c1_c1_text",
+      "source": "You will be traveling through dangerous sectors of the galaxy with the Rebel fleet in hot pursuit. Make it to the exit beacon of each sector before the Rebels can catch you.",
+      "target": "คุณจะเดินทางผ่านเขตอวกาศอันตรายในกาแล็กซี โดยมีกองยานกบฏไล่ตามอย่างกระชั้นชิด ไปให้ถึงบีคอนทางออกของแต่ละเขตอวกาศก่อนฝ่ายกบฏจะจับคุณได้"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[994]/text()",
+      "index": 2042,
+      "alias": "text_FRIENDLY_BEACON_5",
+      "source": "The ship emitting the distress beacon messages you, \"Sorry to bother you, but we're out of fuel and can't get out of this barren sector. Could you help us out?",
+      "target": "ยานที่ส่งบีคอนขอความช่วยเหลือส่งข้อความมาว่า \"ขอโทษที่รบกวน แต่เราเชื้อเพลิงหมดและออกจากเขตอวกาศรกร้างนี้ไม่ได้ คุณช่วยเราได้ไหม?"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[997]/text()",
+      "index": 2045,
+      "alias": "text_FUEL_FOR_DRONE_3",
+      "source": "You arrive in the sector and are greeted by a science vessel waiting by the beacon. They hail you, \"We find ourselves low on fuel and have a proposition.\"",
+      "target": "คุณมาถึงเขตอวกาศนี้และได้รับการต้อนรับจากยานวิทยาศาสตร์ที่รออยู่ข้างบีคอน พวกเขาติดต่อมา \"เรามีเชื้อเพลิงเหลือน้อย และมีข้อเสนอให้คุณ\""
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[999]/text()",
+      "index": 2047,
+      "alias": "text_GHOST_SHIP_TEXT_1",
+      "source": "This beacon lies in an empty section of space. You almost move on before spotting a heavily damaged ship drifting nearby. The ship's markings are unfamiliar.",
+      "target": "บีคอนนี้อยู่ในส่วนที่ว่างเปล่าของอวกาศ คุณเกือบจะเดินทางต่อ ก่อนสังเกตเห็นยานเสียหายหนักลอยอยู่ใกล้ ๆ เครื่องหมายบนยานไม่คุ้นตาเลย"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1000]/text()",
+      "index": 2048,
+      "alias": "text_GHOST_SHIP_TEXT_2",
+      "source": "You share this beacon with just one other ship, but it appears ancient and long since abandoned.",
+      "target": "ที่บีคอนนี้มีเพียงคุณกับยานอีกลำเดียว แต่ยานลำนั้นดูเก่าแก่และถูกทิ้งร้างมานานแล้ว"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1002]/text()",
+      "index": 2050,
+      "alias": "text_GHOST_SHIP_TEXT_4",
+      "source": "There's a heavily damaged ship at this beacon. You briefly pick up a very distorted communication from the ship but are unable to understand it. Your sensors detect no life-signs.",
+      "target": "มียานที่เสียหายหนักอยู่ที่บีคอนนี้ คุณรับการสื่อสารที่เพี้ยนมากจากยานได้ชั่วครู่ แต่ฟังไม่เข้าใจ เซนเซอร์ตรวจไม่พบสัญญาณชีวิต"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1003]/text()",
+      "index": 2051,
+      "alias": "text_MERCENARY_1",
+      "source": "You find a mercenary for hire at this Beacon. Their unique skills can sometimes prove to be useful.",
+      "target": "คุณพบทหารรับจ้างที่พร้อมให้จ้างอยู่ที่บีคอนนี้ ทักษะเฉพาะตัวของพวกเขาอาจมีประโยชน์ในบางครั้ง"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1007]/text()",
+      "index": 2055,
+      "alias": "text_MERCENARY_5",
+      "source": "Mercenaries are swarming the galaxy now, knowing that their less-than-legal services are in demand during this period of unrest. One is waiting at this beacon and hails you.",
+      "target": "ตอนนี้ทหารรับจ้างเกลื่อนทั่วกาแล็กซี เพราะรู้ว่าบริการที่ไม่ค่อยถูกกฎหมายของตนเป็นที่ต้องการในช่วงวุ่นวายนี้ รายหนึ่งรออยู่ที่บีคอนและติดต่อคุณมา"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1009]/text()",
+      "index": 2057,
+      "alias": "text_NOTHING_1",
+      "source": "Your jump leads you to nothing but empty space. This Jump Beacon serves no purpose other than as a connection.",
+      "target": "การกระโดดพาคุณมาพบเพียงอวกาศว่างเปล่า บีคอนกระโดดนี้ไม่มีหน้าที่อื่นนอกจากเป็นจุดเชื่อมต่อ"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1014]/text()",
+      "index": 2062,
+      "alias": "text_NOTHING_6",
+      "source": "This beacon has been built for a nearby civilian space-station. No one hails your ship.",
+      "target": "บีคอนนี้สร้างขึ้นสำหรับสถานีอวกาศพลเรือนใกล้ ๆ ไม่มีใครติดต่อยานของคุณ"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1033]/text()",
+      "index": 2081,
+      "alias": "text_QUEST_ESCORT_TEXT_2",
+      "source": "There is a single ship at this beacon. They hail you, \"We could really use some help. Our FTL navigation system is shot. Can you help us get to a nearby station where they can patch us up?\"",
+      "target": "มียานอยู่เพียงลำเดียวที่บีคอนนี้ พวกเขาติดต่อคุณมา \"เราต้องการความช่วยเหลือจริง ๆ ระบบนำทาง FTL ของเราพัง คุณช่วยพาไปสถานีใกล้ ๆ ที่ซ่อมให้ได้ไหม?\""
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1035]/text()",
+      "index": 2083,
+      "alias": "text_REBEL_VS_FEDERATION_1",
+      "source": "Upon arriving at this beacon, you detect a distress call. Local scans reveal that a Federation transport is under attack from a Rebel scout!",
+      "target": "เมื่อมาถึงบีคอนนี้ คุณตรวจพบสัญญาณขอความช่วยเหลือ การสแกนบริเวณใกล้เคียงพบว่ายานขนส่งสหพันธรัฐกำลังถูกยานสอดแนมกบฏโจมตี!"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1042]/text()",
+      "index": 2090,
+      "alias": "text_STORE_TEXT_5",
+      "source": "There is only one other ship at this beacon, and it is showing heavy damage. You receive a message on your console: \"Greetings, traveler. We were crippled by a band of pirates and are now forced to sell our remaining valuable equipment to acquire the necessary supplies to get home.\"",
+      "target": "ที่บีคอนนี้มียานอื่นเพียงลำเดียว และดูเสียหายหนัก คุณได้รับข้อความบนแผงควบคุม: \"สวัสดี นักเดินทาง เราถูกกลุ่มโจรสลัดโจมตีจนแทบหมดสภาพ ตอนนี้จำต้องขายอุปกรณ์มีค่าที่เหลือ เพื่อหาเสบียงจำเป็นสำหรับกลับบ้าน\""
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1045]/text()",
+      "index": 2093,
+      "alias": "text_TRADER_CIV_3",
+      "source": "Your ship is flooded with advertisement transmissions from nearby merchants as soon as you arrive at this beacon. You arbitrarily pick one to examine in detail.",
+      "target": "ทันทีที่มาถึงบีคอนนี้ ยานของคุณก็ได้รับสัญญาณโฆษณาจากพ่อค้าใกล้ ๆ อย่างท่วมท้น คุณสุ่มเลือกหนึ่งรายการมาดูรายละเอียด"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1046]/text()",
+      "index": 2094,
+      "alias": "text_TRADER_CIV_4",
+      "source": "Despite the barren area, a trader has set up shop at this beacon. He presents his offer.",
+      "target": "แม้บริเวณนี้จะรกร้าง แต่มีพ่อค้าเปิดร้านอยู่ที่บีคอน เขานำเสนอข้อเสนอของตน"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1047]/text()",
+      "index": 2095,
+      "alias": "text_TRADER_CIV_5",
+      "source": "The beacon at first glance seems home to a junk yard. Upon closer inspection, it reveals itself to be a ramshackle market. One trader has a deal that catches your eye.",
+      "target": "มองครั้งแรก บีคอนนี้ดูเหมือนลานเก็บของเก่า เมื่อตรวจดูใกล้ ๆ กลับพบว่าเป็นตลาดทรุดโทรม พ่อค้ารายหนึ่งมีข้อเสนอที่สะดุดตาคุณ"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1048]/text()",
+      "index": 2096,
+      "alias": "text_TRADER_CIV_6",
+      "source": "A pawn broker has set up shop at this obscure beacon. He might be offering something worth looking at.",
+      "target": "เจ้าของโรงรับจำนำเปิดร้านอยู่ที่บีคอนไม่เป็นที่รู้จักแห่งนี้ เขาอาจมีของที่ควรค่าแก่การดู"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1049]/text()",
+      "index": 2097,
+      "alias": "text_TRAP_BEACON_TEXT_1",
+      "source": "You arrive at the beacon and immediately detect a pirate ship. It seems this distress beacon was a trap!",
+      "target": "คุณมาถึงบีคอนและตรวจพบยานโจรสลัดทันที ดูเหมือนบีคอนขอความช่วยเหลือนี้จะเป็นกับดัก!"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1050]/text()",
+      "index": 2098,
+      "alias": "text_TRAP_BEACON_TEXT_2",
+      "source": "\"Haha! I knew someone would fall into our dastardly trap!\" It appears this distress beacon was nothing but a decoy for a pirate ambush.",
+      "target": "\"ฮ่า ๆ! รู้แล้วว่าต้องมีคนติดกับดักชั่วร้ายของเรา!\" ดูเหมือนบีคอนขอความช่วยเหลือนี้จะเป็นเพียงเหยื่อล่อให้โจรสลัดซุ่มโจมตี"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1093]/text()",
+      "index": 2141,
+      "alias": "text_BOSS_FLEETS_FED_4",
+      "source": "A large host of Federation heavy vessels are in formation around the beacon. Sensors run hot with missile locks, but once you transmit your ship signature they leave you alone.",
+      "target": "ยานรบหนักของสหพันธรัฐจำนวนมากจัดกระบวนอยู่รอบบีคอน เซนเซอร์เตือนถี่รัวว่าถูกขีปนาวุธล็อกเป้า แต่เมื่อคุณส่งสัญญาณระบุตัวยานไป พวกเขาก็ปล่อยคุณไว้"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1102]/text()",
+      "index": 2150,
+      "alias": "text_BOSS_REPAIR_STATION_1",
+      "source": "There is a a mobile ship construction platform stationed at this beacon. After a brief exchange they give you clearance to receive emergency repairs and military supplies.",
+      "target": "มีแท่นสร้างยานเคลื่อนที่ประจำอยู่ที่บีคอนนี้ หลังพูดคุยกันสั้น ๆ พวกเขาก็อนุญาตให้คุณเข้ารับการซ่อมฉุกเฉินและยุทธปัจจัย"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1109]/text()",
+      "index": 2157,
+      "alias": "text_BOSS_SCOUT_3",
+      "source": "Sensors indicate that the Rebels are setting up a forward Jump Beacon behind the nearby planet's moon. More importantly, a number of ships are passing by; prepare for a fight!",
+      "target": "เซนเซอร์ระบุว่าฝ่ายกบฏกำลังตั้งบีคอนกระโดดแนวหน้าหลังดวงจันทร์ของดาวเคราะห์ใกล้ ๆ ที่สำคัญกว่านั้น มียานจำนวนหนึ่งกำลังผ่านเข้ามา เตรียมสู้!"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1111]/text()",
+      "index": 2159,
+      "alias": "text_BOSS_SCOUT_5",
+      "source": "As soon as you arrive at the beacon, a Rebel scout turns to engage. Power up the weapons!",
+      "target": "ทันทีที่คุณมาถึงบีคอน ยานสอดแนมกบฏก็หันเข้ามาโจมตี จ่ายพลังงานให้อาวุธ!"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1204]/text()",
+      "index": 2252,
+      "alias": "event_CRYSTAL_PIRATE_CRYSTAL_text",
+      "source": "A pirate ship jumps in right after you arrive at the beacon. It must have followed once the Long-Range Beacon was reactivated. It almost charges a small Crystalline transport ship, weapons armed.",
+      "target": "ยานโจรสลัดกระโดดเข้ามาทันทีหลังคุณถึงบีคอน มันคงตามมาเมื่อบีคอนระยะไกลถูกเปิดใช้งานอีกครั้ง มันแทบจะพุ่งใส่ยานขนส่งคริสตัลขนาดเล็ก โดยเตรียมอาวุธไว้พร้อม"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1262]/text()",
+      "index": 2310,
+      "alias": "text_CRYSTAL_FIGHT_2",
+      "source": "You arrive at the Beacon and are immediately greeted by an automatic message or warning of some kind. The translator can't seem to discern its purpose but after a few short moments an alarm goes off and a hostile ship jumps in!",
+      "target": "คุณมาถึงบีคอนและได้รับข้อความอัตโนมัติหรือคำเตือนบางอย่างทันที ดูเหมือนระบบแปลภาษาจะตีความเจตนาไม่ได้ แต่เพียงครู่เดียวสัญญาณเตือนก็ดังขึ้นและยานศัตรูก็กระโดดเข้ามา!"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1280]/text()",
+      "index": 2328,
+      "alias": "text_NOTHING_CRYSTAL_6",
+      "source": "A number of civilian ships seem to be evacuating a small colony. One ship messages you before jumping away, \"Damn you aliens! This is why we closed that Long-range Beacon in the first place!\"",
+      "target": "ยานพลเรือนหลายลำดูเหมือนกำลังอพยพออกจากอาณานิคมขนาดเล็ก ยานลำหนึ่งส่งข้อความมาก่อนกระโดดจากไปว่า \"พวกต่างดาวบัดซบ! นี่แหละเหตุผลที่เราปิดบีคอนระยะไกลนั่นตั้งแต่แรก!\""
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1401]/text()",
+      "index": 2449,
+      "alias": "event_ENGI_VIRUS_text",
+      "source": "The Engi are awaiting you at the beacon, with their weapons on-line! They explain a computer virus that is wanted for hostile acts against the Engi (multiple counts of binary scrambling, nano-dissolution, and variable interference) is aboard your vessel.",
+      "target": "เอนจิรอคุณอยู่ที่บีคอนพร้อมเปิดระบบอาวุธ! พวกเขาอธิบายว่ามีไวรัสคอมพิวเตอร์อยู่บนยานของคุณ ซึ่งกำลังถูกตามล่าจากการกระทำเป็นศัตรูต่อเอนจิ ได้แก่ การปั่นป่วนเลขฐานสอง การสลายระดับนาโน และการรบกวนตัวแปรหลายกระทง"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1440]/text()",
+      "index": 2488,
+      "alias": "text_STORE_ENGI_1",
+      "source": "The Engi can do remarkable things with just a pile of scrap. The Engi hive at this beacon are selling equipment for just that.",
+      "target": "เอนจิสร้างสิ่งน่าทึ่งได้จากเศษวัสดุเพียงกองเดียว กลุ่มเอนจิที่บีคอนนี้กำลังขายอุปกรณ์แลกกับสิ่งนั้นพอดี"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1464]/text()",
+      "index": 2512,
+      "alias": "event_FUEL_EXPLORE_LIST_1_text",
+      "source": "You happen across a small asteroid field near the beacon.",
+      "target": "คุณบังเอิญพบแถบดาวเคราะห์น้อยขนาดเล็กใกล้บีคอน"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1470]/text()",
+      "index": 2518,
+      "alias": "event_FUEL_EXPLORE_LIST_2_c3_text",
+      "source": "This fuel won't last long, but at least you can jump to another beacon.",
+      "target": "เชื้อเพลิงนี้ใช้ได้ไม่นาน แต่อย่างน้อยคุณก็กระโดดไปอีกบีคอนหนึ่งได้"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1476]/text()",
+      "index": 2524,
+      "alias": "event_FUEL_EXPLORE_c2_choice",
+      "source": "Stay near the beacon.",
+      "target": "อยู่ใกล้บีคอน"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1552]/text()",
+      "index": 2600,
+      "alias": "event_NO_FUEL_REFUGEE_1_text",
+      "source": "A refugee ship fleeing the Rebel advance enters the system, having picked up your distress beacon. While it doesn't have much fuel to spare, it recognizes you are part of the Federation and offers to split its remaining fuel with you.",
+      "target": "ยานผู้ลี้ภัยที่หนีการรุกของฝ่ายกบฏเข้ามาในระบบดาว หลังรับสัญญาณบีคอนขอความช่วยเหลือของคุณ แม้จะมีเชื้อเพลิงแบ่งให้ไม่มาก แต่พวกเขารู้ว่าคุณเป็นฝ่ายสหพันธรัฐ จึงเสนอแบ่งเชื้อเพลิงที่เหลือกับคุณ"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1562]/text()",
+      "index": 2610,
+      "alias": "event_NO_FUEL_REFUGEE_DAMAGED_text",
+      "source": "A refugee ship fleeing the Rebel advance enters the system, having picked up your distress beacon. While it doesn't have much fuel to spare, its hull looks damaged - it is in bad need of scrap and is willing to trade fuel for it.",
+      "target": "ยานผู้ลี้ภัยที่หนีการรุกของฝ่ายกบฏเข้ามาในระบบดาว หลังรับสัญญาณบีคอนขอความช่วยเหลือของคุณ แม้จะมีเชื้อเพลิงแบ่งให้ไม่มาก แต่ตัวยานดูเสียหาย พวกเขาต้องการเศษวัสดุอย่างยิ่งและยินดีนำเชื้อเพลิงมาแลก"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1571]/text()",
+      "index": 2619,
+      "alias": "event_NO_FUEL_REFUGEE_PIRATE_text",
+      "source": "A refugee ship fleeing the Rebel advance enters the system, having picked up your distress beacon. While it doesn't have much fuel to spare, it is bad need of armaments and is willing to trade for them.",
+      "target": "ยานผู้ลี้ภัยที่หนีการรุกของฝ่ายกบฏเข้ามาในระบบดาว หลังรับสัญญาณบีคอนขอความช่วยเหลือของคุณ แม้จะมีเชื้อเพลิงแบ่งให้ไม่มาก แต่พวกเขาต้องการอาวุธยุทโธปกรณ์อย่างยิ่งและยินดีแลกเปลี่ยน"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1579]/text()",
+      "index": 2627,
+      "alias": "text_FUEL_FLEET_DELAY_LIST_2",
+      "source": "Since your distress beacon has not been activated, you feel confident that the Rebel fleet is having difficulty tracking you. It should buy you a little time.",
+      "target": "เนื่องจากคุณยังไม่ได้เปิดบีคอนขอความช่วยเหลือ คุณจึงมั่นใจว่ากองยานกบฏกำลังตามคุณได้ยาก น่าจะช่วยซื้อเวลาได้เล็กน้อย"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1580]/text()",
+      "index": 2628,
+      "alias": "text_FUEL_FLEET_DELAY_LIST_3",
+      "source": "Long range scanners indicate the Rebel fleet has temporarily paused its advance on your position. Your decision to leave the distress beacon deactivated was farsighted.",
+      "target": "เครื่องสแกนระยะไกลระบุว่ากองยานกบฏหยุดรุกเข้าหาตำแหน่งของคุณชั่วคราว การตัดสินใจไม่เปิดบีคอนขอความช่วยเหลือเป็นการมองการณ์ไกล"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1583]/text()",
+      "index": 2631,
+      "alias": "text_FUEL_FLEET_DELAY_LIST_6",
+      "source": "Without a distress beacon or any FTL signatures to trace, you're sure that the Rebels are struggling to find you. You can only hope their confusion lasts until more fuel can be found.",
+      "target": "เมื่อไม่มีบีคอนขอความช่วยเหลือหรือสัญญาณ FTL ให้ตามรอย คุณจึงมั่นใจว่าฝ่ายกบฏกำลังหาคุณได้ยาก คุณได้แต่หวังว่าพวกมันจะยังสับสนจนกว่าคุณจะหาเชื้อเพลิงเพิ่มได้"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1586]/text()",
+      "index": 2634,
+      "alias": "text_FUEL_FLEET_DISTRESS_LIST_2",
+      "source": "Since your distress beacon has not been activated, you feel confident that the Rebel fleet is having difficulty tracking you. It should buy you a little time.",
+      "target": "เนื่องจากคุณยังไม่ได้เปิดบีคอนขอความช่วยเหลือ คุณจึงมั่นใจว่ากองยานกบฏกำลังตามคุณได้ยาก น่าจะช่วยซื้อเวลาได้เล็กน้อย"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1587]/text()",
+      "index": 2635,
+      "alias": "text_FUEL_FLEET_DISTRESS_LIST_3",
+      "source": "Long range scanners indicate the Rebel fleet has temporarily paused its advance on your position. Your decision to leave the distress beacon deactivated was farsighted.",
+      "target": "เครื่องสแกนระยะไกลระบุว่ากองยานกบฏหยุดรุกเข้าหาตำแหน่งของคุณชั่วคราว การตัดสินใจไม่เปิดบีคอนขอความช่วยเหลือเป็นการมองการณ์ไกล"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1590]/text()",
+      "index": 2638,
+      "alias": "text_FUEL_FLEET_DISTRESS_LIST_6",
+      "source": "Without a distress beacon or any FTL signatures to trace, you're sure that the Rebels are struggling to find you. You can only hope their confusion lasts until more fuel can be found.",
+      "target": "เมื่อไม่มีบีคอนขอความช่วยเหลือหรือสัญญาณ FTL ให้ตามรอย คุณจึงมั่นใจว่าฝ่ายกบฏกำลังหาคุณได้ยาก คุณได้แต่หวังว่าพวกมันจะยังสับสนจนกว่าคุณจะหาเชื้อเพลิงเพิ่มได้"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1594]/text()",
+      "index": 2642,
+      "alias": "text_FUEL_NOTHING_DISTRESS_LIST_3",
+      "source": "The distress beacon's light is the only movement visible outside the ship.",
+      "target": "แสงจากบีคอนขอความช่วยเหลือเป็นสิ่งเดียวที่เคลื่อนไหวให้เห็นนอกยาน"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1599]/text()",
+      "index": 2647,
+      "alias": "text_FUEL_NOTHING_LIST_1",
+      "source": "No ship is in scanning range and no one arrives at the beacon.",
+      "target": "ไม่มียานอยู่ในระยะสแกน และไม่มีใครมาถึงบีคอน"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1607]/text()",
+      "index": 2655,
+      "alias": "text_FUEL_NOTHING_LIST_7",
+      "source": "You begin to wonder if turning on the beacon would be worth the risk of detection. The fleet slowly approaches.",
+      "target": "คุณเริ่มสงสัยว่าการเปิดบีคอนจะคุ้มกับความเสี่ยงที่จะถูกตรวจพบหรือไม่ กองยานค่อย ๆ ใกล้เข้ามา"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1611]/text()",
+      "index": 2659,
+      "alias": "text_FUEL_ON_MANTIS_ATTACK_2",
+      "source": "Before long a ship jumps nearby, no doubt responding to your beacon. However any relief you felt disappears as soon as you recognize that the ship is of Mantis design. Prepare for a fight.",
+      "target": "ไม่นานนัก ยานลำหนึ่งกระโดดมาใกล้ ๆ คงตอบรับบีคอนของคุณอย่างไม่ต้องสงสัย แต่ความโล่งใจทั้งหมดหายไปทันทีที่คุณจำได้ว่าเป็นยานแบบแมนทิส เตรียมสู้"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1616]/text()",
+      "index": 2664,
+      "alias": "text_FUEL_ON_REBEL_ATTACK_3",
+      "source": "Your distress beacon must be working because a ship just jumped nearby. You run a scan on it and activate a red alert. It's a Rebel fighter!",
+      "target": "บีคอนขอความช่วยเหลือคงทำงานแล้ว เพราะมียานเพิ่งกระโดดมาใกล้ ๆ คุณสแกนยานนั้นแล้วเปิดสัญญาณเตือนภัยระดับแดง มันคือยานรบกบฏ!"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1618]/text()",
+      "index": 2666,
+      "alias": "text_FUEL_TRADER_DISTRESS_TEXT_LIST_1",
+      "source": "A merchant ship jumps into the sector, obviously responding to your ship's distress beacon. They hail you offering a trade for fuel.",
+      "target": "ยานค้าขายกระโดดเข้ามาในเขตอวกาศ เห็นได้ชัดว่าตอบรับบีคอนขอความช่วยเหลือของยานคุณ พวกเขาติดต่อมาเสนอแลกเชื้อเพลิง"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1619]/text()",
+      "index": 2667,
+      "alias": "text_FUEL_TRADER_DISTRESS_TEXT_LIST_2",
+      "source": "A ship arrives at the beacon. \"We noticed your distress signal. I assume you're out of fuel? We're a bit low ourselves but perhaps we can make a trade.\"",
+      "target": "ยานลำหนึ่งมาถึงบีคอน \"เราสังเกตเห็นสัญญาณขอความช่วยเหลือของคุณ เชื้อเพลิงหมดใช่ไหม? ของเราเองก็เหลือน้อย แต่บางทีอาจแลกเปลี่ยนกันได้\""
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1620]/text()",
+      "index": 2668,
+      "alias": "text_FUEL_TRADER_DISTRESS_TEXT_LIST_3",
+      "source": "A ship traveling near the beacon approaches your ship and hails you. \"Out of fuel? This is a good opportunity for both of us... Care to trade?\"",
+      "target": "ยานที่เดินทางอยู่ใกล้บีคอนเข้ามาหายานคุณแล้วติดต่อมา \"เชื้อเพลิงหมดหรือ? นี่เป็นโอกาสดีของเราทั้งคู่... สนใจแลกเปลี่ยนไหม?\""
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1621]/text()",
+      "index": 2669,
+      "alias": "text_FUEL_TRADER_DISTRESS_TEXT_LIST_4",
+      "source": "A mercenary ship arrives at the beacon. \"We have a bit of extra fuel we can give you... for a price.\"",
+      "target": "ยานทหารรับจ้างมาถึงบีคอน \"เรามีเชื้อเพลิงเหลือให้คุณได้บ้าง... ถ้าจ่ายไหว\""
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1741]/text()",
+      "index": 2789,
+      "alias": "text_NOTHING_MANTIS_1",
+      "source": "At this point you almost expect a fight with the Mantis, but this beacon appears to be entirely devoid of other ships. You take the time to catch your breath and double check the ship's systems.",
+      "target": "ถึงตอนนี้คุณแทบจะคาดว่าจะได้สู้กับแมนทิสอยู่แล้ว แต่บีคอนนี้ดูเหมือนไม่มียานอื่นอยู่เลย คุณใช้เวลาพักหายใจและตรวจระบบยานซ้ำ"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1742]/text()",
+      "index": 2790,
+      "alias": "text_NOTHING_MANTIS_2",
+      "source": "The only thing this beacon offers is a view of deep space and a brief respite from battles. For some this must be a welcome refuge.",
+      "target": "สิ่งเดียวที่บีคอนนี้มอบให้คือภาพอวกาศลึกและช่วงพักสั้น ๆ จากการรบ สำหรับบางราย ที่นี่คงเป็นที่พักพิงอันน่ายินดี"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1746]/text()",
+      "index": 2794,
+      "alias": "text_NOTHING_MANTIS_6",
+      "source": "You fancy you see something moving in the shadow of the beacon, but all remains still.",
+      "target": "คุณคล้ายจะเห็นบางอย่างขยับในเงาของบีคอน แต่ทุกอย่างยังนิ่งสงบ"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1747]/text()",
+      "index": 2795,
+      "alias": "text_STORE_MANTIS_1",
+      "source": "Upon arriving at the beacon, you're hailed by a well-spoken Mantis, \"Hail, traveler. These are dangerous times. Perhaps you find yourself in need of our services?\" He appears to be a trader.",
+      "target": "เมื่อมาถึงบีคอน แมนทิสที่พูดจาดีก็ติดต่อคุณมา \"สวัสดี นักเดินทาง ช่วงนี้อันตราย บางทีคุณอาจต้องการบริการของเรา?\" เขาดูเหมือนเป็นพ่อค้า"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1748]/text()",
+      "index": 2796,
+      "alias": "text_STORE_MANTIS_2",
+      "source": "Uncertain about what you'll discover at this beacon, you scan the surroundings. You detect several warnings on wide-band channels discouraging any violence in protected trade-space. Perhaps you can find some wares nearby.",
+      "target": "ไม่แน่ใจว่าจะพบอะไรที่บีคอนนี้ คุณจึงสแกนบริเวณรอบ ๆ คุณตรวจพบคำเตือนหลายข้อความผ่านช่องสื่อสารย่านกว้าง ห้ามใช้ความรุนแรงในเขตการค้าที่ได้รับการคุ้มครอง บางทีคุณอาจหาสินค้าแถวนี้ได้"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1778]/text()",
+      "index": 2826,
+      "alias": "event_NEBULA_LOST_SHIP_text",
+      "source": "A heavily damaged Federation ship is hiding in the nebula at this beacon. Before you have time to make contact with them, they fade into the nebula.",
+      "target": "ยานสหพันธรัฐที่เสียหายหนักกำลังซ่อนอยู่ในเนบิวลาที่บีคอนนี้ ก่อนคุณจะทันติดต่อ พวกเขาก็เลือนหายเข้าไปในเนบิวลา"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1790]/text()",
+      "index": 2838,
+      "alias": "event_NEBULA_PIRATE_SMUGGLE_text",
+      "source": "A pirate ship arrives shortly after you. Judging from the fact that it is attempting to avoid your ship, you assume that it's a smuggler trying to stay away from beacons.",
+      "target": "ยานโจรสลัดมาถึงหลังคุณไม่นาน จากที่มันพยายามหลบยานคุณ คุณจึงคิดว่าเป็นนักลักลอบขนของที่พยายามอยู่ห่างจากบีคอน"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1793]/text()",
+      "index": 2841,
+      "alias": "event_NEBULA_REBEL_CHASE_LIST_3_text",
+      "source": "You get disoriented in the nebula and lose your bearings completely. It takes some time to get back to the beacon. It's likely the fleet has had time to advance closer to your position.",
+      "target": "คุณสับสนในเนบิวลาและหลงทิศโดยสิ้นเชิง ต้องใช้เวลาพอสมควรกว่าจะกลับถึงบีคอน กองยานคงมีเวลารุกเข้ามาใกล้ตำแหน่งของคุณมากขึ้น"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1813]/text()",
+      "index": 2861,
+      "alias": "event_NEBULA_REBEL_UNDETECTED_text",
+      "source": "Your ship emerges quite far away from the beacon. You see a Rebel ship waiting nearby, undoubtedly stationed to look for you.",
+      "target": "ยานของคุณปรากฏห่างจากบีคอนค่อนข้างมาก คุณเห็นยานกบฏรออยู่ใกล้ ๆ ไม่ต้องสงสัยเลยว่าถูกส่งมาคอยหาคุณ"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1821]/text()",
+      "index": 2869,
+      "alias": "event_NEBULA_TRADER_text",
+      "source": "It's hard to see why, but this beacon is apparently a tourist destination. One of the ships at the small station is offering a deal.",
+      "target": "เข้าใจได้ยากว่าทำไม แต่ดูเหมือนบีคอนนี้เป็นจุดหมายของนักท่องเที่ยว ยานลำหนึ่งที่สถานีขนาดเล็กกำลังเสนอขายของ"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1845]/text()",
+      "index": 2893,
+      "alias": "event_STORM_AUTO_text",
+      "source": "You jump into a sector of the nebula beset by a plasma storm. An automated Rebel scout stationed at the beacon moves in to attack.",
+      "target": "คุณกระโดดเข้าสู่ส่วนหนึ่งของเนบิวลาที่ถูกพายุพลาสมาโหมกระหน่ำ ยานสอดแนมอัตโนมัติกบฏที่ประจำบีคอนเคลื่อนเข้าโจมตี"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1863]/text()",
+      "index": 2911,
+      "alias": "text_NEBULA_AUTO_LIST_2",
+      "source": "You jump into a calmer part of the nebula. However, your relief fades as a Rebel scout jumps to the beacon and moves in to attack.",
+      "target": "คุณกระโดดเข้ามาในส่วนที่สงบกว่าของเนบิวลา แต่ความโล่งใจก็เลือนหาย เมื่อยานสอดแนมกบฏกระโดดมายังบีคอนและเคลื่อนเข้าโจมตี"
+    },
+    {
+      "id": "data/text_events.xml#/FTL[1]/text[1869]/text()",
+      "index": 2917,
+      "alias": "text_NEBULA_BOARDING_TEXT_3",
+      "source": "You see a number of derelict ships near this beacon. After a short time you hear the tell-tale sounds of a teleporter and shouts coming from within the ship. You've been boarded!",
+      "target": "คุณเห็นยานที่ถูกทิ้งหลายลำใกล้บีคอนนี้ ไม่นานคุณก็ได้ยินเสียงคุ้นหูของเครื่องเคลื่อนย้ายและเสียงตะโกนจากภายในยาน คุณถูกบุกขึ้นยานแล้ว!"
+    }
+  ],
+  "handling": "Candidate list is not an authored replacement list or semantic coverage. Read each source/target/context in the ongoing full pass, individually author accepted corrections, then enumerate actual topology/glossary/repetition/runtime closure and rebind affected special decisions together."
+}

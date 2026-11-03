@@ -13,6 +13,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import re
 import signal
 import subprocess
 import time
@@ -45,6 +46,61 @@ def pids():
 
 def write(name, value):
     (RUN / name).write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n')
+
+def stop_owned(pid):
+    """Signal only the exact still-verified run PID; exit can race the check."""
+    if pid not in pids():
+        return False
+    try:
+        os.kill(pid, signal.SIGTERM)
+    except ProcessLookupError:
+        return False
+    return True
+
+def restore_guards(baseline, rule):
+    """Remove only this run's extra deny and verify every original ACL/mode.
+
+    Darwin prints write/append as add_file/add_subdirectory on directories,
+    and omits delete_child on regular files. Compare those exact semantics;
+    never remove an unrelated entry or normalize an owner's original ACL.
+    """
+    normalize = lambda lines: [re.sub(r'^\s*\d+:\s*', '', line) for line in lines]
+    principal, rights = rule.split(' deny ', 1)
+    for entry in reversed(baseline):
+        path = Path(entry['path'])
+        assert not path.is_symlink() and path.exists(), 'Protected path identity changed: ' + str(path)
+        current = acl(path)
+        if current != entry['acl']:
+            expected = set(rights.split(','))
+            if path.is_dir():
+                expected = (expected - {'write', 'append'}) | {'add_file', 'add_subdirectory'}
+            else:
+                expected.discard('delete_child')
+            prefix = principal + ' deny '
+            matches = [line for line in normalize(current) if line.startswith(prefix)
+                       and set(line[len(prefix):].split(',')) == expected]
+            assert len(matches) == 1 and len(current) == len(entry['acl']) + 1, 'Unowned ACL change: ' + str(path)
+            residual = normalize(current)
+            residual.remove(matches[0])
+            assert residual == normalize(entry['acl']), 'Original ACL changed: ' + str(path)
+            subprocess.run(['chmod', '-a', rule, str(path)], check=True)
+        assert acl(path) == entry['acl'] and path.stat().st_mode == entry['mode'], 'Original ACL/mode not restored: ' + str(path)
+    return True
+
+def require_live_session(run, reserve_seconds=60):
+    """Read-only gate before CUA, whose state refresh can reopen an ended app."""
+    for path in [run / 'restoration.json', run.parent / 'archive-restoration.json',
+                 run.parent / 'manual-restoration.json']:
+        assert not path.exists(), 'QA run already ended; do not refresh or reopen FTL through CUA'
+    launch = json.loads((run / 'launch.json').read_text())
+    remaining = launch['deadlineSeconds'] - (datetime.now(timezone.utc) - datetime.fromisoformat(launch['at'])).total_seconds()
+    assert remaining > reserve_seconds, 'QA deadline too near or expired; do not call CUA'
+    assert launch['pid'] in pids(), 'Owned QA process is no longer live; do not call CUA'
+    assert sha(Path(EXE)) == launch['executableSha256'], 'QA executable changed'
+    assert sha(GAME / 'Contents/Resources/ftl.dat') == launch['archiveSha256'], 'QA archive changed'
+    return dict(pid=launch['pid'], remainingSeconds=round(remaining, 1),
+                minimumReserveSeconds=reserve_seconds, state='guarded-live',
+                next='Perform one bounded CUA segment, then recheck this gate before further UI work')
 
 def main():
     assert not RUN.exists(), 'Existing run must be reconciled, never overwritten.'
@@ -109,7 +165,7 @@ def main():
         while pid in pids():
             if time.monotonic() > deadline:
                 # Exact identity was rechecked by pids immediately above.
-                os.kill(pid, signal.SIGTERM)
+                stop_owned(pid)
                 outcome = 'deadline-stopped-owned-game'
                 break
             time.sleep(1)
@@ -117,15 +173,13 @@ def main():
             outcome = 'game-exited'
     finally:
         if pid is not None and pid in pids():
-            os.kill(pid, signal.SIGTERM)
+            stop_owned(pid)
             deadline = time.monotonic() + 8
             while pid in pids() and time.monotonic() < deadline:
                 time.sleep(.2)
             if pid in pids():
                 raise RuntimeError('Owned game did not stop; ACL guard retained, inspect PID before restoration.')
-        for entry in reversed(guarded):
-            subprocess.run(['chmod', '-a', rule, entry['path']], check=True)
-        restored = all(acl(Path(e['path'])) == e['acl'] and Path(e['path']).stat().st_mode == e['mode'] for e in baseline)
+        restored = restore_guards(guarded, rule)
         after = snapshot()
         write('restoration.json', {'outcome': outcome, 'pid': pid, 'gameStopped': pid not in pids(),
             'aclAndModesRestored': restored, 'realProfileByteExact': before == after,

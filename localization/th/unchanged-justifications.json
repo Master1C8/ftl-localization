@@ -1,0 +1,1124 @@
+[
+  {
+    "alias": "u00005",
+    "id": "data/blueprints.xml#/FTL[1]/weaponBlueprint[1]/desc[1]/text()",
+    "target": "ssss",
+    "reason": "Opaque nonlexical diagnostic display literal in ARTILLERY_BOSS_1 description, observed in full source XML. It has no English phrase meaning to translate; preserve the literal. NOLOC alone is not the reason. This remains one authored display unit."
+  },
+  {
+    "alias": "u00006",
+    "id": "data/blueprints.xml#/FTL[1]/weaponBlueprint[1]/tooltip[1]/text()",
+    "target": "Fsss",
+    "reason": "Opaque nonlexical diagnostic display literal in ARTILLERY_BOSS_1 tooltip, observed in full source XML. Preserve its unexplained F and s characters; do not invent a weapon description. This is distinct from the legacy BOARDERS_PIRATE hiss, which is rendered as Thai hissing."
+  },
+  {
+    "alias": "u00195",
+    "id": "data/names.xml#/FTL[1]/nameList[3]/name[1]/text()",
+    "target": "Beth",
+    "reason": "Preserve credited name or handle 'Beth' exactly in the Kickstarter name-list section of source data/names.xml, nameList 3. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00196",
+    "id": "data/names.xml#/FTL[1]/nameList[3]/name[2]/text()",
+    "target": "Debbie",
+    "reason": "Preserve credited name or handle 'Debbie' exactly in the Kickstarter name-list section of source data/names.xml, nameList 3. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00197",
+    "id": "data/names.xml#/FTL[1]/nameList[3]/name[3]/text()",
+    "target": "Kara",
+    "reason": "Preserve credited name or handle 'Kara' exactly in the Kickstarter name-list section of source data/names.xml, nameList 3. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00198",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[1]/text()",
+    "target": "Alex Rigopulos",
+    "reason": "Preserve credited name or handle 'Alex Rigopulos' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00199",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[2]/@short",
+    "target": "Mort",
+    "reason": "Preserve short form 'Mort' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00200",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[2]/text()",
+    "target": "Mortraven",
+    "reason": "Preserve credited name or handle 'Mortraven' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00201",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[3]/text()",
+    "target": "Notch",
+    "reason": "Preserve credited name or handle 'Notch' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00202",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[4]/text()",
+    "target": "Steven",
+    "reason": "Preserve credited name or handle 'Steven' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00203",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[5]/@short",
+    "target": "WaiShing",
+    "reason": "Preserve short form 'WaiShing' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00204",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[5]/text()",
+    "target": "Wai-Shing",
+    "reason": "Preserve credited name or handle 'Wai-Shing' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00205",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[6]/text()",
+    "target": "Kadreal",
+    "reason": "Preserve credited name or handle 'Kadreal' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00206",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[7]/text()",
+    "target": "Starger",
+    "reason": "Preserve credited name or handle 'Starger' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00207",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[8]/text()",
+    "target": "Andrew Fenn",
+    "reason": "Preserve credited name or handle 'Andrew Fenn' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00208",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[9]/text()",
+    "target": "Mr Buga",
+    "reason": "Preserve credited name or handle 'Mr Buga' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00209",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[10]/text()",
+    "target": "Borman",
+    "reason": "Preserve credited name or handle 'Borman' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00210",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[11]/text()",
+    "target": "Scott Kletzkin",
+    "reason": "Preserve credited name or handle 'Scott Kletzkin' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00211",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[12]/text()",
+    "target": "Fleischy",
+    "reason": "Preserve credited name or handle 'Fleischy' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00212",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[13]/text()",
+    "target": "Joel",
+    "reason": "Preserve credited name or handle 'Joel' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00213",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[14]/text()",
+    "target": "Shelton",
+    "reason": "Preserve credited name or handle 'Shelton' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00214",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[15]/text()",
+    "target": "Tach",
+    "reason": "Preserve credited name or handle 'Tach' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00215",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[16]/text()",
+    "target": "Logan Johnson",
+    "reason": "Preserve credited name or handle 'Logan Johnson' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00216",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[17]/text()",
+    "target": "Enzo Martin",
+    "reason": "Preserve credited name or handle 'Enzo Martin' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00217",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[18]/text()",
+    "target": "Jax",
+    "reason": "Preserve credited name or handle 'Jax' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00218",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[19]/text()",
+    "target": "Jeff Baars",
+    "reason": "Preserve credited name or handle 'Jeff Baars' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00219",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[20]/text()",
+    "target": "Ohm",
+    "reason": "Preserve credited name or handle 'Ohm' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00220",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[21]/text()",
+    "target": "Ihlay Caris",
+    "reason": "Preserve credited name or handle 'Ihlay Caris' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00221",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[22]/text()",
+    "target": "Gumpo",
+    "reason": "Preserve credited name or handle 'Gumpo' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00222",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[23]/text()",
+    "target": "Zerimar",
+    "reason": "Preserve credited name or handle 'Zerimar' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00223",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[24]/text()",
+    "target": "Bomfy M",
+    "reason": "Preserve credited name or handle 'Bomfy M' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00224",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[25]/text()",
+    "target": "Nekose",
+    "reason": "Preserve credited name or handle 'Nekose' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00225",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[26]/text()",
+    "target": "Scoops",
+    "reason": "Preserve credited name or handle 'Scoops' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00226",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[27]/text()",
+    "target": "Remo",
+    "reason": "Preserve credited name or handle 'Remo' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00227",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[28]/text()",
+    "target": "Berko",
+    "reason": "Preserve credited name or handle 'Berko' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00228",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[29]/text()",
+    "target": "Jorlack",
+    "reason": "Preserve credited name or handle 'Jorlack' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00229",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[30]/text()",
+    "target": "Hassifa",
+    "reason": "Preserve credited name or handle 'Hassifa' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00230",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[31]/@short",
+    "target": "Magmar",
+    "reason": "Preserve short form 'Magmar' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00231",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[31]/text()",
+    "target": "Magmaros",
+    "reason": "Preserve credited name or handle 'Magmaros' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00232",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[32]/text()",
+    "target": "Butters",
+    "reason": "Preserve credited name or handle 'Butters' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00233",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[33]/text()",
+    "target": "Josh Cubbin",
+    "reason": "Preserve credited name or handle 'Josh Cubbin' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00234",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[34]/text()",
+    "target": "Vitas Varnas",
+    "reason": "Preserve credited name or handle 'Vitas Varnas' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00235",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[35]/text()",
+    "target": "Monsvik",
+    "reason": "Preserve credited name or handle 'Monsvik' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00236",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[36]/text()",
+    "target": "Grozoly",
+    "reason": "Preserve credited name or handle 'Grozoly' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00237",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[37]/text()",
+    "target": "Sean O'Regan",
+    "reason": "Preserve credited name or handle \"Sean O'Regan\" exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00238",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[38]/text()",
+    "target": "Tom Banks",
+    "reason": "Preserve credited name or handle 'Tom Banks' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00239",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[39]/text()",
+    "target": "Nikmi",
+    "reason": "Preserve credited name or handle 'Nikmi' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00240",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[40]/text()",
+    "target": "Mullett",
+    "reason": "Preserve credited name or handle 'Mullett' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00241",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[41]/text()",
+    "target": "Vivimord",
+    "reason": "Preserve credited name or handle 'Vivimord' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00242",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[42]/text()",
+    "target": "Craig Dolan",
+    "reason": "Preserve credited name or handle 'Craig Dolan' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00243",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[43]/text()",
+    "target": "Dre Kozar",
+    "reason": "Preserve credited name or handle 'Dre Kozar' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00244",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[44]/text()",
+    "target": "Nick Lanng",
+    "reason": "Preserve credited name or handle 'Nick Lanng' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00245",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[45]/text()",
+    "target": "Giles",
+    "reason": "Preserve credited name or handle 'Giles' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00246",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[46]/text()",
+    "target": "CY Heng",
+    "reason": "Preserve credited name or handle 'CY Heng' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00247",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[47]/@short",
+    "target": "Narth",
+    "reason": "Preserve short form 'Narth' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00248",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[47]/text()",
+    "target": "Narthollis",
+    "reason": "Preserve credited name or handle 'Narthollis' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00249",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[48]/@short",
+    "target": "Schultze",
+    "reason": "Preserve short form 'Schultze' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00250",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[48]/text()",
+    "target": "Norwyn Schultze",
+    "reason": "Preserve credited name or handle 'Norwyn Schultze' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00251",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[49]/@short",
+    "target": "Chriz",
+    "reason": "Preserve short form 'Chriz' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00252",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[49]/text()",
+    "target": "Christoph Z",
+    "reason": "Preserve credited name or handle 'Christoph Z' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00253",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[50]/text()",
+    "target": "Bruce Geryk",
+    "reason": "Preserve credited name or handle 'Bruce Geryk' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00254",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[51]/text()",
+    "target": "Chris Phillips",
+    "reason": "Preserve credited name or handle 'Chris Phillips' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00255",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[52]/text()",
+    "target": "Mikael Olofsson",
+    "reason": "Preserve credited name or handle 'Mikael Olofsson' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00256",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[53]/text()",
+    "target": "James Pomeroy",
+    "reason": "Preserve credited name or handle 'James Pomeroy' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00257",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[54]/text()",
+    "target": "Mike Weston",
+    "reason": "Preserve credited name or handle 'Mike Weston' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00258",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[55]/text()",
+    "target": "Jason Bovee",
+    "reason": "Preserve credited name or handle 'Jason Bovee' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00259",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[56]/text()",
+    "target": "Xemu",
+    "reason": "Preserve credited name or handle 'Xemu' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00260",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[57]/text()",
+    "target": "Nick Breckon",
+    "reason": "Preserve credited name or handle 'Nick Breckon' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00261",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[58]/text()",
+    "target": "Kapalka",
+    "reason": "Preserve credited name or handle 'Kapalka' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00262",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[59]/text()",
+    "target": "Stick",
+    "reason": "Preserve credited name or handle 'Stick' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00263",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[60]/text()",
+    "target": "Roper",
+    "reason": "Preserve credited name or handle 'Roper' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00264",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[61]/@short",
+    "target": "Frederic",
+    "reason": "Preserve short form 'Frederic' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00265",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[61]/text()",
+    "target": "Frederick",
+    "reason": "Preserve credited name or handle 'Frederick' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00266",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[62]/text()",
+    "target": "Henrik Aasted",
+    "reason": "Preserve credited name or handle 'Henrik Aasted' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00267",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[63]/text()",
+    "target": "Firedihm",
+    "reason": "Preserve credited name or handle 'Firedihm' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00268",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[64]/text()",
+    "target": "Triko",
+    "reason": "Preserve credited name or handle 'Triko' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00269",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[65]/@short",
+    "target": "Mara",
+    "reason": "Preserve short form 'Mara' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00270",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[65]/text()",
+    "target": "Maradine",
+    "reason": "Preserve credited name or handle 'Maradine' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00271",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[66]/@short",
+    "target": "Swamps",
+    "reason": "Preserve short form 'Swamps' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00272",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[66]/text()",
+    "target": "Swampson",
+    "reason": "Preserve credited name or handle 'Swampson' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00273",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[67]/text()",
+    "target": "Arries",
+    "reason": "Preserve credited name or handle 'Arries' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00274",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[68]/text()",
+    "target": "Elnubnub",
+    "reason": "Preserve credited name or handle 'Elnubnub' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00275",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[69]/text()",
+    "target": "Ken",
+    "reason": "Preserve credited name or handle 'Ken' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00276",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[70]/text()",
+    "target": "Randy Walker",
+    "reason": "Preserve credited name or handle 'Randy Walker' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00277",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[71]/text()",
+    "target": "Declan",
+    "reason": "Preserve credited name or handle 'Declan' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00278",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[72]/text()",
+    "target": "Luaan Ti",
+    "reason": "Preserve credited name or handle 'Luaan Ti' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00279",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[73]/text()",
+    "target": "Kirkner",
+    "reason": "Preserve credited name or handle 'Kirkner' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00280",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[74]/text()",
+    "target": "Lombard",
+    "reason": "Preserve credited name or handle 'Lombard' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00281",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[75]/text()",
+    "target": "Feras",
+    "reason": "Preserve credited name or handle 'Feras' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00282",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[76]/text()",
+    "target": "Yeoz",
+    "reason": "Preserve credited name or handle 'Yeoz' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00283",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[77]/text()",
+    "target": "Ryan Maniscalco",
+    "reason": "Preserve credited name or handle 'Ryan Maniscalco' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00284",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[78]/text()",
+    "target": "GM Faux",
+    "reason": "Preserve credited name or handle 'GM Faux' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00285",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[79]/text()",
+    "target": "O. Williams",
+    "reason": "Preserve credited name or handle 'O. Williams' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00286",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[80]/text()",
+    "target": "Yevon Si",
+    "reason": "Preserve credited name or handle 'Yevon Si' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00287",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[81]/text()",
+    "target": "Johnny Maloney",
+    "reason": "Preserve credited name or handle 'Johnny Maloney' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00288",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[82]/text()",
+    "target": "Will",
+    "reason": "Preserve credited name or handle 'Will' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00289",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[83]/text()",
+    "target": "Maxwell",
+    "reason": "Preserve credited name or handle 'Maxwell' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00290",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[84]/text()",
+    "target": "Thomas Bloch",
+    "reason": "Preserve credited name or handle 'Thomas Bloch' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00291",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[85]/text()",
+    "target": "Rynhart",
+    "reason": "Preserve credited name or handle 'Rynhart' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00292",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[86]/text()",
+    "target": "Cremity",
+    "reason": "Preserve credited name or handle 'Cremity' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00293",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[87]/text()",
+    "target": "AJ Hager",
+    "reason": "Preserve credited name or handle 'AJ Hager' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00294",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[88]/text()",
+    "target": "Stephen Eckman",
+    "reason": "Preserve credited name or handle 'Stephen Eckman' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00295",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[89]/text()",
+    "target": "Jan Magne",
+    "reason": "Preserve credited name or handle 'Jan Magne' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00296",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[90]/text()",
+    "target": "Jack Shirai",
+    "reason": "Preserve credited name or handle 'Jack Shirai' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00297",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[91]/text()",
+    "target": "Julian Rafn",
+    "reason": "Preserve credited name or handle 'Julian Rafn' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00298",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[92]/text()",
+    "target": "Markand",
+    "reason": "Preserve credited name or handle 'Markand' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00299",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[93]/text()",
+    "target": "Steven Dengler",
+    "reason": "Preserve credited name or handle 'Steven Dengler' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00300",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[94]/text()",
+    "target": "Nelis",
+    "reason": "Preserve credited name or handle 'Nelis' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00301",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[95]/text()",
+    "target": "Chris Malott",
+    "reason": "Preserve credited name or handle 'Chris Malott' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00302",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[96]/text()",
+    "target": "Davion",
+    "reason": "Preserve credited name or handle 'Davion' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00303",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[97]/text()",
+    "target": "Jon Caldwell",
+    "reason": "Preserve credited name or handle 'Jon Caldwell' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00304",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[98]/text()",
+    "target": "Kusy",
+    "reason": "Preserve credited name or handle 'Kusy' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00305",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[99]/text()",
+    "target": "Lagardi",
+    "reason": "Preserve credited name or handle 'Lagardi' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00306",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[100]/text()",
+    "target": "Vincent",
+    "reason": "Preserve credited name or handle 'Vincent' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00307",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[101]/text()",
+    "target": "Kevin Fish",
+    "reason": "Preserve credited name or handle 'Kevin Fish' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00308",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[102]/text()",
+    "target": "Turing",
+    "reason": "Preserve credited name or handle 'Turing' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00309",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[103]/text()",
+    "target": "Stelly",
+    "reason": "Preserve credited name or handle 'Stelly' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "u00310",
+    "id": "data/names.xml#/FTL[1]/nameList[4]/name[104]/text()",
+    "target": "Teldarin",
+    "reason": "Preserve credited name or handle 'Teldarin' exactly in the Kickstarter name-list section of source data/names.xml, nameList 4. This is a contributor identity, not an English common-noun label. The author individually read and retained this row; no gender or biography is inferred."
+  },
+  {
+    "alias": "ship_PLAYER_SHIP_STEALTH_2_name",
+    "id": "data/text_blueprints.xml#/FTL[1]/text[336]/text()",
+    "target": "DA-SR 12",
+    "reason": "DA-SR 12 is the approved glossary ship designation; preserve its Latin letters, hyphen, space and number, not a translatable prose description."
+  },
+  {
+    "alias": "bullet",
+    "id": "data/text_misc.xml#/FTL[1]/text[1]/text()",
+    "target": "-\\1",
+    "reason": "This is only the bullet prefix and formatting argument. The arbitrary list text is supplied by backslash-1; adding Thai prose would change the template contract."
+  },
+  {
+    "alias": "stats_ranking",
+    "id": "data/text_misc.xml#/FTL[1]/text[258]/text()",
+    "target": "#\\1",
+    "reason": "This is the ranking number marker and argument only. Preserve # and backslash-1; no English phrase exists to translate."
+  },
+  {
+    "alias": "shipselect_type_suffix",
+    "id": "data/text_misc.xml#/FTL[1]/text[297]/text()",
+    "target": " \\1",
+    "reason": "The source comment binds this to the separately localized type string. Preserve leading space and backslash-1 so the class suffix concatenation remains exact."
+  },
+  {
+    "alias": "combat_skill_infobox",
+    "id": "data/text_misc.xml#/FTL[1]/text[677]/text()",
+    "target": "\\1",
+    "reason": "The entire field is the skill-description argument backslash-1. The description is localized at its supplying field; adding wording here would duplicate it."
+  },
+  {
+    "alias": "repair_skill_infobox",
+    "id": "data/text_misc.xml#/FTL[1]/text[678]/text()",
+    "target": "\\1",
+    "reason": "This separate repair field also consists solely of backslash-1 supplied by the repair description. Preserve this ID independently from the combat template."
+  },
+  {
+    "alias": "keycap_altgr",
+    "id": "data/text_misc.xml#/FTL[1]/text[182]/text()",
+    "target": "ALT GR",
+    "reason": "ALT GR is the printed name of the alternate graphic modifier key; retain it for physical key identification."
+  },
+  {
+    "alias": "keycap_backspace",
+    "id": "data/text_misc.xml#/FTL[1]/text[183]/text()",
+    "target": "BACKSPACE",
+    "reason": "BACKSPACE identifies the keyboard key, rather than an instruction to erase text; retain its recognizable legend."
+  },
+  {
+    "alias": "keycap_break",
+    "id": "data/text_misc.xml#/FTL[1]/text[184]/text()",
+    "target": "BREAK",
+    "reason": "BREAK identifies a keyboard key, not an event interruption; retain the key legend."
+  },
+  {
+    "alias": "keycap_capslock",
+    "id": "data/text_misc.xml#/FTL[1]/text[185]/text()",
+    "target": "CAPS LOCK",
+    "reason": "CAPS LOCK identifies the caps-lock key; retain the physical key legend."
+  },
+  {
+    "alias": "keycap_clear",
+    "id": "data/text_misc.xml#/FTL[1]/text[186]/text()",
+    "target": "CLEAR",
+    "reason": "CLEAR is a keyboard key name in this keycap table, not a UI command to clear data."
+  },
+  {
+    "alias": "keycap_compose",
+    "id": "data/text_misc.xml#/FTL[1]/text[187]/text()",
+    "target": "COMPOSE",
+    "reason": "COMPOSE names the compose key; retain this keyboard identity rather than translating it as writing prose."
+  },
+  {
+    "alias": "keycap_delete",
+    "id": "data/text_misc.xml#/FTL[1]/text[188]/text()",
+    "target": "DELETE",
+    "reason": "DELETE names the physical key in the keycap table, not an action button."
+  },
+  {
+    "alias": "keycap_end",
+    "id": "data/text_misc.xml#/FTL[1]/text[190]/text()",
+    "target": "END",
+    "reason": "END is the navigation key name, not the end of the game."
+  },
+  {
+    "alias": "keycap_enter",
+    "id": "data/text_misc.xml#/FTL[1]/text[191]/text()",
+    "target": "ENTER",
+    "reason": "ENTER is the confirmation key legend used elsewhere in the Thai prompts."
+  },
+  {
+    "alias": "keycap_escape",
+    "id": "data/text_misc.xml#/FTL[1]/text[192]/text()",
+    "target": "ESCAPE",
+    "reason": "ESCAPE is the keyboard key name used to open the game menu; retain the legend."
+  },
+  {
+    "alias": "keycap_f1",
+    "id": "data/text_misc.xml#/FTL[1]/text[194]/text()",
+    "target": "F1",
+    "reason": "F1 names function key 1 and has no English phrase to translate."
+  },
+  {
+    "alias": "keycap_f2",
+    "id": "data/text_misc.xml#/FTL[1]/text[195]/text()",
+    "target": "F2",
+    "reason": "F2 names function key 2 and has no English phrase to translate."
+  },
+  {
+    "alias": "keycap_f3",
+    "id": "data/text_misc.xml#/FTL[1]/text[196]/text()",
+    "target": "F3",
+    "reason": "F3 names function key 3 and has no English phrase to translate."
+  },
+  {
+    "alias": "keycap_f4",
+    "id": "data/text_misc.xml#/FTL[1]/text[197]/text()",
+    "target": "F4",
+    "reason": "F4 names function key 4 and has no English phrase to translate."
+  },
+  {
+    "alias": "keycap_f5",
+    "id": "data/text_misc.xml#/FTL[1]/text[198]/text()",
+    "target": "F5",
+    "reason": "F5 names function key 5 and has no English phrase to translate."
+  },
+  {
+    "alias": "keycap_f6",
+    "id": "data/text_misc.xml#/FTL[1]/text[199]/text()",
+    "target": "F6",
+    "reason": "F6 names function key 6 and has no English phrase to translate."
+  },
+  {
+    "alias": "keycap_f7",
+    "id": "data/text_misc.xml#/FTL[1]/text[200]/text()",
+    "target": "F7",
+    "reason": "F7 names function key 7 and has no English phrase to translate."
+  },
+  {
+    "alias": "keycap_f8",
+    "id": "data/text_misc.xml#/FTL[1]/text[201]/text()",
+    "target": "F8",
+    "reason": "F8 names function key 8 and has no English phrase to translate."
+  },
+  {
+    "alias": "keycap_f9",
+    "id": "data/text_misc.xml#/FTL[1]/text[202]/text()",
+    "target": "F9",
+    "reason": "F9 names function key 9 and has no English phrase to translate."
+  },
+  {
+    "alias": "keycap_f10",
+    "id": "data/text_misc.xml#/FTL[1]/text[203]/text()",
+    "target": "F10",
+    "reason": "F10 names function key 10 and has no English phrase to translate."
+  },
+  {
+    "alias": "keycap_f11",
+    "id": "data/text_misc.xml#/FTL[1]/text[204]/text()",
+    "target": "F11",
+    "reason": "F11 names function key 11 and has no English phrase to translate."
+  },
+  {
+    "alias": "keycap_f12",
+    "id": "data/text_misc.xml#/FTL[1]/text[205]/text()",
+    "target": "F12",
+    "reason": "F12 names function key 12 and has no English phrase to translate."
+  },
+  {
+    "alias": "keycap_f13",
+    "id": "data/text_misc.xml#/FTL[1]/text[206]/text()",
+    "target": "F13",
+    "reason": "F13 names function key 13 and has no English phrase to translate."
+  },
+  {
+    "alias": "keycap_f14",
+    "id": "data/text_misc.xml#/FTL[1]/text[207]/text()",
+    "target": "F14",
+    "reason": "F14 names function key 14 and has no English phrase to translate."
+  },
+  {
+    "alias": "keycap_f15",
+    "id": "data/text_misc.xml#/FTL[1]/text[208]/text()",
+    "target": "F15",
+    "reason": "F15 names function key 15 and has no English phrase to translate."
+  },
+  {
+    "alias": "keycap_help",
+    "id": "data/text_misc.xml#/FTL[1]/text[209]/text()",
+    "target": "HELP",
+    "reason": "HELP names a keyboard key in this table, not the help screen; retain its legend."
+  },
+  {
+    "alias": "keycap_home",
+    "id": "data/text_misc.xml#/FTL[1]/text[210]/text()",
+    "target": "HOME",
+    "reason": "HOME is the navigation key legend, not the hangar or main menu."
+  },
+  {
+    "alias": "keycap_insert",
+    "id": "data/text_misc.xml#/FTL[1]/text[211]/text()",
+    "target": "INSERT",
+    "reason": "INSERT names the physical insert key; retain its keyboard identity."
+  },
+  {
+    "alias": "keycap_menu",
+    "id": "data/text_misc.xml#/FTL[1]/text[235]/text()",
+    "target": "MENU",
+    "reason": "MENU is a keyboard key name here, distinct from the translated in-game menu labels."
+  },
+  {
+    "alias": "keycap_numlock",
+    "id": "data/text_misc.xml#/FTL[1]/text[236]/text()",
+    "target": "NUM LOCK",
+    "reason": "NUM LOCK identifies the numeric-keypad lock key; retain its legend."
+  },
+  {
+    "alias": "keycap_pagedown",
+    "id": "data/text_misc.xml#/FTL[1]/text[237]/text()",
+    "target": "PAGE DOWN",
+    "reason": "PAGE DOWN identifies the page navigation key; retain its printed legend."
+  },
+  {
+    "alias": "keycap_pageup",
+    "id": "data/text_misc.xml#/FTL[1]/text[238]/text()",
+    "target": "PAGE UP",
+    "reason": "PAGE UP identifies the opposite page navigation key; preserve that distinct key legend."
+  },
+  {
+    "alias": "keycap_pause",
+    "id": "data/text_misc.xml#/FTL[1]/text[239]/text()",
+    "target": "PAUSE",
+    "reason": "PAUSE names a keyboard key in this table, distinct from the translated game-pause action."
+  },
+  {
+    "alias": "keycap_power",
+    "id": "data/text_misc.xml#/FTL[1]/text[240]/text()",
+    "target": "POWER",
+    "reason": "POWER is the keyboard power key, not reactor power; retain its legend."
+  },
+  {
+    "alias": "keycap_printscreen",
+    "id": "data/text_misc.xml#/FTL[1]/text[241]/text()",
+    "target": "PRNT SCRN",
+    "reason": "PRNT SCRN is the source abbreviation of the print-screen key; retain this key label."
+  },
+  {
+    "alias": "keycap_scrolllock",
+    "id": "data/text_misc.xml#/FTL[1]/text[248]/text()",
+    "target": "SCROLL LOCK",
+    "reason": "SCROLL LOCK names the keyboard lock key, not door locking or Lockdown."
+  },
+  {
+    "alias": "keycap_sysrq",
+    "id": "data/text_misc.xml#/FTL[1]/text[250]/text()",
+    "target": "SYS RQ",
+    "reason": "SYS RQ is the system-request keyboard key abbreviation, not a gameplay system."
+  },
+  {
+    "alias": "keycap_tab",
+    "id": "data/text_misc.xml#/FTL[1]/text[251]/text()",
+    "target": "TAB",
+    "reason": "TAB identifies the keyboard key, not a store-screen tab."
+  },
+  {
+    "alias": "keycap_undo",
+    "id": "data/text_misc.xml#/FTL[1]/text[252]/text()",
+    "target": "UNDO",
+    "reason": "UNDO is a keyboard key label in this table; the separate upgrade-screen Undo button is translated."
+  },
+  {
+    "alias": "typebutton_a",
+    "id": "data/text_misc.xml#/FTL[1]/text[352]/text()",
+    "target": "A",
+    "reason": "A is the one-character layout-A button identity explicitly required by the source XML comment."
+  },
+  {
+    "alias": "typebutton_b",
+    "id": "data/text_misc.xml#/FTL[1]/text[353]/text()",
+    "target": "B",
+    "reason": "B is the one-character layout-B button identity explicitly required by the source XML comment."
+  },
+  {
+    "alias": "typebutton_c",
+    "id": "data/text_misc.xml#/FTL[1]/text[354]/text()",
+    "target": "C",
+    "reason": "C is the one-character layout-C button identity explicitly required by the source XML comment."
+  },
+  {
+    "alias": "chance_of_separator",
+    "id": "data/text_misc.xml#/FTL[1]/text[700]/text()",
+    "target": ", ",
+    "reason": "The comma and trailing space join localized possible-effect labels; this is punctuation, not an English fallback."
+  },
+  {
+    "alias": "crewlist_comma",
+    "id": "data/text_misc.xml#/FTL[1]/text[869]/text()",
+    "target": ", ",
+    "reason": "The comma and trailing space precede non-final crew names in victory credits. The separate final conjunction is translated."
+  },
+  {
+    "alias": "subset_games",
+    "id": "data/text_misc.xml#/FTL[1]/text[875]/text()",
+    "target": "subset games",
+    "reason": "subset games is the credited developer brand; retain its source spelling and lowercase styling."
+  },
+  {
+    "alias": "andrew_church",
+    "id": "data/text_misc.xml#/FTL[1]/text[879]/text()",
+    "target": "Andrew Church",
+    "reason": "Andrew Church is the credited additional programmer; retain the person's full name."
+  },
+  {
+    "alias": "ben_prunty",
+    "id": "data/text_misc.xml#/FTL[1]/text[881]/text()",
+    "target": "Ben Prunty",
+    "reason": "Ben Prunty is the credited music and sound contributor; retain the person's name."
+  },
+  {
+    "alias": "tom_jubert",
+    "id": "data/text_misc.xml#/FTL[1]/text[883]/text()",
+    "target": "Tom Jubert",
+    "reason": "Tom Jubert is a credited writer; retain the full personal name."
+  },
+  {
+    "alias": "chris_a",
+    "id": "data/text_misc.xml#/FTL[1]/text[885]/text()",
+    "target": "Chris Avellone",
+    "reason": "Chris Avellone is the credited Advanced Edition guest writer; retain the personal name."
+  },
+  {
+    "alias": "bryan_ma",
+    "id": "data/text_misc.xml#/FTL[1]/text[887]/text()",
+    "target": "Bryan Ma",
+    "reason": "Bryan Ma is the credited art and design contributor; retain the personal name."
+  },
+  {
+    "alias": "alison_w",
+    "id": "data/text_misc.xml#/FTL[1]/text[889]/text()",
+    "target": "Alison Waller",
+    "reason": "Alison Waller is the credited editing and design contributor; retain the personal name."
+  },
+  {
+    "alias": "credits_loc_project_names",
+    "id": "data/text_misc.xml#/FTL[1]/text[894]/text()",
+    "target": "Vladimir Konoplitsky, Alexander Skakovsky",
+    "reason": "Vladimir Konoplitsky and Alexander Skakovsky are credited project coordinators; preserve both names and the source comma separator."
+  },
+  {
+    "alias": "credits_loc_fr_names",
+    "id": "data/text_misc.xml#/FTL[1]/text[896]/text()",
+    "target": "Eric Holweck, Bérangère Holweck, Guillaume Pelletier",
+    "reason": "Eric Holweck, Bérangère Holweck and Guillaume Pelletier are French-version credits; preserve all three names and accents."
+  },
+  {
+    "alias": "credits_loc_it_names",
+    "id": "data/text_misc.xml#/FTL[1]/text[898]/text()",
+    "target": "Alain Dellepiane, Fabio Bortolotti, Lorenzo Bertolucci, Matteo Scarabelli",
+    "reason": "Alain Dellepiane, Fabio Bortolotti, Lorenzo Bertolucci and Matteo Scarabelli are Italian-version credits; preserve all four personal names."
+  },
+  {
+    "alias": "credits_loc_de_names",
+    "id": "data/text_misc.xml#/FTL[1]/text[900]/text()",
+    "target": "Ulrich Onken, Constanze Vogl, Roland Strube",
+    "reason": "Ulrich Onken, Constanze Vogl and Roland Strube are German-version credits; preserve all three personal names."
+  },
+  {
+    "alias": "credits_loc_es_names",
+    "id": "data/text_misc.xml#/FTL[1]/text[902]/text()",
+    "target": "Alba Calvo, Ramón Méndez, Juan Ramón Acedo, Fernando Moreiras",
+    "reason": "Alba Calvo, Ramón Méndez, Juan Ramón Acedo and Fernando Moreiras are Spanish-version credits; preserve all four names and accents."
+  },
+  {
+    "alias": "credits_loc_pl_names",
+    "id": "data/text_misc.xml#/FTL[1]/text[904]/text()",
+    "target": "Andrzej Wróblewski, Marcin Serkies, Maciej Kowalik",
+    "reason": "Andrzej Wróblewski, Marcin Serkies and Maciej Kowalik are Polish-version credits; preserve all three names including the accented spelling."
+  },
+  {
+    "alias": "credits_loc_pt_BR_names",
+    "id": "data/text_misc.xml#/FTL[1]/text[906]/text()",
+    "target": "Bruno Dias, Caio Uliana, Diego Perez, Thierry Banhete",
+    "reason": "Bruno Dias, Caio Uliana, Diego Perez and Thierry Banhete are Brazilian-Portuguese-version credits; preserve all four personal names."
+  },
+  {
+    "alias": "credits_loc_ru_names",
+    "id": "data/text_misc.xml#/FTL[1]/text[908]/text()",
+    "target": "Alexander Skakovsky, Vladimir Emyshev, Mikhail Shvyryaev, Dmitry Usov, Irina Nechaeva",
+    "reason": "Alexander Skakovsky, Vladimir Emyshev, Mikhail Shvyryaev, Dmitry Usov and Irina Nechaeva are contributor names in the English source credits; preserve all five identities."
+  },
+  {
+    "alias": "credits_loc_ja_84",
+    "id": "data/text_misc.xml#/FTL[1]/text[910]/text()",
+    "target": "8-4, Ltd.",
+    "reason": "8-4, Ltd. is the credited Japanese-localization company name; preserve its punctuation and legal suffix."
+  },
+  {
+    "alias": "credits_loc_ja_names",
+    "id": "data/text_misc.xml#/FTL[1]/text[911]/text()",
+    "target": "Kimitaka Ogawa, Hiroyuki Matsushita, Dermot Creegan, Graeme Howard, John Ricciardi",
+    "reason": "Kimitaka Ogawa, Hiroyuki Matsushita, Dermot Creegan, Graeme Howard and John Ricciardi are Japanese-localization credits; preserve all five names."
+  },
+  {
+    "alias": "rapidxml",
+    "id": "data/text_misc.xml#/FTL[1]/text[917]/text()",
+    "target": "RapidXML (c) 2006, 2007 Marcin Kalicinski",
+    "reason": "This whole field is the RapidXML library copyright credit: retain the library name, (c), 2006, 2007 and Marcin Kalicinski; it contains no other prose."
+  },
+  {
+    "alias": "window_title",
+    "id": "data/text_misc.xml#/FTL[1]/text[963]/text()",
+    "target": "FTL: Faster Than Light",
+    "reason": "FTL: Faster Than Light is the game's proper title in the window title field; retain its official identity."
+  }
+]

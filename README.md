@@ -26,6 +26,37 @@ All **5,496** source units have directly authored Russian text. The completed fu
 
 ## Deliverables
 
+Multilingual UI preparation is separate from the text-stage and Russian installer
+acceptance. `python3 tools/audit_locale_ui.py --output dist/validation/NEW-RUN`
+creates a read-only report for all 22 locales against the same settings, weapon,
+FTL, augmentation, sale and repair fields (141 cases per locale). Missing glyphs
+make width unmeasurable. Eight hangar button cases are relative comparisons with
+the accepted Russian labels, since their numeric geometry is not calibrated.
+The current report is `dist/validation/all-locales-ui-20261026/REPORT.md` with exact
+per-locale JSON and findings CSV. No additional locale has a verified native binding.
+
+`native/qa/FTLCoreTextProbe.mm` and `tools/run_native_script_probe.py` prepare a
+bounded macOS mixed-script feasibility probe using the established archive/save
+guard and immutable run dependencies. Only `VNPROBE:`-marked synthetic strings
+use the candidate CoreText path. This is QA tooling, not a delivered font/renderer
+or multilingual installer. The initial dylib compiled and loaded in the actual
+game, but its sample panel was not reached before the 600-second deadline;
+shaping, bidi, wrapping, readability and progression remain unverified.
+
+Before **every** CUA segment, run
+`python3 tools/check_native_qa_session.py --run /absolute/path/to/native-run`.
+It requires the same live owned PID, artifact hashes and at least 60 seconds of
+deadline reserve. A stale app binding/state refresh can reopen FTL after the
+guarded run ends; never use it after a failed session gate. Regression: the game
+exits between PID inspection and SIGTERM. That race is benign, and the guard still
+restores the original ACLs/modes. Actual file/directory ACL tests include Darwin's
+permission-name aliases. Run `python3 -m unittest discover -s Tests -p test_native_qa_guard.py`.
+The first probe's exact archive, all eight guarded paths and owner save bytes were
+verified restored; its immutable recovery receipt is retained in
+`dist/validation/native-script-probe-20261026/run-001/manual-restoration.json`.
+At the owner's request, no separate image reviewers were launched; all new native
+visual acceptance remains pending.
+
 - `resource-inspection/source-data/data/`: all **189** original XML/layout/credits files, including **nine** official localization overlays. Original bytes and internal archive paths are preserved.
 - `resource-inspection/source-data/fonts/`: all **18** original font resources. The native `.font` containers may include glyph bitmaps; they remain intact. No standalone textures, atlases or video were extracted in this task.
 - `resource-inspection/source-data/platform/macos/`: original English and Japanese `SIL.strings` startup-message binary plists.
@@ -81,4 +112,11 @@ The special-scene registry includes complete inspected XML groups, source hashes
 
 ## Source control and ownership
 
-Tools, documentation and compact provenance/review records are versioned. Original game assets, the large exact field manifest, editable text exports and final archives stay locally in this canonical project folder and are reproducible from the pinned owned installation. They are excluded from Git. The extraction stage did not modify the installation. Current installer mutations and save-protection evidence are recorded separately in `App/install-verification.json`.
+Tools, canonical editable translations/glossaries/templates and compact provenance/review records are versioned. At project finalization apply [source-only recovery](ARCHIVAL.md): exact opaque inputs/current delivery evidence stay in the private GitHub draft, generated output and replaceable research copies are retired locally, and owner saves remain protected. The extraction stage did not modify the installation. Current installer mutations and save-protection evidence are recorded separately in `App/install-verification.json`.
+
+## Source-only recovery after completion
+
+See [ARCHIVAL.md](ARCHIVAL.md) for the current source-only restore/build recipe.
+The normal Mac builder automatically restores the exact accepted payload when
+needed; FTL_REGENERATE_PAYLOAD=1 is the separate full integration-development path.
+Historical QA/worker paths above are provenance, not authority to resume jobs.

@@ -1,0 +1,492 @@
+[
+  {
+    "id": "data/names.xml#/FTL[1]/nameList[1]/name[15]/text()",
+    "alias": "u00146",
+    "source": "Eoin",
+    "target": "Eoin",
+    "reason": "Opaque personal crew name explicitly listed under the Human male name pool. Retain its original spelling rather than assert an unsupported pronunciation or translate it as a common word. This decision does not infer any new identity or biography."
+  },
+  {
+    "id": "data/text_blueprints.xml#/FTL[1]/text[336]/text()",
+    "alias": "ship_PLAYER_SHIP_STEALTH_2_name",
+    "source": "DA-SR 12",
+    "target": "DA-SR 12",
+    "reason": "Approved glossary ship name ftl-192; an alphanumeric proper designation. Keep exact spelling and layout identity."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[1]/text()",
+    "alias": "bullet",
+    "source": "-\\1",
+    "target": "-\\1",
+    "reason": "Nonlinguistic bullet template: hyphen and argument only; there is no English display wording to replace."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[258]/text()",
+    "alias": "stats_ranking",
+    "source": "#\\1",
+    "target": "#\\1",
+    "reason": "Nonlinguistic ranking symbol plus formatting argument; preserve exact symbol and argument."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[297]/text()",
+    "alias": "shipselect_type_suffix",
+    "source": " \\1",
+    "target": " \\1",
+    "reason": "Whitespace-prefixed formatting argument for the type suffix; no English phrase is present."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[677]/text()",
+    "alias": "combat_skill_infobox",
+    "source": "\\1",
+    "target": "\\1",
+    "reason": "Combat skill value-only template; exact formatting argument is its complete display field."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[678]/text()",
+    "alias": "repair_skill_infobox",
+    "source": "\\1",
+    "target": "\\1",
+    "reason": "Repair skill value-only template; separate source ID and context require its own retained argument."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[182]/text()",
+    "alias": "keycap_altgr",
+    "source": "ALT GR",
+    "target": "ALT GR",
+    "reason": "Physical AltGr modifier label; retain the key legend ALT GR for identification."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[183]/text()",
+    "alias": "keycap_backspace",
+    "source": "BACKSPACE",
+    "target": "BACKSPACE",
+    "reason": "Physical Backspace key legend, retained to match the keyboard."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[184]/text()",
+    "alias": "keycap_break",
+    "source": "BREAK",
+    "target": "BREAK",
+    "reason": "Physical Break key legend, retained to identify that key."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[185]/text()",
+    "alias": "keycap_capslock",
+    "source": "CAPS LOCK",
+    "target": "CAPS LOCK",
+    "reason": "Physical Caps Lock key legend, retained to identify that toggle."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[186]/text()",
+    "alias": "keycap_clear",
+    "source": "CLEAR",
+    "target": "CLEAR",
+    "reason": "Physical Clear key legend, retained to identify the key."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[187]/text()",
+    "alias": "keycap_compose",
+    "source": "COMPOSE",
+    "target": "COMPOSE",
+    "reason": "Physical Compose key legend; retain the conventional modifier name."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[188]/text()",
+    "alias": "keycap_delete",
+    "source": "DELETE",
+    "target": "DELETE",
+    "reason": "Physical Delete key legend, retained to match the keyboard."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[190]/text()",
+    "alias": "keycap_end",
+    "source": "END",
+    "target": "END",
+    "reason": "Physical End navigation key legend, retained for exact key identification."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[191]/text()",
+    "alias": "keycap_enter",
+    "source": "ENTER",
+    "target": "ENTER",
+    "reason": "Physical Enter key legend, retained to match the keyboard."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[192]/text()",
+    "alias": "keycap_escape",
+    "source": "ESCAPE",
+    "target": "ESCAPE",
+    "reason": "Physical Escape key legend, retained to match the keyboard and prompts."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[194]/text()",
+    "alias": "keycap_f1",
+    "source": "F1",
+    "target": "F1",
+    "reason": "Function key F1; exact alphanumeric key designation."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[195]/text()",
+    "alias": "keycap_f2",
+    "source": "F2",
+    "target": "F2",
+    "reason": "Function key F2; exact alphanumeric key designation."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[196]/text()",
+    "alias": "keycap_f3",
+    "source": "F3",
+    "target": "F3",
+    "reason": "Function key F3; exact alphanumeric key designation."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[197]/text()",
+    "alias": "keycap_f4",
+    "source": "F4",
+    "target": "F4",
+    "reason": "Function key F4; exact alphanumeric key designation."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[198]/text()",
+    "alias": "keycap_f5",
+    "source": "F5",
+    "target": "F5",
+    "reason": "Function key F5; exact alphanumeric key designation."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[199]/text()",
+    "alias": "keycap_f6",
+    "source": "F6",
+    "target": "F6",
+    "reason": "Function key F6; exact alphanumeric key designation."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[200]/text()",
+    "alias": "keycap_f7",
+    "source": "F7",
+    "target": "F7",
+    "reason": "Function key F7; exact alphanumeric key designation."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[201]/text()",
+    "alias": "keycap_f8",
+    "source": "F8",
+    "target": "F8",
+    "reason": "Function key F8; exact alphanumeric key designation."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[202]/text()",
+    "alias": "keycap_f9",
+    "source": "F9",
+    "target": "F9",
+    "reason": "Function key F9; exact alphanumeric key designation."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[203]/text()",
+    "alias": "keycap_f10",
+    "source": "F10",
+    "target": "F10",
+    "reason": "Function key F10; exact alphanumeric key designation."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[204]/text()",
+    "alias": "keycap_f11",
+    "source": "F11",
+    "target": "F11",
+    "reason": "Function key F11; exact alphanumeric key designation."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[205]/text()",
+    "alias": "keycap_f12",
+    "source": "F12",
+    "target": "F12",
+    "reason": "Function key F12; exact alphanumeric key designation."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[206]/text()",
+    "alias": "keycap_f13",
+    "source": "F13",
+    "target": "F13",
+    "reason": "Function key F13; exact alphanumeric key designation."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[207]/text()",
+    "alias": "keycap_f14",
+    "source": "F14",
+    "target": "F14",
+    "reason": "Function key F14; exact alphanumeric key designation."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[208]/text()",
+    "alias": "keycap_f15",
+    "source": "F15",
+    "target": "F15",
+    "reason": "Function key F15; exact alphanumeric key designation."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[209]/text()",
+    "alias": "keycap_help",
+    "source": "HELP",
+    "target": "HELP",
+    "reason": "Physical Help key legend; retain the conventional key name."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[210]/text()",
+    "alias": "keycap_home",
+    "source": "HOME",
+    "target": "HOME",
+    "reason": "Physical Home navigation key legend, retained for identification."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[211]/text()",
+    "alias": "keycap_insert",
+    "source": "INSERT",
+    "target": "INSERT",
+    "reason": "Physical Insert key legend, retained for identification."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[236]/text()",
+    "alias": "keycap_numlock",
+    "source": "NUM LOCK",
+    "target": "NUM LOCK",
+    "reason": "Physical Num Lock key legend, retained to identify the keypad toggle."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[237]/text()",
+    "alias": "keycap_pagedown",
+    "source": "PAGE DOWN",
+    "target": "PAGE DOWN",
+    "reason": "Physical Page Down key legend, retained for identification."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[238]/text()",
+    "alias": "keycap_pageup",
+    "source": "PAGE UP",
+    "target": "PAGE UP",
+    "reason": "Physical Page Up key legend, retained for identification."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[239]/text()",
+    "alias": "keycap_pause",
+    "source": "PAUSE",
+    "target": "PAUSE",
+    "reason": "Physical Pause key legend; distinct from the translated game pause command."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[240]/text()",
+    "alias": "keycap_power",
+    "source": "POWER",
+    "target": "POWER",
+    "reason": "Physical Power key legend; distinct from system power commands."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[241]/text()",
+    "alias": "keycap_printscreen",
+    "source": "PRNT SCRN",
+    "target": "PRNT SCRN",
+    "reason": "Physical Print Screen key abbreviation PRNT SCRN, retained for identification."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[248]/text()",
+    "alias": "keycap_scrolllock",
+    "source": "SCROLL LOCK",
+    "target": "SCROLL LOCK",
+    "reason": "Physical Scroll Lock key legend, retained for identification."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[249]/text()",
+    "alias": "keycap_space",
+    "source": "SPACE",
+    "target": "SPACE",
+    "reason": "Physical Space key legend, matching source control prompts."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[250]/text()",
+    "alias": "keycap_sysrq",
+    "source": "SYS RQ",
+    "target": "SYS RQ",
+    "reason": "Physical System Request key abbreviation SYS RQ, retained for identification."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[251]/text()",
+    "alias": "keycap_tab",
+    "source": "TAB",
+    "target": "TAB",
+    "reason": "Physical Tab key legend, retained for identification."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[252]/text()",
+    "alias": "keycap_undo",
+    "source": "UNDO",
+    "target": "UNDO",
+    "reason": "Physical Undo key legend, distinct from the translated UI undo button."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[352]/text()",
+    "alias": "typebutton_a",
+    "source": "A",
+    "target": "A",
+    "reason": "Latin layout identity A, matching the approved Type A designation."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[353]/text()",
+    "alias": "typebutton_b",
+    "source": "B",
+    "target": "B",
+    "reason": "Latin layout identity B, matching the approved Type B designation."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[354]/text()",
+    "alias": "typebutton_c",
+    "source": "C",
+    "target": "C",
+    "reason": "Latin layout identity C, matching the approved Type C designation."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[700]/text()",
+    "alias": "chance_of_separator",
+    "source": ", ",
+    "target": ", ",
+    "reason": "Nonlinguistic list join separator comma plus trailing space; preserve exact assembly punctuation."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[869]/text()",
+    "alias": "crewlist_comma",
+    "source": ", ",
+    "target": ", ",
+    "reason": "Nonlinguistic crew-list separator comma plus trailing space; preserve exact assembly punctuation."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[875]/text()",
+    "alias": "subset_games",
+    "source": "subset games",
+    "target": "subset games",
+    "reason": "Developer brand subset games; preserve credited brand spelling."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[879]/text()",
+    "alias": "andrew_church",
+    "source": "Andrew Church",
+    "target": "Andrew Church",
+    "reason": "Credited person's exact name Andrew Church; retain source spelling."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[881]/text()",
+    "alias": "ben_prunty",
+    "source": "Ben Prunty",
+    "target": "Ben Prunty",
+    "reason": "Credited person's exact name Ben Prunty; retain source spelling."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[883]/text()",
+    "alias": "tom_jubert",
+    "source": "Tom Jubert",
+    "target": "Tom Jubert",
+    "reason": "Credited person's exact name Tom Jubert; retain source spelling."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[885]/text()",
+    "alias": "chris_a",
+    "source": "Chris Avellone",
+    "target": "Chris Avellone",
+    "reason": "Credited person's exact name Chris Avellone; retain source spelling."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[887]/text()",
+    "alias": "bryan_ma",
+    "source": "Bryan Ma",
+    "target": "Bryan Ma",
+    "reason": "Credited person's exact name Bryan Ma; retain source spelling."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[889]/text()",
+    "alias": "alison_w",
+    "source": "Alison Waller",
+    "target": "Alison Waller",
+    "reason": "Credited person's exact name Alison Waller; retain source spelling."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[894]/text()",
+    "alias": "credits_loc_project_names",
+    "source": "Vladimir Konoplitsky, Alexander Skakovsky",
+    "target": "Vladimir Konoplitsky, Alexander Skakovsky",
+    "reason": "Project coordination credits: preserve Vladimir Konoplitsky and Alexander Skakovsky in their exact printed forms and order."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[896]/text()",
+    "alias": "credits_loc_fr_names",
+    "source": "Eric Holweck, Bérangère Holweck, Guillaume Pelletier",
+    "target": "Eric Holweck, Bérangère Holweck, Guillaume Pelletier",
+    "reason": "French credits: preserve Eric Holweck, Bérangère Holweck and Guillaume Pelletier, including diacritics and order."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[898]/text()",
+    "alias": "credits_loc_it_names",
+    "source": "Alain Dellepiane, Fabio Bortolotti, Lorenzo Bertolucci, Matteo Scarabelli",
+    "target": "Alain Dellepiane, Fabio Bortolotti, Lorenzo Bertolucci, Matteo Scarabelli",
+    "reason": "Italian credits: preserve Alain Dellepiane, Fabio Bortolotti, Lorenzo Bertolucci and Matteo Scarabelli in source order."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[900]/text()",
+    "alias": "credits_loc_de_names",
+    "source": "Ulrich Onken, Constanze Vogl, Roland Strube",
+    "target": "Ulrich Onken, Constanze Vogl, Roland Strube",
+    "reason": "German credits: preserve Ulrich Onken, Constanze Vogl and Roland Strube in source order."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[902]/text()",
+    "alias": "credits_loc_es_names",
+    "source": "Alba Calvo, Ramón Méndez, Juan Ramón Acedo, Fernando Moreiras",
+    "target": "Alba Calvo, Ramón Méndez, Juan Ramón Acedo, Fernando Moreiras",
+    "reason": "Spanish credits: preserve Alba Calvo, Ramón Méndez, Juan Ramón Acedo and Fernando Moreiras, including diacritics and order."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[904]/text()",
+    "alias": "credits_loc_pl_names",
+    "source": "Andrzej Wróblewski, Marcin Serkies, Maciej Kowalik",
+    "target": "Andrzej Wróblewski, Marcin Serkies, Maciej Kowalik",
+    "reason": "Polish credits: preserve Andrzej Wróblewski, Marcin Serkies and Maciej Kowalik, including diacritics and order."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[906]/text()",
+    "alias": "credits_loc_pt_BR_names",
+    "source": "Bruno Dias, Caio Uliana, Diego Perez, Thierry Banhete",
+    "target": "Bruno Dias, Caio Uliana, Diego Perez, Thierry Banhete",
+    "reason": "Brazilian Portuguese credits: preserve Bruno Dias, Caio Uliana, Diego Perez and Thierry Banhete in source order."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[908]/text()",
+    "alias": "credits_loc_ru_names",
+    "source": "Alexander Skakovsky, Vladimir Emyshev, Mikhail Shvyryaev, Dmitry Usov, Irina Nechaeva",
+    "target": "Alexander Skakovsky, Vladimir Emyshev, Mikhail Shvyryaev, Dmitry Usov, Irina Nechaeva",
+    "reason": "Source credit field only: preserve Alexander Skakovsky, Vladimir Emyshev, Mikhail Shvyryaev, Dmitry Usov and Irina Nechaeva in source order. No Russian translation or audit consulted."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[910]/text()",
+    "alias": "credits_loc_ja_84",
+    "source": "8-4, Ltd.",
+    "target": "8-4, Ltd.",
+    "reason": "Credited company 8-4, Ltd.; preserve its exact legal brand form."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[911]/text()",
+    "alias": "credits_loc_ja_names",
+    "source": "Kimitaka Ogawa, Hiroyuki Matsushita, Dermot Creegan, Graeme Howard, John Ricciardi",
+    "target": "Kimitaka Ogawa, Hiroyuki Matsushita, Dermot Creegan, Graeme Howard, John Ricciardi",
+    "reason": "Japanese credits: preserve Kimitaka Ogawa, Hiroyuki Matsushita, Dermot Creegan, Graeme Howard and John Ricciardi in source order."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[917]/text()",
+    "alias": "rapidxml",
+    "source": "RapidXML (c) 2006, 2007 Marcin Kalicinski",
+    "target": "RapidXML (c) 2006, 2007 Marcin Kalicinski",
+    "reason": "Library copyright notice consists of the RapidXML name, copyright years and credited Marcin Kalicinski; preserve these exact attribution values."
+  },
+  {
+    "id": "data/text_misc.xml#/FTL[1]/text[963]/text()",
+    "alias": "window_title",
+    "source": "FTL: Faster Than Light",
+    "target": "FTL: Faster Than Light",
+    "reason": "Official game title FTL: Faster Than Light; retain the product name rather than invent a localized brand."
+  }
+]
