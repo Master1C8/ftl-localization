@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-03",
+  "status": "source-only-complete",
+  "testedBuildSourceHead": "4aa2f4ec3f4e27b8bfcdba7f56d20355ef84e1e7",
+  "laterChanges": "Archival documentation and separately verified recovery helper only; app/native/compiler inputs unchanged",
+  "checks": {
+    "originalNormalMacBuildSeconds": 146.7,
+    "coldNormalMacBuildSeconds": 120.35,
+    "SwiftFixtureTests": 18,
+    "nativeRendererBuildSeconds": 2.4,
+    "exactAcceptedArchiveReconstructionSeconds": 1.91,
+    "unsupportedOriginalRejection": "passed; specific hash guard; output absent",
+    "all22AuthoredLocales": "5496 units each; source pins and protected tokens verified"
+  },
+  "gitHubRecovery": {
+    "repository": "Master1C8/ftl-localization",
+    "releaseTag": "working-source-snapshot-2026-11-03",
+    "draft": true,
+    "threeArchiveBytes": 24112767,
+    "checksumsBytes": 305,
+    "allColdRestoredAndVerified": true,
+    "wholeWorkingSnapshotRetired": true
+  },
+  "protectedLocalSaveArchive": {
+    "path": "PreservedSaves/historical-QA-profiles-20261103.zip",
+    "sha256": "dd27a48789f1c2dd001b1a6d403c94237cefaef2693b280e83a6fda7a2c26433",
+    "bytes": 23098,
+    "uploaded": false
+  },
+  "boundaries": [
+    "Windows prototype source preserved; no Windows release/runtime acceptance claimed",
+    "No game/installer launch, new editorial/visual review, external model request or production operation",
+    "Older84-frame046 raw originals absent before task; no restoration or fresh judgment claimed",
+    "Repository history and visibility unchanged; build outputs and recovered caches removed"
+  ]
+}

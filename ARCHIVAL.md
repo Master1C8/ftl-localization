@@ -69,9 +69,9 @@ The existing unpublished draft working-source-snapshot-2026-11-03 in
 Master1C8/ftl-localization retains the current accepted Mac installer plus the
 minimal authoring-context and current-release evidence archives. Follow the exact
 hashes in archival-inputs.json, archival-sources.json and ARCHIVAL-EVIDENCE.json.
-The prior whole working-source snapshot is superseded only after curated canonical
-source is pushed and the smaller recovery inputs are independently downloaded and
-restored. Verification builds are not published; repository visibility/history stay
+The prior whole working-source snapshot was retired after curated canonical
+source was pushed and the smaller recovery inputs were independently downloaded
+and restored. Verification builds are not published; repository visibility/history stay
 unchanged and the repository remains writable.
 
 All available current 1.2.2 RTL-caption and installer-launch evidence is preserved
@@ -88,3 +88,23 @@ canonical source, normal Git metadata and protected owner data. 88 historical QA
 save/profile files were preserved locally as 20 unique objects in a verified 23 KB
 PreservedSaves ZIP, with source-path/hash mappings. They are not uploaded and must
 never be automatically restored over a live owner profile.
+
+
+## Final verification, 2026-11-03
+
+Source-only finalization passed. The full original factory build passed before
+retirement (146.70s), then a fresh normal universal macOS build passed after
+source-only cleanup and GitHub input recovery (120.35s). All18 Swift installer
+fixture tests passed, current native renderer compilation passed (2.40s), and
+accepted Russian/multilingual archives reconstructed exactly (1.91s). An unsupported
+original was rejected for its precise hash guard without creating an output.
+These checks do not open the game/installer or establish new runtime, translation
+or visual acceptance. The newer Windows prototype remains unaccepted source.
+
+All verification output, recovered inputs and compiler caches were retired again.
+Only canonical editable source, normal .git metadata and the protected local-only
+23,098-byte PreservedSaves ZIP remain. The exact old root-owned Windows QA tree
+was removed by the fingerprinted direct-Terminal helper, with a successful receipt
+and independent absent-path check. GitHub retains three pinned recovery archives
+(total24,112,767bytes) and their305-byte checksum file in the existing private draft;
+no whole working-folder archive, duplicate output or owner save was retained there.
