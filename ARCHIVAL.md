@@ -28,6 +28,26 @@ FTL_REGENERATE_PAYLOAD=1 retains that development path, which requires the match
 owned original game, prepared native build and the bound integration/review inputs.
 Translation/native behavior changes still follow their separate review gates.
 
+For native/archive edits, reconstruct the exact accepted Russian base and full
+multilingual archive without retaining a whole game backup in GitHub:
+
+```sh
+python3 -B Scripts/reconstruct_accepted_archives.py \
+  --original-archive /absolute/path/to/owned/original/ftl.dat \
+  --output dist/accepted-archive-reconstruction-new
+```
+
+The original must match SHA-256
+`2f2d7107ced7498af188016fc2944e29572d9065119482803e094fc80b306b1d`.
+Both archive stages are rebuilt from the pinned installer XML/font members and
+verified against their exact accepted hashes. The original input is read-only;
+output is restricted to a new project dist directory. Keep the original owned
+game available through its normal licensed distribution. Runtime C++/Objective-C
+sources rebuild separately with tools/build_multilingual_renderer.py; this was
+also compiled from the retired source-only state. New native/translation changes
+require new source-bound export/integration/review records; the old dated QA
+paths in historical recipes are evidence locators, not retained work folders.
+
 For source translation editing, restore the exact pinned field/control inventory:
 
 ```sh
