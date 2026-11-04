@@ -13,6 +13,7 @@ from pathlib import Path
 import struct
 import subprocess
 import sys
+import time
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
@@ -52,15 +53,46 @@ def package_archive():
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--run', type=Path, required=True)
+    parser.add_argument('--native-timeout', type=int, default=180,
+                        help='Bound each guest command, including shared-folder evidence copies')
     args = parser.parse_args()
+    assert 60 <= args.native_timeout <= 300
     run = args.run.resolve()
     assert run.parent == ROOT / 'dist/validation/installer-site-update-20261027' and not run.exists()
     vm_state = subprocess.run(['/usr/local/bin/prlctl', 'status', VM], capture_output=True, text=True, check=True).stdout
     assert vm_state.strip().endswith('running'), vm_state
     run.mkdir()
     clone_copy(Path(__file__), run / 'test-driver.py')
-    def native(*arguments, timeout=60):
-        return subprocess.run(['/usr/local/bin/prlctl', 'exec', VM, '--current-user', *arguments], capture_output=True, text=True, timeout=timeout)
+    clone_copy(ROOT / 'tools/windows_qa_hidden.c', run / 'windows_qa_hidden.c')
+    subprocess.run(['x86_64-w64-mingw32-gcc', '-std=c11', '-O2', '-Wall', '-Wextra', '-Werror',
+                    '-static', '-municode', '-mwindows', str(run / 'windows_qa_hidden.c'),
+                    '-o', str(run / 'hidden.exe')], check=True)
+    invocation = 0
+    def native(*arguments):
+        nonlocal invocation
+        prefix = run / ('guest-command-' + str(invocation))
+        invocation += 1
+        command = ['/usr/local/bin/prlctl', 'exec', VM, '--current-user', guest(run / 'hidden.exe'), guest(prefix), *arguments]
+        deadline = time.monotonic() + args.native_timeout
+        try:
+            observed = subprocess.run(command, capture_output=True, text=True, timeout=args.native_timeout)
+            assert observed.returncode == 0, ('GUI dispatch rejected; reconcile any child receipt', observed.returncode)
+            while not prefix.with_suffix('.result.json').exists():
+                if time.monotonic() >= deadline:
+                    raise subprocess.TimeoutExpired(command, args.native_timeout)
+                time.sleep(.2)
+            receipt = json.loads(prefix.with_suffix('.result.json').read_bytes())
+            assert receipt['hidden'] and receipt['createError'] == 0
+            return subprocess.CompletedProcess(command, receipt['exitCode'],
+                prefix.with_suffix('.stdout').read_text(errors='replace'),
+                prefix.with_suffix('.stderr').read_text(errors='replace'))
+        except subprocess.TimeoutExpired:
+            # A lost observer does not establish that the guest command exited.
+            # Preserve its identity before stopping; reconcile it before a new run.
+            receipt = run / ('observer-timeout-' + str(len(list(run.glob('observer-timeout-*.json')))) + '.json')
+            receipt.write_text(json.dumps({'command': command, 'timeoutSeconds': args.native_timeout,
+                                          'guestOutcome': 'unknown; reconcile guest process and output before retry'}, indent=2) + '\n')
+            raise
     clone_copy(ROOT / 'tools/windows_filesystem_probe.c', run / 'windows_filesystem_probe.c')
     subprocess.run(['x86_64-w64-mingw32-gcc', '-std=c11', '-O2', '-static', str(run / 'windows_filesystem_probe.c'), '-o', str(run / 'filesystem-probe.exe')], check=True)
     volume = native(guest(run / 'filesystem-probe.exe'))
@@ -73,7 +105,7 @@ def main():
     local_games = {}
     def copy_native(source, destination):
         copied = native('xcopy.exe', source, destination, '/E', '/H', '/I', '/K', '/Y')
-        assert copied.returncode == 0, (copied.stdout, copied.stderr)
+        assert copied.returncode == 0, (copied.returncode, copied.stdout, copied.stderr)
         return copied.stdout
     package = run / 'package'
     payload = package / 'Resources/ModPayload'
@@ -109,6 +141,7 @@ def main():
     def profiles():
         return {str(p): file_hash(p) for root in profile_roots for p in root.rglob('*') if p.is_file()}
     saved_profiles = profiles()
+    (run / 'owner-profiles-before.json').write_text(json.dumps(saved_profiles, indent=2) + '\n')
     report = {'scope': __doc__, 'runtime': 'Actual local Windows11 VM, native x64 core, local C: NTFS targets; no mocks of Windows file/process APIs',
               'coreSourceSha256': file_hash(source / 'FTLInstallerCore.c'), 'coreSha256': file_hash(run / 'core.exe'),
               'testCoreSha256': file_hash(run / 'core-test.exe'), 'manifestSha256': digest(binary).hex(), 'tests': []}
@@ -151,9 +184,10 @@ def main():
         status = case / 'status.txt'
         if status.exists():
             status.unlink()
-        command = ['/usr/local/bin/prlctl', 'exec', VM, '--current-user', guest(run / ('core-test.exe' if test else 'core.exe')),
+        command = ['/usr/local/bin/prlctl', 'exec', VM, '--current-user', guest(run / 'hidden.exe'), guest(run / ('core-test.exe' if test else 'core.exe')),
                    '--base', guest(base or package), '--game', local_games[str(game)], '--status', guest(status)] + list(extra)
-        result = subprocess.run(command, capture_output=True, text=True, timeout=60)
+        result = native(*command[5:])
+        command = result.args
         number = len(list(case.glob('invoke-*.json')))
         (case / ('invoke-' + str(number) + '.json')).write_text(json.dumps({'command': command, 'exitCode': result.returncode, 'stdout': result.stdout, 'stderr': result.stderr}, ensure_ascii=False, indent=2) + '\n')
         snapshot = case / ('native-snapshot-' + str(number))

@@ -93,11 +93,14 @@ def patch_executable(original):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--qa-batch', action='store_true', help='Temporary native QA command bridge; never package this DLL')
     args = parser.parse_args(); out = args.output.resolve()
     assert out.is_relative_to(ROOT / 'dist') and not out.exists()
     source = out / 'source'; source.mkdir(parents=True)
     for name in ['FTLWindowsMultilingual.cpp','FTLWindowsUTF8Tail.hpp']:
         shutil.copyfile(ROOT / 'native/windows' / name, source / name)
+    if args.qa_batch:
+        shutil.copyfile(ROOT / 'native/windows/FTLWindowsBatchQA.hpp', source / 'FTLWindowsBatchQA.hpp')
     shutil.copyfile(ROOT/'native/FTLLocaleGrid.hpp',source/'FTLLocaleGrid.hpp')
     config = json.loads((ROOT / 'App/multilingual-native.json').read_bytes())
     codes = ['ru-vnrevival'] + [r['runtimeCode'] for r in config['locales'].values()]
@@ -119,6 +122,8 @@ def main():
     resource_command = ['i686-w64-mingw32-windres', 'fonts.rc', '-O', 'coff', '-o', 'fonts.o']
     subprocess.run(resource_command, cwd=source, check=True)
     command = ['i686-w64-mingw32-g++', '-std=c++17', '-O2', '-shared', '-static', '-Wl,--kill-at', '-Wl,--enable-stdcall-fixup', str(source / 'FTLWindowsMultilingual.cpp'), str(source / 'fonts.o'), '-o', str(out / 'FTLMultilingual.dll'), '-lusp10', '-lgdi32', '-lshell32']
+    if args.qa_batch:
+        command.insert(1, '-DFTL_BATCH_QA=1')
     subprocess.run(command, check=True)
     rebuilt = replace_members(original, replacements)
     before, after = pkg_entries(original), pkg_entries(rebuilt)
@@ -126,7 +131,7 @@ def main():
     for name in before:
         if name not in replacements: assert before[name]['data'] == after[name]['data']
     (out / 'ftl.dat').write_bytes(rebuilt)
-    plan.update(schemaVersion=1, kind='Windows-native-renderer-technical-probe', sourceHashes={str(p.relative_to(source)): sha(p.read_bytes()) for p in source.rglob('*') if p.is_file()}, command=command, resourceCommand=resource_command, metadata=metadata, archiveSha256=sha(rebuilt), dllSha256=sha((out / 'FTLMultilingual.dll').read_bytes()), sourceArchiveSha256=ARCHIVE_SHA, gameImagesUnchanged=sum(name.startswith('img/') for name in before), scope='Early in-game script rendering probe only; no release acceptance.')
+    plan.update(schemaVersion=1, kind='Windows-native-renderer-technical-probe', qaBatch=args.qa_batch, sourceHashes={str(p.relative_to(source)): sha(p.read_bytes()) for p in source.rglob('*') if p.is_file()}, command=command, resourceCommand=resource_command, metadata=metadata, archiveSha256=sha(rebuilt), dllSha256=sha((out / 'FTLMultilingual.dll').read_bytes()), sourceArchiveSha256=ARCHIVE_SHA, gameImagesUnchanged=sum(name.startswith('img/') for name in before), scope='Native technical QA only; batch bridge builds must never be packaged.')
     (out / 'build.json').write_text(json.dumps(plan, indent=2) + '\n')
     print(json.dumps({k:v for k,v in plan.items() if k != 'patches'}, indent=2))
 

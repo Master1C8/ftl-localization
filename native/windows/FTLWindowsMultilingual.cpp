@@ -18,6 +18,7 @@
 #include "FTLLocaleGrid.hpp"
 #include "FTLWindowsCaptions.hpp"
 #include "FTLWindowsUTF8Tail.hpp"
+#include "FTLTextContrast.hpp"
 
 namespace {
 struct Font { float nativeSize; int id; float size, baseline, height; };
@@ -32,6 +33,8 @@ Measure originalMeasure;
 Init originalInit;
 using Chooser = void (__attribute__((thiscall)) *)(void*);
 Chooser originalChooserInit,originalChooserRender;
+Chooser originalChoiceRender;
+Chooser originalTextButtonRender;
 Chooser originalQAFrame;
 uintptr_t imageBase;
 bool internalDraw = false;
@@ -44,6 +47,18 @@ unsigned qaCrewTailCalls=0;
 bool qaLocaleApplied = false;
 HANDLE logFile = INVALID_HANDLE_VALUE;
 HINSTANCE ownModule;
+struct ChoicePlacement {float x,y,shift;};
+std::vector<ChoicePlacement>* choicePlacements=nullptr;
+unsigned char* nativeApp=nullptr;
+struct TextColor {float r,g,b,a;};
+using NativeSetTextColor=void (__cdecl *)(TextColor);
+struct ButtonDraw {Font font;float x,y;int width,align;std::string text;TextColor color;};
+struct ButtonCaptionContext {bool flushing=false;float top=0,height=0,inkTop=0,inkBottom=0;bool hasInk=false;std::vector<ButtonDraw> draws;};
+ButtonCaptionContext* buttonCaptionContext=nullptr;
+#ifdef FTL_BATCH_QA
+void* qaChoiceBoundWindow=nullptr;
+bool qaChoiceGeometryBound=false;
+#endif
 LONG CALLBACK qaException(EXCEPTION_POINTERS* exception){
     if(!exception||exception->ExceptionRecord->ExceptionCode!=EXCEPTION_ACCESS_VIOLATION)return EXCEPTION_CONTINUE_SEARCH;
     static LONG count=0;if(InterlockedIncrement(&count)>4||logFile==INVALID_HANDLE_VALUE)return EXCEPTION_CONTINUE_SEARCH;
@@ -129,7 +144,11 @@ void __cdecl eraseCrewTail(GameString* value){
     value->length=uint32_t(boundary);const_cast<char*>(value->data)[boundary]=0;
 }
 void verifyNativeCrewName(){
+#ifdef FTL_BATCH_QA
+    static std::unordered_map<std::string,bool> done;if(done[locale()]||!enabled())return;done[locale()]=true;
+#else
     static bool done=false;if(done||!enabled())return;done=true;
+#endif
     log("qa-native-crew begin");
     std::string cluster=locale()=="he-vnrevival"?"שׁ":locale()=="ar-vnrevival"||locale()=="fa-vnrevival"?"عَ":locale()=="hi-vnrevival"?"क्षि":locale()=="th-vnrevival"?"ก้":"é";
     std::string input;for(int i=0;i<24;++i)input+=cluster;
@@ -180,12 +199,20 @@ void installCrewTail(){
     hook(0x60a5d7,stub,expected,sizeof(expected));
 }
 bool qaEventPainted=false;
+#ifdef FTL_BATCH_QA
+#include "FTLWindowsBatchQA.hpp"
+#endif
 void __attribute__((thiscall)) qaFrame(void* self){
+    nativeApp=static_cast<unsigned char*>(self);
     originalQAFrame(self);
+    if(qaPersonal.empty())return;
     auto* app=static_cast<unsigned char*>(self);
     static std::string previous;static bool opened=false,startedGame=false,eventReady=false;static ULONGLONG started=GetTickCount64(),openedAt=0;
     std::string state="qa-native-frame locale="+locale()+" menu="+std::to_string(app[0x10])+" chooser="+std::to_string(app[0x35b4])+" options="+std::to_string(app[0x2060]);
     if(state!=previous){log(state);previous=state;}
+#ifdef FTL_BATCH_QA
+    if(qaScene==L"batch"){qaBatchFrame(self);return;}
+#endif
     if(!opened&&GetTickCount64()-started>5000&&app[0x10]&&!app[0x35b4]&&(qaScene==L"settings"||qaScene==L"hangar"||qaScene==L"event")){
         verifyNativeCrewName();
         // Exact supported MainMenu::MouseClick options branch calls this native
@@ -297,7 +324,7 @@ struct Analysis {
     SCRIPT_STRING_ANALYSIS value = nullptr;
     ~Analysis() { if (value) ScriptStringFree(&value); }
 };
-std::unique_ptr<Block> raster(const Font& native, const std::string& text, int wrap, bool measurementOnly=false) {
+std::unique_ptr<Block> raster(const Font& native, const std::string& text, int wrap, bool measurementOnly=false, bool measureInk=false, bool compactLines=false) {
     auto result = std::make_unique<Block>();
     std::wstring input = wide(text);
     if (input.empty()) return result;
@@ -354,7 +381,7 @@ std::unique_ptr<Block> raster(const Font& native, const std::string& text, int w
     // Native maxWidth is a wrapping ceiling, often9999, not the paragraph's
     // painted width. Align RTL lines within the actual longest-line advance.
     result->width = result->advance + 8; result->height = int(lines.size()) * result->lineHeight + 8;
-    if (measurementOnly) { SelectObject(dc.value,previousFont); DeleteObject(face); return result; }
+    if (measurementOnly&&!measureInk&&!(compactLines&&lines.size()>1)) { SelectObject(dc.value,previousFont); DeleteObject(face); return result; }
     if (result->width > 4096 || result->height > 4096) fatal("Native text block exceeds bounded atlas");
     BITMAPINFO info{}; info.bmiHeader.biSize = sizeof(BITMAPINFOHEADER); info.bmiHeader.biWidth = result->width; info.bmiHeader.biHeight = -result->height; info.bmiHeader.biPlanes = 1; info.bmiHeader.biBitCount = 32; info.bmiHeader.biCompression = BI_RGB;
     void* pixelsRaw = nullptr; HBITMAP bitmap = CreateDIBSection(dc.value, &info, DIB_RGB_COLORS, &pixelsRaw, nullptr, 0);
@@ -369,6 +396,41 @@ std::unique_ptr<Block> raster(const Font& native, const std::string& text, int w
         if (FAILED(ScriptStringOut(analysis.value, x, 4 + int(i) * result->lineHeight, 0, nullptr, 0, 0, FALSE))) fatal("Uniscribe draw failed");
     }
     GdiFlush();
+    if(compactLines&&lines.size()>1){
+        // Bounded native weapon cards cannot spend most of their30px text
+        // field on GDI leading. Measure the actual script ink before packing
+        // baselines; retain every stroke and one clear pixel between lines.
+        auto* pixels=static_cast<unsigned char*>(pixelsRaw);
+        int first=result->lineHeight,last=0;
+        for(int yy=4;yy<result->height-4;++yy)for(int xx=0;xx<result->width;++xx){
+            size_t at=size_t(yy*result->width+xx)*4;
+            if(std::max({pixels[at],pixels[at+1],pixels[at+2]})){
+                int row=(yy-4)%result->lineHeight;first=std::min(first,row);last=std::max(last,row+1);
+            }
+        }
+        int spacing=last-first+1;
+        if(last>first&&spacing<result->lineHeight){
+            int allocatedHeight=result->height;
+            int oldSpacing=result->lineHeight,inkRows=last-first;
+            size_t rowBytes=size_t(result->width)*4;
+            std::vector<unsigned char> originalInk(lines.size()*inkRows*rowBytes);
+            for(size_t i=0;i<lines.size();++i)
+                std::memcpy(originalInk.data()+i*inkRows*rowBytes,pixels+(4+i*oldSpacing+first)*rowBytes,inkRows*rowBytes);
+            std::memset(pixelsRaw,0,size_t(result->width)*allocatedHeight*4);
+            result->lineHeight=spacing;result->height=int(lines.size())*spacing+8;
+            result->baseline-=first;
+            for(size_t i=0;i<lines.size();++i){
+                auto& line=lines[i];if(!line.length)continue;
+                Analysis analysis;analyse(input.substr(line.start,line.length),analysis);
+                int x=4+(rtl?result->advance-line.width:0);
+                if(FAILED(ScriptStringOut(analysis.value,x,4-first+int(i)*spacing,0,nullptr,0,0,FALSE)))fatal("Compact caption draw failed");
+            }
+            GdiFlush();
+            for(size_t i=0;i<lines.size();++i)
+                if(std::memcmp(originalInk.data()+i*inkRows*rowBytes,pixels+(4+i*spacing)*rowBytes,inkRows*rowBytes))fatal("Compact caption changed glyph ink");
+            if(!measurementOnly)log("qa-caption-leading lines="+std::to_string(lines.size())+" oldSpacing="+std::to_string(oldSpacing)+" spacing="+std::to_string(spacing)+" glyphInkExact=1 text="+text);
+        }
+    }
     constexpr int tile = 240;
     result->columns = (result->width + tile - 1) / tile; result->rows = (result->height + tile - 1) / tile;
     int glyphs = result->columns * result->rows;
@@ -397,6 +459,7 @@ std::unique_ptr<Block> raster(const Font& native, const std::string& text, int w
         }
     }
     SelectObject(dc.value, previousBitmap); DeleteObject(bitmap); SelectObject(dc.value, previousFont); DeleteObject(face);
+    if(measurementOnly)return result;
     log("raster-before-native-init locale=" + locale() + " atlas=" + std::to_string(atlasWidth) + "x" + std::to_string(atlasHeight) + " glyphs=" + std::to_string(glyphs) + " text=" + text);
     originalInit(&result->font, raw.data(), int(raw.size()), 240, 240);
     if (!result->font.id) fatal("Native engine rejected in-memory font");
@@ -404,11 +467,11 @@ std::unique_ptr<Block> raster(const Font& native, const std::string& text, int w
     return result;
 }
 Font fitCaption(const Font& font,const std::string& text,int wrap){
-    double budget=0,height=0,preferred=0;
+    double budget=0,height=0,preferred=0,labelInkHeight=0;
     Role originalRole=roles.count(font.id)?roles.at(font.id):Role{font.size*.7f,font.size};
     float nativeCap=originalRole.cap*font.size/std::max(1.f,originalRole.nativeHeight);
     if(nativeCap<=9.01f)for(const auto& style:localeStyles)if(locale()==style.code)preferred=style.minimumCap;
-    for(const char* value:nativeLabels)if(text==value){budget=244;break;}
+    for(const char* value:nativeLabels)if(text==value){budget=244;labelInkHeight=22;break;}
     for(const auto& entry:compiledCaptions())if(locale()==entry.locale&&entry.rule.matches(text,int(font.nativeSize),locale())){
         const auto& rule=entry.rule;
         if(budget==0||rule.width<budget)budget=rule.width;
@@ -425,9 +488,32 @@ Font fitCaption(const Font& font,const std::string& text,int wrap){
     }
     if(!budget&&!height)return fitted;
     for(int pass=0;pass<24;++pass){
-        auto measured=raster(fitted,text,0,true);float factor=1;
+        auto measured=raster(fitted,text,0,true,labelInkHeight>0);float factor=1;
         if(budget>0&&measured->advance>budget)factor=std::min(factor,float((budget-.25)/measured->advance));
-        if(height>0){auto wrapped=raster(fitted,text,wrap,true);if(wrapped->height-8>height)factor=std::min(factor,float((height-.25)/(wrapped->height-8)));}
+        if(labelInkHeight>0&&measured->hasInk&&measured->inkBottom-measured->inkTop>labelInkHeight)
+            factor=std::min(factor,float((labelInkHeight-.25)/(measured->inkBottom-measured->inkTop)));
+        if(height>0){
+            // A bounded weapon card must not strand the last letter of a
+            // Latin/Greek/Cyrillic word on another line. Fit each such token
+            // to the actual native wrap field; other scripts retain native
+            // cluster/word breaking and their existing source-bound budgets.
+            if(int(font.nativeSize)==12&&wrap>0){
+                size_t start=0;
+                while(start<text.size()){
+                    size_t end=text.find_first_of(" \t\r\n",start);if(end==std::string::npos)end=text.size();
+                    std::string token=text.substr(start,end-start);auto word=wide(token);
+                    bool alphabetic=!word.empty();
+                    for(wchar_t c:word)if(!((c>=0x21&&c<=0x052f)||(c>=0x1e00&&c<=0x1eff)))alphabetic=false;
+                    if(alphabetic){auto part=raster(fitted,token,0,true);if(part->advance>wrap)factor=std::min(factor,float((wrap-.25)/part->advance));}
+                    start=end+1;
+                }
+            }
+            bool weaponHud=int(font.nativeSize)==12&&wrap==55;
+            auto wrapped=raster(fitted,text,wrap,true,weaponHud,int(font.nativeSize)==12);
+            float actualHeight=weaponHud&&wrapped->hasInk?wrapped->inkBottom-wrapped->inkTop:wrapped->height-8;
+            float limit=weaponHud?std::min(height,23.0):height;
+            if(actualHeight>limit)factor=std::min(factor,float((limit-.25)/actualHeight));
+        }
         if(factor>=1)return fitted;
         fitted.size*=factor;fitted.height*=factor;fitted.baseline*=factor;
     }
@@ -439,7 +525,10 @@ Block& block(const Font& font, int width, const GameString& value) {
     std::string key = locale() + ":" + std::to_string(font.id) + ":" + std::to_string(font.size) + ":" + std::to_string(width) + ":" + text;
     auto found = blocks.find(key); if (found != blocks.end()) return *found->second;
     if (blocks.size() >= 256) releaseBlocks();
-    auto fitted=fitCaption(font,text,width);auto image = raster(fitted, text, width); auto* pointer = image.get(); blocks.emplace(std::move(key), std::move(image)); return *pointer;
+    bool compact=false;
+    if(int(font.nativeSize)==12)for(const auto& entry:compiledCaptions())
+        if(locale()==entry.locale&&entry.rule.height>0&&entry.rule.matches(text,12,locale())){compact=true;break;}
+    auto fitted=fitCaption(font,text,width);auto image = raster(fitted, text, width,false,false,compact); auto* pointer = image.get(); blocks.emplace(std::move(key), std::move(image)); return *pointer;
 }
 Point __cdecl print(const Font* font, float x, float y, int width, int align, const GameString* value) {
     // This source-key-bound heading is painted by the parent before chooser
@@ -449,9 +538,28 @@ Point __cdecl print(const Font* font, float x, float y, int width, int align, co
     if (internalDraw || !enabled() || !value->length) return originalPrint(font,x,y,width,align,value);
     internalDraw = true;
     auto& image = block(*font, width, *value);
-    float placement=0,band=0;std::string text(value->data,value->length);
-    for(const auto& entry:compiledCaptions())if(locale()==entry.locale&&entry.rule.matches(text,int(font->nativeSize),locale())&&entry.rule.alignmentBandHeight>0)
-        if(!band||entry.rule.alignmentBandHeight<band)band=entry.rule.alignmentBandHeight;
+    // GDI ascent is not the game's bitmap-font baseline. Preserve the native
+    // baseline when replacing its glyphs, including descenders and marks.
+    float placement=font->baseline-image.baseline,band=0,minimumBrightness=0;bool sourceBoundCaption=false;std::string text(value->data,value->length);
+    Role nativeRole=roles.count(font->id)?roles.at(font->id):Role{font->size*.7f,font->size};
+    bool smallText=nativeRole.cap*font->size/std::max(1.f,nativeRole.nativeHeight)<=9.01f;
+    if(smallText)
+        for(const auto& style:localeStyles)if(locale()==style.code)minimumBrightness=style.minimumBrightness;
+#ifdef FTL_BATCH_QA
+    if(qaScene==L"batch"){
+        qaBatchObserveText(text,int(font->nativeSize));
+        if(qaBatchView=="event"){
+            static std::unordered_map<std::string,bool> seen;
+            auto key=locale()+":"+text+":"+std::to_string(x)+":"+std::to_string(y);
+            if(!seen[key]){seen[key]=true;log("qa-event-layout x="+std::to_string(x)+" y="+std::to_string(y)+" wrap="+std::to_string(width)+" align="+std::to_string(align)+" advance="+std::to_string(image.advance)+" nativeSize="+std::to_string(font->nativeSize)+" text="+text);}
+        }
+    }
+#endif
+    for(const auto& entry:compiledCaptions())if(locale()==entry.locale&&entry.rule.matches(text,int(font->nativeSize),locale())){
+        sourceBoundCaption=true;
+        minimumBrightness=std::max(minimumBrightness,float(entry.rule.minimumBrightness));
+        if(entry.rule.alignmentBandHeight>0&&(!band||entry.rule.alignmentBandHeight<band))band=entry.rule.alignmentBandHeight;
+    }
     if(band&&image.hasInk){
         // The declared band is the caption's actual cell, not a bitmap-font
         // baseline. Center the measured ink inside that cell; if ink exceeds
@@ -460,14 +568,54 @@ Point __cdecl print(const Font* font, float x, float y, int width, int align, co
         static std::unordered_map<std::string,bool> recorded;auto key=locale()+":"+text+":"+std::to_string(font->nativeSize);
         if(!qaLog.empty()&&!recorded[key]){recorded[key]=true;log("caption-placement x="+std::to_string(x)+" y="+std::to_string(y)+" nativeHeight="+std::to_string(font->height)+" nativeBaseline="+std::to_string(font->baseline)+" rasterBaseline="+std::to_string(image.baseline)+" band="+std::to_string(band)+" ink="+std::to_string(image.inkTop)+":"+std::to_string(image.inkBottom)+" offset="+std::to_string(placement)+" text="+text);}
     }
+    // Native weapon names start at y19 and slot numerals at y41. The actual
+    // name ink band is y15..38, between the upper border and slot origin41.
+    // print below already subtracts the4px raster inset: do not subtract it
+    // twice. Fit and center ink in that23px band; moving a two-line block
+    // upward alone crosses the border. Hangar and tooltip roles are separate.
+    if(sourceBoundCaption&&int(font->nativeSize)==12&&width==55&&image.hasInk)
+        placement=(23-image.inkBottom+image.inkTop)/2.f-image.inkTop;
     float left = x - 4; if (align == 1) left -= image.advance/2.f; else if (align == 2) left -= image.advance;
+    // A real bounded paragraph has a right content edge distinct from the
+    // natural ink advance. Preserve native measurement/pen endpoints and
+    // centered/right-anchored captions; shift only left-anchored RTL paragraphs.
+    // Native1000/9999 ceilings are unbounded and must never move short captions.
+    if(choicePlacements&&nativeApp&&!nativeApp[0x10]&&!sourceBoundCaption&&align==0&&width>0&&width<1000&&
+       (locale()=="ar-vnrevival"||locale()=="fa-vnrevival"||locale()=="he-vnrevival")){
+        auto input=wide(text);std::vector<WORD> bidi(input.size());
+        if(!GetStringTypeW(CT_CTYPE2,input.data(),int(input.size()),bidi.data()))fatal("Cannot classify paragraph placement");
+        if(std::find(bidi.begin(),bidi.end(),C2_RIGHTTOLEFT)!=bidi.end()){
+            float shift=std::max(0,width-image.advance);left+=shift;
+            choicePlacements->push_back({x,y,shift});
+        }
+    }
+    if(buttonCaptionContext&&!buttonCaptionContext->flushing){
+        auto& context=*buttonCaptionContext;
+        context.draws.push_back({*font,x,y,width,align,text,*at<TextColor*>(0x9191f0)});
+        if(image.hasInk){
+            float top=y+placement+image.inkTop,bottom=y+placement+image.inkBottom;
+            if(!context.hasInk){context.inkTop=top;context.inkBottom=bottom;context.hasInk=true;}
+            else{context.inkTop=std::min(context.inkTop,top);context.inkBottom=std::max(context.inkBottom,bottom);}
+        }
+        internalDraw=false;return {x+float(image.advance),y+float(image.rows?image.height-8:0)};
+    }
+    auto savedColor=*at<TextColor*>(0x9191f0);
+    std::array<float,4> inputColor{savedColor.r,savedColor.g,savedColor.b,savedColor.a};
+    auto readable=FTLReadableSmallTextColor(inputColor,minimumBrightness,smallText);
+    bool adjusted=readable!=inputColor;
+    if(adjusted)at<NativeSetTextColor>(0x5b2030)({readable[0],readable[1],readable[2],readable[3]});
     for (int row = 0; row < image.rows; ++row) for (int col = 0; col < image.columns; ++col) {
         unsigned cp = 0xe000 + row * image.columns + col;
         char utf8[] = {char(0xe0 | (cp>>12)), char(0x80 | ((cp>>6)&63)), char(0x80 | (cp&63)), 0};
         GameString glyph{utf8,3,{}};
         originalPrint(&image.font, left+col*240, y-4+placement+row*240, 8192, 0, &glyph);
     }
-    if(qaScene==L"event"&&!qaEventPainted)for(const auto& expected:qaEventExpected){
+    if(adjusted)at<NativeSetTextColor>(0x5b2030)(savedColor);
+    bool eventProbe=qaScene==L"event";
+#ifdef FTL_BATCH_QA
+    eventProbe=eventProbe||(qaScene==L"batch"&&qaBatchView=="event");
+#endif
+    if(eventProbe&&!qaEventPainted)for(const auto& expected:qaEventExpected){
         if(locale()!=expected.locale)continue;
         std::string prefix=std::string(expected.text)+" \n \n";
         if(text.compare(0,prefix.size(),prefix))continue;
@@ -485,8 +633,70 @@ Point __cdecl measure(const Font* font, int width, const GameString* value) {
     internalDraw = true;
     std::string text(value->data,value->length);
     for(size_t p=0;(p=text.find("\\n",p))!=std::string::npos;){text.replace(p,2,"\n");++p;}
-    auto fitted=fitCaption(*font,text,width);auto image = raster(fitted,text,width,true); internalDraw = false;
+    bool compact=false;
+    if(int(font->nativeSize)==12)for(const auto& entry:compiledCaptions())
+        if(locale()==entry.locale&&entry.rule.height>0&&entry.rule.matches(text,12,locale())){compact=true;break;}
+    auto fitted=fitCaption(*font,text,width);auto image = raster(fitted,text,width,true,false,compact); internalDraw = false;
     return {float(image->advance), float(image->height-8)};
+}
+void __attribute__((thiscall)) textButtonRender(void* self){
+    if(!enabled()){originalTextButtonRender(self);return;}
+    auto* bytes=static_cast<unsigned char*>(self);
+    // TextButton::OnRender0x5920a7..f8 centers its lines using position.y+8
+    // and height+0xac. Keep that real native rectangle and center actual ink.
+    ButtonCaptionContext context;context.top=*reinterpret_cast<int*>(bytes+8);
+    context.height=*reinterpret_cast<int*>(bytes+0xac);
+    if(context.height<=0||context.height>720){originalTextButtonRender(self);return;}
+    auto* previous=buttonCaptionContext;buttonCaptionContext=&context;
+    originalTextButtonRender(self);context.flushing=true;
+    float shift=context.hasInk?context.top+(context.height-context.inkBottom+context.inkTop)/2.f-context.inkTop:0;
+    auto restore=*at<TextColor*>(0x9191f0);
+    using SetColor=void (__cdecl *)(TextColor);
+    for(const auto& draw:context.draws){
+        at<SetColor>(0x5b2030)(draw.color);
+        GameString value{draw.text.c_str(),uint32_t(draw.text.size()),{}};
+        print(&draw.font,draw.x,draw.y+shift,draw.width,draw.align,&value);
+    }
+    at<SetColor>(0x5b2030)(restore);buttonCaptionContext=previous;
+}
+void __attribute__((thiscall)) choiceRender(void* self){
+    std::vector<ChoicePlacement> placements;auto* previous=choicePlacements;
+    choicePlacements=enabled()?&placements:nullptr;
+    originalChoiceRender(self);choicePlacements=previous;
+    if(placements.empty())return;
+    // ChoiceBox::OnRender rebuilds these native rectangles every frame at
+    // 0x4fcb0c..29. MouseMove0x4f6ab0 uses the same16-byte rectangle vector.
+    // Move the existing hitbox with its painted choice; do not fake selection
+    // or expand a short choice across unrelated dialog content.
+    struct Rectangle {int x,y,width,height;};
+    auto* bytes=static_cast<unsigned char*>(self);
+    auto* begin=*reinterpret_cast<Rectangle**>(bytes+0x4c);
+    auto* end=*reinterpret_cast<Rectangle**>(bytes+0x50);
+    if(end<begin||end-begin>128)fatal("Unsupported native choice rectangle vector");
+    unsigned matched=0;
+    for(auto* rect=begin;rect!=end;++rect){
+        const ChoicePlacement* found=nullptr;
+        // Native choice rectangles include10px above the print origin.
+        for(const auto& draw:placements)if(std::abs(rect->x-draw.x)<=2&&std::abs(rect->y+10-draw.y)<=2){
+            if(found)fatal("Ambiguous native choice placement");found=&draw;
+        }
+        if(found){
+            ++matched;
+            int before=rect->x;rect->x+=int(std::lround(found->shift));
+            if(!qaLog.empty()){
+                static std::unordered_map<std::string,bool> seen;
+                auto key=locale()+":"+std::to_string(before)+":"+std::to_string(rect->y)+":"+std::to_string(rect->width);
+                if(!seen[key]){seen[key]=true;log("qa-choice-hitbox oldX="+std::to_string(before)+" x="+std::to_string(rect->x)+" y="+std::to_string(rect->y)+" width="+std::to_string(rect->width)+" height="+std::to_string(rect->height));}
+            }
+        }else if(!qaLog.empty()){
+            static std::unordered_map<std::string,bool> seen;auto key=locale()+":"+std::to_string(rect->x)+":"+std::to_string(rect->y)+":"+std::to_string(rect->width);
+            if(!seen[key]){seen[key]=true;log("qa-choice-unmatched x="+std::to_string(rect->x)+" y="+std::to_string(rect->y)+" width="+std::to_string(rect->width)+" height="+std::to_string(rect->height));
+                for(const auto& draw:placements)log("qa-choice-draw x="+std::to_string(draw.x)+" y="+std::to_string(draw.y)+" shift="+std::to_string(draw.shift));}
+        }
+    }
+#ifdef FTL_BATCH_QA
+    qaChoiceBoundWindow=self;qaChoiceGeometryBound=matched>0&&matched==unsigned(end-begin);
+#endif
 }
 using Folder = HRESULT (WINAPI *)(HWND, int, HANDLE, DWORD, LPWSTR);
 Folder originalFolder;
@@ -612,8 +822,13 @@ BOOL WINAPI DllMain(HINSTANCE instance, DWORD reason, LPVOID) {
     DisableThreadLibraryCalls(instance);ownModule=instance; imageBase = reinterpret_cast<uintptr_t>(GetModuleHandleW(nullptr));
     qaPersonal = env(L"FTL_QA_PERSONAL"); qaLog = env(L"FTL_QA_LOG");
     qaScene=env(L"FTL_QA_SCENE");
+#ifdef FTL_BATCH_QA
+    bool batchScene=qaScene==L"batch";
+#else
+    bool batchScene=false;
+#endif
     std::wstring selection=env(L"FTL_QA_SELECT");qaSelect.assign(selection.begin(),selection.end());
-    if(!qaScene.empty()&&(qaPersonal.empty()||(qaScene!=L"settings"&&qaScene!=L"hangar"&&qaScene!=L"event"&&qaScene!=L"select-locale")))ExitProcess(186);
+    if(!qaScene.empty()&&(qaPersonal.empty()||(!batchScene&&qaScene!=L"settings"&&qaScene!=L"hangar"&&qaScene!=L"event"&&qaScene!=L"select-locale")))ExitProcess(186);
     if(qaScene==L"select-locale"){bool found=false;for(const char* code:localeCodes)if(qaSelect==code)found=true;if(!found)ExitProcess(187);}
     std::wstring selected = env(L"FTL_QA_LOCALE");
     if (!selected.empty()) {
@@ -634,7 +849,9 @@ BOOL WINAPI DllMain(HINSTANCE instance, DWORD reason, LPVOID) {
     const unsigned char chooserAligned[]={0x57,0x8d,0x7c,0x24,0x08,0x83,0xe4,0xf0};
     originalChooserInit=reinterpret_cast<Chooser>(hook(0x584c90,reinterpret_cast<void*>(chooserInit),chooserAligned,sizeof(chooserAligned)));
     originalChooserRender=reinterpret_cast<Chooser>(hook(0x582c90,reinterpret_cast<void*>(chooserRender),chooserAligned,sizeof(chooserAligned)));
-    if(!qaPersonal.empty())originalQAFrame=reinterpret_cast<Chooser>(hook(0x403120,reinterpret_cast<void*>(qaFrame),chooserAligned,sizeof(chooserAligned)));
+    originalChoiceRender=reinterpret_cast<Chooser>(hook(0x4fc0f0,reinterpret_cast<void*>(choiceRender),chooserAligned,sizeof(chooserAligned)));
+    originalTextButtonRender=reinterpret_cast<Chooser>(hook(0x591f00,reinterpret_cast<void*>(textButtonRender),chooserAligned,sizeof(chooserAligned)));
+    originalQAFrame=reinterpret_cast<Chooser>(hook(0x403120,reinterpret_cast<void*>(qaFrame),chooserAligned,sizeof(chooserAligned)));
     log("native hooks installed; early probe only");
     return TRUE;
 }

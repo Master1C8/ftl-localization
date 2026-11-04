@@ -15,8 +15,8 @@ Supported game: Steam Windows FTL 1.6.14, build 4710954, on Windows 10 version 1
 or later. Unknown game versions or other modifications to the same files are
 rejected instead of overwritten. Game textures and player saves are preserved.
 
-Translations: Russian VN, Korean, Traditional Chinese, Dutch, Swedish, Norwegian,
-Danish, Finnish, Vietnamese, Thai, Indonesian, Latin American Spanish, Hungarian,
-Arabic, Persian, Romanian, Hindi, Filipino, Greek, Bulgarian, Serbian, Swahili
-and Hebrew. Fonts are bundled privately; no system font installation is needed.
+Translations: Russian VN, Latin American Spanish, Korean, Turkish,
+Traditional Chinese, Thai, Vietnamese, Indonesian, Ukrainian, Arabic, Czech,
+Hungarian, Dutch, Persian, Romanian, Hindi, Filipino, Greek, Bulgarian, Serbian,
+Swahili and Hebrew. Fonts are bundled privately; no system font installation is needed.
 Original English artwork remains visible in some game panels.

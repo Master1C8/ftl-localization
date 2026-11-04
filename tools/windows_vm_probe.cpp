@@ -5,6 +5,7 @@
 #include <tlhelp32.h>
 #include <wincodec.h>
 #include <wincrypt.h>
+#include <shellapi.h>
 #include <cstdio>
 #include <cwchar>
 #include <string>
@@ -124,15 +125,26 @@ BOOL CALLBACK findWindow(HWND window,LPARAM value){
 }
 template<class T>struct Com {T* value=nullptr;~Com(){if(value)value->Release();}T** output(){return &value;}T* operator->(){return value;}};
 void checked(HRESULT code){if(FAILED(code))throw std::string("Windows capture API rejected operation: ")+std::to_string(uint32_t(code));}
-void capture(DWORD pid){
+void capture(DWORD pid,const std::wstring& filename=L"window.png",const std::wstring& receipt=L"capture-native.json"){
     WindowSearch search{pid};EnumWindows(findWindow,reinterpret_cast<LPARAM>(&search));
     if(search.count!=1)throw std::string("Expected one visible task-owned game window");
+    // Raise only the owned game during capture. Do not manipulate an owner's
+    // foreground browser or depend on Windows granting foreground activation.
+    struct Layer {
+        HWND window;bool originalTopmost,active=true;
+        ~Layer(){if(active)SetWindowPos(window,originalTopmost?HWND_TOPMOST:HWND_NOTOPMOST,0,0,0,0,SWP_NOMOVE|SWP_NOSIZE|SWP_NOACTIVATE);}
+        void restore(){BOOL ok=SetWindowPos(window,originalTopmost?HWND_TOPMOST:HWND_NOTOPMOST,0,0,0,0,SWP_NOMOVE|SWP_NOSIZE|SWP_NOACTIVATE);active=false;if(!ok||bool(GetWindowLongPtrW(window,GWL_EXSTYLE)&WS_EX_TOPMOST)!=originalTopmost)throw std::string("Cannot restore owned window layer");}
+    } layer{search.window,bool(GetWindowLongPtrW(search.window,GWL_EXSTYLE)&WS_EX_TOPMOST)};
+    if(!SetWindowPos(search.window,HWND_TOPMOST,0,0,0,0,SWP_NOMOVE|SWP_NOSIZE|SWP_SHOWWINDOW|SWP_NOACTIVATE))throw std::string("Cannot raise owned game client");
+    Sleep(1500);
     RECT rect{};if(!GetClientRect(search.window,&rect)||rect.right<640||rect.bottom<360||rect.right>4096||rect.bottom>2160)throw std::string("Unexpected game client bounds");
     int width=rect.right,height=rect.bottom;
     if(IsIconic(search.window))throw std::string("Owned game window is minimized");
     const POINT corners[]={{2,2},{width-3,2},{2,height-3},{width-3,height-3},{width/2,height/2}};
     for(POINT point:corners){
-        if(!ClientToScreen(search.window,&point)||GetAncestor(WindowFromPoint(point),GA_ROOT)!=search.window)throw std::string("Owned game client is obscured; preserve other windows");
+        if(!ClientToScreen(search.window,&point))throw std::string("Cannot map owned game client point");
+        HWND covering=GetAncestor(WindowFromPoint(point),GA_ROOT);
+        if(covering!=search.window){DWORD coveringPid=0;GetWindowThreadProcessId(covering,&coveringPid);char kind[128]={0};GetClassNameA(covering,kind,sizeof(kind));throw std::string("Owned game client is obscured by PID ")+std::to_string(coveringPid)+" class="+kind+"; preserve other windows";}
     }
     HDC source=GetDC(search.window),memory=CreateCompatibleDC(source);HBITMAP bitmap=CreateCompatibleBitmap(source,width,height);HGDIOBJ old=SelectObject(memory,bitmap);
     // PrintWindow sends a synchronous paint request to OpenGL applications and
@@ -144,12 +156,13 @@ void capture(DWORD pid){
         Com<IWICImagingFactory> factory;checked(CoCreateInstance(CLSID_WICImagingFactory,nullptr,CLSCTX_INPROC_SERVER,IID_PPV_ARGS(factory.output())));
         Com<IWICBitmap> original;checked(factory->CreateBitmapFromHBITMAP(bitmap,nullptr,WICBitmapIgnoreAlpha,original.output()));
         Com<IWICFormatConverter> pixels;checked(factory->CreateFormatConverter(pixels.output()));checked(pixels->Initialize(original.value,GUID_WICPixelFormat24bppBGR,WICBitmapDitherTypeNone,nullptr,0,WICBitmapPaletteTypeCustom));
-        Com<IWICStream> stream;checked(factory->CreateStream(stream.output()));std::wstring path=runRoot+L"\\native\\window.png";checked(stream->InitializeFromFilename(path.c_str(),GENERIC_WRITE));
+        Com<IWICStream> stream;checked(factory->CreateStream(stream.output()));std::wstring path=runRoot+L"\\native\\"+filename;checked(stream->InitializeFromFilename(path.c_str(),GENERIC_WRITE));
         Com<IWICBitmapEncoder> encoder;checked(factory->CreateEncoder(GUID_ContainerFormatPng,nullptr,encoder.output()));checked(encoder->Initialize(stream.value,WICBitmapEncoderNoCache));
         Com<IWICBitmapFrameEncode> frame;Com<IPropertyBag2> options;checked(encoder->CreateNewFrame(frame.output(),options.output()));checked(frame->Initialize(options.value));checked(frame->SetSize(width,height));WICPixelFormatGUID format=GUID_WICPixelFormat24bppBGR;checked(frame->SetPixelFormat(&format));checked(frame->WriteSource(pixels.value,nullptr));checked(frame->Commit());checked(encoder->Commit());
     }catch(...){DeleteObject(bitmap);throw;}
     DeleteObject(bitmap);
-    record(L"capture-native.json","{\"pid\":"+std::to_string(pid)+",\"width\":"+std::to_string(width)+",\"height\":"+std::to_string(height)+",\"windowDpi\":"+std::to_string(GetDpiForWindow(search.window))+",\"savedFrameResized\":false,\"method\":\"BitBlt exact owned PID unobscured physical client, WIC PNG; diagnostic dimensions, visual judgment pending\"}\n");
+    layer.restore();
+    record(receipt.c_str(),"{\"pid\":"+std::to_string(pid)+",\"width\":"+std::to_string(width)+",\"height\":"+std::to_string(height)+",\"windowDpi\":"+std::to_string(GetDpiForWindow(search.window))+",\"savedFrameResized\":false,\"temporaryTopmostUsed\":true,\"windowLayerRestored\":true,\"method\":\"BitBlt exact owned PID unobscured physical client, WIC PNG; visual judgment pending\"}\n");
 }
 struct CaptureTask {DWORD pid;std::string error;};
 bool nativeSceneReady(){
@@ -249,4 +262,10 @@ int wmain(int argc,wchar_t** argv){
     // exit releases it after the exact owned game handle has been reconciled.
     if(captureTimedOut)ExitProcess(result);
     return result;
+}
+
+int WINAPI wWinMain(HINSTANCE instance,HINSTANCE previous,PWSTR command,int show){
+    (void)instance;(void)previous;(void)command;(void)show;
+    int argc=0;LPWSTR* argv=CommandLineToArgvW(GetCommandLineW(),&argc);
+    if(!argv)return 11;int result=wmain(argc,argv);LocalFree(argv);return result;
 }

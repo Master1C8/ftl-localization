@@ -6,6 +6,7 @@ import hashlib
 import json
 from pathlib import Path
 import subprocess
+import time
 from native_fixture_files import clone_copy
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -36,6 +37,8 @@ def main():
     parser.add_argument('--run', type=Path, required=True)
     parser.add_argument('--locale', required=True)
     parser.add_argument('--seconds', type=int, default=90)
+    parser.add_argument('--startup-seconds', type=int, default=600,
+                        help='Observer allowance for verified guest file preparation before the bounded game run')
     parser.add_argument('--picker', action='store_true')
     parser.add_argument('--force-locale', action='store_true', help='Diagnostic only; default reads native settings')
     parser.add_argument('--scene', choices=['settings', 'hangar', 'event', 'select-locale'])
@@ -45,8 +48,10 @@ def main():
     assert build.is_relative_to(VALIDATION) and helper.is_relative_to(VALIDATION)
     assert run.parent == VALIDATION and run.name.startswith('windows-vm-') and not run.exists()
     assert 60 <= args.seconds <= 300
+    assert 110 <= args.startup_seconds <= 900
     config = json.loads((ROOT / 'App/multilingual-native.json').read_bytes())
     assert args.locale in config['locales']
+    runtime_code = config['locales'][args.locale]['runtimeCode']
     assert not (args.profile_from and args.picker)
     vm_state = subprocess.run([PRLCTL, 'status', VM], check=True, capture_output=True, text=True).stdout
     assert vm_state.strip().endswith('running'), vm_state
@@ -92,7 +97,7 @@ def main():
         lines = [line for line in lines if not line.startswith(('language=', 'music=', 'sound='))]
         lines += ['music=0', 'sound=0']
         if not args.picker:
-            lines.append('language=' + args.locale + '-vnrevival')
+            lines.append('language=' + runtime_code)
         (profile / 'settings.ini').write_text('\n'.join(lines) + '\n')
         clone_copy(PROFILES[0] / 'ae_prof.sav', profile / 'ae_prof.sav')
     clone_copy(helper / 'FTLQAProbe.exe', run / 'FTLQAProbe.exe')
@@ -107,17 +112,32 @@ def main():
     })
     command = [PRLCTL, 'exec', VM, '--current-user', guest(run / 'FTLQAProbe.exe'),
                guest(fixture / 'FTLGame.exe'), guest(run),
-               args.locale + '-vnrevival' if args.force_locale else 'settings', str(args.seconds)]
+               runtime_code if args.force_locale else 'settings', str(args.seconds)]
     if args.scene:
         command.append(args.scene)
         if args.scene == 'select-locale':
-            command.append(args.locale + '-vnrevival')
+            command.append(runtime_code)
     write(run / 'submission.json', {'command': command, 'at': datetime.now(timezone.utc).isoformat()})
     with (run / 'guest-helper.log').open('xb') as log:
+        deadline = time.monotonic() + args.seconds + args.startup_seconds
         process = subprocess.Popen(command, stdout=log, stderr=subprocess.STDOUT)
         write(run / 'host-launch.json', {'pid': process.pid, 'command': command})
         try:
-            code = process.wait(timeout=args.seconds + 110)
+            code = process.wait(timeout=args.seconds + args.startup_seconds)
+            assert code == 0, 'Guest dispatch failed; reconcile helper state before retry'
+            # Parallels can acknowledge a GUI launch before the app completes.
+            # Only the native helper's durable final receipt establishes exit.
+            while True:
+                try:
+                    final_status = json.loads((run / 'native-helper-status.json').read_bytes())
+                except (FileNotFoundError, json.JSONDecodeError):
+                    final_status = {}
+                if final_status.get('state') == 'finished':
+                    code = final_status['exitCode']
+                    break
+                if time.monotonic() >= deadline:
+                    raise subprocess.TimeoutExpired(command, args.seconds + args.startup_seconds)
+                time.sleep(.5)
         except subprocess.TimeoutExpired:
             write(run / 'observer-timeout.json', {'pid': process.pid, 'outcome': 'unknown; inspect native receipt and owned child before any retry'})
             raise
@@ -134,7 +154,6 @@ def main():
     renderer_log = (run / 'native/renderer.log').read_text(errors='replace')
     checks = {}
     if args.scene == 'select-locale':
-        runtime_code = args.locale + '-vnrevival'
         settings = (run / 'native/profile-home-final/My Games/FasterThanLight/settings.ini').read_text()
         checks = {
             'nativeHitboxInvoked': 'qa-native-selection target=' + runtime_code + ' ' in renderer_log,
@@ -144,7 +163,7 @@ def main():
     elif args.scene:
         invoked = {'settings':'qa-native-options Open(true) invoked', 'hangar':'qa-native-hangar OpenShipBuilder invoked', 'event':'qa-native-event ready menu=0 exactBodyPainted=1'}[args.scene]
         checks = {'nativeSceneInvoked': invoked in renderer_log,
-                  'nativeLanguageActive': 'qa-native-frame locale=' + args.locale + '-vnrevival ' in renderer_log,
+                  'nativeLanguageActive': 'qa-native-frame locale=' + runtime_code + ' ' in renderer_log,
                   'eightNativeOwnedStringTrials': all(
                       'qa-native-crew trial=' + str(trial) + ' passed=1 nativeOwnedSource=1 movedSourceEmpty=1 dllInputPreserved=1 ' in renderer_log
                       for trial in range(8)),

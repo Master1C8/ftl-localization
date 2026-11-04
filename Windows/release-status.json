@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 2,
+  "updatedAt": "2026-11-04",
+  "status": "verified-ready-for-upload",
+  "requestedOutcome": "Deliver the FTL1.2.2 multilingual Windows installer on VN Revival",
+  "model": {
+    "name": "gpt-6.1-sol",
+    "reasoning": "high",
+    "verifiedFrom": "Current Codex turn_context; screenshot reviewers explicitly pinned"
+  },
+  "startingSourceCommit": "862f5799f2d47640e9c18776320c1e898a241a19",
+  "archive": {
+    "version": "1.2.2",
+    "bytes": 62924770,
+    "sha256": "8929f13efc132c6db8aa90a708a9cbd2a3db1051639881d0c7fe60f37171e8ac"
+  },
+  "acceptedTextInput": {
+    "platformOrigin": "macos",
+    "version": "1.2.2",
+    "archiveSha256": "7045bda1bf69692e8ad1ac8e5963e60989656dd250a0f3fc75c1d8d20133310a",
+    "restoredFiles": 25,
+    "translationChanges": false
+  },
+  "windows": {
+    "supportedGame": "Steam1.6.14 build4710954",
+    "platform": "Windows10 1903+/11 x64",
+    "vnLayers": 22,
+    "originalSelectorEntries": 10,
+    "nativeBuild": "dist/validation/installer-site-update-20261027/windows-native-20261104-inset-final",
+    "archiveSha256": "fde155957a4b4fabb6feedab595ef0575f20f5308d64ac36853a224116b9e41e",
+    "dllSha256": "1b4cdd3591fcef8d705d4d4ea0f62a7029a81b1305ee0d0c49a509255788a530"
+  },
+  "checks": {
+    "transactionSuite": {
+      "passed": 21,
+      "run": "dist/validation/installer-site-update-20261027/windows-transactions-20261104-v3",
+      "boundary": "Real Windows NTFS/file/process operations, miniature non-runnable game contents; core source unchanged"
+    },
+    "finalDeliveredInstall": {
+      "passed": true,
+      "deliveredArchiveSha256": "8929f13efc132c6db8aa90a708a9cbd2a3db1051639881d0c7fe60f37171e8ac",
+      "fullGameInputs": true,
+      "freshInstallAndRepeatExact": true,
+      "originalBackupsExact": true,
+      "ownerProfilesExact": true,
+      "saveSentinelExact": true,
+      "guiAndSteamLaunch": "not exercised by this core test"
+    },
+    "pickerAndRestartPersistence": "Passed actual native first es-419 and last he entries and separate restart; vector/config/executable unchanged",
+    "normalProductHebrewEvent": "Passed full frame, native RTL body/choice and source-pixel weapon crop",
+    "finalKoreanHud": "Passed complete gameplay HUD and source-pixel crop: both full weapon names, borders and slot numerals",
+    "representativeEarlierScenes": "Hebrew chooser/settings/hangar/tooltip/event/gameplay and Spanish normal-product event passed; unchanged dependency-bound evidence reused",
+    "diagnosticExclusion": {
+      "normalBuildSha256": "a244895a6b7ef0780dd3918db39e8c5d3d78452ec36a7a2a803c9d699fff6edc",
+      "normalDLL": "1b4cdd3591fcef8d705d4d4ea0f62a7029a81b1305ee0d0c49a509255788a530",
+      "reviewBuildSha256": "362b1c2bb33c66d9a94c3af7ada2cf6e4def62f7c873b3f695a9cf3d6760b44e",
+      "reviewDLL": "3d5c917991ba2479e2d3d42a19859dc8f8a8f552e5ddf1fe34f30cab229fd479",
+      "sourceAndResourcesIdentical": true,
+      "normalDiagnosticChannelAbsent": true,
+      "completeQaArtifactSpecificallyRejectedBeforeOutput": true
+    },
+    "coldRecovery": "25 exact accepted payload files restored from private GitHub release before final normal build and packaging"
+  },
+  "rendererRepairs": [
+    "Plain ordered caption text table plus shared parameters;2667 original rules verified equivalent",
+    "Windows baseline and exact source-bound header/hull geometry",
+    "Complete native text-button ink centered with draw colors preserved",
+    "RTL native choice text and hitboxes aligned together",
+    "Multiline weapon ink packed byte-exactly, long alphabetic tokens fitted to actual field",
+    "HUD actual23px ink band clear of border/slot numerals; subtract raster inset once",
+    "Existing small-text contrast policy reused with hue/alpha/hidden/black preservation"
+  ],
+  "qaScope": {
+    "ownerInstruction": "No exhaustive per-language testing,2026-11-04",
+    "allLanguageMatrix": "Stopped; do not resume",
+    "otherLocaleAndBranchChecks": "Not run; no exhaustive runtime/visual coverage claimed",
+    "guiAndSteamLaunch": "Unchanged base; not exercised by the final core/native fixture checks"
+  },
+  "preservation": "Original game untouched, seven owner profile files exact after every completed native run; save sentinel exact",
+  "production": {
+    "windowsUpload": "not-run",
+    "macos": "preserve existing file81 unchanged",
+    "modelUsage": "Three existing confirmed applicable Sol records,237501707tokens; verified through guarded dry-run and preserved",
+    "projectUrl": "Canonical private repository identity verified as Master1C8; private game field matches",
+    "siteActivation": "Matching release evidence and platform guide required; application deployment awaits explicit owner authorization"
+  },
+  "archival": "Pending final delivery/site activation; preserve task evidence and protected saves"
+}

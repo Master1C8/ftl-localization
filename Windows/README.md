@@ -1,4 +1,112 @@
-# Windows installer adaptation
+# Windows multilingual installer
+
+The current Windows candidate packages the same pinned multilingual text as the accepted
+macOS 1.2.2 release. One native x64 installer contains all 22 VN locale layers. The native
+game selector retains the ten built-in language entries and adds 22 VN entries; no
+translation is generated on the player's computer. Current evidence and unfinished gates
+are recorded in `Windows/release-status.json`; a build alone is not release acceptance.
+
+## Current build recipe
+
+From the canonical FTL checkout, restore the hash-pinned shared payload, build the
+Windows native adapter from the supported owned originals, then package the installer:
+
+```sh
+python3 -B Scripts/restore_archival_inputs.py --input accepted-macos-1.2.2-payload
+python3 -B tools/build_windows_multilingual_probe.py --output dist/windows-native-NEW
+./Scripts/build-windows-app.sh --native-build dist/windows-native-NEW
+```
+
+The source inputs are the verified original Windows Steam FTL 1.6.14 archive/executable
+in the existing game's owned backup directory. Their supported SHA-256 values are pinned
+in `tools/build_windows_multilingual_probe.py`; unsupported inputs fail before patching.
+The factory requires the installed i686/x86-64 MinGW compilers/resource compilers, Python 3,
+ImageMagick and macOS packaging tools. Players need none of those tools. Packaging checks
+every archived member, the three-component manifest/runtime identity, x64 installer/core,
+font licenses, exclusion of the original game/EXE and a 100 MB package limit.
+
+Caption metadata stores plain ordered text rows and a shared parameter table instead of
+one enormous C++ initializer. The November4 change reconciled all 2,667 complete caption
+rules, locale styles, headings and event/tip strings against the prior generated source.
+That metadata repair preserves authored wording and the original caption constraints.
+
+The Windows renderer now aligns GDI glyphs to FTL's bitmap-font baseline. Native
+text buttons center the complete measured ink inside their existing rectangles,
+including multiline captions, accents and descenders, while preserving each draw's
+RGBA color. The language picker fits its complete labels inside the native cells.
+Gameplay choice paragraphs align right for RTL locales, and their native hitboxes
+move with their text. The supported ChoiceBox includes ten pixels above its print
+origin; matching only the text origin leaves an invisible old hitbox behind.
+Menu controls retain their native layout and all official locale rendering paths.
+
+Bounded multiline weapon captions pack measured glyph ink with a clear pixel between
+lines instead of spending their field on GDI leading. The actual HUD ink is fitted
+inside its 23-pixel name band, clear of both borders and the native slot numeral.
+The final draw already subtracts the four-pixel raster inset; placement must not
+subtract it again. Regression: a full23px Hebrew label starting at native y19
+must paint within y15..38, leaving the slot numeral at y41 clear.
+Every packed line is
+compared byte-for-byte with its original raster before use. This preserves marks and
+characters while allowing the normal readable caption size. Paragraphs and unbounded
+measurement retain their original spacing and natural advance. Small text uses the
+existing shared minimum-brightness policy while preserving hue, alpha, hidden text
+and black text. No translation wording,
+gameplay controls, original artwork or game archives are redistributed.
+
+## Current Windows QA
+
+`python3 -B Tests/test_windows_multilingual_transaction.py --run dist/validation/installer-site-update-20261027/NEW --native-timeout 180` tests the real
+three-file core on local WindowsNTFS, using non-runnable miniature fixture contents.
+It retains owner-profile baselines, exact target/receipt checks, injected rollback,
+real interruption/continuation, legacy migration, foreign-runtime/external-edit rejection,
+and command/output receipts. It does not replace full-payload installation or game QA.
+
+Guest QA command children run through the task-owned GUI helper in
+`tools/windows_qa_hidden.c` with `CREATE_NO_WINDOW`. Stdout/stderr and child PID/creation
+identity are retained separately; only an atomically published result establishes the
+child's outcome. Parallels can report 0 for an accepted GUI dispatch whose child later
+returns 17. Do not treat launcher acceptance as a passed test or resubmit an unknown run.
+
+`tools/run_windows_vm_probe.py` freezes one artifact/helper and uses a separate local
+NTFS game/profile for one bounded scene. It reads the native configured locale by
+default; `--force-locale` is diagnostic and does not prove selection/persistence.
+Preparation and game-observation allowances are separate. Capture raises only its owned
+FTL client temporarily, restores its prior window layer and leaves foreground browsers
+untouched. A failed/obscured capture is not visual acceptance. On observer loss, reconcile
+the same native helper/owned child and owner hashes before another launch;
+`tools/reconcile_windows_vm_probe.py` performs read-only reconciliation of completed
+explicit-locale scene runs. Use `tools/review_screenshots.py` and `SCREENSHOT_REVIEW.md`
+for fresh pinned Sol/high visual packets after capture/restoration; never substitute
+runtime markers, metadata or compressed-input preparation for actual image review.
+
+`tools/build_windows_vm_helper.py` freezes its complete helper source closure before
+compilation. `--batch` builds the temporary multi-scene helper used by
+`tools/run_windows_vm_batch.py`. Its explicit configuration-bound plans cover the
+chooser, settings, hangar, weapon tooltip, initial event and guarded continuation to
+gameplay. Native event text is cached: each locale must start a fresh owned game.
+The continuation guard requires the verified source-bound event, one native choice,
+matching visible RTL hitbox geometry and a real hover selection before clicking.
+It then requires the event modal and event body to disappear while the native gameplay
+HUD is painted. A screenshot alone does not prove this transition.
+
+The renderer's `--qa-batch` build exposes this diagnostic channel only at compile time.
+The installer factory specifically rejects such builds before creating output. Ship
+only a separately built normal DLL, then verify the extracted ZIP's actual core and
+full payload with `Tests/test_windows_delivered_install.py`; miniature transaction
+fixtures do not establish full-payload installation. The GUI and Steam launch action
+are unchanged from the proven base; a direct native fixture launch does not test Steam.
+
+The owner explicitly declined an exhaustive per-language runtime matrix on November4.
+Current acceptance uses representative LTR/RTL/script checks, actual first/last picker
+selection and persistence, native gameplay continuation, transaction failure paths and
+the final ZIP installation. Other locale/branch checks remain unrun.
+
+## Historical Russian-only adapter evidence
+
+The following records describe the earlier 1.1.x Russian adapter, not the current
+multilingual release or current owner authorization. Retain their exact evidence
+boundaries; current work does not inherit their runtime/visual acceptance.
+
 
 The Windows 10/11 x64 build installs the same Russian VN text into the existing Steam FTL
 1.6.14, build 4710954. It preserves all ten built-in language IDs and appends

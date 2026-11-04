@@ -5,8 +5,8 @@ Keep current Swift/C/Python tooling and tests, all 22 canonical authored batches
 glossaries, special-scene decisions, original editable XML/font templates, source
 inventories and compact acceptance records. Every locale structurally loaded all
 5,496 source-bound targets with protected-token checks; no new editorial pass is
-claimed. Current unpublished Windows code, fonts/licenses and tests are retained
-for future work, without inventing a Windows release or runtime acceptance.
+claimed. At that November3 cutoff, Windows code, fonts/licenses and tests remained
+unpublished. The separate November4 Windows delivery is recorded below.
 
 ## Restore and normal macOS build
 
@@ -99,7 +99,7 @@ fixture tests passed, current native renderer compilation passed (2.40s), and
 accepted Russian/multilingual archives reconstructed exactly (1.91s). An unsupported
 original was rejected for its precise hash guard without creating an output.
 These checks do not open the game/installer or establish new runtime, translation
-or visual acceptance. The newer Windows prototype remains unaccepted source.
+or visual acceptance. Windows was unaccepted source at this historical November3 cutoff.
 
 All verification output, recovered inputs and compiler caches were retired again.
 Only canonical editable source, normal .git metadata and the protected local-only
@@ -108,3 +108,29 @@ was removed by the fingerprinted direct-Terminal helper, with a successful recei
 and independent absent-path check. GitHub retains three pinned recovery archives
 (total24,112,767bytes) and their305-byte checksum file in the existing private draft;
 no whole working-folder archive, duplicate output or owner save was retained there.
+
+## Windows delivery, 2026-11-04
+
+The Windows installer uses the unchanged accepted1.2.2 multilingual XML/font payload,
+plus the native Windows adapter and privately bundled licensed Noto fonts tracked in
+this checkout. See Windows/README.md for the normal restore/build/package commands
+and Windows/release-status.json for the precise artifact and acceptance boundaries.
+The supported licensed Windows Steam1.6.14 original archive/executable must remain
+available through the owner's normal game distribution; they are never redistributed.
+The factory reads the exact hash-pinned originals from the existing game's owned
+backup directory. MinGW i686 and x86-64 compilers/resource compilers are required.
+
+A clean25-file payload recovery from the pinned private macOS release was exercised
+on November4 before compiling and packaging the final normal Windows source. Every
+restored hash and the unchanged target game-archive hash were checked. The native
+builder freezes its complete generated header/font/source closure before compiling.
+Diagnostic batch DLLs are separately built and explicitly rejected by packaging;
+the release DLL excludes that command channel. The normal build does not require
+historical QA runs, VM screenshots or diagnostic DLLs. Native GUI game tests and
+real NTFS installation tests have their distinct recorded acceptance boundaries.
+
+Windows archival remains pending while final delivery/site activation is unfinished.
+Preserve current task evidence and protected saves until the exact accepted Windows
+archive and compact required evidence have been retained and independently verified.
+Do not treat this addendum as production deployment or cleanup authorization beyond
+the existing owner protocol.

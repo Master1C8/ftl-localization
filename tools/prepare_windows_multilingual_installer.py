@@ -25,6 +25,7 @@ def main():
     build, output = args.build.resolve(), args.output.resolve()
     assert build.is_relative_to(ROOT / 'dist') and output.is_relative_to(ROOT / 'dist') and not output.exists()
     plan = json.loads((build / 'build.json').read_bytes())
+    assert not plan.get('qaBatch'), 'Temporary QA bridge DLLs must never enter the distributable'
     for name, key in [('ftl.dat', 'archiveSha256'), ('FTLGame.exe', 'patchedExecutableSha256'), ('FTLMultilingual.dll', 'dllSha256')]:
         assert sha((build / name).read_bytes()) == plan[key], name
     original = (GAME / '.vnrevival-ftl-ru/original-ftl.dat').read_bytes()

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "captionOverrides": {
+    "options_tab": {
+      "width": 156,
+      "alignmentBandHeight": 48,
+      "nativeSizes": [36],
+      "evidence": "Windows options header uses native36, unlike the macOS24 role. Korean upper strokes crossed the native tab's top edge after baseline alignment. Center complete measured ink in the existing48px header band and preserve its156px title field."
+    },
+    "status_hull": {
+      "width": 132,
+      "alignmentBandHeight": 20,
+      "nativeSizes": [24],
+      "evidence": "Windows1.6.14 native HUD draws at9,9; the hull-meter border starts below the20px caption band. Hebrew source-bound crop showed lower strokes crossing that border. Preserve the full font and align measured ink above the border. Applies to this native role across all new locales; macOS metrics are independent."
+    }
+  }
+}
