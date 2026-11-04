@@ -129,8 +129,13 @@ the release DLL excludes that command channel. The normal build does not require
 historical QA runs, VM screenshots or diagnostic DLLs. Native GUI game tests and
 real NTFS installation tests have their distinct recorded acceptance boundaries.
 
-Windows archival remains pending while final delivery/site activation is unfinished.
-Preserve current task evidence and protected saves until the exact accepted Windows
-archive and compact required evidence have been retained and independently verified.
+The accepted Windows ZIP (62,924,770bytes) and compact required evidence ZIP
+(6,503,912bytes) are retained in the same private draft Release. Both were independently
+downloaded, SHA-256 checked and completely read back. Exact hashes and acceptance
+boundaries are recorded in Windows/release-evidence.json. The VN Revival public ZIP
+was also downloaded through the guarded CLI and matched the same exact hash.
+
+Windows archival remains pending while production site activation awaits the owner.
+Preserve current task evidence and protected saves until finalization.
 Do not treat this addendum as production deployment or cleanup authorization beyond
 the existing owner protocol.

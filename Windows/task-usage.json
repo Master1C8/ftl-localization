@@ -1,0 +1,761 @@
+{
+  "schemaVersion": 1,
+  "scope": "Measured screenshot-review requests retained in this Windows task evidence root; deduplicated session IDs. Coordinator and unrelated localization work excluded.",
+  "workerSubtotal": {
+    "input_tokens": 1896031,
+    "cached_input_tokens": 970880,
+    "output_tokens": 72291,
+    "reasoning_output_tokens": 46722,
+    "total_tokens": 1968322
+  },
+  "measuredRequests": 46,
+  "requests": [
+    {
+      "task": "windows-pilot-final-es-419-20261104-queue/attempt-0001",
+      "sessionId": "01a1a507-0216-70f1-a1f4-9179a6f1fa4f",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T05:28:16.259085+00:00",
+      "usage": {
+        "input_tokens": 34406,
+        "cached_input_tokens": 16512,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 929,
+        "reasoning_output_tokens": 633,
+        "total_tokens": 35335
+      }
+    },
+    {
+      "task": "windows-he-event-repair-20261104-queue/attempt-0001",
+      "sessionId": "01a1a513-29ea-7b30-b71e-a503fae58c2c",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T05:42:41.472614+00:00",
+      "usage": {
+        "input_tokens": 50708,
+        "cached_input_tokens": 16256,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3360,
+        "reasoning_output_tokens": 2739,
+        "total_tokens": 54068
+      }
+    },
+    {
+      "task": "windows-ko-weapon-closure-20261104-queue/attempt-0001",
+      "sessionId": "01a1a54d-467c-7862-88e0-d9382e1dc3d9",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T06:44:51.220479+00:00",
+      "usage": {
+        "input_tokens": 32808,
+        "cached_input_tokens": 16128,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 557,
+        "reasoning_output_tokens": 166,
+        "total_tokens": 33365
+      }
+    },
+    {
+      "task": "windows-delivery-es-review-20261104-queue/attempt-0001",
+      "sessionId": "01a1a54e-d1b4-7142-9ef7-27c835eb536b",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T06:46:55.005206+00:00",
+      "usage": {
+        "input_tokens": 52818,
+        "cached_input_tokens": 34048,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1121,
+        "reasoning_output_tokens": 732,
+        "total_tokens": 53939
+      }
+    },
+    {
+      "task": "windows-he-progression-proof-20261104-he-queue/attempt-0002",
+      "sessionId": "01a1a522-35a2-7e72-886f-5bdba43fc954",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T05:59:39.669283+00:00",
+      "usage": {
+        "input_tokens": 39863,
+        "cached_input_tokens": 18560,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3780,
+        "reasoning_output_tokens": 2975,
+        "total_tokens": 43643
+      }
+    },
+    {
+      "task": "windows-he-progression-proof-20261104-he-queue/attempt-0003",
+      "sessionId": "01a1a524-445e-7c63-a85f-104daff9f9c4",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T06:00:55.574847+00:00",
+      "usage": {
+        "input_tokens": 40019,
+        "cached_input_tokens": 18688,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2644,
+        "reasoning_output_tokens": 1619,
+        "total_tokens": 42663
+      }
+    },
+    {
+      "task": "windows-he-progression-proof-20261104-he-queue/attempt-0001",
+      "sessionId": "01a1a521-30d2-7312-ae08-4b5fdf6e766c",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T05:57:24.433027+00:00",
+      "usage": {
+        "input_tokens": 58968,
+        "cached_input_tokens": 37504,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1342,
+        "reasoning_output_tokens": 748,
+        "total_tokens": 60310
+      }
+    },
+    {
+      "task": "windows-he-baseline-proof-20261104-he-queue/attempt-0002",
+      "sessionId": "01a1a52c-f969-72c2-8903-d047545fda0b",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T06:10:33.422705+00:00",
+      "usage": {
+        "input_tokens": 58936,
+        "cached_input_tokens": 37376,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2545,
+        "reasoning_output_tokens": 1830,
+        "total_tokens": 61481
+      }
+    },
+    {
+      "task": "windows-he-baseline-proof-20261104-he-queue/attempt-0003",
+      "sessionId": "01a1a52e-3e2e-7881-8149-95f49db03400",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T06:11:41.376618+00:00",
+      "usage": {
+        "input_tokens": 40082,
+        "cached_input_tokens": 18816,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1913,
+        "reasoning_output_tokens": 1114,
+        "total_tokens": 41995
+      }
+    },
+    {
+      "task": "windows-he-baseline-proof-20261104-he-queue/attempt-0001",
+      "sessionId": "01a1a52b-bf94-77f1-856d-dd052be8aa70",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T06:09:10.259262+00:00",
+      "usage": {
+        "input_tokens": 59026,
+        "cached_input_tokens": 37504,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2139,
+        "reasoning_output_tokens": 1348,
+        "total_tokens": 61165
+      }
+    },
+    {
+      "task": "windows-matrix-proof-he-20261104-he-queue/attempt-0002",
+      "sessionId": "01a1a53e-87e4-7242-aac4-b9bf7066b6ed",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T06:29:17.441509+00:00",
+      "usage": {
+        "input_tokens": 37886,
+        "cached_input_tokens": 17664,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1380,
+        "reasoning_output_tokens": 945,
+        "total_tokens": 39266
+      }
+    },
+    {
+      "task": "windows-matrix-proof-he-20261104-he-queue/attempt-0003",
+      "sessionId": "01a1a53f-64d9-7702-a11a-ebd1d72b10c8",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T06:30:12.535644+00:00",
+      "usage": {
+        "input_tokens": 37751,
+        "cached_input_tokens": 17536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1909,
+        "reasoning_output_tokens": 1398,
+        "total_tokens": 39660
+      }
+    },
+    {
+      "task": "windows-matrix-proof-he-20261104-he-queue/attempt-0001",
+      "sessionId": "01a1a53d-9be6-7272-892e-08d59c711749",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T06:28:20.822578+00:00",
+      "usage": {
+        "input_tokens": 55854,
+        "cached_input_tokens": 35456,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1290,
+        "reasoning_output_tokens": 905,
+        "total_tokens": 57144
+      }
+    },
+    {
+      "task": "windows-matrix-proof-es-419-20261104-es-419-queue/attempt-0002",
+      "sessionId": "01a1a541-a52c-7e32-baee-9464896ea02b",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T06:32:18.749250+00:00",
+      "usage": {
+        "input_tokens": 37615,
+        "cached_input_tokens": 17536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 623,
+        "reasoning_output_tokens": 219,
+        "total_tokens": 38238
+      }
+    },
+    {
+      "task": "windows-matrix-proof-es-419-20261104-es-419-queue/attempt-0003",
+      "sessionId": "01a1a542-2917-7973-8111-b1f13924e095",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T06:33:19.968590+00:00",
+      "usage": {
+        "input_tokens": 37714,
+        "cached_input_tokens": 17536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1742,
+        "reasoning_output_tokens": 978,
+        "total_tokens": 39456
+      }
+    },
+    {
+      "task": "windows-matrix-proof-es-419-20261104-es-419-queue/attempt-0001",
+      "sessionId": "01a1a540-fe59-7c12-991f-502c5fa68788",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T06:31:44.888970+00:00",
+      "usage": {
+        "input_tokens": 37646,
+        "cached_input_tokens": 17536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 900,
+        "reasoning_output_tokens": 516,
+        "total_tokens": 38546
+      }
+    },
+    {
+      "task": "windows-he-closure-20261104-queue/attempt-0002",
+      "sessionId": "01a1a4cc-9491-77d1-b675-d3beb3e2ddb1",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T04:24:43.521731+00:00",
+      "usage": {
+        "input_tokens": 35279,
+        "cached_input_tokens": 16896,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1342,
+        "reasoning_output_tokens": 1027,
+        "total_tokens": 36621
+      }
+    },
+    {
+      "task": "windows-he-closure-20261104-queue/attempt-0001",
+      "sessionId": "01a1a4c5-d5fb-7800-b8f1-d8d953367cd9",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T04:17:15.386062+00:00",
+      "usage": {
+        "input_tokens": 35325,
+        "cached_input_tokens": 16896,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1259,
+        "reasoning_output_tokens": 868,
+        "total_tokens": 36584
+      }
+    },
+    {
+      "task": "windows-he-ready-proof-20261104-queue/attempt-0001",
+      "sessionId": "01a1a577-c70e-71f2-b0c0-7a24bde8f8c3",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T07:32:30.505433+00:00",
+      "usage": {
+        "input_tokens": 36674,
+        "cached_input_tokens": 17536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2343,
+        "reasoning_output_tokens": 1552,
+        "total_tokens": 39017
+      }
+    },
+    {
+      "task": "windows-ko-final-field-20261104-queue/attempt-0001",
+      "sessionId": "01a1a565-08a0-77c2-82f4-655558566eb6",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T07:11:36.881527+00:00",
+      "usage": {
+        "input_tokens": 34212,
+        "cached_input_tokens": 16384,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1686,
+        "reasoning_output_tokens": 1034,
+        "total_tokens": 35898
+      }
+    },
+    {
+      "task": "windows-he-finalproof-20261104-queue/attempt-0001",
+      "sessionId": "01a1a4d8-c0e4-7850-9acf-a192f27a3bd4",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T04:37:51.068599+00:00",
+      "usage": {
+        "input_tokens": 37092,
+        "cached_input_tokens": 17280,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1026,
+        "reasoning_output_tokens": 516,
+        "total_tokens": 38118
+      }
+    },
+    {
+      "task": "windows-ko-laser-closure-20261104-queue/attempt-0001",
+      "sessionId": "01a1a54e-cc2d-7600-a153-7dfa32fc3e70",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T06:46:48.646440+00:00",
+      "usage": {
+        "input_tokens": 32746,
+        "cached_input_tokens": 16128,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 984,
+        "reasoning_output_tokens": 384,
+        "total_tokens": 33730
+      }
+    },
+    {
+      "task": "windows-he-inset-proof-20261104-queue/attempt-0001",
+      "sessionId": "01a1a57b-6037-7d42-a09e-6ff164b302d5",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T07:35:52.532202+00:00",
+      "usage": {
+        "input_tokens": 36794,
+        "cached_input_tokens": 17536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1608,
+        "reasoning_output_tokens": 1125,
+        "total_tokens": 38402
+      }
+    },
+    {
+      "task": "windows-targeted-final-20261104-ko-queue/attempt-0002",
+      "sessionId": "01a1a54d-9c3d-7cd2-9afc-6a6cc2d065be",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T06:45:48.288589+00:00",
+      "usage": {
+        "input_tokens": 36073,
+        "cached_input_tokens": 17280,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1408,
+        "reasoning_output_tokens": 1034,
+        "total_tokens": 37481
+      }
+    },
+    {
+      "task": "windows-targeted-final-20261104-ko-queue/attempt-0001",
+      "sessionId": "01a1a54c-9574-7080-810c-d6700fd9d8cd",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T06:44:49.145703+00:00",
+      "usage": {
+        "input_tokens": 37671,
+        "cached_input_tokens": 17536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2034,
+        "reasoning_output_tokens": 1422,
+        "total_tokens": 39705
+      }
+    },
+    {
+      "task": "windows-switch-es-419-20261104-queue/attempt-0001",
+      "sessionId": "01a1a4e4-2b18-7463-bec6-51f46fc29f41",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T04:50:23.868946+00:00",
+      "usage": {
+        "input_tokens": 51505,
+        "cached_input_tokens": 33152,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1017,
+        "reasoning_output_tokens": 590,
+        "total_tokens": 52522
+      }
+    },
+    {
+      "task": "windows-he-detail-20261104-queue/attempt-0001",
+      "sessionId": "01a1a50d-83f6-7042-813d-38c1e7dcf70e",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T05:35:52.879983+00:00",
+      "usage": {
+        "input_tokens": 33067,
+        "cached_input_tokens": 16384,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1833,
+        "reasoning_output_tokens": 1088,
+        "total_tokens": 34900
+      }
+    },
+    {
+      "task": "windows-ko-ready-proof-20261104-queue/attempt-0001",
+      "sessionId": "01a1a576-2d13-7d42-a69d-f5569ad30738",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T07:29:59.215115+00:00",
+      "usage": {
+        "input_tokens": 34260,
+        "cached_input_tokens": 16384,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 960,
+        "reasoning_output_tokens": 610,
+        "total_tokens": 35220
+      }
+    },
+    {
+      "task": "windows-rtl-repair-he-20261104-queue/attempt-0002",
+      "sessionId": "01a1a515-2bba-7c12-bd4c-af87e5ba7ce7",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T05:44:03.992470+00:00",
+      "usage": {
+        "input_tokens": 35491,
+        "cached_input_tokens": 16512,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1332,
+        "reasoning_output_tokens": 895,
+        "total_tokens": 36823
+      }
+    },
+    {
+      "task": "windows-rtl-repair-he-20261104-queue/attempt-0001",
+      "sessionId": "01a1a514-3500-70b2-9283-40d6fe5a179c",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T05:43:09.985714+00:00",
+      "usage": {
+        "input_tokens": 35391,
+        "cached_input_tokens": 16384,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1875,
+        "reasoning_output_tokens": 837,
+        "total_tokens": 37266
+      }
+    },
+    {
+      "task": "windows-switch-es-419-final-20261104-queue/attempt-0001",
+      "sessionId": "01a1a4fd-dcf5-70f1-9542-3b3cdcf0bd1a",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T05:18:11.923609+00:00",
+      "usage": {
+        "input_tokens": 34979,
+        "cached_input_tokens": 16768,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 497,
+        "reasoning_output_tokens": 249,
+        "total_tokens": 35476
+      }
+    },
+    {
+      "task": "windows-proof-20261104-queue/attempt-0001",
+      "sessionId": "01a1a4b5-6796-7803-b78a-26ba0cc593bc",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T03:59:16.507343+00:00",
+      "usage": {
+        "input_tokens": 34537,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1295,
+        "reasoning_output_tokens": 803,
+        "total_tokens": 35832
+      }
+    },
+    {
+      "task": "windows-he-button-proof-20261104-he-queue/attempt-0002",
+      "sessionId": "01a1a535-8846-7023-99af-802e2965586f",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T06:19:32.449236+00:00",
+      "usage": {
+        "input_tokens": 58935,
+        "cached_input_tokens": 37376,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1226,
+        "reasoning_output_tokens": 790,
+        "total_tokens": 60161
+      }
+    },
+    {
+      "task": "windows-he-button-proof-20261104-he-queue/attempt-0003",
+      "sessionId": "01a1a536-7794-7b42-8c69-e35f3da648b8",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T06:20:41.701019+00:00",
+      "usage": {
+        "input_tokens": 39915,
+        "cached_input_tokens": 18560,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2035,
+        "reasoning_output_tokens": 1401,
+        "total_tokens": 41950
+      }
+    },
+    {
+      "task": "windows-he-button-proof-20261104-he-queue/attempt-0001",
+      "sessionId": "01a1a534-4e72-70d3-a174-fbf9811f4980",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T06:18:31.162627+00:00",
+      "usage": {
+        "input_tokens": 39896,
+        "cached_input_tokens": 18560,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1024,
+        "reasoning_output_tokens": 653,
+        "total_tokens": 40920
+      }
+    },
+    {
+      "task": "windows-pilot-final-he-20261104-queue/attempt-0002",
+      "sessionId": "01a1a507-b8f8-7d51-a1c2-d14ccdfeca18",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T05:29:32.254657+00:00",
+      "usage": {
+        "input_tokens": 35726,
+        "cached_input_tokens": 16512,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1611,
+        "reasoning_output_tokens": 1137,
+        "total_tokens": 37337
+      }
+    },
+    {
+      "task": "windows-pilot-final-he-20261104-queue/attempt-0003",
+      "sessionId": "01a1a508-b031-7140-a113-3a2203e9e11b",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T05:31:10.250959+00:00",
+      "usage": {
+        "input_tokens": 35672,
+        "cached_input_tokens": 16512,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2538,
+        "reasoning_output_tokens": 1957,
+        "total_tokens": 38210
+      }
+    },
+    {
+      "task": "windows-pilot-final-he-20261104-queue/attempt-0001",
+      "sessionId": "01a1a506-a915-77c1-ab81-085cc612a085",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T05:28:28.991027+00:00",
+      "usage": {
+        "input_tokens": 35693,
+        "cached_input_tokens": 16512,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2355,
+        "reasoning_output_tokens": 1379,
+        "total_tokens": 38048
+      }
+    },
+    {
+      "task": "windows-ko-inset-proof-20261104-queue/attempt-0001",
+      "sessionId": "01a1a57c-b32a-7152-89bd-25a4575bccd1",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T07:36:53.510063+00:00",
+      "usage": {
+        "input_tokens": 51083,
+        "cached_input_tokens": 32896,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 674,
+        "reasoning_output_tokens": 308,
+        "total_tokens": 51757
+      }
+    },
+    {
+      "task": "windows-ko-band-final-20261104-ko-queue/attempt-0001",
+      "sessionId": "01a1a55a-4da4-7162-8b0a-70958303d83a",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T06:59:45.042119+00:00",
+      "usage": {
+        "input_tokens": 37117,
+        "cached_input_tokens": 17152,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1787,
+        "reasoning_output_tokens": 1034,
+        "total_tokens": 38904
+      }
+    },
+    {
+      "task": "windows-he-weapon-detail-20261104-queue/attempt-0001",
+      "sessionId": "01a1a534-100a-7362-828f-f0c51f28daec",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T06:17:56.251276+00:00",
+      "usage": {
+        "input_tokens": 49701,
+        "cached_input_tokens": 32768,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1854,
+        "reasoning_output_tokens": 1105,
+        "total_tokens": 51555
+      }
+    },
+    {
+      "task": "windows-matrix-proof-ko-20261104-ko-queue/attempt-0002",
+      "sessionId": "01a1a542-bc31-7802-8144-fb63aace2c68",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T06:33:35.344660+00:00",
+      "usage": {
+        "input_tokens": 37797,
+        "cached_input_tokens": 17664,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 767,
+        "reasoning_output_tokens": 318,
+        "total_tokens": 38564
+      }
+    },
+    {
+      "task": "windows-matrix-proof-ko-20261104-ko-queue/attempt-0003",
+      "sessionId": "01a1a543-5461-7db1-af10-bf95eb0528be",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T06:34:34.721431+00:00",
+      "usage": {
+        "input_tokens": 37657,
+        "cached_input_tokens": 17536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1719,
+        "reasoning_output_tokens": 1034,
+        "total_tokens": 39376
+      }
+    },
+    {
+      "task": "windows-matrix-proof-ko-20261104-ko-queue/attempt-0001",
+      "sessionId": "01a1a541-b712-7f92-a1a1-fb18c39e9f96",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T06:32:56.363172+00:00",
+      "usage": {
+        "input_tokens": 37662,
+        "cached_input_tokens": 17536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1754,
+        "reasoning_output_tokens": 1178,
+        "total_tokens": 39416
+      }
+    },
+    {
+      "task": "windows-switch-he-20261104-queue/attempt-0001",
+      "sessionId": "01a1a4e2-5401-76e3-b46a-cbd941199ba1",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T04:48:42.583394+00:00",
+      "usage": {
+        "input_tokens": 55393,
+        "cached_input_tokens": 34944,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1793,
+        "reasoning_output_tokens": 1335,
+        "total_tokens": 57186
+      }
+    },
+    {
+      "task": "windows-rtl-repair-es-419-20261104-queue/attempt-0001",
+      "sessionId": "01a1a514-3508-7b72-8473-0b1715815421",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "cutoff": "2026-11-04T05:42:41.809644+00:00",
+      "usage": {
+        "input_tokens": 50588,
+        "cached_input_tokens": 32640,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 481,
+        "reasoning_output_tokens": 194,
+        "total_tokens": 51069
+      }
+    }
+  ],
+  "unavailableAttemptTelemetry": [],
+  "coordinator": {
+    "model": "gpt-6.1-sol",
+    "reasoning": "high",
+    "baseline": {
+      "timestamp": "2026-11-04T03:03:20.999Z",
+      "usage": {
+        "input_tokens": 615169,
+        "cached_input_tokens": 555904,
+        "output_tokens": 2221,
+        "reasoning_output_tokens": 227,
+        "total_tokens": 617390
+      }
+    },
+    "cutoff": {
+      "timestamp": "2026-11-04T07:41:51.135Z",
+      "usage": {
+        "input_tokens": 79989682,
+        "cached_input_tokens": 79334784,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 460850,
+        "reasoning_output_tokens": 314234,
+        "total_tokens": 80450532
+      }
+    },
+    "taskDelta": {
+      "input_tokens": 79374513,
+      "cached_input_tokens": 78778880,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 458629,
+      "reasoning_output_tokens": 314007,
+      "total_tokens": 79833142
+    },
+    "attribution": "Mixed implementation, diagnosis, packaging, site work and review orchestration. Exact orchestration-only attribution unavailable.",
+    "sinceLastReportedCutoff": {
+      "baseline": {
+        "timestamp": "2026-11-04T07:30:08.551Z",
+        "usage": {
+          "input_tokens": 74054309,
+          "cached_input_tokens": 73485312,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 440185,
+          "reasoning_output_tokens": 308999,
+          "total_tokens": 74494494
+        }
+      },
+      "delta": {
+        "input_tokens": 5935373,
+        "cached_input_tokens": 5849472,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 20665,
+        "reasoning_output_tokens": 5235,
+        "total_tokens": 5956038
+      }
+    }
+  },
+  "reportingTail": "Unmeasured; token counts are not charges"
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "game": "ftl-faster-than-light",
+  "platform": "windows",
+  "version": "1.2.2",
+  "sourceCommit": "516c262295efbdbfb6b08acca89f139f7b3d3c53",
+  "releaseTag": "working-source-snapshot-2026-11-03",
+  "privateDraftPreserved": true,
+  "assets": [
+    {
+      "asset": "FTL-VN-Installer-1.2.2-Windows.zip",
+      "bytes": 62924770,
+      "sha256": "8929f13efc132c6db8aa90a708a9cbd2a3db1051639881d0c7fe60f37171e8ac",
+      "downloadAndArchiveReadback": "passed"
+    },
+    {
+      "asset": "FTL-Windows-Release-Evidence-1.2.2.zip",
+      "bytes": 6503912,
+      "sha256": "6c498d20d92fd602501cd8d3b53a76d01556f208cad0cf9c6ade7547a8397612",
+      "downloadAndArchiveReadback": "passed"
+    }
+  ],
+  "verification": {
+    "restoration": "25 exact accepted shared payload files independently restored before final normal build/package",
+    "deliveredInstall": {
+      "passed": true,
+      "deliveredArchiveSha256": "8929f13efc132c6db8aa90a708a9cbd2a3db1051639881d0c7fe60f37171e8ac",
+      "fullGameInputs": true,
+      "freshInstallAndRepeatExact": true,
+      "originalBackupsExact": true,
+      "ownerProfilesExact": true,
+      "saveSentinelExact": true,
+      "guiAndSteamLaunch": "not exercised by this core test"
+    },
+    "visual": "Final normal-product Hebrew event and final source-identical Korean HUD passed full-frame and source-pixel field review",
+    "scope": {
+      "ownerInstruction": "No exhaustive per-language testing,2026-11-04",
+      "allLanguageMatrix": "Stopped; do not resume",
+      "otherLocaleAndBranchChecks": "Not run; no exhaustive runtime/visual coverage claimed",
+      "guiAndSteamLaunch": "Unchanged base; not exercised by the final core/native fixture checks"
+    }
+  },
+  "archival": "Pending production activation; task outputs preserved until finalization"
+}

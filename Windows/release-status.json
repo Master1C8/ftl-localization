@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "updatedAt": "2026-11-04",
-  "status": "verified-ready-for-upload",
+  "status": "uploaded-site-activation-pending",
   "requestedOutcome": "Deliver the FTL1.2.2 multilingual Windows installer on VN Revival",
   "model": {
     "name": "gpt-6.1-sol",
@@ -78,11 +78,55 @@
   },
   "preservation": "Original game untouched, seven owner profile files exact after every completed native run; save sentinel exact",
   "production": {
-    "windowsUpload": "not-run",
+    "windowsUpload": {
+      "game": "ftl-faster-than-light",
+      "platform": "windows",
+      "version": "1.2.2",
+      "fileId": "84",
+      "filename": "ftl-faster-than-light-windows-8929f13efc13.zip",
+      "sizeBytes": 62924770,
+      "fileUpdatedAt": "2026-11-04T07:38:40.543Z",
+      "sha256": "8929f13efc132c6db8aa90a708a9cbd2a3db1051639881d0c7fe60f37171e8ac",
+      "sourceCommit": null
+    },
     "macos": "preserve existing file81 unchanged",
     "modelUsage": "Three existing confirmed applicable Sol records,237501707tokens; verified through guarded dry-run and preserved",
     "projectUrl": "Canonical private repository identity verified as Master1C8; private game field matches",
-    "siteActivation": "Matching release evidence and platform guide required; application deployment awaits explicit owner authorization"
+    "siteActivation": "Matching release evidence and platform guide required; application deployment awaits explicit owner authorization",
+    "siteSourceCommit": "3cbc2be0",
+    "siteFocusedTests": {
+      "passed": 64,
+      "scope": "Exact release registry, platform guide, mapper identity rejection and existing localized rendering assertions; no game-language matrix"
+    },
+    "publicDownload": {
+      "verified": true,
+      "sizeBytes": 62924770,
+      "sha256": "8929f13efc132c6db8aa90a708a9cbd2a3db1051639881d0c7fe60f37171e8ac",
+      "url": "https://vnrevival.fun/api/mod-files/file/ftl-faster-than-light-windows-8929f13efc13.zip"
+    },
+    "contentAudit": {
+      "releaseMetadataIssues": 0,
+      "unrelatedExistingIssue": "Missing Russian locale screenshot; preserved and outside this task"
+    }
   },
-  "archival": "Pending final delivery/site activation; preserve task evidence and protected saves"
+  "archival": "Pending final delivery/site activation; preserve task evidence and protected saves",
+  "sourceCommit": "516c262295efbdbfb6b08acca89f139f7b3d3c53",
+  "retention": {
+    "releaseTag": "working-source-snapshot-2026-11-03",
+    "privateDraftPreserved": true,
+    "assets": [
+      {
+        "asset": "FTL-VN-Installer-1.2.2-Windows.zip",
+        "bytes": 62924770,
+        "sha256": "8929f13efc132c6db8aa90a708a9cbd2a3db1051639881d0c7fe60f37171e8ac",
+        "downloadAndArchiveReadback": "passed"
+      },
+      {
+        "asset": "FTL-Windows-Release-Evidence-1.2.2.zip",
+        "bytes": 6503912,
+        "sha256": "6c498d20d92fd602501cd8d3b53a76d01556f208cad0cf9c6ade7547a8397612",
+        "downloadAndArchiveReadback": "passed"
+      }
+    ]
+  }
 }
