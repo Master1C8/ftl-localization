@@ -32,5 +32,66 @@
     "No game/installer launch, new editorial/visual review, external model request or production operation",
     "Older84-frame046 raw originals absent before task; no restoration or fresh judgment claimed",
     "Repository history and visibility unchanged; build outputs and recovered caches removed"
-  ]
+  ],
+  "currentFinalization": {
+    "date": "2026-11-05",
+    "status": "pending-privileged-cleanup",
+    "verifiedBuildSourceHead": "c7fd2a7517e87ad902c038df5d1c568c8d63f51d",
+    "siteActivation": {
+      "sourceRevision": "594ae792fae4d94b5fbe9f6fa6357b082522fe26",
+      "publicPage": "https://vnrevival.fun/es-419/games/ftl-faster-than-light",
+      "bothPlatformLinksChecksumsAndGuides": "verified",
+      "gameContentAuditIssues": 0
+    },
+    "recovery": {
+      "releaseTag": "working-source-snapshot-2026-11-03",
+      "draft": true,
+      "retainedZipCount": 5,
+      "totalAssetBytesIncludingChecksums": 93541960,
+      "allDownloadedHashesAndArchiveReadback": "verified",
+      "macOSEvidenceMembers": 41,
+      "windowsEvidenceMembers": 83,
+      "payloadFilesRestored": 25,
+      "authoringContextRestored": true
+    },
+    "checks": {
+      "macOSNormalBuild": {
+        "architectures": "x86_64 arm64",
+        "bytes": 6211239,
+        "sha256": "2404c29149ab68714653da7115fe8f4311d50c50a2344d2fc9654f291f742312",
+        "codesign": "ad-hoc, verified",
+        "archiveReadback": "verified",
+        "payloadMatchesAccepted": true
+      },
+      "windowsNormalBuild": {
+        "bytes": 62924844,
+        "sha256": "43366fcbe17464dfba0c81f0478c27c365c402fefdc1a30b9e58cbcb27909a53",
+        "patchedGameArchiveSha256": "fde155957a4b4fabb6feedab595ef0575f20f5308d64ac36853a224116b9e41e",
+        "patchedGameExecutableSha256": "ed3b356dbed164b00f0ed413246e0f2cbbc63864901bd2c4f5d5570b3a498af6",
+        "normalRendererSourceClosureMatchesAccepted": true,
+        "differentArchiveMembers": [
+          "FTLInstallerCore.exe",
+          "manifest.bin",
+          "FTLMultilingual.dll",
+          "FTL VN Revival Installer.exe"
+        ]
+      },
+      "russianSourceBoundTargetsValidated": 5496,
+      "acceptedMacOSGameArchivesReconstructedExactly": true
+    },
+    "ordinaryCleanupLogicalBytes": 37529105207,
+    "privilegedQADirectories": {
+      "count": 83,
+      "logicalBytes": 310780,
+      "status": "pending-owner-Terminal"
+    },
+    "protectedLocalWindowsQAProfiles": {
+      "path": "PreservedSaves/windows-QA-profiles-20261104.zip",
+      "sourceFiles": 241,
+      "uniqueObjects": 38,
+      "bytes": 39766,
+      "sha256": "8dcee128516420427ebcf8321d7d2f3e427b7dc997448640fbe5024b6a808bd8",
+      "uploaded": false
+    }
+  }
 }

@@ -135,7 +135,25 @@ downloaded, SHA-256 checked and completely read back. Exact hashes and acceptanc
 boundaries are recorded in Windows/release-evidence.json. The VN Revival public ZIP
 was also downloaded through the guarded CLI and matched the same exact hash.
 
-Windows archival remains pending while production site activation awaits the owner.
-Preserve current task evidence and protected saves until finalization.
-Do not treat this addendum as production deployment or cleanup authorization beyond
-the existing owner protocol.
+## Finalization, 2026-11-05
+
+Verified that the live VN Revival game page serves the Windows and macOS 1.2.2
+download links, exact checksums and platform guides. The focused production
+content audit returned zero issues.
+
+Freshly downloaded all five pinned recovery ZIPs and the checksum file from the
+existing private GitHub draft (93,541,960 bytes total). Verified every archive
+and both indexed evidence inventories. Restored all 25 payload files and the
+authoring inventory, validated the 5,496 Russian source-bound targets, and
+reconstructed both accepted macOS game archives from the owned original.
+The normal universal macOS build and the normal Windows build and packaging
+passed. The rebuilt Windows game archive and patched executable matched the
+accepted versions. GitHub retains the exact published installers because the
+verification packages are separate builds. No new game runtime or visual
+acceptance was established.
+
+Removed 37,529,105,207 logical bytes of generated files, including the restored
+build inputs. The two QA save archives in PreservedSaves stay local. The November
+4 archive maps 241 save/settings paths to 38 verified unique objects.
+Source-only archival is pending removal of 83 root-owned retired Windows QA
+directories (310,780 logical bytes) through the reviewed owner Terminal helper.

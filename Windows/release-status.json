@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-04",
-  "status": "uploaded-site-activation-pending",
+  "updatedAt": "2026-11-05",
+  "status": "published",
   "requestedOutcome": "Deliver the FTL1.2.2 multilingual Windows installer on VN Revival",
   "model": {
     "name": "gpt-6.1-sol",
@@ -92,7 +92,7 @@
     "macos": "preserve existing file81 unchanged",
     "modelUsage": "Three existing confirmed applicable Sol records,237501707tokens; verified through guarded dry-run and preserved",
     "projectUrl": "Canonical private repository identity verified as Master1C8; private game field matches",
-    "siteActivation": "Matching release evidence and platform guide required; application deployment awaits explicit owner authorization",
+    "siteActivation": "Verified live on 2026-11-05: Windows and macOS download links, pinned integrity values and installation guides",
     "siteSourceCommit": "3cbc2be0",
     "siteFocusedTests": {
       "passed": 64,
@@ -109,7 +109,7 @@
       "unrelatedExistingIssue": "Missing Russian locale screenshot; preserved and outside this task"
     }
   },
-  "archival": "Pending final delivery/site activation; preserve task evidence and protected saves",
+  "archival": "pending-privileged-cleanup",
   "sourceCommit": "516c262295efbdbfb6b08acca89f139f7b3d3c53",
   "retention": {
     "releaseTag": "working-source-snapshot-2026-11-03",
