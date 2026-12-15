@@ -87,16 +87,20 @@ def main():
         clone_copy(build / 'source/fonts' / name, licenses / name)
     source = output / 'source'
     source.mkdir()
-    clone_copy(ROOT / 'Windows/FTLInstallerCore.c', source / 'FTLInstallerCore.c')
+    for name in ['FTLInstallerCore.c', 'InstallerCore.manifest', 'InstallerCore.rc']:
+        clone_copy(ROOT / 'Windows' / name, source / name)
     header = '/* Immutable candidate manifest identity. */\nstatic const unsigned char expected_manifest_sha[32]={'
     header += ','.join('0x' + sha(binary)[i:i + 2] for i in range(0, 64, 2)) + '};\n'
     (source / 'payload-identity.h').write_text(header)
-    commands = []
+    core_resource = source / 'InstallerCoreResources.o'
+    resource_command = ['x86_64-w64-mingw32-windres', 'InstallerCore.rc', '-O', 'coff', '-o', str(core_resource)]
+    subprocess.run(resource_command, cwd=source, check=True)
+    commands = [resource_command]
     for test in [False, True]:
         command = ['x86_64-w64-mingw32-gcc', '-std=c11', '-O2', '-Wall', '-Wextra', '-Werror', '-static', '-municode']
         if test:
             command.append('-DFTL_FAULT_TESTING')
-        command += [str(source / 'FTLInstallerCore.c'), '-o', str(output / ('FTLInstallerCore-test.exe' if test else 'FTLInstallerCore.exe')), '-ladvapi32']
+        command += [str(source / 'FTLInstallerCore.c'), str(core_resource), '-o', str(output / ('FTLInstallerCore-test.exe' if test else 'FTLInstallerCore.exe')), '-ladvapi32']
         subprocess.run(command, check=True)
         commands.append(command)
     receipt = {'schemaVersion': 3, 'kind': 'Windows-multilingual-installer-candidate', 'releaseAccepted': False,
@@ -106,6 +110,7 @@ def main():
                'targetArchiveSha256': plan['archiveSha256'], 'targetExecutableSha256': plan['patchedExecutableSha256'],
                'runtimeSha256': plan['dllSha256'], 'members': members, 'commands': commands,
                'coreSourceSha256': sha((source / 'FTLInstallerCore.c').read_bytes()),
+               'coreManifestSha256': sha((source / 'InstallerCore.manifest').read_bytes()),
                'coreSha256': sha((output / 'FTLInstallerCore.exe').read_bytes()),
                'testCoreSha256': sha((output / 'FTLInstallerCore-test.exe').read_bytes()),
                'transaction': 'Runtime, archive, executable atomic replacements with durable journal and reverse rollback; no group filesystem transaction.'}

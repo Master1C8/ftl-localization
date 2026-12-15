@@ -25,6 +25,12 @@ ImageMagick and macOS packaging tools. Players need none of those tools. Packagi
 every archived member, the three-component manifest/runtime identity, x64 installer/core,
 font licenses, exclusion of the original game/EXE and a 100 MB package limit.
 
+Both installer executables declare `asInvoker`. The worker manifest is embedded
+by the normal Windows builder, including in its fault-test binary. To check for
+the startup regression, open the packaged installer from a normal Windows desktop
+with a clean supported Steam copy and verify that automatic installation finishes.
+The previous worker could fail to start with Windows error 740.
+
 Caption metadata stores plain ordered text rows and a shared parameter table instead of
 one enormous C++ initializer. The November4 change reconciled all 2,667 complete caption
 rules, locale styles, headings and event/tip strings against the prior generated source.

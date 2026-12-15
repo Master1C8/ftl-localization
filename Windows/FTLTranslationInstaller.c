@@ -105,6 +105,7 @@ static DWORD WINAPI installWorker(LPVOID parameter) {
         &process
     );
 
+    DWORD startError = started ? ERROR_SUCCESS : GetLastError();
     DWORD exitCode = 1;
     if (started) {
         WaitForSingleObject(process.hProcess, INFINITE);
@@ -114,7 +115,11 @@ static DWORD WINAPI installWorker(LPVOID parameter) {
     } else {
         FILE *status = _wfopen(statusFile, L"wb");
         if (status) {
-            fputs("The bundled FTL installer component could not be started. Extract the whole archive and try again.", status);
+            if (startError == ERROR_FILE_NOT_FOUND || startError == ERROR_PATH_NOT_FOUND) {
+                fputs("The FTL installer component is missing. Extract the entire ZIP and try again.", status);
+            } else {
+                fprintf(status, "Windows could not start the FTL installer component (error %lu).", (unsigned long)startError);
+            }
             fclose(status);
         }
     }
