@@ -18,6 +18,7 @@ version="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' App/In
 parts=("${(@s:.:)version}")
 mkdir -p dist/windows-builds
 work="$(mktemp -d "$project_dir/dist/windows-builds/build.XXXXXX")"
+python3 tools/windows_release_provenance.py "$work/vnrevival-release.json"
 python3 tools/prepare_windows_multilingual_installer.py --build "$native_build" --output "$work/candidate"
 stage="$work/FTL-VN-Installer-$version-Windows"
 mkdir -p "$stage/Resources"
@@ -39,7 +40,7 @@ cp Windows/FTLTranslationInstaller.c "$work/FTLTranslationInstaller.c"
   -o "$stage/FTL VN Revival Installer.exe" -lcomctl32 -lshell32 -lole32 -luuid
 (
   cd "$work"
-  /usr/bin/zip -qrX "FTL-VN-Installer-$version-Windows.zip" "${stage:t}"
+  /usr/bin/zip -qrX "FTL-VN-Installer-$version-Windows.zip" "${stage:t}" vnrevival-release.json
 )
 /usr/bin/unzip -t "$work/FTL-VN-Installer-$version-Windows.zip" >/dev/null
 python3 tools/record_windows_build.py "$work" "$version"

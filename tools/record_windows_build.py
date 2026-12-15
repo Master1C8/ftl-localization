@@ -17,6 +17,9 @@ archive=work/(stage.name+'.zip')
 assert work.is_relative_to(ROOT/'dist/windows-builds')
 assert archive.stat().st_size<=100_000_000
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+provenance_path=work/'vnrevival-release.json'
+provenance=json.loads(provenance_path.read_bytes())
+assert provenance['version']==version
 for path in [stage/'FTL VN Revival Installer.exe',stage/'Resources/FTLInstallerCore.exe']:
     description=subprocess.check_output(['file',str(path)],text=True)
     assert 'PE32+ executable' in description and 'x86-64' in description
@@ -30,7 +33,7 @@ inventory=[dict(path=str(p.relative_to(stage)),bytes=p.stat().st_size,sha256=sha
 assert not any(p['path'].endswith('ftl.dat') or p['path'].endswith('FTLGame.exe') for p in inventory)
 receipt=dict(version=version,platform='Windows-x64',gameVersion='1.6.14',createdAt=datetime.now(timezone.utc).isoformat(),
              buildDirectory=str(work),stage=str(stage),archive=str(archive),bytes=archive.stat().st_size,
-             sha256=sha(archive),files=inventory,base='Windows/BASE-ADAPTATION.json',tests='not-run',
+             sha256=sha(archive),files=inventory,provenance=provenance,base='Windows/BASE-ADAPTATION.json',tests='not-run',
              note='Candidate only. Build and payload verification do not establish runtime or native rendering acceptance.',
              candidate=str(work/'candidate/candidate.json'),candidateSha256=sha(work/'candidate/candidate.json'),releaseAccepted=False)
 (work/'build-receipt.json').write_text(json.dumps(receipt,ensure_ascii=False,indent=2)+'\n')
@@ -38,6 +41,7 @@ receipt=dict(version=version,platform='Windows-x64',gameVersion='1.6.14',created
 import zipfile
 with zipfile.ZipFile(archive) as zipped:
     records={str(stage.name+'/'+row['path']):row for row in inventory}
+    records[provenance_path.name]={'sha256':sha(provenance_path)}
     actual=[info for info in zipped.infolist() if not info.is_dir()]
     assert len(actual)==len(records) and {info.filename for info in actual}==set(records)
     for info in actual:
